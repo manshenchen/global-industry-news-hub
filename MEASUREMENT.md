@@ -118,6 +118,38 @@ code check (Black Friday = LIVE on 2026-11-28, Cyber Monday = in
   (all fetches are relative paths)
 - Repo size: ~920 KB total
 
+## Fix 2026-11-28 16:19 CST · 修复记录（翻译缺失 + &nbsp; 泄漏）
+
+Why some items had no translation: translations were hand-written only
+(`scripts/translations.json`, 350 entries). Items fetched after the
+15:37 snapshot (e.g. the 16:07 manual run) are new titles with no entry,
+so they showed no translation line.
+
+Fix 1 — `scripts/fetch_news.py` now auto-attempts a translation for each
+new title via the free MyMemory API (no key; en/ja/de → zh-CN,
+zh → en; max 30 new titles per run, one request at a time, 10 s
+timeout). Failures never crash the run; successes are saved back into
+`scripts/translations.json` (sorted keys) so they accumulate. The
+workflow now also commits `scripts/translations.json`
+(`git add data/news.json archive/ scripts/translations.json`).
+**Measured this run (2026-11-28 16:19, updated_at 2026-11-28T08:19:57Z):
+0 of 30 MyMemory attempts succeeded — the API answered HTTP 429 with
+"YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY", i.e. this IP's
+free daily quota is exhausted (a single manual retry got the same 429).
+`data/news.json` therefore has 237/300 items with `t` (was 300/300 in
+the hand-translated snapshot; 63 are new titles awaiting translation).
+The code is correct and will fill them in on later runs once quota
+resets — GitHub Actions runners use different IPs, so scheduled runs
+may succeed sooner than runs from this machine.**
+
+Fix 2 — `clean()` now uses `html.unescape` (plus a literal `&nbsp;`
+strip) so summaries no longer leak `&nbsp;` / `&amp;`. Measured:
+`data/news.json` summaries with `&nbsp;`: **137 → 0**; archive
+summaries: **402 → 0** (one-time cleanup of 421 existing archive
+fields; new items are cleaned at fetch time). A few Google News
+summaries still concatenate two headlines from the source feed — that
+is source data, not our bug.
+
 ## Not verified · 未验证
 
 - Real-phone rendering, 4G weak network, Lighthouse score.

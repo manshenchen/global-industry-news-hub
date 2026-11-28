@@ -22,9 +22,15 @@ JSON files — it never calls the media sites directly.
 - **Bilingual**: big English title with small Chinese below; every UI
   label is English + small Chinese. Every news item shows its original
   title plus a small translation line underneath (Chinese for non-Chinese
-  items, English for Chinese items). Translations are hand-written
+  items, English for Chinese items). Translations start hand-written
   (`scripts/translations.json`), marked "translation, original prevails /
-  译文以原文为准".
+  译文以原文为准"; since 2026-11-28 the fetcher also **auto-attempts a
+  translation for each new title** via the free MyMemory API (no key,
+  at most 30 new titles per run, one request at a time). MyMemory's free
+  quota is small and rate-limited — when it fails or is exhausted, the
+  item simply shows no translation line and the run continues; successful
+  translations are saved into `scripts/translations.json` and accumulate,
+  so they are not re-fetched next run.
 - **Monthly archive, folded**: news is grouped by publication month
   (Beijing time). The current month is open by default, older months are
   collapsed; click a month header to toggle, or use Expand all /
@@ -93,8 +99,10 @@ original media. 只展示标题、简短摘要、来源与原文链接，版权�
 - The preview/snapshot in this repo is a static snapshot (see
   MEASUREMENT.md for its time); it updates only after deployment.
 - New items fetched after the snapshot have no hand-written translation
-  until one is added to `scripts/translations.json` — they still show
-  with their original title.
+  until the fetcher's MyMemory auto-translation succeeds for them
+  (free quota, rate-limited — a failed attempt just leaves the item
+  untranslated) or one is added to `scripts/translations.json` by hand —
+  they still show with their original title.
 - Archive items beyond the newest 300 (in `archive/2026-11.json`)
   are the durable store; the UI's current month renders from
   `data/news.json`. Older months render fully from their archive files.

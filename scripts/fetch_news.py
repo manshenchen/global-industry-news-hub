@@ -6,7 +6,7 @@ Archive rule: merge by link, never delete old items, only add new ones.
 news.json holds the newest items only (per-category max 40, total max 300);
 archive/<month>.json keeps everything ever seen for that month.
 """
-import json, re, sys, urllib.request
+import html, json, re, sys, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -19,7 +19,13 @@ ARCHIVE_DIR = ROOT / "archive"
 MAX_PER_CAT, MAX_TOTAL = 40, 300
 
 def clean(text):
-    text = re.sub(r"<[^>]+>", " ", text or "")
+    # Decode HTML entities first (&nbsp; -> \xa0, &amp; -> &), then strip
+    # tags, then catch any literal "&nbsp;" left from double-encoding.
+    text = html.unescape(text or "")
+    text = text.replace("&nbsp;", " ")
+    text = html.unescape(text)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = text.replace("\xa0", " ")
     return re.sub(r"\s+", " ", text).strip()[:280]
 
 def parse_date(raw):
@@ -121,6 +127,62 @@ def merge_archive(all_items, now):
         ensure_ascii=False, indent=2), "utf-8")
     return counts
 
+def translate_title(title, lang):
+    """Translate one title with the free MyMemory API (no key).
+    en/ja/de -> Chinese, zh -> English. Returns the translated text,
+    or None on any failure / empty / identical result. Never raises."""
+    pairs = {"en": "en|zh-CN", "ja": "ja|zh-CN", "de": "de|zh-CN",
+             "zh": "zh-CN|en"}
+    pair = pairs.get((lang or "en").lower())
+    if not pair:
+        return None
+    url = ("https://api.mymemory.translated.net/get?q="
+           + urllib.parse.quote(title) + "&langpair=" + pair)
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            data = json.loads(r.read().decode("utf-8", "replace"))
+    except Exception as e:
+        print(f"  translate failed ({title[:40]!r}): {e}", file=sys.stderr)
+        return None
+    try:
+        if data.get("responseStatus") != 200:
+            print(f"  translate API status {data.get('responseStatus')} "
+                  f"({title[:40]!r})", file=sys.stderr)
+            return None
+        out = (data.get("responseData") or {}).get("translatedText", "").strip()
+    except Exception:
+        return None
+    if not out or out.lower() == title.strip().lower():
+        return None
+    return out
+
+def auto_translate_new_titles(final_items, limit=30):
+    """Translate titles missing from scripts/translations.json (newest
+    first, at most `limit` per run, one request at a time). New
+    translations are saved back into translations.json so they
+    accumulate and are not re-fetched next run. Returns
+    (added, failed). Failures leave the item untranslated."""
+    p = ROOT / "scripts" / "translations.json"
+    tr = json.loads(p.read_text("utf-8")) if p.exists() else {}
+    needed = [it for it in final_items if it["title"] not in tr][:limit]
+    if not needed:
+        return 0, 0
+    added, failed = 0, 0
+    for it in needed:
+        out = translate_title(it["title"], it.get("lang", "en"))
+        if out:
+            tr[it["title"]] = out
+            added += 1
+        else:
+            failed += 1
+    if added:
+        p.write_text(json.dumps(tr, ensure_ascii=False, indent=2,
+                                sort_keys=True), "utf-8")
+    print(f"  auto-translate: {added} new, {failed} failed "
+          f"(of {len(needed)} attempted)")
+    return added, failed
+
 def apply_translations():
     """Apply hand-written title translations (scripts/translations.json)
     to news.json and archive files, keyed by exact title. New items
@@ -175,6 +237,7 @@ def main():
             it["_dt"] = datetime.strptime(
                 it["published_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     archive_counts = merge_archive(all_items, now)
+    auto_translate_new_titles(final)
     apply_translations()
     print(f"OK: {len(final)} items in news.json; archive: {archive_counts}")
     for f in failed:
