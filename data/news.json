@@ -1,7 +1,106 @@
 {
-  "updated_at": "2026-11-29T22:00:44Z",
+  "updated_at": "2026-11-29T22:15:29Z",
   "total": 300,
   "items": [
+    {
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "source": "BBC News",
+      "category": "头条",
+      "country": "UK",
+      "published_at": "2026-11-29T22:13:56Z",
+      "lang": "en",
+      "t": "在网络攻击后，DWP 部署了额外的工作人员，但服务仍处于离线状态"
+    },
+    {
+      "title": "Cyber Monday savings just landed on new AirTags, AirPods, Macs and iPads - CNN",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1IySUFJVmNGaXhydHhBbjd1QnVXd252MDFmZnkwRF8yVmlzdHdrT2h4cV9MOTZKOW9ZT25OZjRYMWxqR0VTVkNBYnh6T2hoelF5WW5WYXJnWVhhLTRrMmZjY1pnOEtiZHB5VnhXVEwzbkVVN3QzT3dyX0d0NGhHeG1sYw?oc=5",
+      "summary": "Cyber Monday savings just landed on new AirTags, AirPods, Macs and iPads CNN New low prices just landed on AirTags, AirPods and MacBooks after Black Friday CNN The Best Apple Black Friday Deals, All in One Place WIRED 137+ Best Cyber Monday Tech Deals Live From Apple, Bose, Samsu",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-11-29T22:10:00Z",
+      "lang": "en",
+      "t": "网络星期一优惠现已适用于新款AirTag、AirPods、Mac和iPad - CNN"
+    },
+    {
+      "title": "Spain’s rightwing parties set to win majority as Trump celebrates ‘great news’ of socialist Sánchez’s defeat – Europe live",
+      "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Conti",
+      "source": "The Guardian World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-11-29T22:07:48Z",
+      "lang": "en",
+      "t": "西班牙右翼政党有望赢得多数席位，特朗普庆祝社会主义者桑切斯败选的“好消息”——欧洲实时报道"
+    },
+    {
+      "title": "Huntington University Receives $5 Million For AI Training And Workforce Preparation - Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT1dMQ0V5ekc5NktJY0xVQ3hLb0V4dlNRakkteERiLUZBZDQxZ3A4b0xQQ0VsZC1Gc3BLWXp5cmZGT1JyRTlwUUFMU3BOMkdSLVVsWUpob3dzUkx2SUdxdFZXMG53X2hFaHVLS0RzMk1rLW5Rc0lEWUF5ZjAyNkZkdGZTMm9oblE0bEtrWi1NdUt5Q1haalhBenk1V1J0WjFONGZ1WA?oc=5",
+      "summary": "Huntington University Receives $5 Million For AI Training And Workforce Preparation Pulse 2.0",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-29T22:04:36Z",
+      "lang": "en",
+      "t": "亨廷顿大学获得500万美元用于人工智能培训和劳动力储备 - Pulse 2.0"
+    },
+    {
+      "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
+      "summary": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap Bloomberg",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-29T22:03:00Z",
+      "lang": "en",
+      "t": "亚洲股市有望上涨，市场焦点集中于人工智能板块的反弹：市场综述 - 彭博社"
+    },
+    {
+      "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
+      "summary": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business Bloomberg",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-29T22:00:05Z",
+      "lang": "en",
+      "t": "亚马逊计划通过自有AI芯片业务与英伟达竞争 - 彭博社"
+    },
+    {
+      "title": "Billionaire Investor Bill Ackman Has Invested 32% of Pershing Square's $20.5 Billion Stock Portfolio in Just 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbTIxX0V5OVloUXliRmhMSUVWTExMQ2ozb012cnByX0kwX2c5MWpNMi1FaWRYZFNjV05HVEVKU1FNdk9pb0ZHcEdDbDhZNzhWdFUtTHRXYU9qUllzY1hUUFlVdkFvUlN4UVdUN2NBZW53dXJGQzd3LUxGVzBMLVZsQlZObFdrclBYZkptRzV1Vm41Y3cyX0hHLVhSaHVuWlNFeDNVU2VKZ0lYbHdkeEhZeWtLNU04a0F6ajMwVHNKcHB2cXdNZlM3NnRJYmxXT2dLTUhDeHJrcVJPUmpPa2t0YlpqX1lfM0dCTU1fR2VURFlzMVdaMGdvcXlHZVdUMHY4Y2lCWi1qY0xYbUpxQjZJOEtRZFdFNmM?oc=5",
+      "summary": "Billionaire Investor Bill Ackman Has Invested 32% of Pershing Square's $20.5 Billion Stock Portfolio in Just 3 Artificial Intelligence (AI) Stocks The Motley Fool",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-29T22:00:02Z",
+      "lang": "en",
+      "t": "亿万富翁投资者比尔·阿克曼（Bill Ackman）将Pershing Square 205亿美元股票投资组合的32%投资于3只人工智能（AI）股票 - The Motley Fool"
+    },
+    {
+      "title": "もし対象なら「iOS 27.3」で試すべき新機能5つ--データに基づく提案や健康状態の評価も - ZDNET Japan",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nM2Uxbk1UNUZkTm9adWNQc1NkeXRWMFJBTnNwNHk3Z05FcnB3XzVnSkZncldkSTVhdU9HSThrNkIwb3Q4d213bU1SUGlQcHhoOXRV?oc=5",
+      "summary": "もし対象なら「iOS 27.3」で試すべき新機能5つ--データに基づく提案や健康状態の評価も ZDNET Japan iOS 27.3は12月中旬配信へ、iPhoneの動作遅延解消とセキュリティ対策 Yahoo!ニュース アップル「iOS 27.3」の新ヘルス機能、使えるのはAI対応のiPhoneだけかも ASCII.jp 「Siri Recap」を1週間試してみて二度と使わないと決めた理由 ZDNET Japan iOS 27.3、地味に見えて大きな進化。注目したい5つの新機能 ライフハッカー",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-11-29T22:00:00Z",
+      "lang": "ja",
+      "t": "如果符合条件，不妨在“iOS 27.3”中尝试以下 5 项新功能——包括基于数据的建议和健康状况评估 - ZDNET 日本"
+    },
+    {
+      "title": "Korea to debut gov't-backed AI agents, heating up competition with Pickle - The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFRpTnV0QjRvVF9Cc0FFNTI0WVRndER4WU5wMmRSMjBHc21HdTFVcVVGY19tc2lBOEFvV2xJVnI3NHBXamVDVHhsR2lWbGN4c1Jtc1p4VmFtTWFZTWlWb3lZMTlkcUJXaWVNOTgzX0RBeE11LVRqcGVyVzU4LUgxZ0V2cld0WmF6SFJMc0FXeWhvOHdoY1Z6QWJ3WFhTTnBBcmt2dE9VLWttSXZIc200dnpfZU5VbWdxOEh1ZVFQcXVkQ1Blak800gHMAUFVX3lxTE5lNXdLZ3ZNemY2bHZMRGFxRF9TZ21zQ0NOWGczU0xMU2dvN0ZPZGR1aDhnSFEtRWczSXRkdHBzUGpwVkZLOUpXNlVKcHlXMmhFV2tpRkhESkpRblJ6OXBTQmF5akZVTjFLX0RVU0VlYTlWVUJqaDQ1a2VGcVFmdHMwY3FXcFNycjIyMDlqNGZWQWtDdHhlNTQ1X2E5Z3dVaFlvWmkwdjVkaUYyVEdXWF9tcjNMdFF4RWE3Q3h0UXo4UzRoNWhBWVlJc2U1OQ?oc=5",
+      "summary": "Korea to debut gov't-backed AI agents, heating up competition with Pickle The Korea Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-29T22:00:00Z",
+      "lang": "en",
+      "t": "韩国将推出政府支持的AI代理，加剧与Pickle的竞争——《韩国时报》"
+    },
     {
       "title": "Physics-Guided AI Improves Typhoon Forecasting - CASRAI",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmM4cDVja1F1SkhJdnJTeDY2OUhqcHYxV1BGbEZoZ3BDbnZNaWJVc3RCdzdKNlZNRXd3a0V4SkNJT1ZZSVN0WExqUXdDYVFLVEhCaHUwX1Y4NU93VW5NSGJiOGJkdllQOWVsVmt0YVlHRmk0dHZWbmszQXlIcV95MnIxQVI1YXFONkp6NHhTbUtaYWN3OGZWc2hFbHBQcDJyM0dEd0ZIcHBaLWhSdkE?oc=5",
@@ -12,17 +111,6 @@
       "published_at": "2026-11-29T21:56:39Z",
       "lang": "en",
       "t": "物理学引导的人工智能改善台风预报 - CASRAI"
-    },
-    {
-      "title": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
-      "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
-      "summary": "PP and Vox expected to clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s",
-      "source": "The Guardian World",
-      "category": "国际",
-      "country": "UK",
-      "published_at": "2026-11-29T21:54:49Z",
-      "lang": "en",
-      "t": "部分计票结果显示，西班牙右翼政党即将获得议会多数席位——欧洲实时报道"
     },
     {
       "title": "Far-right Vox set to be part of new Spanish government after election defeat for Pedro Sánchez",
@@ -58,6 +146,17 @@
       "t": "微软表示，一项 Windows 到 Android 的功能即将被取消 - 福布斯"
     },
     {
+      "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in their 119-year history.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "country": "UK",
+      "published_at": "2026-11-29T21:46:15Z",
+      "lang": "en",
+      "t": "109岁的锡里斯队在戏剧性的最后一天首次赢得瑞典冠军"
+    },
+    {
       "title": "Jensen Huang scheduled to testify before Congress this week",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
       "summary": "",
@@ -67,6 +166,17 @@
       "published_at": "2026-11-29T21:43:48Z",
       "lang": "en",
       "t": "黄仁勋计划本周在国会作证"
+    },
+    {
+      "title": "Bundesliga",
+      "link": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=RSS&at_campaign=rss",
+      "summary": "Watch highlights from matchday 11 in the Bundesliga.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "country": "UK",
+      "published_at": "2026-11-29T21:42:57Z",
+      "lang": "en",
+      "t": "德國足球甲級聯賽"
     },
     {
       "title": "Russell's luck is bad but Mercedes' pace is frightening",
@@ -91,17 +201,6 @@
       "t": "教宗利奥向罗马的年轻人表示，聊天机器人无法成为真正的朋友 - Crux：报道所有天主教事务"
     },
     {
-      "title": "神舟二十三号载人飞船返回舱舱门打开，张志远、黎家盈、齐尚·阿里3名航天员即将出舱 - 人民网财经",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fVEpzQUpKeHZGVGdFYmp0Sl9tWHJkMFNPemJzYklWejU4WlUwem9yWmJvazBXTW9vYlhjVl90d2pGeC1ZeG9TcVUxR3p5YXBUWDhOdXRxYldhVzcwVXlzTDlmckR1MlhKWVJQNUNQcw?oc=5",
-      "summary": "神舟二十三号载人飞船返回舱舱门打开，张志远、黎家盈、齐尚·阿里3名航天员即将出舱 人民网财经 东风着陆场将首次迎回外籍航天员 新浪财经 航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好 神舟二十三号返回任务取得圆满成功 中国日报网 来自“天宫”的礼物即将抵达地球，有一份专门给香港 光明网 神舟二十三号载人飞船返回舱着陆 凤凰网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "country": "CN",
-      "published_at": "2026-11-29T21:34:00Z",
-      "lang": "zh",
-      "t": "The hatch of the Shenzhou-23 manned spacecraft's return module opens, and the three astronauts, Zhang Zhijun, Li Jiaqi, and Qi Shang Ali, are about to exit the module - People's Daily Online Finance"
-    },
-    {
       "title": "Who has made Troy's Premier League team of the week?",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
       "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
@@ -122,17 +221,6 @@
       "published_at": "2026-11-29T21:30:44Z",
       "lang": "en",
       "t": "让心灵存在：人工智能、灵性和意识变革之年 - nobhillgazette.com"
-    },
-    {
-      "title": "JBLのサウンドバー「BAR 1000MK2」がAmazonで安い！評論家も唸るその実力とは？【実機レビュー】 - PHILE WEB",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56UHNwUW9vdlpOUFc2SGttTjZiMjBEMWU3U3JNeFlfYnI5QTdIa1lNdDY1Q1l0WVRIOWRZc29fQzdINlFKTVJFWC1HbU5JQTV1eFl0X3pFbmJSU19VSVFXSDdIbXo2M3I5T3Vr?oc=5",
-      "summary": "JBLのサウンドバー「BAR 1000MK2」がAmazonで安い！評論家も唸るその実力とは？【実機レビュー】 PHILE WEB",
-      "source": "Google News 日本",
-      "category": "头条",
-      "country": "JP",
-      "published_at": "2026-11-29T21:30:00Z",
-      "lang": "ja",
-      "t": "JBL条形音箱“BAR 1000MK2”在亚马逊上价格实惠！连评论家都赞不绝口的实力究竟是什么？【实机评测】 - PHILE WEB"
     },
     {
       "title": "Trump's 'AI' Criticism Doesn't Budge Fox Host - Newser",
@@ -159,13 +247,24 @@
     {
       "title": "バスケ男子逆転勝ち W杯出場決定 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LU1l2R1pzczJCZ2NiTHhrejdlUFEtQktydXlxTDhreGZzZVpXVUZ6MmFrQTRkSWY3T242Y215NjkxTkY1aHRIbWJjcUktNF9i?oc=5",
-      "summary": "バスケ男子逆転勝ち W杯出場決定 Yahoo!ニュース 日本、3大会連続でW杯へ カタールに逆転勝利 北海道新聞デジタル 自力でのW杯切符獲得へ王手 登録メンバー12人は 午後10時に大一番カタール戦【バスケ男子日本代表】 西スポWEB OTTO! 【バスケ男子】桶谷HC「本当にホッとしていますね」 日本が17点差をひっくり返してW杯出場権つかむ！攻守で躍動のホーキンソン「絶対カムバックできる」と劣勢を振り払う（2026年11月29日掲載） 日テレNEWS NNN バスケ男子日本代表 大逆転勝利でW杯出場決定 テレ朝NEWS",
+      "summary": "バスケ男子逆転勝ち W杯出場決定 Yahoo!ニュース 日本、3大会連続でW杯へ カタールに逆転勝利 北海道新聞デジタル 自力でのW杯切符獲得へ王手 登録メンバー12人は 午後10時に大一番カタール戦【バスケ男子日本代表】 西スポWEB OTTO! バスケ男子日本代表、W杯出場決定 ブレックス高島が同点3P、小川と比江島も出場 カタールに逆転勝ち 下野新聞社 バスケ男子日本代表、W杯出場権獲得！カタールに最大17点差を逆転勝ちで3大会連続の出場決める【アジア地区予選】 ｄメニューニュース",
       "source": "Google News 日本",
       "category": "头条",
       "country": "JP",
       "published_at": "2026-11-29T21:27:33Z",
       "lang": "ja",
       "t": "男子篮球队逆转取胜，确定晋级世界杯 - Yahoo!新闻"
+    },
+    {
+      "title": "神舟二十三号飞船返回舱主降落伞打开 即将着陆 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02QjVIOG1Dc0NfUXNNYzhaMDV1ek4yV0JMSGt1QWlqVmZDTmhHV1k5MDVrQi1BeVRJWHh2REZXLWRlX091VHo2SkJncHRfMVE3T1NZQWRxS3U3bm0taUdRUQ?oc=5",
+      "summary": "神舟二十三号飞船返回舱主降落伞打开 即将着陆 东方财富 神舟二十三号返回任务取得圆满成功 凤凰网 东风着陆场将首次迎回外籍航天员 新浪财经 来自“天宫”的礼物即将抵达地球，有一份专门给香港 光明网 神舟二十三号载人飞船返回舱与推进舱分离 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-11-29T21:25:56Z",
+      "lang": "zh",
+      "t": "The main parachute of the Shenzhou 23 spacecraft's return module has opened and is about to land - East Money"
     },
     {
       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
@@ -520,6 +619,17 @@
       "t": "阿森纳状态不佳，但他们有真正的争冠对手吗？"
     },
     {
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTTBIekFzZjJsT2dKNnZscFZwaV90QmVSVk93a2w5VTdHVmo3M0ZoRks4RHpnLUFWZXdvUnVzSnlCTXQtWWFNUWFadDdyM1hiYmwwZkRUMU56cXp0M2ZpMEVkOGlHaEdMWmIyZkZQS21PT0p4bWZOS3JUZXRKdlVOUzRJZjk2c1pWYmt6SkxSSnhwajFUNmpuQkxfWFRkaENNRk0tN2R0NWhBaDQtakRKdXdfLW5ySEtJLWR3WlZURlM3ZjVw?oc=5",
+      "summary": "My Frame TV died on Black Friday, so I bought a Hisense instead The Verge",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-11-29T20:30:00Z",
+      "lang": "en",
+      "t": "我的The Frame电视在黑色星期五那天坏了，所以我买了一台海信电视——The Verge"
+    },
+    {
       "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
       "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
       "summary": "",
@@ -542,17 +652,6 @@
       "t": "在特朗普指出后，福克斯新闻的Shannon Bream加倍强调“AI”的发音——《华盛顿观察家报》"
     },
     {
-      "title": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name - HuffPost",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWURmdTA3QXFKWGxOZU4xS2RHd1Z1TV8xN3Q2Vk4xMWZ6dWZzcXBlcXpTYnE4U2tXYUZITm1jVkc1S1JhWkRQQ042bUdCd0RmUnRnOXZON184ZUpOZmhfZ2NEaUd3T2prM2FCT3oxVkxHUVlnWk9jaEFnUDAzT3FHbmhsQmI3V0FfQnBvZi12SFluOGtuRG5yZkhoTlBpSUszV0NERlR3bTHSAa4BQVVfeXFMTWhpQUYxeElaZ20zOHZ5Q01BVGkzUTJta21xc0JNQ2ZnZDNYX1ZLdEVlTVZUTXhyN1lrbUpyLWs0Q2NOSnhSOUZwTkUwN1haTWdvQzFTWlJWb3N1OW1LVG1MNElZc2Jjc2J5MlFVY1E1UFlTM2VNd1p1RGVOWTNlbTlpQmc5cG41Y1hldVFvQV9yR3JYOS1RWjNpekdfUG04OTRVMlRxdUI0dllHaHF3?oc=5",
-      "summary": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name HuffPost",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-11-29T20:24:34Z",
-      "lang": "en",
-      "t": "福克斯新闻主播无视特朗普放弃“人工智能”名称的请求 - HuffPost"
-    },
-    {
       "title": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name - Yahoo News Singapore",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ic18tc0FTN2R6d3J3LVlIZTlram1IWHptSWpaZWlhUVNodEdBMWsyYWxkMnFGTHBSNFpSWEhpRHVNSTNhY3VqQU40N3Q0dVd3QlZGcW9iSlUxQ09KcXQ3SDE5Sjg4WS1MVGFIWlh5eV8zaFJuMGJhTg?oc=5",
       "summary": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name Yahoo News Singapore",
@@ -564,9 +663,20 @@
       "t": "福克斯新闻主播无视特朗普放弃“人工智能”名称的请求 -  雅虎新闻新加坡"
     },
     {
+      "title": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name - HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWURmdTA3QXFKWGxOZU4xS2RHd1Z1TV8xN3Q2Vk4xMWZ6dWZzcXBlcXpTYnE4U2tXYUZITm1jVkc1S1JhWkRQQ042bUdCd0RmUnRnOXZON184ZUpOZmhfZ2NEaUd3T2prM2FCT3oxVkxHUVlnWk9jaEFnUDAzT3FHbmhsQmI3V0FfQnBvZi12SFluOGtuRG5yZkhoTlBpSUszV0NERlR3bTHSAa4BQVVfeXFMTWhpQUYxeElaZ20zOHZ5Q01BVGkzUTJta21xc0JNQ2ZnZDNYX1ZLdEVlTVZUTXhyN1lrbUpyLWs0Q2NOSnhSOUZwTkUwN1haTWdvQzFTWlJWb3N1OW1LVG1MNElZc2Jjc2J5MlFVY1E1UFlTM2VNd1p1RGVOWTNlbTlpQmc5cG41Y1hldVFvQV9yR3JYOS1RWjNpekdfUG04OTRVMlRxdUI0dllHaHF3?oc=5",
+      "summary": "Fox News Host Ignores Trump's Plea To Drop 'Artificial Intelligence' Name HuffPost",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-29T20:24:34Z",
+      "lang": "en",
+      "t": "福克斯新闻主播无视特朗普放弃“人工智能”名称的请求 - HuffPost"
+    },
+    {
       "title": "BVB patzt gegen Leverkusen – und sorgt sich um Karetsas - SPORT1",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHFtR2tHUVp2S1o1T293cjlyZWtydnVIMmpmd3A1OVhmTmpNQUc4b3I3WFFGcmNIUHNrb2dJMTVmUDN3SVl5RllBNUMyZEF6RlN3R0tvQ2wxemZUX2lmV1VxTXowc3gxWjFsNlJLd09ZLW4zT3ZWZ24yQU5WajYtTll2RzEwX2dvUGtINDdGbTAxNVNpQWhZQjIwTDlFaDlzQzF1MWF3ZWM0Umlp?oc=5",
-      "summary": "BVB patzt gegen Leverkusen – und sorgt sich um Karetsas SPORT1 Borussia Dortmund kassiert erste Pleite in der Bundesliga BILD Fussball: Bundesliga n-tv.de Fußball-Bundesliga: Bayer Leverkusen fügt Borussia Dortmund erste Saisonniederlage zu Spiegel Zwei Kopfbälle: Leverkusen gewi",
+      "summary": "BVB patzt gegen Leverkusen – und sorgt sich um Karetsas SPORT1 Borussia Dortmund kassiert erste Pleite in der Bundesliga BILD Zwei Kopfbälle: Leverkusen gewinnt nach Rückstand in Dortmund Kicker Auswärtssieg in Dortmund: Beherztes Leverkusen zieht dem BVB den Stecker sportschau.d",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
@@ -599,7 +709,7 @@
     {
       "title": "FDP kippt Brandmauer-Beschluss zur AfD – neues Abstimmungsverhalten möglich - WELT",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTFU2N3psSE1Db1VSZWxTRE54X2ctWms5Z3VpaDNKd2VRajBVXzZ2Vl82TXBoZUhRd2drU1BxcHcwWTV4X2F6T08xUndDalMzLU1vZHRFdW04bnU2TWJqUkM4MFZqaEVEVlRhdVFZRVpUVXpBRlI2UlJFLWNWVi16MGdOMzBxeEEwQzU2LVk1bTN4LVBrbDY5aEtfbXI3X2NCcHRqcUNVem0yWWRNcm9LTFJ5ejhjenZad0gycm1nU2VlLVI2OXpUbDZDWF84N18tUU0tVGdiWUVfcWFQMk40SmtmRklLZw?oc=5",
-      "summary": "FDP kippt Brandmauer-Beschluss zur AfD – neues Abstimmungsverhalten möglich WELT Weitere Schlagzeilen und Meinungen in Google News",
+      "summary": "FDP kippt Brandmauer-Beschluss zur AfD – neues Abstimmungsverhalten möglich WELT FDP beendet starre AfD-Linie: „Diese Zeit ist überwunden“ BILD „Vernünftige Anträge werden umgesetzt“: FDP kippt Brandmauer bei Abstimmungen Tagesspiegel Bericht: FDP kippt Brandmauer-Beschluss zur A",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
@@ -621,7 +731,7 @@
     {
       "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
-      "summary": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port Reuters Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports CNBC Houthis say they targeted Saudi gas facilities and port of Jeddah BBC Saudi intercepts missiles as Houthis claim att",
+      "summary": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port Reuters Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports CNBC Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites The Hindu Saudi Coalition's Yemen",
       "source": "Google News 印度",
       "category": "头条",
       "country": "IN",
@@ -940,7 +1050,7 @@
     {
       "title": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg - sportschau.de",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUFLenB0Z2czQjh1cVVSTUFzM1hDWHlDdzRsZ0Y0MkNWYUt2M3YxVjZhV2RoMGdQSFVORzlaTndBYmFPM2NHUnp6LW4xZ1BEUU16d3ZxS0ZTYTEySGIzOEhHS1A1ZDBxTzhQR216VEtUZndhMEc3UzRkOTN6Z3hoS0R2dFFPRXR0dzFMZDQxR3NxcHhPX0pqMmU3Vnd2Y1R2QjRjd3ppN1ZPMFR3LWJwazZITkVXaUcwVTV2Sl9iVTZHcHpGRmlSMFo4Wm0zTWk5VW9rNXJJTHc?oc=5",
-      "summary": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg sportschau.de Ein ruhender Ball nach dem anderen: Augsburg zerlegt zehn Hoffenheimer Kicker 4:0 in Hoffenheim: Augsburg mit Kantersieg ohne Cheftrainer Baum BILD TSG 1899 Hoffenheim - FC Augsburg: Augsburg tr",
+      "summary": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg sportschau.de TSG 1899 Hoffenheim verliert 0:4 gegen FC Augsburg in Bundesliga FAZ Ein ruhender Ball nach dem anderen: Augsburg zerlegt zehn Hoffenheimer Kicker 4:0 in Hoffenheim: Augsburg mit Kantersieg ohne",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
@@ -962,7 +1072,7 @@
     {
       "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen? - tagesschau.de",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nVWUwNkFBck5ZZzVJWUF2cWJLMUtFbnJEbFhqcF9xbFdHcE0xdmN0RVJvaFZGV0NidzZrZ05qUXQzcndpbUIwem01X3Y3LXpaOV9iRjNQdnI5R2Fxbk1IaXY1X09IMnJadW1iSEdqUDEtY1MxTU1hVw?oc=5",
-      "summary": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen? tagesschau.de Satelliten-Dienst: SpaceX weist Bericht über iranische Starlink-Nutzung zurück Handelsblatt Iran soll Starlink für Angriffe auf US-Truppen benutzt haben Spiegel Enthüllung über Starlink: Iran soll Mus",
+      "summary": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen? tagesschau.de Bericht \"offenkundig falsch\": SpaceX hat keine Hinweise auf iranische Starlink-Nutzung n-tv.de Iran soll Starlink für Angriffe auf US-Truppen benutzt haben Spiegel Enthüllung über Starlink: Iran soll ",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
@@ -980,6 +1090,17 @@
       "published_at": "2026-11-29T19:33:04Z",
       "lang": "de",
       "t": "《图片报》揭秘电视圈大新闻！欧洲冠军将与妻子一起参加丛林真人秀——《图片报》"
+    },
+    {
+      "title": "Delimitation Bill updates: Fight is on, says Rahul Gandhi ahead of Parliament special session - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd2xSRi0wREt1bW1PeEFFUHVaNkV3OEFCLWViMkNJVEp3cW9MMmhnZ1VRUTdiQWx5LTdCNk5fSUgtbUlxc2ZCTW14RkxWSk5zTXJQeldKc3NHVk5DRUJGVkRzWm1LYTdHd3dsU2F1dFdud2Z0NUpIblY4VjBWeTFseGhiZ3B4VVduQW95MjZBTmdEMVNqZlMzQV9VQ2dRdDlnR2xKMGhjTDdXam5nT2NjTng2eHVhdXhhLWg5YTZyNmdsa1FIZjVTY1EwWXR3bzNYRW9SNVljWUFtdzByUk00UnFPY2xLdE50STZNaNIB8wFBVV95cUxOSEN2TEhpTmZQcEdKNWJLOUxoNUtRVDdkWllZUUZhYWVzd3h5aWh4VjFEaElQN1FMeUM3eXlHNFlNNXVUYXdmOU9fTDU4VzI1U3RGSi1FZnVSWHR6N2JRMjB5S2dHYlc5bjBwYWk4Mk01bkJRMEMxLWIyZkx6ODR5emZYR0hwWmFZMk9XWVhmOGJiNUZGbmUyVDhfYVlZaTNTRmpXOWloYUhxa0hMS2NRRmhYd01xX21YRGhfa2gyV1VLaWFuSVlvb1NzVkZ6aFREb2s1RXFGYWtYRXRjc2NDVDkwLWVpVkRYcXNxVUQ2OXJETkU?oc=5",
+      "summary": "Delimitation Bill updates: Fight is on, says Rahul Gandhi ahead of Parliament special session The Hindu INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills The Hindu ‘The fight is on’: Rahul meets Sharad Pawar at Mumbai hospital over delimitation bill",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-11-29T19:30:54Z",
+      "lang": "en",
+      "t": "选区重划法案最新消息：拉胡尔·甘地在议会特别会议召开前表示，斗争仍在继续——《印度教徒报》"
     },
     {
       "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
@@ -1004,37 +1125,26 @@
       "t": "法国队在经典对决中击败南非队，赢得橄榄球国际锦标赛冠军"
     },
     {
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-      "source": "BBC News",
+      "title": "Machtwechsel steht bevor Rechtes Bündnis bei Parlamentswahl in Spanien vorn – Sánchez vor dem Aus - Tagesspiegel",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMG9nWDNmbnl2VEFJOXBJMkcyVXdJcTVxY1A2bmNhcFprMEVmSms0S1JkalRVbDdWLUVFang0cDk1eTA3dVd2eG44dU1uZ3Y1MnpKSGM3Y2RaaVh2VU5EN2dPdW1vd2NhMHdXOEVXUExhV2dZb0JvNHFzZjVEc2Mzd0w1cnc5cHMyT241LTNCdmdOVy0tOG4xRmY0ck9qcXlCb1Z1aExLdEJCQzJpOXB4LWpWNUdlSF80ZWo1c21hN0tXbkk4eElPdndWMFo?oc=5",
+      "summary": "Machtwechsel steht bevor Rechtes Bündnis bei Parlamentswahl in Spanien vorn – Sánchez vor dem Aus Tagesspiegel Spanien: Rechtes Bündnis liegt bei Parlamentswahl in Spanien knapp vorn DIE ZEIT Wahl in Spanien: Rechtsbündnis holt die absolute Mehrheit – Sozialist Sánchez abgewählt ",
+      "source": "Google News 德国",
       "category": "头条",
-      "country": "UK",
-      "published_at": "2026-11-29T19:20:36Z",
-      "lang": "en",
-      "t": "在网络攻击后，DWP 部署了额外的工作人员，但服务仍处于离线状态"
+      "country": "DE",
+      "published_at": "2026-11-29T19:12:00Z",
+      "lang": "de",
+      "t": "政权更迭即将到来：西班牙议会选举中右翼联盟领先——桑切斯即将下台 - 《每日镜报》"
     },
     {
       "title": "Formel 1 in Katar: Kimi Antonelli bietet George Russell den Sieg an, bei Ferrari klemmt es - Spiegel",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYWpQeE1JaFY4MnpGVEJoUzg1TzVmU0k2Z3dTa25SdVVqZ2VKcEJTSS1SVllEZW9rWDNvTFR3R1YzcG9uQ0p1OE1mQ3VkbmpaT3NkaVRMbjNaY1JPeG9EaVZDN2hzT0JBek5td2hnRUFXX0FGTHZncVdDUkdBVWUtMWd2NEF1R0JlWmlEVVNyTjYyQUtaODlJVjVwakx5RzFSXzBic05tMVQ1RDlFZU5HR3FCMWRfOEs1WmhnMlpDZVJlUGFrNllHREZLLUtqei1DTzFOVmd6NHY0a3d2UklOYnhJUFllVndoUHFiQzh4U3NNSWxfZ0VR?oc=5",
-      "summary": "Formel 1 in Katar: Kimi Antonelli bietet George Russell den Sieg an, bei Ferrari klemmt es Spiegel Weltmeister verspottet Teamkollegen bei Formel 1 in Katar BILD Formel-1-Liveticker: Russell sauer nach verlorenem Sieg Motorsport-Total.com Mercedes-Stallorder bleibt aus: Weltmeist",
+      "summary": "Formel 1 in Katar: Kimi Antonelli bietet George Russell den Sieg an, bei Ferrari klemmt es Spiegel Weltmeister verspottet Teamkollegen bei Formel 1 in Katar BILD Katar-Analyse: Russell sauer nach verlorenem Sieg Motorsport-Total.com Weltmeister Antonelli profitiert von Russels Pe",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
       "published_at": "2026-11-29T19:12:00Z",
       "lang": "de",
       "t": "卡塔尔一级方程式赛车：基米·安东内利为乔治·拉塞尔赢得胜利，法拉利陷入困境 - 《明镜》周刊"
-    },
-    {
-      "title": "„Sozialisten wie Pedro Sánchez haben unseren Kontinent ruiniert“, sagt Weidel in einem Grußvideo - WELT",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNc0w0RTUtNE9IZGZWbGJRVnQ1QU9heGZrYUFidTZQb19oZEk3ZDVfNWVucmZ5WHZTUkpzLTBySWVUVlBzQzY4TGZVZjdrdEhpNUhLZmllbkE5TU5aQzM4ME9Obnh0RlZEMjV2VzBqVVVKcEZyOS1jTVdUNUZfbmpfY0NCWlF2N095WXg5SGxVT05WSERFUkpaYjFDTzVJTGRTUm16S0lidDFhZTdUd3lfYlhDV0NhVE5IT0FjcmsydDdwMjZjU2NiVU5haFQ2OGkyeVVYT3o4Rm5jY0ZjUm80Vy1EVlAtR0h6VVdjOElFX211dDRKOVA2cDYzSUctZ09rTlhjWUlSWG1JaU5hR2dnSQ?oc=5",
-      "summary": "„Sozialisten wie Pedro Sánchez haben unseren Kontinent ruiniert“, sagt Weidel in einem Grußvideo WELT Spanien: Rechtes Bündnis liegt bei Parlamentswahl in Spanien knapp vorn DIE ZEIT Vorgezogene Parlamentswahl - Rechtsruck in Spanien - Sozialist Sánchez abgewählt - Politik - SZ.d",
-      "source": "Google News 德国",
-      "category": "头条",
-      "country": "DE",
-      "published_at": "2026-11-29T19:02:34Z",
-      "lang": "de",
-      "t": "“像佩德罗·桑切斯这样的社会主义者毁了我们的欧洲大陆。”魏德尔在一段致辞视频中说道 - 《世界报》"
     },
     {
       "title": "Launch of UAE’s defenseAI to Develop Artificial Intelligence Software in the Defense Sector - entARABI",
@@ -1125,17 +1235,6 @@
       "t": "Media: With the elimination of late delivery fines, has the rider's sense of urgency disappeared? - ThePaper.cn"
     },
     {
-      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
-      "summary": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions The Guardian",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-11-29T18:36:00Z",
-      "lang": "en",
-      "t": "泪水与抗争：在人工智能解决方案的冲击下，数学家们苦苦探寻意义——《卫报》"
-    },
-    {
       "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
       "link": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
       "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
@@ -1158,39 +1257,6 @@
       "t": "克里斯·范·霍伦表示，在参议院领袖选举前几天，他已获得“超过15票”的支持。"
     },
     {
-      "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here's What Early Investors Made - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTXYtaW15NzE0cjBGZkNzMldmN1p3XzYzYUZ1ZVBxTjQzSVVJaWN1WDlpeTNrVHJHU1BaTWpSc0VCREhnbXotQjRBQUdpdXNnYlRJSWVBRTRTb1RVdnJUN3V6WVFBV0dsTHZ3TUlZS3pKdi1CeU9Ccy1OT2phTXd4Vjh3UWlONFpwTjg4eWM1ZUZiamRNVEJyVnkzUUhZVHEtLVp2UjNzSHA3M3NnZEJOMDZ2dVg2bGh2QkJBWS1PNVh1d2haS0xkS29B?oc=5",
-      "summary": "Palantir Went From Defense Contractor to AI Powerhouse. Here's What Early Investors Made 24/7 Wall St.",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-11-29T18:32:00Z",
-      "lang": "en",
-      "t": "Palantir 从国防承包商蜕变为人工智能巨头。早期投资者赚了多少钱——24/7 Wall St."
-    },
-    {
-      "title": "Who is Shannon Bream? The Fox News Sunday anchor who kept saying 'AI' after Trump's attack - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlA3UEcxQVJwYXJNejZsT09PZE1xUXdoT0NZMXc5eVE3aThQNlBzbkg1MDFzVEtqaXdqbVNVd2dDSmQxOXZaY21PeGxDRThUdHdubzl0MEdobDd0NWxYbFBONE92ZTBweUZBRWE3dWVuZV9oRFd3Mm1VWlJZTE90bUNMWWVNU29kOXlCb2h6VmkyckdWU3ZPN01CLVJZS25FeFllQjhmb241VVdQU0E?oc=5",
-      "summary": "Who is Shannon Bream? The Fox News Sunday anchor who kept saying 'AI' after Trump's attack Nacionale",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-11-29T18:31:33Z",
-      "lang": "en",
-      "t": "香农·布里姆是谁？在特朗普攻击后不断说“AI”的福克斯新闻周日主播 - Nacionale"
-    },
-    {
-      "title": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5",
-      "summary": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says The Washington Post",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-11-29T18:31:15Z",
-      "lang": "en",
-      "t": "特朗普顾问表示，如果人工智能芯片落入“坏人之手”，美国应收紧其获取权限——《华盛顿邮报》"
-    },
-    {
       "title": "让干部队伍在实战中淬炼成长 - 手机网易网",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BUW4yTTdTWXVsLXg3bG05NEtXVlNsc3RvX3Y4WklqTVFXejRVYzBWeXRMMjZsY243aGZpSWo4ak1hUzR2dzVfcHNMLURNYWtWU3puNXZnejEySWwxVDdXR1Vn?oc=5",
       "summary": "让干部队伍在实战中淬炼成长 手机网易网 赵正文：持续整治群众身边不正之风和腐败问题丨省委十二届十次全会新闻发布会③ 新浪财经 以强烈的政治责任感和历史使命感持之以恒推进全面从严治党 人民网－四川频道 四川对持之以恒推进全面从严治党作出系统部署- 中国日报网 China Daily 省委十二届十次全会取得哪些成果？｜关注省委新闻发布会② Sohu",
@@ -1204,24 +1270,13 @@
     {
       "title": "【ポイントランキング】2026年F1第22戦カタールGP終了時点 - autosport web",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JTktpUVdsR1U1R3VhM1JzZXhTcjdTUFZ4bURYVEhFaGFnZVB1SGlHUi16LTJHekQxNmZzbUZDWUVOOEpIbWxB?oc=5",
-      "summary": "【ポイントランキング】2026年F1第22戦カタールGP終了時点 autosport web 【F1】新王者アントネッリが今季10勝目！「今日は怪物級」メルセデス勢ワンツーもラッセル不運な2位（スポニチアネックス） Yahoo!ニュース 【動画】2026年F1第22戦カタールGP ハイライト autosport web ジョージ・ラッセルがポール獲得！メルセデスがワンツー【F1第22戦カタールグランプリ予選結果】 FNNプライムオンライン ラッセルがポールポジション Ｆ１カタールＧＰ予選 沖縄タイムス社",
+      "summary": "【ポイントランキング】2026年F1第22戦カタールGP終了時点 autosport web 【F1カタールGP｜決勝結果】新王者アントネッリ、31秒差の圧勝！メルセデス同門対決に代表が釘を刺す フェルスタッペン4位、アストンマーティン・ホンダは2台リタイア（TopNews） Yahoo!ニュース アントネッリが31秒差で10勝目。ラッセルはデブリで首位を失う【決勝レポート／F1第22戦】 autosport web ジョージ・ラッセルがポール獲得！メルセデスがワンツー【F1第22戦カタールグランプリ予選結果】 FNNプライムオンライン ラッセルがポール",
       "source": "Google News 日本",
       "category": "头条",
       "country": "JP",
       "published_at": "2026-11-29T18:24:00Z",
       "lang": "ja",
       "t": "【积分排名】2026年F1第22站卡塔尔大奖赛结束时 - autosport web"
-    },
-    {
-      "title": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ - IMDb",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGR00xLVdfbGNQSG1xb3cyMkozNDdIRWM4ZHdmalIxU0FHS3F5N3I2bXZXSDJMY1RXZFdheEZsUXoxQnVPVHJlWjRjTWh2RV9LblRnZ21XUUNoN3J5TmJaVHBEa2NiZw?oc=5",
-      "summary": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ IMDb",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-11-29T18:17:16Z",
-      "lang": "en",
-      "t": "唐纳德·特朗普因福克斯新闻的香农·布里姆说“人工智能”而大发雷霆 - IMDb"
     },
     {
       "title": "Welt-AIDS-Tag: HIV-Wissen mit Lücken - OVB Heimatzeitungen |",
@@ -1446,7 +1501,7 @@
     {
       "title": "米大リーグ、今永昇太がレンジャーズと３年契約で合意…カブスからＦＡ - 読売新聞",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rUU1kWmRrOVBleXJCUEZWLV9UOFlZOGlfay1wQTNLaGZpdW44WnNmdnEzUTMySWdFblZEM1ZwbkEycEUydnFIbWoyMWc5VVVzTXpBTlllV1hkWW5oUl9fZkZyRmdZc05x?oc=5",
-      "summary": "米大リーグ、今永昇太がレンジャーズと３年契約で合意…カブスからＦＡ 読売新聞 今永昇太がレンジャーズと契約合意、３年総額約８１億円か メジャー４年目はカブスから新天地へ…米報道 Yahoo!ニュース レンジャーズの大補強!? 今永昇太と今年15本塁打の外野手２人を立て続けに迎え入れる（宇根夏樹） - エキスパート Yahoo!ニュース FA今永昇太がレンジャーズと合意「え、レンジャーズ!?」日曜深夜のニュースにファン興奮 ｄメニューニュース 今永、レンジャーズに移籍 カナロコ",
+      "summary": "米大リーグ、今永昇太がレンジャーズと３年契約で合意…カブスからＦＡ 読売新聞 今永昇太がレンジャーズと契約合意、３年総額約８１億円か メジャー４年目はカブスから新天地へ…米報道 Yahoo!ニュース レンジャーズの大補強!? 今永昇太と今年15本塁打の外野手２人を立て続けに迎え入れる（宇根夏樹） - エキスパート Yahoo!ニュース FA今永昇太がレンジャーズと合意「え、レンジャーズ!?」日曜深夜のニュースにファン興奮 ｄメニューニュース 今永昇太（ゲッティ＝共同） - 今永、レンジャーズに移籍 米報道で、3年契約 - 写真・画像(1/1) 西日本新聞",
       "source": "Google News 日本",
       "category": "头条",
       "country": "JP",
@@ -1475,6 +1530,17 @@
       "published_at": "2026-11-29T17:17:07Z",
       "lang": "en",
       "t": "英国锦标赛赛程、赛果和BBC电视直播"
+    },
+    {
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNy1VZEhUaXRWVFZBTnowdWV3SGM2TllmTTZaOWdacE04M2I3WTlmX1piZDVLaXhTaFdpZndKNGlhSEkwRUhaUjlKYVlWVGFOSER3Mi1jWmVYTzhNck10SWZkSTFUdHJZQWwxTmo5ekZob19hX0JJckliQTNfV05ncjNZUDhDNUtuZUdnX1lOZ2pSTWh2RnlnaWJ0V0NvWExpbEhPUGJPYzZmQUFnNmF3?oc=5",
+      "summary": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money The Verge Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it CNN We review tech for a living. These are the 30 Cyber Monday deals we’d spend our own money on Windows ",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-11-29T17:17:00Z",
+      "lang": "en",
+      "t": "这些网络星期一早鸟游戏笔记本电脑优惠提供最高性价比的显卡 - The Verge"
     },
     {
       "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
@@ -1519,17 +1585,6 @@
       "published_at": "2026-11-29T17:04:41Z",
       "lang": "en",
       "t": "在发现两只海狸死于对牛有致命性的疾病后，英国放生海狸的计划受到质疑"
-    },
-    {
-      "title": "国际乒联混团世界杯成都开赛 中国队迎来两连胜 - 新华网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZ1g2dVBPbFJzSkZKZVZtVDBkdmxma1B2djNVZnVHNlRYd1N0d1JWYzJuTFpWUWdwLWJPbmhPZGZCVEhJQVdQSVJCSjIyNmdhU1BJY0N1OTkzX3JnV3RTOFR6dE1pU3NBM1pGZGEyc2VCUUxJZDJjNTdSNVFRNVk?oc=5",
-      "summary": "国际乒联混团世界杯成都开赛 中国队迎来两连胜 新华网 乒乓球混合团体世界杯小组赛中国队胜巴西队 光明网 孙颖莎3比0速胜后强调团队专注 新浪新闻 王楚钦：一切都很好，自己整个的心气在回来 观察者网 首秀意外丢分！2026混团世界杯国乒赢球，日、韩两强或最难对付 凤凰网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "country": "CN",
-      "published_at": "2026-11-29T17:01:18Z",
-      "lang": "zh",
-      "t": "ITTF World Cup Mixed Team Tournament Kicks Off in Chengdu, China Team Secures Two Consecutive Victories - Xinhua News"
     },
     {
       "title": "A privilege to have 'special' Maddison - De Zerbi",
@@ -1578,7 +1633,7 @@
     {
       "title": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever - CNN",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGRoVmo1YXB2cFI0dGhReEE4d3Y1dlpGMGMxd016bVJOYmxmaVB4TzBzSk56X2E1ZDRta2ZlSHhKcnIwVTdkLThJWEFJMTVEZkZxSno4WVBXMnVCNHRpT3huRVpPWnRMR2NuWFFWbFR4V2VYa01JZU9jVjRneHpXMG5mdlB4QjJfU0NueEVZT0hpQQ?oc=5",
-      "summary": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever CNN Sony’s 1000XM4C headphones are a Black Friday bargain at $198 The Verge Bose’s Best Headphones and Earbuds Are Steeply Discounted for Black Friday Rolling Stone Best early Cyber Monday headphone",
+      "summary": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever CNN Sony’s 1000XM4C headphones are a Black Friday bargain at $198 The Verge Best early Cyber Monday headphone deals: Up to 53% off Apple, Sony, Bose, more ZDNET These Bose QuietComfort Headphones Ar",
       "source": "Google News 科技",
       "category": "科技",
       "country": "US",
@@ -1607,17 +1662,6 @@
       "published_at": "2026-11-29T16:02:01Z",
       "lang": "zh",
       "t": "GAC Honda extends contract for 12 years. The Avancier I want is here - Autohome"
-    },
-    {
-      "title": "Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it - CNN",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONDJPSGFGUk9HLUw0NHRFVm12ZVYtcW9HNDdiS0cxelZZS0VvMHVyUVA1c2pDZ0FhemNQbUJjQWVOTktEZnVlUTVQS1hrVHNBM1JJZE04WG0zck9YZ2llYVhMdEx5ampoSURadEJZeHNGWmlaaEt1WUNCLXBPOHEyVEtTWkNTRk9jc2FVZ2tfVHU?oc=5",
-      "summary": "Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it CNN These early Cyber Monday gaming laptop deals offer the most GPU for the least money The Verge Best Cyber Monday 2026 tech and PC hardware deals live — gaming deals on GPUs, CPUs, SSDs, and more T",
-      "source": "Google News 科技",
-      "category": "科技",
-      "country": "US",
-      "published_at": "2026-11-29T16:02:00Z",
-      "lang": "en",
-      "t": "“网购星期一”笔记本电脑优惠来啦，我们的电脑专家找到了30款物有所值的笔记本电脑 - CNN"
     },
     {
       "title": "Flood risk and travel warning as heavy rain to hit Scotland",
@@ -1851,6 +1895,17 @@
       "t": "谁需要一场比赛来忘掉烦恼？——埃弗顿对阵利物浦的球员评分"
     },
     {
+      "title": "西藏阿里地区首个风电项目全容量并网发电 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hNHRCVWp4UDF2WldiOGNkY2hvWGtNMV95OF95N1J4VEhSLXZHdENzdUFTX0VzdmRjMDBVT0h3LWhFQW9LUnQ1ZUtCdk15b1gzemFMT2lzNnpNRFZHa0FOTW9sRExYQ1UtYllxWkdtMktHMjJacVFn?oc=5",
+      "summary": "西藏阿里地区首个风电项目全容量并网发电 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-11-29T13:44:36Z",
+      "lang": "zh",
+      "t": "First full-capacity grid-connected wind power project in Ngari Prefecture, Tibet - Xinhua News"
+    },
+    {
       "title": "12月3日最后交易日！镇洋发展将“告别”A股，浙江省属国企首例“H吸A”收官倒计时 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQODRKeUtrdE1MMXVDRXpnQTIxVzVXTW82QVdoZGtsSndwZGs1bXRSRjExZWRIRzExcGZqVElma3NKLXRLV3lPNkhVamlEaTZjRnN0UGtGbWZqSHAyZzNiT24xcmNuS2ZoMXI1NE5RS3plNWt2YktDd0JueVpVR2J1Mlo2cnFraWhOLTVYMQ?oc=5",
       "summary": "12月3日最后交易日！镇洋发展将“告别”A股，浙江省属国企首例“H吸A”收官倒计时 Sohu 在Google 新闻上查看更多头条新闻和观点",
@@ -1930,24 +1985,13 @@
     {
       "title": "山海之约 未来可期 ——第四届“一带一路”能源部长会议侧记 - 中国能源新闻网",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPbmFlZkdNSnlYbUlIdjg5bFlqdEZxdm9OamMxTXJvc2p1b1RmdFZ6T2tnOWw4cW96eU0yTzVfX3Rjb1BRWkZwNnQ4VnJ0b3NPNVc5TFNRSEhZTVlYSE5hRU1aWVVJVnJzdm5nVWVB?oc=5",
-      "summary": "山海之约 未来可期 ——第四届“一带一路”能源部长会议侧记 中国能源新闻网 国家能源局主要负责人会见智利能源部部长 新浪财经 第四届“一带一路”能源部长会议在青岛举行 新华网 杭州新型电网技术方案亮相“一带一路”能源部长会议 Sohu 第四届“一带一路”能源部长会议发布《发展中国家能源绿色低碳转型与安全韧性蓝皮书》-36氪 36kr",
+      "summary": "山海之约 未来可期 ——第四届“一带一路”能源部长会议侧记 中国能源新闻网 国家能源局主要负责人会见智利能源部部长 新浪财经 第四届“一带一路”能源部长会议在青岛举行 新华网 服务满格 电靓齐鲁 人民网 丝路能源合作，为何看中山东力量？ Sohu",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
       "published_at": "2026-11-29T12:57:44Z",
       "lang": "zh",
       "t": "A Promise of Mountains and Seas, a Future to Look Forward To — Notes from the 4th Belt and Road Energy Ministerial Conference - China Energy News Network"
-    },
-    {
-      "title": "首届YCMA词元燃烧创作大赛开幕 - 中国科技网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmT0Vsa3dRVi1IY2xUWlJJOXVjR3lsRkFKZ09PNzlGMlJmeV9IejlKNXVnc0JibVpHTjhsS2pWQ1AyTDVKdDFrcWs2REhjTmpYRGRMc0JVdTBlbV8zc1kzZ2lQLU5GTndoNjlDTDFRWHg?oc=5",
-      "summary": "首届YCMA词元燃烧创作大赛开幕 中国科技网 聚焦AI时代青年原创力 首届YCMA词元燃烧创作大赛启幕 光明网 奖金池50万元，词元燃烧创作大赛设三大赛道 Sohu AI能生成一切，人还能做什么 新京报 首届词元燃烧创作大赛在京举办，总奖金达50万元 Sohu",
-      "source": "Google News 财经",
-      "category": "财经",
-      "country": "CN",
-      "published_at": "2026-11-29T12:49:11Z",
-      "lang": "zh",
-      "t": "The First YCMA Token Burning Creation Competition Opens - China Science and Technology Network"
     },
     {
       "title": "2026汽车行业数智创新与发展论坛在京举办 - 中国科技网",
@@ -2091,17 +2135,6 @@
       "published_at": "2026-11-29T11:45:48Z",
       "lang": "zh",
       "t": "The all-new domestically produced Mercedes-Benz VLE MPV model will be launched in January next year, with an expected price of 400,000 to 600,000 yuan - IT Home"
-    },
-    {
-      "title": "Gallagher targets world title after defeating Todd",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c52e8jj4r3npo?at_medium=RSS&at_campaign=rss",
-      "summary": "Tysie Gallagher has her sights set on a world title after retaining her Commonwealth super-bantamweight belt against Cassidy Todd.",
-      "source": "BBC Sport",
-      "category": "体育",
-      "country": "UK",
-      "published_at": "2026-11-29T11:45:21Z",
-      "lang": "en",
-      "t": "加拉格尔在击败托德后将目标锁定在世界冠军上"
     },
     {
       "title": "The stone that helped Darwin study earthworms",
@@ -2478,17 +2511,6 @@
       "t": "邦迪海滩枪击案英雄荣获澳大利亚最高英勇荣誉"
     },
     {
-      "title": "Will Wilkinson's story lead her to a sixth World Cup - and a first for Wales?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup.",
-      "source": "BBC Sport",
-      "category": "体育",
-      "country": "UK",
-      "published_at": "2026-11-29T04:32:31Z",
-      "lang": "en",
-      "t": "威尔金森的故事是否会让她参加第六届世界杯——以及威尔士的首届世界杯？"
-    },
-    {
       "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
       "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
       "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former preside",
@@ -2566,17 +2588,6 @@
       "t": "台湾反对党击退北京的批评者，赢得台北市长选举"
     },
     {
-      "title": "Groupthink can be a good thing in browser tabs - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXh0NnN3RVRfQnlnWDJXMnJIaGdTcHZFbHNVeVBFNzJ0THhQWTRhXzBBcE1QTEhaRExKTzY5VXdJUkhqeUxGZUZUZGFNSHYxMUU0Q2szWExlZ0RnLUhVZUVoZHdtY2p0Z253MkN0ZDdwSzc3QjhvOTN5dExKTVF1UHhIR2V5cmJVT2IzYnhKZUNrYmdFNTgzOE1lMA?oc=5",
-      "summary": "Groupthink can be a good thing in browser tabs The Washington Post",
-      "source": "Google News 科技",
-      "category": "科技",
-      "country": "US",
-      "published_at": "2026-11-29T02:15:00Z",
-      "lang": "en",
-      "t": "群体思维在浏览器标签页中可能是一件好事 - 《华盛顿邮报》"
-    },
-    {
       "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
       "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
       "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
@@ -2608,17 +2619,6 @@
       "published_at": "2026-11-29T00:58:01Z",
       "lang": "en",
       "t": "肯尼亚的政治新星能否将人气转化为总统竞选资格？"
-    },
-    {
-      "title": "7 Ford Mustangs That Are Used Performance Bargains Right Now - Jalopnik",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlhVb29PNHdNZWE2blU2anZRa19WeXBwcVYwUjZPNVNLaS1qVVR5RUhLTUY4UE9kTmN1a250QzhJVC0yX3FVaTdtVFVHUHpOanJ5M1VjVTB2X2JLMGRjTVZrNWxYRnI1TXBpLVhTWThFcjZSUnAzb0JwQUZneWhiczNjY3RxNHA1WHc?oc=5",
-      "summary": "7 Ford Mustangs That Are Used Performance Bargains Right Now Jalopnik",
-      "source": "Google News 科技",
-      "category": "科技",
-      "country": "US",
-      "published_at": "2026-11-29T00:25:00Z",
-      "lang": "en",
-      "t": "7款目前正在以超值价格出售的二手福特野马高性能跑车 - Jalopnik"
     },
     {
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
