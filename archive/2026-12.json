@@ -1,8 +1,63 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-11-30T19:00:45Z",
-  "total": 190,
+  "updated_at": "2026-11-30T19:15:31Z",
+  "total": 205,
   "items": [
+    {
+      "title": "Listen: The Monday Night Club",
+      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+      "summary": "Mark Chapman and guests debate the weekend's football.",
+      "source": "BBC News",
+      "category": "头条",
+      "country": "UK",
+      "published_at": "2026-11-30T21:00:00Z",
+      "lang": "en",
+      "t": "聆听：《周一之夜俱乐部》"
+    },
+    {
+      "title": "Study Finds Chinese Clinical Nurses Exhibit Moderate Readiness for Artificial Intelligence - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1l2R056NlNXVlhiX3BDZU54aWh6eUpObFJSVUNWMkU0N1ZnVVdNem9pSV9pVGFBVTRFYUVpa0stMjB4a3FWN3FWYjZDUFpIYm9PeXdsRWRqMWRFZXNSUVg2UlhFdUVFaGdsNXBPMVRfa2x0bGdSVnhJNGlHSnUwYl9nRHl2dm5HNDdTT1pWTlBxR2daX2RlRkJhc1Y1UEhkMldib0F0anprdU9tbDk4YUJWM2s4UQ?oc=5",
+      "summary": "Study Finds Chinese Clinical Nurses Exhibit Moderate Readiness for Artificial Intelligence Bioengineer.org",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T19:09:15Z",
+      "lang": "en",
+      "t": "研究发现，中国临床护士对人工智能的接受程度适中 - Bioengineer.org"
+    },
+    {
+      "title": "20:06 Kinder sollen Tötung von Klassenkameradin geplant haben - n-tv.de",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUmkwQTNaakZkd2czb040U1ZfaXRnNGpwdTczd1gweVNuSkZnZ1lRdTdLSTVYT0MzN2N3UGhZcTI3LV82dEZsWmNJQU03bFFxa01lNVQ0emVJa1pQSHBOMW8wWG13TExPLXN5WmhuOUkySUdCclZtNTFoV0FFZmtPQVpab21CQmJwZDkzLTNySklNbzQ?oc=5",
+      "summary": "20:06 Kinder sollen Tötung von Klassenkameradin geplant haben n-tv.de Nach 20-Millionen-Euro-Modernisierung: „Traumschiff“ sagt Reise ab Hamburg ab NDR.de Technikproblem - Bekannt aus „Das Traumschiff“: „Amadea“ muss in die Werft - Wirtschaft - SZ.de SZ.de Gäste müssen in Hamburg",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-11-30T19:07:30Z",
+      "lang": "de",
+      "t": "20:06 两名儿童涉嫌密谋杀害同学 - n-tv.de"
+    },
+    {
+      "title": "Why South Korea Isn’t Afraid of an AI Reckoning - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTllRQ0hSMTRaQVpWYXpSZEN0amtPUzd6YkJHTzZNdWFEbzRZMnFfT3lRTDByRi1lZVZOU0tlMy1jWEJRTnpOTmtzU3ZMTWluUk9mdGVESEJ4LUtiZE1vczcxTkZEOUVHU3VpREJ5NDI5MU5TVmhlTUFrRVFDMzFCU2c4OEJ0bmVjLUtiS1JmSktaMnYtQlpab3NVY3Q4eVRVSUdpZUZVQlFRSlpmRVhfcElDUmo?oc=5",
+      "summary": "Why South Korea Isn’t Afraid of an AI Reckoning Bloomberg",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T19:00:20Z",
+      "lang": "en",
+      "t": "为什么韩国不怕人工智能的清算——彭博社"
+    },
+    {
+      "title": "World at AI 'tipping point', UK PM warns - AFP.com",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83TGtLQkp2c01Vd2gwekdIdExLN0FNbndJb0Z0R3VMMF9JZko4TklDenFfcjZyeEoxMHRmVnVrQmYtWmtReW9TVU43VUtEaHlrOHVBcm5xa2V2ZTdFVjNrd092dzhxMXVH?oc=5",
+      "summary": "World at AI 'tipping point', UK PM warns AFP.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T18:55:22Z",
+      "lang": "en",
+      "t": "英国首相警告：世界正处于人工智能的“临界点”——AFP.com"
+    },
     {
       "title": "Generative Artificial Intelligence Adoption in Business Process Automation Faces Trust and Efficiency Hurdles - Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMjRaSUhKb0tuM2VpRnpfVVpENWhDMndCUTZySTY2YVFHOGpiY2s3SUpQekJHMncwcmh6X3JBTGRhM0ZJc09oY2VuNlR5blJ1Z0NyaUFKeU1PWmFPVXRYYkVJR3FQOTJJUzZkcXZwcDlJb2Z1NkFzTUNMeGdVMGhBQXJ4QTlyWHE1Y056MmJFWExteU5mRWJGRzRvcHlDZll4MFp3Y1Z0OHhCWFB0TW1pRnQ2cFN2M2NZQmdhMHluMWpxZm1NWkt3RnB3XzNQTWs?oc=5",
@@ -103,6 +158,17 @@
       "t": "如果人工智能（AI）泡沫破裂，这是沃伦·巴菲特会采取的唯一行动 - AOL.com"
     },
     {
+      "title": "If an Artificial Intelligence (AI) Bubble Bursts, Here's the 1 Move Warren Buffett Would Make - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTW1aZDV5dGJiaEhmTmlHdmVXX3JWV0RrTkdMQTdKYlJ6bHdFdHphb2FFdHd5V05TcjVIVXhWQ3RZUVNvUXU1eUU0MHYwd2tfdHdYWEl3SlZObTljTFpIWVktTUVyS2Q0aWFZUnJGYV8yZzNoRFVHT1JxMU1KLWM0YmJLbXdSZE02R3oxVDhxU2lFU2V6Uk1wMU84aFpOZVBfRmI5WmVPdTY?oc=5",
+      "summary": "If an Artificial Intelligence (AI) Bubble Bursts, Here's the 1 Move Warren Buffett Would Make Yahoo Finance",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T18:35:03Z",
+      "lang": "en",
+      "t": "如果人工智能（AI）泡沫破裂，这是沃伦·巴菲特会采取的唯一行动 - 雅虎财经"
+    },
+    {
       "title": "减税费、控移民，欧元区“增长引擎”西班牙大选后还能跑多快？ - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95QkpCSDVsT2NnNWthSkptbkFjekRiclY0SXNxclljVWdHdHZuTHpMRFhjZ0FKUkFtdUs0RXFvZC1LUzdwaWRiNF9ENndkb0c1QnE4dkhycGpoNjJ3bEpXNmJHSmtEZFptNEx6bHVXYUROUHNyaGlldw?oc=5",
       "summary": "减税费、控移民，欧元区“增长引擎”西班牙大选后还能跑多快？ 新浪财经 国际观察丨左翼败选，西班牙“右转”折射欧洲政治现实 中国网 西班牙首相桑切斯承认在议会选举中落败 中国日报网 外交部：中国和西班牙经贸合作符合双方的共同利益 ThePaper.cn 霍尔赫·雷西纳：桑切斯败选后，西班牙失去的可能不只是一位首相 观察者网",
@@ -123,6 +189,17 @@
       "published_at": "2026-11-30T18:32:15Z",
       "lang": "en",
       "t": "为什么人工智能还没有颠覆就业市场？- 芝加哥大学布斯商学院"
+    },
+    {
+      "title": "Sachsen-Anhalt - Linken-Fraktionschefin von Angern: BSW will AfD-Ministerpräsidenten nicht ernsthaft verhindern - Deutschlandfunk",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUDVZRVNUVkJDNnhiS1YtSFE1bHFJVHVzd2xtMFllazN5VDlMVm9idWt4TmthakJKMFZIVkY2TWR3c0FTX0tUWEh4ZGl3UnlBMlJaNVJlSGhPMlppX1dISnA1b3hFR0YzZWNFZnA3ZkZnYkJUNVhhRFhnWDZHeUlwSWpyb0VEVjBlNFVPcWNIRE40Z1dWZ0RhZ0ZNMC1kTUE4d2pZM19qY3kyd2RjdXFYcEEzalIzdkJSR2c3eWwzb21SaFNISm1jQ2hETDlfZEU?oc=5",
+      "summary": "Sachsen-Anhalt - Linken-Fraktionschefin von Angern: BSW will AfD-Ministerpräsidenten nicht ernsthaft verhindern Deutschlandfunk SPD-Protest in Sachsen-Anhalt: Klassenfahrt der Ohnmacht WELT SPD fährt nach Magdeburg: Protest gegen Siegmunds Wahl BILD Was denken Sie über die Minist",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-11-30T18:31:40Z",
+      "lang": "de",
+      "t": "萨克森-安哈尔特州 - 左翼党议会党团主席冯·安根：萨拉·瓦根克内希特联盟（BSW）并不真心想阻止德国另类选择党（AfD）的州总理候选人 - 德国之声广播电台"
     },
     {
       "title": "The Nvidia scandal brings scrutiny of Chinese access to American chip technology - Union-Bulletin",
@@ -169,6 +246,17 @@
       "t": "Anthropic 推迟发布新一代人工智能模型，以加强安全性 - PYMNTS.com"
     },
     {
+      "title": "Another Creepy Trailer for 'Artificial' AI Movie: 'What Could Go Wrong?' - FirstShowing.net",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGtQdUNIRERkX3R0UzdwSTd5THlwRDh2ZFh0MUQtMjZmVm1BelJHZEF0RjdMR1l6R3ZmTm1haVN3RDNmcjFRVGlVMU1DaVFXYUxUbHMyVGlJNDhBNFUxNkFUNTVxYzRKdnpsVGhZM25Xb0VwaFU2dF9iN3RmMk12ekt3YndHWDc5?oc=5",
+      "summary": "Another Creepy Trailer for 'Artificial' AI Movie: 'What Could Go Wrong?' FirstShowing.net",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T18:26:25Z",
+      "lang": "en",
+      "t": "人工智能电影《人工智能》的又一则令人毛骨悚然的预告片：《会有什么问题吗？》- FirstShowing.net"
+    },
+    {
       "title": "Vistry’s muddle-through strategy hits a wall. A summer fundraising would have been safer | Nils Pratley",
       "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/nov/30/vistry-muddle-through-strategy-hits-wall",
       "summary": "The roof has fallen in at the beleaguered housebuilder, whose share price is down 75% in a day. The board was guilty of over-optimism Back in July, the new-ish chief executive of Vistry reckoned self-help measures would allow the beleaguered housebuilder – owner of the Bovis and ",
@@ -210,6 +298,17 @@
       "published_at": "2026-11-30T18:20:04Z",
       "lang": "en",
       "t": "人工智能被用于智胜国家级互联网审查——Tech Xplore"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now? - MIT Technology Review",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWVoYVJQZ1ZILUthS0lXYXFNb3o3cHlER1V5WEg3ZXljaFUzNk1ON0RWM0JKM3FHdkdLVVlmYjJMVnFXcy0tZEhvenRscEFfM2tnQWJ2THpIbGhadVd2UXQ0ZUJGWUYtajIzV3VDXzcwbk51ZnlMdG82RHoyaExKT2xzNDdmRVo5dnVyWWdVbHNvSktCOEpKMlZ0S3RwVGx2aWZIZzI2OWxhZ9IBrwFBVV95cUxNTkFjbERUUk9ZcUtlMDhlN1oxVlh3cXZfeTNPMmhPTEFwMHVpazVCWm56TjNjbmRxa3p4M2plVU5SODdFYnBjdF85THBuaDd0ajZYaV8zc29yLXZudDhRejFpU2xFeUJXamhLRTc0c3JjRExJTjR5T0RTTjc5SFBsUlk3LTlTUWFaeVE3OHhVdTk2dTE3azVMMFIwdFFfZnFvMVkxTzN5aGpURi1Na1dB?oc=5",
+      "summary": "AI has helped crack the No. 1 problem in math. What now? MIT Technology Review",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T18:19:07Z",
+      "lang": "en",
+      "t": "人工智能已帮助解决了数学领域的头号难题。接下来呢？-《麻省理工科技评论》"
     },
     {
       "title": "Nvidia announces expanded export control and national security programs - Nextgov/FCW",
@@ -322,6 +421,17 @@
       "t": "洛杉矶居民因“危及生命”的风暴而被敦促居家办公"
     },
     {
+      "title": "Gefährdungslage Trier: Verdächtiger festgenommen, Drohvideo im Internet - SWR",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGZpWDBJRjIxTm5QWVRHZXZheEhIZXN1SGxJdnB1NnNPNm8yZDZqZHVmVGRxblZjRkpvLUVlc080V2paanNlWU5Tak4tTnk0aXQtNVoxZ2tnc0J4d29MM2x0TTJYRnVIR2JydWJoeldwY3RoRGFqWHdSMlphTDBFTDVjODlmUDNlaDJ2RlNGdWxKMUc2VE1PSGRtellzUWlKU2N3VEZQUnctTF94RWtmMGlfNU9fdmkxaVR1UnF1Q2FHNEZzTnY1NFo5dVFUUQ?oc=5",
+      "summary": "Gefährdungslage Trier: Verdächtiger festgenommen, Drohvideo im Internet SWR Hinweis aus dem Ausland: Entwarnung nach stundenlanger Gefährdungslage in Trier - Verdächtiger festgenommen n-tv.de Trier: Student aus Jordanien - Kommilitonen machten Polizei auf Video von ihm aufmerksam",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-11-30T18:05:00Z",
+      "lang": "de",
+      "t": "特里尔威胁情况：嫌疑人被捕，威胁视频在网上发布 - SWR"
+    },
+    {
       "title": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry - Fox Business",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ0Yk9pYVkwcEtkdmluR3E4NTZqWlE1Y0RoQ21fUWdxSnhaeHNMbFViNlozY1hJVjBsbDR3NFdXSGhRYXJOQUlHbmVxM0RyQ3dZd19UT2JTb2xTSDZ5ckFHNzRUZWJqZm9Bb1R2WnVYTVU1UFlQVk5KWjhGVDdSWEItblZ5LU03NmFka0RoUHBMYXPSAZgBQVVfeXFMT3NxQTZXeHpwNUVnbUdGdFN6am9zTGE5U0dXb1pIUmRvZ1gxclFEbGkybVZsS1F5djZTbXFUTEl0bEhVOEdKUld4cWFNLTNYSEE5dFlvdkJOU2R0X3BpbXRxRjl3aEFqYVltQmpib0hXUTExSG13RGc2WFlZb29KaEluR3F1eVJFWFlTM0FfQUotVDVORU1tcU0?oc=5",
       "summary": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry Fox Business",
@@ -353,6 +463,17 @@
       "published_at": "2026-11-30T18:00:00Z",
       "lang": "en",
       "t": "报告称，州级人工智能官员的职位正在增加，但面临着复杂的挑战 - Route Fifty"
+    },
+    {
+      "title": "How To Watch FIDE World Championship 2026 Game 6 - Chess.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
+      "summary": "How To Watch FIDE World Championship 2026 Game 6 Chess.com Gukesh goes two games down after Sindarov masterclass in game 6 of World Chess Championship ESPN India Gukesh vs Sindarov Game 6 highlights: Gukesh resigns, Sindarov leads series 4-2 The Hindu Game 5 Press Conference: Guk",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-11-30T17:59:00Z",
+      "lang": "en",
+      "t": "如何观看2026年国际棋联世界冠军赛第6局 - Chess.com"
     },
     {
       "title": "Google Halts Belgian AI Data Center Expansion - CASRAI",
@@ -440,6 +561,17 @@
       "country": "IN",
       "published_at": "2026-11-30T17:50:05Z",
       "lang": "en"
+    },
+    {
+      "title": "The Capitalist Origins of US Artificial Intelligence Research during the Cold War - Department of History – UW–Madison",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRDJYRWgyUWczQ2hMRGptbnB3WmEyWTIzVlZBdzBqdkFGS2xVQWlod1daVEFPTUtGNmhFcm8yeGFyUUtNVDRCT1lDZHJyMHEwT3lGM1E3TDVsQW81a3pkWkh6dHRTaThOQ2c0UHNRQQ?oc=5",
+      "summary": "The Capitalist Origins of US Artificial Intelligence Research during the Cold War Department of History – UW–Madison",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T17:49:58Z",
+      "lang": "en",
+      "t": "冷战时期美国人工智能研究的资本主义起源 - 历史系 – 威斯康星大学麦迪逊分校"
     },
     {
       "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards - BBC",
@@ -660,6 +792,17 @@
       "published_at": "2026-11-30T17:26:02Z",
       "lang": "en",
       "t": "IPL：马尔科·扬森退出对旁遮普国王队钱包和IPL规则的影响 - Cricbuzz"
+    },
+    {
+      "title": "佐藤輝明、カブス入団会見「テルと呼んで」「Go Cubs Go！」 テレビカメラ9台、報道陣40人集結 定位置は「おそらく外野になる」 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaXNBTEVydGU5TW9Bam9FRGR6SWN3RWVOTmFtby1zamN6X2NzMnFLZ1VFbGhuZ0wxMjhrNmw5dXJEbGF3Z213bnRKc3VVSVlEc09wZ1ZLSk9oLTZEQ1JCTlVBaFNZejctRzVvOFo2T0kxTlFuYzhCamo0U0dDWU0?oc=5",
+      "summary": "佐藤輝明、カブス入団会見「テルと呼んで」「Go Cubs Go！」 テレビカメラ9台、報道陣40人集結 定位置は「おそらく外野になる」 Yahoo!ニュース 佐藤輝明がカブス入団会見「Ｃａｌｌ ｍｅ ＴＥＲＵ！」「Ｇｏ Ｃｕｂｓ， ｇｏ！」シカゴで“第一声” 「なんだっけ？」の初々しい日本語も…６年総額１９１億円契約（スポーツ報知） Yahoo!ニュース カブス佐藤輝明は「外野手」に 「外野を守ることになると思う」「自信を持ってプレーしたい」入団会見（スポニチアネックス） Yahoo!ニュース カブス佐藤輝明、気になる英語力は「全然完璧じゃない」「頑張っ",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-11-30T17:26:01Z",
+      "lang": "ja",
+      "t": "佐藤辉明在小熊队加盟记者会上表示：“请叫我‘特鲁’”，“小熊队加油！” 9 台摄像机、40 名记者云集，固定位置“很可能是外野” - Yahoo!新闻"
     },
     {
       "title": "Burnham Seeks Urgent Global Guardrails on AI After Cyber-Attack - Bloomberg",
@@ -1615,6 +1758,16 @@
       "t": "幼儿期感染与青少年特发性关节炎风险相关 - EMJ"
     },
     {
+      "title": "AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeTVxRFkxNWxTeXBkRWVjSExVQTlVLVkwT3lxUThrbkVuSDg1dWRhUTg0VXVGRHJQcFZiLTFrWGpKSC1od0hjdjl3WlY5VTVheWdvNHhVRkxURXVIajBISmxVdkxVZk9VS05tYnd2YWFHNlRJVGd5UTF3REFZZ3RadTBCazlRaUl4RUVNb2xNMmpYWUtqMTJwN3VYS0pLaVp6TkVrNDBIM0Y0Y3RSelc5SVA0VGxZRWR2NkI3dThOMTdVZmFUMWcwRDZtMllnZW81NEl4LUVRWTZoSi1pTkt6WXd2ckhSdjZyZWVCUnFDeEczcDVha3JWTUhrRm5FMjQ?oc=5",
+      "summary": "AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030? The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:17:40Z",
+      "lang": "en"
+    },
+    {
       "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
       "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate Sign up for the Breaking News US email Ahead of Melania Trump’s event welcoming children adopted from foster care and military children later today, the press pool today got a prev",
@@ -2085,6 +2238,17 @@
       "country": "US",
       "published_at": "2026-11-30T16:00:00Z",
       "lang": "en"
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV Review: Strategically Sound - Game Informer",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMk9fMjRrd2dfWmZRbGtYbndxTVoydk8zcDRsNGJoUDBxVW1NTTJwLTlFWmkwaHJJZUpPQ0NNZlVqNkNHd3lueUJTaEp0cHUzck0tTFRBZV9rekM0SnVuSV83M0F2RWxPU0RJY2JJTTdBV3N0MjA1d2t3dVFBQTlaeVk5cVpBOUdxdEE?oc=5",
+      "summary": "Warhammer 40,000: Dawn of War IV Review: Strategically Sound Game Informer Warhammer 40,000: Dawn of War IV makes planetfall Warhammer Community Here's the Dawn of War 4 release time for your region PC Gamer Dawn of War IV reviews praise the comeback, but the Steam Deck has objec",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-11-30T16:00:00Z",
+      "lang": "en",
+      "t": "《战锤40K：战争黎明IV》评测：战略性十足 - Game Informer"
     }
   ]
 }
