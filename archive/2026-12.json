@@ -1,8 +1,118 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-11-30T16:30:40Z",
-  "total": 34,
+  "updated_at": "2026-11-30T16:45:28Z",
+  "total": 50,
   "items": [
+    {
+      "title": "Returning Grainger aims to prolong Wales' World Cup wait",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup. Now, as Norway boss, she wants to prolong their wait.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "country": "UK",
+      "published_at": "2026-11-30T16:42:14Z",
+      "lang": "en",
+      "t": "回归的格雷格尔旨在延长威尔士的世界杯等待期"
+    },
+    {
+      "title": "Microsoft tests Perception agents to defend against ARTEX attacks - AI News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOF9RM0hieGhRZG9Hb2g5X3lDVDE3Y2ZIb0NtY01KLU1lV1AtVE9MaDRjVWpzUlR4T0piaUc3SFFHd0ZlTlRod0swaHc5WmpKZGxTS09HTXpMb0tFVHBYdTEtM1QxUVRqWVUxWTdXRHJfbzBSZ01scjZoX3NfLXJpSkxSMnpqR3pkaFZianM4SnVtalV3TzRrQXFCUkc5aGIyS1BWSGJDMA?oc=5",
+      "summary": "Microsoft tests Perception agents to defend against ARTEX attacks AI News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:41:01Z",
+      "lang": "en",
+      "t": "微软测试Perception代理以防御ARTEX攻击 - 人工智能新闻"
+    },
+    {
+      "title": "Could the way you write affect how AI judges you? Study finds hidden biases - Tech Xplore",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MaUVYSWlnUnJQZFdEbXpvNGdtUGFWUC1xbmFfNVdpakNfSERNeGdRU2YwTUdjd1VpRmw3R3oyenpQN3VKSVFISnN3LTNzZThnYjViNFVCVzlnS1FfdFBua1lRTWZUV3BLa0F1dWFSZ1B2dw?oc=5",
+      "summary": "Could the way you write affect how AI judges you? Study finds hidden biases Tech Xplore",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:40:06Z",
+      "lang": "en",
+      "t": "您的写作方式是否会影响人工智能对您的判断？研究发现隐藏的偏见 - Tech Xplore"
+    },
+    {
+      "title": "Ace Waves Raises $10 Million For Agentic Customer Service - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQU9CZnd1cGh5cjBEYnFwa25RZllzdHhBeThfNlhIR1VRdnFTRXhST1pqX0pDVTg3Mng4WTJ0LVE2dUZwd2dpZk0xNGlfempmZjJFN0ttWFF5V0NpVlBfMW12OUhUR3RqbmpnVEh2X2FrQWVhaHdqV1RlNzdhY3RLT2M0MVRBZnBnUTQzcy1DaTVPM29RT09CNXg5TW93NVJCdm9XbE1qOFlKTWtDU3c?oc=5",
+      "summary": "Ace Waves Raises $10 Million For Agentic Customer Service PYMNTS.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:37:42Z",
+      "lang": "en",
+      "t": "Ace Waves为智能客服筹集1000万美元 - PYMNTS.com"
+    },
+    {
+      "title": "Trump says SEC will require “super intelligence” as Fox host keeps saying AI - Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNem9kcFRPRHl6aXZucHRvVkt1QmNqdDFNRUM5Y3lSb0F0YmVnVnBJWXJzUG0xM21zbmZqS1pYbm05S0pKVTNGUWM0d283ZEhiWm53U25idDJjdVdOcy1FNncxaGhFR3N3Vkt2Tm1GRjVBc1MxTlFUYk9ON3QzRDBNMEVKVGxPSXduT1Y5SVVhTG1ETVhTRUVQVDduVEp3eWVMNE9LLWlab093SGZw?oc=5",
+      "summary": "Trump says SEC will require “super intelligence” as Fox host keeps saying AI Superpower Daily",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:37:06Z",
+      "lang": "en",
+      "t": "特朗普表示，美国证券交易委员会将需要“超级智能”，而福克斯主持人则一直说人工智能 - Superpower Daily"
+    },
+    {
+      "title": "Retail AI Becomes a Bargaining Issue as it Reshapes Store Work - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2N6N1RtTlljWi1KLW15VjRVQ3k3ajZ4eWVZLUVPc1E3cUNUQzg0a3pwNWd4b056VnRJaDdUTDk1Q2N6bnFCV0gtT0Z2OGp2Q2puOTdrRDM5QzF0LUIzV2FCVmdTQmdnZ1QxMG1pZ0hhRktRdDNrbGRFd3VaX09Ia1VpT0s3NHpSMlZybTRZV1UxU2ptaUNyaVBwR1Q3MFhrRGpUY2RlVWtGdXJCOEFKTGZn?oc=5",
+      "summary": "Retail AI Becomes a Bargaining Issue as it Reshapes Store Work PYMNTS.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:36:56Z",
+      "lang": "en",
+      "t": "随着零售人工智能重塑门店工作，它正成为一个谈判议题 - PYMNTS.com"
+    },
+    {
+      "title": "Why Chelsea are backing Alonso despite another difficult run",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
+      "summary": "Xabi Alonso's start at Chelsea has drawn comparisons to predecessor Liam Rosenior, but despite some concerns over performances and tactics, the club's hierarchy remain firmly behind their manager.",
+      "source": "BBC News",
+      "category": "头条",
+      "country": "UK",
+      "published_at": "2026-11-30T16:33:34Z",
+      "lang": "en",
+      "t": "尽管又经历了一段艰难的时期，切尔西为何仍支持阿隆索？"
+    },
+    {
+      "title": "Rail line and roads closed by flooding as heavy rain sweeps in",
+      "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "summary": "The A83 at the Rest and Be Thankful and the rail line between Kilmarnock and Dumfries are among routes closed by rain.",
+      "source": "BBC Science",
+      "category": "科学",
+      "country": "UK",
+      "published_at": "2026-11-30T16:31:29Z",
+      "lang": "en",
+      "t": "暴雨袭来，铁路和公路因洪水而封闭"
+    },
+    {
+      "title": "AI is altering workers’ behavior, creating retention and culture challenges for managers - The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFQtWUNrNnJzNDY3WklRT0xrNzJRUmZZQVN4cmZTa0J6dEhqVlZaSWN2TGRFdS1zMnVqYk01eDc1cTRhdl9hNDIyNV9UQXFIOTNpdk9pbWFfMWRaN1ZNMTZIVVI4WXdKbnQtcEhPVTdXQ2lIOW5PeE9YWHRaV2lhSF9Ka0l4ZEJWZmczcUJGS0NOanpmV0lLaG9WNjFYZmhKMG04MUFwZGRndw?oc=5",
+      "summary": "AI is altering workers’ behavior, creating retention and culture challenges for managers The Business Journals",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:27:00Z",
+      "lang": "en",
+      "t": "人工智能正在改变员工的行为，给管理者带来留住人才和文化方面的挑战 - 《商业期刊》"
+    },
+    {
+      "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
+      "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "summary": "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks UK politics live – latest updates Andy Burnham has called for renewed international action to keep a check on AI, saying its capabilities were developing so rapidly ",
+      "source": "The Guardian World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-11-30T16:26:09Z",
+      "lang": "en",
+      "t": "伯纳姆呼吁全球采取行动应对人工智能，以避免“重大危害”"
+    },
     {
       "title": "Europe has 12-18 months to catch up with US and China in AI race, says EU envoy - Euronews.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXVnVTBINGF3ajlNdVhHTFphSDdLVVdQNkhlV1JMbGNmM0ViNHZ2ODE2aTh3TFE4N3lZN3RIM2liT2J0S3BTOVNFZl8xcXF3SG85bXBMRXl2dThCa2Qtbk5pQnlJcHlodFFkM1ZyLTJIWXRpTDZQVFg4dG9CQnZvRDN6ejBxUXZPektLdU5yUHZFblZIazQyRHdOd0JuTlNBaUdBWWE4SnVoZ1RWTDI0N01fUVo?oc=5",
@@ -48,6 +158,17 @@
       "t": "福克斯新闻主播因这两个词与特朗普唱反调 - MLive.com"
     },
     {
+      "title": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEpTQ1dTUTBlcFI2bEg4MmJ2b1M5Mk1LQ3BjR0hGM2kwamNxWTBoNEFhNnVMaXZ0clQxNVBibF92a2h6M2lBWjQzRzdDay11VkVjR2c5TmJLUkp0X2MwQ284OXJFc1loZENqSFVpV1NjMTFEZjRwWWJSaUd0TGQ0M2U1R2xoX1hIbnc3WWw2M0hadDJaNkE?oc=5",
+      "summary": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier tagesschau.de Trier: Stadtverwaltung schließt Weihnachtsmarkt – Polizei nimmt 22-jährigen Verdächtigen fest WELT Polizei nimmt gesuchten Mann in Trier fest FAZ „Gefahrenlage“: Weihnachtsmarkt dicht! Student dr",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-11-30T16:22:00Z",
+      "lang": "de",
+      "t": "安全威胁警告：警方关闭特里尔圣诞市场 - tagesschau.de"
+    },
+    {
       "title": "Count the tickets that come back before you scale your AI service desk - CIO",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTzNqRFhXMXhKNE5QTXlrZEZtczRHOVF3cUdEaExnUDl3YTNjNnBPMUxsWGtWMGpGWVRYNzVrYjUtNk0tMHJUbTU0a0pxM3VIS05hRnV5OXNMbXFFUEl4ell3Y1FHUTd1YUhFakE4by0xMVNrNGJYXzB2T2N2R3lPMjlyMjZkZzYwcFRnbTF5T3kzR1FhMWFFazNZd2t1Z3AxSGxEdUdybXhiLWVYcFpvMg?oc=5",
       "summary": "Count the tickets that come back before you scale your AI service desk CIO",
@@ -68,6 +189,17 @@
       "published_at": "2026-11-30T16:20:20Z",
       "lang": "de",
       "t": "可疑物体：比尔的圣诞市场也被疏散 - BILD"
+    },
+    {
+      "title": "Early Life Infections Linked to Juvenile Idiopathic Arthritis Risk - EMJ",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWI5S1RFQm91aVRwQUdRWXJJZ2E1S2dRY0NrbGx0TFNxSWxTX3pYeGhtNm9zeXRtUVA4c21VTF9JdWdraGpuOHF0VkJzTTA0UTNkd0dfclRZeks2RWFfWEs3QUdqZU5WUm12bkFvbG4weGxUODF6cW9WLW5EdFFFVzlWamtoNnZxbzVzOWVMcUJBLUZIYlpOR05LWDhtQUVFWDRDb3RWZy0yOElSQVN3Y25B?oc=5",
+      "summary": "Early Life Infections Linked to Juvenile Idiopathic Arthritis Risk EMJ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-11-30T16:18:17Z",
+      "lang": "en",
+      "t": "幼儿期感染与青少年特发性关节炎风险相关 - EMJ"
     },
     {
       "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
@@ -169,6 +301,17 @@
       "t": "伯纳姆表示他希望就人工智能监管达成全球共识——英国政情直播"
     },
     {
+      "title": "India ETF Eyes Best Monthly Inflow Since 2023 on AI Turmoil - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGNTUUJ1WU5rZHl4RlAzc3hfQ1BIRWEzV2JGNl9zU2ZtTlpnczk5SUNXbG1UVlVwaUh0MnRIcW0zYU1DeE9HeGxOR3BRcEVlei1mczNmTmNEZ1lNaE94ZGdZUEdSZ2xFTHRVcm9ZVkR0TW9mcEdibGYxbk9qUUd6SU1qZzNfbWRDdmtya3dqSzhYejlpSWEwaFRyUFcyQzFUTERGODFaUjgzRHRaaFFz?oc=5",
+      "summary": "India ETF Eyes Best Monthly Inflow Since 2023 on AI Turmoil Bloomberg",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:05:08Z",
+      "lang": "en",
+      "t": "受人工智能动荡影响，印度ETF有望迎来2023年以来最佳月度资金流入——彭博社"
+    },
+    {
       "title": "I test TVs for a living. Here are the 27 best Cyber Monday TV deals that are worth it - CNN",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PUjRrRlAySVFnOXBzNzNURmVaYVBENDRZZEFrNUR2MGlWWm5Lc0FsUHFGT3pRSEVKbEpENlU1d1locUNfdVZnTWNteXU3OFN2Zi1saXVrQzJrbWRsZXVxeEQtdWZkWkVDVkhnY2lQSktlYnpPVVk3VkxCZzVtT0E?oc=5",
       "summary": "I test TVs for a living. Here are the 27 best Cyber Monday TV deals that are worth it CNN The 18 Best Cyber Monday TV Deals (2026): Up to 60% Off WIRED This TV is $2,500 off for Cyber Week, and it may be the best deal of the season Fox News You don’t have wait in line at midnight",
@@ -178,6 +321,17 @@
       "published_at": "2026-11-30T16:05:00Z",
       "lang": "en",
       "t": "我以测试电视为生。以下是27款物有所值的网络星期一电视特惠——CNN"
+    },
+    {
+      "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
+      "summary": "Anthropic Delays New Model, Urges Rules to Slow AI Development Bloomberg",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:05:00Z",
+      "lang": "en",
+      "t": "Anthropic推迟推出新模型，敦促制定规则以放缓人工智能发展——彭博社"
     },
     {
       "title": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
@@ -200,6 +354,17 @@
       "published_at": "2026-11-30T16:04:31Z",
       "lang": "en",
       "t": "这些网络星期一优惠让当前笔记本电脑的价格没那么糟糕"
+    },
+    {
+      "title": "Student projects use AI for coaching, physical therapy, cancer treatment, more - The Pennsylvania State University",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcmx1cVpScjlVanlNSmhMSTNTQXNSaldzdlU1UVZhQk55WXpocE9heG5aWllPc2Z4d052U1RPckR3Uk55MWVvVmg0LW11c3did3dYZ3dQY1FsLVRmaU9LdWdfTnpvSkJxNVRlLXVWVTMzYXcyUHpkZHZfZkpxdFM3VzN0dGtPM0hSWDlsalNiRF8zaGRZaFQxcUZJcGlrekstdXl4VzFmd180X1JBRWVaOGh6dm5ZZw?oc=5",
+      "summary": "Student projects use AI for coaching, physical therapy, cancer treatment, more The Pennsylvania State University",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T16:04:23Z",
+      "lang": "en",
+      "t": "学生项目将人工智能应用于辅导、物理治疗、癌症治疗等领域——宾夕法尼亚州立大学"
     },
     {
       "title": "Ulf Kristersson reelected as Sweden’s PM after Centre party switches support",
@@ -277,6 +442,17 @@
       "published_at": "2026-11-30T16:01:02Z",
       "lang": "en",
       "t": "爱尔兰的奥斯本能否在六国锦标赛首战出场存疑"
+    },
+    {
+      "title": "\"Momentum\": Hertha BSC wagt Kampfansage an den FC Bayern - sport.de",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcWNKRXZXdXgyLTllTGllYmFDUGJIbC1OR001Z25sWmpqVE1Mc1RmeEdPaEJzQ0I5VFRaaUU0bkFfdzd2TlZBUGt4blJkeWhPcFczMFZTcXpmeVhVNmJWU1lORWU0a3VjMGV3QVdwV0haMFk3MTFkX2MyN2ZGdjBKX1BNM1hXNkVjeVJLWUQyUWZCdzY3WlE?oc=5",
+      "summary": "\"Momentum\": Hertha BSC wagt Kampfansage an den FC Bayern sport.de DFB-Pokal-Achtelfinale: Darum könnte Hertha die Bayern tatsächlich schlagen sportschau.de DFB-Pokal-Achtelfinale vor rot-weißer Kulisse! FC Bayern Wenn Leitl die Wahl hätte: Lieber Aufstieg als Pokalfinale WELT Vor",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-11-30T16:01:00Z",
+      "lang": "de",
+      "t": "“势头正盛”：柏林赫塔敢于向拜仁慕尼黑宣战 - sport.de"
     },
     {
       "title": "World at AI 'tipping point', UK PM warns - Yahoo",
