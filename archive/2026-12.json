@@ -1,8 +1,107 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-01T07:15:30Z",
-  "total": 1228,
+  "updated_at": "2026-12-01T07:30:38Z",
+  "total": 1265,
   "items": [
+    {
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "source": "BBC Business",
+      "category": "财经",
+      "country": "UK",
+      "published_at": "2026-12-01T07:27:36Z",
+      "lang": "en",
+      "t": "英伟达的黄仁勋因涉嫌中国间谍而被国会质询国家安全问题"
+    },
+    {
+      "title": "Tactics or gamesmanship - the debate on snooker's pace of play",
+      "link": "https://www.bbc.co.uk/sport/snooker/articles/c60evxdnry3xo?at_medium=RSS&at_campaign=rss",
+      "summary": "The perceived issue of slow play has returned to the fore at the UK Championship - is it a problem and what can be done about it?",
+      "source": "BBC News",
+      "category": "头条",
+      "country": "UK",
+      "published_at": "2026-12-01T07:26:05Z",
+      "lang": "en",
+      "t": "战术还是伎俩——关于斯诺克比赛节奏的争论"
+    },
+    {
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "source": "BBC Business",
+      "category": "财经",
+      "country": "UK",
+      "published_at": "2026-12-01T07:24:33Z",
+      "lang": "en",
+      "t": "泰晤士水务公司的贷款人提交了最后的纾困计划"
+    },
+    {
+      "title": "'I have team-mates whose families are on the front line'",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "country": "UK",
+      "published_at": "2026-12-01T07:20:44Z",
+      "lang": "en",
+      "t": "“我的队友中有人的家人就奋战在抗疫一线。”"
+    },
+    {
+      "title": "Statement 49ers win puts Seahawks in trouble - NFL week 12",
+      "link": "https://www.bbc.co.uk/sport/american-football/articles/c6n907xq1x44o?at_medium=RSS&at_campaign=rss",
+      "summary": "The San Francisco 49ers produce a fine comeback to beat the Seattle Seahawks in week 12 and leave the Super Bowl champions in danger of missing the play-offs.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "country": "UK",
+      "published_at": "2026-12-01T07:20:07Z",
+      "lang": "en",
+      "t": "49人队大获全胜，让海鹰队陷入困境 - NFL第12周"
+    },
+    {
+      "title": "North Korea’s Kim Jong Un travels to China for first state visit - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
+      "summary": "North Korea’s Kim Jong Un travels to China for first state visit Al Jazeera North Korea's Kim Jong Un heads to China for first official state visit BBC Kim Jong-un arrives in Beijing on armoured train for first state visit to China The Guardian Weeks after ghosting Trump, North K",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T07:18:45Z",
+      "lang": "en",
+      "t": "朝鲜金正恩首次对中国进行国事访问 - 半岛电视台"
+    },
+    {
+      "title": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObE5FMVI1YjBhOUI1RmRGMGdwWERQbUJtMjRjMHRiSEM4OG8zTnpfa1RYdGs1Um53Vk1xLUVLVnd5Z3puTUFnTjFfdVY0T3Z5S0o5SGJrSE1nUDB0eDlZSzBLM183OXF0Y2dlWkx6REwtMWk2Z2dDMG9Bd2xRd09RRF8xREJQZU1ReG5TX2VDT2RtWFMwbmlKT1JpZnI2T0xCYV9wV2xCVkRUR1ZJUURFTlNKTDRRMVJsSG5McWVkN0tmZ0E0T0tMRHJlS2xOU1h3TnVhRmpvVnptUU5VWXFzU2NTYlFNY3VJeGI4RXBTcmlNMDg3Z3Z4djBhQTJqa203X1ZTOXM4bkdyVzVMLWdqWFdBNDZCbXF5?oc=5",
+      "summary": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks The Motley Fool",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T07:18:02Z",
+      "lang": "en",
+      "t": "沃伦·巴菲特的继任者格雷格·阿贝尔将伯克希尔·哈撒韦3040亿美元投资组合的37%投资于这两只人工智能（AI）股票 - The Motley Fool"
+    },
+    {
+      "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
+      "link": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+      "summary": "Creditors pledge to write off £6.4bn, about 40% of their debt, as well as offering government ‘golden share’ Thames Water’s creditors have revealed their final rescue offer for the stricken utility after months of talks to try to avoid the government stepping in and taking it und",
+      "source": "The Guardian World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-12-01T07:14:15Z",
+      "lang": "en",
+      "t": "泰晤士水务公司的债权人提出了100亿英镑的“最终”纾困方案"
+    },
+    {
+      "title": "中共河北省委举行新闻发布会介绍和解读省第十一次党代会精神 - 中国雄安官网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwQmh2dWpNcVZKejY4WFNTWndrVlkyd1NEeHRkNXI0MTQ5b25zXzM0LUJPMC1rUVBpT01xMjJMb3phRXVNWFE4QXVuOUJaU3VUMnV4X2hJSEN5RHVlalFwS081bnU3MmxrVC1zWVNIeWpvQWVOeXB6ZnFYRXZDMDg?oc=5",
+      "summary": "中共河北省委举行新闻发布会介绍和解读省第十一次党代会精神 中国雄安官网 中共河北省委新闻发布会丨未来五年，河北经济高质量发展这样发力 新华网河北频道 党代表声音｜李艳华代表：立足群众需求 智慧养老托起幸福晚年 新浪财经 中国共产党河北省第十一次代表大会胜利闭幕 罗文主持并讲话 光明网 “强省会”突围战，北方大省再开一局 36Kr",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-01T07:07:28Z",
+      "lang": "zh",
+      "t": "The CPC Hebei Provincial Committee Holds a Press Conference to Introduce and Interpret the Spirit of the 11th Hebei Provincial Party Congress - China Xiong'an Official Website"
+    },
     {
       "title": "混团世界杯国乒战胜韩国队 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hYU82UDFOY0Q2czl1QlQ2eGRxMEF5dHR2Y2ZLbFFOX2FZV3prZkt6ZDhtUjdVR3lsRVBocUpWQ2ZzN2NlNXNYS2pvNTVLQzNIZjdkby1KSmM0VzZBQnBVcF9XcWt6Wi1ibngwSTFtNDZzcWYtVWdhemZZcFdkOGM?oc=5",
@@ -70,6 +169,17 @@
       "t": "游戏机先驱：Fairchild Channel F 问世 50 周年 - heise online"
     },
     {
+      "title": "FC Bayern gegen Hertha BSC: Wo läuft das Pokalspiel live im Free-TV? - RND.de",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFNaWlFKN3JSMUw4SGRLTjZVM3RXX0thNVV1MEpSenJvTHNBd3RMRHpUSnNxZ3djdGdRbEFkeDExSUtBUllpOVY4VTdNMWdPbXNiZW5icks3THFqWVBsU3U0ZXpMdmxSTmtDT1pzYXM3VGR6cFI2cElUMHBqTHUwcUdqTDQyM0ZhM1lJWmhENElpOFhUaEhZNWFOSU54WC1FQnJSWkMwZS1RZklCZDNmNmN2MEVnWVdIcHY0U2tmcw?oc=5",
+      "summary": "FC Bayern gegen Hertha BSC: Wo läuft das Pokalspiel live im Free-TV? RND.de DFB-Pokal: Diesen Mann muss Bayern gegen Hertha fürchten BILD Hertha BSC und das Pokalspiel in München Die Bayern scheinen so verwundbar wie lange nicht Tagesspiegel DFB-Pokal-Achtelfinale: Darum könnte H",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-01T06:51:36Z",
+      "lang": "de",
+      "t": "拜仁慕尼黑对阵柏林赫塔：哪里可以免费观看这场杯赛的直播？- RND.de"
+    },
+    {
       "title": "After yet more VAR controversy - is a challenge system the answer?",
       "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
       "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
@@ -123,6 +233,28 @@
       "published_at": "2026-12-01T06:44:03Z",
       "lang": "zh",
       "t": "The Natural Gas Ecological Partnership Conference, a sub-forum of the Fourth \"Belt and Road\" Energy Ministers' Meeting, was held - China Science and Technology Network"
+    },
+    {
+      "title": "Ukraine-Krieg: Selenskyj plant offenbar Deal mit Lukaschenko – Estland schließt Grenze zu Russland - WELT",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSzI2dHBmVVU0bGQ5b2NvLWUwLTJRSlJFcFF3bFZBU0F1bGcwcGpfOU05V1V4by00dTJjZEhQOTVTY1ZWOEsxT2RxVFlVZk41U3FVMjhvMmVyVG5YVUVFOGN1eXdkNkw3TWwxZGFsc0oyclNSN191YzR1MUJLbm9jUmFzdHFJM01YMjZ5Ujd0VEF5R05XWXlvMXhlcVdPblVfa1YyRXd5dVJnWnZDOVROQk8yd1VRdXJnbi01VnJWYkN4azF2WVpjTFJtRm5YQjlJT204b0tiVVVxOFZORGptOW5yZEhqWG5IeUd3X3c3SnUzekI0N3dtTjNFTnlnQQ?oc=5",
+      "summary": "Ukraine-Krieg: Selenskyj plant offenbar Deal mit Lukaschenko – Estland schließt Grenze zu Russland WELT Ukraine erwägt Getreidetransit per Bahn durch Belarus zu den baltischen Häfen, wie Quellen berichten MarketScreener Deutschland Hinter Putins Rücken: Selenskyj plant wohl Deal ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-01T06:43:16Z",
+      "lang": "de",
+      "t": "乌克兰战争：泽连斯基显然正计划与卢卡申科达成协议——爱沙尼亚关闭与俄罗斯的边境——《世界报》"
+    },
+    {
+      "title": "Canada says it was victim of 'AI-enabled' cyberattack - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUdubXFHeDRTYzVaczZwZDNJNFp1RF93NzBFSTNMTUx0MDVuRkh4MjhFRGJWMkx3cGNGRmFqSDM4T3hCdEh2NGluRWdfeDRqWFl1Tk9JLUdweGFvQUs3ZkIwamN3c3RFcjJOUnBhaDR2TUNIUzg4blhOT2k3UC1PdkRSSlJ1R1VDZ1VJay1QZUM4UVFXT3dCLVE1MURNYUdvN0ZscTBtTkFoZ0liT2doVzB2ZWZ2cE5IR1BnYkVEaWhOaFk?oc=5",
+      "summary": "Canada says it was victim of 'AI-enabled' cyberattack Le Monde.fr",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T06:40:03Z",
+      "lang": "en",
+      "t": "加拿大称其是“人工智能驱动”的网络攻击受害者 - Le Monde.fr"
     },
     {
       "title": "Präsidenten-Wahl: Macron verbittet sich von Trump Einmischung in französischen Wahlkampf - WELT",
@@ -200,6 +332,17 @@
       "published_at": "2026-12-01T06:21:51Z",
       "lang": "en",
       "t": "加拿大政府发现疑似人工智能辅助的网络攻击 - NPR"
+    },
+    {
+      "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - WTVY",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkdzZmFKUEJWUGhsRm5PT2xIRW1LSjVaa29UenlINUdibkliaElXNF9LdHQ2dzdQVDQ4eWdrRDRQTFAtVEphbmFMV0w0UXVwN19JeEhKSDd6SU5oNkZQdmRxakZGcGNWU3RXb1pCOHdfb0F5ODV0TENYQ1BBUDF3SFF1VF9DNzQ4LVdtVUR4T1M0THhISDVDcEhaMHdPcTJ6ZnNSZDJsTzdna05lb05iVQ?oc=5",
+      "summary": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI WTVY",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T06:20:45Z",
+      "lang": "en",
+      "t": "尽管存在对人工智能的担忧，Anthropic仍以有史以来规模最大的IPO开始交易——WTVY"
     },
     {
       "title": "【KNOCK OUT】傷害容疑逮捕のぱんちゃん璃奈が引退へ代役でKihoが緊急参戦（日刊スポーツ） - Yahoo!ニュース",
@@ -576,6 +719,17 @@
       "t": "Estonia Closes All Road Border Crossings with Russia; Russia Claims It's Building a \"New Iron Curtain\" - China News Network"
     },
     {
+      "title": "Congress MP Prashant Padole, two others injured in car crash in Nagpur - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmptRFVBSUdDaUpmMkdVMVVjb1NkUjV1dzMtNE4wNWtwVnF4dlZXNUtyMnRqelIyNXQ4OHRzeXY5cFZBX2RsNFZscmhsQW5HTzBxWTZvY19yX2xFbGdlWmsxSkt5ZEN0djkxWHhYZG00a2pNcGxWWFFPdGdCNFgxLVZvc2NDZlpqMWUxUE5MX19ycVBlRUlnWmxRZmJBQkZLSEttbWNOOWozWlpCa0dxUVhuSGxiMkFDTTd1UDBRZjZXY1RidzlNRC0xQ3dfVWxVZEJZZkJpVdIB3gFBVV95cUxQeTg4YWEzaWtRVVA4ZWRaOTVLUnU3ZC1lZkkzMGhaRzkxUUtGc3hQMW1CN0JyUFZhR0g0ZFVUSnBNeFpSMDVzNG1FNmNiaUlPX2c4dU5sWmdFQWFZYW92WHpSYVZENl9CMi1NaDVpZ2FBNjkzc3hLVzViR0ZrcFo2WVBwVy1wLUtkRzFNb2duMk84RWlqbEx0WURxT3NFSW8zMkZORDJGSG9HcTZ6X0dhTnNTNk9KakZCVDZPYkxVWGVhUEtNbUp5ZFJkVHlpMjYtal91ZndKUnFqTVlIYnc?oc=5",
+      "summary": "Congress MP Prashant Padole, two others injured in car crash in Nagpur The Hindu MP, On Way To Delhi, Meets With Accident; Some See Delimitation Link NDTV Live | Can the NDA Pass the Delimitation Bill Today? Will the Opposition Fight Back? TheWire.in Congress protests outside Nag",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T05:46:13Z",
+      "lang": "en",
+      "t": "国大党议员Prashant Padole及另外两人在那格浦尔遭遇车祸受伤 - 《印度教徒报》"
+    },
+    {
       "title": "菲律宾卡坦端内斯省发生山体滑坡 致3人死亡1人失踪 - 中国新闻网",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SZ0w3aHVYMmkxOGt3aE5JSmdrVHl5MnZBZ1FCSExNYVRNX2pWeDZrMER6Q1BmVzNPYmJtNkxwazZUUWlqcktRckMwSVl4MGFIN3BkWk1TeWoxcFRzbHlhaFdTS3lXZmdp?oc=5",
       "summary": "菲律宾卡坦端内斯省发生山体滑坡 致3人死亡1人失踪 中国新闻网",
@@ -609,6 +763,17 @@
       "t": "因涉嫌伤害罪被逮捕的Panchanko Rina宣布退役，KNOCK OUT山口代表宣布“本组织已接受”（Oricon）- Yahoo!新闻"
     },
     {
+      "title": "北京短池世锦赛 张正伟跻身半决赛冯俊熹大幅改写全国纪录 - 联合早报",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lNG91MXpydDFCRjhuTnVfTktmcGt0WVBTOFVhYlRjSmc0dC1CZ2VkckdYajJkR2V4VGh5Z3hENk00U1JGNnUxVHpha1RlaDdFQUhMbjRrWE01THp5YVZQYUJlVWFvNDBMNHFUOQ?oc=5",
+      "summary": "北京短池世锦赛 张正伟跻身半决赛冯俊熹大幅改写全国纪录 联合早报 新浪网· 新浪网 中国游泳队积极备战北京短池世锦赛 新华网 今日开赛！亚运会7金得主张展硕再度冲击“多金王” Sohu 汪顺、潘展乐、张雨霏等领衔出战 北京短池世锦赛即将开赛 中国日报网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-01T05:40:23Z",
+      "lang": "zh",
+      "t": "Beijing Short Course World Championships: Zhang Zhengwei Reaches the Semifinals, Feng Junxi Shatters the National Record - Lianhe Zaobao"
+    },
+    {
       "title": "Bridging Architecture, AI, and Risk: How Rajiv Gupta Drives PB Fintech’s Growth - CIO",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPelp5UFFDdU8zN3RKVGN4RmpfaHo5amFDaENiUTFuVVlFNE9JT0RWcXdYV1lzaWFGdEtISXNzRGM0QzRiT2xQdDNkX19nMTkxa2JoY25kMW5RZ0RxemsxelhFQVFUV3N5SWV3aU5GN1RHb29tVTBobG5sdHlHTGR2bVJkQ01FaXNYNVhIVzBEVzRnLXBNcEFZazdTOUFVWHVHQXJHeC1sQUNoMkpRVmZyUFM5Y1BFZjQ?oc=5",
       "summary": "Bridging Architecture, AI, and Risk: How Rajiv Gupta Drives PB Fintech’s Growth CIO",
@@ -620,6 +785,17 @@
       "t": "架起架构、人工智能和风险之间的桥梁：Rajiv Gupta如何推动PB Fintech的增长 - CIO"
     },
     {
+      "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - WCJB",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdTItNzNodG9rbTJoR3FMeGJhTzBsYjZ2S3p5U3E5M3REYmJWWE9JZm5HQVpNM3k0QktJSmlqazduNldzWWxiOU1saWtzOTZkekp6NzE1Vmo4aDVxRjVzWENMbzN1RnI0bS1wNnVEM1BBNFphOTJFN1U1OVdDMmxCdEttc1hURzZvY3Z3djMzdXprNnVtS3JqSXJTMEpIbGlGaThQSk5zWlFaR25hZ09PNA?oc=5",
+      "summary": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI WCJB",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T05:35:29Z",
+      "lang": "en",
+      "t": "尽管存在对人工智能的担忧，Anthropic仍开始进行有史以来规模最大的IPO交易 - WCJB"
+    },
+    {
       "title": "NASA shares stunning image of Himalayas glowing golden, captured from space using iPhone 17 Pro Max | Trending - Hindustan Times",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUVk1bG9BcWlDb1JIMXFOaHc3N0lPbHA0WXhqRUl0ZjdtWDFKWUVPQnpoSXZnQXBrdGdNTU5XR01xZXJraGdPNXpycXdyUEkzaFZFU0pTVjRoQlh0c3FtWHJpczFIaTF2TmRsUlRnUlpTUk5tandxOEVfMWw2OW1EQjRDNEN4QUlaN2FfdXIydHNZcTRGLXJ4UVptWUl3VFJ2S1JyNi1lNDkxMFhDQTZoSWhod3VkNXZ4MnJHeDhtUVpIaFR3QkIxdlNjcFl1cnM3b3JaQXNITmItXzE0cG1vS2dRNW5yTkhKdTVYVDFGWkLSAfYBQVVfeXFMTjRXR0xsbUdtS1k5QVBGMHNHN3AwbE5EVDRwNmdTU0JuYzdZd0dJN3JTQnZnVzBBUXBuZ0Jwb3hjal9ybFFmQ2N2d0Vuejk1cGxtUHpJOTlVLUJ0N1RvVzFUU3p3LXJhZWM2RHNjd09SM3lUWHA2TE8yTkpJLVVmTEF4OHE4cXhyRjBqY1NjSTBVSkJQRGlNbDh2UWloc094SUlmY3BFMlI3RDdrdGRFWVV4WGJNS1k1dlhPNFlSU0tRaTMzMUZfVkpncVZXbTljcFVEckpwM2NxMTNUdE5iSVZQdmYzRFdBWlA3emtkaGdEb0dwV1JR?oc=5",
       "summary": "NASA shares stunning image of Himalayas glowing golden, captured from space using iPhone 17 Pro Max | Trending Hindustan Times See more headlines and perspectives on Google News",
@@ -629,6 +805,17 @@
       "published_at": "2026-12-01T05:33:02Z",
       "lang": "en",
       "t": "美国宇航局分享使用iPhone 17 Pro Max从太空拍摄的喜马拉雅山脉金光闪耀的壮丽影像 | 热点 - 印度斯坦时报"
+    },
+    {
+      "title": "98.5%新感染来自性传播，预防艾滋病的方式变了 - 科学网—新闻",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94czhhVFZhS0JpTHhBd3o3WVI4eHIzem50ZVllMjVkcWJrY1FCMmNTVk4wamE1VTNXaHh6UGFOOW5XSURUZGFBSGV3WkwxeWptWVMyNnMzQl85NmdOZE4tZ1Q2T1c1UQ?oc=5",
+      "summary": "98.5%新感染来自性传播，预防艾滋病的方式变了 科学网—新闻 石景山区开展2026年世界艾滋病日暨性病宣传周宣传进企业活动 北京市卫生健康委员会 上海健康播报｜防艾这件事，记住最关键的这几点 ThePaper.cn 湖南农大与省妇幼等多部门联合开展世界艾滋病日主题宣传活动 新浪财经 感染了HIV≠得了艾滋病，很多人至今没分清 凤凰网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-01T05:28:52Z",
+      "lang": "zh",
+      "t": "98.5% of new infections are sexually transmitted, and the way to prevent AIDS has changed - ScienceNet - News"
     },
     {
       "title": "Canada Says It Was Targeted by ‘AI-Enabled’ Cyberattack - ASHARQ AL-AWSAT English",
@@ -739,6 +926,17 @@
       "published_at": "2026-12-01T05:11:43Z",
       "lang": "zh",
       "t": "Venezuelan representative to serve as new OPEC Council President - China News Network"
+    },
+    {
+      "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - KOLO | 8 News Now",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0ppSG5uRVY3Z2otX1ktaDczLXd4RGpzTkNyeDVBeGU4NWZ5WWtZWDhzS1NacExRdlZhNWFuZ19Pbm4tVmw1U3hxV2hBTnVzVXNnU3ZGQnBYRGVQRU1mLXg3U1dHYWZ1YV9lbWk4UEM1VDZuLTVYLTBSNTdFeWx4aDNaUWg1NHZ2eHRhZjdKaVJ1cUZ2Rk1EenFfbkdYQkl0dUphVjRJRjctWF9kVjBJNEo4MA?oc=5",
+      "summary": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI KOLO | 8 News Now",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T05:11:12Z",
+      "lang": "en",
+      "t": "尽管存在对人工智能的担忧，Anthropic仍开始进行有史以来规模最大的IPO交易 - KOLO | 8 News Now"
     },
     {
       "title": "NZ-IND series ends in a draw after rain interrupts final day - Cricbuzz",
@@ -873,6 +1071,17 @@
       "t": "今年的新语·流行语大奖，“Rikuryu”荣获年度大奖……“AI失控”也入围前十 - 读卖新闻"
     },
     {
+      "title": "香港布局应对黑客“疯狂”攻击 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwMUFRbHpVd1JtQ3BTUVpGaERHblJIanh6OWltby1ublpsTkpJRTVRSlZNTUcta0o3QUE0bERoS0NKaVMwd2NOS2RFYnc?oc=5",
+      "summary": "香港布局应对黑客“疯狂”攻击 凤凰网 香港黑客入侵个案猛增 港府拟引入资料外泄罚款机制 财新 新浪网· 新浪网 香港个资外泄事故连环爆 评论：港府束手无策使香港变「国际外泄中心」 RFI 保诚客户服务平台遭未经授权查阅部分客户身份证、联络资料及保单号码外泄- 东张+ myTV SUPER",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-01T04:57:50Z",
+      "lang": "zh",
+      "t": "Hong Kong's Strategy to Counter \"Frenzied\" Hacker Attacks - IFeng.com"
+    },
+    {
       "title": "企业借涨水排污累计600吨，湖北丹水河污染事件多名责任人被停职调查 - ThePaper.cn",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSQlNpUVdnZ1NuRGhBblVIZ05GZ1ZtTU5uQ0F0aEwtdV9kcVZoelBRbVgtN3NjdkJLR2ZMUnNRTTVzRlVteVk1d2k4dmhFU3A4YmpBNmNGUHJURDRHMWs1RQ?oc=5",
       "summary": "企业借涨水排污累计600吨，湖北丹水河污染事件多名责任人被停职调查 ThePaper.cn 湖北荆州丹水河污染事件多名责任人被停职调查 新浪新闻_手机新浪网 贡献大的企业，就有排污特权？ 凤凰网 央视曝光丹水河黑臭污染，荆州市委：以铁的决心措施手腕抓好整改 ThePaper.cn 漫·议｜真正的监督“拦不住” Sohu",
@@ -882,6 +1091,28 @@
       "published_at": "2026-12-01T04:52:59Z",
       "lang": "zh",
       "t": "Companies discharge a cumulative total of 600 tons of pollutants during high water levels; several individuals responsible for the Hubei Danshui River pollution incident have been suspended for investigation - ThePaper.cn"
+    },
+    {
+      "title": "内塔尼亚胡算盘落空？特朗普称以色列完成组阁前不应打击伊朗 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ycUVaazY3SGhKRjhPVVZ4QTA0cXRsRTRqNlZxR0pDeXBuVlhaZzFXNkVJaXk4NDhpWl9YZVNlR2lsS0h3akdjUEhGZUV3cnBYS2hVZkE0ckJ2dEE3V25FUw?oc=5",
+      "summary": "内塔尼亚胡算盘落空？特朗普称以色列完成组阁前不应打击伊朗 ThePaper.cn 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-01T04:51:00Z",
+      "lang": "zh",
+      "t": "Netanyahu's plans foiled? Trump says Israel should not strike Iran until it forms a government - ThePaper.cn"
+    },
+    {
+      "title": "三大指数小幅低开震荡 多空博弈相对谨慎 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVRweVRyVjlUeTNKbFhHX2J5LUNPTGVoODh2TnREZzBYM1VzOEtBMnViWldrbU1ZazYtREJGOHVVRS1idE5VTFJtNVhnN0FaWjhQNmp6NXhQNVFYZXoteXVXak9iT21Eb3RCZlhQOW1tOVVQQ1V1SFM5VnJwdTNCTXdVQ0JTOWZ2?oc=5",
+      "summary": "三大指数小幅低开震荡 多空博弈相对谨慎 Sohu 午评：创指震荡走低半日跌超2% MLCC、房地产板块逆势走强 新浪财经 A股收评：沪指震荡收跌0.58%，稀土永磁、小金属、MLCC概念板块涨幅居前 同花顺 市场震荡调整，MLCC概念、房地产板块逆势上涨，关注A500ETF易方达（159361）后续走势 凤凰网 三大股指回调，沪指半日下跌0.63% Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-01T04:46:00Z",
+      "lang": "zh",
+      "t": "The three major indices opened slightly lower and fluctuated, with relatively cautious bulls and bears - Sohu"
     },
     {
       "title": "„Wir sind uns einig, dass wir eine geeignete Person dafür haben werden“: Grüne, SPD, Linke und CDU wollen einen überparteilichen Gegenkandidaten zu Ulrich Siegmund aufstellen - Tagesspiegel",
@@ -1159,6 +1390,16 @@
       "t": "New changes to the regulations on the management of RMB deposit and loan interest rates! Effective March 21, 2027 - Shangguan News"
     },
     {
+      "title": "久保史緒里“小春”が芦田愛菜“南”を庇ったシーンに「激アツじゃん」「かっこいい！」と反響＜南田南弁護士は天才肌＞ - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAya3pTMDYzcUhiMEppRHZnQnp1NUVPMlg0WFgtOFFVOFhtdWVBazN2UnREbE5oczQ3RUFfdS1ocExWUW12X1NlZWNrdWU4RW5ES284Mk1yc243LXJIc0o4OGRDbEh3OTlIa1BINFNXajUtRDBqY0RPTTh6U0c2NHc?oc=5",
+      "summary": "久保史緒里“小春”が芦田愛菜“南”を庇ったシーンに「激アツじゃん」「かっこいい！」と反響＜南田南弁護士は天才肌＞ Yahoo!ニュース 『南田南弁護士は天才肌』“朝日先生”久保史緒里、“南”芦田愛菜を貶める告発に激怒！ネット称賛「ヒーローすぎる」「泣ける…」 Yahoo!ニュース 今夜7話、ドラマPからコメント到着！ | トピックス | 南田南弁護士は天才肌 www.ktv.jp 関連写真 | 芦田愛菜『南田南弁護士』貴重な裏話 中学時代に実は…かっこいい人に「ひとめぼれ」劇中写真を披露 オリコンニュース 『南田南弁護士は天才肌』第7話（C）カンテレ 産",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-01T04:18:08Z",
+      "lang": "ja"
+    },
+    {
       "title": "宇树科技全国合作伙伴生态大会在四川成都举行 - 中国科技网",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaQWtXd2RWckJRMjh6ZTlpcXhtS0V1OWpRNXZKMUtidWhJYVV4MWV6YXZpQTBLSlNnMlozVjNMemtDeE8zR0Z6dzIxY1Q4cTZ5bWowVnRwUXBvNFVWdkRoUlFhODRfVWV2cm1YMGNFR0w?oc=5",
       "summary": "宇树科技全国合作伙伴生态大会在四川成都举行 中国科技网 奕境牵手宇树科技，具身智能商业化有了央企解法 凤凰网汽车 2026年四川省机器人产业发展大会在蓉举行30个场景发布9个项目落地- 中国日报网 China Daily 奕境汽车与宇树科技成为战略合作伙伴，推动“车-机器人”一体化产品落地 新浪财经 机器人扎堆上市！风口之上成都用场景资源发力 ThePaper.cn",
@@ -1300,6 +1541,26 @@
       "published_at": "2026-12-01T03:55:27Z",
       "lang": "zh",
       "t": "The 9th China Enterprise Forum Held in Beijing - China Belt and Road Network"
+    },
+    {
+      "title": "東証後場寄り 日経平均は引き続き高い 金融などには配当再投資の買いも - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DNllZMWg3aHFqNUF6Zm1yWGxZdU5LcDlFYzc0MWFzUERqU1kzemU4R2ZzTThJYWprbnMycHN0ZUZtdFoydWlBbVN5WHU1UUlPU05BYi1yVFotN1RrUW9OZDh2YUNkdGhVa190bQ?oc=5",
+      "summary": "東証後場寄り 日経平均は引き続き高い 金融などには配当再投資の買いも 日本経済新聞 日経平均反発、下げ幅の約半分を回復…上値追い続くか？再び失速か？ トウシル 日経平均VIは大幅に上昇、株価底堅いが警戒感緩まず(フィスコ) Yahoo!ファイナンス 東証続伸、終値で６万円を回復 半導体関連銘柄に買い戻し 沖縄タイムス社 東京株、６万円回復 ２週間ぶり、ＡＩ関連株に買い：ニュース動画：時事ドットコム 時事ドットコム",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-01T03:55:26Z",
+      "lang": "ja"
+    },
+    {
+      "title": "Three exams scrapped in six days: How the UPPSC quota ruling has become Adityanath’s poll headache - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObGptak1jd19LT3gxQUN2bEpMejdIOGdSbEF5dHNUUEROMURNUVV1WFpSQWtlc0tfRHNYSzYwdWlJMGJ0cnRmTEQ0VkVxQWgwTnc4ZjFsZkFFSnpIODRMLWpUemVXM21tTEEyT2R5NlFLUFJEdk54bGNGUEJ6Q0k3Wi1NVnpaN0s1VmxNdkVONGlEakpfaUxQdjA1QU5BbHJPb2ZJYmtZM29peEwweE5vOFFfU2hUdkRhMGxycm1icnNQamxLdVlQdVpPR2VjcGlIVEpWVnVVcXp5a2dHN2xuM1o1Tjk2cDZLZm1yeldpUmZOTU9nNi1sYzF3SksyQdIBhAJBVV95cUxPRXFvdTlIdFhXbk9udmEyaElDMlUxaEV3bDRxZjVfeXR3S20za3c5NjJiTFlGenVkUjlTaEVjUDFmdDkxLWdOa3dHWmZxbHJVLXRBMnRSMGxPU0FkeWc5WmxJdTh3UkxndUVoaHVfcVNyT21FZ3J6TjhhdDBrNkQ3QVdFUTBnNG9kV3Nvc2dNZmpJTjJIeHM1czhwa1doeEVDYXRWMWJZSmlMUWdkel8wMGRZbUNheVRyd05VQTF0M3RSQktWWXVCMTlJeUFOWWJwOEpkc3hLRXRiRXdraWhCMHNzVFZpRVFDLWJSYWIxVDdEMjN6elVLRHpVZ2phYWlscTlaMw?oc=5",
+      "summary": "Three exams scrapped in six days: How the UPPSC quota ruling has become Adityanath’s poll headache The Hindu UPPCS Result Update: High Court Orders Fresh Mains for 2025 and 2024, Cancels 2024 Final Result Drishti IAS UPPSC PCS-2024 result cancelled: Allahabad HC finds reservation",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T03:55:01Z",
+      "lang": "en"
     },
     {
       "title": "Beratung zum Welt-AIDS-Tag in Bochum - Radio Bochum",
@@ -1672,6 +1933,17 @@
       "lang": "ja"
     },
     {
+      "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - KTIV",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTUNtakpzV0tRQ3hGSVQ1MmFYYWlscFQ2ODZXaXlYS2F0Tm44OHU1WTNfb2Rjelh4QkJqVENwRVktYUdPU1VoczBVamN1ZldwaDhOX2FFQnRDSVA5WXRYRnBRZHYxTmoyVk11ZE9ZcjQxWjVUam0tbU1ERThUTV96Y0NRY0hheWI2dUhfcVdBaFp5SW1GNDdMT1lyMDU5MDUwd2EwNDFoQ2JMbEZhWmFXbA?oc=5",
+      "summary": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI KTIV",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T03:29:37Z",
+      "lang": "en",
+      "t": "尽管存在对人工智能的担忧，Anthropic仍以有史以来规模最大的IPO开始交易 - KTIV"
+    },
+    {
       "title": "韩国江陵发生山火 受灾面积近30公顷 - 中国新闻网",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tRDl4UnhWT3o5QnVvSmZJVzJQSVBLMzUyc0dDMVBQU0ljQVl3c2xjWmJialA0dUJNR2hadzlPWEdYVmZyWWJkQW9KX0tZY2RNNmtiQk1YeHhFMnNLdVU4cEVyWUlHYU16?oc=5",
       "summary": "韩国江陵发生山火 受灾面积近30公顷 中国新闻网 韩国森林火灾延烧22公顷，瞬时强风10米/秒，李在明：全力灭火 凤凰网 韩国江陵山火借强风蔓延 近500人紧急疏散 新浪网 韩国江原道江陵市发生山林火灾，李在明指示全力灭火，事故造成的人员伤亡情况尚不明确 Sohu 庆尚北道奉化一处山林起火……43分钟后扑灭- 阿视亚经济 아시아경제",
@@ -1908,6 +2180,16 @@
       "t": "UK Snooker Championship: Ding Junhui and Wu Yize narrowly win to reach the round of 16 - Xinhua News Agency"
     },
     {
+      "title": "Ramayana Box Office Collection Day 26: Ranbir Kapoor's Film Becomes Highest-Grossing Indian Film Globally Without China - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaWZ1bWVqeklYZ0xqbFhJeFY2T1hWMHpBX3BoRG16SVJxY0pVZDh3YkZZUlVBUUFLMHBjR2ZzTzhCYTYxcFVNa28xS3BVODdtdm9PWVpILTg3UklIbDhTUFJzS1dNVkxqSUVXNmJKb25wNXJIVkVYSW16TFpwZXlhYW1obHVwVWF2YTRWMEh0a0ZuTUk3Nld6ME1xSEl5TEh6U3VUd0doV29wRW5sUFR1eEIyV3libVZYX1ROa19aQ0YxUFhwVFdPcHZjdGx2bjBtOUxDOHl2QmtJcG5DZ0thRE9fR2pRVGlfTUs1YXpra2c1ak3SAfsBQVVfeXFMT29Hc09Idk1PSEZTT3Z4aU1mb1otWEo1cDJ6QW1NQ3dSTzJ5cGsyVzZHU2k0akVqTnRHME1TcjZxUU1aNi1TRHgyZmV5RTlpOGRIUG5ka1RsVGRNUmZSbm9DUEk3ZXR3ZC1nRnQzcGFYT3ZJSHhsYlcwMXZtN1E2cG1WR2xCeE85cFUtLV94aVNWV1k5UEpPcHI1b3ZGVGNCQklZZk5HLW1jRDljb093bFFZTFJ1MVJtcUV1YUdabkNLRGdydUJ1VGs1X3hpU1kzU0VhMlpKcURnWWhxeUhCQVBKZHdBWkc0dFRrZUg5Undta2g4Mld2RXl2U2s?oc=5",
+      "summary": "Ramayana Box Office Collection Day 26: Ranbir Kapoor's Film Becomes Highest-Grossing Indian Film Globally Without China NDTV Nitesh Tiwari's 'Ramayana' crosses Rs 1,850-crore mark globally despite slowing down Telegraph India Ramayana box office Day 26 Live updates: Ranbir Kapoor",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T03:06:39Z",
+      "lang": "en"
+    },
+    {
       "title": "Hochschule Hannover: Professor auf Campus lebensgefährlich verletzt - FAZ",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHc1NUJocnZ5aXpIaUNZNWl0OURRZEpXUUFBZUFMTlpPN0IweV9kdVRpZlBPal9pbFJndk5ka0hfUl9ScmdmeTQwUUx5Z3d1eE1zdjRnOGV1cXRVX1dzNjMwbVRvdnoxallkcUtXYXBLelZIa0FEdG9CbEZXdlVvRVFDY2xJcGFJOWxPLUJ2THF0ZXlUVFZtYVVKVDlTMWIwVkpyUDAtLU9RZEE5NHNfX3kydHpOWFhaT3loS1NiWTlrcWxfTlc2WnROTy12dmVyRjBN?oc=5",
       "summary": "Hochschule Hannover: Professor auf Campus lebensgefährlich verletzt FAZ Lebensgefahr! Uni-Professor (65) niedergestochen BILD Täter auf der Flucht: Professor an Uni Hannover lebensgefährlich verletzt Spiegel Hannover: Professor an Hochschule lebensgefährlich verletzt – Täter auf ",
@@ -1949,6 +2231,17 @@
       "published_at": "2026-12-01T03:04:00Z",
       "lang": "ja",
       "t": "“我选择了没有安装站台门的车站”“任何女性都可以”JR马喰町站女性被推下站台身亡 中国籍嫌疑人张雨轩（20岁）被逮捕 东京都警视厅 - TBS NEWS DIG"
+    },
+    {
+      "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - KPLC 7 News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUEYzRG1zalJPRnhHakJ4RVNST1pYaXdjbkdPOXFpZEY4X2xhNy03c2tUY29hMmZJdTV5TGtMZk9ST2QzQ01jc3FQaDJkZE9RcFVqTklmWGZkTTdyUmVDd294Mzd2Q3BnNF9QZjMwbjh4ejlNNkVDWWhERTlaRU94RGlnbWNwX1RiTUdFRm9hVGVVeTZGdEUwbWx3NmI0Uk5jVE1ldFM2b3IyRVVVVGlhTE9iUQ?oc=5",
+      "summary": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI KPLC 7 News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T03:03:45Z",
+      "lang": "en",
+      "t": "尽管存在对人工智能的担忧，Anthropic仍以有史以来规模最大的IPO开始交易 - KPLC 7新闻"
     },
     {
       "title": "深耕合规治理 守护投资者初心 海看股份荣获深交所信息披露考核A评级 - Sohu",
@@ -2921,6 +3214,17 @@
       "lang": "en"
     },
     {
+      "title": "Report: Less than half of WA young adults feel prepared for AI work - Tri-Cities Area Journal of Business",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUc1QVk0dUxrMnFBd20yVThZbjk2V21RdzBld0hzOWJpS1EzTTRqRUNTODUxallIVUN1VkpDVDlTdmYyWHA4ZXQ0RzhuUHNWZjM5SFNWWVNCOVAyMWpPSUZ1MlZyS0dRLXcwOEJZRnc5WmJuNEVRNGpIdVdHdFBwbVVESTVRaVlyNGNiWEpwdmJJMno3X2NwMldoRTVzbEZob1k3RUltR0paRUZUQU93VXp6NA?oc=5",
+      "summary": "Report: Less than half of WA young adults feel prepared for AI work Tri-Cities Area Journal of Business",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T02:00:00Z",
+      "lang": "en",
+      "t": "报告：不到一半的华盛顿州青年认为自己为从事人工智能工作做好了准备 - 《三城地区商业日报》"
+    },
+    {
       "title": "「ホームドアの設置がない駅を選んだ」「女性なら誰でもよかった」JR馬喰町駅で女性突き落とされ死亡 中国籍の張雨軒容疑者（20）を逮捕 警視庁（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96LTRVNElpVjFER1gzY2ZIc1pEZXJjSDR6ZzI5ODJUbDAzM0w5M3BFOU8xdGNMOS1tRmhld0c3SExqcUVHekY2Q3RsSFFSWlBFZi00M0VlRHRtMC1pM0tUelZqSGtzY0s0d3N4MlA0Z0Rlcng0ajhNR0tXZThZbkE?oc=5",
       "summary": "「ホームドアの設置がない駅を選んだ」「女性なら誰でもよかった」JR馬喰町駅で女性突き落とされ死亡 中国籍の張雨軒容疑者（20）を逮捕 警視庁（TBS NEWS DIG Powered by JNN） Yahoo!ニュース 「死刑になれば母親に会える」馬喰町駅で逮捕の中国籍男 「抵抗されない」と女性狙う 産経ニュース 馬喰町駅ホームで押され女性死亡、逮捕の中国籍の男「女性であれば誰でもよかった」「日本で犯罪を起こせば母親に会えると思った」 読売新聞 【速報】警視庁が突き落とし容疑の男の名前公表 47NEWS 「ホームドアの設置がない駅を選んだ」「女性なら誰",
@@ -3582,6 +3886,16 @@
       "t": "Estonia has closed all road border crossings with Russia - Xinhua News"
     },
     {
+      "title": "Delimitation Bill Parliament debate: Key developments on Day 1 - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYXRYWUdnOW01eDVQempxT1dRUng0T3pkR3pyaU13dlUyb1NHeldkeDNLZ0tSWW5qNXluRU5BdDBIdVFXbEZvTkZaTHdBOGRiU0Q4TzBCVmZ4WGFTQVItR19ITjZOUGxXaVItbjQ1cEpnQmpCUUY4c18wMU96LWNyekFRMUE0NjFMOHFtdmV6aDNtQ3hDYVJxZVlJVHlaeElOOWdtYmRPQXlod1JmNXBFZ0FiWnU0dzRFMEowSdIBwwFBVV95cUxPY0VDMHEyZnhVZURhWmNnck4yWkFNMWRjNFptVGFweTFUenAyUzU2S0kxZnN4QkpmOVBPcjhSczdwclYzcFJ4d1BQS3dfZU5mT3VWNlhVM2MwY0NhZDQtN0NPRG9TcmFUWVIzTkVPTkxQVmlPbzJsWlZELVM4RW11b19oeFhjSTRfSGFqc2Z2M1Nqam9pRjl0S0p1WUd5bUdVQi1GNDNRVDBoLWpWWDNscnBhOVJ6bWRRZzZscWJua05nNDA?oc=5",
+      "summary": "Delimitation Bill Parliament debate: Key developments on Day 1 The Hindu Special Parliament session on delimitation: Stalin told Congress that DMK would've supported Bills even had their alliance continued, says Kanimozhi The Hindu Not Necessary That Lok Sabha Should Reflect Popu",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T01:07:41Z",
+      "lang": "en"
+    },
+    {
       "title": "新能源重卡规模化应用如何推进？ - 央广网",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wUFJaSDlPSy1RWElrdWNVcWlZZkNkT3BLNnZIMFM1RGNXa3VaRnU3LUZ3QVFZTl9laHdPZUtMSTdrWW8wZUZqeXVzV0RuVnhzWEVSRU01NkdldTZSa2xfQWxlUTBTbjFRVU1xckRLWHNwak5RQV9VUg?oc=5",
       "summary": "新能源重卡规模化应用如何推进？ 央广网 四川已布局1万公里零碳公路运输通道丨开局向新见行动 新浪财经_金融信息服务商 答澎湃丨交通运输部：推动新能源重卡的规模化应用，开展第二批零碳公路运输通道建设 ThePaper.cn 新能源重卡单月渗透率超五成，交通运输部正研究制定保险扶持政策 Sohu 交通运输部：2026年1-10月新能源重卡市场渗透率达39.8% 汽车之家",
@@ -3634,6 +3948,16 @@
       "published_at": "2026-12-01T01:04:14Z",
       "lang": "de",
       "t": "总统选举：马克龙禁止特朗普干涉法国竞选 - 世界报"
+    },
+    {
+      "title": "Watch: Cargo ship carrying gas cylinders explodes in Colombia, 15 injured, six missing - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWEhqWTVKajE3NFZYV1ljaGZWQ3REdDBmUElPVnJ6YkJfcTFQOEVqanhkc0ZmTG5zWjJGZ3pyVVhSc3dwcTF3MDFYQjVfRDJrcUVRZzN6aTlfTFVqalRnYzcxSW5DMmFBdFQ5anZWckszY3ZQVmhxRzdLM1hyLXNTQUpHS1hId0M0T0tFNDF3M21rd1BTZWxxcXpWV0x3RG14bU9WN2diMW5EeV8xcXBGdmFHSGtDd0RXd1VaTHpQZHV4bG1Lc2c4UWlCTGJTTGhRY1NibjJyQWJIU3FGSVAzanhXTnZnZ3l2Nk56R0MtNnhXclgxVExpbQ?oc=5",
+      "summary": "Watch: Cargo ship carrying gas cylinders explodes in Colombia, 15 injured, six missing The Times of India Six missing, 15 injured in explosion on Colombian cargo ship The Hindu Colombia Cargo Ship Explosion Injures 15, Six Missing Utkarsh Classes At least 5 killed, 15 injured in ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T01:04:00Z",
+      "lang": "en"
     },
     {
       "title": "読売テレビ・諸國沙代子アナ、第１子妊娠を報告 今年９月に阪神ファンと結婚…ミス東大、「しょこたん」愛称の人気アナ - Yahoo!ニュース",
@@ -4083,6 +4407,16 @@
       "t": "2026年11月27日至12月1日，印度对新西兰巡回赛第二场测试赛，克赖斯特彻奇 - ESPN印度"
     },
     {
+      "title": "As Congress, DMK trade more barbs, why Manickam Tagore is Target No. 1 - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTc1MHAxa29xVUxqdHR1Y2FyS2lsR293bGpHLW5NZlR1ZGZyQ2tUcXRRQ0dHRUQzdERCQWpEVEZVNy1TMlUxWTh2Z0xKTEpZaTd2VmhJS1NLMWdSczB5UWVrdVJINFBYSUxlZWlQQjNDZkU1cmxTUlQ2dXZoRlVTQ1RnTE9rcTdacHo0b0tIX0RZaEl5N3BSc1EtVE9nTndaeFhRazJxaUlhUzRLN3Y0TdIBtwFBVV95cUxQMFY0UXZkZzljV2EwOXVXczJVdTk0cFJPMnN5akMxMk5DelFoOXhqSkY5VE9NbWlIbTZGN1lpSUt3cUFITkttRDVIYV9uMDc3bFZIOXFmQWJWLXpNY2JyOGc1YVZUY2VyckUxLVdBOW1wdzZtY09oUllBN3dZY2xNMjJENmd2d3RoOFZMZGo4ajh2dWtETE12R1BoVXdCNWEyWlY5RG1QWWFNSDBlMERyU3pHaEF4MFE?oc=5",
+      "summary": "As Congress, DMK trade more barbs, why Manickam Tagore is Target No. 1 The Indian Express Delimitation Bill LIVE Updates: Lok Sabha Resumes Proceedings Ahead Of Delimitation Bill Voting Today NDTV DMK to maintain equidistance from BJP and Congress The Hindu DMK MP Dayanidhi Maran",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T00:44:07Z",
+      "lang": "en"
+    },
+    {
       "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - ABC7 WWSB",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR3d1UEJPRHdielN6ZWI1UmRUcTU0TU9fMjhHVXNTNDFwVFc0dXRvNDF3TWVRTm5iRkdkYWxULUhwNmN3c3FIQkdTQXRBUGxzeFNuYmVXbFNqMldLTTEtV0FCYU5uYnREVG1mZEk5UEdsLVR6RFotRVc0RzNfRDYtTHJXZTl0Y0F0Y29iZWo0VVItUndBUV9NSTA4SXdJMFF0blpkelpQa2ZVcXpFb29Rdkc0VkpEbmtQ?oc=5",
       "summary": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI ABC7 WWSB",
@@ -4439,6 +4773,16 @@
       "published_at": "2026-12-01T00:26:15Z",
       "lang": "en",
       "t": "尽管存在对人工智能的担忧，Anthropic仍开始进行有史以来规模最大的IPO交易 - WSAW"
+    },
+    {
+      "title": "遭美国制裁的国际刑事法院首次审判前国家元首 - 华尔街日报中文网",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNbXJzSm40c05XNlhwRXdIREhqZEhQUjE5U0pEdkdZUlZFTks3X3ExOHVuYmJ5OUhaSWJibllVR1VPelBaUW5UVjJoLWJ2cksyT2MzWG1IOEp2M0RRdG1GNm1NNXFYSFBseGh6MFR0WGkyTWV3SGlfNU5VYU9VTklPQ3ZXT0hKTHVIZDJrUmdzaXJKZEpPblJMcjFNRWdQY09xbkItblR5YzhaNVJWRVBpd1UwbTM3eXhUV1FBY1hwdk51ODFOVXZsVm84Y3JEZm1yTDY3bWxhZHpOcGtJQ1FTZnZjX0ZnZlNVU3lrVXg4QWtGdW9XTGtnckFhaUNHLTFhY2VwYVhyUjRTak43T1lVMHduSEF2aTl5Rll1RHZlT1dROEVES3VTTEwzNnZrRTgzQV85VnNGck9EYzlQOGxFaFExS2wxSVRrMFE?oc=5",
+      "summary": "遭美国制裁的国际刑事法院首次审判前国家元首 华尔街日报中文网 菲律宾前总统杜特尔特为何在海牙受审？ BBC 菲律宾前总统杜特尔特在国际刑事法院的庭审中拒绝认罪 美国之音 杜特尔特女儿：让一个81岁的老人这么做不公平 呼吁远程参与庭审 中华网 菲律宾前总统杜特尔特在国际刑事法院出庭受审，对全部三项指控均表示不认罪 凤凰网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-01T00:26:00Z",
+      "lang": "zh"
     },
     {
       "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - WBAY",
@@ -5518,6 +5862,16 @@
       "t": "Macron urges Trump: Don't \"interfere\" in the French presidential election - The Observer"
     },
     {
+      "title": "How East Tennessee hospitals use Artificial Intelligence - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakxjWlVjeUNsaHBMajFrVWZTMk83REhLak0wdjNYZ1VpMjhHQklIaURSek9qckJaY2dWYzVZMFJpb2EwZ2M2UTJ0Q1RxejFWNVNKRDFEQUQxQWxCOGhpOUpfaW10akVSbzR5cXNRUUJFSkpmNUNLU3VrczZMVldDTTdrdDZ6dlQ0VUxWUnc1WGFOZldtNUJwTFVPUk9tZw?oc=5",
+      "summary": "How East Tennessee hospitals use Artificial Intelligence Yahoo",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-11-30T23:36:06Z",
+      "lang": "en"
+    },
+    {
       "title": "Nvidia and others unveil plans for AI factory build-out in Israel - WTKR",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU2F6OVY4UGQtSXNrWnY1cXpTSkdpdEdudkt3UkpjQ2lPQWxZb3pXSnYwRld3MVUzdmVjS3hjUUtKWVVobk8xRFRfV215NnFuYlBDZVd1Z1dZWUJNbTBkaGFWb2M0RkJwV1h4V2N2WWN6d3ZxcGdLRXkta2EtMUpvQXBXeGhpdExHUmxnY19YUWhsekk2NnhoWjB4QktXbUNfWHZjTWs5Vm5iRi1BdmtPdXJoWkZwOXVLbkE3OTVDNDVPWHVMV1E?oc=5",
       "summary": "Nvidia and others unveil plans for AI factory build-out in Israel WTKR",
@@ -5940,6 +6294,16 @@
       "published_at": "2026-11-30T23:10:00Z",
       "lang": "zh",
       "t": "China Issues Ethical Guidelines for the Development of Intelligent Robots - Eastday"
+    },
+    {
+      "title": "奥运冠军张雨霏，拟任江苏省体育总会副会长 - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uNzB0VGNlQzJJZGRkUzVENFpPOE1RVmQ4NVkxWXplWWRSbHJzc2Nwa3lLOWdYbU04bmdwdXpmWmdFRDMwOWpCanlaZnZLcGVYTUM5Rmg0S0owUQ?oc=5",
+      "summary": "奥运冠军张雨霏，拟任江苏省体育总会副会长 上观新闻 张雨霏，拟任新职 凤凰网 奥运冠军张雨霏拟任新职，本人回应 观察者网 张雨霏拟任新职 出任江苏省体育总会副会长候选人 中华网 拟任江苏省体育总会副会长，张雨霏赛后回应：有助于完成角色切换 新浪新闻_手机新浪网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-11-30T23:09:00Z",
+      "lang": "zh"
     },
     {
       "title": "国际新闻早知道丨特朗普称以组阁前不应打击伊朗 爱沙尼亚关闭所有与俄公路边境口岸 - 央广网",
@@ -7088,6 +7452,16 @@
       "country": "DE",
       "published_at": "2026-11-30T22:00:00Z",
       "lang": "de"
+    },
+    {
+      "title": "NHKドラマ10「会社員」今夜最終回、主演の吉田羊「とっても楽しかった！」 - ナタリー",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rQ0tvd2tsNVc5bVFBX3lvYi1yMFRSaUQ2Y3VNRHVKTDhLX2FCcktUMUdEOEx2bTVpTzlFS1NmQUZXbS1kZzYwYWt3QQ?oc=5",
+      "summary": "NHKドラマ10「会社員」今夜最終回、主演の吉田羊「とっても楽しかった！」 ナタリー NHKドラマ10『会社員』今夜最終回 前川泰之が感謝「こういうことがしたくてこの世界に入ってきたな」（オリコン） Yahoo!ニュース いよいよ最終回！出演者の皆さまからのクランクアップコメントが到着！ - ドラマ10「会社員」お知らせ - 会社員 NHK オリコンニュース：［今夜最終回］NHKドラマ10『会社員』寺田役の加藤清史郎、視聴者へ伝えたいこと［全文］ 毎日新聞 『会社員』は正しさだけでは生きられない“私たちの物語” 上田明子CPが吉田羊に託したもの リアルサ",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-11-30T22:00:00Z",
+      "lang": "ja"
     },
     {
       "title": "Anthropic has found a theoretical way to crack advanced encryption - Texas Public Radio | TPR",
@@ -9407,6 +9781,16 @@
       "t": "人工智能不仅改变了商业。它还揭示了您个人数据的隐性经济价值 - Entrepreneur"
     },
     {
+      "title": "03:31:49【国际原油期货结算价涨跌不一 WTI原油期货主力合约11月份累跌超19%】 - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lclNMQkQ1QnNVSVlwVVVTUU5JWnktZ1kzT2VjQlFVTU0zSHk3WjF3OFcyRTNvcEFFUWVuODNwUHVrV0RsQUMtRw?oc=5",
+      "summary": "03:31:49【国际原油期货结算价涨跌不一 WTI原油期货主力合约11月份累跌超19%】 财联社 原油：油价录得6月以来首个月跌幅 中东原油出口持续回升 新浪财经 11月大宗商品全线下挫 供需故事同步熄火 中华网 增长担忧阶段性见顶，油价企稳背后的宏观逻辑 同花顺 伟伟道来 | 三股力量阻止油价下行 Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-11-30T19:31:49Z",
+      "lang": "zh"
+    },
+    {
       "title": "衆議院の比例代表「31議席」削減法案が特別委員会で可決 議席配分「修正サン・ラグ式」に変更など盛り込む きょうにも衆院通過へ（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1X1k3S1pWXzN1YTdETDNhbkllZ3RQQUpPYzF2VkNuNldkbGdhQ0UwLWRDajVNRVd3Z20zdXgzS0FyUkVDa3ZMcjJyTFhueUFIdDd2WmNIV1hxLTIxdDN2Y1FlTWpuekI1aGtuWUZKVG5tSmc3NkYxZWVqSHRSLXc?oc=5",
       "summary": "衆議院の比例代表「31議席」削減法案が特別委員会で可決 議席配分「修正サン・ラグ式」に変更など盛り込む きょうにも衆院通過へ（TBS NEWS DIG Powered by JNN） Yahoo!ニュース 衆議院の比例代表「31議席」削減法案が特別委員会で可決 議席配分「修正サン・ラグ式」に変更など盛り込む きょうにも衆院通過へ TBS NEWS DIG 比例３１削減法案 強行可決/塩川氏反対討論「民主主義壊す」/「政治とカネ」こそ決着を/衆院特委 | しんぶん赤旗 日本共産党 「民主主義壊すな！」「反対！」と大音量のヤジ 議員定数削減法案の可決前後に飛",
@@ -10013,6 +10397,17 @@
       "published_at": "2026-11-30T18:47:10Z",
       "lang": "en",
       "t": "基伦·里吉朱深夜召开记者会。拉胡尔·甘地带着一个选区重划问题走进会场 - NDTV"
+    },
+    {
+      "title": "Bethesda Shows Off the Retro New Logo and Animation That Will Roll Out in Its Future Games - IGN",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMXlNUXpsZkNwWU9OLWZlVXhvTjR1MGVFWUxmMEtPUS16VkxUR2dFeGpaMG05dUpxVFBpWWlMeEFZUm0yaWFWSHZpSERYTURmVzYwcExSUHFwemcyWV9HTFByTWpzd09OcXU4T19YYlJ3UFQtQmxTYmVkLUdfaVozV0hWUkJxbGpFRk12ZFVIV3RoTExGdTdzQjBwRQ?oc=5",
+      "summary": "Bethesda Shows Off the Retro New Logo and Animation That Will Roll Out in Its Future Games IGN Microsoft Rebrands Zenimax into Bethesda Softworks, Absorbs IP into Xbox TechPowerUp It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax Polygon.com Bethesda’s Parent",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-11-30T18:46:07Z",
+      "lang": "en",
+      "t": "Bethesda展示了将在未来游戏中推出的复古新标志和动画 - IGN"
     },
     {
       "title": "'Ramayana' box office collection day 26 Vs 'Gunmaaster G9' and 'Yeh Prem Mol Liya' day 4: The Ranbir Kapo - The Times of India",
