@@ -1,8 +1,52 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-01T08:30:46Z",
-  "total": 1359,
+  "updated_at": "2026-12-01T08:45:29Z",
+  "total": 1381,
   "items": [
+    {
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "source": "BBC Technology",
+      "category": "科技",
+      "country": "UK",
+      "published_at": "2026-12-01T08:40:34Z",
+      "lang": "en",
+      "t": "Anthropic表示，它在加密技术中发现了理论上的弱点"
+    },
+    {
+      "title": "Auchan tests AI-enabled operations system at Bordeaux-Bouliac in France - Retail Insight Network",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOamJIeGwtWWV1eURiR2VObldEdFhtVVNkSE9wYXRhN0tnWVpzU3Qwa3RmMzZyUk5NTzlxWE8tM2JXd2hMUTNITFhEdmdqUGVlRklsaUtOMXJMN3hYcWNEUjYydkR4WVlRc2RrWlVEVmdmaWtsdjlJYzVZckh0MFNmZld2b0o0bnZWZ3dIMGUtblMxZlN4VkFMTjZPNy03dw?oc=5",
+      "summary": "Auchan tests AI-enabled operations system at Bordeaux-Bouliac in France Retail Insight Network",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T08:39:47Z",
+      "lang": "en",
+      "t": "欧尚在法国波尔多-布利亚克测试人工智能赋能的运营系统 - Retail Insight Network"
+    },
+    {
+      "title": "Stiftung Weltbevölkerung warnt vor Rückschritten im Kampf gegen Aids - Evangelisch.de",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSjFfcWM4NS1WaExkS0JzdkhXNEhnYUI4Y1NWQkNreUt0UUV2U3gxNHpUWUVRSlFENWR0WF9yQ0NCbm5qZ2Z0eW1xdlRLWmJWWDZZWmtHZUVlM2RvbnpxRVlHNzZLdjBvT1ZIQ2hHNXBfZmlzY2t5UnhpY2diVTN6dVBRM1Q3MUFsbm4wNFFzcUpFVF82eHgxaEsyX1lJNS1BaFpZaWJGNndJWXpWLVRhZjFENUpKQTRldFFNNjFHUVg?oc=5",
+      "summary": "Stiftung Weltbevölkerung warnt vor Rückschritten im Kampf gegen Aids Evangelisch.de Afrikas HIV-Versorgung gerät durch Finanzierungslücken unter Druck DW.com Welt-Aids-Tag: Fehlendes Geld und mangelnde Aufklärung - Aids in Afrika STERN.de Unterfranken: Hoher Bedarf bei Tests und ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-01T08:36:46Z",
+      "lang": "de",
+      "t": "世界人口基金会警告：防治艾滋病的斗争可能出现倒退 - Evangelisch.de"
+    },
+    {
+      "title": "Estonia closes land border with Russia; Zelenskyy says Kyiv and other Ukrainian cities braced for attack – Europe live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "summary": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months Good morning. We are restarting our live coverage of European news after Estonia closed its border with Russia following covert sabotage operations it blames on Moscow’s spy agenc",
+      "source": "The Guardian World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-12-01T08:36:04Z",
+      "lang": "en",
+      "t": "爱沙尼亚关闭与俄罗斯的陆地边界；泽连斯基表示基辅和其他乌克兰城市已做好应对袭击的准备——欧洲实时报道"
+    },
     {
       "title": "Re-architecting inpatient specialty consults with AI to improve access and capacity - Nature",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zQWZ4ZS1tbjFsZTRyYXJoVk9PUFZvN0djeHZJSGU3dVI1cTY1OVFLRUlrQ19KZVQ1RU1vZE9sQUIyc1lodVFqU2pncUV3clpkeTdOTHAxa0d5ajRKSEdn?oc=5",
@@ -11,7 +55,8 @@
       "category": "人工智能",
       "country": "US",
       "published_at": "2026-12-01T08:23:27Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "利用人工智能重构住院患者专科会诊，以改善就诊机会和接诊能力 -《自然》杂志"
     },
     {
       "title": "World AIDS Day: Health Minister J P Nadda highlights over 89% decline in AIDS-related deaths since 2010 - News On AIR",
@@ -21,7 +66,30 @@
       "category": "头条",
       "country": "IN",
       "published_at": "2026-12-01T08:20:34Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "世界艾滋病日：卫生部长J.P. Nadda强调，自2010年以来，与艾滋病相关的死亡人数下降了89%以上 - 全印度广播电台新闻"
+    },
+    {
+      "title": "Hoonartek Wins Google Cloud Partner Excellence Recognition, Strengthens Momentum in Enterprise AI - AiThority",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdnBJTXh4ME44ZnZEVnUwbjdRQ2xVLVVjWDU1b1lIaThzQkF1UTdyMTlBS3BRYUljR3p1U1pKb1hoNjFRTWxhWDViUzZybW81Z3FIeUdnQ2wtMjVxZjlxT3dHeEFXSThtTlUzQ0pOMC03T09YTGNXbFhMUkpfVUk3dlIySUlSNldHVDU1cHFleDVfcmZnVW1PT3hpRGRHRFA2TElMT29nNkVGZWFzRnQyMlNyWHZJN0VlWW1ndWluVVpacHlOeDBDT0ZDZzJiRjQtMlE?oc=5",
+      "summary": "Hoonartek Wins Google Cloud Partner Excellence Recognition, Strengthens Momentum in Enterprise AI AiThority",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T08:12:02Z",
+      "lang": "en",
+      "t": "Hoonartek荣获Google Cloud合作伙伴卓越奖，在企业人工智能领域势头更强劲 - AiThority"
+    },
+    {
+      "title": "eMazzanti Technologies Launches The Executive Edge Masterclass Series for Business Leaders - AiThority",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS1FzcEtyTXZOaDRDMEY0dl9EaXJfc1RaQ3E1VjdUb2VlQTZjLWtlTUNveWREcldoaTNEY2FSeWNiUmRhZ2daSm9Eb3pfS0xQV2l0Q2pCVTB0Tzh5bzZtUHgzZFAzdHo0Z0xubHpsOWo1bUZ6X3BLeXNBTDB5M2EyZzRVWGFRQlZBVjl6akRwbHZMcVRydkJMQzgtOGFYUzVxOGRQYWVLbGo1eDNKUF9NUWI0bnFfNV84bXY2SktaV2cyOEVQLTQ1VDlR?oc=5",
+      "summary": "eMazzanti Technologies Launches The Executive Edge Masterclass Series for Business Leaders AiThority",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T08:06:30Z",
+      "lang": "en",
+      "t": "eMazzanti Technologies为企业领导者推出Executive Edge大师班系列 - AiThority"
     },
     {
       "title": "『ミスFLASH2027』グランプリ3人が伝統の白水着でお披露目 「レースクイーンで経営者」「湘南生まれの新星」「一輪車が特技のアイドル」と個性派ぞろい（オリコン） - Yahoo!ニュース",
@@ -96,7 +164,8 @@
       "category": "头条",
       "country": "CN",
       "published_at": "2026-12-01T08:00:00Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "Xi Jinping: Speech at the Symposium Commemorating the 140th Anniversary of Comrade Zhu De's Birth - People's Daily Online"
     },
     {
       "title": "取引先５６社に無償で自動車部品の金型など保管させる、マーレジャパンに支払い勧告…５０年以上保管させたケースも - 読売新聞",
@@ -170,7 +239,8 @@
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-01T07:40:00Z",
-      "lang": "de"
+      "lang": "de",
+      "t": "“Wetten, dass..?”的更多嘉宾已确认 ZDF 宣布考利茨兄弟首秀将有“惊喜” - 《每日镜报》"
     },
     {
       "title": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks - The Globe and Mail",
@@ -202,7 +272,8 @@
       "category": "头条",
       "country": "JP",
       "published_at": "2026-12-01T07:36:42Z",
-      "lang": "ja"
+      "lang": "ja",
+      "t": "【阪神】上林诚知在加盟记者会上突然宣布结婚：“我跟妻子商量过了。”同时公布了背号51。坐在旁边的藤川球儿监督也感到惊讶：“我一直在期待着。”（体育报知）- Yahoo!新闻"
     },
     {
       "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
@@ -223,7 +294,8 @@
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-01T07:35:00Z",
-      "lang": "de"
+      "lang": "de",
+      "t": "访问梵蒂冈：默茨为教宗利奥带去一把兹维列夫的网球拍 - 《明镜》周刊"
     },
     {
       "title": "食品スーパー苦境 25年度3割赤字 - Yahoo!ニュース",
@@ -235,6 +307,17 @@
       "published_at": "2026-12-01T07:34:55Z",
       "lang": "ja",
       "t": "食品超市陷入困境，2025财年亏损30% - Yahoo!新闻"
+    },
+    {
+      "title": "From Systematic Evidence to Machine Learning: A Five-Gene Plasma Signature for Colorectal Cancer Detection - EMJ",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMEV1N05SVDNQOW9FTEM5c2F0bUVQc2ZOYW5xVHFSZnlLSFRSdC1ocTNBa3J2bU9CYm9OS2s3STJFd3ZIS3I0RDlJUFZLSF9jUDZyUGVqSU1EMFdCYlBCVTNHNEItcWp5RWd3SW5nT0FxZjNLdTd6NnMxRWpNcU5Oa3pxR3hyZnNfeXl0NkE3d0xIeU9yNkxmeTF1elZxbV9NQ0NneXZIX0UxbmxpT1ZLcExkWXlQMkFLTy1NTkdWaERyVklNUjZGZUNnY0JnaVh3a3EyT3ZlcWg4b3VmQXJ2SVNpU1ZITFUxTlBHNnRkWGRuU2ExVTFxSG5R?oc=5",
+      "summary": "From Systematic Evidence to Machine Learning: A Five-Gene Plasma Signature for Colorectal Cancer Detection EMJ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T07:34:54Z",
+      "lang": "en",
+      "t": "从系统性证据到机器学习：用于检测结直肠癌的五基因血浆标志物 - EMJ"
     },
     {
       "title": "Safety of Helicobacter pylori Eradication Therapies: An Analysis of 59,000 Patients from the European Registry on H. pylori Management (Hp-EuReg) - EMJ",
@@ -266,7 +349,19 @@
       "category": "头条",
       "country": "IN",
       "published_at": "2026-12-01T07:33:52Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "《Jo Bachay Hain Sang Samait Lo》：巴基斯坦要求Netflix封禁印度内容，以牙还牙——BBC"
+    },
+    {
+      "title": "“词元、手搓”入选2026年十大流行语 - 中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hWWc3SDhfNnJHVHlLZUhNT3MtX2tBUUlvekZ1RElwZEltSjhWNXY1cXMwamEyamxMTWZoMm9CQ2VMNkdBNkEyN29QbjZGTG9SVFFRQ2dtWDh2dnh1S2dMRzlQZ1ViQXhha19fTmZET2E?oc=5",
+      "summary": "“词元、手搓”入选2026年十大流行语 中国科技网 “词元”“夯爆了”入选2026年十大流行语 新浪新闻_手机新浪网 “token”当选网易有道词典2026年度词汇 同花顺财经 AI占据半壁江山！2026年十大流行语发布：词元、夯爆了、不烧心等入选 驱动之家 夯爆了、不烧心、大结果...2026年十大流行语出炉 ThePaper.cn",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-01T07:31:08Z",
+      "lang": "zh",
+      "t": "\"Token\" and \"Hand-kneaded\" Selected as Two of the Top Ten Buzzwords of 2026 - China Science Daily"
     },
     {
       "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
@@ -341,7 +436,8 @@
       "category": "头条",
       "country": "CN",
       "published_at": "2026-12-01T07:25:36Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "Xinhua News Agency Authoritative Bulletin | \"Chinese Cuisine\" Successfully Nominated for World Heritage - Xinhua News"
     },
     {
       "title": "Thames Water's lenders submit last ditch rescue plan",
@@ -398,6 +494,17 @@
       "t": "49人队大获全胜，让海鹰队陷入困境 - NFL第12周"
     },
     {
+      "title": "Most Asian stocks rise as traders build on tech rebound - Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWkdSSzRUaG9CV1Etdnl3dHJxM2Nic0pOMmdTSmJCa21zYl9CeHY5OHpCN0htRjR1M3NtS2tUN1ZKZXVoTzVKSUV4aktQQlFsLVlKU1FVeFY3MVdObU1GVTIxUVRWQ2dzR3NDNy00cHRkOWQ4MDhtMjZjTHg3OElEdkVCYnpVdw?oc=5",
+      "summary": "Most Asian stocks rise as traders build on tech rebound Yahoo Finance Singapore",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-01T07:20:00Z",
+      "lang": "en",
+      "t": "随着交易者看好科技股反弹，大多数亚洲股市上涨 -  雅虎财经新加坡"
+    },
+    {
       "title": "North Korea’s Kim Jong Un travels to China for first state visit - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjdIUUxUQzIzTnNRUzdOVjdPZ3VGaTc1UzFhdjZ2MU5CU1g1MGJBTG5ZdDZlMEJlcmNwSnBSYnhSNnBFckRwR29VVG9XSWdVN0p6XzExOEw4Rk9ZWTJtS2NnRDB1eHhrMGNBaC03cm94N3F0b25PNVNGT2RDaDB1T29sTDBmWmd5RFYyMEZQUWNaRmNRQ011a3k0UkVtR1VfNUpiVUxR0gGrAUFVX3lxTE91N3ZXbFFzRGlzUGprQXEyUlhlUVdvYzY3d1R0bXM2M2M2Qkg0N2V4STVPVkZzRU5EbnUyVVRzUnVELW5UYTBIdUpGdUZQWm5PS0RwZVRicWtVWG9VWVZmS3UwcnFYTHE4X0hVZHFYQ1lQN09faHFYUGtPZ0hxTE42VThTQ0owUUZ4NjRMLWppbUNDbXdEZGN3cjBNZGRtcTRnMUFyVG03Mjctdw?oc=5",
       "summary": "North Korea’s Kim Jong Un travels to China for first state visit Al Jazeera North Korea's Kim Jong Un heads to China for first official state visit BBC Kim Jong-un arrives in Beijing on armoured train for first state visit to China The Guardian Weeks after ghosting Trump, North K",
@@ -416,7 +523,8 @@
       "category": "头条",
       "country": "JP",
       "published_at": "2026-12-01T07:18:08Z",
-      "lang": "ja"
+      "lang": "ja",
+      "t": "金正恩以国宾身份抵达北京 - Yahoo!新闻"
     },
     {
       "title": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks - The Motley Fool",
@@ -470,6 +578,17 @@
       "country": "IN",
       "published_at": "2026-12-01T07:13:19Z",
       "lang": "en"
+    },
+    {
+      "title": "トランプ氏、イスラエル野党党首と初の電話協議 政権交代見据え - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PUDJzRUh1VFJDbEswZ0RDb181Z1RUMUx2bi1CMDRBZWVRYmJaQ3lHUk9MeGNpN1p2WWxVVEt6V3NJUmRwUTRVc1BIOXJuSm9DZURmQWptT1BFY0tZVlVfdzdCNGVCdnJSZU1RLQ?oc=5",
+      "summary": "トランプ氏、イスラエル野党党首と初の電話協議 政権交代見据え 日本経済新聞 元参謀総長とトランプ氏が電話 イスラエル、組閣期限前に（共同通信） Yahoo!ニュース ネタニヤフ氏、今週中のイラン攻撃への支持を政敵アイゼンコット氏に要請 情報筋 CNN.co.jp 警察が追跡の乗用車が交通事故、現場から逃走 佐野署 下野新聞社 ネタニヤフ氏の首相輪番の組閣提案、アイゼンコット氏が受け入れ拒否 [イスラエル・パレスチナ問題] 朝日新聞",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-01T07:11:44Z",
+      "lang": "ja",
+      "t": "特朗普与以色列反对党领袖首次通话，着眼于政权更迭 - 日本经济新闻"
     },
     {
       "title": "\"Riesige Schnittmengen\": Berliner SPD-Mitglieder trommeln für Bündnis mit Linken - n-tv.de",
@@ -729,7 +848,8 @@
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-01T06:40:15Z",
-      "lang": "de"
+      "lang": "de",
+      "t": "汉诺威应用技术大学：教授身受重伤，生命垂危——凶手在逃 - 《柏林晨邮报》"
     },
     {
       "title": "Canada says it was victim of 'AI-enabled' cyberattack - Le Monde.fr",
@@ -774,6 +894,17 @@
       "lang": "zh"
     },
     {
+      "title": "Borussia Dortmund: Bedient sich Krösche beim BVB? - Fussball Transfers",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQTJUTVloUUp4WS1Ma015V1ZLeUpLa0pORUJTVUdaeVJiUnZONEUzcjlpQlAzbWFRQ251OXAwSkF4dW5oTjcySDZpX3owM3dPRTdpemo0eklfWUROYzc1T1Y2Yzk3SzZ1blZZRHZmMmdFY0x2WVE1V05RbGdxNll0VER5ZHIwdW9fVU82cGJ3?oc=5",
+      "summary": "Borussia Dortmund: Bedient sich Krösche beim BVB? Fussball Transfers Eintracht kassiert Millionen: Krösche wird Fußball-CEO bei Milan Kicker Hessen: Fix! Ehemaliger Eintracht-Sportvorstand Markus Krösche wechselt zur AC Mailand tagesschau.de News zu Eintracht Frankfurt ➤ Krösche ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-01T06:36:30Z",
+      "lang": "de",
+      "t": "多特蒙德：克勒舍会加盟大黄蜂吗？- 足球转会"
+    },
+    {
       "title": "North Korea unveils AI chatbot, but puts ideological control before innovation - Radio Free Asia",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42SmtuUGhBOE10d3FVVUxtNVJKODFoajlQa1BvZzlKaEtlbDB1MnRNLV9HcndsVGdtRVBJRDROWmxEWmxTWlBfanFSMGJJMmtBNERYVElpQzlBckgxTGhKVGs5UnJEVGFxa2FXSXhfSE5naHBibXh0SA?oc=5",
       "summary": "North Korea unveils AI chatbot, but puts ideological control before innovation Radio Free Asia",
@@ -813,7 +944,8 @@
       "category": "头条",
       "country": "JP",
       "published_at": "2026-12-01T06:30:00Z",
-      "lang": "ja"
+      "lang": "ja",
+      "t": "“我买了两种颜色。”优衣库的“毛衣”从3990日元降至2990日元！ “轻盈保暖”“非常适合办公室休闲装”“穿着舒适，非常实用”（Netorabo）- Yahoo!新闻"
     },
     {
       "title": "伊藤園、今期経常を2％上方修正、配当も4円増額 - 株探",
@@ -826,6 +958,17 @@
       "lang": "ja"
     },
     {
+      "title": "ソフトバンク牧原大成 年俸2・8億円の2年契約でサイン「福岡で終わりたい思いが強かった」（スポニチアネックス） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOOXdtb2hDNnVlRDFNdVZBd0FoanZJNDRTazVlNjhwZ0pYc1diN2R6a1JNWE9TSkxGVXlvSmp5MWNtTzdIeGFjOVM3aTJBcS1DdzN0ZFpMSmVUQm9vbU1CZGktVTlVS25fNERMMy1OZmt5VzhBX3JRTXBDandkWkE?oc=5",
+      "summary": "ソフトバンク牧原大成 年俸2・8億円の2年契約でサイン「福岡で終わりたい思いが強かった」（スポニチアネックス） Yahoo!ニュース 近藤は５．５億円 プロ野球（時事通信） Yahoo!ニュース 牧原大成の本音「もっと早く終わると思っていた」 2年連続ベストナインも変わらぬ危機感…明かした今年唯一の“心残り” 鷹フル 【ソフトバンク】来季７年契約５年目の近藤健介が現状維持で契約更改 来季は143試合出る 日刊スポーツ 鷹・牧原大成、新たに2年契約＆年俸大幅増 FA権行使せず残留「金額よりも福岡で」 au Webポータル",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-01T06:25:27Z",
+      "lang": "ja",
+      "t": "软银牧原大成以2.8亿日元年薪签约2年合同“我非常想在福冈结束职业生涯”（Sponichi Annex） - Yahoo!新闻"
+    },
+    {
       "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline - Yahoo News New Zealand",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUYxSEZxekZOZjVqeU5zVUdXalJXczNmUTFRVXA4OHFLR19Xd0s4UGhJY2R3QVdiRUZ3d3A5a1hwRk9JMU01ZXNDRFRYOVRwWGdSX2RtTVZkVmVlWEpZTEx3NUJoOHoxZmZSWXVhcjN3aWtOWmNZekFLOWlKcEZzbXFHaw?oc=5",
       "summary": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline Yahoo News New Zealand",
@@ -835,6 +978,17 @@
       "published_at": "2026-12-01T06:25:00Z",
       "lang": "en",
       "t": "加拿大发现疑似人工智能辅助的网络攻击，并警告一些服务可能中断——雅虎新闻新西兰"
+    },
+    {
+      "title": "December 2026 stargazing round-up: Christmas Eve supermoon, morning planets and the year's best meteor shower - BBC Sky at Night Magazine",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PaENySkp4Z2F1X3F0TUJKUHFzT3FBbGkteFktR0dBTFJ4Q1lGb2tkWHFaWWZ0ZU9qR2J5TER6UWFlY1RnSzZHWGpuczg5a0o1NW5RdzJSemdvR1E4ZWJVOVNKUE1Va1JDTE5FcWMwM20yN2JKUW9mZQ?oc=5",
+      "summary": "December 2026 stargazing round-up: Christmas Eve supermoon, morning planets and the year's best meteor shower BBC Sky at Night Magazine Stargazers eye the skies ahead of Geminids meteor shower’s peak in Dec The Times of India Night sky December 2026 — What to look for in the sky ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T06:23:41Z",
+      "lang": "en",
+      "t": "2026年12月观星指南：圣诞夜超级月亮、晨间行星和年度最佳流星雨——《BBC天空之夜》杂志"
     },
     {
       "title": "More islanders struggling financially, report says",
@@ -868,6 +1022,17 @@
       "published_at": "2026-12-01T06:21:51Z",
       "lang": "en",
       "t": "加拿大政府发现疑似人工智能辅助的网络攻击 - NPR"
+    },
+    {
+      "title": "傷害事件で逮捕のぱんちゃん璃奈が現役引退へ。山口代表に「表に出て競技生活をやることは自分はもう無理です」と申し入れ【KNOCK OUT】（TOKYO HEADLINE WEB） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IeExKZG0xUm5PR1JnMWQwTFJMbWVpa3VaX2VaX0xJUi1sYUNIa3dzZW5wOVBUa2l4dzNrVTZ4eURmU2E4b1IxcUx1T3U0eE5FWEpXV1J1NlVzWVZaQ25WYVlsazdOREdsWFpsdHp6dzZPbHVjTzQ0WTUyUDVnMVE?oc=5",
+      "summary": "傷害事件で逮捕のぱんちゃん璃奈が現役引退へ。山口代表に「表に出て競技生活をやることは自分はもう無理です」と申し入れ【KNOCK OUT】（TOKYO HEADLINE WEB） Yahoo!ニュース ぱんちゃん璃奈 格闘技引退を表明 Yahoo!ニュース 傷害容疑で逮捕のぱんちゃん璃奈が引退表明「リングに立つ資格はもうありません」交際相手への暴力認め謝罪【全文】 ｄメニューニュース 逮捕報道のぱんちゃん璃奈、騒動を謝罪「私が全て悪い」 格闘技界にも「泥を塗ってしまい本当に申し訳ありません でした」 au Webポータル 男性に暴行…女子キックボクサー・ぱ",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-01T06:21:31Z",
+      "lang": "ja",
+      "t": "因伤害事件被逮捕的ぱんちゃん璃奈将退役。她向山口代表表示：“我已无法再公开参加比赛了。”【KNOCK OUT】（TOKYO HEADLINE WEB）- Yahoo!新闻"
     },
     {
       "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - WTVY",
@@ -1247,6 +1412,16 @@
       "t": "黑客想要的不仅仅是您的密码。他们还想要您的 AI 凭证。- IBM"
     },
     {
+      "title": "ロシア、占領下ウクライナで住宅数千戸を接収 国連が警告（ロイター） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DMmJfZVM0LVhJRUkwVlRNMlI2Ml9vWUhydVV5dUFSLU5CN1J3SWJwTW80RlUxTEY1MHRFX2dYUllqZkoxZHlhM05mTkptYnc0WFVrelh6c0JyQUVzMV9VQnVNZHRBekt3V3hEU21iMEwxcVBBLXRXOG1oTllZUGM?oc=5",
+      "summary": "ロシア、占領下ウクライナで住宅数千戸を接収 国連が警告（ロイター） Yahoo!ニュース Google ニュースで見出しと意見をもっと見る",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-01T05:54:50Z",
+      "lang": "ja"
+    },
+    {
       "title": "Zimbabwe AI Strategy Doesn't Mention Existing Health Records - ICTworks",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUVzY2NKek1yS3dleFlrNERxVUpNZUFVeWc3SVNjRVVwUm9IZ3B1ZFRiUi0zMkI2LWtjeVFDRWNWZm94OEpsR3VHWkpJMXJPWkZHU0x0WkZHMUl1TXlrZ1k0S1ptQUJiRVVWcnlCclRnWDZlUzFBbWRkeUhEbDlFV09ib201dE16dFpnYi1FX1BKNmtsZnlIemxVUXBYYV9sX2Vac1h1dFdpZmNZ?oc=5",
       "summary": "Zimbabwe AI Strategy Doesn't Mention Existing Health Records ICTworks",
@@ -1289,6 +1464,16 @@
       "published_at": "2026-12-01T05:52:00Z",
       "lang": "en",
       "t": "印度联邦卫生部长：自2010年以来，印度与艾滋病相关的死亡人数下降了89.1% - 全印度广播电台新闻"
+    },
+    {
+      "title": "航行警告！渤海到黄海部分海域执行军事任务 禁止驶入 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUVSVU51SW5STG50Uy1ESy1ETXhReXhfa2Q5RjVOOXk1eVdQYnVmMmJIZkNNSmctUmpUZ2IyQWJZM2oxUGswcUd1eW5uVjA4c2tVWWtteWJ0ZmxUS1pvcnRwaWJkbEcxUDd2VlJUZ2tWb2RydGRKQnNYc3VaMjJyR2JPVjJmZndzc08w?oc=5",
+      "summary": "航行警告！渤海到黄海部分海域执行军事任务 禁止驶入 Sohu 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-01T05:51:41Z",
+      "lang": "zh"
     },
     {
       "title": "Auf rotem Teppich enthüllt: Poppy Delevingne ist wieder schwanger - WEB.DE",
@@ -1986,6 +2171,16 @@
       "t": "下弗兰肯：对艾滋病毒检测和咨询的需求旺盛 - 维尔茨堡Gong电台"
     },
     {
+      "title": "電圧不要、「針で押すだけ」で半導体の極性構造を書き換え：省電力メモリなどへの応用に期待 - EE Times Japan",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5TUxnOGVDS3Y2MFlFVTU3QVI0S2JOSEVIU0ZNVDA5b0VWdG5FRkMyU091QWpGSXd4UFdXSEs4SHdLMGV0ZUxfVDZUcXBHYzhRNnE0alRtdmdjSjJKMFlYU195YTR0QTZ1MlJKM2tKNA?oc=5",
+      "summary": "電圧不要、「針で押すだけ」で半導体の極性構造を書き換え：省電力メモリなどへの応用に期待 EE Times Japan",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-01T04:30:00Z",
+      "lang": "ja"
+    },
+    {
       "title": "Can Wales shock Grainger in World Cup play-off?",
       "link": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
       "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
@@ -2647,6 +2842,16 @@
       "t": "胡德堡案：法官叫停军队对大规模杀人犯的枪决 - 世界报"
     },
     {
+      "title": "Cybersicherheit: Anthropic-KI entdeckt Schwachstelle in Internet-Verschlüsselung - Handelsblatt",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWRzVGdYajhGc0xyOEVaTlZJU2R2S2IzWUFMbmRoQUxVazM5THdJQ3JLUWxfSVZvVU11TjJPelFBUzROTTlnYU9pT2RlWG5DNWc1WGdWT04tLVNvS2FneWxxOThfU0VlSUgwVVRuRjV6ZTlRTzNXanBHVkZDYzNLYW40c01sRlBoLTNqME9vRzFVajg5dHpzZERJMW54T0t0eTBSWTJ1SGF3VkR1dl9PTk9hTjgtcTAzbm5NODdHdmt0bDVxMG1mbndKSzZrU0dn?oc=5",
+      "summary": "Cybersicherheit: Anthropic-KI entdeckt Schwachstelle in Internet-Verschlüsselung Handelsblatt Hat die KI das weltweite Banknetz geknackt? Elon Musk warnt BILD Elon Musk befeuert Spekulation um das Ende der RSA-Verschlüsselung FAZ Künstliche Intelligenz - Anthropic: Keine Gefahr d",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-01T03:32:00Z",
+      "lang": "de"
+    },
+    {
       "title": "カブスから愛された男、今永昇太 球団ＳＮＳが「楽しい時間をありがとう」と動画アップ 入団記者会見の「ヘイ、シカゴ」で心つかむ - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fM3VraktjaHFRS0ZvT3hsS2NqZ0MzbjItdHRlc2cxTGNIeVQxbGFlQTFNbEtPMEhaUkstOVRvdm04RTdKeXdqajhoZjlSU1B1MUs5UmVzYjZyMEZaOUhzZ2EtcUtkUXlBRkhiMDFPaUh2VG0xd0VCV2lPRU9UUlk?oc=5",
       "summary": "カブスから愛された男、今永昇太 球団ＳＮＳが「楽しい時間をありがとう」と動画アップ 入団記者会見の「ヘイ、シカゴ」で心つかむ Yahoo!ニュース レンジャーズ 今永獲得を正式発表 Yahoo!ニュース 今永昇太の獲得発表＝米大リーグ・レンジャーズ 時事通信ニュース カブスからフリーエージェントになっていた今永昇太投手＝シカゴ（共同） - レンジャーズが今永昇太を獲得 29年までの3年契約 - 写真・画像(1/1) 西日本新聞me 【実際の投稿】忘れられないラテも…名物ファンが今永昇太との”写真集”を投稿 中日新聞Web",
@@ -2849,6 +3054,16 @@
       "country": "CN",
       "published_at": "2026-12-01T03:16:13Z",
       "lang": "zh"
+    },
+    {
+      "title": "Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility' - Cricinfo",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdXZ4VWZidXpvLVBucHBIU01yZ3VoNFFQUklPbHZWSE1BWUw0U0pLcFBSNDlGR1Q1ejNvbzVNTE1GamU1U3kzOGdEc0tsaFdWNW5GbmZhMXJwR2JOci1YeHFZRWlHT2RKMnNQMXRaeTlWd3dRajBwaV8tSGZJaGJBS3kzenFucG9ScHg2TE1iYmJjNlZ3cmpEbzdXbVhwZmkydThOa3JaeE5aRGVDVzA0aWVnUU0wdGZQQW9GVm03Z0ZEVEhfSVZDaFRhRjRKblRDb0lF0gHkAUFVX3lxTE9pQi1ydXVCUU5icEI0QmJLMzg1WUNiTkE4WWJtUl9HaUlhUVg5NXJ0ZkR3dlVMVzNwbEd6NTBQd1JaSEd3ZElYRkhJREFXTFdpU0dmUDh6SjZfVk1LakFjY1RmeWxLVVZiSlV6S1VXQzJrb1RZSE52eVhwbmxkN0NKU254NkxhTXFDbjY1ZF9tSm0yS2t4LXpTVGFMZE9NOG9SUG1lNHRqRnUyZ2YxU1ZWbHQwYmZwQ3FIOHZUVVgtcWpZZG9HU0lqd1U3QUhXc2JoU1hCQUJ0XzhqdktfX2FPUE1qOA?oc=5",
+      "summary": "Jansen's IPL retirement: PBKS co-owner wants boards to take 'greater responsibility' Cricinfo Marco Jansen 'retires' from IPL to prioritise well-being Cricbuzz Jansen exit leaves PBKS purse relief unclear sports.economictimes.indiatimes.com Marco Jansen quits IPL at 26: Punjab Ki",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T03:14:00Z",
+      "lang": "en"
     },
     {
       "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
@@ -3161,6 +3376,16 @@
       "t": "“如果他们懂得什么是友谊就好了”：印度人民党的选区重划举措使国大党再次成为盟友的攻击目标——《印度时报》"
     },
     {
+      "title": "阿克苏市疾控中心开展艾滋病防治宣传进校园活动 - https://www.aksxw.com/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lczgta2pQY1l6MUw4NFhHcUEtZmNaWmlVLUNXeW5VeDNlSE5jYTROQkJMMkJjOWE5TC1idHItbjZOREZJRGNELWJtM0xNVmlLUW9tTlloTzdZMG1lcVNWS3FYZlRWUEN2aXc?oc=5",
+      "summary": "阿克苏市疾控中心开展艾滋病防治宣传进校园活动 https://www.aksxw.com/ 艾滋病防治11个关键问题一次说清_信息提示_首都之窗 北京市人民政府门户网站 世界艾滋病日｜我国不断织密筑牢艾滋病防治网络 中国日报网 科学防“艾”，你该知道的8个答案 中国青年网 这些都是会感染HIV的高危行为，平时要注意 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-01T02:57:32Z",
+      "lang": "zh"
+    },
+    {
       "title": "Google-Suchverlauf: Neue Einstellung schließt Daten vom KI-Training aus - BornCity",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd1hwU1BYYm4tS2lNZEt0dmhGUTlodDdRSXhkVE80d0hnbTV1VUlfam1MVVpGWlJXc2RxdmVPVnRtRlY0T192Sm1GckFvUmw3MTlLVTg3TnFtVHFXZUdEWTlLcy0zSVVqRjJRcWFCOTdJc1ZIRTQyaFd0aU9PajFOd2ExbXI1YmlGczJteTV4SG5jUWRUa0s4dEI0LVdNalU?oc=5",
       "summary": "Google-Suchverlauf: Neue Einstellung schließt Daten vom KI-Training aus BornCity Google nimmt Abstand von umstrittener Richtlinie zum KI-Training heise online Gemini: So verhindern Sie das KI-Training mit Ihren Chats Computer Bild Google: KI-Training mit Daten des Suchverlaufs lä",
@@ -3289,7 +3514,8 @@
       "category": "财经",
       "country": "CN",
       "published_at": "2026-12-01T02:52:00Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "November PMI Released: High-Tech Manufacturing Continues to Lead_ Other - Fujian Provincial Department of Industry and Information Technology"
     },
     {
       "title": "エヌビディアのジェンスン・フアンCEO下院証言、情報特別委メンバーは突然除外に - Bloomberg.com",
@@ -3591,6 +3817,16 @@
       "published_at": "2026-12-01T02:31:55Z",
       "lang": "en",
       "t": "出于安全考虑，Anthropic推迟了最新人工智能模型的训练——《商业标准报》"
+    },
+    {
+      "title": "Hyderabad Sees Season's Coldest Night; Cold Wave to End Tomorrow - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQVc1cEk1TUZMdElHR2F3cld2M0tfa0wtUUxfN0U2clBOd1dLWFpqTG5FZEpBS013ZkNKZWI2cmhid3R1c01QNndnLUlfREpmbEd3ZFBPNFRxR3Vud0ZwT05DNmROcG9tVlZLQ2ZPdUJVbzFGQmpqLTJaMTZSVGZYY2RxWHJuTWJBcTNxdFBzYXE3V21zWXRHOTVadE8yYWtRbDFNZWR3MkFaV1BSWVVURUZZdF91WkcwU3FDRlkyZGVmTHVQRGtOajhfRFp1QVZsVU43Qnk3b01pZllVYktTb3BxWVJwNTBvUksyWmJnRUbSAfYBQVVfeXFMTWYzVFBYRmUxemFEaFRzU3ZJc1R1ajZDUjRKcWZNUldGNzRWU3J3SlZWSTBkSEc3ZlBBLUhwZUFSSlF5bnI2NzV6N2ltZ1VES2hmSE93NU1HTGIxTnlzQnk1R1ZKWXhNeTVoOTdwTHp5anpXejJkcFF0dVlmNU9UOWZia2txZEFIdkFQaEV4LUc2d1FUUnlvbUxqUnU1SXYyU2ZYYjVwcFlKNmtFQnlISjFnRXVnaVhzcnVlOEg5amg0aTZ0MVRQYVhWeEpvalJKMEZTeTdxMVExaHM0d0JOWnNLV2VsY3Y1aS1HMldrNDNobExieFp3?oc=5",
+      "summary": "Hyderabad Sees Season's Coldest Night; Cold Wave to End Tomorrow Deccan Chronicle Telangana shivers at 9C on November 29; cold temperatures may persist for two days The Hindu Single-digit temperatures grip Telangana; Shabad records season’s lowest at 8.8°C Telangana Today Night t",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T02:31:18Z",
+      "lang": "en"
     },
     {
       "title": "中泊で竜巻発生か 気象台が調査班派遣｜速報｜Web東奥 - 東奥日報社",
@@ -4297,6 +4533,17 @@
       "published_at": "2026-12-01T01:42:22Z",
       "lang": "zh",
       "t": "Leading Companies Worth Hundreds of Billions Expand Production, Increasing Optical Chip Capacity - China National Radio"
+    },
+    {
+      "title": "首批T类份额落地 基金投顾迈入发展新阶段 - 央广网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82SW9nOHNZNkZONEdpdUJvWUN4V2Nvc2NySWZSQ0oxQ1JQXzRzSDl0cTc1aDJDOWZpdVM5SjhrNWltTkktVjNOQ1dMMndaZVhCcTN3VHdMaVR6TkFqbTZKQXRIcUw5ejVPZUdrYWJWRVE?oc=5",
+      "summary": "首批T类份额落地 基金投顾迈入发展新阶段 央广网 近2200只基金拟增设T份额，管理费打六折，生意经都要重写了？ 凤凰网 T份额正式登场，公募投顾从“卖产品”转向“拼服务” Jiemian.com 买方投顾迎来专属份额！T类基金正式上线，行业竞争逻辑重构 中华网财经 首批基金T类份额来了！招商、嘉实、华泰柏瑞等5家已发增设公告 同花顺",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-01T01:42:22Z",
+      "lang": "zh",
+      "t": "First T-Class Shares Launched: Fund Advisors Enter a New Phase of Development - China National Radio"
     },
     {
       "title": "SEVENTEEN ホシ、負傷により早期除隊 Pledisが発表（Kstyle） - Yahoo!ニュース",
@@ -5270,7 +5517,8 @@
       "category": "财经",
       "country": "CN",
       "published_at": "2026-12-01T00:44:00Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "\"Cooperation is crucial for global development and stability\" - Communist Party of China News Network"
     },
     {
       "title": "Anthropic begins trading in the biggest IPO on record despite fears surrounding AI - ABC7 WWSB",
@@ -8431,7 +8679,8 @@
       "category": "财经",
       "country": "CN",
       "published_at": "2026-11-30T21:52:31Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "Domestic Commodity Futures Night Session Closes, Shanghai Silver Main Contract Falls 1.81% - IFENG.COM"
     },
     {
       "title": "中国人の男「知らない女性の背中押した」 JR馬喰町駅で突き落とされ女性死亡 “ホームドアなくて危ない”利用客の声も - Yahoo!ニュース",
@@ -10724,7 +10973,8 @@
       "category": "财经",
       "country": "CN",
       "published_at": "2026-11-30T19:31:49Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "03:31:49 [International crude oil futures settlement prices show mixed performance; WTI crude oil futures main contract has cumulatively declined by over 19% in November] - CaiLian Press"
     },
     {
       "title": "衆議院の比例代表「31議席」削減法案が特別委員会で可決 議席配分「修正サン・ラグ式」に変更など盛り込む きょうにも衆院通過へ（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
