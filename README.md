@@ -5,12 +5,12 @@ no agent, no server. 全球多行业最新消息，公开 RSS 自动更新，免
 
 ## What this is · 这是什么
 
-A static news aggregator. Every 15 minutes GitHub Actions fetches 23 RSS
+A static news aggregator. Every 15 minutes GitHub Actions fetches 27 RSS
 feeds, dedupes them, writes `data/news.json`, and append-merge archives them
 by month into `archive/YYYY-MM.json`. The single-page frontend reads those
 JSON files — it never calls the media sites directly.
 
-- **Channels**: ten news categories, including Trade & Supply Chains, plus Daily Top 20 and the Shopping Events calendar.
+- **Channels**: ten news categories, including Trade & Supply Chains, plus a Global News view, Daily Top 20 and the Shopping Events calendar. Open `?channel=world` to read international desks including UN News (English and Chinese), BBC World, The Guardian World, Al Jazeera English, and France 24 English. RNZ Pacific adds Pacific island reporting to the international channel.
 - **Source filters**: editions include the Philippines, Qatar, Nigeria and Argentina. Official trade announcements come from the WTO and Panama Canal Authority. Source labels describe the publisher or edition.
 - **Mobile**: the homepage opens with news visible. Tap 筛选与搜索 to change filters and choose 收起筛选 · 查看结果 to return to the list.
 - **Bilingual**: big English title with small Chinese below; every UI
@@ -32,10 +32,10 @@ JSON files — it never calls the media sites directly.
   count, then newest report time. Multiple BBC feeds count as one publisher;
   Google News entries use the RSS publisher when available. Each event links to
   a shareable detail view with original reports and publication times. Daily event
-  snapshots in `data/events/` keep shared links available after an event leaves the chart.
+  snapshots in `data/events/` keep shared links available after an event leaves the chart while it has reports in the retention window.
 - **Monthly archive**: the homepage loads recent news and the month index. Opening a month
   loads its archive on demand with pagination. The current month includes a link to its
-  complete archive. Choose 全部归档 in the search scope to include all stored months.
+  complete archive. Choose 近半年归档 to search across retained months. Each run removes news published before the start of the Beijing calendar date six months ago (clamped to the last day of a shorter month). The boundary date is inclusive. It deletes empty monthly files and rebuilds the directory. The client applies the same date window to cached files. This policy applies to the published dataset; Git retains prior commits.
 - **Shopping Events (foreign trade)**: not news — a promo calendar of
   12 real events (Black Friday, Cyber Monday, Double 12, Christmas,
   New Year, Spring Festival 年货节， Valentine's, Ramadan/Eid, 618,
@@ -48,15 +48,15 @@ JSON files — it never calls the media sites directly.
 
 ```text
 global-industry-news-hub/
-├─ index.html                  Frontend (HTML and three companion scripts, no build step)
+├─ index.html                  Frontend (HTML and companion scripts, no build step)
 ├─ data/
 │  ├─ news.json                Generated: up to 300 recent items (max 40 per category, with active-source representation)
 │  └─ hotspots.json            Generated: rolling 24-hour Top 20
 ├─ archive/
 │  ├─ index.json               Archive month index (month + count)
-│  └─ YYYY-MM.json             Append-only monthly archive, never deleted
+│  └─ YYYY-MM.json             Monthly files within the rolling six-month window
 ├─ scripts/
-│  ├─ feeds.json               23 RSS feeds including regional publishers and trade authorities
+│  ├─ feeds.json               27 RSS feeds including world desks, regional publishers and trade authorities
 │  ├─ fetch_news.py            RSS fetcher and offline translation/ranking pipeline
 │  ├─ hotspots.py              Conservative event grouping and publisher ranking
 │  ├─ offline_translate.py     Cached CPU inference, no remote translation API
@@ -87,7 +87,7 @@ Use Cloudflare only with a 2-hour interval, or use GitHub Pages.
 
 RSS (no key) → GitHub Actions cron `7,22,37,52 * * * *` → Python
 fetcher (one feed failing never stops the run; dedupe by link/title) →
-`data/news.json` + `archive/YYYY-MM.json` (append-only merge) →
+`data/news.json` + `archive/YYYY-MM.json` (merge and expire by publication date) →
 commit `[skip ci]` → GitHub Pages serves the new JSON. "Real-time"
 here means minutes, typically 15–30 min including GitHub's scheduling
 delay — not seconds.

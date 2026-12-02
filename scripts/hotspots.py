@@ -346,10 +346,10 @@ def load_recent_events(events_dir, now):
 
 
 def save_event_snapshots(ranking, events_dir):
-    """Append/update events in their original daily file; never delete history.
+    """Merge current event details into their original daily file.
 
     Return written Paths. The small active index expires after 72 hours, but
-    event files remain addressable forever by their dated IDs.
+    event files remain addressable by ID while they contain retained reports.
     """
     events_dir = Path(events_dir)
     events_dir.mkdir(parents=True, exist_ok=True)

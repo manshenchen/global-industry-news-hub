@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Fetch RSS feeds -> data/news.json + append-only archive/YYYY-MM.json.
+"""Fetch RSS feeds -> data/news.json + rolling six-month archive/YYYY-MM.json.
 
 RSS parsing uses the stdlib; optional offline models translate titles.
 One feed or translation failure never stops the run.
-Archive rule: merge by link, never delete old items, only add new ones.
+Merge by link within the inclusive six-calendar-month Beijing date window.
 news.json holds the newest items only (per-category max 40, total max 300);
-archive/<month>.json keeps everything ever seen for that month.
+archive/<month>.json keeps the month's records still in that window.
 """
 import html, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -16,6 +16,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from offline_translate import translate_title
 from hotspots import build_hotspots, canonical_url, load_recent_events, save_event_snapshots
+from retention import cutoff_for, prune
 
 ROOT = Path(__file__).resolve().parent.parent
 FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text("utf-8"))
@@ -81,7 +82,8 @@ def fetch(feed):
             "title": clean(title), "link": link,
             "summary": clean(txt("description")),
             "source": feed["source"], "category": feed["category"],
-            "publisher": clean(txt("source")) or feed["source"],
+            "publisher": clean(txt("source")) or feed.get("publisher") or feed["source"],
+            **({"coverage": feed["coverage"]} if "coverage" in feed else {}),
             "publisher_url": child(n, "source").get("url", "") if child(n, "source") is not None else "",
             "country": feed.get("country", "GLOBAL"),
             "published_at": dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -95,11 +97,13 @@ def month_key(dt):
     return f"{bj.year:04d}-{bj.month:02d}"
 
 def merge_archive(all_items, now):
-    """Append-only merge, grouped by Beijing month. Returns {month: count}."""
+    """Merge retained stories by Beijing month. Returns {month: count}."""
     from collections import defaultdict
     by_month = defaultdict(list)
+    cutoff = cutoff_for(now)
     for it in all_items:
-        by_month[month_key(it["_dt"])].append(it)
+        if it["_dt"] >= cutoff:
+            by_month[month_key(it["_dt"])].append(it)
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
     counts = {}
     for month, items in sorted(by_month.items()):
@@ -131,7 +135,8 @@ def merge_archive(all_items, now):
             counts[path.stem] = len(json.loads(path.read_text("utf-8"))["items"])
     idx = [{"month": m, "total": c} for m, c in sorted(counts.items(), reverse=True)]
     (ARCHIVE_DIR / "index.json").write_text(json.dumps(
-        {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "months": idx},
+        {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "months": idx,
+         "retention_cutoff": cutoff.strftime("%Y-%m-%dT%H:%M:%SZ")},
         ensure_ascii=False, indent=2), "utf-8")
     return counts
 
@@ -180,10 +185,13 @@ def apply_translations():
         if path.name == "index.json" or not path.exists():
             continue
         d = json.loads(path.read_text("utf-8"))
+        changed = False
         for it in d["items"]:
-            if it.get("title") in tr:
+            if it.get("title") in tr and it.get("t") != tr[it["title"]]:
                 it["t"] = tr[it["title"]]
-        path.write_text(json.dumps(d, ensure_ascii=False, indent=2), "utf-8")
+                changed = True
+        if changed:
+            path.write_text(json.dumps(d, ensure_ascii=False, indent=2), "utf-8")
 
 def select_latest(items, now):
     """Give each recently active feed a place before filling by recency."""
@@ -216,19 +224,29 @@ def main():
                 batches[i] = future.result()
             except Exception as exc:
                 failed.append(f'{FEEDS[i]["source"]}: {exc}')
+    now = datetime.now(timezone.utc)
+    cutoff = cutoff_for(now)
     for i, got in sorted(batches.items()):
         feed = FEEDS[i]
         print(f"  {feed['source']}: {len(got)} items")
         for it in got:
+            if it["_dt"] < cutoff:
+                continue
             key = canonical_url(it["link"])
             if key in seen or it["title"].lower() in seen:
                 continue
             seen.add(key); seen.add(it["title"].lower())
             all_items.append(it)
     all_items.sort(key=lambda x: x["_dt"], reverse=True)
+    retention = prune(ROOT, now, incoming=all_items)
+    print("Retention:", json.dumps(retention, ensure_ascii=False))
     if not all_items:
-        raise RuntimeError("No valid RSS items; keeping the previous published snapshot")
-    now = datetime.now(timezone.utc)
+        if not OUT.exists():
+            raise RuntimeError("No usable RSS items or previous snapshot")
+        print("::warning::No in-window RSS items. Kept the previous snapshot within the retention window.")
+        for f in failed:
+            print("FAILED:", f, file=sys.stderr)
+        return
     final = select_latest(all_items, now)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
@@ -237,8 +255,9 @@ def main():
     archive_counts = merge_archive(all_items, now)
     # Include archive stories from the rolling window, not only the 300-item view.
     recent = []
-    for path in sorted(ARCHIVE_DIR.glob("*.json")):
-        if path.name == "index.json":
+    for key in {month_key(now), month_key(now - timedelta(days=1))}:
+        path = ARCHIVE_DIR / (key + ".json")
+        if not path.exists():
             continue
         for it in json.loads(path.read_text("utf-8")).get("items", []):
             dt = parse_date(it.get("published_at"))

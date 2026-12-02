@@ -4,8 +4,8 @@
   {"category":"头条","country":"JP","lang":"ja","source":"Google News 日本","url":"https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja"},
   {"category":"头条","country":"DE","lang":"de","source":"Google News 德国","url":"https://news.google.com/rss?hl=de&gl=DE&ceid=DE:de"},
   {"category":"头条","country":"IN","lang":"en","source":"Google News 印度","url":"https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"},
-  {"category":"国际","country":"UK","lang":"en","source":"BBC World","url":"https://feeds.bbci.co.uk/news/world/rss.xml"},
-  {"category":"国际","country":"UK","lang":"en","source":"The Guardian World","url":"https://www.theguardian.com/world/rss"},
+  {"category":"国际","country":"UK","lang":"en","source":"BBC World","coverage":"world","url":"https://feeds.bbci.co.uk/news/world/rss.xml"},
+  {"category":"国际","country":"UK","lang":"en","source":"The Guardian World","coverage":"world","url":"https://www.theguardian.com/world/rss"},
   {"category":"财经","country":"UK","lang":"en","source":"BBC Business","url":"https://feeds.bbci.co.uk/news/business/rss.xml"},
   {"category":"财经","country":"CN","lang":"zh","source":"Google News 财经","url":"https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-CN&gl=CN&ceid=CN:zh-Hans"},
   {"category":"科技","country":"UK","lang":"en","source":"BBC Technology","url":"https://feeds.bbci.co.uk/news/technology/rss.xml"},
@@ -17,9 +17,13 @@
   {"category":"科学","country":"UK","lang":"en","source":"BBC Science","url":"https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
   {"category":"人工智能","country":"US","lang":"en","source":"Google News AI","url":"https://news.google.com/rss/search?q=artificial+intelligence+when:1d&hl=en-US&gl=US&ceid=US:en"},
   {"category":"国际","country":"PH","lang":"en","source":"Rappler","url":"https://www.rappler.com/feed/"},
-  {"category":"国际","country":"QA","lang":"en","source":"Al Jazeera English","url":"https://www.aljazeera.com/xml/rss/all.xml"},
+  {"category":"国际","country":"QA","lang":"en","source":"Al Jazeera English","coverage":"world","url":"https://www.aljazeera.com/xml/rss/all.xml"},
   {"category":"国际","country":"NG","lang":"en","source":"Premium Times","url":"https://www.premiumtimesng.com/feed"},
   {"category":"国际","country":"AR","lang":"en","source":"Buenos Aires Herald","url":"https://buenosairesherald.com/feed/"},
   {"category":"贸易与供应链","country":"INTL","lang":"en","source":"WTO news","url":"https://www.wto.org/library/rss/latest_news_e.xml"},
-  {"category":"贸易与供应链","country":"PA","lang":"en","source":"Panama Canal Authority","url":"https://pancanal.com/en/feed/"}
+  {"category":"贸易与供应链","country":"PA","lang":"en","source":"Panama Canal Authority","url":"https://pancanal.com/en/feed/"},
+  {"category":"国际","country":"INTL","lang":"en","source":"UN News","publisher":"UN News","coverage":"world","url":"https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
+  {"category":"国际","country":"INTL","lang":"zh","source":"UN News 中文","publisher":"UN News","coverage":"world","url":"https://news.un.org/feed/subscribe/zh/news/all/rss.xml"},
+  {"category":"国际","country":"FR","lang":"en","source":"France 24 English","coverage":"world","url":"https://www.france24.com/en/rss"},
+  {"category":"国际","country":"NZ","lang":"en","source":"RNZ Pacific","coverage":"pacific","url":"https://www.rnz.co.nz/rss/pacific.xml"}
 ]

@@ -13,6 +13,19 @@ window.NewsArchive = (() => {
   let context, visibleMonths = [], lastCurrent, lastFilter, lastSort;
   let matchDefault = true;
 
+  const retained = items => window.RetentionUI ? RetentionUI.filterNews(items) : (items || []);
+  const visible = month => !window.RetentionUI || RetentionUI.monthVisible(month);
+  function pruneCaches() {
+    for (const month of knownCounts.keys()) if (!visible(month)) knownCounts.delete(month);
+    for (const [month, archive] of archives) {
+      if (!visible(month)) archives.delete(month);
+      else if (archive.state === 'ready') archive.items = retained(archive.items);
+    }
+    for (const collection of [openMonths, matchOverrides, pages]) {
+      for (const month of collection.keys()) if (!visible(month)) collection.delete(month);
+    }
+  }
+
   function repaint() {
     // A late fetch must not replace a different channel or its detail screen.
     if (context && context.list.querySelector('.archive-view')) context.onRender();
@@ -24,7 +37,7 @@ window.NewsArchive = (() => {
     } else {
       knownCounts.clear();
       for (const entry of index.months) {
-        if (monthKey.test(entry.month)) knownCounts.set(entry.month, Number(entry.total) || 0);
+        if (monthKey.test(entry.month) && visible(entry.month)) knownCounts.set(entry.month, Number(entry.total) || 0);
       }
       indexStatus = 'ready';
     }
@@ -50,9 +63,10 @@ window.NewsArchive = (() => {
       if (!response.ok) throw new Error('Archive unavailable');
       const data = await response.json();
       if (!Array.isArray(data.items)) throw new Error('Invalid archive');
-      archives.set(month, {state:'ready', items:data.items});
+      if (visible(month)) archives.set(month, {state:'ready', items:retained(data.items)});
+      else archives.delete(month);
     } catch {
-      archives.set(month, {state:'error'});
+      if (visible(month)) archives.set(month, {state:'error'});
     } finally {
       activeRequests--;
       pump();
@@ -61,11 +75,14 @@ window.NewsArchive = (() => {
   }
 
   function pump() {
-    while (activeRequests < 3 && pending.length) load(pending.shift());
+    while (activeRequests < 3 && pending.length) {
+      const month = pending.shift();
+      if (visible(month)) load(month); else archives.delete(month);
+    }
   }
 
   function requestMonth(month) {
-    if (!knownCounts.has(month) || archives.has(month)) return;
+    if (!visible(month) || !knownCounts.has(month) || archives.has(month)) return;
     archives.set(month, {state:'loading'});
     pending.push(month);
     pump();
@@ -140,7 +157,7 @@ window.NewsArchive = (() => {
   }
 
   function matches(row, query) {
-    if (context.category && row.category !== context.category) return false;
+    if (context.category && !(context.matchesCategory ? context.matchesCategory(row, context.category) : row.category === context.category)) return false;
     if (context.country !== 'GLOBAL' && row.country !== context.country) return false;
     return !query || [row.title,row.t,row.summary,row.source,row.publisher].join(' ').toLowerCase().includes(query);
   }
@@ -153,15 +170,19 @@ window.NewsArchive = (() => {
   function monthBlock(month, rows, filtered, useArchive) {
     const open = isOpen(month);
     const archive = useArchive ? archives.get(month) : null;
-    const total = filtered || archive?.state === 'ready' ? rows.length : Math.max(rows.length, knownCounts.get(month) || 0);
+    const boundary = window.RetentionUI && month === RetentionUI.cutoff().month;
+    const unknownBoundaryCount = boundary && !filtered && knownCounts.has(month) && archive?.state !== 'ready';
+    const total = filtered || archive?.state === 'ready' || unknownBoundaryCount ? rows.length : Math.max(rows.length, knownCounts.get(month) || 0);
+    const countLabel = unknownBoundaryCount ? (rows.length ? rows.length + ' 条已加载 · 完整数量待核验' : '保留范围内条数待加载')
+      : total + ' stories · ' + total + ' 条';
     let body = '';
     if (open) {
       if (archive?.state === 'error') {
         body += '<div class="archive-actions archive-status">本月归档加载失败。' + actionButton('retry','重试 · Retry') + '</div>';
       } else if (archive?.state === 'loading') {
         body += '<p class="archive-status" role="status">正在加载完整月档… · Loading month…</p>';
-      } else if (!filtered && knownCounts.has(month) && archive?.state !== 'ready' && total > rows.length) {
-        body += '<div class="archive-actions">' + actionButton('full','查看本月全部 ' + total + ' 条 · Open full month') + '</div>';
+      } else if (!filtered && knownCounts.has(month) && archive?.state !== 'ready' && (total > rows.length || unknownBoundaryCount)) {
+        body += '<div class="archive-actions">' + actionButton('full',unknownBoundaryCount ? '查看本月保留范围内的新闻' : '查看本月全部 ' + total + ' 条 · Open full month') + '</div>';
       }
       const sorted = [...rows].sort((a,b) => {
         if (a.published_at === b.published_at) return 0;
@@ -180,7 +201,7 @@ window.NewsArchive = (() => {
     }
     return '<section class="month' + (open ? '' : ' closed') + '" data-month="' + month + '">' +
       '<button type="button" data-month-btn="' + month + '" aria-expanded="' + open + '" aria-controls="month-' + month + '">' +
-      '<span class="mt">' + context.monthLabel(month) + '<small>' + total + ' stories · ' + total + ' 条 · ' +
+      '<span class="mt">' + context.monthLabel(month) + '<small>' + countLabel + ' · ' +
       (open ? '点击折叠 · Collapse' : '点击展开 · Expand') + '</small></span><span class="chev">▾</span></button>' +
       '<div class="body" id="month-' + month + '">' + body + '</div></section>';
   }
@@ -188,6 +209,7 @@ window.NewsArchive = (() => {
   function render(options) {
     if (context?.list !== options.list) options.list.addEventListener('click', handleClick);
     context = options;
+    pruneCaches();
     const {scope, sort, news, currentMonth, category, country} = context;
     const query = context.query.trim().toLowerCase();
     const filter = JSON.stringify([scope,query,category,country]);
@@ -203,7 +225,7 @@ window.NewsArchive = (() => {
     const fullSearch = scope === 'all' && filtered;
     const useArchive = fullSearch || !filtered;
     const recentByMonth = new Map();
-    for (const row of news) {
+    for (const row of retained(news)) {
       const month = context.beijingMonth(row.published_at);
       if (!monthKey.test(month)) continue;
       if (!recentByMonth.has(month)) recentByMonth.set(month, []);
@@ -212,14 +234,14 @@ window.NewsArchive = (() => {
     const months = new Set(recentByMonth.keys());
     if (useArchive) knownCounts.forEach((_,month) => months.add(month));
     if (fullSearch) knownCounts.forEach((_,month) => requestMonth(month));
-    let status = '';
+    let status = window.RetentionUI ? '<p class="archive-status">近半年新闻 · ' + RetentionUI.cutoff().date + ' 至今（北京时间）</p>' : '';
     if (indexStatus === 'error' && useArchive) {
       status += '<div class="archive-actions archive-status">归档目录暂时无法加载。' + actionButton('retry-index','重试目录 · Retry') + '</div>';
     }
     const loading = Array.from(archives.values()).filter(x => x.state === 'loading').length;
     const failed = Array.from(archives.values()).filter(x => x.state === 'error').length;
     if (fullSearch && (loading || indexStatus === 'loading')) {
-      status += '<p class="archive-status" role="status">正在检索全部归档…' + (loading ? ' 还有 ' + loading + ' 个月份待加载。' : '') + '</p>';
+      status += '<p class="archive-status" role="status">正在检索全部归档' + (window.RetentionUI ? '（近半年）' : '') + '…' + (loading ? ' 还有 ' + loading + ' 个月份待加载。' : '') + '</p>';
     }
     if (fullSearch && failed) {
       status += '<div class="archive-actions archive-status">' + failed + ' 个月份读取失败，当前仅显示已读取的结果。' + actionButton('retry-search','重试 · Retry') + '</div>';
@@ -231,9 +253,10 @@ window.NewsArchive = (() => {
     for (const month of ordered) {
       const recent = recentByMonth.get(month) || [];
       const historical = useArchive ? archives.get(month)?.items : null;
-      const all = mergeMonth(recent, historical);
+      const all = retained(mergeMonth(recent, historical));
       const rows = filtered ? all.filter(row => matches(row,query)) : all;
       if (filtered && !rows.length) continue;
+      if (!rows.length && archives.get(month)?.state === 'ready') continue;
       visibleMonths.push(month);
       blocks.push(monthBlock(month, rows, filtered, useArchive));
     }
@@ -243,5 +266,6 @@ window.NewsArchive = (() => {
     context.list.innerHTML = '<div class="archive-view">' + status + blocks.join('') + '</div>';
   }
 
+  window.addEventListener('retentionchange', () => { pruneCaches(); repaint(); });
   return {render, setIndex, expandAll, collapseAll};
 })();

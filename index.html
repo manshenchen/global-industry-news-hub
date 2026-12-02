@@ -140,6 +140,7 @@ footer b{color:var(--muted)}
   .toolbar{margin:10px 0 0;padding:7px 0;background:none;backdrop-filter:none}
   .mobile-nav{display:flex;gap:6px}
   .mobile-nav button,.mobile-done{flex:1;border:1px solid var(--line);background:var(--card);border-radius:9px;min-height:44px}
+  .mobile-nav button{font-size:14px;padding:0 2px}
   .mobile-nav [aria-pressed="true"],.mobile-nav [aria-expanded="true"]{border-color:var(--blue);color:white;background:var(--bg2)}
   .toolbar:not(.expanded) .filter-panel{display:none}
   .filter-panel{padding:12px 1px 3px}
@@ -176,15 +177,16 @@ footer b{color:var(--muted)}
   <div class="toolbar">
     <nav class="mobile-nav" aria-label="新闻导航">
       <button type="button" id="mobileNews" aria-pressed="true">最新新闻</button>
+      <button type="button" id="mobileWorld" aria-pressed="false">全球要闻</button>
       <button type="button" id="mobileHot" aria-pressed="false">每日热点</button>
-      <button type="button" id="filterToggle" aria-controls="filterPanel" aria-expanded="false">筛选与搜索</button>
+      <button type="button" id="filterToggle" aria-label="筛选与搜索" aria-controls="filterPanel" aria-expanded="false">筛选搜索</button>
     </nav>
     <div class="filter-panel" id="filterPanel">
     <div class="row">
       <input id="q" type="search" placeholder="Search news / events · 搜索标题、译文或来源" aria-label="Search">
       <select id="searchScope" aria-label="搜索范围 · Search scope">
         <option value="recent">最近新闻 · Recent</option>
-        <option value="all">全部归档 · All archives</option>
+        <option value="all">近半年归档 · Last 6 months</option>
       </select>
       <select id="sort" aria-label="Sort">
         <option value="new">Newest first · 最新优先</option>
@@ -195,22 +197,21 @@ footer b{color:var(--muted)}
     </div>
     <div class="group-label">Channels · 频道 <small>Shopping Events is a promo calendar, not news · 购物活动是促销日历，不是新闻</small></div>
     <div class="chips" id="cats"></div>
-    <div class="group-label">Source country / region · 来源国家/地区<small>Media edition, not where the event happened · 指媒体版本，不是事发地</small></div>
+    <div class="group-label">Publisher location · 媒体来源地<small>这里筛选媒体或版本的所在地。报道的事件可以发生在世界各地。</small></div>
     <div class="chips" id="countries"></div>
     <button type="button" class="mobile-done" id="filterDone">收起筛选 · 查看结果</button>
     </div>
   </div>
 
   <div class="archive-note" id="archiveNote"></div>
+  <p id="worldNote" class="hot-note" hidden>全球要闻汇集跨地区新闻源的报道，包括联合国新闻中英文版、BBC World、France 24 等。</p>
   <main id="list"><div class="empty">Loading news… · 正在加载新闻…</div></main>
 
   <section id="howto">
     <div class="group-label">How auto-update works · 自动更新原理</div>
     <div class="archive-note">
       <b style="color:var(--ink)">RSS (no key) → GitHub Actions every 15 min → data/news.json + archive/YYYY-MM.json → this page.</b>
-      <small>RSS（免 Key）→ GitHub Actions 每 15 分钟定时拉取 → 生成 data/news.json 与 archive/按月归档 → 本页读取渲染。只增不删：新消息并入当月档案，旧消息按月折叠保存，不会被刷新冲掉。
-      Free hosting: GitHub Pages (recommended — Cloudflare Pages free plan allows only 500 builds/month, far below ~2,880 commits/month at a 15-minute interval).
-      免费托管推荐 GitHub Pages；Cloudflare Pages 免费版每月仅 500 次构建，跟不上 15 分钟一次的提交。</small>
+      <small>网站每 15 分钟抓取公开新闻，按报道发布时间保留最近六个日历月（北京时间），每轮自动清理过期报道。</small>
     </div>
   </section>
 
@@ -223,20 +224,21 @@ footer b{color:var(--muted)}
 </div>
 
 <script src="./sources-ui.js"></script>
+<script src="./retention-ui.js"></script>
 <script src="./archive-ui.js"></script>
 <script src="./hotspots-ui.js"></script>
 <script>
 const CATS = [
-  ["", "All · 全部"], ["hotspots", "Daily Top 20 · 每日热点"], ["头条", "Headlines · 头条"], ["国际", "World · 国际"],
+  ["", "All · 全部"], ["world", "Global News · 全球要闻"], ["hotspots", "Daily Top 20 · 每日热点"], ["头条", "Headlines · 头条"], ["国际", "International · 国际"],
   ["财经", "Finance · 财经"], ["科技", "Tech · 科技"], ["人工智能", "AI · 人工智能"],
   ["体育", "Sports · 体育"], ["娱乐", "Entertainment · 娱乐"], ["健康", "Health · 健康"],
   ["科学", "Science · 科学"], ...EXTRA_NEWS_CATEGORIES, ["waimao", "Shopping Events · 购物活动"]
 ];
 const COUNTRIES = [
-  ["GLOBAL", "Global · 全球"], ["CN", "China · 中国"], ["US", "United States · 美国"],
+  ["GLOBAL", "All sources · 全部来源"], ["CN", "China · 中国"], ["US", "United States · 美国"],
   ["UK", "United Kingdom · 英国"], ["JP", "Japan · 日本"], ["DE", "Germany · 德国"], ["IN", "India · 印度"], ...EXTRA_SOURCE_COUNTRIES
 ];
-const COUNTRY_NAME = Object.fromEntries(COUNTRIES);
+const COUNTRY_NAME = {...Object.fromEntries(COUNTRIES), GLOBAL:"Global · 全球"};
 /* ---- 12 shopping events (foreign-trade channel) ---- */
 const EVENTS = [
   {en:"Black Friday", zh:"黑色星期五", market:["US","GLOBAL"], start:"2026-11-27", end:"2026-11-29", plat:"Amazon · Walmart · Target · Shopify", tip:"备战提示：提前一周上架、黑五价提前锁价、主攻北美站内广告与邮件召回。"},
@@ -254,7 +256,8 @@ const EVENTS = [
 ];
 const $ = s => document.querySelector(s);
 let NEWS = [], CURRENT_MONTH = "";
-let cat = "", country = "GLOBAL", sortDir = "new";
+let cat = new URLSearchParams(location.search).get("channel") === "world" ? "world" : "";
+let country = "GLOBAL", sortDir = "new";
 let HOTSPOTS = null, hotspotsFailed = false;
 
 
@@ -302,11 +305,20 @@ function filteredEvents(){
     (!q || (ev.en + ev.zh + ev.plat + ev.tip + ev.market.join(" ")).toLowerCase().includes(q)))
     .sort((a,b) => eventScore(a) - eventScore(b));
 }
+function isWorldReport(row){ return row.coverage === "world" || WORLD_NEWS_SOURCES.has(row.source); }
+function selectChannel(value){
+  cat = value;
+  const url = new URL(location.href);
+  if (value === "world") url.searchParams.set("channel","world");
+  else url.searchParams.delete("channel");
+  if (location.href !== url.href) history.replaceState(history.state,"",url);
+}
 function renderCats(){
   const counts = {};
   NEWS.forEach(x => counts[x.category] = (counts[x.category]||0) + 1);
   counts.waimao = EVENTS.length;
   counts.hotspots = HOTSPOTS ? HOTSPOTS.items.length : 0;
+  counts.world = NEWS.filter(isWorldReport).length;
   $("#cats").innerHTML = CATS.map(([v,label]) => {
     const n = v === "" ? NEWS.length : (counts[v] || 0);
     return `<button type="button" class="chip ${cat===v?'on':''}" data-cat="${v}">${esc(label)} <span class="n">${n}</span></button>`;
@@ -324,7 +336,7 @@ function itemHTML(x){
     ${x.t ? `<p class="tr"><span class="tlabel">${tlabel}</span>${esc(x.t)}</p>` : ""}
     ${x.summary ? `<p class="sum">${esc(x.summary)}</p>` : ""}
     <div class="meta"><span class="tag">${esc(x.category)}</span>
-    <span>${esc(x.source)} · ${esc(COUNTRY_NAME[x.country] || x.country)}</span>
+    <span>${esc(x.source)} · 媒体来源：${esc(COUNTRY_NAME[x.country] || x.country)}</span>
     <span>${fmtDate(x.published_at)} · ${ago(x.published_at)}</span></div>
   </article>`;
 }
@@ -333,8 +345,11 @@ function eventCard(x){
   return `<h2>${esc(title)}</h2><p class="hot-note">${esc(x.category)} · ${x.source_count} 家媒体 · ${x.article_count} 篇报道</p>${HotspotsUI.cardActions(x)}`;
 }
 function render(){
+  if (HOTSPOTS) HOTSPOTS = RetentionUI.filterHotspots(HOTSPOTS);
   renderCats(); renderCountries();
   $("#mobileNews").setAttribute("aria-pressed", String(!cat));
+  $("#mobileWorld").setAttribute("aria-pressed", String(cat === "world"));
+  $("#worldNote").hidden = cat !== "world";
   $("#mobileHot").setAttribute("aria-pressed", String(cat === "hotspots"));
   const list = $("#list");
   const special = cat === "hotspots" || cat === "waimao";
@@ -379,7 +394,8 @@ function render(){
   NewsArchive.render({
     list, news: NEWS, currentMonth: CURRENT_MONTH, category: cat, country,
     sort: sortDir, query: $("#q").value, scope: $("#searchScope").value,
-    itemHTML, monthLabel, beijingMonth, onRender: render
+    itemHTML, monthLabel, beijingMonth, onRender: render,
+    matchesCategory: (row, category) => category === "world" ? isWorldReport(row) : row.category === category
   });
 }
 
@@ -388,13 +404,13 @@ fetch("data/hotspots.json?t=" + Date.now()).then(r => {
   return r.json();
 }).then(d => {
   if (!Array.isArray(d.items) || !Number.isFinite(Date.parse(d.updated_at))) throw new Error("Invalid hotspots data");
-  HOTSPOTS = d;
+  HOTSPOTS = RetentionUI.filterHotspots(d);
   HotspotsUI.refresh();
   if (NEWS.length || cat === "hotspots") render();
 }).catch(() => { hotspotsFailed = true; if (cat === "hotspots") render(); });
 
 fetch("data/news.json?t=" + Date.now()).then(r => r.json()).then(d => {
-  NEWS = d.items || [];
+  NEWS = RetentionUI.filterNews(d.items || []);
   CURRENT_MONTH = NEWS.length ? beijingMonth(NEWS[0].published_at) : "";
 
   const total = NEWS.length;
@@ -403,8 +419,8 @@ fetch("data/news.json?t=" + Date.now()).then(r => r.json()).then(d => {
     `<span class="stat"><b>${total}</b> stories · 条新闻</span>` +
     `<span class="stat"><b>${srcs}</b> sources · 个来源</span>` +
     `<span class="stat">Updated ${ago(d.updated_at)} · 更新于</span>` +
-    `<span class="stat">Archive · 归档按月折叠保存</span>`;
-  $("#archiveNote").textContent = "按月浏览 · 点开月份查看归档，可在筛选中搜索全部月份。";
+    `<span class="stat">近半年归档 · Last 6 months</span>`;
+  $("#archiveNote").textContent = "按月浏览近半年新闻 · 点开月份查看完整归档。";
   $("#footMeta").textContent = "Snapshot updated at · 快照更新于 " + d.updated_at + " UTC. Auto-update runs every 15 minutes after deployment. 部署后每 15 分钟自动更新。";
   render();
   return fetch("archive/index.json", {cache:"no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null);
@@ -414,7 +430,7 @@ fetch("data/news.json?t=" + Date.now()).then(r => r.json()).then(d => {
 function showFilters(open){
   $(".toolbar").classList.toggle("expanded",open);
   $("#filterToggle").setAttribute("aria-expanded",String(open));
-  $("#filterToggle").textContent = open ? "收起筛选" : "筛选与搜索";
+  $("#filterToggle").textContent = open ? "收起筛选" : "筛选搜索";
 }
 $("#filterToggle").addEventListener("click", () => showFilters(!$(".toolbar").classList.contains("expanded")));
 $("#filterDone").addEventListener("click", () => {
@@ -423,14 +439,17 @@ $("#filterDone").addEventListener("click", () => {
   $("#list").scrollIntoView({behavior:"instant",block:"start"});
 });
 $("#mobileNews").addEventListener("click", () => {
-  cat = ""; country = "GLOBAL"; $("#q").value = ""; $("#searchScope").value = "recent"; $("#sort").value = sortDir = "new"; showFilters(false); render();
+  selectChannel(""); country = "GLOBAL"; $("#q").value = ""; $("#searchScope").value = "recent"; $("#sort").value = sortDir = "new"; showFilters(false); render();
+});
+$("#mobileWorld").addEventListener("click", () => {
+  selectChannel("world"); country = "GLOBAL"; $("#q").value = ""; $("#searchScope").value = "recent"; showFilters(false); render();
 });
 $("#mobileHot").addEventListener("click", () => {
-  cat = "hotspots"; $("#q").value = ""; showFilters(false); render();
+  selectChannel("hotspots"); $("#q").value = ""; showFilters(false); render();
 });
 $("#cats").addEventListener("click", e => {
   const b = e.target.closest("[data-cat]"); if (!b) return;
-  cat = b.dataset.cat; render();
+  selectChannel(b.dataset.cat); render();
 });
 $("#countries").addEventListener("click", e => {
   const b = e.target.closest("[data-country]"); if (!b) return;
@@ -441,6 +460,11 @@ $("#sort").addEventListener("change", e => { sortDir = e.target.value; render();
 $("#searchScope").addEventListener("change", render);
 $("#expandAll").addEventListener("click", () => NewsArchive.expandAll());
 $("#collapseAll").addEventListener("click", () => NewsArchive.collapseAll());
+window.addEventListener("retentionchange", () => {
+  NEWS = RetentionUI.filterNews(NEWS);
+  if ($("#stats .stat b")) $("#stats .stat b").textContent = NEWS.length;
+  render();
+});
 HotspotsUI.init({getData: () => HOTSPOTS, onNavigate: () => {
   cat = "hotspots"; showFilters(false); render();
 }});
