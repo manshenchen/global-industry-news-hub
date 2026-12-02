@@ -316,10 +316,12 @@
       "published_at": "2026-12-02T17:31:18Z",
       "lang": "en",
       "t": "Google面临家长在学校对AI的诉讼-印第安纳波利斯商报",
-      "source_count": 14,
-      "article_count": 14,
+      "source_count": 16,
+      "article_count": 16,
       "sources": [
+        "ABC7 Bay Area",
         "Action News Jax",
+        "Greeley Tribune",
         "Indianapolis Business Journal",
         "Jacksonville Journal-Courier",
         "KIRO 7 News Seattle",
@@ -346,6 +348,30 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Indianapolis Business Journal"
+        },
+        {
+          "title": "Google faces lawsuit from parents over AI in schools - ABC7 Bay Area",
+          "t": "Google面临家长在学校AI的官司 - ABC7 Bay Area.",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2dKRkxTUHdmLUVpN2xrTkhadVUzSXRibDg3R1dPdTZOVnBOT0VoVXVsaG1sdFZwY2xtUG5teHZJd2VxTkFNTmlfbGxYcGp0b0hJdmxsbGpqaDh3RlRLWExaTERwcWJDdjZvYnEwTm9tLWh3NU9tOHBLNUk0TmotbkNmMFZnZl9YYU8xTkp6M2FuNXN4TjhhRFdR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7news.com",
+          "published_at": "2026-12-02T16:42:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Bay Area"
+        },
+        {
+          "title": "Google faces lawsuit from parents over AI in schools - Greeley Tribune",
+          "t": "Google面临家长对学校AI的官司-格里利论坛报.",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWnA5UXQ3eHBpRVRwRUxyZ2ZkY2Y1aExLdEZIay1ycHM3RDgyZkV4TzVSUE4xTE1BX2FfUHU0aURfZmtpZDY0YmJ5YkswNEREUjlRMU9nYjZmdlUxckhhRkx1eWdzWXJsdTh0TjhZZ0ZBSEgwSENoeFQwdVpxR21fR0JFbmo4QQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.greeleytribune.com",
+          "published_at": "2026-12-02T15:55:59Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Greeley Tribune"
         },
         {
           "title": "Google faces lawsuit from parents over AI in schools - WSMV",
@@ -495,11 +521,11 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-02T17:31:18Z",
-      "total_article_count": 14,
-      "total_source_count": 14,
+      "total_article_count": 16,
+      "total_source_count": 16,
       "rank": 1
     },
     "2026-12-03-c2d48e3b829ed584cb0e": {
@@ -606,7 +632,7 @@
       "id": "2026-12-03-c2d48e3b829ed584cb0e",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-01T23:21:05Z",
       "latest_published_at": "2026-12-02T06:30:00Z",
       "total_article_count": 7,
@@ -692,7 +718,7 @@
       "id": "2026-12-03-4bd14e774aae6071d23a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T03:17:24Z",
       "latest_published_at": "2026-12-02T10:39:59Z",
       "total_article_count": 5,
@@ -778,7 +804,7 @@
       "id": "2026-12-03-4e4aa25e3a9352507ec0",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-01T21:40:05Z",
       "latest_published_at": "2026-12-02T03:27:29Z",
       "total_article_count": 5,
@@ -937,12 +963,12 @@
       "id": "2026-12-03-b4b2ab4cfeb9e7f2ff57",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T10:10:13Z",
       "latest_published_at": "2026-12-02T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-03-379ac9ddc0d4f1c54ed4": {
       "title": "江苏3项入选！水利部公布第一批重要水利遗产名单 - 紫牛新闻",
@@ -1012,12 +1038,12 @@
       "id": "2026-12-03-379ac9ddc0d4f1c54ed4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T08:02:51Z",
       "latest_published_at": "2026-12-02T09:36:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-03-8e48f0ffb5b746d4c4ec": {
       "title": "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure - The Globe and Mail",
@@ -1076,6 +1102,7 @@
           "t": "亿万富翁彼得·蒂尔最近抛售了大部分公用事业股，并将35%的资金投入一只交易所交易基金，大举押注人工智能（AI）基础设施 - The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVFRpUE9JekxDWGEtSkVhRzhFUnc0Z2ItZFR4V3lPVEFkY0RlVElBdENpS2tMSTBPenJtRUtHbk9UOG5qYnVzSnpHNW01RXpCanBubHdCZTlRNjhtRFRSNWpNaXdYWHE1Um5TUGtFUVJPRkJkaGtTVUkxZlRPSWs3VzJSZTlaQ3VKTDU4Zzh2QXA0SC10ejNfRmNyQjh2d1U1d196RUpMNnUxd2N1R0dvc3F3eXJRQUhIX2Y0a2xTSHVfZW5HMGNGeDNLZGlNWVZwVHRnMXg2RTlRRkVvQjZxSjl2b2pyYVIyLVNQNjJLVzdpamhEQzd6UUlhbmswRE80bHpTWlFvTExQYUtaM1dDN2FmbHNJUEV2anlsWjRRTXg0a1NEWGFNWUtnV2dlNmJ2TTRsbzYwNXpMOG5xX2JPRmJMZw?oc=5",
           "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
           "published_at": "2026-12-02T07:45:01Z",
           "lang": "en",
           "country": "US",
@@ -1086,12 +1113,12 @@
       "id": "2026-12-03-8e48f0ffb5b746d4c4ec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T07:45:01Z",
       "latest_published_at": "2026-12-02T08:10:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-03-aac058eeb4c12caa2971": {
       "title": "中国空间站第十一批科学实验样品顺利返回 将开展哪些研究？ - 华龙网",
@@ -1161,12 +1188,12 @@
       "id": "2026-12-03-aac058eeb4c12caa2971",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-01T21:11:59Z",
       "latest_published_at": "2026-12-02T02:39:47Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-03-1e3bd9b3f20f8f5ed749": {
       "title": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表 - 习近平系列重要讲话数据库",
@@ -1235,12 +1262,12 @@
       "id": "2026-12-03-1e3bd9b3f20f8f5ed749",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-01T22:01:46Z",
       "latest_published_at": "2026-12-02T01:27:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-03-a748436c7d4a37fe3c7a": {
       "title": "美国知名投资人沃伦·巴菲特逝世 - 中国科技网",
@@ -1309,12 +1336,12 @@
       "id": "2026-12-03-a748436c7d4a37fe3c7a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-01T23:26:47Z",
       "latest_published_at": "2026-12-02T01:27:20Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-03-1943b3c92e83c73f554f": {
       "title": "Dan Walters: Artificial Intelligence Fears and Profits Play Yin-and-Yang Roles in California Politics - Noozhawk",
@@ -1411,7 +1438,7 @@
       "id": "2026-12-03-1943b3c92e83c73f554f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-01T22:09:24Z",
       "latest_published_at": "2026-12-02T17:30:00Z",
       "total_article_count": 6,
@@ -1506,12 +1533,12 @@
       "id": "2026-12-03-5375a94cb74cb01466d3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T02:02:31Z",
       "latest_published_at": "2026-12-02T06:56:15Z",
       "total_article_count": 6,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-03-8a41423bb95c6da80c36": {
       "title": "2026年12月2日外交部发言人毛宁主持例行记者会 - zm.china-embassy.gov.cn",
@@ -1568,12 +1595,12 @@
       "id": "2026-12-03-8a41423bb95c6da80c36",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T09:42:18Z",
       "latest_published_at": "2026-12-02T10:46:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-03-5aefebafb725da7c029f": {
       "title": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia) - The Globe and Mail",
@@ -1624,6 +1651,7 @@
           "t": "吉姆·克莱默认为，这只人工智能（AI）股票是人工智能交易的关键（提示：不是英伟达） - 纳斯达克",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjFKZWJOZVFBekh5cmV5WXRhRmJET1BTWHJiVmdpeU5qRFg4Uy12UkZZRzFTR0E0TGtBLVZYaDhtSTg2cjNGQnhzYy16djR0S2kwRXJnMlRPU1pLWFlnOGQyUW84RUUzTFZ2cEdrZ2FxOVBlSm02Z2xzREZCRWdtSlFRYXV4TTlvOVBWWEQxYzZodmZfNWd0b3dnVUJ4Yno4N2tYVHJGSzhCMjlqcDNneGZ0WUtRem9OTXc?oc=5",
           "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
           "published_at": "2026-12-02T10:35:00Z",
           "lang": "en",
           "country": "US",
@@ -1645,12 +1673,12 @@
       "id": "2026-12-03-5aefebafb725da7c029f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T10:15:02Z",
       "latest_published_at": "2026-12-02T10:35:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-03-c70a5b075736924bcaba": {
       "title": "云南元阳“4·30”较大道路交通事故调查报告公布 - 新华网",
@@ -1970,12 +1998,12 @@
       "id": "2026-12-03-adf533de4037b86d0bc0",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:46:18Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T04:04:38Z",
       "latest_published_at": "2026-12-02T10:37:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-03-12bd29f05070a43910c3": {
       "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China - Yahoo Finance",
@@ -2033,12 +2061,12 @@
       "id": "2026-12-03-12bd29f05070a43910c3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:46:18Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T04:45:56Z",
       "latest_published_at": "2026-12-02T11:18:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-03-87ac410ab436393166b4": {
       "title": "市场监管总局将强化重点领域反垄断监管执法 - 21财经",
@@ -2180,33 +2208,58 @@
       "id": "2026-12-03-f6786c468eeb0f9ca6c9",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:16:05Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
       "first_published_at": "2026-12-02T16:14:02Z",
       "latest_published_at": "2026-12-02T16:47:23Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-03-cfd43040b6e60d26fced": {
-      "title": "AI companies will likely come under EU financial supervision, regulators say - Macon Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sQ1ZucWVvYk1RZ2tjcUpHOFFybldLREF6OWw3QXJmUkJOR0xMR3VzYzV0QzAyS0twREl5OTlwMVdiaTlHcUtDeGZfMFBjSWZRMDZnQ1JwT3dYM0Ffa3VsR1hjbUQwc3NV?oc=5",
-      "summary": "AI companies will likely come under EU financial supervision, regulators say Macon Telegraph",
+      "title": "AI companies will likely come under EU financial supervision, regulators say - WTVB",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQS16OExKbktTWmg0N0x5TWdpQTN1OERvQ1A4bjljbHlzM3VuTGJwaTBveXVMdWN1UlFZeE5KX0piLXA1RXA5R2I2c3o3WnhJT2FRMWRtN1pYb0FtNzV4LVY3XzZuUlNXVDg4dTF2clJiNmw3SUZkcGZqVVlScFBEZzNYZ3ItN1dkVmNHRHV3ZXoycERsLXJuLUJhVjhIcnhZRkZENzNPZ3ZPZw?oc=5",
+      "summary": "AI companies will likely come under EU financial supervision, regulators say WTVB",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Macon Telegraph",
-      "publisher_url": "https://www.macon.com",
+      "publisher": "WTVB",
+      "publisher_url": "https://wtvbam.com",
       "country": "US",
-      "published_at": "2026-12-02T17:23:09Z",
+      "published_at": "2026-12-02T17:41:23Z",
       "lang": "en",
-      "t": "AI公司可能会接受欧盟金融监管 监管者说 - Macon Telegraph",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "AI公司可能会接受欧盟金融监管, 监管者说 - WTVB",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Fort Worth Star-Telegram",
         "Macon Telegraph",
-        "Reuters"
+        "Reuters",
+        "WTVB"
       ],
       "articles": [
+        {
+          "title": "AI companies will likely come under EU financial supervision, regulators say - WTVB",
+          "t": "AI公司可能会接受欧盟金融监管, 监管者说 - WTVB",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQS16OExKbktTWmg0N0x5TWdpQTN1OERvQ1A4bjljbHlzM3VuTGJwaTBveXVMdWN1UlFZeE5KX0piLXA1RXA5R2I2c3o3WnhJT2FRMWRtN1pYb0FtNzV4LVY3XzZuUlNXVDg4dTF2clJiNmw3SUZkcGZqVVlScFBEZzNYZ3ItN1dkVmNHRHV3ZXoycERsLXJuLUJhVjhIcnhZRkZENzNPZ3ZPZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wtvbam.com",
+          "published_at": "2026-12-02T17:41:23Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTVB"
+        },
+        {
+          "title": "AI companies will likely come under EU financial supervision, regulators say - Reuters",
+          "t": "AI公司可能受欧盟金融监管 监管者说-路透社",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOelp3SUFfSGY3ekJjcDZUNkF2WS1nZ3g3ZzhxN2plbWdOX0V3NDUxVi1UWUFSMmpkVFdxeWJ5a3RndEJxaTVqNVM2cGpmQm45a3RVT1FLd0U5Zk0xSHhsanNuQzR3TnlSNXU4Wk9NRnFRNFliZkk2Q1BBbnF1YmVkZ3hoSUg0eFlrZGJIUXhQdGlKR3VqYjJqOGl4V3JPbnhzMFVjbTlaZFVxT2UyTGpVZFVuOWRmZGg3dFFsVkVUUTB5QVBTM0NF?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-02T17:24:29Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        },
         {
           "title": "AI companies will likely come under EU financial supervision, regulators say - Macon Telegraph",
           "t": "AI公司可能会接受欧盟金融监管 监管者说 - Macon Telegraph",
@@ -2230,30 +2283,152 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Fort Worth Star-Telegram"
-        },
-        {
-          "title": "AI companies will likely come under EU financial supervision, regulators say - Reuters",
-          "t": "AI公司可能受欧盟金融监管 监管者说-路透社",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOelp3SUFfSGY3ekJjcDZUNkF2WS1nZ3g3ZzhxN2plbWdOX0V3NDUxVi1UWUFSMmpkVFdxeWJ5a3RndEJxaTVqNVM2cGpmQm45a3RVT1FLd0U5Zk0xSHhsanNuQzR3TnlSNXU4Wk9NRnFRNFliZkk2Q1BBbnF1YmVkZ3hoSUg0eFlrZGJIUXhQdGlKR3VqYjJqOGl4V3JPbnhzMFVjbTlaZFVxT2UyTGpVZFVuOWRmZGg3dFFsVkVUUTB5QVBTM0NF?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.reuters.com",
-          "published_at": "2026-12-02T17:11:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Reuters"
         }
       ],
       "id": "2026-12-03-cfd43040b6e60d26fced",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:46:07Z",
-      "last_ranked_at": "2026-12-02T18:01:17Z",
-      "first_published_at": "2026-12-02T17:11:25Z",
-      "latest_published_at": "2026-12-02T17:23:09Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
+      "first_published_at": "2026-12-02T17:23:09Z",
+      "latest_published_at": "2026-12-02T17:41:23Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 6
+    },
+    "2026-12-03-eaabbf1f5547eed84479": {
+      "title": "Vancouver Island school district considers artificial intelligence implementation goals - Today in BC",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDRjanA3STc1SWI4UllzQm5sVERDQmdyT01CZTdkUFNzOVZMeTdnbmw1Rlhka3FDYlNuTWV6by00V2tabmduQ1I0RjNqa1dYWEpOQkpGV1pkeF9oaEMybVVIQWtfV0g2My1xMEZsNExQTl9XZEJGLXVSUWZNNkU3cVVKSG5Sd3VMODVCQjlXZHpzbzdPSHlLWU9wSk4zcnpCTWRuOFc2LXJiYVUwaXdiMEpFcWJ5Q2FXMW4yT0tR?oc=5",
+      "summary": "Vancouver Island school district considers artificial intelligence implementation goals Today in BC",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Today in BC",
+      "publisher_url": "https://todayinbc.com",
+      "country": "US",
+      "published_at": "2026-12-02T17:24:57Z",
+      "lang": "en",
+      "t": "温哥华岛校区考虑人工智能实施目标 - 今天在BC",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Oak Bay News",
+        "Today in BC",
+        "Victoria News"
+      ],
+      "articles": [
+        {
+          "title": "Vancouver Island school district considers artificial intelligence implementation goals - Today in BC",
+          "t": "温哥华岛校区考虑人工智能实施目标 - 今天在BC",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDRjanA3STc1SWI4UllzQm5sVERDQmdyT01CZTdkUFNzOVZMeTdnbmw1Rlhka3FDYlNuTWV6by00V2tabmduQ1I0RjNqa1dYWEpOQkpGV1pkeF9oaEMybVVIQWtfV0g2My1xMEZsNExQTl9XZEJGLXVSUWZNNkU3cVVKSG5Sd3VMODVCQjlXZHpzbzdPSHlLWU9wSk4zcnpCTWRuOFc2LXJiYVUwaXdiMEpFcWJ5Q2FXMW4yT0tR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://todayinbc.com",
+          "published_at": "2026-12-02T17:24:57Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Today in BC"
+        },
+        {
+          "title": "Vancouver Island school district considers artificial intelligence implementation goals - Victoria News",
+          "t": "温哥华岛校区考虑人工智能实施目标-维多利亚新闻.",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeHJFa0tCVUJtWExQamhBUncwRWJjeTFYVU9UanNEVXFhUDd4MWloV19DWFN0V3JXcFp0NjFQeG5qdlpKM29NWGVfMGNsY0dzZG5EdlY5VEpnTVFQUHZMMHJKYm1xRUpLNlh6RGpsT0trWklvWTRzRzFwOF9aWW1GZ1V1LUwzSktQODA5NEx4UHlWdW1kRzFnUVp2dm9xUU5LOGFjZ2tkQ1ptdS0yOU54VjFUMml2TXBlSEFF?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://vicnews.com",
+          "published_at": "2026-12-02T17:23:36Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Victoria News"
+        },
+        {
+          "title": "Vancouver Island school district considers artificial intelligence implementation goals - Oak Bay News",
+          "t": "温哥华岛校区考虑人工智能实施目标-橡树湾新闻.",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejJBSmJtNjZrSllNWkJaTW5JbmYzRzl4cHQxQlVnaHRhWVI1TmpEZUptN3hCRDlPNlVUcmh5NThlVlZnRzZVY0U5WmhFNG1tNHF4QjdKS0RWWTY0OXp5SWdqb2M0RWQwemp6S2oyQlJnMjlfREYzampYM1B4NU1nbGlCQ3FWZkJLSjZGaG5GVzh0OEN6Mkc4QTVvOFpUV2QzbnZjU3VHeFlnRGlHWEd2Q1JsVVctWE9URTFlcVk4TQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://oakbaynews.com",
+          "published_at": "2026-12-02T17:22:28Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Oak Bay News"
+        }
+      ],
+      "id": "2026-12-03-eaabbf1f5547eed84479",
+      "detail_path": "data/events/2026-12-03.json",
+      "first_seen_at": "2026-12-02T18:16:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
+      "first_published_at": "2026-12-02T17:22:28Z",
+      "latest_published_at": "2026-12-02T17:24:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
+    },
+    "2026-12-03-5149b788499e7b16487d": {
+      "title": "Ukraine-Krieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab – Selenskyj spricht von „Terror“ - WELT",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxON2FfRVJLVmx6MTU3TGJjV1hwNU5GcFpkbzhhX2U1ejRBY3hXeUgyVi03eVpVV3d0TVJqRUhJMWdMYndIa2ZRcmVHeTFBbXZQd21lN1dLbjRNenJFaDFmYk43WVVLU29WYzRlZU9PUWtjTTAtajNlaDZyN0RTS1JxVUlJTTNQRUFNcXMzMEc2TjUxM3E2QWM3d3VTaUI4c0tCNGJPOWl2aGtuYW1ONmhKdEd5WkdsdW1JeVk1Y1hIZlNrdVItYmlFeS1jcjFlYmQ0YW5KOWRidmVpSDhWUGdaUjBJNVh0ZDJ1eHRTS0V3X1o1OTAwYWR3clAxZGk3cFc4d2dwM2t3?oc=5",
+      "summary": "Ukraine-Krieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab – Selenskyj spricht von „Terror“ WELT Russische Drohne schlägt vor deutscher Botschaft in Kiew ein tagesschau.de „Bewusster und hinterhältiger Terror“ Deutsche Botschaft in Kyjiw bei russischem Drohnen-Eins",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "WELT",
+      "publisher_url": "https://www.welt.de",
+      "country": "DE",
+      "published_at": "2026-12-02T16:41:15Z",
+      "lang": "de",
+      "t": "乌克兰战争:俄罗斯无人机在德国驻基辅大使馆前坠毁 — 泽连斯基说起\"恐怖\" — World",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "MOPO",
+        "Spiegel",
+        "WELT"
+      ],
+      "articles": [
+        {
+          "title": "Ukraine-Krieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab – Selenskyj spricht von „Terror“ - WELT",
+          "t": "乌克兰战争:俄罗斯无人机在德国驻基辅大使馆前坠毁 — 泽连斯基说起\"恐怖\" — World",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxON2FfRVJLVmx6MTU3TGJjV1hwNU5GcFpkbzhhX2U1ejRBY3hXeUgyVi03eVpVV3d0TVJqRUhJMWdMYndIa2ZRcmVHeTFBbXZQd21lN1dLbjRNenJFaDFmYk43WVVLU29WYzRlZU9PUWtjTTAtajNlaDZyN0RTS1JxVUlJTTNQRUFNcXMzMEc2TjUxM3E2QWM3d3VTaUI4c0tCNGJPOWl2aGtuYW1ONmhKdEd5WkdsdW1JeVk1Y1hIZlNrdVItYmlFeS1jcjFlYmQ0YW5KOWRidmVpSDhWUGdaUjBJNVh0ZDJ1eHRTS0V3X1o1OTAwYWR3clAxZGk3cFc4d2dwM2t3?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.welt.de",
+          "published_at": "2026-12-02T16:41:15Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "WELT"
+        },
+        {
+          "title": "Russische Drohne stürzt vor deutscher Botschaft in Kiew ab - MOPO",
+          "t": "俄罗斯无人机在德国驻基辅大使馆前坠毁 - MOPO",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVlV6aXBMbGg4TkRUVlJ3VzdiXzRyMXhrR1gzZ21Xd1cyUExPZ0JLRjFNbjVpeE1jYnFIT1V5UVd0WU5DVjUyZE91b3k0Q3k2aEV1ZC1VMVg0MnkzM0MyV2t3NVA0bmkydzl5b0s0NmlRa3EwX0JnWUpQdUlnblA4bG5FaXZJQkJHdEdSdUR6QkJCeG8xZVNQOWQ0bkEyUm1IWFB4Wmt2Tjdwa25zZ0FBYTZfVS1oNUREbDF2Sjdn?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.mopo.de",
+          "published_at": "2026-12-02T15:38:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "MOPO"
+        },
+        {
+          "title": "Russische Drohne stürzt vor deutscher Botschaft in Kyjiw ab - Spiegel",
+          "t": "俄罗斯无人机在德国驻基辅大使馆前坠毁",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTDRmVFpEWkJFTGlscmdpc2RUNGZOZ3d2TE4zSzBoWmtfQ3Q3OXFLU3dleHR1QVZ0bEN3R1c2eVZBSlU1aTJZMElIV01ITjAtR2ZoX0xaUGpLV2FYeU1UZ0VFdFVBOHVHNElBbDZyTkZTSjBCeVRqTGFCeV80alkxLTVyazRmbUU4UmtWSUt2Zy1qYjNiWml4dUt6N1ZtOEQ0bDlYdVN0bUFsMWVWdXBFQUtkMHB5SG5LenAxTDYxMVBBZ1lKSlk0QmRB?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.spiegel.de",
+          "published_at": "2026-12-02T15:02:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "Spiegel"
+        }
+      ],
+      "id": "2026-12-03-5149b788499e7b16487d",
+      "detail_path": "data/events/2026-12-03.json",
+      "first_seen_at": "2026-12-02T18:16:17Z",
+      "last_ranked_at": "2026-12-02T18:16:17Z",
+      "first_published_at": "2026-12-02T15:02:00Z",
+      "latest_published_at": "2026-12-02T16:41:15Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-02T18:01:17Z"
+  "updated_at": "2026-12-02T18:16:17Z"
 }
