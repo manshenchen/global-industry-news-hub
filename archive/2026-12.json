@@ -1,8 +1,52 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-02T13:15:30Z",
-  "total": 4700,
+  "updated_at": "2026-12-02T13:30:39Z",
+  "total": 4741,
   "items": [
+    {
+      "title": "Russia’s war against Ukraine could spread across the globe, US warns",
+      "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+      "summary": "US secretary of state, Marco Rubio, tells Nato ministers ongoing war now risks ‘metastasising’ and spreading to other countries Europe live – latest updates Russia’s war against Ukraine increasingly risks “metastasising” into other countries, the US secretary of state Marco Rubio",
+      "source": "The Guardian World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-12-02T13:22:56Z",
+      "lang": "en",
+      "t": "美国警告：俄罗斯对乌克兰的战争可能蔓延至全球"
+    },
+    {
+      "title": "Avoidable deaths continue in 'overwhelmed' NHS Grampian hospitals, MSPs told",
+      "link": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss",
+      "summary": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
+      "source": "BBC Health",
+      "category": "健康",
+      "country": "UK",
+      "published_at": "2026-12-02T13:21:32Z",
+      "lang": "en",
+      "t": "苏格兰议会议员获悉，在“不堪重负”的NHS格拉姆平医院中，仍有可避免的死亡病例发生。"
+    },
+    {
+      "title": "Gedenkveranstaltung zum Welt-Aids-Tag - Caritas Würzburg",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEYwREYzU0YyX1FDOUt6VXo2UjhwZ21nT09xdUxQTldjTkRMUExfcllaeGd1WG9Ya2hkbWF5WE0tUXMyS2FKejBYb0p4Yzc3ay1GTVI5d01kZXpKdVlWREpWLVhFUFJWalp6a0xpTVNOVkFHelUyLTZsSV9XX21QcERuWm9GUFIyNlM3Rmh1cHFYQVlyZHVPVHRTcDlPVW56dGliUTRsMFFPM2dF?oc=5",
+      "summary": "Gedenkveranstaltung zum Welt-Aids-Tag Caritas Würzburg Welt-Aids-Tag: Mehrere Aktionen im Saarland geplant tagesschau.de Das wird heute wichtig 01.12.26 SWR Welt-Aids-Tag: Mehr Einrichtungen als sonst bieten kostenlose und anonyme HIV-Tests an rbb24.de „Die Gefahr ist nicht vorbe",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T13:18:22Z",
+      "lang": "de",
+      "t": "世界艾滋病日纪念活动 - 伍尔茨堡慈善会"
+    },
+    {
+      "title": "Cyber experts question Anthropic CEO Amodei's proposals for AI regulation - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN09IUlNlU1FSWnZya1p3X29ITWI2UldvNTVDWF83QVhXSXlWUnNYNE1aMGFXTmx5aWFJYTdPQXVEVlFaNDE5VGRZcE1COENFMy0yN2l5cDRYUVlFazlZb2pORWM5ZUpRaEdVNWZGN3ZranVwWGJpOVNRS0hoYno0MTJBWDNCRmhURnNZTEFJRk83TzhKQndhdlRBNFNxaTMtYzV5cFNZQjgzUDJKeEN0ejZVYW9DVjlFRGFPNEpiejhZYUdQTTVrYlcyY005R1B3Sy16TThmWDh4WVNFaFByclJJdkp2eWI2MUM3YlZXeWdmUUgx0gH6AUFVX3lxTE5rLVJMSVI1R3ktcG9KNDgwZUtyZWpGTHNnNHdGU3dPY3NlTmZ4b1VBQm5KNENfeUE3VlRlUmI4N0Z2TkxzTVhOcDNxcTdhYzEwZGI3SjZqcjhQVE5hMDFHS0JJUGhISVp2Wkl0QS1tZ21GVGdCRVFHenUtbkVCTlkxd3ltOTdMTkhOS2gzamNPWHljTkN5Q3hpRUptWjZzMm5VeExsam1qUE9uTHlTSE5aaG9oMW12QS0xai1LWGRzeW9lYXFibUh1TG5RR1E1OHNibnZBYmpDOVBLSUh0YURnd21NSXNJZW1oWjVWZ214TDJNTVVQRnV2c0E?oc=5",
+      "summary": "Cyber experts question Anthropic CEO Amodei's proposals for AI regulation Business Standard",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T13:16:32Z",
+      "lang": "en",
+      "t": "网络专家对Anthropic首席执行官Amodei的人工智能监管提议提出质疑 - 《商业标准报》"
+    },
     {
       "title": "Grace College receives $5 million grant to develop artificial intelligence initiative - wowo.com",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT0lhcHJQZll5c3lNRVBkMFFYUjdZWW1Kb3NCblpFWFUtQlpjbjJVSWdzR1ZGcTlaT2VyOEk3cGtBTU82TndEa2JfWmxZQW5VM3dwYjh5d1ZOeTRYdWpEc05veS1TQXVVWm5qOHNsRGtsWDA2T2FTc1B0V1JaTms2N0NEMFF4U3RlSTJHWVVyWm5hWGhtWHJZQkoxRW8zeXZRR1NxXw?oc=5",
@@ -35,6 +79,17 @@
       "published_at": "2026-12-02T13:11:20Z",
       "lang": "en",
       "t": "称之为“超级智能”并不代表它就是超级智能 - 全球安全评论"
+    },
+    {
+      "title": "Visas and travel requirements: Stay up to date with VisasNews through Google Favorites - VisasNews",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkNuVTNBUVpISldrMVg2WWZKTjVsMEtOQTdYTEU5QzUybDMtcDV4U0pDN3FPM3UwenFJQW5WcEpmQ1FLNlNuU2wxeWdFZHVvZzd2YTFvWmRGM3NKVzRGa2FMS0NVYU9DSWpXS2JwRjVoajlvZGV2WUlhcnJxSjk0RlFaanJkd253QXZhZlM0ekhXcnVCSUtDclJyajBjTGtzYTAwV1N2R3Z0Y1RCUEdoSw?oc=5",
+      "summary": "Visas and travel requirements: Stay up to date with VisasNews through Google Favorites VisasNews",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T13:10:42Z",
+      "lang": "en",
+      "t": "签证和旅行要求：通过Google收藏夹及时了解VisasNews的最新消息 - VisasNews"
     },
     {
       "title": "Novo opens state-of-the-art AI lab and launches global incubator program - PR Newswire",
@@ -169,6 +224,17 @@
       "t": "燃油危机：联邦内阁决定从 1 月起上调燃油价格上限 - 《时代周报》"
     },
     {
+      "title": "Indian billionaire Premji commits $1.5 billion to venture firm for AI, hardware bets, Bloomberg News reports - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUY0OVl1M0Vwa0lqUlZLalQ2ejItZXc3S0JCLTZNM0tNRHF1dEpZcjBDUnQ0YTNZaV90aUlHYjdha3o2M0dXTklVcHlhRXlJeW9tLXRHcjc4QlktTEJ6Sjc4Xzh6R2Rqa0xobEs0NlNXOVZoLXFYOVFZN0dKS2ZjNjlJQzJtRkhuQjhoazEtYkF6WWMtaWQwd1RSZllqdlFxdkl0YVFBb2gtWHBvUGxFelBGQ0NEU0dDZ3BRdDZXcw?oc=5",
+      "summary": "Indian billionaire Premji commits $1.5 billion to venture firm for AI, hardware bets, Bloomberg News reports Reuters",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T12:51:32Z",
+      "lang": "en",
+      "t": "彭博社报道：印度亿万富翁普雷姆吉向一家风险投资公司承诺投资15亿美元，用于人工智能和硬件投资——路透社"
+    },
+    {
       "title": "Allianz, Multiverse Computing and IQM Test Quantum Machine Learning for Cybersecurity - The Quantum Insider",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVhIYVluV2JxM2NjZ3kyZDlFLWJUVmZwZGtFdGQtaUpLSGszcHB3d3lWMHdERVlvRHVONW5hSnpyc2hGSlU3a0NNY2J3ZVlZcWFUYnVFaU9VM3dhTjM3aXFiTzd0Zmsyb051MmhCZzJaTDJINmdZMENtUUg5anBGb1NqbjVoME9BSlp4bWdvdkpMOWFSVnpZM3VPZHJGVXBSM2Vnd1BPRWpXdU1G?oc=5",
       "summary": "Allianz, Multiverse Computing and IQM Test Quantum Machine Learning for Cybersecurity The Quantum Insider",
@@ -180,6 +246,17 @@
       "t": "安联、Multiverse Computing和IQM测试用于网络安全的量子机器学习 - The Quantum Insider"
     },
     {
+      "title": "Hong Kong’s AI funding boom starts to cool - fDi Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRkJiRnlZOUhUWHF0eTN5MHYzMW51a3YtRTBkcXJqQ2VQQWY1TlJfN1lxLV9HbFZEUlk5UXBibjBzV21mb3pBTjgzbXp0ZzVYSktPOFhXYTJmZ1JHUTk4WjYwaUdhN0xfWXJwUE5jTFNWT2hUUWdUYUNwQWxKd3g4Vm93?oc=5",
+      "summary": "Hong Kong’s AI funding boom starts to cool fDi Intelligence",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T12:46:55Z",
+      "lang": "en",
+      "t": "香港的人工智能融资热潮开始降温 - fDi Intelligence"
+    },
+    {
       "title": "Universal credit online platform available again after DWP hack",
       "link": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
       "summary": "Other affected benefits and welfare services including pensions remain offline after AI-enabled cyber-attack UK politics live – latest updates A key part of the UK’s benefits system is up and running again, six days after an AI-enabled hack that crippled online access for million",
@@ -189,6 +266,17 @@
       "published_at": "2026-12-02T12:46:52Z",
       "lang": "en",
       "t": "在英国工作与养老金部（DWP）遭遇黑客攻击后，通用福利在线平台再次上线"
+    },
+    {
+      "title": "高油价拖累经济 印尼货币汇率再创历史新低 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jWmEwY2xhVFNoN0dIR21XdWkzaHhocUJ2eDdvNTJPbFpDUVRtVThpVktwSzVRV2hsRDZFbktReEJPRjhfbTcwa2hHS1ptMm0tY1RKUTVVcW1uTjNmT3o3ZEpHZDRYc05BcTRXc1ljMmo1RC1vazFLc05qVHJSdmc?oc=5",
+      "summary": "高油价拖累经济 印尼货币汇率再创历史新低 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T12:46:33Z",
+      "lang": "zh",
+      "t": "High oil prices drag down the economy, and the Indonesian currency exchange rate hits a new historical low - Xinhua News Agency"
     },
     {
       "title": "AI Learns to Design Molecules with Desirable Drug-Like Properties | Newswise - Newswise",
@@ -276,6 +364,17 @@
       "published_at": "2026-12-02T12:38:27Z",
       "lang": "en",
       "t": "洛杉矶遭遇强暴雨，正评估洪水造成的损失"
+    },
+    {
+      "title": "Musik-Rückblick: Spotify Wrapped 2026 – Jahresrückblick ist jetzt verfügbar - Saarbrücker Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWZBNUVKam5KVGhPY2p1SGtFMGZYUDF5U0JNeFBKa3llVWZNVlcydjAwcXNXQ1BZSUlwVVV1N1g5Mm1HX1ZrWmxiWEtfbXlEcnVpV1hHTHJoRlRDeHY5cGV2RUtJUG95WE52LXNNZUc4US0zeVlJWnFFTExEaFhUOUEya2dfaHJxeTlILWZCXzZYX1hGaHRvM3hsX2VTVEZFdVNGY2Z3SFlsTUZuQm9NU0RtRQ?oc=5",
+      "summary": "Musik-Rückblick: Spotify Wrapped 2026 – Jahresrückblick ist jetzt verfügbar Saarbrücker Zeitung Spotify Wrapped: Deutsche streamten 2026 Linkin Park und alte Hits Spiegel \"Spotify Wrapped\" steht an: Zwischen Marketing-Gag und Social Happening im Netz WDR Streaming-Highlights - Sp",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T12:38:00Z",
+      "lang": "de",
+      "t": "音乐回顾：2026 年 Spotify Wrapped – 年度回顾现已上线 - 《萨尔布吕肯报》"
     },
     {
       "title": "Where will Warren Buffett's billions go?",
@@ -382,7 +481,8 @@
       "category": "头条",
       "country": "IN",
       "published_at": "2026-12-02T12:17:51Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "奥马尔·阿卜杜拉谈划界法案：“可能在联邦院失利” - NDTV"
     },
     {
       "title": "国家市场监督管理总局：多措并举持续反垄断 - 新华网客户端",
@@ -392,7 +492,8 @@
       "category": "财经",
       "country": "CN",
       "published_at": "2026-12-02T12:17:45Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "State Administration for Market Regulation: Implementing Multiple Measures to Sustain Anti-Monopoly Efforts - Xinhua News Client"
     },
     {
       "title": "Henry Nowak killer fails in attempt to take appeal to supreme court",
@@ -456,7 +557,8 @@
       "category": "科技",
       "country": "US",
       "published_at": "2026-12-02T12:11:25Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "为战锤世界锦标赛做好准备 - 战锤社区"
     },
     {
       "title": "HIV: Kreis Bergstraße bietet kostenlose Beratung und Tests an - Echo Online",
@@ -532,7 +634,8 @@
       "category": "体育",
       "country": "UK",
       "published_at": "2026-12-02T12:03:09Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "美国梦：MLS 在英冠联赛中日益增强的影响力"
     },
     {
       "title": "Bildungsbehörde kippt Sparpläne: Ganztagsgrundschulen in Hamburg behalten Nachmittagsprogramm - NDR.de",
@@ -608,7 +711,19 @@
       "category": "头条",
       "country": "JP",
       "published_at": "2026-12-02T12:00:00Z",
-      "lang": "ja"
+      "lang": "ja",
+      "t": "要说到这种程度吗？ Instagram负责人：“为iPhone Duo设计界面相当困难” - Gizmodo"
+    },
+    {
+      "title": "James Webb telescope reveals new star formation in galaxy 500 mn light years away - Inshorts",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdndnMUZqSEdkM3RQQ0E1LW12ZU44eUZGLUNESGNYYndCN3MzTnhCTGltRVRvVkJKa3Q1N2N6bkotNE8xd3c4Sy1VdTh6RFcwNE1zM2F1Y0ZES2w1NG1hWVhDaFhydHBMb1UtTjlUTG1pWjZZcnZISXpNWTRrUVdJcEI0STB2MkpINTBONTQxT1RhTWRnZlh2cTVOZFZmbkwwbFlISnJHUExweGdKUW92TmJ5RlptTWpNakptYVlMcHpQUQ?oc=5",
+      "summary": "James Webb telescope reveals new star formation in galaxy 500 mn light years away Inshorts James Webb Telescope Reveals Star Birth In The Cartwheel Galaxy NDTV NASA shares James Webb image of Cartwheel Galaxy star formation NewsBytes",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-02T11:58:44Z",
+      "lang": "en",
+      "t": "詹姆斯·韦伯望远镜揭示了距离5亿光年的星系中正在形成的新恒星 - Inshorts"
     },
     {
       "title": "World AI Show marks Its 50th global edition in Mumbai in April 2027, Bringing Enterprise and Government AI Priorities into Focus - markets.businessinsider.com",
@@ -618,7 +733,8 @@
       "category": "人工智能",
       "country": "US",
       "published_at": "2026-12-02T11:58:31Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "世界人工智能展将于2027年4月在孟买举办第50届全球盛会，重点关注企业和政府的人工智能优先事项 - markets.businessinsider.com"
     },
     {
       "title": "Siri AI kommt auf HomePod mini 2 – Betatest läuft - heise online",
@@ -650,7 +766,8 @@
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-02T11:54:00Z",
-      "lang": "de"
+      "lang": "de",
+      "t": "五角大楼：美国指责中国在太空试验新型武器 - 《明镜》周刊"
     },
     {
       "title": "尼日利亚中部多地发生武装袭击 至少52人死亡 - 中国网",
@@ -660,7 +777,8 @@
       "category": "头条",
       "country": "CN",
       "published_at": "2026-12-02T11:53:00Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "Armed attacks in multiple locations in central Nigeria leave at least 52 people dead - China.com"
     },
     {
       "title": "Nvidia CEO Jensen Huang gives unconvincing testimony to Congress behind closed doors - Le Monde.fr",
@@ -713,7 +831,8 @@
       "category": "头条",
       "country": "IN",
       "published_at": "2026-12-02T11:47:46Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "在民族主义大会党（沙拉德派）投票支持划界法案后，罗希特·帕瓦尔辞去党内职务 - NDTV"
     },
     {
       "title": "Apple Looks to AI Chatbots to Help Sell Its Devices - PYMNTS.com",
@@ -759,6 +878,17 @@
       "t": "年轻的非洲企业家利用人工智能（AI）在2026年开普敦举行的青年成就（JA）非洲年度公司（COY）活动中推动创新 - Africa.com"
     },
     {
+      "title": "法国报纸摘要 - 美国民主党议员：黄仁勋听证会证词自相矛盾 - RFI",
+      "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQcWxxVGFoU0dkMHVfWHhLY1pjVFE4ZVFZSWwwYk5KX1NKZ05ZWEVuNnljTGNqOEZIOFVhWlphbVM4cnZZUkdFVHc4RmxjM0FUS3pzQkl6YTE0c2QzbFFoZzFDR2czWnFhR19MWklKZlc4UXpFZ1JDRmk5b1dUUzN4dV83UktpVzN0cDMtWXlsT3ozMXdhbXljNy1sNDd5dVZBZUZJb2dVMFhKeFU0SXhoS04weEpZNW1saldoNTFYVHVFUEUzS0FSSnRzbk9DTlhlSHJZNVdXMXczRHYwZkhGdEFKelZTeGR1RzFHODFwWjhVd3NFblFYbW1Fc2ZKd0RORGpvU3VUU3R5cTJfclphNW96bDF3UmFQN2ZxMGFPb3hZTlc1eUpDeXo3NDJNVVU5eVpDaXpuaWdsU1Zac1JkUy1lSTNENDBpa0JnVm9GSDNMX09PalpXV2hBanNtUVhiX3MtUlJiZjd6OHotRXZvT2Q4Ylhxb1p2WnRWWmVsYUVwZk9feklPVFdmd3ZzQnFrdlZPbmlLdUd3Q3RNTmNJY2l4NnVwQQ?oc=5",
+      "summary": "法国报纸摘要 - 美国民主党议员：黄仁勋听证会证词自相矛盾 RFI 继黄仁勋后，英伟达总法律顾问周三赴国会接受问询 美国之音 黄仁勋听证会：承认与黄乐多次性行为，否认泄密，坚持认为过度限制芯片或给对手创造成长空间 凤凰网 黄仁勋在众议院听证会呼吁支持发展开源人工智能模型 新浪网 黄仁勋乘迈巴赫参加听证惹争议 汽车之家",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T11:44:02Z",
+      "lang": "zh",
+      "t": "French Newspaper Digest - U.S. Democratic Congressman: Jensen Huang's Testimony at the Hearing Was Contradictory - RFI"
+    },
+    {
       "title": "Young African Entrepreneurs Harness Artificial intelligence (AI) to Augment Innovation at Junior Achievement (JA) Africa Company of the Year (COY) 2026 in Cape Town - Zawya",
       "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOZmJZQU5sQjU1UjdhU3lBZW9obUczcGVVazdQREJDQ3B4ZDJwbkV4RUdLZHBoalEyd0N0bU1ILVhUcEtKczN0Mm8zY1Foc2R4bXNfQVlRTXhfQ1dYa1hGbTg1bEJWSE82alRSZWxQOGNfZFFxeDR1Sk5oeGppY2loMXVEOWwxSGlMQUlPTXA0SXhJb1FIdWFOSXVPYm5mQW1fT21YRVJJVC14OVBTQXZsNTJnMGdJTmVxcFZmNURMd2JSM1A1bDJtUU9JdGdZMGFZa0pPMThwR1cxdy1TTHZsV2dJMnl6OHRreTdQMjFaUXNGOG9ZcFA3V21ObzBjNTZJVVlxU2pJeUNtZExOaVRZTXpGU20zQkpYb2JDdDVZT1NaNUxsT25GYkRkdXdQUEFFZW5DYWE1bTRLVmF0a2RyYXpDbFQzel9UOGQw?oc=5",
       "summary": "Young African Entrepreneurs Harness Artificial intelligence (AI) to Augment Innovation at Junior Achievement (JA) Africa Company of the Year (COY) 2026 in Cape Town Zawya",
@@ -788,7 +918,8 @@
       "category": "财经",
       "country": "CN",
       "published_at": "2026-12-02T11:39:20Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "No penalties for late deliveries and red light stopwatches are being implemented. What are the concerns of delivery riders? - Meituan"
     },
     {
       "title": "Boy, 10, removed from stadium over alleged racial abuse",
@@ -830,7 +961,8 @@
       "category": "财经",
       "country": "CN",
       "published_at": "2026-12-02T11:31:14Z",
-      "lang": "zh"
+      "lang": "zh",
+      "t": "Green World - The EU Expands the Scope of CBAM. How Is the Climate and Trade Dialogue Progressing? - RFI"
     },
     {
       "title": "Teen faces ‘long road’ to recovery after mauling by grizzly bear in Montana",
@@ -887,6 +1019,17 @@
       "lang": "ja"
     },
     {
+      "title": "利用优势卡他人脖子？中国限制人形机器人出口 - DW.com",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNXV5YkFub2ZucFZJT0trQjBuV2RJb2xOVWU4dEVIN0lic09CbXlmT0xIM2VEU3VOdEtSTzVpbjU4TVhwWWJVcjcwX3Y4aXdhRS1TRHhJaWF3M0prU0VKNGdGZ2JHM0dyZlpUTERGSkx3WXVsV3RXZHJTMFlzVFc2Yl80Wkw3NHROZ3RMa0dfTWd2SVFXbjNha1gzWDdOMDJBeF9XTkptSjlwSlBEdUljcXdLNUQybjNGTVpVbzd6cENNVl9tZTFSRDc3X0swNDItcUpEN0czVGxoazE1MFJ3WWNuZzlveTN0X1hUcF9GMmxGc2dHQkVKRV9MWXJ3ZFE3ckM0T0pBdDA0SkdPekZqWThSVl_SAZQCQVVfeXFMUHdNZGpOZDlEbHJaRm1vdDJUV3djckhBQ29VWDVsbHlNc19NSnZpLUdmanFtVXNveDc3LWhtazk4RmR5cmdveFBYaFNBMkhEdFlveU0xc2Q0N2hFNnRwZEdoVmFOOTA5dkVEV1JoYy1RYUNidEpwYnZGMVJvbFZoTlZnNm4zRkFRa1RxV3cteGxIUVluekRjVThvdmxGZHZrMHEyMGNCZmtETDVGVktOa1VCd096SUJaN1FHN2hSQjBGelVFZ3MxNUk3R0psc2JXbC04RWl0RDlRckZpeFRtTXNPVVU0WXo2MS1SZHFhSC1WQURyNlZQQVJWQS1FWU9xaF9jdmtMb09kWGVVWFFEM0xUNVBX?oc=5",
+      "summary": "利用优势卡他人脖子？中国限制人形机器人出口 DW.com 宇树科技回应腿式机器人出口管制 新浪网 早报 |AI算力竞速与安全治理并行 Sohu 管住整机却漏了关节 出口管制为何把合规压力推向产业链上游 同花顺财经 老外拿腿式机器人干的离谱事，暴露了它绝不是个玩具 ThePaper.cn",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T11:29:28Z",
+      "lang": "zh",
+      "t": "Using one's advantage to put others in a tight spot? China restricts exports of humanoid robots - DW.com"
+    },
+    {
       "title": "England back row Curry has hip surgery",
       "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr7823v054n2o?at_medium=RSS&at_campaign=rss",
       "summary": "England back row Tom Curry is set for a long spell on the sidelines after having surgery to attempt to cure his chronic hip condition.",
@@ -927,7 +1070,8 @@
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-02T11:20:00Z",
-      "lang": "de"
+      "lang": "de",
+      "t": "三宝妈妈爆料：新晋爸爸克里斯蒂安·迪伦 (Christian Düren) 用什么惊喜了他的女友阿米拉·阿里 (Amira Aly) - BUNTE.de"
     },
     {
       "title": "国家市场监督管理总局：多措并举持续反垄断 - 新华网",
@@ -1161,6 +1305,17 @@
       "t": "福特退出科隆后，杜登霍弗还指责德国汽车制造商采用“错误的生产模式” - 世界报"
     },
     {
+      "title": "福井県 職員24人が議員からハラスメント受けたと回答 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qcHhwQk9GOEM5M0ZmaEVub2s3QVVsdXVVUXM3YXpOZWZ1MkMtQ1ZQUUlLTTQwZ2V0b3pSaEtHcDdPSlFCSDl2ZmpKQTZycTl5OFUyOVNsNnhHdk1OeWdr?oc=5",
+      "summary": "福井県 職員24人が議員からハラスメント受けたと回答 NHKニュース 「県職員を脅す」「土下座を強要」「地元企業への口利き求める」現職の県議会議員の理不尽なハラスメントの実態が明らかに 厳正な対処が問われる（FBC 福井放送） Yahoo!ニュース 「補助金創設を強要された」「不利益ほのめかされた」 福井県職員24人が県議からのハラスメント「受けた」と回答 福井県が公表 議会は匿名アンケートを理由に調査行わず FNNプライムオンライン 福井県庁 - 福井県議からハラスメント24人 職員アンケート公表 - 写真・画像(1/1) 西日本新聞me ハラスメント",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T11:02:00Z",
+      "lang": "ja",
+      "t": "福井县24名工作人员表示曾受到议员的骚扰 - NHK新闻"
+    },
+    {
       "title": "At the convergence of AI and rare texts, this bookseller’s loyalties lie with the written word - Colorado Public Radio",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGpxYkp2T3hCMl9BcWVZSmxPd0Q1LU1fZWZJUlpzbFJPUE1PUHZGMHo1RkVqb2FuUTZ0dzR4c1hFQmJpVUlZWXZLMHFpLUI0aThKWExGZTgwamFMbHRLVzJISmMtVzI4VE1yQVp2QngxVktUM2dGa0U1Z2JtLWU2ag?oc=5",
       "summary": "At the convergence of AI and rare texts, this bookseller’s loyalties lie with the written word Colorado Public Radio",
@@ -1289,6 +1444,16 @@
       "published_at": "2026-12-02T10:57:04Z",
       "lang": "en",
       "t": "美国议员称黄仁勋承认英伟达芯片被转运至中国——美国政治实时报道"
+    },
+    {
+      "title": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0VjZnBZdjA4UlRTXzFNMjNXLXZzQU44TWFhMkN0Z2IzblluVXdMZUhJUEJETXJmbzJsQnM0bmVHbEhZVE1YYTZjcnZVWjdUWXFTeWJaNzM1WnJvT0hSQk52N0o1bnB6UUtaU3FsVTZodnlEaFFIVzhVS2J0S0ZYREJSQTNxWVBU?oc=5",
+      "summary": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg tagesschau.de Der Preisdeckel kommt, der Sprit wird teurer – so erklärt sich dieses Paradoxon WELT Benzinkrise: Bundeskabinett beschließt verschärften Spritpreisdeckel ab Januar DIE ZEIT Reicht kaum an Tankrabatt ran: So s",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T10:55:01Z",
+      "lang": "de"
     },
     {
       "title": "日元对美元汇率跌破161关口 - Sohu",
@@ -1427,6 +1592,16 @@
       "category": "头条",
       "country": "CN",
       "published_at": "2026-12-02T10:40:00Z",
+      "lang": "zh"
+    },
+    {
+      "title": "俄总统新闻秘书：俄将延长对中国公民免签政策 - jingjiribao.cn",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yMlRBckdUUWlDYVZpcXZVZHZka1BCWlAtUDlRYUhHbWo4T1BqTjB5bHROX0NRMkpWbVdWajRBVm5XUnZQSVc4RDZ6UXhoNC1yMVFpTXJGU1FEUmI3V3FvNDZkQQ?oc=5",
+      "summary": "俄总统新闻秘书：俄将延长对中国公民免签政策 jingjiribao.cn 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T10:39:59Z",
       "lang": "zh"
     },
     {
@@ -1834,6 +2009,16 @@
       "t": "美国正在考虑一项新的北极战略，该战略将促使盟国增加安全支出"
     },
     {
+      "title": "美国本流感季感染病例已超460万例 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHJURGZILTdtVU9rSmF5ZWg0dUd3d2d0bGFnVlhHcURTYlhKUVU2T0EwMkxQZmxaZnBRODdrajN4czl5VHFRSGREemJPUTd3WGphLXl2cXdZeVZDbVByb1VsczVlR0R6VDlKSmNPN2t3Y21ENER6Qy1SNm1tY1E0LXNkMEFnb1QxRnBib3d2YkdzSmtLczlhX2pR?oc=5",
+      "summary": "美国本流感季感染病例已超460万例 新华网客户端 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T10:17:42Z",
+      "lang": "zh"
+    },
+    {
       "title": "How community supermarkets are a vital 'stop gap'",
       "link": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss",
       "summary": "The county could get more community supermarkets to help people navigate the cost of living.",
@@ -2004,6 +2189,16 @@
       "published_at": "2026-12-02T10:10:00Z",
       "lang": "de",
       "t": "拜仁慕尼黑俱乐部对基米希的停赛处罚提出申诉 - sport.de"
+    },
+    {
+      "title": "Playing XI - ADKR vs DV 15th Match | International League T20 Squad - Cricinfo",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa3RrdHFxRDljcGdoTWJiUnRxR1d6YlJKSTJINmhRb2N5M2RXc1BEdkt3WVV0emhLMmFCelpHdk5IbHE0VXAtbkI1ZVZFMGlPbE9lX29MdHBBSzRNWC0xVGxyZ2QzdTRsSDg1ZUtaODBvUDNvRUVPR2pWS2I0aW9Zby1jTUtJc0k5bnYtRWtNU3U3QzNLaFBjSWx6VjFMZHZmR1o0YzRlTnFvTUZGeU13LW5hcW9ObmluNjhJcm1xREYxOV81UWd0cDl1VUdCeFBDWmk2Mno2Z0R1cHEzSUJoWVpZbw?oc=5",
+      "summary": "Playing XI - ADKR vs DV 15th Match | International League T20 Squad Cricinfo",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-02T10:07:46Z",
+      "lang": "en"
     },
     {
       "title": "訪中の金氏 身体情報漏えい警戒か - Yahoo!ニュース",
@@ -2200,6 +2395,16 @@
       "published_at": "2026-12-02T10:00:00Z",
       "lang": "ja",
       "t": "富士胶片推出面向高阶业余摄影师的小型高画质无反相机新品 - 日本经济新闻"
+    },
+    {
+      "title": "阿联酋宣布退出美国、沙特、阿联酋、埃及“四方安全对话”机制，不再参与有关苏丹未来的任何讨论，即刻生效 - 极目新闻",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mbS1fa2pQUE10dUNheERabTNXVkpxbGF4RXpTbDdxbkJSZXBVUXlTWUlfQnpqVy1ZTVhvekE2U3dic3I5RVBRa3hRcS15b01VcG9mZGhZaUpReUU?oc=5",
+      "summary": "阿联酋宣布退出美国、沙特、阿联酋、埃及“四方安全对话”机制，不再参与有关苏丹未来的任何讨论，即刻生效 极目新闻 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T09:59:25Z",
+      "lang": "zh"
     },
     {
       "title": "Hertha-Profi Nilsson äußert sich nach Wirbel um Foul an Bayern-Torwart Urbig - SPORT1",
@@ -2453,6 +2658,36 @@
       "t": "《罗森海姆警队》告别后：玛丽莎·布格尔当上奶奶了 - WEB.DE"
     },
     {
+      "title": "政府 データセンター誘致に積極関与の方針を正式表明 | NHKニュース | ＡＩ・ネット・ＩＴ - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vSW1WNWVldFZic3dleHBsOGhGLXRidnk0dmJDMU5hRUhpLTRUMEE5dTRVSm1UTEtWWXFJam1NdUdKYUs5YU5tWUFKUTVZTFI4Yk42bkFIcTctTU1TMGlZ?oc=5",
+      "summary": "政府 データセンター誘致に積極関与の方針を正式表明 | NHKニュース | ＡＩ・ネット・ＩＴ NHKニュース データセンター設置「優先地域」 政府、AI普及見据え電力供給（共同通信） Yahoo!ニュース 高市早苗首相、電力供給の確保策集約指示 データセンター需要に対応 日本経済新聞 データセンター誘致へ「優先エリア」、発電所の敷地などで電力確保…全国数十か所・米ＩＴ大手の投資期待 読売新聞 首相官邸で開かれたGX実行会議＝12月2日午後 産経ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T09:42:15Z",
+      "lang": "ja"
+    },
+    {
+      "title": "中国篮协郑重声明：网传“某位球员是主教练干儿子”“国家队内部不和”“球员不满教练组执教方式”等，与事实严重不符 - 极目新闻",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85dl9FUmNwS2xUYXpkQV9ELThQYkp4QXpyWTNwSHpkbFY5TzRFMXJPMlhJZE1Nb2V4R29BWmNLbXRLRFowejBMX2VFZXh2c2RROW53WUlpblIwSzA?oc=5",
+      "summary": "中国篮协郑重声明：网传“某位球员是主教练干儿子”“国家队内部不和”“球员不满教练组执教方式”等，与事实严重不符 极目新闻 中国篮协辟谣“国家队内部不和”等不实言论 新浪财经 中国篮协：对扰乱国家队专心备战的言行坚决抵制，并保留依法追究相关责任的权利 凤凰网 媒体人：篮协会捧杨毅打压无名自媒体 来转移矛盾掩盖郭士强问题 直播吧 杨毅怒怼男篮公告后，“杨毅硬刚篮协”词条登上微博热搜榜首 懂球帝",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T09:42:00Z",
+      "lang": "zh"
+    },
+    {
+      "title": "„Die politischen und militärischen Führungskräfte unseres Gegners leben in einer anderen Realität“ - WELT",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbHBORExzTjk3YnNXZlRNdmw5MWVOQzZGQmJCUW1hNDN2OWlDaTVWRTV5eDNPdnkzNnhBY3hHV0pidXlyQ2R1RU9tMDRzbFJWdFJ4cVFXYTJXVnhLWW96T3Y1aG1YRmlDS0xfMUtlel93dVpSVUVleUI0WFNTRDdfNTZCblFXeENUTEVoY0tJaGE4R2l6MEhKamxpS0JHbEh0c3N6WmdCUGlWeFhtY0lncmhwcjdWdXRhQ1NoVVVQLWVpSHJja2ZHRUxWODl2ckdiZmtZTHMtLUI4a3FGZzVVTkFtbWtqbHZwbUxTWDhfTnZCVDJTR0ZqOW15WnZ5SWlzTi1Jd2JySFozV0pfaGdfamVHZ2diZVJlN2FyUzZHaw?oc=5",
+      "summary": "„Die politischen und militärischen Führungskräfte unseres Gegners leben in einer anderen Realität“ WELT Verteidigung: Russlands Antwort auf Starlink lässt auf sich warten Handelsblatt Solidarität zur Ukraine: Großbritannien sanktioniert russische Internetsatelliten-Hersteller von",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T09:41:15Z",
+      "lang": "de"
+    },
+    {
       "title": "きょう放送『FNS歌謡祭』第1夜タイムテーブル解禁 M!LK、モナキ、Mrs. GREEN APPLEらが出演【一覧掲載】（オリコン） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kaTI2cU9PSkI4SmxDME5mekl6dkJZV0ZNSWNGRldyclMxMklpLWxvU1lUSnNhZ3A4WDByaG1QYWNqbGRPX1JQU0x0TVplWWxJb2ZrN3hBeG5aX3lEV19JNExfTk9nVnNRT3FIZF9VZE0tUU9LYUNCT1JLeVVYcjQ?oc=5",
       "summary": "きょう放送『FNS歌謡祭』第1夜タイムテーブル解禁 M!LK、モナキ、Mrs. GREEN APPLEらが出演【一覧掲載】（オリコン） Yahoo!ニュース FNS歌謡祭＞第1夜の午後10時以降のタイムテーブル ＝LOVE、Snow Man、浜崎あゆみ、ミセスらが登場（MANTANWEB） Yahoo!ニュース まもなく放送『FNS歌謡祭』第1夜タイムテーブル ふぉ～ゆ～ ＆ME:Iらの歌唱曲も掲載【午後6時半～】 福井新聞社 【ＦＮＳ歌謡祭】第１夜タイムテーブル発表 桑田佳祐、ＡＳＫＡら登場 豪華コラボも【歌手＆曲名一覧】 ｄメニューニュース 「202",
@@ -2517,6 +2752,16 @@
       "published_at": "2026-12-02T09:37:40Z",
       "lang": "en",
       "t": "奥巴马和克林顿在亿万富翁投资者沃伦·巴菲特去世后致以哀悼，享年96岁"
+    },
+    {
+      "title": "江苏3项入选！水利部公布第一批重要水利遗产名单 - 紫牛新闻",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xS3BvdDl6ZnZCbWVhaTRhbTlvWE1PRDNvVlRHS3kxbEprLVRWLXdxelBwenllR29NZ3MxcDg3Mi1XWFRQYXVuZXhvREVuc1hvVFQ1bkhJcG92UTdKTHc0eGdUaXRod3dvenE4R0dWSQ?oc=5",
+      "summary": "江苏3项入选！水利部公布第一批重要水利遗产名单 紫牛新闻 河南一项入选！第一批重要水利遗产名单公布 新浪财经 水利部第一批重要水利遗产名单公布重庆白鹤梁题刻入选 Sohu 都江堰、东风堰入选水利部首批重要水利遗产 新华网 江西两项入选！全国首批重要水利遗产公布 凤凰网江西",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T09:36:00Z",
+      "lang": "zh"
     },
     {
       "title": "Why AI must come last in the smart factory race - Automotive Manufacturing Solutions",
@@ -2670,6 +2915,16 @@
       "lang": "en"
     },
     {
+      "title": "渡辺被告に死刑求刑 強盗致死罪で異例―「ルフィ」事件リーダー格・東京地裁 - 時事ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZSFAyd0lzUU5hLXd3LVBRQWd5cURTSnRKeUV4T2hwZGUzMV82Q0ZydUswajdYRXdyVlVlX0dwVlBrVDV0RmlKbVNldEtjUVdQY0JidDFXbGF3ZDF2cnhwa2Y3SQ?oc=5",
+      "summary": "渡辺被告に死刑求刑 強盗致死罪で異例―「ルフィ」事件リーダー格・東京地裁 時事ドットコム 【速報】「ルフィ事件」 リーダー格・渡辺優樹被告に検察側が死刑求刑 東京・狛江市で90歳女性が死亡した事件などで強盗致死などの罪に問われる 東京地裁 TBS NEWS DIG “ルフィ”事件 “中心的指示役”渡辺優樹被告に死刑求刑 検察側「極めて甚だしい生命軽視」（日テレNEWS NNN） Yahoo!ニュース 広域強盗、グループ幹部に異例の死刑求刑 東京地裁で検察側 日本経済新聞 「ルフィ」リーダー格に死刑求刑 トクリュウ事件で初 東京地検 ｄメニューニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T09:27:00Z",
+      "lang": "ja"
+    },
+    {
       "title": "2026年“读懂中国”国际会议在广州举办 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjdTeEVGMUh2YUFhaU9YMEo4dm9HUmVST2syTzFjcGRRQXdod3Z3eDhfaHRsNVRqRGxKSVY3SjU4dDJqRk40MU41WUJYbmdnY1hQaHJrcE51ck8tel9taW1OdVJiRDFDYkRwRU9aVlFnNmM4VHVMcHV1aHFPWm1kbTNCMlVFQQ?oc=5",
       "summary": "2026年“读懂中国”国际会议在广州举办 新华网 习近平复信“读懂中国之友” 新浪新闻_手机新浪网 三国外宾：中国发展带来机遇而非冲击 中国日报网 唯一券商代表！国联民生证券受邀出席2026年“读懂中国”金融专题会议 Sohu 郑永年亮相“读懂中国”谈开放：被动“入群”的思路该变了 ThePaper.cn",
@@ -2722,6 +2977,16 @@
       "published_at": "2026-12-02T09:23:15Z",
       "lang": "zh",
       "t": "General Administration of Sport: Establish a New National System for Competitive Sports with Chinese Characteristics by 2029 - Xinhua News"
+    },
+    {
+      "title": "Rentenreform: SPD-Generalsekretär sagt keine Zustimmung zu Renten-Kompromiss zu - DIE ZEIT",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEI4OWNQanJzSEFLUWt0Nkc4b0JETFN4V0JISE8xZHRnOXl0QjQ1aERpSG56X2xXMWdpZGZMRmFieS1Wbzk2cE4ybjRTTXN2UW5yVWtBOVRDUFJQVmZMdU9ra3B6LVEzeWlEVXBoNmlvZUNVVVJoZHBia0lSMWVTb0MzTENucTdXemFSN2dGRjNFdC1MR1E?oc=5",
+      "summary": "Rentenreform: SPD-Generalsekretär sagt keine Zustimmung zu Renten-Kompromiss zu DIE ZEIT „Den Babyboomern mutet man gar nichts zu“ – Ökonomen kritisieren Rentenkompromiss WELT Regierungskreise: Koalition wohl einig bei Frührente tagesschau.de Reform der „Rente mit 63“ sei eine „s",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T09:23:04Z",
+      "lang": "de"
     },
     {
       "title": "Part 3: Responsible AI starts with Human Expertise - Clarivate",
@@ -3156,6 +3421,16 @@
       "t": "詹姆斯·韦伯太空望远镜揭示车轮星系中的恒星诞生——NDTV"
     },
     {
+      "title": "逮捕の33歳男は「仕事のできる若い子」 評価の声の一方“じっと下を見ていた”という関係者も “未発見”女子生徒のスマホは処分されたか 宮城の山中から2遺体（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NbElSY2VfTHlqdWlRVkYxV0hJRFMwbTZWRkhrYkNNUW9sdW5ydHhuTjVvVUU5V1FqaVhlbUZ4cHd1OE1iN0RaODB3Wm5rem4ya2FpWUdSb2tVeUlublhlWTFxSnpPSmZDY2NRZjB1WE9sZmwwNmV4VWFvUGdtRFE?oc=5",
+      "summary": "逮捕の33歳男は「仕事のできる若い子」 評価の声の一方“じっと下を見ていた”という関係者も “未発見”女子生徒のスマホは処分されたか 宮城の山中から2遺体（TBS NEWS DIG Powered by JNN） Yahoo!ニュース 七ヶ宿町の山中に女子高校生の遺体「着衣がない状態で発見」＜宮城＞（ミヤギテレビ） Yahoo!ニュース 宮城山中に女性2人遺体 女子高校生のスマホ見つからず 処分か NHKニュース 遺体周辺に身元特定手がかりなし 大分合同新聞 神奈川県警本部＝横浜市中区 - 遺体周辺に身元特定手がかりなし 10～20代女性、宮城山中 - ",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T08:56:08Z",
+      "lang": "ja"
+    },
+    {
       "title": "住建部等九部门发文，到2030年打造一批高水平“城市治理智能体” - Jiemian.com",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xNV9qUjRsSl9sTjhaVllpUUlPaFQwZkIwVlg3aUFLU0p0cWpSRzk5TU5xVHZzMXFydnBMQWVMUDVIVHRrR2R1TElaYldGODF3YTlZRHY0SGY?oc=5",
       "summary": "住建部等九部门发文，到2030年打造一批高水平“城市治理智能体” Jiemian.com 在Google 新闻上查看更多头条新闻和观点",
@@ -3275,6 +3550,26 @@
       "lang": "de"
     },
     {
+      "title": "千行百业与鸿蒙生态同行，共话生态未来 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54aFZhRURVdjZXaFkyRE1qNzN5eXo1ZUNNckFmVlc5ME1mVXVia01lcDdCa25yOFg2YzkwQjVPckMxZWZycHlaS3JKWUtUREN0M0VXR0kyVXdyWTJDYnU4T2ppczRRbG9WdnpoUnAzMFp1NUFETHJIWUxSUVc?oc=5",
+      "summary": "千行百业与鸿蒙生态同行，共话生态未来 新华网 余承东最新讲话：鸿蒙破局感谢国家战略引领 新浪财经 鸿蒙破亿，数万名华为员工涨工资 Jiemian.com 央视发布《鸿蒙生态的朋友们》：共建生态 共赴未来 驱动之家 One As All, All As One：华为海外发布鸿蒙HarmonyOS系统宣传片 Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T08:47:40Z",
+      "lang": "zh"
+    },
+    {
+      "title": "太田光、朝ドラ出演も紅白からオファーなし「『VIVANT』にもっていかれるとは」 - 日刊スポーツ",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xaUVqNmdkemQ2X0xoWHhiZlVveTlNb0x4emtOMHl6NHN6YzFXOUphX3dmVXdzTW84QlBrVDZDSEhWSG50RnFVbkk4LXYtZUJzVEZPYkNFRzNIWlpDSEZZamNDekU1Skg5OUlyQVBKYmxhTTJUMkRr0gF_QVVfeXFMTU80T21taWZGYUloMEdfMS1hUU1QYXNqNVNXZ0VYZURQc19OV2xINUhiZloyQkNxSUpjLUVBRjZoM283Y1lXcFczaGIwNlFyVFlMZUp3SmFrYi1hb2l6NEpNS0k2bFNzNERTcUpUUUNMaUFybWwwZ1oweHZqdTdoZw?oc=5",
+      "summary": "太田光、朝ドラ出演も紅白からオファーなし「『VIVANT』にもっていかれるとは」 日刊スポーツ 太田光「センスが川崎球場とは違う」エスコンフィールドのネーミング絶賛「日本の野球を変えた」（日刊スポーツ） Yahoo!ニュース ネーミング大賞に「怪獣レモン」 ごつごつした規格外品をブランド化 東京で授賞式 中国新聞デジタル 太田夫妻の来年の抱負は「別」！？太田光代さん「この人と一緒にいるとダメ」 テレ朝NEWS 太田光『紅白歌合戦』のオファーなくボヤく 朝ドラ出演で流れが向くも「まさか『VIVANT』に持っていかれるとは」 産経ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T08:46:42Z",
+      "lang": "ja"
+    },
+    {
       "title": "Artificial intelligence: the Pope says, ‘May it become an instrument of peace’ - Il Sole 24 ORE",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGxLaHoxTVpsQU4yX1pUU2F2VFI2VlJCdmVUbkhXc0NWUmk1RTgtT1E5OHh1ckZYYTlReG9GN1JDSER2LW1sWjhCQXJoQlppcEtxLVZmbjBuTzVtQ1RBWUxURDE1R0dGS3J4VXRGckk0RENIb2FOQjhySl9lVk95M3VDY2NnU0ZkV0RtcWhXcUlRbEE4MWVZSjZn?oc=5",
       "summary": "Artificial intelligence: the Pope says, ‘May it become an instrument of peace’ Il Sole 24 ORE",
@@ -3326,6 +3621,16 @@
       "published_at": "2026-12-02T08:43:31Z",
       "lang": "en",
       "t": "游戏发行商Krafton将投资3.97亿美元用于人工智能基础设施，并建立自己的数据中心 - KED Global"
+    },
+    {
+      "title": "把严的要求贯穿管党治党全过程 - 南京信息工程大学",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QTzhQRDJqeTZsa2t5NlBxMXlqYlRkeDhHRjV1N1Z3QmZib2hYTUdtUlNSUHFoVUFJeGxTWTQxU3M2VlAwanRFV0d6ZWI3dXp4V1dzai11YlZFUQ?oc=5",
+      "summary": "把严的要求贯穿管党治党全过程 南京信息工程大学 顺义区学习贯彻党的二十届五中全会精神宣讲报告会举行_各区热点_首都之窗 北京市人民政府门户网站 加强干部管理监督（学习贯彻党的二十届五中全会精神） 人民日报 榕下庭院、校园公园开讲！韶关浈江精准滴灌，让党的二十届五中全会精神浸润基层 Sohu 在深学深思深行中推动全面从严治党落地见效_手机新浪网 新浪财经_金融信息服务商",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T08:42:35Z",
+      "lang": "zh"
     },
     {
       "title": "Stock Market LIVE: Sensex slumps 1,000 pts; IndusInd Bank, Union Bank lead losses in Nifty Bank - Business Standard",
@@ -3437,6 +3742,16 @@
       "t": "养老院每月费用高达 5300 欧元——“几乎没有人还能负担得起自付费用” - 《世界报》"
     },
     {
+      "title": "张展硕短池游泳世锦赛初体验：差距要正视，信心不能丢 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZS1JQ241S0N3eHZ3eWhHQlRaNkliV1VxanVNUE42YjRjeWw1RlZEVlVVZmVGWjZ2NEMwT29CV21YUFk5RVZjbjFYMVFIYmcyTEVvbE1udWhicVAyVE5UV0E1Z1YyVEs1WFBHZHIyTXJIN3JTeHZvZTVNRW02QVJRRlJfVlJ2LUJZSkJRUA?oc=5",
+      "summary": "张展硕短池游泳世锦赛初体验：差距要正视，信心不能丢 Sohu 短池游泳世锦赛：男子1500米自由泳赛况 新华网 游泳——短池世锦赛：女子100米仰泳赛况(2) 凤凰网 新浪网· 新浪网 短池游泳世锦赛：第二日预赛赛况 新华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T08:36:17Z",
+      "lang": "zh"
+    },
+    {
       "title": "AI May Have Finally Cracked the Secret to Making Alcohol Free Beer Taste Like Real Beer - ZME Science",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZFdHNHZRdTMxaXZLaU5xRHVMcEJkVXVJT0swN2xkZWludlZJUDVFaE5ibnlCNjI1SHp3bW5xOF9nSjEtRnROVXFEczBOaHZUeHhuRGlncFRuWDBCc2JQS3o4aUF3TW5hSEFvY3ZqdG1VUG5mT0E5X2FYTkxrYzh0cWtvM1FkajY4cjBobENlYlJiZw?oc=5",
       "summary": "AI May Have Finally Cracked the Secret to Making Alcohol Free Beer Taste Like Real Beer ZME Science",
@@ -3446,6 +3761,16 @@
       "published_at": "2026-12-02T08:36:03Z",
       "lang": "en",
       "t": "人工智能可能终于破解了让无醇啤酒尝起来像真啤酒的秘密 - ZME Science"
+    },
+    {
+      "title": "今夜「FNS歌謡祭2026」第1夜の見どころは Stray KidsやM!LK、なにわ男子も - 福井新聞社",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9adTlvWEY5Qjc3Y29XX1R3RzYyM3JVV3h0d3YzOTRxTDJOVzVPWkluYThoZGEtUGJlcms2aWpsMlFNUmw4LXlQb0RlVl9fUzJQZUlwaGNtQy15T18yOHc?oc=5",
+      "summary": "今夜「FNS歌謡祭2026」第1夜の見どころは Stray KidsやM!LK、なにわ男子も 福井新聞社 Google ニュースで見出しと意見をもっと見る",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T08:35:00Z",
+      "lang": "ja"
     },
     {
       "title": "CISA Warns AI-Powered Cyberattacks Are Targeting U.S. Government Agencies and Critical Infrastructure - Homeland Security Today",
@@ -4076,6 +4401,16 @@
       "t": "共同亮相晚会：海蒂·克鲁姆的儿子们比他们的母亲还要高 - WEB.DE"
     },
     {
+      "title": "沙县小吃制作技艺：飘香走世界 小吃蕴生机 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0SHlSRm1QdnpaQmVGVTkxaV9qdUlGeTR5dG94WjZ2Y3RWeFF5Q0M1c3ZVMGlNYm9oNWhtWEQyY3ZPSlFrYXh6MXVfU3ppdTNsS1BYTW5pMkxUa0NDQjJ3aWxBc0doUXMxMGRHcG5jdzdqbHVIM1FoVGV5Sk43X1E?oc=5",
+      "summary": "沙县小吃制作技艺：飘香走世界 小吃蕴生机 新华网 “中餐”列入人类非遗代表作名录，江西“稻作习俗”是其重要组成部分 凤凰网江西 一日三餐，何以成为世界读懂中华文明的窗口？ 光明网 闽人智慧 | 来自福建的“国民小吃”，何以跻身人类非遗？ 新浪财经 天天学习丨外交舞台上的“中国味道” 央视网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T08:01:48Z",
+      "lang": "zh"
+    },
+    {
       "title": "08:59 Mörder spaziert einfach aus Gefängnis und verschwindet - n-tv.de",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTXppMWJ6NTR3elBKZUtyaHNOUHloaUZ2eGNDQVhtTnpjUnNBLWZIMFdwQnhKR0VhTkgyTFItclBWUG5POVo1TUN5YW9FU25MXzJQV0lvcWUyTjdNRjZEZUFPNlMtNHBtYXUxRkkxclJDRkZYSTBNeFByUzRVVXhIS0YxRTlKRXV5Z2pvY3NPZ082Q2dPcnc?oc=5",
       "summary": "08:59 Mörder spaziert einfach aus Gefängnis und verschwindet n-tv.de",
@@ -4667,6 +5002,16 @@
       "published_at": "2026-12-02T07:28:49Z",
       "lang": "en",
       "t": "人工智能的好、坏和丑——Chris Skinner的博客"
+    },
+    {
+      "title": "16 terrorists killed in multiple Balochistan IBOs over past 3 days: ISPR - Dawn",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0VW1HQXVidFdSLTVyXzE4dHpURWU5S0ttWnM0LWtyWHpUd3A0WmhUYzdfOUJsclVWOGlLZUl4YUtsUDBlVXJMdA?oc=5",
+      "summary": "16 terrorists killed in multiple Balochistan IBOs over past 3 days: ISPR Dawn 16 militants killed in Balochistan, 6 security personnel dead in separate ambush India Today Six Anti-Narcotics Officers and 16 Militants Killed Amid Surge in Violence in Pakistan Gulf News Mohsin Naqvi",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-02T07:28:39Z",
+      "lang": "en"
     },
     {
       "title": "短池游泳世锦赛：第二日预赛赛况 - 新华网",
@@ -5631,6 +5976,16 @@
       "t": "哎呀！三浦璃来身着华丽礼服转身亮相，连木原龙一也为之倾倒。她还穿了一双超过 10 厘米的细高跟鞋，给人以截然不同的印象——雅虎新闻"
     },
     {
+      "title": "えぇっ！三浦璃来さん、後ろ向いたら凄いドレスで授賞式 木原龍一さんも見とれる 10cm超ピンヒールで印象もガラリ - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HM2ZFbE9VeVlLS3h4am5Gd1pTQW0ycHJMSXNRQV9rN1BUT0ZsMmVMN3NQeU9Cb0liY2Nvak9VeGhfTVJacVgxMmVJQzhhNWdYUkl5emxXY3dVVmNFTE5BbmFmeU56cEY4eUFyTDdn?oc=5",
+      "summary": "えぇっ！三浦璃来さん、後ろ向いたら凄いドレスで授賞式 木原龍一さんも見とれる 10cm超ピンヒールで印象もガラリ au Webポータル 「りくりゅう」がイベントに登場 時事通信ニュース 【フィギュア】りくりゅう、木原さん母校訪問「諦めないで」子どもたちへエール…児童から大歓声 日刊スポーツ “りくりゅう”が小学校へサプライズ訪問 「試合前はゲームするのが約束事」母校で明かした意外な素顔（2026年12月2日掲載） 日テレNEWS NNN りくりゅうインタビュー 2人が「現役時代にしなかった話」とは [写真特集1/10] 毎日新聞",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T06:40:58Z",
+      "lang": "ja"
+    },
+    {
       "title": "通信アプリで他人のクレカ情報提供か 容疑で男子高校生逮捕 約475万件無料公開も - 産経ニュース",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51b21VTy10U1NqbUhtOVpSRzI3Z0ZiMTNxbzFWd0E2ZTNKOW5XZTlwN1NwV2h0bWc1M2FsZkppVVFrd2UwVUtTQ3dWQngzY1RGSGk0TDV2NGllNUk5dEhScHlQUmpHQXh4VHVpclJSXzlRc1VoU2c?oc=5",
       "summary": "通信アプリで他人のクレカ情報提供か 容疑で男子高校生逮捕 約475万件無料公開も 産経ニュース 「暗号資産もらう代わりに…」クレカ情報約71万件などを『Telegram』で不特定多数に提供か 男子高校生（16）を逮捕 Yahoo!ニュース 470万件以上のアカウント情報 “高秘匿性”の通信アプリで第三者に提供した疑い 府内の男子高校生を逮捕 京都府警 日テレNEWS NNN 他人のパスワード提供疑い ４百万件公開か、高校生逮捕 | 全国のニュース 福井新聞社 他人の情報475万件をアプリで販売 容疑の男子高校生を逮捕 毎日新聞",
@@ -6541,6 +6896,16 @@
       "country": "JP",
       "published_at": "2026-12-02T05:51:37Z",
       "lang": "ja"
+    },
+    {
+      "title": "Warren Buffett ist tot: US-Börsenlegende mit 96 Jahren gestorben - WirtschaftsWoche",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUjVrQWIwbnp1aGZ0REx1ME1JRUN5YUprYnVYUXpuMHhHS0tUaGpsY0NCalZYaGFXODlId1ZQcmtNVm10akF4YmJwTHRRdFc3N0F4N1pyTGtsY3lEQ1pNQjRKZWk2NVZhU2U4MHBESUZlQzVpVVdNamZPLThmNVY0cGtMUzBXVEFVUjRrbVBTMUItVmZaU3Z5LXhJOEg1QWdLNk9EYTZXbUZEa0paTkh0NzVlX1d1WTkycnJF?oc=5",
+      "summary": "Warren Buffett ist tot: US-Börsenlegende mit 96 Jahren gestorben WirtschaftsWoche Tod der Investorenlegende: Mit Warren Buffett geht die gute Seele des Kapitalismus Spiegel Warren Buffett: Ein Investor, dem Rendite und Redlichkeit gleich viel galten FAZ Das \"Orakel von Omaha\" ist",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T05:51:00Z",
+      "lang": "de"
     },
     {
       "title": "李强同主要国际经济组织负责人举行“1+10”对话会 - 中宏网",
@@ -8046,6 +8411,16 @@
       "published_at": "2026-12-02T04:00:04Z",
       "lang": "en",
       "t": "研究人员助力制定新的AI发布政策 - Tech Xplore"
+    },
+    {
+      "title": "【速報】殺人容疑で26歳女逮捕 宮城・岩沼のアパートで男性の首絞める - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80THM0blJTY0VLc09PZDRHUE5zQjJaMDh3MmNpclhWZHEzVU5mNHNQcnF4bXlRWVRGaFprQTR4dkt5aG9OV1E4bFlxS0thZ1Z4T1FoLVZ5VkJpem8?oc=5",
+      "summary": "【速報】殺人容疑で26歳女逮捕 宮城・岩沼のアパートで男性の首絞める 河北新報オンライン 部屋に遺体 殺人容疑で26歳女逮捕 Yahoo!ニュース 「首を絞めて殺した」宮城・岩沼市のアパートで20代男性死亡 殺人の疑いで20代女性から事情聴取 TBS NEWS DIG アパートに20代男性の遺体 同居の容疑者逮捕 宮城・岩沼 毎日新聞 警察車両の赤色灯 - 宮城・岩沼のアパートに男性遺体 通報した女性を殺人容疑で逮捕へ - 写真・画像(1/1) 西日本新聞me",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T04:00:00Z",
+      "lang": "ja"
     },
     {
       "title": "Vote for the Delimitation Bill is not to settle scores with the Congress, says Stalin - The Hindu",
@@ -10794,6 +11169,16 @@
       "published_at": "2026-12-02T01:28:00Z",
       "lang": "zh",
       "t": "【Market Open】The three major A-share indices all opened higher, with significant momentum in the AI hardware sector - Sohu"
+    },
+    {
+      "title": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表 - 习近平系列重要讲话数据库",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvTjhUX0lNY3JiaEpzWVdnRlBSVGxfMV8xbTZQck9jeVB3NVFReUxEdGl3aWpiTzJabVNhRWE2VHQyOTVfQ0FjTXc4eVhoakMxZlE?oc=5",
+      "summary": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表 习近平系列重要讲话数据库 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T01:27:22Z",
+      "lang": "zh"
     },
     {
       "title": "美国知名投资人沃伦·巴菲特逝世 - 中国科技网",
@@ -18473,6 +18858,16 @@
       "lang": "de"
     },
     {
+      "title": "中国工业新闻网 - 中国工业新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwSGFuZHgyNEVyQ2RvSVhZTmtXQ1FwN1QtcjM3R09Ha3FDNFZINHJBMU5DaWVPZm1xdDFsS0hQdWE0VFRQQ1k0bFhPNVR5aEZYSE81bS1QS19lcTg?oc=5",
+      "summary": "中国工业新闻网 中国工业新闻网 2030年我国生物制造产值有望较“十四五”末翻番 光明网 顶层规划落地，莱茵生物等170只合成生物概念股站上新周期 新浪网 利好来了！万亿级大市场！四部门重要部署→ Sohu 生物制造“十五五”规划发布，AI制药迎来新的发展机遇 同花顺财经",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-01T17:30:00Z",
+      "lang": "zh"
+    },
+    {
       "title": "'This is where I belong' - Allen after winning return to UK Championships",
       "link": "https://www.bbc.co.uk/sport/snooker/videos/cw62pl74q938o?at_medium=RSS&at_campaign=rss",
       "summary": "Mark Allen secures a 6-3 victory over China's Yuan Sijun in the first round of the UK Championships, marking only his second competitive match in seven months.",
@@ -24359,6 +24754,16 @@
       "country": "DE",
       "published_at": "2026-12-01T13:00:00Z",
       "lang": "de"
+    },
+    {
+      "title": "Dodging GTA 6's launch date won't be enough for many games - Windows Central",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2wwMVhEc1IzeDdrdmFZamRnVUFfaUxkY3Ewd2tidWpWaGFWUnEtcHdaa1lhRnRhVllxcXpQcGd6VGo5R0VuUURxRGNDTG1iRVh6ZFRKaHNIczF4U1I2OUM5RnM2a0tIRGl5aVJrOC1KVG0talNsbmtXckc5V2pJc0tKX2xfZ0JlbzNsZA?oc=5",
+      "summary": "Dodging GTA 6's launch date won't be enough for many games Windows Central One week on, here's the impact GTA 6's launch had on the industry so far GamesIndustry.biz GTA VI’s launch causes 26% drop in live-service game attention GamesBeat Did GTA VI Take 31.4% of Gaming Attention",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-12-01T13:00:00Z",
+      "lang": "en"
     },
     {
       "title": "Injured MP's Plane Gets Permission To Fly Minutes After Delimitation Vote - NDTV",
@@ -39775,6 +40180,16 @@
       "t": "尽管存在对人工智能的担忧，Anthropic仍将开启有史以来规模最大的IPO交易 - knopnews2.com"
     },
     {
+      "title": "There is no reason to hold off on purchasing your Motorola Signature 27 - PhoneArena",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFF2RTY1Rzd0WlFLY1I4di1oOFk1ZmZVSFdEd2pIcDgzdFJSQmlndWFhRExfS25zMmFJd2ZjdmNzZGcxeUltSURuU2ZBOWw0dUhOLWk1YWpCbHZSdV94Q3dNaVcwZkViY1drX3VEVGpiWVVJeE0yMDNlY19kVjZ0T0N5Skx0QWc?oc=5",
+      "summary": "There is no reason to hold off on purchasing your Motorola Signature 27 PhoneArena Motorola Signature 27 hands-on: A $1,600 flagship that Samsung and Google can't match Android Authority December 2026: Top smartphones launching this month Deccan Herald Motorola Signature 27 to ga",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-12-01T00:52:55Z",
+      "lang": "en"
+    },
+    {
       "title": "高市首相のメーク費用に批判も…欧米韓の男性政治家に支出例 年間収入99％超は個人献金（産経新聞） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YX2ZBOU5iYmZSLU1CZDhEWkNLY1R3TlJxbldpWVRjNGYwUWlxMGJIU1YyeERUTm5IcnpXT0hjRzdIbGY4N0RDOXB3YUcwLXRiTDNTSnhTYVVFSjFWMDNDdVI3SmlpODlrZWhCR3dueVpibWJZQ2QwcFJBdlhPQXc?oc=5",
       "summary": "高市首相のメーク費用に批判も…欧米韓の男性政治家に支出例 年間収入99％超は個人献金（産経新聞） Yahoo!ニュース 高市早苗首相への総額3000万円献金報道 ヤフコメで広がる厳しい声「脱法行為でしかない」（文春オンライン） Yahoo!ニュース 朝日新聞社が総理会見関連の記事を公開停止しおわび NHKニュース 高市首相会見分析記事の公開停止 「政治資金支払いを確認」―朝日新聞 時事ドットコム 高市首相のメーク費用に批判も…欧米韓の男性政治家に支出例 年間収入99％超は個人献金 産経ニュース",
@@ -44156,6 +44571,16 @@
       "published_at": "2026-11-30T21:23:54Z",
       "lang": "ja",
       "t": "Anthropic 推迟下一代 AI 模型开发，为加强安全措施延期 6 周 - 日本经济新闻"
+    },
+    {
+      "title": "Grado GW200 open-back headphones arrive with key high-resolution music feature - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTll5eUh1NjdhY2JzRlBHZmhFZUJ6aVVWeXJvaU1BMFpxOU9RR2dSRGZKc0lPVy1zTWp1VlRlY2lqSE41MlVmTnFCSGYxQ1htZ25QR3pndWxMenpOcm56QUpTZTlld1JFZzA2UHBka0FxcnVBZHNHYS1fc21MOHByZVNRXzYtZE1ucFVmZUdGR3JJbFBKc2ptZFpac0lhQ25RMDdwY01RbDc0Ym40YlRXMzFVSzhHZWMwZHNfbHpHOEo?oc=5",
+      "summary": "Grado GW200 open-back headphones arrive with key high-resolution music feature Notebookcheck Grado Announces Its New Signature S350 Open-Back Headphones Forbes How much would you pay for open-back, audiophile-grade headphones? Grado wants to make sure it's covered every price Tec",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-11-30T21:22:00Z",
+      "lang": "en"
     },
     {
       "title": "三倉茉奈＆佳奈 １８年ぶり姉妹ダブル主演！ 復讐に燃える双子役に茉奈「少し変な緊張」佳奈「丁寧に最後まで演じたい」 - Yahoo!ニュース",
@@ -49752,6 +50177,16 @@
       "category": "头条",
       "country": "IN",
       "published_at": "2026-11-30T16:08:25Z",
+      "lang": "en"
+    },
+    {
+      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable - Decrypt",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDdwNmVDTTRVLXhfYWFLTnlTNUx6b3hHc1NaajVkczVsbkh5TTV1MzZCUVNwMTdVTXNBNVFKRXJHcGJ3RXpIV2ltQzdZaHduc2RRdFBwY0thTDJ1c3F0bW9vb0U3R3A0dmZrNmxvUzE3MjMxZUVUUDVlWm1LTG9DOHdDSkV5aGtDZGc?oc=5",
+      "summary": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable Decrypt Unofficial 'GTA 6' PC port makes rapid progress Mashable We Got GTA 6 Online Before GTA 6 Online TechPowerUp Rockstar Games and Take-Two Crack Down on Unofficial Grand Theft Auto VI PC Ports, Taking Down Victory",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-11-30T16:07:17Z",
       "lang": "en"
     },
     {
