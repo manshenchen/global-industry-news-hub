@@ -316,12 +316,13 @@
       "published_at": "2026-12-02T18:06:39Z",
       "lang": "en",
       "t": "Google面临家长在学校对AI的诉讼-印第安纳律师",
-      "source_count": 17,
-      "article_count": 17,
+      "source_count": 18,
+      "article_count": 18,
       "sources": [
         "ABC7 Bay Area",
         "Action News Jax",
         "Greeley Tribune",
+        "Hartford Courant",
         "Indianapolis Business Journal",
         "Jacksonville Journal-Courier",
         "KIRO 7 News Seattle",
@@ -373,6 +374,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "ABC7 Bay Area"
+        },
+        {
+          "title": "Google faces lawsuit from parents over AI in schools - Hartford Courant",
+          "t": "Google面临来自家长的针对学校AI的诉讼-Hartford Courant",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5bUNleU9hQWVmNVZ1dGMtVklrM0NrTTJZMGhpd0o1XzZkd2hoTEtGb2hQVTVSTVJnenJqLUNBNFhDWDNrOTJZRFZXV1NwS2NpVnJHanVyZDhMaUI3MWRTQUt2Skl4Zi1Ud0UyU04wclp1R3ZLVTVvRkJHVGY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.courant.com",
+          "published_at": "2026-12-02T15:57:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Hartford Courant"
         },
         {
           "title": "Google faces lawsuit from parents over AI in schools - Greeley Tribune",
@@ -534,11 +547,11 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-02T18:06:39Z",
-      "total_article_count": 17,
-      "total_source_count": 17,
+      "total_article_count": 18,
+      "total_source_count": 18,
       "rank": 1
     },
     "2026-12-03-c2d48e3b829ed584cb0e": {
@@ -645,7 +658,7 @@
       "id": "2026-12-03-c2d48e3b829ed584cb0e",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-01T23:21:05Z",
       "latest_published_at": "2026-12-02T06:30:00Z",
       "total_article_count": 7,
@@ -731,7 +744,7 @@
       "id": "2026-12-03-4bd14e774aae6071d23a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T03:17:24Z",
       "latest_published_at": "2026-12-02T10:39:59Z",
       "total_article_count": 5,
@@ -817,7 +830,7 @@
       "id": "2026-12-03-4e4aa25e3a9352507ec0",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-01T21:40:05Z",
       "latest_published_at": "2026-12-02T03:27:29Z",
       "total_article_count": 5,
@@ -976,12 +989,12 @@
       "id": "2026-12-03-b4b2ab4cfeb9e7f2ff57",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T10:10:13Z",
       "latest_published_at": "2026-12-02T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-03-379ac9ddc0d4f1c54ed4": {
       "title": "江苏3项入选！水利部公布第一批重要水利遗产名单 - 紫牛新闻",
@@ -1051,12 +1064,12 @@
       "id": "2026-12-03-379ac9ddc0d4f1c54ed4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T08:02:51Z",
       "latest_published_at": "2026-12-02T09:36:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-03-8e48f0ffb5b746d4c4ec": {
       "title": "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure - The Globe and Mail",
@@ -1104,7 +1117,6 @@
           "t": "亿万富翁彼得·蒂尔最近抛售了大部分公用事业股，并将35%的资金投入一只交易所交易基金，大举押注人工智能（AI）基础设施 - 雅虎财经",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZENsV1pCREFBcmYtLXRWYU96TmQxUS1GX3JOYktTRnpNRzBYZW03TGw2RDF0X2FndGZyUTBhZ1MwXzFva3k1QTFLSzhrT1ZDMVRMYjZ5ejA3MmNROHpOSkJWY0ZEbzg1UkJISTJyeW5palJnZWRrNVd1cDZZRjVXSG91UU85dHd0V3prYUxKczZjS1pZeUtZSUFKN29UNXpzMWQ1MHln?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
           "published_at": "2026-12-02T08:05:01Z",
           "lang": "en",
           "country": "US",
@@ -1127,12 +1139,12 @@
       "id": "2026-12-03-8e48f0ffb5b746d4c4ec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T07:45:01Z",
       "latest_published_at": "2026-12-02T08:10:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-03-aac058eeb4c12caa2971": {
       "title": "中国空间站第十一批科学实验样品顺利返回 将开展哪些研究？ - 华龙网",
@@ -1202,12 +1214,12 @@
       "id": "2026-12-03-aac058eeb4c12caa2971",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-01T21:11:59Z",
       "latest_published_at": "2026-12-02T02:39:47Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-03-1e3bd9b3f20f8f5ed749": {
       "title": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表 - 习近平系列重要讲话数据库",
@@ -1276,12 +1288,12 @@
       "id": "2026-12-03-1e3bd9b3f20f8f5ed749",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-01T22:01:46Z",
       "latest_published_at": "2026-12-02T01:27:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-03-a748436c7d4a37fe3c7a": {
       "title": "美国知名投资人沃伦·巴菲特逝世 - 中国科技网",
@@ -1350,12 +1362,12 @@
       "id": "2026-12-03-a748436c7d4a37fe3c7a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-01T23:26:47Z",
       "latest_published_at": "2026-12-02T01:27:20Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-03-1943b3c92e83c73f554f": {
       "title": "Dan Walters: Artificial Intelligence Fears and Profits Play Yin-and-Yang Roles in California Politics - Noozhawk",
@@ -1465,7 +1477,7 @@
       "id": "2026-12-03-1943b3c92e83c73f554f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-01T22:09:24Z",
       "latest_published_at": "2026-12-02T17:30:00Z",
       "total_article_count": 7,
@@ -1560,12 +1572,12 @@
       "id": "2026-12-03-5375a94cb74cb01466d3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T02:02:31Z",
       "latest_published_at": "2026-12-02T06:56:15Z",
       "total_article_count": 6,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-03-8a41423bb95c6da80c36": {
       "title": "2026年12月2日外交部发言人毛宁主持例行记者会 - zm.china-embassy.gov.cn",
@@ -1700,12 +1712,12 @@
       "id": "2026-12-03-5aefebafb725da7c029f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T10:15:02Z",
       "latest_published_at": "2026-12-02T10:35:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-03-c70a5b075736924bcaba": {
       "title": "云南元阳“4·30”较大道路交通事故调查报告公布 - 新华网",
@@ -2025,12 +2037,12 @@
       "id": "2026-12-03-adf533de4037b86d0bc0",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:46:18Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T04:04:38Z",
       "latest_published_at": "2026-12-02T10:37:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-03-12bd29f05070a43910c3": {
       "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China - Yahoo Finance",
@@ -2235,7 +2247,7 @@
       "id": "2026-12-03-f6786c468eeb0f9ca6c9",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:16:05Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T16:14:02Z",
       "latest_published_at": "2026-12-02T16:47:23Z",
       "total_article_count": 4,
@@ -2315,7 +2327,7 @@
       "id": "2026-12-03-cfd43040b6e60d26fced",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:46:07Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T17:23:09Z",
       "latest_published_at": "2026-12-02T17:41:23Z",
       "total_article_count": 4,
@@ -2408,7 +2420,7 @@
       "id": "2026-12-03-eaabbf1f5547eed84479",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T17:21:13Z",
       "latest_published_at": "2026-12-02T17:25:27Z",
       "total_article_count": 5,
@@ -2416,25 +2428,38 @@
       "rank": 4
     },
     "2026-12-03-5149b788499e7b16487d": {
-      "title": "Ukraine-Krieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab – Selenskyj spricht von „Terror“ - WELT",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxON2FfRVJLVmx6MTU3TGJjV1hwNU5GcFpkbzhhX2U1ejRBY3hXeUgyVi03eVpVV3d0TVJqRUhJMWdMYndIa2ZRcmVHeTFBbXZQd21lN1dLbjRNenJFaDFmYk43WVVLU29WYzRlZU9PUWtjTTAtajNlaDZyN0RTS1JxVUlJTTNQRUFNcXMzMEc2TjUxM3E2QWM3d3VTaUI4c0tCNGJPOWl2aGtuYW1ONmhKdEd5WkdsdW1JeVk1Y1hIZlNrdVItYmlFeS1jcjFlYmQ0YW5KOWRidmVpSDhWUGdaUjBJNVh0ZDJ1eHRTS0V3X1o1OTAwYWR3clAxZGk3cFc4d2dwM2t3?oc=5",
-      "summary": "Ukraine-Krieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab – Selenskyj spricht von „Terror“ WELT Russische Drohne schlägt vor deutscher Botschaft in Kiew ein tagesschau.de „Bewusster und hinterhältiger Terror“ Deutsche Botschaft in Kyjiw bei russischem Drohnen-Eins",
+      "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CbzNHbTNHNnpTNnBNV0lyc01JOXAtYUVMOWNnY0hfeE1iNnQ0V3RINW42YUxyT0Y4ODIwYzZtWTBUR3FlNFNURmV2TkZoZWdBdHdWS200aF9kNkxQMTd4emhOQW1qcjZPb3Z6TGlReDNhcjQxak1ZTTZYOA?oc=5",
+      "summary": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein tagesschau.de Russische Drohne schlägt vor deutscher Botschaft in Kyjiw ein Spiegel Ukraine-News im Ticker: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab RND.de Kiew: Russische Drohne stürzt nahe deutscher ",
       "source": "Google News 德国",
       "category": "头条",
-      "publisher": "WELT",
-      "publisher_url": "https://www.welt.de",
+      "publisher": "tagesschau.de",
+      "publisher_url": "https://www.tagesschau.de",
       "country": "DE",
-      "published_at": "2026-12-02T16:41:15Z",
+      "published_at": "2026-12-02T16:43:00Z",
       "lang": "de",
-      "t": "乌克兰战争:俄罗斯无人机在德国驻基辅大使馆前坠毁 — 泽连斯基说起\"恐怖\" — World",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "俄罗斯无人机在德国驻基辅大使馆前出击-tagesschau.de",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "freenet Mail",
         "MOPO",
-        "TAG24",
-        "WELT"
+        "Spiegel",
+        "tagesschau.de"
       ],
       "articles": [
+        {
+          "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein - tagesschau.de",
+          "t": "俄罗斯无人机在德国驻基辅大使馆前出击-tagesschau.de",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CbzNHbTNHNnpTNnBNV0lyc01JOXAtYUVMOWNnY0hfeE1iNnQ0V3RINW42YUxyT0Y4ODIwYzZtWTBUR3FlNFNURmV2TkZoZWdBdHdWS200aF9kNkxQMTd4emhOQW1qcjZPb3Z6TGlReDNhcjQxak1ZTTZYOA?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.tagesschau.de",
+          "published_at": "2026-12-02T16:43:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "tagesschau.de"
+        },
         {
           "title": "Ukraine-Krieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab – Selenskyj spricht von „Terror“ - WELT",
           "t": "乌克兰战争:俄罗斯无人机在德国驻基辅大使馆前坠毁 — 泽连斯基说起\"恐怖\" — World",
@@ -2482,17 +2507,29 @@
           "country": "DE",
           "category": "头条",
           "publisher": "TAG24"
+        },
+        {
+          "title": "Russische Drohne stürzt vor deutscher Botschaft in Kiew ab - freenet Mail",
+          "t": "俄罗斯无人机在德国驻基辅大使馆前坠毁-自由网 Mail",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVdMT19wSHNqVWlCZlRtR2FKcWhYZF9SdW9HVk8xZ3pIRllSckVfbUFjdGlyZENwTjdtUWdSRW9LUlBzOGc3N0RUOWF6a2VsVGpXLW5DbzNoVnRfVWZadlhLRXlyN3N3WWd3WVB4c2VrN0EydDF0eDJRSlpsNFRGSW04TGNIdmtib2sybGF3Vm01LV84dEtORTFJaElKMHJhaGhldEF0d0lacHAyVzh1WVAwelNwS0Fv?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://mail.freenet.de",
+          "published_at": "2026-12-02T14:47:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "freenet Mail"
         }
       ],
       "id": "2026-12-03-5149b788499e7b16487d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
-      "first_published_at": "2026-12-02T14:52:00Z",
-      "latest_published_at": "2026-12-02T16:41:15Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 18
+      "last_ranked_at": "2026-12-02T19:01:28Z",
+      "first_published_at": "2026-12-02T14:47:00Z",
+      "latest_published_at": "2026-12-02T16:43:00Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 9
     },
     "2026-12-03-9c3bd4d42d2bb05239b0": {
       "title": "巩俐携手优酷，首次出演剧集并担任创意总监 - 凤凰网",
@@ -2552,7 +2589,7 @@
       "id": "2026-12-03-9c3bd4d42d2bb05239b0",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:31:23Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T02:50:31Z",
       "latest_published_at": "2026-12-02T15:30:36Z",
       "total_article_count": 3,
@@ -2615,7 +2652,7 @@
       "id": "2026-12-03-f06982860f4614b2a71a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:31:23Z",
-      "last_ranked_at": "2026-12-02T18:46:12Z",
+      "last_ranked_at": "2026-12-02T19:01:28Z",
       "first_published_at": "2026-12-02T13:23:46Z",
       "latest_published_at": "2026-12-02T13:32:54Z",
       "total_article_count": 3,
@@ -2623,5 +2660,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-02T18:46:12Z"
+  "updated_at": "2026-12-02T19:01:28Z"
 }
