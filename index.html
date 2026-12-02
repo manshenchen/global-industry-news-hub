@@ -167,7 +167,7 @@ footer b{color:var(--muted)}
 
   <footer>
     <b>Sources &amp; copyright · 来源与版权：</b> Content comes from public RSS feeds of media outlets; copyright belongs to the original media. Click a title to read the original. 内容来自各媒体公开 RSS，版权归原媒体所有，点击标题查看原文。<br>
-    <b>Translations · 译文：</b> Small lines under titles are editorial translations; the original prevails. 标题下方小字为编辑译文，以原文为准。<br>
+    <b>Translations · 译文：</b> Titles may use machine or editorial translations; the original prevails. 标题译文包含机器翻译与人工译文，可能存在偏差，请以原文为准。<br>
     <b>Events · 活动：</b> Promo dates are from public calendars; Prime Day and Ramadan 2027 dates are estimates until officially announced. 促销日期来自公开日历；Prime Day 与 2027 斋月日期为预计，以官方公布为准。<br>
     <span id="footMeta"></span>
   </footer>
@@ -304,7 +304,7 @@ function render(){
     const updated = new Date(HOTSPOTS.updated_at);
     const stale = Date.now() - updated.getTime() > 2 * 3600000;
     list.innerHTML = `<h2>Global Daily Top 20 · 全球每日热点前二十</h2>
-      <p class="hot-note">最近 24 小时已收录新闻，按独立媒体数、报道数、最新报道时间排序；相似标题自动聚合，可能有遗漏或误差。这是本站新闻源的报道热度，并非全网搜索量。每 15 分钟随抓取任务更新，不足 20 个事件时展示实际数量。</p>
+      <p class="hot-note">最近 24 小时已收录新闻，按不同媒体数（媒体名称去重）、报道数、最新报道时间排序；相似标题自动聚合，可能有遗漏或误差。这是本站新闻源的报道热度，并非全网搜索量。每 15 分钟随抓取任务更新，不足 20 个事件时展示实际数量。</p>
       <p class="hot-note">榜单更新：${esc(updated.toLocaleString("zh-CN", {timeZone:"Asia/Shanghai", hour12:false}))}（北京时间）${stale ? " · 当前显示较早的榜单，等待更新" : ""} · ${HOTSPOTS.items.length} 个事件</p>` +
       (matches.length ? `<ol class="hot-list">${matches.map(({item:x,rank}) => `<li><span class="hot-rank" aria-label="第 ${rank} 名">${rank}</span><div>${itemHTML(x)}<p class="hot-note">${x.source_count} 家媒体 · ${x.article_count} 篇报道<br>${esc((x.sources || []).join(" · "))}</p></div></li>`).join("")}</ol>` : `<div class="empty">${q ? "No hotspots match this search · 未找到匹配的热点" : "No news in the current 24-hour window · 最近 24 小时暂无可用新闻"}</div>`);
     return;
