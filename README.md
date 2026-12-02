@@ -5,20 +5,14 @@ no agent, no server. 全球多行业最新消息，公开 RSS 自动更新，免
 
 ## What this is · 这是什么
 
-A static news aggregator. Every 15 minutes GitHub Actions fetches 17 RSS
+A static news aggregator. Every 15 minutes GitHub Actions fetches 23 RSS
 feeds, dedupes them, writes `data/news.json`, and append-merge archives them
 by month into `archive/YYYY-MM.json`. The single-page frontend reads those
 JSON files — it never calls the media sites directly.
 
-- **15 content areas, 10 channels**: 9 news categories (Headlines 头条 /
-  World 国际 / Finance 财经 / Tech 科技 / AI 人工智能 / Sports 体育 /
-  Entertainment 娱乐 / Health 健康 / Science 科学) + 1 Shopping Events
-  购物活动 calendar. (The free plan's "14" were *feeds*, not channels;
-  this repo keeps all 14 plan feeds and adds 3 country editions for
-  Japan / Germany / India, 17 feeds total.)
-- **Country / region filter** by *source* country/region (media edition),
-  not where the event happened: Global / China / US / UK / Japan /
-  Germany / India.
+- **Channels**: ten news categories, including Trade & Supply Chains, plus Daily Top 20 and the Shopping Events calendar.
+- **Source filters**: editions include the Philippines, Qatar, Nigeria and Argentina. Official trade announcements come from the WTO and Panama Canal Authority. Source labels describe the publisher or edition.
+- **Mobile**: the homepage opens with news visible. Tap 筛选与搜索 to change filters and choose 收起筛选 · 查看结果 to return to the list.
 - **Bilingual**: big English title with small Chinese below; every UI
   label is English + small Chinese. Every news item shows its original
   title plus a small translation line underneath (Chinese for non-Chinese
@@ -37,13 +31,11 @@ JSON files — it never calls the media sites directly.
   original/translated titles and ranked by independent publisher count, article
   count, then newest report time. Multiple BBC feeds count as one publisher;
   Google News entries use the RSS publisher when available. Each event links to
-  an original report and lists its media sources. The ranking reflects this site's
-  RSS coverage, not global search volume. Fewer than 20 events are shown as-is.
-- **Monthly archive, folded**: news is grouped by publication month
-  (Beijing time). The current month is open by default, older months are
-  collapsed; click a month header to toggle, or use Expand all /
-  Collapse all. Filtering/search auto-expands matching months. Updates
-  only *add* to the current month's archive — nothing is ever deleted.
+  a shareable detail view with original reports and publication times. Daily event
+  snapshots in `data/events/` keep shared links available after an event leaves the chart.
+- **Monthly archive**: the homepage loads recent news and the month index. Opening a month
+  loads its archive on demand with pagination. The current month includes a link to its
+  complete archive. Choose 全部归档 in the search scope to include all stored months.
 - **Shopping Events (foreign trade)**: not news — a promo calendar of
   12 real events (Black Friday, Cyber Monday, Double 12, Christmas,
   New Year, Spring Festival 年货节， Valentine's, Ramadan/Eid, 618,
@@ -56,15 +48,15 @@ JSON files — it never calls the media sites directly.
 
 ```text
 global-industry-news-hub/
-├─ index.html                  Frontend (single file, no build, no external fonts/frameworks)
+├─ index.html                  Frontend (HTML and three companion scripts, no build step)
 ├─ data/
-│  ├─ news.json                Generated: newest 300 items (per-category max 40)
+│  ├─ news.json                Generated: up to 300 recent items (max 40 per category, with active-source representation)
 │  └─ hotspots.json            Generated: rolling 24-hour Top 20
 ├─ archive/
 │  ├─ index.json               Archive month index (month + count)
 │  └─ YYYY-MM.json             Append-only monthly archive, never deleted
 ├─ scripts/
-│  ├─ feeds.json               17 RSS feeds (14 from the plan + JP/DE/IN editions)
+│  ├─ feeds.json               23 RSS feeds including regional publishers and trade authorities
 │  ├─ fetch_news.py            RSS fetcher and offline translation/ranking pipeline
 │  ├─ hotspots.py              Conservative event grouping and publisher ranking
 │  ├─ offline_translate.py     Cached CPU inference, no remote translation API
@@ -117,8 +109,5 @@ original media. 只展示标题、简短摘要、来源与原文链接，版权�
   service quota, but runtime, storage and GitHub Actions service limits still apply.
 - Hotspot grouping is heuristic: some events may remain split or be merged
   incorrectly. Media/language coverage is limited to the configured feeds.
-- Archive items beyond the newest 300 (in `archive/2026-11.json`)
-  are the durable store; the UI's current month renders from
-  `data/news.json`. Older months render fully from their archive files.
 - Prime Day and Ramadan 2027 dates are estimates until officially announced.
 

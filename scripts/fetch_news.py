@@ -12,8 +12,10 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from offline_translate import translate_title
-from hotspots import build_hotspots
+from hotspots import build_hotspots, canonical_url, load_recent_events, save_event_snapshots
 
 ROOT = Path(__file__).resolve().parent.parent
 FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text("utf-8"))
@@ -73,7 +75,7 @@ def fetch(feed):
             e = child(n, "link")
             link = e.get("href", "") if e is not None else ""
         dt = parse_date(txt("pubDate") or txt("published") or txt("updated"))
-        if not title or not link or dt is None:
+        if not title or not canonical_url(link) or dt is None:
             continue
         items.append({
             "title": clean(title), "link": link,
@@ -104,15 +106,12 @@ def merge_archive(all_items, now):
         path = ARCHIVE_DIR / f"{month}.json"
         existing = []
         if path.exists():
-            try:
-                existing = json.loads(path.read_text("utf-8")).get("items", [])
-            except Exception:
-                existing = []
-        seen = {e.get("link", "").split("?")[0].lower() for e in existing}
+            existing = json.loads(path.read_text("utf-8"))["items"]
+        seen = {canonical_url(e.get("link", "")) for e in existing}
         seen |= {e.get("title", "").lower() for e in existing}
         merged = list(existing)
         for it in items:
-            key = it["link"].split("?")[0].lower()
+            key = canonical_url(it["link"])
             if key in seen or it["title"].lower() in seen:
                 continue
             seen.add(key); seen.add(it["title"].lower())
@@ -126,6 +125,10 @@ def merge_archive(all_items, now):
         counts[month] = len(merged)
     # index.json lets the frontend discover archive months without
     # directory listing (static hosts do not list directories).
+    # A month can leave the live feeds while its archived stories remain searchable.
+    for path in ARCHIVE_DIR.glob("????-??.json"):
+        if path.stem not in counts:
+            counts[path.stem] = len(json.loads(path.read_text("utf-8"))["items"])
     idx = [{"month": m, "total": c} for m, c in sorted(counts.items(), reverse=True)]
     (ARCHIVE_DIR / "index.json").write_text(json.dumps(
         {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "months": idx},
@@ -182,41 +185,55 @@ def apply_translations():
                 it["t"] = tr[it["title"]]
         path.write_text(json.dumps(d, ensure_ascii=False, indent=2), "utf-8")
 
+def select_latest(items, now):
+    """Give each recently active feed a place before filling by recency."""
+    by_category, by_feed = Counter(), Counter()
+    chosen = {}
+    def add(item):
+        key = item["link"]
+        if len(chosen) < MAX_TOTAL and key not in chosen and by_category[item["category"]] < MAX_PER_CAT:
+            chosen[key] = {k: v for k, v in item.items() if k != "_dt"}
+            by_category[item["category"]] += 1
+            by_feed[item["source"]] += 1
+    for item in items:
+        if now - timedelta(days=14) <= item["_dt"] <= now and by_feed[item["source"]] < 2:
+            add(item)
+    for item in items:
+        add(item)
+        if len(chosen) == MAX_TOTAL:
+            break
+    return sorted(chosen.values(), key=lambda item: item["published_at"], reverse=True)
+
 def main():
     all_items, seen, failed = [], set(), []
-    for feed in FEEDS:
-        try:
-            got = fetch(feed)
-        except Exception as e:
-            failed.append(f'{feed["source"]}: {e}')
-            continue
+    # Bound concurrency so a slow source doesn't hold up the other regions.
+    batches = {}
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        futures = {pool.submit(fetch, feed): i for i, feed in enumerate(FEEDS)}
+        for future in as_completed(futures):
+            i = futures[future]
+            try:
+                batches[i] = future.result()
+            except Exception as exc:
+                failed.append(f'{FEEDS[i]["source"]}: {exc}')
+    for i, got in sorted(batches.items()):
+        feed = FEEDS[i]
         print(f"  {feed['source']}: {len(got)} items")
         for it in got:
-            key = it["link"].split("?")[0].lower()
+            key = canonical_url(it["link"])
             if key in seen or it["title"].lower() in seen:
                 continue
             seen.add(key); seen.add(it["title"].lower())
             all_items.append(it)
     all_items.sort(key=lambda x: x["_dt"], reverse=True)
-    per_cat, final = {}, []
-    for it in all_items:
-        if per_cat.get(it["category"], 0) >= MAX_PER_CAT:
-            continue
-        per_cat[it["category"]] = per_cat.get(it["category"], 0) + 1
-        it.pop("_dt"); final.append(it)
-        if len(final) >= MAX_TOTAL:
-            break
+    if not all_items:
+        raise RuntimeError("No valid RSS items; keeping the previous published snapshot")
     now = datetime.now(timezone.utc)
+    final = select_latest(all_items, now)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
         "updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "total": len(final), "items": final}, ensure_ascii=False, indent=2), "utf-8")
-    # Archive merge needs _dt; rebuild from final + dropped items is not
-    # possible here, so re-attach _dt from all_items by link.
-    for it in all_items:
-        if "_dt" not in it:
-            it["_dt"] = datetime.strptime(
-                it["published_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     archive_counts = merge_archive(all_items, now)
     # Include archive stories from the rolling window, not only the 300-item view.
     recent = []
@@ -234,8 +251,10 @@ def main():
     translations = json.loads(translations_path.read_text("utf-8")) if translations_path.exists() else {}
     candidates = [{**it, "t": translations.get(it["title"], it.get("t", ""))}
                   for it in all_items + recent]
-    (OUT.parent / "hotspots.json").write_text(
-        json.dumps(build_hotspots(candidates, now), ensure_ascii=False, indent=2), "utf-8")
+    events_dir = OUT.parent / "events"
+    ranking = build_hotspots(candidates, now, previous_events=load_recent_events(events_dir, now))
+    save_event_snapshots(ranking, events_dir)
+    (OUT.parent / "hotspots.json").write_text(json.dumps(ranking, ensure_ascii=False, indent=2), "utf-8")
     print(f"OK: {len(final)} items in news.json; archive: {archive_counts}")
     for f in failed:
         print("FAILED:", f, file=sys.stderr)

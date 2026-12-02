@@ -4,10 +4,13 @@ This measures coverage in the configured RSS feeds, not worldwide search traffic
 Titles and cached translations are lexical hints, not semantic fact checking.
 """
 
+import hashlib
 import html
+import json
 import re
 import unicodedata
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 
@@ -28,6 +31,7 @@ _STOP = set("""
     launched launch introduces introduced introduction plans plan world global
 """.split())
 _CJK_STOP = {"新闻", "最新", "今日", "报道", "表示", "全球", "今天", "宣布"}
+_EVENT_ID = re.compile(r"^\d{4}-\d{2}-\d{2}-[0-9a-f]{20}$")
 # Avoid conflating otherwise identical event templates in different countries.
 _COUNTRIES = (
     ("china", "chinese", "中国"), ("japan", "japanese", "日本"),
@@ -120,6 +124,12 @@ def _variant(text):
 
 
 def _similar(left, right):
+    # A shortened headline clause must not bypass a conflicting country actor
+    # in the full title (e.g. identical policy templates in different countries).
+    countries_left = set().union(*(v[2] for v in left))
+    countries_right = set().union(*(v[2] for v in right))
+    if countries_left and countries_right and countries_left.isdisjoint(countries_right):
+        return 0
     best = 0
     for a, ta, ca, cjk_a in left:
         for b, tb, cb, cjk_b in right:
@@ -145,7 +155,25 @@ def _similar(left, right):
     return best
 
 
-def build_hotspots(items, now, limit=20):
+def _variants(item):
+    variants = [_variant(_title(item))]
+    if item.get("t"):
+        variants.append(_variant(_title(item, "t")))
+    # A complete event statement before a colon/comma is often followed by
+    # different details in syndicated headlines. Only add substantial Chinese
+    # clauses containing an explicit action; generic "X said" prefixes and
+    # negations must never make unrelated articles match.
+    original = _title(item)
+    clause = re.split(r"[：:,，;；]", original, maxsplit=1)[0].strip()
+    if (clause != original and len(re.findall(r"[\u3400-\u9fff]", clause)) >= 12
+            and re.search(r"部署|批准|签署|启动|通过|发射|发布", clause)
+            and not re.search(r"未|不|否认|辟谣|取消|撤销|暂停", clause)
+            and not re.search(r"表示|指出|强调|宣布|回应|提醒|通报|消息$", clause)):
+        variants.append(_variant(clause))
+    return variants
+
+
+def build_hotspots(items, now, limit=20, previous_events=()):
     """Return at most 20 ranked clusters from [now - 24h, now].
 
     ``items`` may contain both newly fetched records and archived records.
@@ -181,9 +209,7 @@ def build_hotspots(items, now, limit=20):
             continue
         seen_urls.add(url)
         seen_titles.add(identity)
-        variants = [_variant(_title(item))]
-        if item.get("t"):
-            variants.append(_variant(_title(item, "t")))
+        variants = _variants(item)
         unique.append({"item": item, "date": dt, "publisher": publisher, "variants": variants})
 
     clusters, token_index, exact_index = [], {}, {}
@@ -215,11 +241,157 @@ def build_hotspots(items, now, limit=20):
             sources_by_key.setdefault(record["publisher"].casefold(), record["publisher"])
         item.update(source_count=len(sources_by_key), article_count=len(group),
                     sources=sorted(sources_by_key.values(), key=str.casefold))
+        item["articles"] = [_article(record["item"], record["publisher"]) for record in group]
         result.append(item)
     result.sort(key=lambda item: (-item["source_count"], -item["article_count"],
                                  -_date(item["published_at"]).timestamp(), canonical_url(item["link"])))
     result = result[:max(0, min(20, int(limit)))]
+    _attach_event_history(result, previous_events, now)
     for rank, item in enumerate(result, 1):
         item["rank"] = rank
     return {"updated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "window_hours": WINDOW_HOURS, "method": METHOD, "items": result}
+
+
+def _article(item, publisher=None):
+    # Keep original links intact; canonical_url is only an identity/check helper.
+    fields = ("title", "t", "link", "source", "publisher_url", "published_at", "lang", "country", "category")
+    out = {k: item[k] for k in fields if item.get(k) is not None}
+    out["publisher"] = publisher or publisher_name(item)
+    return out
+
+
+def _merge_articles(*collections):
+    candidates = [a for coll in collections for a in coll if isinstance(a, dict)
+                  and a.get("title") and canonical_url(a.get("link", "")) and _date(a.get("published_at"))]
+    candidates.sort(key=lambda a: (-_date(a["published_at"]).timestamp(),
+                                  -bool(a.get("t")), canonical_url(a["link"])))
+    seen_urls, seen_titles, merged = set(), set(), []
+    for item in candidates:
+        url = canonical_url(item["link"])
+        title_key = (publisher_name(item).casefold(), _title(item))
+        if url in seen_urls or title_key in seen_titles:
+            continue
+        seen_urls.add(url)
+        seen_titles.add(title_key)
+        merged.append(_article(item))
+    return merged
+
+
+def _attach_event_history(items, previous_events, now):
+    previous = [e for e in previous_events if isinstance(e, dict) and _EVENT_ID.fullmatch(str(e.get("id", "")))]
+    used = set()
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    for item in items:
+        links = {canonical_url(a["link"]) for a in item["articles"]}
+        candidates = []
+        for event in previous:
+            if event["id"] in used:
+                continue
+            old_articles = event.get("articles") or [event]
+            overlap = len(links & {canonical_url(a.get("link", "")) for a in old_articles})
+            latest = _date(event.get("latest_published_at") or event.get("published_at"))
+            # Exact article overlap is authoritative. A lexical fallback is only
+            # allowed while the event's reports overlap the active 24h window.
+            near = latest is not None and now - timedelta(hours=24) <= latest <= now
+            score = _similar(_variants(item), _variants(event)) if near else 0
+            if overlap or score:
+                candidates.append((overlap, score, str(event.get("first_seen_at", stamp)), event["id"], event))
+        match = sorted(candidates, key=lambda x: (-x[0], -x[1], x[2], x[3]))[0][4] if candidates else None
+        if match:
+            event_id = match["id"]
+            used.add(event_id)
+            first_seen = match.get("first_seen_at") or stamp
+            articles = _merge_articles(item["articles"], match.get("articles") or [match])
+        else:
+            # ID is allocated once. Future changes reuse the archived ID via
+            # report overlap, so it does not follow rank, headline or day changes.
+            identity = min(links)
+            day = (now + timedelta(hours=8)).strftime("%Y-%m-%d")
+            event_id = day + "-" + hashlib.sha256(identity.encode("utf-8")).hexdigest()[:20]
+            first_seen, articles = stamp, item["articles"]
+        item.update(id=event_id, detail_path="data/events/" + event_id[:10] + ".json",
+                    first_seen_at=first_seen, last_ranked_at=stamp, articles=articles,
+                    first_published_at=min((a["published_at"] for a in articles), key=_date),
+                    latest_published_at=max((a["published_at"] for a in articles), key=_date),
+                    total_article_count=len(articles),
+                    total_source_count=len({publisher_name(a).casefold() for a in articles}))
+
+
+def _read_json(path, default):
+    try:
+        return json.loads(Path(path).read_text("utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def load_recent_events(events_dir, now):
+    """Load active event history, including long-running IDs from older days."""
+    events_dir = Path(events_dir)
+    dates = {(now.astimezone(timezone.utc) + timedelta(hours=8, days=-offset)).strftime("%Y-%m-%d")
+             for offset in range(3)}
+    index = _read_json(events_dir / "index.json", {})
+    previous_ranking = _read_json(events_dir.parent / "hotspots.json", {})
+    for entry in index.get("active_events", []) + previous_ranking.get("items", []):
+        event_id = str(entry.get("id", ""))
+        if _EVENT_ID.fullmatch(event_id):
+            dates.add(event_id[:10])
+    found = {}
+    for day in sorted(dates):
+        snapshot = _read_json(events_dir / (day + ".json"), {})
+        for event_id, event in snapshot.get("events", {}).items():
+            if _EVENT_ID.fullmatch(event_id) and isinstance(event, dict):
+                found[event_id] = event
+    return list(found.values())
+
+
+def save_event_snapshots(ranking, events_dir):
+    """Append/update events in their original daily file; never delete history.
+
+    Return written Paths. The small active index expires after 72 hours, but
+    event files remain addressable forever by their dated IDs.
+    """
+    events_dir = Path(events_dir)
+    events_dir.mkdir(parents=True, exist_ok=True)
+    stamp = ranking["updated_at"]
+    now = _date(stamp)
+    if now is None:
+        raise ValueError("ranking.updated_at must be an ISO timestamp")
+    grouped = {}
+    for event in ranking.get("items", []):
+        event_id = str(event.get("id", ""))
+        if _EVENT_ID.fullmatch(event_id):
+            grouped.setdefault(event_id[:10], []).append(event)
+    written = []
+    for day, events in sorted(grouped.items()):
+        path = events_dir / (day + ".json")
+        # Do not silently replace a damaged existing archive with an empty one.
+        snapshot = (json.loads(path.read_text("utf-8")) if path.exists()
+                    else {"schema_version": 1, "date": day, "events": {}})
+        snapshot["updated_at"] = stamp
+        for event in events:
+            existing = snapshot["events"].get(event["id"], {})
+            saved = dict(event)
+            saved["articles"] = _merge_articles(event.get("articles", []), existing.get("articles", []))
+            if saved["articles"]:
+                saved["first_published_at"] = min((a["published_at"] for a in saved["articles"]), key=_date)
+                saved["latest_published_at"] = max((a["published_at"] for a in saved["articles"]), key=_date)
+                saved["total_article_count"] = len(saved["articles"])
+                saved["total_source_count"] = len({publisher_name(a).casefold() for a in saved["articles"]})
+            snapshot["events"][event["id"]] = saved
+        path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", "utf-8")
+        written.append(path)
+    active = {}
+    for entry in _read_json(events_dir / "index.json", {}).get("active_events", []):
+        date = _date(entry.get("last_ranked_at"))
+        if date and now - timedelta(hours=72) <= date <= now and _EVENT_ID.fullmatch(str(entry.get("id", ""))):
+            active[entry["id"]] = entry
+    for event in ranking.get("items", []):
+        if _EVENT_ID.fullmatch(str(event.get("id", ""))):
+            active[event["id"]] = {"id": event["id"], "last_ranked_at": stamp}
+    path = events_dir / "index.json"
+    path.write_text(json.dumps({"schema_version": 1, "updated_at": stamp,
+                               "active_events": sorted(active.values(), key=lambda e: e["id"])},
+                              ensure_ascii=False, indent=2) + "\n", "utf-8")
+    written.append(path)
+    return written

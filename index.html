@@ -42,7 +42,7 @@ h1{margin:10px 0 2px;font-size:clamp(34px,7vw,64px);line-height:1.02;letter-spac
   background:rgba(10,22,44,.6);backdrop-filter:blur(8px)}
 .stat b{color:#fff}
 /* ---------- sticky glass toolbar ---------- */
-.toolbar{position:sticky;top:0;z-index:20;margin:22px -16px 0;padding:12px 16px;
+.toolbar{margin:22px -16px 0;padding:12px 16px;
   background:rgba(5,11,24,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .toolbar .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -53,6 +53,10 @@ h1{margin:10px 0 2px;font-size:clamp(34px,7vw,64px);line-height:1.02;letter-spac
 .toolbar .mini{min-height:44px;border-radius:12px;border:1px solid var(--line);
   background:rgba(13,28,54,.8);padding:0 14px;font-size:13px}
 .toolbar .mini:hover{border-color:var(--blue)}
+.mobile-nav,.mobile-done{display:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+#list{overflow-wrap:anywhere}
+.hot-list>li>div{min-width:0}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .chip{min-height:44px;border-radius:999px;border:1px solid var(--line);padding:6px 14px;
   background:rgba(13,28,54,.55);font-size:13px;line-height:1.25;text-align:left}
@@ -98,6 +102,11 @@ article h2 a:hover{color:#7cc4ff;text-decoration:underline}
 .hot-rank{flex:0 0 36px;font-size:24px;font-weight:800;color:var(--cyan)}
 .hot-list article{padding:0;border:0;min-width:0}
 .hot-list h2{margin-top:0}
+.hot-list li h2{font-size:1.15rem;line-height:1.45;margin-bottom:4px}
+.hot-list .hot-note{margin:4px 0 8px}
+.archive-actions{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+.archive-button{min-height:44px;padding:6px 14px;background:var(--bg1);border:1px solid var(--line);border-radius:9px}
+.archive-status{color:var(--muted);line-height:1.5}
 .hot-note{color:var(--muted);font-size:14px}
 /* ---------- events ---------- */
 .ev-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -120,6 +129,34 @@ footer b{color:var(--muted)}
   h1{font-size:36px}
   .wrap{padding:0 14px 56px}
 }
+@media (max-width:800px), (max-height:520px) and (max-width:1000px){
+  header.hero{padding:14px 0 0}
+  header.hero h1{font-size:clamp(21px,6vw,32px);line-height:1.08;margin:5px 0}
+  .hero .eyebrow,.hero .tagline,.stat:last-child{display:none}
+  .hero .zh-title{font-size:14px;letter-spacing:.15em}
+  .stats{margin:8px 0;gap:4px 12px}
+  .stat{padding:0;background:none;border:0;font-size:12px}
+  .wrap{padding-inline:12px}
+  .toolbar{margin:10px 0 0;padding:7px 0;background:none;backdrop-filter:none}
+  .mobile-nav{display:flex;gap:6px}
+  .mobile-nav button,.mobile-done{flex:1;border:1px solid var(--line);background:var(--card);border-radius:9px;min-height:44px}
+  .mobile-nav [aria-pressed="true"],.mobile-nav [aria-expanded="true"]{border-color:var(--blue);color:white;background:var(--bg2)}
+  .toolbar:not(.expanded) .filter-panel{display:none}
+  .filter-panel{padding:12px 1px 3px}
+  .filter-panel .row{gap:6px}
+  .filter-panel input[type=search]{width:100%;flex-basis:100%}
+  .filter-panel select{max-width:100%}
+  .chips{gap:5px}
+  .chip{font-size:12px;padding:5px 10px}
+  .mobile-done{display:block;width:100%;margin:12px 0 0;color:var(--cyan)}
+  #archiveNote{display:none}
+  .month>button{padding:8px 12px}
+  .month>button .mt{font-size:15px}
+  .month .body>.archive-actions:first-child{justify-content:flex-start;margin:2px 0}
+  .archive-button{font-size:13px}
+  .hot-list>li{padding:12px 0}
+  .month{margin:10px 0}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
 }
@@ -137,8 +174,18 @@ footer b{color:var(--muted)}
   </header>
 
   <div class="toolbar">
+    <nav class="mobile-nav" aria-label="新闻导航">
+      <button type="button" id="mobileNews" aria-pressed="true">最新新闻</button>
+      <button type="button" id="mobileHot" aria-pressed="false">每日热点</button>
+      <button type="button" id="filterToggle" aria-controls="filterPanel" aria-expanded="false">筛选与搜索</button>
+    </nav>
+    <div class="filter-panel" id="filterPanel">
     <div class="row">
       <input id="q" type="search" placeholder="Search news / events · 搜索标题、译文或来源" aria-label="Search">
+      <select id="searchScope" aria-label="搜索范围 · Search scope">
+        <option value="recent">最近新闻 · Recent</option>
+        <option value="all">全部归档 · All archives</option>
+      </select>
       <select id="sort" aria-label="Sort">
         <option value="new">Newest first · 最新优先</option>
         <option value="old">Oldest first · 最早优先</option>
@@ -150,6 +197,8 @@ footer b{color:var(--muted)}
     <div class="chips" id="cats"></div>
     <div class="group-label">Source country / region · 来源国家/地区<small>Media edition, not where the event happened · 指媒体版本，不是事发地</small></div>
     <div class="chips" id="countries"></div>
+    <button type="button" class="mobile-done" id="filterDone">收起筛选 · 查看结果</button>
+    </div>
   </div>
 
   <div class="archive-note" id="archiveNote"></div>
@@ -173,18 +222,21 @@ footer b{color:var(--muted)}
   </footer>
 </div>
 
+<script src="./sources-ui.js"></script>
+<script src="./archive-ui.js"></script>
+<script src="./hotspots-ui.js"></script>
 <script>
 const CATS = [
   ["", "All · 全部"], ["hotspots", "Daily Top 20 · 每日热点"], ["头条", "Headlines · 头条"], ["国际", "World · 国际"],
   ["财经", "Finance · 财经"], ["科技", "Tech · 科技"], ["人工智能", "AI · 人工智能"],
   ["体育", "Sports · 体育"], ["娱乐", "Entertainment · 娱乐"], ["健康", "Health · 健康"],
-  ["科学", "Science · 科学"], ["waimao", "Shopping Events · 购物活动"]
+  ["科学", "Science · 科学"], ...EXTRA_NEWS_CATEGORIES, ["waimao", "Shopping Events · 购物活动"]
 ];
 const COUNTRIES = [
   ["GLOBAL", "Global · 全球"], ["CN", "China · 中国"], ["US", "United States · 美国"],
-  ["UK", "United Kingdom · 英国"], ["JP", "Japan · 日本"], ["DE", "Germany · 德国"], ["IN", "India · 印度"]
+  ["UK", "United Kingdom · 英国"], ["JP", "Japan · 日本"], ["DE", "Germany · 德国"], ["IN", "India · 印度"], ...EXTRA_SOURCE_COUNTRIES
 ];
-const COUNTRY_NAME = {CN:"China · 中国", US:"United States · 美国", UK:"United Kingdom · 英国", JP:"Japan · 日本", DE:"Germany · 德国", IN:"India · 印度", GLOBAL:"Global · 全球"};
+const COUNTRY_NAME = Object.fromEntries(COUNTRIES);
 /* ---- 12 shopping events (foreign-trade channel) ---- */
 const EVENTS = [
   {en:"Black Friday", zh:"黑色星期五", market:["US","GLOBAL"], start:"2026-11-27", end:"2026-11-29", plat:"Amazon · Walmart · Target · Shopify", tip:"备战提示：提前一周上架、黑五价提前锁价、主攻北美站内广告与邮件召回。"},
@@ -201,10 +253,10 @@ const EVENTS = [
   {en:"Singles' Day", zh:"双十一", market:["CN"], start:"2026-11-11", end:"2026-11-11", plat:"淘宝 · 京东 · 拼多多", tip:"备战提示：已结束；复盘爆款与退货率，为明年备货做准备。"}
 ];
 const $ = s => document.querySelector(s);
-let NEWS = [], ARCHIVE = {}, CURRENT_MONTH = "", openMonths = new Set();
+let NEWS = [], CURRENT_MONTH = "";
 let cat = "", country = "GLOBAL", sortDir = "new";
 let HOTSPOTS = null, hotspotsFailed = false;
-let lastSearchQuery = "", searchExpandedMonths = new Set();
+
 
 function beijingMonth(iso){
   const d = new Date(new Date(iso).getTime() + 8*3600*1000);
@@ -215,7 +267,7 @@ function monthLabel(m){
   const en = new Date(Date.UTC(y, mo-1, 1)).toLocaleString("en-US", {month:"long", year:"numeric", timeZone:"UTC"});
   return en + " · " + y + "年" + mo + "月";
 }
-function esc(s){ const d = document.createElement("div"); d.textContent = s || ""; return d.innerHTML; }
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g,c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]); }
 function ago(iso){
   const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
   if (m < 1) return "just now · 刚刚";
@@ -243,13 +295,6 @@ function eventScore(ev){
   if (today >= s) return -100;
   return s - today;
 }
-function filteredNews(){
-  const q = $("#q").value.trim().toLowerCase();
-  return NEWS.filter(x =>
-    (!cat || x.category === cat) &&
-    (country === "GLOBAL" || x.country === country) &&
-    (!q || (x.title + " " + (x.t||"") + " " + (x.summary||"") + " " + x.source).toLowerCase().includes(q)));
-}
 function filteredEvents(){
   const q = $("#q").value.trim().toLowerCase();
   return EVENTS.filter(ev =>
@@ -275,7 +320,7 @@ function itemHTML(x){
   const isZh = x.lang === "zh";
   const tlabel = isZh ? "English translation · 英文译文" : "中文译文 · Chinese translation";
   return `<article>
-    <h2><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a></h2>
+    <h2><a href="${esc(/^https?:\/\//i.test(x.link) ? x.link : "#")}" target="_blank" rel="noopener">${esc(x.title)}</a></h2>
     ${x.t ? `<p class="tr"><span class="tlabel">${tlabel}</span>${esc(x.t)}</p>` : ""}
     ${x.summary ? `<p class="sum">${esc(x.summary)}</p>` : ""}
     <div class="meta"><span class="tag">${esc(x.category)}</span>
@@ -283,10 +328,17 @@ function itemHTML(x){
     <span>${fmtDate(x.published_at)} · ${ago(x.published_at)}</span></div>
   </article>`;
 }
+function eventCard(x){
+  const title = (x.lang !== "zh" && x.t) || x.title;
+  return `<h2>${esc(title)}</h2><p class="hot-note">${esc(x.category)} · ${x.source_count} 家媒体 · ${x.article_count} 篇报道</p>${HotspotsUI.cardActions(x)}`;
+}
 function render(){
   renderCats(); renderCountries();
+  $("#mobileNews").setAttribute("aria-pressed", String(!cat));
+  $("#mobileHot").setAttribute("aria-pressed", String(cat === "hotspots"));
   const list = $("#list");
   const special = cat === "hotspots" || cat === "waimao";
+  $("#searchScope").hidden = special;
   $("#sort").disabled = special;
   $("#expandAll").disabled = special;
   $("#collapseAll").disabled = special;
@@ -304,9 +356,9 @@ function render(){
     const updated = new Date(HOTSPOTS.updated_at);
     const stale = Date.now() - updated.getTime() > 2 * 3600000;
     list.innerHTML = `<h2>Global Daily Top 20 · 全球每日热点前二十</h2>
-      <p class="hot-note">最近 24 小时已收录新闻，按不同媒体数（媒体名称去重）、报道数、最新报道时间排序；相似标题自动聚合，可能有遗漏或误差。这是本站新闻源的报道热度，并非全网搜索量。每 15 分钟随抓取任务更新，不足 20 个事件时展示实际数量。</p>
+      <p class="hot-note">最近 24 小时已收录新闻，按不同媒体数、报道数、最新报道时间排序；相似标题自动聚合，可能有遗漏或误差。这是本站新闻源的报道热度，并非全网搜索量。每 15 分钟随抓取任务更新，不足 20 个事件时展示实际数量。</p>
       <p class="hot-note">榜单更新：${esc(updated.toLocaleString("zh-CN", {timeZone:"Asia/Shanghai", hour12:false}))}（北京时间）${stale ? " · 当前显示较早的榜单，等待更新" : ""} · ${HOTSPOTS.items.length} 个事件</p>` +
-      (matches.length ? `<ol class="hot-list">${matches.map(({item:x,rank}) => `<li><span class="hot-rank" aria-label="第 ${rank} 名">${rank}</span><div>${itemHTML(x)}<p class="hot-note">${x.source_count} 家媒体 · ${x.article_count} 篇报道<br>${esc((x.sources || []).join(" · "))}</p></div></li>`).join("")}</ol>` : `<div class="empty">${q ? "No hotspots match this search · 未找到匹配的热点" : "No news in the current 24-hour window · 最近 24 小时暂无可用新闻"}</div>`);
+      (matches.length ? `<ol class="hot-list">${matches.map(({item:x,rank}) => `<li><span class="hot-rank" aria-label="第 ${rank} 名">${rank}</span><div>${eventCard(x)}</div></li>`).join("")}</ol>` : `<div class="empty">${q ? "No hotspots match this search · 未找到匹配的热点" : "No news in the current 24-hour window · 最近 24 小时暂无可用新闻"}</div>`);
     return;
   }
   if (cat === "waimao"){
@@ -324,56 +376,27 @@ function render(){
     }).join("") + `</div>` : `<div class="empty">No events match this filter · 该筛选下暂无活动</div>`;
     return;
   }
-  const rows = filteredNews();
-  const sorted = [...rows].sort((a,b) => sortDir === "new"
-    ? new Date(b.published_at) - new Date(a.published_at)
-    : new Date(a.published_at) - new Date(b.published_at));
-  // group by Beijing month, newest month first
-  const groups = {};
-  sorted.forEach(x => { const m = beijingMonth(x.published_at); (groups[m] = groups[m] || []).push(x); });
-  const months = Object.keys(groups).sort().reverse();
-  const q = $("#q").value.trim();
-  // Search opens newly matched months once; later renders respect manual toggles.
-  if (q !== lastSearchQuery){ searchExpandedMonths.clear(); lastSearchQuery = q; }
-  if (q) months.forEach(m => {
-    if (!searchExpandedMonths.has(m)){ openMonths.add(m); searchExpandedMonths.add(m); }
-  });
-  list.innerHTML = months.length ? months.map(m => {
-    const open = openMonths.has(m);
-    return `<section class="month ${open ? "" : "closed"}" data-month="${m}">
-      <button type="button" data-month-btn="${m}" aria-expanded="${open}">
-        <span class="mt">${monthLabel(m)}<small>${groups[m].length} stories · 共 ${groups[m].length} 条 · click to ${open ? "collapse · 点击折叠" : "expand · 点击展开"}</small></span>
-        <span class="chev">▾</span>
-      </button>
-      <div class="body">${groups[m].map(itemHTML).join("")}</div>
-    </section>`;
-  }).join("") : `<div class="empty">No news matches this filter · 该筛选下暂无新闻</div>`;
-}
-function loadArchiveMonths(idx){
-  const months = (idx.months || []).map(m => m.month).filter(m => m !== CURRENT_MONTH);
-  return Promise.all(months.map(m =>
-    fetch("archive/" + m + ".json").then(r => r.ok ? r.json() : null).catch(() => null)
-  )).then(files => {
-    files.forEach(f => { if (f && f.items) NEWS.push(...f.items); });
-    // de-dupe by link (archive may overlap news.json)
-    const seen = new Set();
-    NEWS = NEWS.filter(x => { const k = x.link.split("?")[0].toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
-    render();
+  NewsArchive.render({
+    list, news: NEWS, currentMonth: CURRENT_MONTH, category: cat, country,
+    sort: sortDir, query: $("#q").value, scope: $("#searchScope").value,
+    itemHTML, monthLabel, beijingMonth, onRender: render
   });
 }
+
 fetch("data/hotspots.json?t=" + Date.now()).then(r => {
   if (!r.ok) throw new Error("Hotspots unavailable");
   return r.json();
 }).then(d => {
   if (!Array.isArray(d.items) || !Number.isFinite(Date.parse(d.updated_at))) throw new Error("Invalid hotspots data");
   HOTSPOTS = d;
+  HotspotsUI.refresh();
   if (NEWS.length || cat === "hotspots") render();
 }).catch(() => { hotspotsFailed = true; if (cat === "hotspots") render(); });
 
 fetch("data/news.json?t=" + Date.now()).then(r => r.json()).then(d => {
   NEWS = d.items || [];
   CURRENT_MONTH = NEWS.length ? beijingMonth(NEWS[0].published_at) : "";
-  openMonths.add(CURRENT_MONTH);
+
   const total = NEWS.length;
   const srcs = new Set(NEWS.map(x => x.source)).size;
   $("#stats").innerHTML =
@@ -381,14 +404,30 @@ fetch("data/news.json?t=" + Date.now()).then(r => r.json()).then(d => {
     `<span class="stat"><b>${srcs}</b> sources · 个来源</span>` +
     `<span class="stat">Updated ${ago(d.updated_at)} · 更新于</span>` +
     `<span class="stat">Archive · 归档按月折叠保存</span>`;
-  $("#archiveNote").innerHTML = `<b style="color:var(--ink)">Monthly archive · 按月归档：</b> Past news is kept by month (Beijing time) — the current month is open, older months are folded. New updates only add to the current month; nothing is deleted.
-  <small>已出现的新闻按发布月份（北京时间）折叠保存：当月默认展开，往月默认折叠；新更新只并入当月，不会覆盖或删除旧新闻。</small>`;
+  $("#archiveNote").textContent = "按月浏览 · 点开月份查看归档，可在筛选中搜索全部月份。";
   $("#footMeta").textContent = "Snapshot updated at · 快照更新于 " + d.updated_at + " UTC. Auto-update runs every 15 minutes after deployment. 部署后每 15 分钟自动更新。";
   render();
-  return fetch("archive/index.json").then(r => r.ok ? r.json() : null).catch(() => null);
-}).then(idx => { if (idx) return loadArchiveMonths(idx); })
+  return fetch("archive/index.json", {cache:"no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null);
+}).then(idx => { NewsArchive.setIndex(idx); })
 .catch(() => { $("#list").innerHTML = `<div class="empty">Data not generated yet · 数据尚未生成，请先运行一次抓取任务。</div>`; });
 
+function showFilters(open){
+  $(".toolbar").classList.toggle("expanded",open);
+  $("#filterToggle").setAttribute("aria-expanded",String(open));
+  $("#filterToggle").textContent = open ? "收起筛选" : "筛选与搜索";
+}
+$("#filterToggle").addEventListener("click", () => showFilters(!$(".toolbar").classList.contains("expanded")));
+$("#filterDone").addEventListener("click", () => {
+  showFilters(false);
+  $("#filterToggle").focus({preventScroll:true});
+  $("#list").scrollIntoView({behavior:"instant",block:"start"});
+});
+$("#mobileNews").addEventListener("click", () => {
+  cat = ""; country = "GLOBAL"; $("#q").value = ""; $("#searchScope").value = "recent"; $("#sort").value = sortDir = "new"; showFilters(false); render();
+});
+$("#mobileHot").addEventListener("click", () => {
+  cat = "hotspots"; $("#q").value = ""; showFilters(false); render();
+});
 $("#cats").addEventListener("click", e => {
   const b = e.target.closest("[data-cat]"); if (!b) return;
   cat = b.dataset.cat; render();
@@ -399,16 +438,12 @@ $("#countries").addEventListener("click", e => {
 });
 $("#q").addEventListener("input", render);
 $("#sort").addEventListener("change", e => { sortDir = e.target.value; render(); });
-$("#expandAll").addEventListener("click", () => {
-  document.querySelectorAll(".month").forEach(s => openMonths.add(s.dataset.month)); render();
-});
-$("#collapseAll").addEventListener("click", () => { openMonths.clear(); render(); });
-$("#list").addEventListener("click", e => {
-  const b = e.target.closest("[data-month-btn]"); if (!b) return;
-  const m = b.dataset.monthBtn;
-  if (openMonths.has(m)) openMonths.delete(m); else openMonths.add(m);
-  render();
-});
+$("#searchScope").addEventListener("change", render);
+$("#expandAll").addEventListener("click", () => NewsArchive.expandAll());
+$("#collapseAll").addEventListener("click", () => NewsArchive.collapseAll());
+HotspotsUI.init({getData: () => HOTSPOTS, onNavigate: () => {
+  cat = "hotspots"; showFilters(false); render();
+}});
 </script>
 </body>
 </html>
