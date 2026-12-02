@@ -1,8 +1,74 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-02T06:15:29Z",
-  "total": 3794,
+  "updated_at": "2026-12-02T06:30:38Z",
+  "total": 3824,
   "items": [
+    {
+      "title": "New support hub opens after surge in demand",
+      "link": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
+      "summary": "A new one-stop shop opens in Hanley, with Citizen's Advice services, a charity shop and internet café.",
+      "source": "BBC Business",
+      "category": "财经",
+      "country": "UK",
+      "published_at": "2026-12-02T06:23:57Z",
+      "lang": "en",
+      "t": "在需求激增后开设新的支持中心"
+    },
+    {
+      "title": "How AI is helping blind students become more independent - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yMk56SHA5d3RUTFlhcUVNdi1ESUcwWGE4akpXVkdIYjdXRGRvcTAyOGg5N0lzRmdDaHhKaWFsMkJlc2QzN21LVTFfVV9hREJoQXI5RmZ1cXBmNDQ?oc=5",
+      "summary": "How AI is helping blind students become more independent BBC",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T06:22:15Z",
+      "lang": "en",
+      "t": "人工智能如何帮助盲人学生变得更加独立 - 英国广播公司"
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GY1ZiNjNweWI0QnBjUWdoWmFHQ2EzZHkxVUJOV0dKWmJiSF8xcFh0ZlhIM1hNbTE3NzJ3Y19uX0lJYXhkZ21CMXdjemF1WnNnWlR0cGN1Ykl5UDR1RFNVYmV4NnVUYTd1MFBvcmNjZXBYU3Z5eFJTOFp2bjA?oc=5",
+      "summary": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes The Hacker News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T06:22:00Z",
+      "lang": "en",
+      "t": "微软披露一起 AI 辅助的 ISP 攻击事件，该攻击在 13 分钟内攻陷了三台对等服务器 - The Hacker News"
+    },
+    {
+      "title": "Children prioritised for new hearts after NHS criticised",
+      "link": "https://www.bbc.co.uk/news/videos/cqwy4v034z79o?at_medium=RSS&at_campaign=rss",
+      "summary": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
+      "source": "BBC Health",
+      "category": "健康",
+      "country": "UK",
+      "published_at": "2026-12-02T06:18:49Z",
+      "lang": "en",
+      "t": "在NHS受到批评后，儿童获得心脏移植的优先权"
+    },
+    {
+      "title": "UK Watchdog Urges Banks to Prepare for AI-Driven Cryptography Risks - Insurance Journal",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zcXhhZ3NpZWJfNk85c1hJYTZmS0R5Y0NMcmhpYnIwWHNPUWJZWUpnUnNDQ1pEeEVJLXRUUGJWdlZHYjBSa0o4cHJ3cUM2dVdMbE5pRTliQW5MVEN4dF9XS2lwQVU5cGM2OUp0SjctVXRNbFFIdTFoSWVuVDV5UQ?oc=5",
+      "summary": "UK Watchdog Urges Banks to Prepare for AI-Driven Cryptography Risks Insurance Journal",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T06:16:22Z",
+      "lang": "en",
+      "t": "英国监管机构敦促银行做好应对人工智能驱动的加密风险的准备 - 保险日报"
+    },
+    {
+      "title": "Staying in London for 53 days - do Arsenal have a title advantage?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
+      "source": "BBC News",
+      "category": "头条",
+      "country": "UK",
+      "published_at": "2026-12-02T06:15:58Z",
+      "lang": "en",
+      "t": "在伦敦停留53天——阿森纳是否有夺冠优势？"
+    },
     {
       "title": "Christmas toy exchange cancelled over venue woes",
       "link": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
@@ -35,6 +101,17 @@
       "published_at": "2026-12-02T06:10:18Z",
       "lang": "en",
       "t": "牛津大学开发的心脏病发作人工智能预测工具获批用于英国国民保健服务体系（NHS）——英国广播公司（BBC）"
+    },
+    {
+      "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+      "summary": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+      "source": "BBC News",
+      "category": "头条",
+      "country": "UK",
+      "published_at": "2026-12-02T06:10:11Z",
+      "lang": "en",
+      "t": "曼城在将特拉福德卖给利兹联时是否犯了错误？"
     },
     {
       "title": "Russell Brand faces new allegation as woman tells BBC of alleged sexual assault",
@@ -158,6 +235,17 @@
       "t": "警方就1978年巴斯女性谋杀悬案发出冷案呼吁"
     },
     {
+      "title": "As customers become biotech rivals, Hong Kong-listed Insilico revamps strategy - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb2xES0JZSXl0VjZvYnJrWEJneElpM25kQUxPSDBFQmpMWDJRc3lkZVMydDYwZGhZWE1XWmVsTVY5LWpjNFFJQXhJQ3M4cVB1RzhJb0ZuaGs0WGQ3SlpWTGtYM3plcGxNenJnMTlIUzNNMXBDeDlpV2xJVnluS0hyMzlvTVBFeFpNMFBLbWFGTHRacFYtOVFJZjZPaHFINnZDVGMtYVdYbEpBSlQ5V252T1ZERWtOdXpfajZsNFNoQ1ZhZWVBVF9nczhMeGN0Z9IBzgFBVV95cUxQSThrb3U0SEgwWE41QWFSVGM0YUVnZlZScENIalllMWlHYWRXZS1wT0RyTjhBdXZWUFh6Sm9ZNXp4T0hmVXNjcXNwTUJpZ21mcGYxX2tvNlhQNkE4ZFNoY2JoLThUSTE0U2JJUmUtQXV3VG9PZGtMNkNxZjNram05M1ZxMlFoUGg0WE1iYnJXalNJTGRBdVl4VU5FMkJKNVJtSUcyV0prRl96YVltc1dFZXV4Uk8zM1c4dmJiVmVzWDF1aGhKdFdSdmRIcjJVZw?oc=5",
+      "summary": "As customers become biotech rivals, Hong Kong-listed Insilico revamps strategy South China Morning Post",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T06:00:13Z",
+      "lang": "en",
+      "t": "随着客户成为生物技术竞争对手，在港上市的Insilico调整战略 - 《南华早报》"
+    },
+    {
       "title": "Google Sued by Parents Trying to Keep AI Out of Schools - Claims Journal",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FVFBVYkhDQm5LYWpKYmZPdEtoc3lxSTZqb2xHN0hRQTNMOHFDZEo3bTZSbHJCbTlNS1Fnc3B0b0hLVWRpV0xHUkVIdlRtYTdybGlBTmtDNFdWY2dEZWhuUkpDUTIxOTNWeWNpdnhyUUYxLUU?oc=5",
       "summary": "Google Sued by Parents Trying to Keep AI Out of Schools Claims Journal",
@@ -167,6 +255,17 @@
       "published_at": "2026-12-02T06:00:09Z",
       "lang": "en",
       "t": "家长起诉谷歌，试图将人工智能拒之校门外——《华尔街日报》报道"
+    },
+    {
+      "title": "巴菲特去世，曾被曝48年不喝白开水，每天喝5罐可乐；三甲医院医生：别学 - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zNW94OEh1TDhWVVFaU2UtVkpUMm10NXM1Y1hya1N3VTVRbnZqRkxXWlRCeUx0ZmwtVG9CWDBJR3BMM0ZYOWsyM0ktZnZjZmt2bjJpV0RpMHRQdw?oc=5",
+      "summary": "巴菲特去世，曾被曝48年不喝白开水，每天喝5罐可乐；三甲医院医生：别学 上观新闻 沃伦·巴菲特去世 享年96岁 东方财富 比亚迪发文悼念巴菲特 感谢当年信任投资 新浪财经 可口可乐悼念“忠实用户”巴菲特：独一无二的人，为后代树立了榜样 ThePaper.cn 秦朔：少了巴菲特之锚，我们将漂往何方？ 凤凰网财经",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T05:54:00Z",
+      "lang": "zh",
+      "t": "Warren Buffett Passes Away; It Was Reported That He Hadn't Drunk Plain Water for 48 Years and Consumed Five Cans of Coke Daily; Doctor from a Top-Tier Hospital: Don't Imitate Him - Shangguan News"
     },
     {
       "title": "AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand - The Korea Herald",
@@ -189,6 +288,17 @@
       "published_at": "2026-12-02T05:52:10Z",
       "lang": "zh",
       "t": "Biweekly Report on Short-Form Dramas: The National Radio and Television Administration Issues a Notice on Typical Cases of Misconduct in Online Audiovisual Dissemination, and Competition in Interactive Film and Gaming Heats Up - ThePaper.cn"
+    },
+    {
+      "title": "Special Parliament session on delimitation LIVE: Rajya Sabha adjourned till 2 p.m. over death of sitting member in November - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYXlvemFKU1lSUTRQY0czSU5QWEsySUVlSzZyTGZWYk5WTWwzT1lBSXVDVkJZUWRIcHZKTDMtOEJsQnhHbU1SaGJ6VmxYMU1iTVZMT3NFOFBIZnRyc1RVbGxoaDgtUHNjSEJaWjJ5N0czQTdYNC1DOE0zc2NNanpKald4Sm1xQWsxbXFFOUNRMUs5eWRIQXFJTmhWMHZmc0l3V3FPa25KMTUwTHlBUjFsNmNGRkNCY2xOLUh6cVJ0ZTBtWDFWYnFSM0dtYksxcjNMNjRud1NScHFZX2VmZ3dmZTJQV1VfVU50RFVpZXAyWUE5a191YTk5aDdWRHpBWVhMSXNxWTN3?oc=5",
+      "summary": "Special Parliament session on delimitation LIVE: Rajya Sabha adjourned till 2 p.m. over death of sitting member in November The Hindu MK Stalin, Sharad Pawar Flip Wasn't Enough, Cross-Voting Saved The Day For Centre NDTV Delimitation Bill 2026: From PM Modi to Rahul Gandhi, how h",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-02T05:40:01Z",
+      "lang": "en",
+      "t": "关于选区划分的特别议会会议直播：因11月在任议员去世，联邦院休会至下午2点——《印度教徒报》"
     },
     {
       "title": "国家体育总局：明确多元化国家队办队模式 - 中国科技网",
@@ -279,6 +389,17 @@
       "t": "阪神宣布签下小岛和哉，成功签下3名自由球员……继上林、中川之后，又签下先发轮值左投手，以期实现三连冠（Full-Count） - Yahoo!新闻"
     },
     {
+      "title": "【速報】「ルフィ事件」 リーダー格・渡辺優樹被告に検察側が死刑求刑 東京・狛江市で90歳女性が死亡した事件などで強盗致死などの罪に問われる 東京地裁 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQ3B3ZTMxZ0poeXNiYkladUZRMnRRVXZMbHlqdWlEd3lDWndmOUQ1SEthVndwY2pEQzZwTHZEaGRiTHMwekw3MzVYQVJ4SzNjMksxM3pTRQ?oc=5",
+      "summary": "【速報】「ルフィ事件」 リーダー格・渡辺優樹被告に検察側が死刑求刑 東京・狛江市で90歳女性が死亡した事件などで強盗致死などの罪に問われる 東京地裁 TBS NEWS DIG ルフィ事件 リーダー格に死刑求刑 Yahoo!ニュース 「ルフィ」リーダー格に死刑求刑 トクリュウ事件で初 東京地検 ｄメニューニュース 【速報】検察側は死刑求刑、ルフィ事件の“指示役”渡辺優樹被告（42）「腕折れ、足折れ」指示との証言も…被告は「手伝っただけ」14日判決へ 東京地裁（2026年12月1日掲載） 日テレNEWS NNN 「ルフィ」事件・渡辺優樹被告に求刑へ、死刑か無",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T05:06:26Z",
+      "lang": "ja",
+      "t": "【快讯】“路飞事件”检方对头目渡边优树被告求处死刑。东京地方法院以在东京狛江市发生的90岁女性死亡事件等为由，对被告提起抢劫致死等罪名指控 - TBS NEWS DIG"
+    },
+    {
       "title": "Reliance on Machine Learning Decision Aids Can Impede Human Skill Acquisition - Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXJJZ1FQdEtlTEJ2VzVaeHVsSm5iUjBEQ2tYYWlaYWxJYWdObUR6OElfZE9DMEs1YkVjUXR4V21Oa0N6aUt4WGxfU2NRREhTQnNjUVFYdC1ONlZqd0JfYjVPYkxhVWFoOXNHdWIxVk1DTS1jU3loQVpyTXFWMGNXUjJmcFg2T1QzM1BySDQ5RzM3Zm0xUjJSU1djNGFPSXY4YjhkSQ?oc=5",
       "summary": "Reliance on Machine Learning Decision Aids Can Impede Human Skill Acquisition Bioengineer.org",
@@ -299,6 +420,28 @@
       "published_at": "2026-12-02T05:04:30Z",
       "lang": "en",
       "t": "昆士兰足球协会同意审查5澳元入场费引发的基层俱乐部抗议事件告一段落"
+    },
+    {
+      "title": "Kim Jong Un: Pyongyang wants 'most special' ties with Beijing - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VUZzZUY3TGctc0ZLb2hJdWZweHJuazRJY2YxcjVyNEZkb3RtaVd5Y0I0VWRIa0Y1NGJpMGVmRnZieTB3Q0dUaW9EcmxVVjEyM1RyTHB2em9JWE0?oc=5",
+      "summary": "Kim Jong Un: Pyongyang wants 'most special' ties with Beijing BBC North Korea’s Kim tells Xi ties with China are ‘first strategic task’ The Hindu Why Kim Jong Un Chose His 60 kmph Armoured Train For His Visit To China NDTV Kim Jong Un to visit China after resisting offer to meet ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-02T05:04:02Z",
+      "lang": "en",
+      "t": "金正恩：平壤希望与北京建立“最特殊”的关系 - 英国广播公司"
+    },
+    {
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "source": "BBC World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-12-02T05:04:02Z",
+      "lang": "en",
+      "t": "在金正恩的首次国事访问中，朝鲜和中国承诺加强关系"
     },
     {
       "title": "p(Doom): Is AI catastrophe inevitable? Likely? Possible. Here’s a reality check - Genetic Literacy Project",
@@ -376,6 +519,17 @@
       "published_at": "2026-12-02T04:52:30Z",
       "lang": "zh",
       "t": "Jensen Huang told Congress he did not believe he had leaked sensitive information to alleged Chinese spies. - BBC"
+    },
+    {
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+      "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+      "source": "BBC World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-12-02T04:49:26Z",
+      "lang": "en",
+      "t": "视频：沃伦·巴菲特是如何通过投资成为亿万富翁的"
     },
     {
       "title": "国足回应U17国足不敌塞尔维亚，U17世界杯出局全知道：赛程赛果、直播回看与数据解读 - 新浪网",
@@ -532,6 +686,17 @@
       "t": "英伟达首席执行官黄仁勋否认曾向中国女性提供“机密信息”……在美国国会接受长达 12 小时的听证会质询 - 读卖新闻"
     },
     {
+      "title": "Jensen Huang: US-Abgeordnete werfen Nvidia-Chef »bewusste Blindheit« vor - DIE ZEIT",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYUZCekpuU0poMmxEazFRb3pTU1FZb1RXYnpWQWU5Y1JNOG5GR1NPV09YTEk4aDdONE43Rkd5RC0zMVlmbHR6V0M0MWgxVS16SUVwVTNpbHJpd2NHZGhCLXM1VXc3eXBBN01ZMUxULWdGYVNtYmlyRkpqTnJhSjduM0JTZ2hjTFI3UVNBU1d0LTN3YUg0?oc=5",
+      "summary": "Jensen Huang: US-Abgeordnete werfen Nvidia-Chef »bewusste Blindheit« vor DIE ZEIT Nvidia-Chef Jensen Huang US-Kongressabgeordnete werfen ihm »Naivität« vor Spiegel Bei Anhörung im Kongress: Nvidia-Chef enthüllt brisante Bitte der Trump-Regierung BILD USA: Ausschuss wirft Huang „v",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T04:18:40Z",
+      "lang": "de",
+      "t": "詹森·黄：美国国会议员指责英伟达首席执行官“故意视而不见” - 《时代周报》"
+    },
+    {
       "title": "Hera und die Felsen, die keiner bestellt hat - Table.Briefings",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQnc3YW9aU1ZFTDNUMTA0dUVhUERkcFRub0FQc2ZzR2piRXFkYlctTDBJN3U0UWFfc0xIY3hNYXlsTXFjUDVJWlBjU0RwbktoOUljWFpJc3BTWnBia0U3RzMweEhtczh5VDZFd0F3OUVUcmFZS2hQMmtnU21paVZRSjZERmdlZHc?oc=5",
       "summary": "Hera und die Felsen, die keiner bestellt hat Table.Briefings Asteroiden-Abwehr - einfach schießen und hoffen reicht nicht tagesschau.de Spuren des Einschlags der DART-Mission: Hera-Sonde entdeckt riesigen Krater auf Dimorphos Spektrum der Wissenschaft Esa-Sonde Hera: ESA veröffen",
@@ -541,6 +706,17 @@
       "published_at": "2026-12-02T04:18:31Z",
       "lang": "de",
       "t": "赫拉和无人耕种的岩石 - Table.Briefings"
+    },
+    {
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "source": "BBC World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-12-02T04:17:13Z",
+      "lang": "en",
+      "t": "五角大楼称，中国测试了一种新型天基武器"
     },
     {
       "title": "巩俐携手优酷，首次出演剧集并担任创意总监 - 紫牛新闻",
@@ -574,6 +750,17 @@
       "published_at": "2026-12-02T04:15:04Z",
       "lang": "zh",
       "t": "Legendary British actor passes away, having starred in \"Batman,\" \"Interstellar,\" \"Inception,\" \"Now You See Me,\" and \"King Charles III\"; tributes pour in - Sina Finance"
+    },
+    {
+      "title": "第十三届中国－中亚合作论坛在南京开幕 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Vy1mcnpRblpFZThOZzRLTmhNWUQ0Q1pxU0Vkc0dEUEtnRDFYTmhPblBmSmhOcEx5Zmo0YV9EaDRqb0NQUzN6YkktM3ZHU0s0RVhlU3U4MGVsZER2RmgycDJtU2oxOWVPdWZibFh3dlpOOFBHUDNr?oc=5",
+      "summary": "第十三届中国－中亚合作论坛在南京开幕 新华网 中外嘉宾探访金陵古迹 感受南京千年文脉 Sohu 丝路之约，何以落子南京 凤凰网江苏 服务超780家企业！南京这个“超级路由器”，正在连通中亚市场 新华网江苏频道 中亚·宁好 | 10天→24小时！南京这条班列跑出“加速度” 腾讯新闻",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T04:14:41Z",
+      "lang": "zh",
+      "t": "The 13th China–Central Asia Cooperation Forum Opens in Nanjing - Xinhua News"
     },
     {
       "title": "Neuer E-Reader: Sollten Sie auf Farbe setzen? - Mindener Tageblatt",
@@ -850,6 +1037,17 @@
       "t": "国大党领袖Bijendra Majra在哈里亚纳邦贾贾尔的茶店被枪杀 | 印度新闻 - 《印度斯坦时报》"
     },
     {
+      "title": "国台办：周杰伦转发在台北101大楼旁标注“中国台北”规范无误 - 新华报业网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1scnQyUnpPTWo5Y2ZXcmZMc2NlTU13X1NIaUo5SVRjYk5keHRXMVo2UEhSVS02MEdkZ3hIYVlzV1BxODdVM0tRV2J3MEpsM0NMV0FBeEhGOTE2dENzbFAtX0s4c2JkNmc3aTZR?oc=5",
+      "summary": "国台办：周杰伦转发在台北101大楼旁标注“中国台北”规范无误 新华报业网 国台办回应周杰伦转发中国台北帖文：台绿媒对此冷言冷语徒增笑柄 ThePaper.cn 新浪网· 新浪网 台绿媒对周杰伦转发预告冷言冷语徒增笑柄 标注规范无误 中华网 周杰伦携老友团再出发，《周游记4》嘉宾名单曝光，林俊杰、杨迪、吴尊等将参与 360娱乐",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T03:36:00Z",
+      "lang": "zh",
+      "t": "Taiwan Affairs Office of the State Council: Jay Chou's repost of \"Chinese Taipei\" next to Taipei 101 is correct and in line with regulations - Xinhua News Network"
+    },
+    {
       "title": "特朗普：以色列组建新政府前不应打击伊朗 - 中国评论",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RT01ZQjcwZ2J4cXBhcC04UjhHdzdTeno0NVVVQVc2YWJ1MDBNZjlpVnhjclUxeS1URlczbzdEd0dwUlhJNWZ0UHVGMHFRbjB6SEFIZTR4SEE2S1NLZUJvRDBqb1ROWm8?oc=5",
       "summary": "特朗普：以色列组建新政府前不应打击伊朗 中国评论 还想打？被曝拉拢政敌打伊朗，内塔尼亚胡办公室否认，特朗普：先搞清楚谁执政 凤凰网 特朗普建议以色列在组成新政府前不要打击伊朗 美国之音 美伊冲突，传来新消息 新浪财经_金融信息服务商 内塔尼亚胡算盘落空？特朗普称以色列完成组阁前不应打击伊朗 ThePaper.cn",
@@ -936,6 +1134,16 @@
       "published_at": "2026-12-02T03:30:00Z",
       "lang": "ja",
       "t": "“路飞”一案被告渡边优树被提起公诉，焦点在于判处死刑还是无期徒刑……受害者家属：“我心中只有仇恨。”——读卖新闻"
+    },
+    {
+      "title": "Samsung-Foldables: Was 500.000 Faltungen im Labor aussagen - Netz Trends",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNX3R3R2I2ZXdDSXRwb1JqNFkyOHRhRVkxSVZhdEowZW5UYjBJXzVybjNqbV9rZjhtMzJkdE5yeGI2ZFZJRi1yRTAzM2VTSFF3eERPZUlzZWxzOFVuaFRBVXk3dHdsbXp6NlB2bDlUOTRIMno1VURmdg?oc=5",
+      "summary": "Samsung-Foldables: Was 500.000 Faltungen im Labor aussagen Netz Trends Samsungs verrücktestes Handy bisher wird immer greifbarer Giga Samsung Foldables im Alltag: Was halten Display, Scharnier und Gehäuse wirklich aus? samsung.com Erste Details zu Samsung Galaxy Z Fold 9 Ultra un",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T03:30:00Z",
+      "lang": "de"
     },
     {
       "title": "多家机构发布最新数据 11月重点城市二手房交易保持较高活跃度 - 新华网",
@@ -1432,6 +1640,16 @@
       "lang": "ja"
     },
     {
+      "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQklleWhNeDJhMXB4Wi1FQzdPXzZHdFlDUWNobmxCbFBDd1d3NDYwVFIwX2FybkpnMnY5S3RwRVE1ZXROcWlFQm9kZnVWbHNGcl9fN193Q2R5Tk82eDVRLTNOQjRpLXFCSTkxeVZoaVdTY1JjWElUMHpRRVVSckw5QTFNc0xUQm05OGtYb09SYnVNMUdCV3NITklSQ01YVjFNZXVyUUxDeGJTMEZwNVVjcU9VcTVJWHFPYzZaRTJCS2FHVld0UVZlVmlPSjXSAdMBQVVfeXFMTTEwV0I4bVBGdEsyM1djOXc0Sm91eEZET3ZTUWhJQzMyZHNrUEFFdk5iMXg1RmtvUGFQbGdRMTVsU0kydVUxR1phZjlhMTZudXktMmpucmxWV0tpdzE1RXlaN0k0TFl0RDB0ckY3cFhLcndBbGY0VFI0ZExUMmVHbXQtbXdzdTBjbXFySUZLSjM1RndUTGstUEhEekR5VG5SUHRoMmxaQXlZSUpHRVlNblJsUTF1WDdnWFhMOVotaHd0Y0Fkd1QwWWxsMEFZUXBIUkRWVQ?oc=5",
+      "summary": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling The Hindu Republicans say Jensen Huang was evasive in hearing on Chinese spy scandal BBC Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says CNBC EXCLUSIVE: Tencent, Ali",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-02T02:39:15Z",
+      "lang": "en"
+    },
+    {
       "title": "NASA's Terra Satellite Ends Science Data Collection After Nearly 27 Years In Orbit - NDTV",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUE0cEQ0NTNiZWZzT2pDdXJSYU10QlhrRl84b0RzRHFIemc0eGpPRU5XcEljdkJKNE5CaUFTOW1zSi1mWmJpRlhiSmFnSUpDMlJaN0JDRDNVejQtc0ZwQjB5QmtENUc5RGZrUWltdlhlVFI5aWhkT1o0endzWk9KQldVNXFsWkhpOFFJUUxvLTdmS21pNXg4bS0yREFTT01GMTFPZVlxZXNqb3N2cnpaTFZfU25zYXIxejVj0gHDAUFVX3lxTFA4eGd2am5ub3VDS19SeXgyN3pxMlZIRzZZNzFLWjJUUnJqaWNHNHNjX1dTZzlkbkEtS2c2cHpKQlRfUTlETWQyUG1vbzJMMjR5THZJeFBrSmVPbWg3eDhaMG44b05BN0NwWU5MWXctYm9hSkpPNDJrelUxenJMRUUyRDNkUC1tSEtDeV9uLXVnOTVmWDRGd3Y3R1B6dlM4dGM0bjBDbnIxOXlMYnowdTFDajdpcHdxV05HczA1YzcwblNHWQ?oc=5",
       "summary": "NASA's Terra Satellite Ends Science Data Collection After Nearly 27 Years In Orbit NDTV NASA Satellite Ends 27-Year Mission Today: 5 Incredible Things It Saw Newsweek After 27 years in space, NASA to shut down satellite that helped South African researchers access 30TB of Earth d",
@@ -1900,6 +2118,17 @@
       "t": "日元贬值，1美元兑160日元后期……自“日美联合干预”以来时隔4个月的水平 - 读卖新闻"
     },
     {
+      "title": "聚焦北京市科学技术奖 | 4家企业联合攻关项目获科学技术进步奖二等奖 - 国际科技创新中心",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkJZbGZmTTVKUVZJbl80eFRpSE96QVEzaWF6Zk1iS1NFNzA4MUtLbEIxanJJUTVWZEtmd1Y2cmM1dGgxYjd3MG9TRkg4dll2d0NtbDF1ME5CREh0OE1uZVU4WHlWR1gzb2V4elFaVkNKSVVxSzZTdjZKOGtfTWZ1blhWQ18?oc=5",
+      "summary": "聚焦北京市科学技术奖 | 4家企业联合攻关项目获科学技术进步奖二等奖 国际科技创新中心 顺义区1名青年人才、11家企业参与项目斩获北京市科学技术奖 Sohu 斩获多项一等奖！中国药谷企业参与的多个项目荣获2025年度北京市科学技术奖 京报网 北京大学第三医院五个项目荣获北京市科学技术奖 北京大学医学部 市卫生健康委组织召开北京市科技奖励获奖代表座谈会 北京市卫生健康委员会",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T02:09:24Z",
+      "lang": "zh",
+      "t": "Spotlight on the Beijing Science and Technology Awards | Four companies' joint research project wins the second prize for Science and Technology Progress - International Science and Technology Innovation Center"
+    },
+    {
       "title": "国务院新闻办公室发布《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书 - 人民网",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TRGROMDJydnJiTGcwc2I0T2pzSUk2NFRCaXlvRnpab2lURFFaRXgyUDBXV1N5dDJnV0JPV0M5NFk3S3JnQkZNZTZubENIMl9EZ21DZDBDMk1rMm1OWDhzOXh6dHJfbVhoVjFPVXBDSm5pdw?oc=5",
       "summary": "国务院新闻办公室发布《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书 人民网 《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书发布 中国日报网 白皮书：中国残疾人生存权得到有力保障 ThePaper.cn “笔墨言志，共享芬芳”残健融合书画展在首都图书馆举办 Sohu 新华社权威快报｜《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书发布 中国经济网",
@@ -2106,6 +2335,17 @@
       "t": "教士队本赛季从红袜队交易得到已轰出20支本垒打的杜兰，这是继铃木诚也之后第二名外野手补强（日刊体育） - Yahoo!新闻"
     },
     {
+      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+      "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+      "source": "BBC World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-12-02T01:54:24Z",
+      "lang": "en",
+      "t": "BBC在基辅一处街区发生俄罗斯白天致命袭击后的现场报道"
+    },
+    {
       "title": "“中餐”申遗成功：世界共品烟火中国 - 中国经济网",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1TkxOT3NtQXpMT1hhYjgzVXJHZU9rTXJZUS01MGFqWGdpQ0JCWjN1RXA1UnNhanVESG5JcnZIeFh1MkJ2VjVKQV9GUkVzLVU1V1hXbnVJdTdCYlhLNjZ0bTIyNmNKNDB5SkwwazF2RQ?oc=5",
       "summary": "“中餐”申遗成功：世界共品烟火中国 中国经济网 新老餐饮人以匠心赴新程_信息提示_首都之窗 北京市人民政府门户网站 为国际非遗保护事业贡献中国智慧 新浪新闻_手机新浪网 中国人的“一桌饭”，何以打动世界？| 文化中国行 光明网 苏璇：中餐申遗庆功成 湘菜以实为扛鼎——写在中餐申遗成功后的湘菜使命 凤凰网",
@@ -2123,7 +2363,8 @@
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-02T01:54:00Z",
-      "lang": "de"
+      "lang": "de",
+      "t": "美国：强烈的恶劣天气席卷加利福尼亚州南部 - tagesschau.de"
     },
     {
       "title": "智元再融数十亿元：估值超600亿，加速领跑Worken新时代 - OFweek机器人网",
@@ -2958,6 +3199,17 @@
       "lang": "zh"
     },
     {
+      "title": "瑞银又砍黄金目标价 直言今年是“令人失望的一年” - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fNTN1UzZ0OTlOcWtxRUVxa2M4U3hLSnBHazltY1JkUWw2ejR4Mm5NZ2dkSzctRG45VFMtU3RYM0Vwa1VYV2RKWA?oc=5",
+      "summary": "瑞银又砍黄金目标价 直言今年是“令人失望的一年” 财联社 瑞银，再次下调黄金目标价 新浪财经 瑞银：下调年末金价目标价至4250美元，维持明年底5000美元预测 Sohu 花旗料金价最快半年后重上5000美元 金融界 黄金尚未触底？小摩研判：金价短期仍将承压 明年Q4上看4600美元 凤凰网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T01:06:11Z",
+      "lang": "zh",
+      "t": "UBS Cuts Gold Target Price Again, Calling This Year a \"Disappointing Year\" - CaiLian Press"
+    },
+    {
       "title": "Warren Buffett Dies At 96 And Leaves Us 3 Lessons Too Good To Ignore - Forbes",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPak0xajl5LWNDNUo3MGZpMnNuc1F2UjFub2ZUMk5wcmlPeVNuZ2JEUWxiVmhhWXBVdi00YmVYMG1vVGhrMWpLTjFEWGNRQ25XR1NlVE5YSGtiZU9reGlFV05fa0VHY084WTVYVVBFTVNXWlBoMmxna3ZLWEREeEdMWEFfTFdjS2I0U01rSjM2WE5FZ3djNXFhTlB6WEhGNE5yWVNkMFFta05sb2lyUXZnbmZYR2ltT0ktaXpBdUJKejV3azg?oc=5",
       "summary": "Warren Buffett Dies At 96 And Leaves Us 3 Lessons Too Good To Ignore Forbes Warren Buffett, the billionaire sage of investing, dies at age 96 CNBC Warren Buffett Helped Change Television With a $517.5 Million Bet Many People Forgot www.inc.com Warren Buffett, Billionaire Investor",
@@ -3466,6 +3718,16 @@
       "t": "China's core AI industry exceeds 1.2 trillion yuan, with over 6,600 companies - IT Home"
     },
     {
+      "title": "„Quengelzonen“ – Ärztepräsident fordert Aus für Süßigkeiten an Supermarkt-Kassen - WELT",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZngxSUxSa1plY1Vua1RoQ2pVT0JJMGRrbUVRSk03Z0FMMmlQVGRmWjFVLTVGSnBhSGFsNEYwNFQteTc4RHQ4WFkzMlhIOV9SZU9LeDkxbF9EcWhMNm9rS2dtdWNYZWtpem9QV2lPbGFBX2dTUzd0a0wxaTF2MEU1eFJCWXFXWExVRVl1UThRT3hVOHFaYXJhbmV3c0JfR1VCVWdIa3ZYWU9McjVHMWxkV3FmZDIwOHl1eFJ2ZHpkRUlJLUJSWkFNT0FoWUNEaU1KR3ZFUmlnV3g4aGVMZ256Y29IOUxWZG1Yc1ZhNmpETmtQYUMtd0t2dmRORi13RWxuV1E?oc=5",
+      "summary": "„Quengelzonen“ – Ärztepräsident fordert Aus für Süßigkeiten an Supermarkt-Kassen WELT Zucker, Nikotin, Alkohol: Wollen Ärzte denn alles Ungesunde besteuern und verbieten? noz.de OTS: Neue Osnabrücker Zeitung / Ärztepräsident fordert Aus für \"Quengelzonen\" ... boerse.de Kassen-„Qu",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T00:41:40Z",
+      "lang": "de"
+    },
+    {
       "title": "从金日成到金正恩，朝鲜领导人出访为何都爱坐火车 - 纽约时报中文网",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONjFCRmRPSGl2UmpOM1dCbWVmNTM0b2Rta01zTFYyY21DWWRCUWhDSjdzZ2FYcmNYaC1JMmtqd1hBT2Z2Z1FOTU95RVUtaEgwZjBUUzVaTjJOaXpfUWNYVDJvWnI4cXZ5bmYtMmtISWNjQ1lRYnQ4V0NHSWZRbjAzdFU2V21UcnFV?oc=5",
       "summary": "从金日成到金正恩，朝鲜领导人出访为何都爱坐火车 纽约时报中文网 金正恩首次对华国事访问，中朝各打什么算盘？ 美国之音 大国外交最前线丨听！孩子们歌声里的中朝友谊 ThePaper.cn 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈 中华人民共和国最高人民法院 界面早报| 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈；商务部新闻发言人就美国发布中国商业风险提示答记者问 Jiemian.com",
@@ -3854,7 +4116,8 @@
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-02T00:09:44Z",
-      "lang": "de"
+      "lang": "de",
+      "t": "股市传奇人物去世：美国投资者沃伦·巴菲特逝世 - tagesschau.de"
     },
     {
       "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
@@ -3918,6 +4181,17 @@
       "country": "JP",
       "published_at": "2026-12-02T00:05:00Z",
       "lang": "ja"
+    },
+    {
+      "title": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed - Nintendo Life",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDFpMHVENk9RbldZa2lpVHBqT2YtNm1yN1JtYUxhX3VxektnRVB1SHU0ZkQ3UGRNTl9uaWJDTkRFdUxFejMtb2FrOWpucXBtc2V4RVJYNDZKOEk1WndoajY5djg5dXVfX2RCZkxSRExZVlluNlVkMlZmSEZSRl9TT3FVeHVURUdQeTA5QnYtVGNoUDJPRXF0Q3h6b2Zkdm9mZDN3QlJnRk5kdw?oc=5",
+      "summary": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed Nintendo Life See a boulder side of Kirby in the latest trailer for Kirby and the World Beyond Nintendo Nintendo Once Again Lets Down Fans Of Physical Media With Kirby’s Game Key Card Kotaku Poll: So, Will You Be Ge",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-12-02T00:05:00Z",
+      "lang": "en",
+      "t": "《星之卡比：Wii 豪华版》Switch 2版预计文件大小公布 - Nintendo Life"
     },
     {
       "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈 - 习近平外交思想和新时代中国外交",
@@ -4024,7 +4298,8 @@
       "category": "科技",
       "country": "US",
       "published_at": "2026-12-02T00:00:00Z",
-      "lang": "en"
+      "lang": "en",
+      "t": "Fitbit、Apple Watch和其他睡眠跟踪器的准确性可能会让您大吃一惊 - Engadget"
     },
     {
       "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比 - 七一网",
@@ -4970,6 +5245,16 @@
       "t": "Jensen Huang 的国会挑战才刚刚开始"
     },
     {
+      "title": "〈社説〉衆院比例31削減 民意切り捨てる愚策だ - 東京新聞",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85a2dKenZPc01oNkJlZGZnNWR0VHdTYkpIU3piNzQzZmluekVIcUYtTll1Q1BnNzdrUUtQbGtpcTFDYVIxYWE2V1Jad1Q3VGpZaXMw?oc=5",
+      "summary": "〈社説〉衆院比例31削減 民意切り捨てる愚策だ 東京新聞 「失うものばかり」チームみらい・峰島侑也議員が猛批判…衆院比例31議席削減法案が可決（女性自身） Yahoo!ニュース 国民民主・古川国対委員長、定数削減法案成立へ「必要なら会期延長」 日本経済新聞 ｢政争の具｣に堕した議会制民主主義の\"根幹\"､｢国民の6割が賛成｣を背に定数削減をゴリ押しした自維国3党が背負う十字架 東洋経済オンライン 衆院比例３１議席削減、四国・中国ブロックの統合に＜当事県＞政界から賛否の声…「地方を含めた多様な民意を拾える」「地方を軽視している」 読売新聞",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-01T22:53:04Z",
+      "lang": "ja"
+    },
+    {
       "title": "美媒：查克·舒默连任美国参议院民主党领袖 - 中国新闻网",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Jcnh2TnU3MkhQVkZ4NzBUWWRidGRFNlZ6ZjVlaVlUVUNmdEVReUY5WGtTWGRhZ1RxclB5b0UzRVpJQWt6ZWIwQm9ueW10cGpfMS12SzUxTnp4ekZHME1IYXVTZjY0Wkwt?oc=5",
       "summary": "美媒：查克·舒默连任美国参议院民主党领袖 中国新闻网 舒默再次当选参议院民主党领袖 美国之音 舒默当选美国国会参议院多数党领袖 凤凰网 舒默击败进步派对手，连任参议院民主党领袖 新浪网 查克·舒默连任美国参议院民主党领袖 ThePaper.cn",
@@ -5403,6 +5688,17 @@
       "published_at": "2026-12-01T22:22:05Z",
       "lang": "en",
       "t": "人工智能天气预报如何帮助中国的数据中心降低用电成本——《南华早报》"
+    },
+    {
+      "title": "Scotland beaten by Sweden in World Cup play-off first leg",
+      "link": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
+      "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "country": "UK",
+      "published_at": "2026-12-01T22:21:46Z",
+      "lang": "en",
+      "t": "苏格兰在世界杯附加赛首回合中不敌瑞典"
     },
     {
       "title": "米国株は続伸、ＡＩ・半導体関連に買い (朝の材料チェック) - QUICK Money World",
@@ -7660,6 +7956,16 @@
       "published_at": "2026-12-01T19:43:39Z",
       "lang": "en",
       "t": "使用人工智能还不够：拉丁美洲和加勒比必须充分发挥其价值，以克服发展陷阱 - 拉丁美洲和加勒比经济委员会"
+    },
+    {
+      "title": "Trump given ‘magnificent’ rug with his face on it",
+      "link": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "source": "BBC World",
+      "category": "国际",
+      "country": "UK",
+      "published_at": "2026-12-01T19:43:01Z",
+      "lang": "en"
     },
     {
       "title": "CoreWeave vs. Amazon: What a 5-Percentage-Point Borrowing Gap Means as AI Debt Comes Due in 2027–2029 - Benzinga",
@@ -11581,6 +11887,16 @@
       "t": "Putin: Russia's top priority in the near term is to launch a new investment cycle - China News Network"
     },
     {
+      "title": "Kältewelle trifft Europa: Deutschland zittert um Schnee - The Weather Channel",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHFqM05KTjdBM3pRMDJTVVZlV3prWDcyQmlldlhrVy1zVXR1VnJWT3A3RHBfdWc2WEhzZlVXZXhaZ05VMDljbVBPTU9sRDJ5M29KUWJUSTRDNEZLUFdlUGUxNFJFMW9Wc2pqSFZlRXVUOWRlUEozc0RCR2pEbV9xbHYxeG9STmNXMTh3VHRMR2Vua3Q2ZlFYRWtNWmRxazMtbWwyMmNOMTg4T0FPckdN?oc=5",
+      "summary": "Kältewelle trifft Europa: Deutschland zittert um Schnee The Weather Channel Minus 30 Grad - Deutschland droht ein Eiswinter wie 1942 Euronews.com Monatsrückblick: Kältester November seit 25 Jahren WetterOnline Russlandhoch entscheidet über Wintereinbruch nächste Woche in Deutschl",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-01T15:44:33Z",
+      "lang": "de"
+    },
+    {
       "title": "Ex-Dschungel-Star Rainer Langhans in Klinik! Kollaps beim Spaziergang - BILD",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdFhPaVkxSS1hWlFYUDMxNXNtT0pnR05HN2dETjRoemlsbXkwX0wxdHBhSlNMc1AtazhCLXJsQUx3eGRjcVJBM25naUVOQ0RVMTRHUWlfNUhPVkt1TTc0QW9acXNGU3NENDZpbWtuT2x0ZU9RMVpDbC12Y3lWN3ZyMjl2SEN6WTlFejA1UFNza2NURnNBMkFFV2p4QU41LVdfRG5WSXNFa1lmNmdKc2ZZcG4taXlGc1dZYWpwdjdiZ1BIRjBJYTk4dEVBVUhHR2hLVnBZYXdsOUdnQQ?oc=5",
       "summary": "Ex-Dschungel-Star Rainer Langhans in Klinik! Kollaps beim Spaziergang BILD",
@@ -13658,6 +13974,16 @@
       "published_at": "2026-12-01T14:00:50Z",
       "lang": "en",
       "t": "在人工智能时代保持科学严谨性 - 《科学家》杂志"
+    },
+    {
+      "title": "Inside Isha Ambani's twins' dreamy fairytale-themed birthday bash - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbk1tOHh2REUzTm1obU45bXNWNGc0cm4tc00wUng1ZlVtODkzQmpxblN3SUtRT2U1eFVjcnU4bEdjN2VpVVBfM1pBMlNhOHpPUU4xOVJmUTVSazd2MENYNks4ZDJUQ1dLSnk4aWpEUjZHZk12X3MtbktZUGNESjI2Rl9nZXYwZmlyam91cTN4aG9QZmFHdEdRM0JUMDZCRDlGdkljWjEydXVrUi1Ncklma1Vja2NFS2gxRTZoY25UdktwNmt4cUFOb3VKN2FTTUNUd0VnOFRybGQ3b08zd3VwbER5X2o1ckhOdjBVc0p0SUtXTUJv0gH6AUFVX3lxTFBiSENOWVBiRUpIa3ZnMlcxSGhJVXRIUks3ckhaYUFVVThiSTNwTmtJVUstR19uLWFOaWplZUtoMWdxZzd4TWpjVWVGSUlsWmVQU192MUFlMnpicmM0VnJWVnJ2bGNsUzdMcXVhX21GLWhiYlZXWk1ucUdUMGxxQTVXWWVDUUppMFVDN3NaZHM0THdTTVFOa1BfdHl5czkzT0Rrc19IWW9qRm9uSHVVdkpMaENwOTVQSGFpZExfdXN5Wm8yY1lVbTkwQUxFakdTcTFmTWNMODJITF8xTGRwaGxiMWJvcVR4OVFHRjhJdFJSOWVFM3lxeWg4UEE?oc=5",
+      "summary": "Inside Isha Ambani's twins' dreamy fairytale-themed birthday bash India Today Inside Isha Ambani’s twins’ 4th birthday bash: Guests needed a map, Nita Ambani seen dancing The Indian Express Watch Video: Inside Isha Ambani's Twins' Fairytale-Themed 4th Birthday Bash Deccan Chronic",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T14:00:06Z",
+      "lang": "en"
     },
     {
       "title": "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese",
