@@ -1,8 +1,41 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-02T07:15:29Z",
-  "total": 3924,
+  "updated_at": "2026-12-02T07:30:37Z",
+  "total": 3949,
   "items": [
+    {
+      "title": "Public advised to get vaccinated after flu and Covid surge",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o?at_medium=RSS&at_campaign=rss",
+      "summary": "Latest figures show a sharp increase in flu and Covid hospital admissions across Northern Ireland.",
+      "source": "BBC Health",
+      "category": "健康",
+      "country": "UK",
+      "published_at": "2026-12-02T07:15:40Z",
+      "lang": "en",
+      "t": "在流感和新冠疫情激增后，建议公众接种疫苗"
+    },
+    {
+      "title": "Institute unsure it can give $1m prize to academic who relied on AI for maths breakthrough",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+      "source": "BBC News",
+      "category": "头条",
+      "country": "UK",
+      "published_at": "2026-12-02T07:15:18Z",
+      "lang": "en",
+      "t": "该研究所不确定是否能向依靠人工智能取得数学突破的学者颁发100万美元的奖金"
+    },
+    {
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92TWFMNlp4RzM3X1hoMzBXZENoeElJcFYzVmxTUzJLZ1luaF9xanNkYWlVcW5YcFRzU3R2SmFEZTNEdUFzZlBoNUpFaGxvcjBXZlZtRXBGU3NGaXM?oc=5",
+      "summary": "Institute unsure AI-assisted mathematician can claim $1m prize BBC",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T07:15:18Z",
+      "lang": "en",
+      "t": "研究所不确定人工智能辅助的数学家能否获得100万美元的奖金 - BBC"
+    },
     {
       "title": "Cutting edge proves costly for 'surprised' Scotland",
       "link": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
@@ -13,6 +46,28 @@
       "published_at": "2026-12-02T07:11:04Z",
       "lang": "en",
       "t": "尖端技术对“措手不及”的苏格兰来说成本高昂"
+    },
+    {
+      "title": "A quarter of jobs in Washington are 'exposed' to AI, state report finds, but will it change hiring? - KING5.com",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSG9CLTRWN21hR2Y0dWdGQVdOMTZLOTN5R0lHcXFPdHM4c0ZhV1llQm5SYmpIaXo1bTBhNmlwQlp4bUF3dGNDUGVpTHBfQlQtVjhUOTNuUlNOVkU3VVFQZHItX1VEOHBTeFNzOTc5T3N4ckJ3VUZ4MUZSSVpBcDRRLUlJV1NxNGthX1llQ2ViRl9CY1A4Z3doQWU0ZFI4aTdjemV1bXFDdktBXzZwX1FadC1uSWVRWGlGLXpmekE0XzdNenJGZ0xrcW0xTTgzZ2I5bnE5VnY5bk9ycU9ZakVaYmlTY2g2Z0lIaXRMcG9seHZVMVIyNG5QQlFFWlhBQndZ?oc=5",
+      "summary": "A quarter of jobs in Washington are 'exposed' to AI, state report finds, but will it change hiring? KING5.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T07:11:00Z",
+      "lang": "en",
+      "t": "州政府报告发现，华盛顿州四分之一的工作岗位“面临”人工智能的冲击，但这是否会改变招聘情况？- KING5.com"
+    },
+    {
+      "title": "\"Skandal\" – \"Müssen uns schämen!\" – \"Kollektives Versagen\" - WEB.DE",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1ZlM243SmdfNVlDUjAycEZpLXZBSkozUnRiZlJDWnhPamM4OF9fS19QWEpZNTRHa3pyX21kR20wRXBTeGxhZmtRdXZ1bUlLbnItRUFUTmtXcGlpaEdhT2N3czl2WkcwTU5IeEN0bGlyZjdHdjBhb2xUR3luRE44N0RFVzVQUjhwVkFPQjJNMUQwOHIzcV9LREVUblAwVnJwUzFKTHk5Y25sbTBleUlzS3pQdGpBeHM?oc=5",
+      "summary": "\"Skandal\" – \"Müssen uns schämen!\" – \"Kollektives Versagen\" WEB.DE DFB-Pokal: Darmstadt 98 besiegt Borussia Mönchengladbach sportschau.de Stimmen zu #BMGSVD Borussia Mönchengladbach Gladbach raus im DFB-Pokal gegen Darmstadt und Fans laufen weg BILD Schiri-Experte Ittrich erklärt ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T07:02:11Z",
+      "lang": "de",
+      "t": "“丑闻”——“我们应该感到羞耻！” – “集体失职” - WEB.DE"
     },
     {
       "title": "AWS retools for its most demanding customer yet: AI agents - Computer Weekly",
@@ -158,6 +213,17 @@
       "t": "UK Snooker Championship: Zhao Xintong and Zhang Anda Advance to the Round of 16 - Xinhua News Agency"
     },
     {
+      "title": "U17国足球员世界杯征程落幕，关键球员表现与阵容构成解析 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGhmb0hteGEtT1B6clNYVkRkS2U3VFZKUV9na1JFcjdrRjdselNZdmswblRJa0xKT21sYWw4YjdZQXhLUXVidnFGZTFoRGE3RThmNFFkN3c1T292eXJlaWJ4WWpXUDhUb0dPZms5cDc4cVlNMV8zUXozRmpVZjNJQXVJTG93SnJEUmJTTkFFNm5abWh1cUxj?oc=5",
+      "summary": "U17国足球员世界杯征程落幕，关键球员表现与阵容构成解析 新浪网 世少赛：听，被对手逼到极限时，自己的心跳 新华网 他们眼中写满失落，但国足未来一片光明 凤凰网 浮嶋敏：队员们切身体会到了世界杯级别球队的水平 新华网 深一度｜他们哭着告别世少赛，却让世界记住了名字 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T06:46:10Z",
+      "lang": "zh",
+      "t": "The U17 National Team's World Cup journey comes to an end: An analysis of key player performances and team composition - Sina.com"
+    },
+    {
       "title": "U17国足对阵塞尔维亚的射门转化率差距具体体现在哪些方面？ - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXk4ai1obGNONEVQUzRDalRNdVpYODVXdlc2cWo2Mmd5azFsb3cxRlRsX3B2REFQenZ5Vk9ZanlOTGhwWDRjUjVGNUFKVXNMeE4xMk05MnM4c2dOTVA2Tml4N1JEc05kRTJrbXVRVjM1X09XclhBMVJpckhHX0M5QzRHSVpNWkR5XzR4VXc3dDJsRk9EbF9R?oc=5",
       "summary": "U17国足对阵塞尔维亚的射门转化率差距具体体现在哪些方面？ 新浪网 世少赛：听，被对手逼到极限时，自己的心跳 新华网 央视评国少：这不是他们足球生涯的一个停顿，恰恰是很重要的起点 新浪新闻_手机新浪网 他们眼中写满失落，但国足未来一片光明 凤凰网 浮嶋敏：队员们切身体会到了世界杯级别球队的水平 新华网",
@@ -178,6 +244,17 @@
       "published_at": "2026-12-02T06:43:16Z",
       "lang": "de",
       "t": "UltraMob：政府木马在 App Store 中潜伏数月 - it-daily.net"
+    },
+    {
+      "title": "えぇっ！三浦璃来さん、後ろ向いたら凄いドレスで授賞式 木原龍一さんも見とれる １０ｃｍ超ピンヒールで印象もガラリ - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pd2hjUEpIZ3pjLU9iclZoSTY3WjgzcmhheVR5MmhudXRpNlJmUElCZHZqUkNYWHlYX2JEdU14VE9velY3NkY1RzBsVzhmOUNBVFZnZkV3ZVZUcTNhc2pKR3ZHbVNzVEo5Skt5Z2hSaHdCYjd0bjFCRzE2WV8xRzA?oc=5",
+      "summary": "えぇっ！三浦璃来さん、後ろ向いたら凄いドレスで授賞式 木原龍一さんも見とれる １０ｃｍ超ピンヒールで印象もガラリ Yahoo!ニュース りくりゅうインタビュー 2人が「現役時代にしなかった話」とは [写真特集1/10] 毎日新聞 【フィギュア】りくりゅう、木原さん母校訪問「諦めないで」子どもたちへエール…児童から大歓声 日刊スポーツ “りくりゅう”木原龍一、次に目指す“賞”問われ「次はアイス“ショー”で頑張ります」 三浦璃来もにっこり 佐賀新聞 「りくりゅう」木原龍一、三浦璃来は「最高のパートナー」 時事通信ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T06:41:00Z",
+      "lang": "ja",
+      "t": "哎呀！三浦璃来身着华丽礼服转身亮相，连木原龙一也为之倾倒。她还穿了一双超过 10 厘米的细高跟鞋，给人以截然不同的印象——雅虎新闻"
     },
     {
       "title": "『龍が如く 極＆龍が如く 極２セットパック』がお買い得！セガ／アトラスが「12月オススメセール」を開催中 - ASCII.jp",
@@ -224,6 +301,17 @@
       "t": "泰雷兹阿莱尼亚宇航公司与思科宣布建立轨道人工智能合作伙伴关系 - 路透社"
     },
     {
+      "title": "２日大引けの日経平均株価＝２７６円８８銭高の６万６３２円７３銭と５日続伸(ウエルスアドバイザー) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM1VTdlRQR0R0bVpRVzUzblQ1aGs5Q3BkN3JUQ1NlVEttOERUUFlBaDUtNVd0RHA3NFhiaG5BQlQ0a0ZVZjhsUWxOZjFYcTBPUDM0NGpoYkdWeXo0RWdWWXFTUGVDeUM0cFZPS056bFFJVU83cXdSNEZSYy1XOEE5eThTb1pkbEU?oc=5",
+      "summary": "２日大引けの日経平均株価＝２７６円８８銭高の６万６３２円７３銭と５日続伸(ウエルスアドバイザー) Yahoo!ファイナンス 東証大引け 日経平均は5日続伸 AI・半導体株に買い先行も上値では売り 日本経済新聞 （まとめ）日経平均は一時下落も最終的に285円高の60,355円で続伸 エヌビディアCEOへの聞き取り調査に注目 マネクリ 東証、一時千円超高 沖縄タイムス社 日経平均は393円高、金利上昇が重しに 株探",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T06:31:44Z",
+      "lang": "ja",
+      "t": "2日收盘时日经平均股价＝上涨276.88日元，报60,632.73日元，连续5日上涨（财富顾问）- Yahoo!财经"
+    },
+    {
       "title": "Nvidia chief Jensen Huang acknowledged the diversion of AI chips to China - Українські Національні Новини (УНН)",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEM0Sk81VGRwaGtsZTA2UVVmcGxjQW94aDJxSWFZYWpLbFNEOF9PQmpLaXVfNmRhSEt5N1JQLUhxTlBVSnRtUk1ObkJRRFpTTWFmUjJ5cm1hWS1YekxpWnRxSU1fSkdQaFczd2pUQWplSm9xWVZPd2ZVLXhXVHdGTndjQWE5S1FTT1g2MUFrbXMwd3FfZGN6eXZPLXrSAZsBQVVfeXFMT1pjeFNVQXdTaklnSTFvNFUydjcwcTBlMmttRWtEWER4VWFEWTRka3JjeG4ySlF1bVZuOVQ0WEJoOGpTdkhuV1ExT3pBQW5wYWpiMGY1bzJmaGFLYmV5UUxYN1pFdXlnQWpSVXdCc1RjUldQalhvRTJteDgwdmxiWHBPYVU4WExyOFRDSXFTM0ZsWVYxUFphOHdPMUU?oc=5",
       "summary": "Nvidia chief Jensen Huang acknowledged the diversion of AI chips to China Українські Національні Новини (УНН)",
@@ -257,6 +345,17 @@
       "t": "亚马逊发布Ergo：用于代理编码的1.1万亿参数开放权重MoE模型 - MarkTechPost"
     },
     {
+      "title": "俄总统新闻秘书：俄将延长对中国公民免签政策 - 新蓝网",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hZHVfRDkxNExzYnpta181R3ZpcVRFcU5jNlN6aE5kZnRmTl85cENPNFFXRE5TbVptY1A1RktKYTdlUVZqd2M1TnR6bGwybFk?oc=5",
+      "summary": "俄总统新闻秘书：俄将延长对中国公民免签政策 新蓝网 2026年12月1日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 中华人民共和国外交部 中国驻阿曼大使馆：延长对阿曼公民单方面免签政策 新浪网 中方决定将对49国单方面免签政策延长至2028年12月31日 中国青年网 中方决定将对49国单免政策延长至2028年12月31日 凤凰网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T06:24:00Z",
+      "lang": "zh",
+      "t": "Russian Presidential Press Secretary: Russia to Extend Visa-Free Policy for Chinese Citizens - New Blue Network"
+    },
+    {
       "title": "New support hub opens after surge in demand",
       "link": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
       "summary": "A new one-stop shop opens in Hanley, with Citizen's Advice services, a charity shop and internet café.",
@@ -288,6 +387,17 @@
       "published_at": "2026-12-02T06:22:00Z",
       "lang": "en",
       "t": "微软披露一起 AI 辅助的 ISP 攻击事件，该攻击在 13 分钟内攻陷了三台对等服务器 - The Hacker News"
+    },
+    {
+      "title": "Ugandan music legend Jose Chameleone dies aged 47",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+      "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+      "source": "BBC Entertainment",
+      "category": "娱乐",
+      "country": "UK",
+      "published_at": "2026-12-02T06:21:58Z",
+      "lang": "en",
+      "t": "乌干达音乐传奇人物Jose Chameleone去世，享年47岁"
     },
     {
       "title": "Children prioritised for new hearts after NHS criticised",
@@ -587,6 +697,17 @@
       "t": "媒体活动将读者信任置于人工智能时代的中心——《每日经济新闻》"
     },
     {
+      "title": "ソニー、写真が「AI生成」ではなく「実写」だと証明できる個人向けサービス提供 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ON1BycjZxS05nYjBwaHFmN1ZKby11RFBUSnJXY1dLOGo0dUE3bTJEMjRndjVxOUJLYjBRemYtWGlsNXNXN1ZvRzVXVVlReDZBelAwcFZoZDlscFVnTndzUmlscnZEQWJPVVVEcDNGc29QUndZMjFFazgzcjNGYTQ?oc=5",
+      "summary": "ソニー、写真が「AI生成」ではなく「実写」だと証明できる個人向けサービス提供 Yahoo!ニュース ソニー、個人フォトグラファーにも真正性ソリューション提供。撮影/編集の検証レポートを発行 AV Watch",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T05:48:00Z",
+      "lang": "ja",
+      "t": "索尼推出面向个人的服务，可证明照片为“实拍”而非“AI生成” - Yahoo!新闻"
+    },
+    {
       "title": "阪神、小島和哉投手の獲得発表 今オフ3人目のFA補強（共同通信） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01Qk9wZUtsbm0zOG95VTcwdVhoM0NDamJfbE9oMW5JSFVLVjFtQ0pGWk84VHBQUjVDeXNZWFgxX0Ryb2Z1dFRCbGdVclJIczNuUmp2T0RyWFVKbFByNE44WHNmdmFtWXU5NUctUU8xdDVSMC0zbU82QlFudEh5OVE?oc=5",
       "summary": "阪神、小島和哉投手の獲得発表 今オフ3人目のFA補強（共同通信） Yahoo!ニュース 【阪神】ロッテからＦＡの小島和哉獲得 中日・上林、オリックス・中川に続いてＦＡ３人一気獲り成功！（東スポWEB） Yahoo!ニュース 「ロッテファンの皆さんへ」阪神移籍決断の小島和哉がメッセージ「熱い応援がいつも自分の背中を押してくれました」 日テレNEWS NNN プロ野球阪神がＦＡ小島獲得を発表 カナロコ 小島和哉投手 - 阪神、小島和哉投手の獲得発表 今オフ3人目のFA補強 - 写真・画像(1/1) 西日本新聞me",
@@ -873,6 +994,17 @@
       "t": "【阪神】宣布与小岛和哉签约 小岛和哉从罗德队宣布行使自由球员资格，成为本赛季休赛期球队引进的第三名球员，也是球队首次一次性引进三名球员——日刊体育"
     },
     {
+      "title": "Enthüllung bei Anhörung Trump soll Nvidia-Chef um Millionen-Spende für Ballsaal gebeten haben – Huang zahlte - Tagesspiegel",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUdjbzJqbnlGSlJRUS1tMWduY3FYZ0dacDF4OWx2RnFHOW1fYnlHU1FNa2VtM01TNTNJSGlqZUxENWlQTy1wZ0R1WTNUd3Awd3ZqN3hqQWhUckhwLUQtNHhjWnkxYmJlTDZldWZ6cUxkS0pJeXE2NTNxbDBWSTh5dEswaERQQ2pPaUJnOWdpMzJ1dUcydkFwM1ROZ1pHbTVFY2FodEJZeXo0STlHLTg3d0FqY2d5T1FZMXU3TmlhZDVUYzVqVXh4aTBoQzRmaFN0Ym5NY1pIWE0?oc=5",
+      "summary": "Enthüllung bei Anhörung Trump soll Nvidia-Chef um Millionen-Spende für Ballsaal gebeten haben – Huang zahlte Tagesspiegel US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang tagesschau.de Bei Anhörung im Kongress: Nvidia-Chef enthüllt brisante Bitte der Trump-Regierung BI",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T05:01:07Z",
+      "lang": "de",
+      "t": "听证会披露：特朗普曾要求英伟达首席执行官为宴会厅捐款数百万美元——黄仁勋支付了这笔款项 - 《每日镜报》"
+    },
+    {
       "title": "「投資の神様」ウォーレン・バフェット氏が死去、96歳 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zNHJQVW5BSWdoUk5DYnp3Q2pCQTVlaThTaVRCWjg3clBhQWp1cnhuOFhmRi1ZLTQ5U1l0RWNJdnNpRjlSMVV6eXFZRTZGNE94?oc=5",
       "summary": "「投資の神様」ウォーレン・バフェット氏が死去、96歳 Yahoo!ニュース バフェット氏死去 生前巨額の寄付 Yahoo!ニュース ウォーレン・バフェット氏死去 米著名投資家、９６歳：時事ドットコム 時事ドットコム 【実際の投稿】オバマ元大統領、ウォーレン・バフェットさんと語り合うツーショット写真 中日新聞Web 三井、三菱、丸紅、住友、伊藤忠…「投資の神様」バフェットは、なぜ約67億ドルを日本の総合商社につぎ込んだのか？ JBpress",
@@ -1124,6 +1256,16 @@
       "published_at": "2026-12-02T04:32:54Z",
       "lang": "ja",
       "t": "漫画家性侵案达成和解，“MangaONE”问题升级至札幌高等法院（《每日新闻》） - Yahoo!新闻"
+    },
+    {
+      "title": "漫画家性加害、和解成立 「マンガワン」問題に発展 札幌高裁 - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11cjdOdFZoLUlJUjltSy1wRE9UWDYyR1hjTnV2Y1NVdzlBejM4YV81ZVBaOWtRdlBZZERJaWF4SDY0T01tcXNzanJOMnpsdWp4SXpLdG1xVlprZ3dycml3Z1l1OGZ6OGEz?oc=5",
+      "summary": "漫画家性加害、和解成立 「マンガワン」問題に発展 札幌高裁 毎日新聞 通信高の性被害訴訟、札幌高裁で和解成立 元教員と学校法人が解決金 北海道新聞デジタル マンガワン問題、性加害訴訟で和解 大分合同新聞 小学館「マンガワン」性加害訴訟で和解成立 原作者と学校側、女性に1100万円支払い 産経ニュース 札幌高裁 - 教員性加害訴訟で和解成立 マンガワン問題、札幌高裁 - 写真・画像(1/1) 西日本新聞me",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T04:32:38Z",
+      "lang": "ja"
     },
     {
       "title": "鈴木誠也、ダルビッシュは「神様です」…パドレス入団記者会見で本人の笑い誘う - 読売新聞",
@@ -1517,7 +1659,8 @@
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-02T03:56:00Z",
-      "lang": "de"
+      "lang": "de",
+      "t": "联邦内阁就燃油价格上限展开磋商——可能已达成一致——tagesschau.de"
     },
     {
       "title": "早稲田大学の学生3人逮捕 大麻リキッド30本購入の容疑で 転売の可能性も 警視庁（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
@@ -1641,6 +1784,17 @@
       "t": "国大党领袖Bijendra Majra在哈里亚纳邦贾贾尔的茶店被枪杀 | 印度新闻 - 《印度斯坦时报》"
     },
     {
+      "title": "Parents suing Google over tech giant’s push for AI takeover in schools - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOck0xSTJwUXhNWEpjdXFuWWw1cXp0WEYzaDJXWF81ZVdmTGZmZDAtVjBWQnN2QmxIWFhleEtlSk00c1hXdm9JQmYtRzAzY292UF9USE92YTQxSEVVMGhNU1VINVFPOWlPZ3p0Vklud3ZaS1JzZEpmMkwwN3V4VWZFanZrOGliVTl0NzBreGFhS1BfV21uVjN2Q0JBSHhHejNNM2kydUtrcG92MGY3RGZYbl9udTQ1Wmk2ZVd4TU95STY3T2E4?oc=5",
+      "summary": "Parents suing Google over tech giant’s push for AI takeover in schools New York Post",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T03:39:00Z",
+      "lang": "en",
+      "t": "家长起诉谷歌，指控这家科技巨头推动人工智能在学校的普及——《纽约邮报》"
+    },
+    {
       "title": "国台办：周杰伦转发在台北101大楼旁标注“中国台北”规范无误 - 新华报业网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1scnQyUnpPTWo5Y2ZXcmZMc2NlTU13X1NIaUo5SVRjYk5keHRXMVo2UEhSVS02MEdkZ3hIYVlzV1BxODdVM0tRV2J3MEpsM0NMV0FBeEhGOTE2dENzbFAtX0s4c2JkNmc3aTZR?oc=5",
       "summary": "国台办：周杰伦转发在台北101大楼旁标注“中国台北”规范无误 新华报业网 国台办回应周杰伦转发中国台北帖文：台绿媒对此冷言冷语徒增笑柄 ThePaper.cn 新浪网· 新浪网 台绿媒对周杰伦转发预告冷言冷语徒增笑柄 标注规范无误 中华网 周杰伦携老友团再出发，《周游记4》嘉宾名单曝光，林俊杰、杨迪、吴尊等将参与 360娱乐",
@@ -1716,6 +1870,16 @@
       "published_at": "2026-12-02T03:33:00Z",
       "lang": "ja",
       "t": "美国众议员：黄仁勋承认部分英伟达半导体被转运至中国 - Bloomberg.com"
+    },
+    {
+      "title": "比尔盖茨称巴菲特如父亲般存在 悼念挚友良师 - 中华军事",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFRUVZa2RxZWdHMHZBZ015RzFLaGxmei1iQWlqV09zSmIyaU91YWhCZ2thS0g4Nl9FWmw2YjB5Ym9Ra0tpMDhnU1lJVk9BY2RlYjg5WmVtU3BXcXktQ2ZJM3hNc09TNC0tQzFwSFBoeTI?oc=5",
+      "summary": "比尔盖茨称巴菲特如父亲般存在 悼念挚友良师 中华军事 沃伦·巴菲特去世 享年96岁 东方财富 比亚迪悼念巴菲特：感谢17年的投资、帮助与陪伴 观察者网 巴菲特与中国商人的二十年：段永平带黄峥赴宴，“重仓”王传福赚了超30倍 新浪财经 可口可乐悼念“忠实用户”巴菲特：独一无二的人，为后代树立了榜样 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T03:30:48Z",
+      "lang": "zh"
     },
     {
       "title": "给机器人新“大脑”！在北京，6G技术正加速走出实验室 - 国际科技创新中心",
@@ -2281,6 +2445,27 @@
       "t": "对“实际削减”防卫预算发出警告 出身于自卫队的志愿地方议员要求70万亿日元预算“否则将损害持续作战能力” - 产经新闻"
     },
     {
+      "title": "两协会联合召开金融产品网络营销集中自律约谈会 - 大河财立方",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1WUJxSW85SkdYdEpNSGRVM2E0Yi1DYml3WnpBYXdBUXpNdEM4NzJxWHM4di1MVVF1UElTd1RZS0JFWGdYRXg2eHA0SWlsU3hfXzBnbWRJVy1TLURvOEZ0ZVRBU05HNVRJRnc?oc=5",
+      "summary": "两协会联合召开金融产品网络营销集中自律约谈会 大河财立方 蓝鲸：遭中互金协会点名 百融智能旗下网贷App下架 中国经济网 遭中互金协会点名，百融智能旗下网贷App下架 中华网财经 互金协会通报8款违规营销App整改情况：已完成整改3款，已下架3款，逾期未整改1款，涉嫌冒名上架1款 Sohu 中互金、中国支付清算协会：部分互联网平台和支付机构仍存在默认开通贷款产品等违规_公司新闻_财经 证券之星",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T02:47:01Z",
+      "lang": "zh",
+      "t": "Joint Meeting of Two Associations on Self-Regulation of Online Marketing of Financial Products - Dahe Finance"
+    },
+    {
+      "title": "Silvester: Dobrindt erwartet kein Böllerverbot in Deutschland - DIE ZEIT",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3JxVUFYZldVNXZDTWtlUUVIUGNycDRKTE9GTlE3VXFDYUp2YjNOVTNmNG1uczRfa2ZxMWFoeDh2ZU1hejBKek5KNERLODh5RzNFOE5Zc3NHYTM4cFVBektrQnhERW5uallKOF8ySDVEanVCWnlFSG1rVHdFYlVfUHdZWGtBSFpURXViVkNiOE1paG5UZFl5eDQ2TkdzN3F4ZFpJdDR0ZmhqekZa?oc=5",
+      "summary": "Silvester: Dobrindt erwartet kein Böllerverbot in Deutschland DIE ZEIT \"Böller-Tourismus\": Dobrindt warnt vor Silvester-Chaos, doch bundesweites Verbot kommt wohl nicht tagesschau.de Drohnenshow über Elbe: Umweltschützer fordern Böllerverbot FOCUS online Debatte um ein Böllerverb",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T02:43:56Z",
+      "lang": "de"
+    },
+    {
       "title": "中餐申遗成功，美团携中国餐饮人非遗美食走向世界 - 美团",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Gb1FNSjczaGExU0pzZnJCMFBZZmdRa2NhZFdCczlScWpESVlPZkZ1TXAxbVJMT2g2UUNXNnJ6eG9RdWZNX0N2bDFJdGJMLXEySzNVeGhMYjZJdw?oc=5",
       "summary": "中餐申遗成功，美团携中国餐饮人非遗美食走向世界 美团 新老餐饮人以匠心赴新程_信息提示_首都之窗 北京市人民政府门户网站 为国际非遗保护事业贡献中国智慧 新浪新闻_手机新浪网 “中餐”申遗成功！嘉兴这枚粽子何以走向世界舞台 浙江新闻 苏璇：中餐申遗庆功成 湘菜以实为扛鼎——写在中餐申遗成功后的湘菜使命 凤凰网",
@@ -2549,6 +2734,16 @@
       "published_at": "2026-12-02T02:20:30Z",
       "lang": "ja",
       "t": "特朗普表示，正在以色列组建内阁的艾森科特“与自己很合得来”……并称双方在应对伊朗的政策上“意见一致”（读卖新闻在线） - Yahoo!新闻"
+    },
+    {
+      "title": "トランプ氏、イスラエルで組閣進めるアイゼンコット氏は「波長が合う」…イラン対処方針「一致した」と説明 - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mZUhkV2pnTHFFYklERXY3eDZhUXFuOWU3NDNXUE16WTl0NF9ha0Fwa2doWEh4dUxiX2pwdWpyWGtxVll5dERsUC0weUMtbV9CaFRDQ0d6QXVzUTFrVjRjNFp3?oc=5",
+      "summary": "トランプ氏、イスラエルで組閣進めるアイゼンコット氏は「波長が合う」…イラン対処方針「一致した」と説明 読売新聞 ユダヤ系野党4党が連立合意 政権樹立へ詰めの調整 イスラエル 毎日新聞 イスラエル野党党首がトランプ大統領と電話会談 イラン対応など協議 TBS NEWS DIG イスラエル、反首相4党連立合意 元軍参謀総長、組閣「近づく」（共同通信） Yahoo!ニュース トランプ氏とアイゼンコット氏が電話会談 イランへの対応など協議 CNN",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T02:20:00Z",
+      "lang": "ja"
     },
     {
       "title": "特朗普：美国已无意与伊朗达成协议 伊朗称不解除封锁不开放霍尔木兹海峡 - 凤凰网",
@@ -3209,6 +3404,16 @@
       "t": "Dongcheng District Deploys Key Tasks for the \"Ninth Five-Year Plan\" for Public Legal Education, Advancing Legal Education in Five Major Directions - People's Daily Online"
     },
     {
+      "title": "Kritik an langer Übergangsfrist: Experten sehen möglichen Kompromiss im Rentenstreit skeptisch - n-tv.de",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDkyT2RXQy1aNFotX3FfaUpZaEJ1QXpUaFpJaTVQVFVybGRJT1REdG81TXJlYUtBQmhCZ0poYVBTbWlsaXJEYi00WGhMMzVaV0VaeXlWRkVUR3ZUb2lfRDZvM3VhNFpEcy1fM1hEZFIybXJnRTZ2bTB3X1h1MjZnTC1aZWVuekVqSkMwUkJWS3ZJQVU5U2pMSGtiQWUzYzVDOWhKYVhCbElBQQ?oc=5",
+      "summary": "Kritik an langer Übergangsfrist: Experten sehen möglichen Kompromiss im Rentenstreit skeptisch n-tv.de Frührente: Ökonomen kritisieren sich abzeichnenden Rentenkompromiss DIE ZEIT „Es ist eine Bankrotterklärung“ – Wirtschaftsweise kritisieren Kompromiss bei „Rente mit 63“ WELT Re",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T01:44:51Z",
+      "lang": "de"
+    },
+    {
       "title": "央视财经 | 1428家“小巨人”！山东专精特新企业何以成长壮大？ - 山东省工业和信息化厅",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xcHBnSUFERFZyYTFTRENtWURTY2JkYzAtU3VyTTBtT1ppVU9TNU5TeldoQmZPRm1DUERWNkpJSTRTTWtwN3BPSnp5MkVkNTBtdmZmX05kNkRhMmxoU2w2SVNQM1RnYUZVVjFnUEJ0YkRnUQ?oc=5",
       "summary": "央视财经 | 1428家“小巨人”！山东专精特新企业何以成长壮大？ 山东省工业和信息化厅 当“微小”撑起“宏大”——探寻山东专精特新企业成长“密码” 凤凰网山东 五届在南、首度向北：这次“小巨人”大会为何选择山东？ 凤凰网山东 “山海经”出海综合服务港：当好专精特新企业出海的“总客服” Sohu 从一场国家级大会读懂专精特新的山东路径 半岛网",
@@ -3455,6 +3660,17 @@
       "published_at": "2026-12-02T01:31:11Z",
       "lang": "en",
       "t": "用现金支付和“裸泳”：沃伦·巴菲特的智慧箴言"
+    },
+    {
+      "title": "稀土永磁板块午后掀起涨停潮 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96RUVDRE5pUkRpWjFQRnJwam9Hd1lzdl9nWjNqUGo1RkIyaHpieDFrRmM1emluaGhtTU8tMDZQaERPYVVRaHNLTmVLaFBtNl9vWUE2emhHYWlteE0wTlhRSg?oc=5",
+      "summary": "稀土永磁板块午后掀起涨停潮 ThePaper.cn 稀土永磁概念震荡回升 中科磁业涨超10% 新浪网 稀土缺口预测上调之后 定价权正从矿端移向订单端 同花顺财经 稀土股异动，千亿龙头股，直线涨停 凤凰网财经 异动快报：盛和资源（600392）12月1日14点7分触及涨停板 Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T01:30:56Z",
+      "lang": "zh",
+      "t": "Rare Earth Permanent Magnet Sector Hits Daily Limit in the Afternoon - ThePaper.cn"
     },
     {
       "title": "大盘缩量震荡 地产板块走强 题材股“退潮”之际关注蓝筹股动向 - ThePaper.cn",
@@ -5038,6 +5254,16 @@
       "t": "Xi Jinping Holds Talks with Kim Jong Un, General Secretary of the Workers' Party of Korea and President of the State Affairs Commission of the Democratic People's Republic of Korea - Xi Jinping Thought on Diplomacy and China's Diplomacy in the New Era"
     },
     {
+      "title": "韩股盘初涨逾2% SK海力士涨超3% - www.caiwennews.com",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmcnZtcUV0V3FqcHAwNDZaTHY4ZmRDOEI0VEY5UjhWUlhTOHNJaWVCVkJyV055bmZXOF9DcVM5WnJmaHVTR1BMZUtySTB5VGRzUEpmckZmbFJBdlhw?oc=5",
+      "summary": "韩股盘初涨逾2% SK海力士涨超3% www.caiwennews.com SK海力士涨超5%，三星电子涨超3%。 新浪网 日韩股市，双双收涨 凤凰网财经 猛拉！“存储双雄”，大涨来了 同花顺财经 黄仁勋回归提振亚太市场！金价连续反弹，韩股冲高熔断 Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T00:04:31Z",
+      "lang": "zh"
+    },
+    {
       "title": "Wave of ‘homelessness tycoons’ making millions from housing crisis in England, report finds",
       "link": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
       "summary": "Councils spent £768m in a year with intermediary companies renting properties from landlords to house homeless people Soaring demand for temporary accommodation (TA) has spawned a wave of “homelessness tycoons” making millions by acting as middlemen between councils and landlords",
@@ -5066,6 +5292,16 @@
       "category": "头条",
       "country": "JP",
       "published_at": "2026-12-02T00:00:49Z",
+      "lang": "ja"
+    },
+    {
+      "title": "映画「コナン」新作 タイトル決定 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QNHduSjNwOVZOYnNaeFVuWC1sb0Ywc1lRVVJtNjRMZG5nNWlDWGRLV29wRlB5QW5TMDlDRnJVTlRsYWZhVlVHZTM0M2tORm1j?oc=5",
+      "summary": "映画「コナン」新作 タイトル決定 Yahoo!ニュース 劇場版『名探偵コナン』最新作タイトルが『名探偵コナン ふたりの名探偵（シャーロック）』に決定 CINRA 画像・写真 | 映画『コナン』新作タイトル発表 来年4月16日公開 30周年の記念作品「ふたりの名探偵（シャーロック）」 2枚目 オリコンニュース 『コナン』30年経てファンも名探偵に 公式が明言！大型企画発表で「この“鍵”を開けることができるのは」 毎日新聞 劇場版『名探偵コナン』最新作、タイトルは『ふたりの名探偵』に！4月16日より公開決定 青山剛昌描き下ろしティザービジュアルも 朝日新聞",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T00:00:35Z",
       "lang": "ja"
     },
     {
@@ -5477,6 +5713,16 @@
       "published_at": "2026-12-01T23:32:00Z",
       "lang": "zh",
       "t": "Nvidia to Release New-Generation Open Model Early Next Year, with Token Throughput 5 Times Higher Than Previous Generation - Shangguan News"
+    },
+    {
+      "title": "iPhone 18 and iPhone 18e RAM details surface in new leak - GSMArena.com news - GSMArena.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTlKbU80OUhnY3RhNEpxdXFpd3dfOVZCcm03UndsRWg0VzRHZC1kcXN1OHA0bjZCOE1KaXMwLWE2Qnp6VDNOY2RhQWVRSkZ6SGRZNHBQTm4xVDBhV0ZyeXVJWkUxU3ZLMXFtSm5HQ20tdUQzVmwzZjkyUXN5UXpNN1liS2VfcE51ZnpVWi13ZG5Ndkd3THVIZHBYTDHSAZgBQVVfeXFMUEp3dVB1S3MyR3UxeXVvX3Rnb3l5cGQ3NGhxU1Zna0ZTeEpLbDNnMVprU21ZQ0txRmhtSENoSjF2cVZLME5pS1BOUk1XRE9CbWlIZjMyMGc5NjFUQUxDd1cwSzdYVGhnU093WDZpMlBKX0lubmxReVpkOHRwbERsMlB3TGFTZ2pIR3E1LVhXQmZ5aU5iWlczWTA?oc=5",
+      "summary": "iPhone 18 and iPhone 18e RAM details surface in new leak - GSMArena.com news GSMArena.com iPhone 18e dummy unit shows updated front design - GSMArena.com news GSMArena.com Apple iPhone 18 And iPhone Air 2 Release Date: New Report Revises Schedule Forbes iPhone 18 launch in 3 mont",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T23:31:02Z",
+      "lang": "en"
     },
     {
       "title": "美国知名投资人沃伦·巴菲特逝世--国际 - 人民网",
@@ -9015,6 +9261,16 @@
       "t": "威尔科克斯出局，还有其他人吗？这对波切蒂诺和曼联意味着什么？"
     },
     {
+      "title": "NASDAQ-Titel Anthropic-Aktie fester: Keine Gefahr durch Lücken in Verschlüsselung - Finanzen.net",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc1FVaG1WQ1M2dFI0ei0xU2J1OHJ4Y2VTZjNndFZpV054YTRINXpybV8wbkUzOEtTSTEzeWFpcldobmgtUU9sRWlfbGRyY0dqSFhXc3RTcnpVOHlOWWtkLWpzaW4zWFhyXzBBZ2NYdG9qTE45WmxXd0ZPREljdVJFdjM0djZ2Qk9YQ2ZVeDNVSUl6dlRQQ3licmRaOXNOc0FlcTlhNGhDaVVqdTFVeVhpdGZqRVZXNUo1U1ZMQlN3eTBrWHF4X0hOem9oOUp5OU5adEc0XzNYSGNvNkpaWW5MVGhaNA?oc=5",
+      "summary": "NASDAQ-Titel Anthropic-Aktie fester: Keine Gefahr durch Lücken in Verschlüsselung Finanzen.net Künstliche Intelligenz: Wie Hacker künftig fast alle Daten erbeuten könnten Handelsblatt RSA: Die Entschlüsselung ist nur eine Frage der Zeit FAZ Anthropic und RSA-Verschlüsselung: Wie ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-01T19:34:00Z",
+      "lang": "de"
+    },
+    {
       "title": "World AIDS Day : Over 7,500 HIV cases registered in J&K, Ladakh - Rising Kashmir",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd0UyMjZHbmZmT0JHZnhKVWg1bjhIenBZOXpNeDk3UndCSW1YWkRJOVhEZmhNR1RHWUVMMTRVdl9TdERyY0VBVlN6Z3cxR1laWTNpTGdHMXhGdTEyRUdGSUl5dmR3SlJWUXcxZDVodU9mUTE2NDI1VU1WeUR2VTdtdDRHT0I5LVFMTTF5TVpRbUN6TFNDR3IyUHprbHRQNTBQWm9PWFpwNGJibDZ6amFTLQ?oc=5",
       "summary": "World AIDS Day : Over 7,500 HIV cases registered in J&K, Ladakh Rising Kashmir Sakeena bats for access, awareness and dignity for all on World AIDS Day Daily Excelsior World AIDS Day 2026: CM Omar Reaffirms Commitment to End HIV/AIDS in J&K Kashmir Indepth GMC Baramulla observes ",
@@ -9474,6 +9730,16 @@
       "published_at": "2026-12-01T18:59:42Z",
       "lang": "ja",
       "t": "今永昇太收到游骑兵队主力炮手发来的消息，计划回复“很高兴不用再被你击中了” 爆笑加盟发布会 - Yahoo!新闻"
+    },
+    {
+      "title": "Rahul Gandhi's claim of 'Amit Shah threat to Supriya Sule' triggers Lok Sabha ruckus - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZGhZN3lUUzRFemZTWFBmWjNEbE1MdXNJQ2tWaWIyaW5STEJIajFjU3BTaEJtNWhWeEJEaUdSNmJ5NW4wUWVManVZQ1ZrMkR3YmZDMExjY1hSaS1vaVhicWRPZkRjRV9xanpPZl9ob0pLZVRPdGZIYUhycmExMy12eENLNUxyNVhPMHd1N2ZnVnpPZS1qN0owcldadHdQb092U0RmeXRiaExFWXVKSVZxZFVPTUlaMmpnckJHWDh4aW9GcXo3ak5RSko0MEVTOTVfa25SdkNlWlU?oc=5",
+      "summary": "Rahul Gandhi's claim of 'Amit Shah threat to Supriya Sule' triggers Lok Sabha ruckus The Times of India How Congress messed it up again The New Indian Express \"She Was Threatened\": Rahul Gandhi's Big Claim On Supriya Sule In Parliament. She Says \"Not True\" NDTV Amid Opposition vs",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-01T18:59:00Z",
+      "lang": "en"
     },
     {
       "title": "A Future of Robot Elves: Embodied AI for the Holidays - ETF Database",

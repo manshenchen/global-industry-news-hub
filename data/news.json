@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-02T07:15:29Z",
+  "updated_at": "2026-12-02T07:30:37Z",
   "total": 300,
   "items": [
+    {
+      "title": "Public advised to get vaccinated after flu and Covid surge",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o?at_medium=RSS&at_campaign=rss",
+      "summary": "Latest figures show a sharp increase in flu and Covid hospital admissions across Northern Ireland.",
+      "source": "BBC Health",
+      "category": "健康",
+      "country": "UK",
+      "published_at": "2026-12-02T07:15:40Z",
+      "lang": "en",
+      "t": "在流感和新冠疫情激增后，建议公众接种疫苗"
+    },
+    {
+      "title": "Institute unsure it can give $1m prize to academic who relied on AI for maths breakthrough",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+      "source": "BBC News",
+      "category": "头条",
+      "country": "UK",
+      "published_at": "2026-12-02T07:15:18Z",
+      "lang": "en",
+      "t": "该研究所不确定是否能向依靠人工智能取得数学突破的学者颁发100万美元的奖金"
+    },
+    {
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92TWFMNlp4RzM3X1hoMzBXZENoeElJcFYzVmxTUzJLZ1luaF9xanNkYWlVcW5YcFRzU3R2SmFEZTNEdUFzZlBoNUpFaGxvcjBXZlZtRXBGU3NGaXM?oc=5",
+      "summary": "Institute unsure AI-assisted mathematician can claim $1m prize BBC",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T07:15:18Z",
+      "lang": "en",
+      "t": "研究所不确定人工智能辅助的数学家能否获得100万美元的奖金 - BBC"
+    },
     {
       "title": "Judges to be legally required to dispel rape myths under government plans",
       "link": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
@@ -25,26 +58,37 @@
       "t": "尖端技术对“措手不及”的苏格兰来说成本高昂"
     },
     {
-      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
-      "summary": "Trump Family’s Ties to Nvidia Draw Questions and Criticism The New York Times",
+      "title": "A quarter of jobs in Washington are 'exposed' to AI, state report finds, but will it change hiring? - KING5.com",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSG9CLTRWN21hR2Y0dWdGQVdOMTZLOTN5R0lHcXFPdHM4c0ZhV1llQm5SYmpIaXo1bTBhNmlwQlp4bUF3dGNDUGVpTHBfQlQtVjhUOTNuUlNOVkU3VVFQZHItX1VEOHBTeFNzOTc5T3N4ckJ3VUZ4MUZSSVpBcDRRLUlJV1NxNGthX1llQ2ViRl9CY1A4Z3doQWU0ZFI4aTdjemV1bXFDdktBXzZwX1FadC1uSWVRWGlGLXpmekE0XzdNenJGZ0xrcW0xTTgzZ2I5bnE5VnY5bk9ycU9ZakVaYmlTY2g2Z0lIaXRMcG9seHZVMVIyNG5QQlFFWlhBQndZ?oc=5",
+      "summary": "A quarter of jobs in Washington are 'exposed' to AI, state report finds, but will it change hiring? KING5.com",
       "source": "Google News AI",
       "category": "人工智能",
       "country": "US",
-      "published_at": "2026-12-02T07:10:29Z",
+      "published_at": "2026-12-02T07:11:00Z",
       "lang": "en",
-      "t": "特朗普家族与英伟达的关联引发质疑和批评 - 《纽约时报》"
+      "t": "州政府报告发现，华盛顿州四分之一的工作岗位“面临”人工智能的冲击，但这是否会改变招聘情况？- KING5.com"
     },
     {
-      "title": "AWS retools for its most demanding customer yet: AI agents - Computer Weekly",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWFDaU1TZEVsZU1KRE4xaGZwMlJzdVctc2hwYk5QMGpOSXhlZF9nV3ctYjdQd0RKUXhORTVsb2c1aGFHbVZnbEZRbDRSUTF4R0R2cFhLbU5JVmFxZWxaUXNDZ2p3VE80d2lodVJRMFlGVGhNVDF4U1NNbVVqM0p2THk5M2pOWXdDdV9sMVhEU1pWWjF0SGswR0NDeW1nNFdHQnMyZm1n?oc=5",
-      "summary": "AWS retools for its most demanding customer yet: AI agents Computer Weekly",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T07:01:39Z",
-      "lang": "en",
-      "t": "AWS 为其迄今为止要求最苛刻的客户进行工具升级：AI 代理 - Computer Weekly"
+      "title": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGtLQktLYWt2TUVzUExBQXRGR0doY1U5NVFKWi1uX2k1d0F6Wlo3WjBxYWRDcWYxaUs3S2Q2VERWRENvTWJCSVAzdDlQRHBoWDVpWXFTWlVBQzhqcXE1RmZHcXQ4cS1QZWdBaGxsYmpGYW10ZDkwWVRXV19LTGdIZ3UxcVdPdWNvaFdnUzJxWQ?oc=5",
+      "summary": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden tagesschau.de Medienbericht - Bundesregierung einigt sich offenbar über Ausgestaltung des Spritpreisdeckels Deutschlandfunk Liveblog zur Bundesregierung – Einigung bei Spritpreisdeckel – so soll er funktionieren ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T07:07:00Z",
+      "lang": "de",
+      "t": "联邦内阁就燃油价格上限展开磋商——可能已达成一致——tagesschau.de"
+    },
+    {
+      "title": "\"Skandal\" – \"Müssen uns schämen!\" – \"Kollektives Versagen\" - WEB.DE",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1ZlM243SmdfNVlDUjAycEZpLXZBSkozUnRiZlJDWnhPamM4OF9fS19QWEpZNTRHa3pyX21kR20wRXBTeGxhZmtRdXZ1bUlLbnItRUFUTmtXcGlpaEdhT2N3czl2WkcwTU5IeEN0bGlyZjdHdjBhb2xUR3luRE44N0RFVzVQUjhwVkFPQjJNMUQwOHIzcV9LREVUblAwVnJwUzFKTHk5Y25sbTBleUlzS3pQdGpBeHM?oc=5",
+      "summary": "\"Skandal\" – \"Müssen uns schämen!\" – \"Kollektives Versagen\" WEB.DE DFB-Pokal: Darmstadt 98 besiegt Borussia Mönchengladbach sportschau.de Stimmen zu #BMGSVD Borussia Mönchengladbach Gladbach raus im DFB-Pokal gegen Darmstadt und Fans laufen weg BILD Schiri-Experte Ittrich erklärt ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T07:02:11Z",
+      "lang": "de",
+      "t": "“丑闻”——“我们应该感到羞耻！” – “集体失职” - WEB.DE"
     },
     {
       "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
@@ -113,17 +157,6 @@
       "t": "Huaqin Securities: Traveling Thousands of Miles Across Mountains and Seas to Provide Assistance and Promote Goodness - China National Radio Finance"
     },
     {
-      "title": "中国驻哈使领馆提醒跨境运输司机注意冬季出行安全 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQmVoakxnNTZ2VUx5WFRpZ0R4UjNtVFQ5X3M2OHRId3hDMkloTVl1c0xWOFNmbm1Sbl9LYlZ2WXh1WE95TWRaLWl4VHVYY3FvNnNXcEtmS1l6VURtN3Y3SGJGWHRTdk80?oc=5",
-      "summary": "中国驻哈使领馆提醒跨境运输司机注意冬季出行安全 中国新闻网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "country": "CN",
-      "published_at": "2026-12-02T06:57:31Z",
-      "lang": "zh",
-      "t": "Chinese Embassy and Consulates in Kazakhstan Remind Cross-Border Truck Drivers to Pay Attention to Winter Travel Safety - China News Network"
-    },
-    {
       "title": "Title race, Tynecastle teaser & tight margins - Premiership key issues",
       "link": "https://www.bbc.co.uk/sport/football/articles/cr86876121z2o?at_medium=RSS&at_campaign=rss",
       "summary": "All 12 Scottish Premiership sides are involved in Wednesday evening games, but what are the key issues at the top and bottom of the table?",
@@ -148,7 +181,7 @@
     {
       "title": "Gesundheitsversorgung: Bundesärztekammer fordert Strafzahlungen für zusätzliche Arztbesuche - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDZDd2hOeTExSU1LN1BpdXFCNm5qbXdvdjk5enR1WjkzYlZKYnVuSFNpc0pUVXRHalplemJuOWlVQ1pkaWxzVXppR3BTMDFzSEtsQmw4QWlGRDZnaF9LdDEtZllnQlg5b29udG9tMDF3aGlabi0xcXRpbHIta0tFRXFwU2JtM1dlUzl5T1RfdmMxSDRjMHptUkE3YVpzSWZtWTBpUDZVWURGdUpDYXk3cTE2anIyVkhUZUE?oc=5",
-      "summary": "Gesundheitsversorgung: Bundesärztekammer fordert Strafzahlungen für zusätzliche Arztbesuche DIE ZEIT Primärversorgungssystem - Ärztepräsident Reinhardt hält Sanktionen für unnötige Zusatzarzttermine für denkbar Deutschlandfunk Zu viele Arztbesuche: Ärztepräsident bringt Strafgebü",
+      "summary": "Gesundheitsversorgung: Bundesärztekammer fordert Strafzahlungen für zusätzliche Arztbesuche DIE ZEIT Ärztepräsident bringt Eigenbeteiligung bei unnötigen Arztbesuchen ins Spiel Spiegel Zu viele Arztbesuche: Ärztepräsident bringt Strafgebühren für Patienten ins Spiel noz.de Primär",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
@@ -166,6 +199,17 @@
       "published_at": "2026-12-02T06:51:25Z",
       "lang": "en",
       "t": "埃梅加——有望拯救切尔西的代言人"
+    },
+    {
+      "title": "U17国足球员世界杯征程落幕，关键球员表现与阵容构成解析 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGhmb0hteGEtT1B6clNYVkRkS2U3VFZKUV9na1JFcjdrRjdselNZdmswblRJa0xKT21sYWw4YjdZQXhLUXVidnFGZTFoRGE3RThmNFFkN3c1T292eXJlaWJ4WWpXUDhUb0dPZms5cDc4cVlNMV8zUXozRmpVZjNJQXVJTG93SnJEUmJTTkFFNm5abWh1cUxj?oc=5",
+      "summary": "U17国足球员世界杯征程落幕，关键球员表现与阵容构成解析 新浪网 世少赛：听，被对手逼到极限时，自己的心跳 新华网 他们眼中写满失落，但国足未来一片光明 凤凰网 浮嶋敏：队员们切身体会到了世界杯级别球队的水平 新华网 深一度｜他们哭着告别世少赛，却让世界记住了名字 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T06:46:10Z",
+      "lang": "zh",
+      "t": "The U17 National Team's World Cup journey comes to an end: An analysis of key player performances and team composition - Sina.com"
     },
     {
       "title": "One person missing and many others rescued as powerful storm hits southern California",
@@ -190,9 +234,20 @@
       "t": "UltraMob：政府木马在 App Store 中潜伏数月 - it-daily.net"
     },
     {
+      "title": "えぇっ！三浦璃来さん、後ろ向いたら凄いドレスで授賞式 木原龍一さんも見とれる １０ｃｍ超ピンヒールで印象もガラリ - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pd2hjUEpIZ3pjLU9iclZoSTY3WjgzcmhheVR5MmhudXRpNlJmUElCZHZqUkNYWHlYX2JEdU14VE9velY3NkY1RzBsVzhmOUNBVFZnZkV3ZVZUcTNhc2pKR3ZHbVNzVEo5Skt5Z2hSaHdCYjd0bjFCRzE2WV8xRzA?oc=5",
+      "summary": "えぇっ！三浦璃来さん、後ろ向いたら凄いドレスで授賞式 木原龍一さんも見とれる １０ｃｍ超ピンヒールで印象もガラリ Yahoo!ニュース りくりゅうインタビュー 2人が「現役時代にしなかった話」とは [写真特集1/10] 毎日新聞 【フィギュア】りくりゅう、木原さん母校訪問「諦めないで」子どもたちへエール…児童から大歓声 日刊スポーツ “りくりゅう”木原龍一、次に目指す“賞”問われ「次はアイス“ショー”で頑張ります」 三浦璃来もにっこり 佐賀新聞 「りくりゅう」木原龍一、三浦璃来は「最高のパートナー」 時事通信ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T06:41:00Z",
+      "lang": "ja",
+      "t": "哎呀！三浦璃来身着华丽礼服转身亮相，连木原龙一也为之倾倒。她还穿了一双超过 10 厘米的细高跟鞋，给人以截然不同的印象——雅虎新闻"
+    },
+    {
       "title": "『龍が如く 極＆龍が如く 極２セットパック』がお買い得！セガ／アトラスが「12月オススメセール」を開催中 - ASCII.jp",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1reXJFTkV6MkNmY3dBZzMwTmZyQV9iR0F6NjNfeXRZenBMLVpTYWtDMHZBU1lJc01wX2R2QTA0RXREOHU4SlZnZ3YzZVlrMXYtNzUyZQ?oc=5",
-      "summary": "『龍が如く 極＆龍が如く 極２セットパック』がお買い得！セガ／アトラスが「12月オススメセール」を開催中 ASCII.jp 「龍が如く 極＆龍が如く 極２セットパック」が30%オフに。セガ「12月オススメセール」開催中 GAME Watch 『ペルソナ3 リロード』デジタル特別版が最大60％オフ、『龍が如く 極』2タイトルセットも30％オフとお買い得に。セガのセールが12月21日まで開催 ファミ通 『ペルソナ』シリーズが最大80%OFF！アトラス 「12月PICK UPセール」開催中！ Infoseek 『ペルソナ３ リロード』『龍が如く 極＆龍が如く ",
+      "summary": "『龍が如く 極＆龍が如く 極２セットパック』がお買い得！セガ／アトラスが「12月オススメセール」を開催中 ASCII.jp 「龍が如く 極＆龍が如く 極２セットパック」が30%オフに。セガ「12月オススメセール」開催中 GAME Watch 『ペルソナ3 リロード』デジタル特別版が最大60％オフ、『龍が如く 極』2タイトルセットも30％オフとお買い得に。セガのセールが12月21日まで開催 ファミ通 『ペルソナ』シリーズが最大80%OFF！アトラス 「12月PICK UPセール」開催中！ Infoseek 【60％オフ】『ペルソナ3 リロード』デジタル豪華",
       "source": "Google News 日本",
       "category": "头条",
       "country": "JP",
@@ -203,7 +258,7 @@
     {
       "title": "蔡奇陪同朝鲜劳动党总书记、国务委员长金正恩参访中共中央党校 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9La3p2R0Z5RVZFbjlNUDQ4TnBjdDI3SzFEOG0zeWpuN0lOajRtQVBRMnlrYzM1X0lYbWMtVWtKM3hIOGhESXRLempiOHZYVkhBRmVTaTNjZ2FIbDhXTVZNVkc5eVdVNHpzX0I4YnNBR2FEN0RURk93?oc=5",
-      "summary": "蔡奇陪同朝鲜劳动党总书记、国务委员长金正恩参访中共中央党校 新华网 详解金正恩“高规格”访华团 凤凰网 习近平和彭丽媛同金正恩夫妇茶叙 新浪新闻_手机新浪网 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈 央视网 金正恩首次对华国事访问，中朝各打什么算盘？ 美国之音",
+      "summary": "蔡奇陪同朝鲜劳动党总书记、国务委员长金正恩参访中共中央党校 新华网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
       "country": "CN",
@@ -221,6 +276,17 @@
       "published_at": "2026-12-02T06:33:00Z",
       "lang": "en",
       "t": "泰雷兹阿莱尼亚宇航公司与思科宣布建立轨道人工智能合作伙伴关系 - 雅虎财经"
+    },
+    {
+      "title": "２日大引けの日経平均株価＝２７６円８８銭高の６万６３２円７３銭と５日続伸(ウエルスアドバイザー) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM1VTdlRQR0R0bVpRVzUzblQ1aGs5Q3BkN3JUQ1NlVEttOERUUFlBaDUtNVd0RHA3NFhiaG5BQlQ0a0ZVZjhsUWxOZjFYcTBPUDM0NGpoYkdWeXo0RWdWWXFTUGVDeUM0cFZPS056bFFJVU83cXdSNEZSYy1XOEE5eThTb1pkbEU?oc=5",
+      "summary": "２日大引けの日経平均株価＝２７６円８８銭高の６万６３２円７３銭と５日続伸(ウエルスアドバイザー) Yahoo!ファイナンス 東証大引け 日経平均は5日続伸 AI・半導体株に買い先行も上値では売り 日本経済新聞 （まとめ）日経平均は一時下落も最終的に285円高の60,355円で続伸 エヌビディアCEOへの聞き取り調査に注目 マネクリ 東証、一時千円超高 沖縄タイムス社 日経平均は393円高、金利上昇が重しに 株探",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T06:31:44Z",
+      "lang": "ja",
+      "t": "2日收盘时日经平均股价＝上涨276.88日元，报60,632.73日元，连续5日上涨（财富顾问）- Yahoo!财经"
     },
     {
       "title": "Who am I? Plus today's other quizzes",
@@ -245,17 +311,6 @@
       "t": "威尔士遭遇暴雨，房屋被淹，列车停运"
     },
     {
-      "title": "Nvidia chief Jensen Huang acknowledged the diversion of AI chips to China - Українські Національні Новини (УНН)",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEM0Sk81VGRwaGtsZTA2UVVmcGxjQW94aDJxSWFZYWpLbFNEOF9PQmpLaXVfNmRhSEt5N1JQLUhxTlBVSnRtUk1ObkJRRFpTTWFmUjJ5cm1hWS1YekxpWnRxSU1fSkdQaFczd2pUQWplSm9xWVZPd2ZVLXhXVHdGTndjQWE5S1FTT1g2MUFrbXMwd3FfZGN6eXZPLXrSAZsBQVVfeXFMT1pjeFNVQXdTaklnSTFvNFUydjcwcTBlMmttRWtEWER4VWFEWTRka3JjeG4ySlF1bVZuOVQ0WEJoOGpTdkhuV1ExT3pBQW5wYWpiMGY1bzJmaGFLYmV5UUxYN1pFdXlnQWpSVXdCc1RjUldQalhvRTJteDgwdmxiWHBPYVU4WExyOFRDSXFTM0ZsWVYxUFphOHdPMUU?oc=5",
-      "summary": "Nvidia chief Jensen Huang acknowledged the diversion of AI chips to China Українські Національні Новини (УНН)",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T06:29:56Z",
-      "lang": "en",
-      "t": "英伟达首席执行官黄仁勋承认向中国分流人工智能芯片 - 乌克兰国家通讯社 (УНН)"
-    },
-    {
       "title": "深航亮相第二十八届高交会 航空搭桥促科创交流 - 中国民航网",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RUjlaeEotb21ISlpfdGQwbHFJcnl6dTczVU5RbTFJdE41eXBaTG5TbEtNMjNOdEg4YTUtV1JET25hdXBiUEFZY2xOb0U2Q09Ia2lPdHFKVE5McVhfMW1fdlMwWXZXbVVUTTk3Qg?oc=5",
       "summary": "深航亮相第二十八届高交会 航空搭桥促科创交流 中国民航网 揭秘！高交会上最“安居”的创新科技！ 中国日报网 兵团携90余项高新技术成果亮相第二十八届高交会 新华网 软硬协同 边缘成网：索泰 ZBOX 携手宽泛科技参展第二十八届高交会 驱动之家 拆解机器人 “躯干神经” ！宝安在这个展会上亮出具身智能产业家底 Sohu",
@@ -267,17 +322,6 @@
       "t": "Shenzhen Airlines Appears at the 28th China Hi-Tech Fair: Aviation Builds Bridges to Promote Scientific and Technological Innovation Exchanges - Civil Aviation Resource Net China"
     },
     {
-      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding - MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdna9IBgwFBVV95cUxQME1YTzRVMkNXa3BqOWZqMy0yT3FvQUNfZ3ZEYmFiTDZHbU5USG9LTGYyb05hc3FSRm14emhWU0V5RUdwY3lfWXJNa2NnaTd5WDRiODRGb3F3c0tVTkJsQWdhaVIyZi1YSTM3eWxGRDAtSVdzc1d6V2tWQldSVm5IMUdnaw?oc=5",
-      "summary": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding MarkTechPost",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T06:25:46Z",
-      "lang": "en",
-      "t": "亚马逊发布Ergo：用于代理编码的1.1万亿参数开放权重MoE模型 - MarkTechPost"
-    },
-    {
       "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
       "link": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
       "summary": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93.",
@@ -287,6 +331,17 @@
       "published_at": "2026-12-02T06:25:36Z",
       "lang": "en",
       "t": "迈克尔·凯恩爵士“为人生打开了新天地”：英国王室带头向这位传奇演员致敬"
+    },
+    {
+      "title": "俄总统新闻秘书：俄将延长对中国公民免签政策 - 新蓝网",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hZHVfRDkxNExzYnpta181R3ZpcVRFcU5jNlN6aE5kZnRmTl85cENPNFFXRE5TbVptY1A1RktKYTdlUVZqd2M1TnR6bGwybFk?oc=5",
+      "summary": "俄总统新闻秘书：俄将延长对中国公民免签政策 新蓝网 2026年12月1日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 中华人民共和国外交部 中国驻阿曼大使馆：延长对阿曼公民单方面免签政策 新浪网 中方决定将对49国单方面免签政策延长至2028年12月31日 中国青年网 中方决定将对49国单免政策延长至2028年12月31日 凤凰网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T06:24:00Z",
+      "lang": "zh",
+      "t": "Russian Presidential Press Secretary: Russia to Extend Visa-Free Policy for Chinese Citizens - New Blue Network"
     },
     {
       "title": "New support hub opens after surge in demand",
@@ -320,6 +375,17 @@
       "published_at": "2026-12-02T06:22:00Z",
       "lang": "en",
       "t": "微软披露一起 AI 辅助的 ISP 攻击事件，该攻击在 13 分钟内攻陷了三台对等服务器 - The Hacker News"
+    },
+    {
+      "title": "Ugandan music legend Jose Chameleone dies aged 47",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+      "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+      "source": "BBC Entertainment",
+      "category": "娱乐",
+      "country": "UK",
+      "published_at": "2026-12-02T06:21:58Z",
+      "lang": "en",
+      "t": "乌干达音乐传奇人物Jose Chameleone去世，享年47岁"
     },
     {
       "title": "Children prioritised for new hearts after NHS criticised",
@@ -388,17 +454,6 @@
       "t": "“成本飙升迫使我们停止销售燃油”"
     },
     {
-      "title": "AI heart attack predictor approved for NHS use - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oUm1tOWphN0szMnh5dkJVeGJiZ1BOdmhQNmpNSHFzdnBNOXNtQkpQQkwwb3VkY3hLVDI4UlMybzZDOGoyd2hCd3RhYlhmRXUyYUhJWnlxa1I4dEE?oc=5",
-      "summary": "AI heart attack predictor approved for NHS use BBC",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T06:10:18Z",
-      "lang": "en",
-      "t": "人工智能心脏病发作预测工具获批用于英国国民保健服务（NHS）——英国广播公司（BBC）"
-    },
-    {
       "title": "Did Man City make a mistake in selling Trafford to Leeds?",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
       "summary": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
@@ -421,6 +476,17 @@
       "t": "拉塞尔·布兰德面临新指控，一名女性向BBC讲述了涉嫌性侵的事件"
     },
     {
+      "title": "FC Bayern: Max Eberl verkündet Einspruch gegen Kimmich-Sperre nach Rot gegen den HSV! - BILD",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOUJNRlhyYVE0cEZQVFFaT1UxNVVVQV93OFNmNzFOVzluejZ1UW5la1JGcXdCbEFuNldYSklpYzJ0SmdaSDVWeXB5bXpIdmVldndOWWJYRjY1dmlUVFk0Mmg1NjdhZzFicWt5NUVPUnpZN0Q0WlIzcnlCbzJabGVmcmd3c1NYV0hfekVxNzlQYmhVMldaVnZUMkV5WkxfbkZNZWVqVHd5M0VoVm9jVjN3cHlNOGR5eUVFVDM5N1pGdmJ2anNoNTk0S0hJZENJMl9NbUpCTkdmUUwxT2hn?oc=5",
+      "summary": "FC Bayern: Max Eberl verkündet Einspruch gegen Kimmich-Sperre nach Rot gegen den HSV! BILD DFB sperrt Kimmich für drei Ligaspiele - Bayern legt Einspruch ein Kicker Bayerns Ersatz-Kapitän Joshua Kimmich für drei Spiele gesperrt sportschau.de Lange Sperre nach Blackout: DFB gibt S",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T06:06:22Z",
+      "lang": "de",
+      "t": "拜仁慕尼黑队：马克斯·埃贝尔宣布对基米希在对阵汉堡队时被红牌罚下的禁赛决定提出上诉！- 《图片报》"
+    },
+    {
       "title": "Ethics Commission pitches new rules on AI, self-loans - NonDoc Media",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcVBfQ1UyNFgxc3dxWWNELWxSTXBCdHVUOEtacXdPNGFwX050NWZBRXpEZWtWX2tiNGJ5MERFNlQ0dFV3VGhsU3lHVm4wcU8wRmhwTUc2R2FxMDkzc3ZDS0liYnRIYUFFYl93ODNXUDE4ZXliNmdkMGdYY1pZVnpRUTRVWnJlTUpYeXE0?oc=5",
       "summary": "Ethics Commission pitches new rules on AI, self-loans NonDoc Media",
@@ -441,6 +507,17 @@
       "published_at": "2026-12-02T06:03:28Z",
       "lang": "en",
       "t": "英国广播公司发现，青少年为在网上传播有关避孕的虚假信息而付费"
+    },
+    {
+      "title": "Special Parliament session on delimitation LIVE: Rajya Sabha adjourned till 2 p.m. over death of sitting member in November - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYXlvemFKU1lSUTRQY0czSU5QWEsySUVlSzZyTGZWYk5WTWwzT1lBSXVDVkJZUWRIcHZKTDMtOEJsQnhHbU1SaGJ6VmxYMU1iTVZMT3NFOFBIZnRyc1RVbGxoaDgtUHNjSEJaWjJ5N0czQTdYNC1DOE0zc2NNanpKald4Sm1xQWsxbXFFOUNRMUs5eWRIQXFJTmhWMHZmc0l3V3FPa25KMTUwTHlBUjFsNmNGRkNCY2xOLUh6cVJ0ZTBtWDFWYnFSM0dtYksxcjNMNjRud1NScHFZX2VmZ3dmZTJQV1VfVU50RFVpZXAyWUE5a191YTk5aDdWRHpBWVhMSXNxWTN3?oc=5",
+      "summary": "Special Parliament session on delimitation LIVE: Rajya Sabha adjourned till 2 p.m. over death of sitting member in November The Hindu Delimitation Drubbing: MVA On Ventilator In Maharashtra, INDIA Bloc In ICU NDTV Delimitation Bill 2026: From PM Modi to Rahul Gandhi, how have lea",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-02T06:03:20Z",
+      "lang": "en",
+      "t": "关于选区划分的特别议会会议直播：因11月在任议员去世，联邦院休会至下午2点——《印度教徒报》"
     },
     {
       "title": "Brown Arts Institute announces creation of ‘Beyond Artificial Intelligence’ grant - Brown Daily Herald",
@@ -498,17 +575,6 @@
       "t": "英国民意调查：不到一半的女性有信心向警方报案性侵犯"
     },
     {
-      "title": "As customers become biotech rivals, Hong Kong-listed Insilico revamps strategy - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb2xES0JZSXl0VjZvYnJrWEJneElpM25kQUxPSDBFQmpMWDJRc3lkZVMydDYwZGhZWE1XWmVsTVY5LWpjNFFJQXhJQ3M4cVB1RzhJb0ZuaGs0WGQ3SlpWTGtYM3plcGxNenJnMTlIUzNNMXBDeDlpV2xJVnluS0hyMzlvTVBFeFpNMFBLbWFGTHRacFYtOVFJZjZPaHFINnZDVGMtYVdYbEpBSlQ5V252T1ZERWtOdXpfajZsNFNoQ1ZhZWVBVF9nczhMeGN0Z9IBzgFBVV95cUxQSThrb3U0SEgwWE41QWFSVGM0YUVnZlZScENIalllMWlHYWRXZS1wT0RyTjhBdXZWUFh6Sm9ZNXp4T0hmVXNjcXNwTUJpZ21mcGYxX2tvNlhQNkE4ZFNoY2JoLThUSTE0U2JJUmUtQXV3VG9PZGtMNkNxZjNram05M1ZxMlFoUGg0WE1iYnJXalNJTGRBdVl4VU5FMkJKNVJtSUcyV0prRl96YVltc1dFZXV4Uk8zM1c4dmJiVmVzWDF1aGhKdFdSdmRIcjJVZw?oc=5",
-      "summary": "As customers become biotech rivals, Hong Kong-listed Insilico revamps strategy South China Morning Post",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T06:00:13Z",
-      "lang": "en",
-      "t": "随着客户成为生物技术竞争对手，在港上市的Insilico调整战略 - 《南华早报》"
-    },
-    {
       "title": "7死12伤，云南元阳“4·30”事故报告：限速40开到84，18名公职人员问责 - 观察者网",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53LVhQNkJZUHZwT0RDUHJLTi16MDdwWU9pNjRCaGFOaXNNTXJtRWR2ZHFWN2QyY01uSUN6VDY0QUhaWXNWbHZlcnZwOXA4ZE1ZTmhXMjJJQmJSbGNXVGpHN0lpdUdNdw?oc=5",
       "summary": "7死12伤，云南元阳“4·30”事故报告：限速40开到84，18名公职人员问责 观察者网",
@@ -542,28 +608,6 @@
       "t": "从奥马哈到尤克里里：是什么让亿万富豪巴菲特有别于其他超级富豪？"
     },
     {
-      "title": "Gratis-Rentendepot, aber nur drei Jahre lang? Angebot von Smartbroker im Check - T-Online",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSHJPMTRWenA2bWUtU1phck5Xei1TeS03Z2s1X1p4LXZCQlhsci1LUnRCdkpERGdhVzh4eUM1bGt2V0RXNlBWZU1IbE41bnZBZnRXQ3pKYmx5NmZ4eHhJTTYxUTM1TjdmcmU0S1k5ZkRObnpVY29nQ2U1anVWOEg3ZTJWQkM3R1JZMFhBbFFPU3ltZjFYZGJOS01JaTU3aF9aQ2M4aC1GZ3lZWkU3VXQ1bkIxTEdvTVd2VzdxNjMzT0l5N2pMTmtpbXNjbVBQN3V3SmJiNlUtZG03UDU2aHZncGlDajF5M1NkRi10MVBMMXp2Tlk?oc=5",
-      "summary": "Gratis-Rentendepot, aber nur drei Jahre lang? Angebot von Smartbroker im Check T-Online Zu alt für die neue Rente? – Diese Rechnung offenbart Ihren teuren Irrtum WELT Cosmos Direkt bewirbt mit Verona und San Diego Pooth das Volks-Depot Horizont Die Eckernförder Bank eG Volksbank-",
-      "source": "Google News 德国",
-      "category": "头条",
-      "country": "DE",
-      "published_at": "2026-12-02T05:55:06Z",
-      "lang": "de",
-      "t": "免费养老金账户，但只有三年？Smartbroker 优惠分析 - T-Online"
-    },
-    {
-      "title": "AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand - The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RSkloMjFKSk9Famw2R1JJSjlRNDhuLV9FaXkzV1E5Qngwd0pmMFp6d1ZYa3V1eklTT0xPdWV0d1hiOTF0S2pHYUNNUjBXc0JLcVM1c1JVMA?oc=5",
-      "summary": "AI power chip boom revives 8-inch fabs as SK Keyfoundry, DB HiTek race to expand The Korea Herald",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T05:52:48Z",
-      "lang": "en",
-      "t": "人工智能芯片热潮推动8英寸晶圆厂复苏，SK Keyfoundry和DB HiTek竞相扩张 - 《韩国先驱报》"
-    },
-    {
       "title": "微短剧双周报：广电总局通报网络视听不良传播治理典型案例，互动影游竞争升温 - ThePaper.cn",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTUTZLLUtLS2psYXJnQ0psRDhSRm1tUldDaXFRMl9iZHdrdTVORms0UUxYUzhEX2JTakZtczB5ZzhKTUVFNHdMcFpGdENNblhBZ1lEWW1pajJEdHU5ZmY0Ng?oc=5",
       "summary": "微短剧双周报：广电总局通报网络视听不良传播治理典型案例，互动影游竞争升温 ThePaper.cn 推进微短剧专项治理 新浪财经 短剧大整顿，长剧怎么活？ ThePaper.cn 迈威尔科技：预计与Lumentum合并后的公司到2031财年营收将达到约1150亿美元 36Kr 严厉打击低俗片名和宣推素材 坚决清除有害微短剧 中华网",
@@ -586,6 +630,17 @@
       "t": "媒体活动将读者信任置于人工智能时代的中心——《每日经济新闻》"
     },
     {
+      "title": "ソニー、写真が「AI生成」ではなく「実写」だと証明できる個人向けサービス提供 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ON1BycjZxS05nYjBwaHFmN1ZKby11RFBUSnJXY1dLOGo0dUE3bTJEMjRndjVxOUJLYjBRemYtWGlsNXNXN1ZvRzVXVVlReDZBelAwcFZoZDlscFVnTndzUmlscnZEQWJPVVVEcDNGc29QUndZMjFFazgzcjNGYTQ?oc=5",
+      "summary": "ソニー、写真が「AI生成」ではなく「実写」だと証明できる個人向けサービス提供 Yahoo!ニュース ソニー、個人フォトグラファーにも真正性ソリューション提供。撮影/編集の検証レポートを発行 AV Watch",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T05:48:00Z",
+      "lang": "ja",
+      "t": "索尼推出面向个人的服务，可证明照片为“实拍”而非“AI生成” - Yahoo!新闻"
+    },
+    {
       "title": "Opinion | Get ready for the day AI breaks the locks on the internet - The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVA5SmdpOFlOOG5HMHRRRkRBNTUyb1BaSXVYZDNNU1c4OUFTdXpyRlQzOUdJY3JMaFdfWDBVdWpZMEhTRTVOZWRZMXQwdUFQSlRCODNpNnZ0d1RPekpuM3FFRmRBRFJxMjllc19INXowS3BobzJGUWZGejUwQXVjcUtJRFlxcE1vTDZaV2ctTy1XdFV6RTNTQXRSeEtaNGlDa1pBYjRSTDc?oc=5",
       "summary": "Opinion | Get ready for the day AI breaks the locks on the internet The Washington Post",
@@ -595,6 +650,17 @@
       "published_at": "2026-12-02T05:46:26Z",
       "lang": "en",
       "t": "观点 | 为人工智能攻破互联网防线的那一天做好准备 - 《华盛顿邮报》"
+    },
+    {
+      "title": "阪神、小島和哉投手の獲得発表 今オフ3人目のFA補強（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01Qk9wZUtsbm0zOG95VTcwdVhoM0NDamJfbE9oMW5JSFVLVjFtQ0pGWk84VHBQUjVDeXNZWFgxX0Ryb2Z1dFRCbGdVclJIczNuUmp2T0RyWFVKbFByNE44WHNmdmFtWXU5NUctUU8xdDVSMC0zbU82QlFudEh5OVE?oc=5",
+      "summary": "阪神、小島和哉投手の獲得発表 今オフ3人目のFA補強（共同通信） Yahoo!ニュース 阪神、小島和哉の獲得発表 FA3人獲りに成功…3連覇へ上林、中川に続き先発ローテ左腕補強（Full-Count） Yahoo!ニュース プロ野球阪神がＦＡ小島獲得を発表 沖縄タイムス社 【阪神】イニングイーター小島和哉加入で鬼に金棒ローテ 残り１枠に候補10人？の大激戦に 日刊スポーツ 【ロッテ】阪神移籍の小島和哉がファンへ感謝「最後まで悩みました」「小島コールは今でも鮮明」 スポーツブル",
+      "source": "Google News 日本",
+      "category": "头条",
+      "country": "JP",
+      "published_at": "2026-12-02T05:46:16Z",
+      "lang": "ja",
+      "t": "阪神宣布签下投手小岛和哉，这是今年休赛期的第三笔自由球员引援（共同社） - Yahoo!新闻"
     },
     {
       "title": "Why Is Washington Tightening Its Grip on Nvidia’s AI Chip Sales to China? - Modern Diplomacy",
@@ -610,7 +676,7 @@
     {
       "title": "Unwetter in Südkalifornien: Schlammlawinen, Stromausfälle und heftiger Regen sogar im Death Valley - tagesschau.de",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BQmFtYTVhV0hBTjJtMThnQnFLa0JuVFBWVXVmS3hlUERxSWpxWEhHa21iX1pLeXBwSEgwbFE3ZEJqOWREM3lVRkpuMUkyMGZOWktEdHIzZWU4YXdzQzdIQ1NoVzI1UGRsWFN4YXZuMUFDOXFNeEZZ?oc=5",
-      "summary": "Unwetter in Südkalifornien: Schlammlawinen, Stromausfälle und heftiger Regen sogar im Death Valley tagesschau.de Starkregen in Los Angeles: Feuerwehr rettet Menschen und Hunde vor den Fluten n-tv.de USA: Mehrere Menschen in Los Angeles vor Überschwemmungen gerettet DIE ZEIT Notst",
+      "summary": "Unwetter in Südkalifornien: Schlammlawinen, Stromausfälle und heftiger Regen sogar im Death Valley tagesschau.de Starkregen in Los Angeles: Feuerwehr rettet Menschen und Hunde vor den Fluten n-tv.de Höchste Warnstufe, Menschen aus Fluten gerettet – schwerer Sturm trifft Los Angel",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
@@ -652,17 +718,6 @@
       "t": "Li Qiang Holds \"1+10\" Dialogue with Heads of Major International Economic Organizations - Xinhua News Agency"
     },
     {
-      "title": "„Planimal”: Biologen erzeugen Mischzellen aus Pflanze und Tier - Bild der Wissenschaft",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa193WHdwd2g0T3RUUUh0U2M2NG5MMElhcXY4SW03MVYzR2pSSFNOSnBkYjRGRnlvVDlyQ2tfOG1JOGtvdVRmb1I3bXprR2lNcXNMTnVkQ1dBQkZlcDlIdzdlRGtfR0pLc3dMVk1JUklrRV9zOHM2amFENngxWi1EZ3lDYWVoWmtGdGtvT1g4d3ZwUWdpTEZVT0psZw?oc=5",
-      "summary": "„Planimal”: Biologen erzeugen Mischzellen aus Pflanze und Tier Bild der Wissenschaft",
-      "source": "Google News 德国",
-      "category": "头条",
-      "country": "DE",
-      "published_at": "2026-12-02T05:30:57Z",
-      "lang": "de",
-      "t": "“植动体”：生物学家创造出植物和动物的混合细胞 - 《科学画报》"
-    },
-    {
       "title": "今日碳价：【CEA】全国碳市场每日综合价格行情及成交信息20261201 - 中国碳排放交易网",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83ZGZEZlBlMlJkbXZkdlZuVjlMT2c5TTVIaXRhYzdvcnFxekh6YUlxSFFrWXlnV3lpNnFVTVFoS3ZBaVFCbkI4dXRLQmppOWJYWTkyVXB0V0JlajlVcWZvUTc3MklZR0N1blE?oc=5",
       "summary": "今日碳价：【CEA】全国碳市场每日综合价格行情及成交信息20261201 中国碳排放交易网 全国碳排放权交易跟踪（2026.12.02） 中国煤炭资源网 抛压贯穿全周，反弹再度落空——CEA 重返87元/吨区间【周报】 碳道app 全国碳市场本周综合价格行情及成交数据汇总261123-20261127 Sohu 复旦大学可持续发展研究中心：11月全国碳市场价跌量缩_行业新闻 证券之星",
@@ -672,17 +727,6 @@
       "published_at": "2026-12-02T05:23:00Z",
       "lang": "zh",
       "t": "Today's Carbon Price: [CEA] National Carbon Market Daily Comprehensive Price Quotations and Transaction Information 12/01/2026 - China Emissions Exchange"
-    },
-    {
-      "title": "東証14時 日経平均は上値重い 米エヌビディアを巡る報道相次ぐ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5abFNZVUpUd1YyZUFCVFItZi0zLXVWV1Jobm1zb2lJdWFFMllSNEZCaVJxbEtHUXBsV1lZdlQ3R0pVQkdOb2ZpcVZvMTlBU3BiNDJOWmpMWWFfR0cxWm14MjdMX25GdVkydEhBYw?oc=5",
-      "summary": "東証14時 日経平均は上値重い 米エヌビディアを巡る報道相次ぐ 日本経済新聞 エヌビディアCEO、12時間の聴取でチップの中国転用を認めたと米民主党議員が発表（ビジネス＋IT） Yahoo!ニュース エヌビディア半導体の一部、中国に転用とフアン氏認める－米下院議員 Bloomberg.com 日経後場上げ縮小 ファン氏は対中流出認識か、議員がエヌビディア批判 みんかぶ FX/為替 後場の日経平均は813円高でスタート、レーザーテックやSUMCOなどが上昇 執筆 Fisco Investing.com - FX | 株式市場 | ファイナンス | 金融ニュ",
-      "source": "Google News 日本",
-      "category": "头条",
-      "country": "JP",
-      "published_at": "2026-12-02T05:22:29Z",
-      "lang": "ja",
-      "t": "东京证券交易所14时 日经平均指数受阻于高位 受一系列有关美国英伟达的报道影响 - 日本经济新闻"
     },
     {
       "title": "Vibe-Coding Missiles and Anti-Terrorism Regulation - The Regulatory Review",
@@ -696,15 +740,26 @@
       "t": "“氛围编码”导弹与反恐条例——《监管评论》"
     },
     {
-      "title": "AI Helped Create Science’s Fake Citation Problem. It Could Also Fix It - The Scientist",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmV6d0lnZFhSRkNuc0lkSFFTVUpiRFlKZGhkbEJMcW1wa3phb2gyQ01abGtIQW9xb194dTVJcTEya1dmYk8wbFRsVWRmWkhDY2kya2NvTXAxNTJNOTJZc2hFUDgwWnlvQ2xVei1JMmhJbzZzN1dIZGFHWWR5MVJoaV9pczc5ZUd6Q3lCcWk4Nk80M2dzQVdWSFFwMC1ZNjdXWGp6cEJwQmc?oc=5",
-      "summary": "AI Helped Create Science’s Fake Citation Problem. It Could Also Fix It The Scientist",
+      "title": "Fury over ‘no soul AI voice’ at Malaysian university’s graduation - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkRNMGpaQ1VLUDFMR0xCOFVhWkNqYkY0eHI4SVRldXR2N3NHVHRnV1lxNGNtNnR6bTRiZUlkak12NmRqMWF2RDdvT2QyU0NJT1o1SDhHdnd0aDRVc0FkblZfNWJVeVVrRklPenNXOUluRDhsY2JxSlBzM25GS18xTmotelNMY1ZIcEpxWUl5WmdLYW81ajdnN0ZWZnlSRlJLM2VuMHpQWEpadDRjQktHUVlmTzhuRk1GNGUwTVJmTllJd9IBwgFBVV95cUxNdkRNMGpaQ1VLUDFMR0xCOFVhWkNqYkY0eHI4SVRldXR2N3NHVHRnV1lxNGNtNnR6bTRiZUlkak12NmRqMWF2RDdvT2QyU0NJT1o1SDhHdnd0aDRVc0FkblZfNWJVeVVrRklPenNXOUluRDhsY2JxSlBzM25GS18xTmotelNMY1ZIcEpxWUl5WmdLYW81ajdnN0ZWZnlSRlJLM2VuMHpQWEpadDRjQktHUVlmTzhuRk1GNGUwTVJmTllJdw?oc=5",
+      "summary": "Fury over ‘no soul AI voice’ at Malaysian university’s graduation South China Morning Post",
       "source": "Google News AI",
       "category": "人工智能",
       "country": "US",
-      "published_at": "2026-12-02T05:16:07Z",
+      "published_at": "2026-12-02T05:14:02Z",
       "lang": "en",
-      "t": "人工智能助长了科学界的虚假引用问题。它也能解决这个问题——《科学家》"
+      "t": "马来西亚大学毕业典礼上“无灵魂的AI声音”引发众怒——《南华早报》"
+    },
+    {
+      "title": "Sturz in den Mittelkanal: VHH-Bus nach komplizierter Bergung wieder an Land - Hamburger Abendblatt",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeDlYWGxramhDZ3dKUE9vOXlTSkh1ZF9VWFA1S2JhbkljdjBDbUk3N2tyWHZhblFaMWxNTkZsZWhpbmNBOF8zUG5yUVpaaTA1SHFTakFUZUlKYXQ1am9EcjVvbjQwOFRrOXRPYVVtczNKTVhKa1dhd1ZQbVJiQzhIX21LSkZQTHYxNVBHWnV3eUV5TzFDVTVnTE5Gb3ExSWM0bVg4SEJpb0J1WWdYV3ViemdKcHc5UHljUWZmSmQzWnV6MEJfQVY4OHhhcThwWWtDMm9B?oc=5",
+      "summary": "Sturz in den Mittelkanal: VHH-Bus nach komplizierter Bergung wieder an Land Hamburger Abendblatt Spektakulärer Einsatz in Hamburg-Hammerbrook: Gelenkbus aus Mittelkanal erfolgreich geborgen NDR.de Bus stürzt in Kanal - Verunglückter Gelenkbus wird aus Kanal geborgen - Panorama - ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "country": "DE",
+      "published_at": "2026-12-02T05:14:00Z",
+      "lang": "de",
+      "t": "坠入中央运河：汉堡交通公司 (VHH) 的巴士经过复杂救援后重回陆地 - 《汉堡晚报》"
     },
     {
       "title": "Generative Artificial Intelligence Dismantles Traditional Safeguards Limiting Everyday Academic Sloppiness - Bioengineer.org",
@@ -720,7 +775,7 @@
     {
       "title": "MLB労使協定失効 2日午後2時1分からロックアウト突入 菅野智之に契約合意発表なし 織田翔希はメジャー球団との交渉凍結 ドジャース公式サイトは大谷翔平らの写真を削除（デイリースポーツ） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kcHZ0Wk1jWEtQQ1pnNEZ5cGh0SEJ0eldjWFpmeFFqYTFQY2NESlpUczQ0ZjhzbmZ0TVBKaWJuT3o3VzA4SUVKOEwtb3VEMjFnRVVVcnc3a0JiZGFYQ1NoaDJEc2E3UExPNWx3NjFIUlY5S1NObFZ6cXhIam1VU3c?oc=5",
-      "summary": "MLB労使協定失効 2日午後2時1分からロックアウト突入 菅野智之に契約合意発表なし 織田翔希はメジャー球団との交渉凍結 ドジャース公式サイトは大谷翔平らの写真を削除（デイリースポーツ） Yahoo!ニュース MLBロックアウト突入 5年ぶり Yahoo!ニュース 米大リーグ、労使交渉決裂 サラリーキャップ導入で溝埋まらず 5年ぶりロックアウト突入 産経ニュース 【速報】メジャーリーグがロックアウトに突入 オーナー側と選手会の労使交渉が決裂 テレ朝NEWS 画像・写真：米大リーグ、ロックアウト入り：時事ドットコム 時事ドットコム",
+      "summary": "MLB労使協定失効 2日午後2時1分からロックアウト突入 菅野智之に契約合意発表なし 織田翔希はメジャー球団との交渉凍結 ドジャース公式サイトは大谷翔平らの写真を削除（デイリースポーツ） Yahoo!ニュース MLBロックアウト突入 5年ぶり Yahoo!ニュース 【速報】メジャーリーグがロックアウトに突入 オーナー側と選手会の労使交渉が決裂 テレ朝NEWS 米大リーグ、労使交渉決裂 サラリーキャップ導入で溝埋まらず 5年ぶりロックアウト突入 産経ニュース 画像・写真：米大リーグ、ロックアウト入り：時事ドットコム 時事ドットコム",
       "source": "Google News 日本",
       "category": "头条",
       "country": "JP",
@@ -729,15 +784,15 @@
       "t": "MLB劳资协议失效，从2日下午2点1分起进入停摆状态。菅野智之的签约协议未有公布。织田翔希与大联盟球队的谈判冻结。道奇队官方网站删除了大谷翔平等人的照片（每日体育） - Yahoo!新闻"
     },
     {
-      "title": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot - tagesschau.de",
+      "title": "Das \"Orakel von Omaha\" Warren Buffett stirbt mit 96: Vom Textilfabrikanten zum Milliardenimperium - tagesschau.de",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TeUV0aEJ4NUs1akN5SHpqT1YtZmYxblFBSjVRLVYzVWowa0FremxzX21ZcHZ5dW9xQ0pFQkJZTDVacXdheEZRaVdqWFViMG5SWGxwT0NMVHU3X0VPS01oMmxscExva2RhVzRYZFFMTDVrVGstekpFVg?oc=5",
-      "summary": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot tagesschau.de Das \"Orakel von Omaha\" ist tot: Warum Warren Buffett keine Villa brauchte und fast alles verschenkte tagesschau.de Berkshire Hathaway: Wie es nach Warren Buffetts Tod mit dem „Goldenen Depot“ weitergeht WEL",
+      "summary": "Das \"Orakel von Omaha\" Warren Buffett stirbt mit 96: Vom Textilfabrikanten zum Milliardenimperium tagesschau.de Das \"Orakel von Omaha\" ist tot: Warum Warren Buffett keine Villa brauchte und fast alles verschenkte tagesschau.de Investor Warren Buffett ist tot: Ein bodenständiger M",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
       "published_at": "2026-12-02T05:06:00Z",
       "lang": "de",
-      "t": "股市传奇人物去世：美国投资者沃伦·巴菲特逝世 - tagesschau.de"
+      "t": "“奥马哈的先知”沃伦·巴菲特去世，享年 96 岁：从纺织厂老板到亿万帝国缔造者 - tagesschau.de"
     },
     {
       "title": "Club revolt sparked by $5 gate fees ends as Football Queensland agrees to review",
@@ -751,15 +806,15 @@
       "t": "昆士兰足球协会同意进行审查，俱乐部因5澳元入场费引发的抗议活动就此结束"
     },
     {
-      "title": "Reliance on Machine Learning Decision Aids Can Impede Human Skill Acquisition - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXJJZ1FQdEtlTEJ2VzVaeHVsSm5iUjBEQ2tYYWlaYWxJYWdObUR6OElfZE9DMEs1YkVjUXR4V21Oa0N6aUt4WGxfU2NRREhTQnNjUVFYdC1ONlZqd0JfYjVPYkxhVWFoOXNHdWIxVk1DTS1jU3loQVpyTXFWMGNXUjJmcFg2T1QzM1BySDQ5RzM3Zm0xUjJSU1djNGFPSXY4YjhkSQ?oc=5",
-      "summary": "Reliance on Machine Learning Decision Aids Can Impede Human Skill Acquisition Bioengineer.org",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T05:04:12Z",
+      "title": "Kim Jong Un: Pyongyang wants 'most special' ties with Beijing - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VUZzZUY3TGctc0ZLb2hJdWZweHJuazRJY2YxcjVyNEZkb3RtaVd5Y0I0VWRIa0Y1NGJpMGVmRnZieTB3Q0dUaW9EcmxVVjEyM1RyTHB2em9JWE0?oc=5",
+      "summary": "Kim Jong Un: Pyongyang wants 'most special' ties with Beijing BBC North Korea’s Kim tells Xi ties with China are ‘first strategic task’ The Hindu North Korea's Kim Jong Un meets China's Xi in Beijing DW.com Why Kim Jong Un Chose His 60 kmph Armoured Train For His Visit To China N",
+      "source": "Google News 印度",
+      "category": "头条",
+      "country": "IN",
+      "published_at": "2026-12-02T05:04:02Z",
       "lang": "en",
-      "t": "依赖机器学习决策辅助工具可能会阻碍人类技能的习得 - Bioengineer.org"
+      "t": "金正恩：平壤希望与北京建立“最特殊”的关系 - 英国广播公司"
     },
     {
       "title": "North Korea and China pledged closer ties in Kim's first state visit",
@@ -775,7 +830,7 @@
     {
       "title": "公募加大逆周期布局力度 - http://www.jingjiribao.cn/",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aM3ZfTTVSdHdRSDkxV1JHOHY4SGoyRkhSM0VEVC0wMU9CM3lRSHphYkpZdDRTWERwZVVzeF9SeEFGekhQcG9GTU1vaUJIc0VNenZxOVI4ZC1DcF9Za1l3YkJrZw?oc=5",
-      "summary": "公募加大逆周期布局力度 http://www.jingjiribao.cn/ 指数基金领跑，港股基金落地，基金IPO迎来“冲刺月” 新浪财经 42只拟募集基金定档12月份发售-36氪 36kr 基金IPO迎来“冲刺月” 发行市场热度攀升 中华网 11月公募基金成立数量及规模环比回暖；刘志辉最新发声 https://www.mrjjxw.com/",
+      "summary": "公募加大逆周期布局力度 http://www.jingjiribao.cn/ 指数基金领跑，港股基金落地，基金IPO迎来“冲刺月” 新浪财经 42只拟募集基金定档12月份发售-36氪 36kr 基金IPO迎来“冲刺月” 发行市场热度攀升 中华网 公募新发规模连续八年破万亿，新发主力换了一轮 凤凰网",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
@@ -784,20 +839,20 @@
       "t": "Public funds increase countercyclical allocation - http://www.jingjiribao.cn/"
     },
     {
-      "title": "【阪神】小島和哉と契約合意を発表 ロッテからFA宣言、今オフ３人目の補強で初のトリプル獲得 - 日刊スポーツ",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54NlBscmJUQUFDWmVGY3pRT0k3STN2MWFlV0RibmFVU2lnQThETEgtbW9LWXIxVlhIWElsdmRfX1c4MHBSaURmMVdVZ19xX1JZNndaTlowbW0tejVQaU4yUUFVRkR1Z3RwUWp2OXFkZ0vSAXhBVV95cUxNVkZ0S3ByUWgxZUFsUTJSMktnSXlaNWFZd3ZfWW1OYlJVR2VKd2M5SEVBbURxSC1lNURBYzBjUmVLS1BHU3FLdFR6ZEdWN240b200ZHBfaThvTXdaSmh5MEtpRTY2N204RHp0M2UzSFV0bHFWcFZmRC0?oc=5",
-      "summary": "【阪神】小島和哉と契約合意を発表 ロッテからFA宣言、今オフ３人目の補強で初のトリプル獲得 日刊スポーツ 阪神、小島和哉の獲得発表 FA3人獲りに成功…3連覇へ上林、中川に続き先発ローテ左腕補強（Full-Count） Yahoo!ニュース プロ野球阪神がＦＡ小島獲得を発表 沖縄タイムス社 小島和哉投手 - 阪神、小島和哉投手の獲得発表 今オフ3人目のFA補強 - 写真・画像(1/1) 西日本新聞me 【ロッテ】阪神移籍の小島和哉がファンへ感謝「最後まで悩みました」「小島コールは今でも鮮明」 スポーツブル",
-      "source": "Google News 日本",
+      "title": "Enthüllung bei Anhörung Trump soll Nvidia-Chef um Millionen-Spende für Ballsaal gebeten haben – Huang zahlte - Tagesspiegel",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQUdjbzJqbnlGSlJRUS1tMWduY3FYZ0dacDF4OWx2RnFHOW1fYnlHU1FNa2VtM01TNTNJSGlqZUxENWlQTy1wZ0R1WTNUd3Awd3ZqN3hqQWhUckhwLUQtNHhjWnkxYmJlTDZldWZ6cUxkS0pJeXE2NTNxbDBWSTh5dEswaERQQ2pPaUJnOWdpMzJ1dUcydkFwM1ROZ1pHbTVFY2FodEJZeXo0STlHLTg3d0FqY2d5T1FZMXU3TmlhZDVUYzVqVXh4aTBoQzRmaFN0Ym5NY1pIWE0?oc=5",
+      "summary": "Enthüllung bei Anhörung Trump soll Nvidia-Chef um Millionen-Spende für Ballsaal gebeten haben – Huang zahlte Tagesspiegel US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang tagesschau.de Bei Anhörung im Kongress: Nvidia-Chef enthüllt brisante Bitte der Trump-Regierung BI",
+      "source": "Google News 德国",
       "category": "头条",
-      "country": "JP",
-      "published_at": "2026-12-02T05:01:55Z",
-      "lang": "ja",
-      "t": "【阪神】宣布与小岛和哉签约 小岛和哉从罗德队宣布行使自由球员资格，成为本赛季休赛期球队引进的第三名球员，也是球队首次一次性引进三名球员——日刊体育"
+      "country": "DE",
+      "published_at": "2026-12-02T05:01:07Z",
+      "lang": "de",
+      "t": "听证会披露：特朗普曾要求英伟达首席执行官为宴会厅捐款数百万美元——黄仁勋支付了这笔款项 - 《每日镜报》"
     },
     {
       "title": "黄仁勋告诉国会，他不认为自己向所谓的中国间谍泄露了敏感资讯。 - BBC",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44a0I1Z3JSSmY1TmVHSW1EZWRVR1F6VGN6bUt2Q1R4NmlfTGQ3SjJWM1FlV21GY0F5TEgwb1Vob3liTnZ3WmdoOXVaU2FyNXVzUVRuSXJDcFlWSFVDYVgtaDdjRW1PbnPSAWxBVV95cUxQenI3YVFibHZLLWxGbi1jWGxISFBPWUVkQlVrcDNpYUNYeU5IQ0pvNDdVUGR2M0pJajRxcVRkcGVMZWFuZ1I0REkwWEIyTC1FUWdDTXU3Z0VnOW12WHdDUll0MDNKNjl2TFlGOVc?oc=5",
-      "summary": "黄仁勋告诉国会，他不认为自己向所谓的中国间谍泄露了敏感资讯。 BBC 黄仁勋最新声明 凤凰网 美国众议院闭门问询黄仁勋，调查先进芯片是否被转运至中国 美国之音 美媒：黄仁勋接受约12小时闭门质询 再次致歉 新浪财经 黄仁勋即将“过会” ThePaper.cn",
+      "summary": "黄仁勋告诉国会，他不认为自己向所谓的中国间谍泄露了敏感资讯。 BBC 黄仁勋最新声明 凤凰网 黄仁勋结束近12小时国会听证会，英伟达回应 ThePaper.cn 美国众议院闭门问询黄仁勋，调查先进芯片是否被转运至中国 美国之音 美媒：黄仁勋接受约12小时闭门质询 再次致歉 新浪财经",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
@@ -808,7 +863,7 @@
     {
       "title": "FC Bayern: Nächste Verletzung! Erstes Update zu Urbig - SPORT1",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFdXZTB3ci1LVkltOXRVTXVQZ1dKcHFwNk1DOGxRUHNsQ2pqc0FOTVRWNWN3U0ZnN3Vld2ZRbUcyeDFReEdxUGUtYlk1bFM0U293MHlOZUxOTV96Nl9OSUVGUkRKOXBGTkl2TUQwUnpSX054dFE0MjBtTGdxS1VWRmU4YnNKek5weFBoUGFDZXNOYUZvZm80NGdadGZMcllZNTU1WDYxTEpWb19seklDa3VxaW1QTDQ?oc=5",
-      "summary": "FC Bayern: Nächste Verletzung! Erstes Update zu Urbig SPORT1 Kompany kritisiert Nilsson scharf - und spricht von \"logischer\" Roter Karte Kicker Ärger nach Sieg im DFB-Pokal: Kompany schimpft über Hertha-Stürmer WEB.DE FC Bayern: Frust wegen Verletzung von Jonas Urbig – Kompany fo",
+      "summary": "FC Bayern: Nächste Verletzung! Erstes Update zu Urbig SPORT1 Bayern stürmen ins Viertelfinale – doch zahlen hohen Preis dafür WEB.DE Bayern: Jonas Urbig erleidet dritten Kopftreffer – Ulreich vor Einsatz BILD Kompany kritisiert Nilsson scharf - und spricht von \"logischer\" Roter K",
       "source": "Google News 德国",
       "category": "头条",
       "country": "DE",
@@ -819,7 +874,7 @@
     {
       "title": "成龙：我有个做巡护员的梦想，终于在大熊猫国家公园实现了 - 新京报",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zME5JY080d1hsWUNidnlERC01aHFsck5GMkpfTFNNTG4yLTdVN1pCc3dDNVlQaTFJdG9XT2ZDYWR3MHRFTFRlaE11ZjczMDc0TEdnaEtfYVdkeUVCWXphU0J4Q0c?oc=5",
-      "summary": "成龙：我有个做巡护员的梦想，终于在大熊猫国家公园实现了 新京报 成龙圆梦护林人功夫寻“猫” 纪录片《熊猫守护故事》将播 Sohu 蹲下拼好这片自然，他带着七年的镜头记忆来了|WILDAID|王一博|成龙|熊猫守护故事_新浪新闻 新浪网 王一博《看见豹之地》寻护者第二季公益宣发_新浪新闻 新浪网 成龙圆梦护林人功夫寻“猫” 纪录片《熊猫守护故事》发布 中国新闻网",
+      "summary": "成龙：我有个做巡护员的梦想，终于在大熊猫国家公园实现了 新京报 成龙圆梦护林人功夫寻“猫” 纪录片《熊猫守护故事》将播 Sohu",
       "source": "Google News 中文",
       "category": "头条",
       "country": "CN",
@@ -861,6 +916,17 @@
       "t": "印度卫生部表示，自2010年以来，印度的艾滋病毒感染病例减少了一半 - Magzter"
     },
     {
+      "title": "HKPC hosts 2026 GBA Artificial Intelligence and Robotics Summit - Vietnam Investment Review - VIR",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVTI3SGVyNU9GRC0yZm91bER1eTdZVGF0MHdmRTdTUTZtbTJFV0Vjdm1RQ2JDQVdjaDAzWnVyNkxEbk9hdjZHREJPd1l4czR4eGs5OGxBU2hFYXl5OHVKWjVsWDkwX3FBenRDNWdLeEtWTnc5LXpzMFhSSjNNYjNpSGpUaTJPZUJPalB4VE5KWEFUZWlCaWJJYkFB?oc=5",
+      "summary": "HKPC hosts 2026 GBA Artificial Intelligence and Robotics Summit Vietnam Investment Review - VIR",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T04:47:05Z",
+      "lang": "en",
+      "t": "香港生产力促进局主办2026年大湾区人工智能与机器人峰会 - 越南投资评论 - VIR"
+    },
+    {
       "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
       "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
@@ -894,50 +960,6 @@
       "t": "黄仁勋向美国国会表示，他不认为自己向涉嫌的中国间谍提供了敏感信息。"
     },
     {
-      "title": "俄总统新闻秘书：俄将延长对中国公民免签政策 - 习近平外交思想和新时代中国外交",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16bzN0UVdzcGhYMWVwN3BqNy03cGd5d3NhT1hONjBFT0daMG5Va3FYTEZIVG82T01LRGdzRlFudkJPSkxUeXRpTVVxTXBNNzB1Z252NXdUS3Q1X3FkSlJFSExMM0pQOVhuUFZiNGtHY3k1cmFwdUE?oc=5",
-      "summary": "俄总统新闻秘书：俄将延长对中国公民免签政策 习近平外交思想和新时代中国外交 2026年12月1日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 中华人民共和国外交部 中国驻阿曼大使馆：延长对阿曼公民单方面免签政策 新浪网 中方决定将对49国单方面免签政策延长至2028年12月31日 中国青年网 中方决定将对49国单免政策延长至2028年12月31日 凤凰网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "country": "CN",
-      "published_at": "2026-12-02T04:40:30Z",
-      "lang": "zh",
-      "t": "Russian Presidential Press Secretary: Russia to Extend Visa-Free Policy for Chinese Citizens - Xi Jinping Thought on Diplomacy and China's Diplomacy in the New Era"
-    },
-    {
-      "title": "只答一问摔表离场！猛龙主帅暴怒：5打8怎么打 我们14记罚球而对手有39个 - 企鹅体育",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84cm84R2Z0d2xCV3RpeTBiOG5QM2Z2ODIzaWtwLUVSbXAyTWE1YnZOTmVOODhYQi1UNnFmZk0xemRnc0pVZ0ZXdFp0U1MzSXZ0cVpnVXJ0aWNGbThTRk1lYw?oc=5",
-      "summary": "只答一问摔表离场！猛龙主帅暴怒：5打8怎么打 我们14记罚球而对手有39个 企鹅体育 杜兰特23 分火箭赢球，23 个失误也能赢球也是没谁了|杜兰特|火箭|猛龙|5 连胜_新浪新闻 新浪网 拉贾科维奇赛后怒斥判罚：五打八，完全是胡扯 懂球帝 [流言板]杜兰特近3场场均出手不到10次，上一次出现是18-19勇士时期 虎扑 火箭17胜5负位列联盟第一，谢泼德砍12+2连场救主，伊森13+11又当奇兵 Sohu",
-      "source": "Google News 中文",
-      "category": "头条",
-      "country": "CN",
-      "published_at": "2026-12-02T04:40:14Z",
-      "lang": "zh",
-      "t": "He answered only one question and then threw down his watch and stormed off! Raptors head coach furious: How can we play 5-on-8? We had 14 free throws while our opponents had 39 - Penguin Sports"
-    },
-    {
-      "title": "He studied at IIT Bombay, joined Twitter as a software engineer in 2011 and became its CEO before Elon Mu - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNVTlhZjd6dzd2VjY1QWF3cy1EajE2MTlQLVNUZ3VVYmN6UmFCcUxwS2MxQk1OQkxqdC1IczduUEs2OGtnYTNEa2NtTnpURmM3QXFlNHltT3NsOFc0Yml6V1FkUUFhVjAwYUI3ZmgtLTFWNlBIRFpoWjBMbnZJWmpyS0ZiM3RiNFNVSzBtZl9GejBIWE44UC1Yb1hjM3lMMFVYNEh1OEs4QVdTdkxxaWdBQkJEVVNGS2NKNmI2T0pFRlBRVW1tenFfR2RpbDU2WXI2M0lmbXJKS0NWMmlDRnMtcUlIbTNqX1lLZUlmUWJkMm92Q3Vsc1I3XzdkOTE1TkhWUzNaQVM0c2s0LU9sdWR4LVBvaG05bFZkTWlNTEZrajhBMXQyaFNWU2kzQjJ3Q0JVSGpMM0lkendjM0syVTJVcWl1S3lUQXE0N3dnUFJCOGxYMGQ5VTlLb0V1eHlkbHNnbEs3MGlJSElwR0ZqQW9vcExyZTlrMlRKTGJDQktHRQ?oc=5",
-      "summary": "He studied at IIT Bombay, joined Twitter as a software engineer in 2011 and became its CEO before Elon Mu The Times of India",
-      "source": "Google News 印度",
-      "category": "头条",
-      "country": "IN",
-      "published_at": "2026-12-02T04:26:00Z",
-      "lang": "en",
-      "t": "他毕业于印度理工学院孟买分校，2011年加入Twitter担任软件工程师，并在埃隆·马斯克之前成为其首席执行官——《印度时报》"
-    },
-    {
-      "title": "Minijobs vor Reform: Weniger Arbeitszeit, weniger Netto? - BR",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFVXMG5BQjdrZjdCemdqR0ZiYkt6Q291Y3lXWnQ5UG5oelBmUW9CUkhjU1p2Sk5LNjZ6VnRiOURqZFRMNlVwS2ZfUXVxUTJBOUxiX0ZwdThHRmFvZWszSzl3bVhyNHFUZmhMUHpaZ25TVnRQdW1zT2VwXzQtanpkT25kT0ZmeG9FVnpSZVdvQ3lpTzhiZzBXeVN3VUJhemtJWjhBSQ?oc=5",
-      "summary": "Minijobs vor Reform: Weniger Arbeitszeit, weniger Netto? BR Minijob 2027: Neuer Pauschalbeitrag zur Krankenversicherung Minijob Magazin Minijobs: Arbeitgeber warnen vor Reform – gravierende Folgen WELT Minijob ab 2028: Rentenpflicht kostet bis zu 28 Euro im Monat Telepolis Mehr G",
-      "source": "Google News 德国",
-      "category": "头条",
-      "country": "DE",
-      "published_at": "2026-12-02T04:19:13Z",
-      "lang": "de",
-      "t": "改革前的迷你工作：工作时间更短，净收入更少？- 巴伐利亚广播公司"
-    },
-    {
       "title": "China tested a new space-based weapon, Pentagon says",
       "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
       "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
@@ -947,17 +969,6 @@
       "published_at": "2026-12-02T04:17:13Z",
       "lang": "en",
       "t": "五角大楼称，中国测试了一种新型天基武器"
-    },
-    {
-      "title": "英国传奇演员去世，曾出演《蝙蝠侠》《星际穿越》《盗梦空间》《惊天魔盗团》，查尔斯三世等发声悼念 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzNLTHlzaG5MZWVIaUZYWmx6Nl8yVHZpVlpLQjJfcDdtMlBmUWRtMHRYSHhwX1lzSF9DeUFfR2VCOEpRUFBvYnZEamVpdVdFVlBuN3laa0NFOVNWNjduaE9WQlFzYU1YcEpCMGpsV3B6QllZclJqQk0yemdmRVU2VTNCQXhKME1jOG1z?oc=5",
-      "summary": "英国传奇演员去世，曾出演《蝙蝠侠》《星际穿越》《盗梦空间》《惊天魔盗团》，查尔斯三世等发声悼念 新浪财经 “蝙蝠侠失去了他的管家”，英国知名演员迈克尔·凯恩去世 新浪财经 93岁传奇英国演员迈克尔·凯恩去世，国王查尔斯三世等发声悼念 凤凰网 传奇奥斯卡影帝 Michael Caine 爵士逝世，享年 93 岁 Hypebeast CN 传奇演员凯恩去世，享年93岁 Sohu",
-      "source": "Google News 中文",
-      "category": "头条",
-      "country": "CN",
-      "published_at": "2026-12-02T04:15:04Z",
-      "lang": "zh",
-      "t": "Legendary British actor passes away, having starred in \"Batman,\" \"Interstellar,\" \"Inception,\" \"Now You See Me,\" and \"King Charles III\"; tributes pour in - Sina Finance"
     },
     {
       "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
@@ -971,28 +982,6 @@
       "t": "在Nvidia首席执行官出席众议院听证会后，共和党高层指责黄仁勋“故意视而不见”"
     },
     {
-      "title": "Comics vs. Romane: Neuer E-Reader: Sollten Sie auf Farbe setzen? - Handelsblatt",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbTB3anJ6dGFmb1ExSTVyYjhPOE5xSEYxS1FqSXRETENFamJjLXU4YnRUOFVlTFRrMnZLVkFtYklOUlFFV2hXVFRZVWVKXzIzaWNSd2RNY0xjcmxkVG1vcWVpMXdDRDJEZFEzandLa0M0bUY2UjBkdGIzWUdDQk1OdmwzeGh0elNWbE13MEl0T0hOYnByWHQxQ2loejZrdjBPQmUtM2piTVJXbXFtRUVBMFNxVmM3WFR2RWRzRXhmRTZvdw?oc=5",
-      "summary": "Comics vs. Romane: Neuer E-Reader: Sollten Sie auf Farbe setzen? Handelsblatt eBook-Reader im Test 2026: Der tolino shine color im Praxischeck RTL.de tolino shine color im Test: 6 Zoll Farb-E-Ink für Bibliothek und Onleihe it boltwise eReader mit Farbdisplay: Für wen lohnt sich d",
-      "source": "Google News 德国",
-      "category": "头条",
-      "country": "DE",
-      "published_at": "2026-12-02T04:13:06Z",
-      "lang": "de",
-      "t": "漫画与小说：新款电子阅读器：您应该选择彩色吗？- Handelsblatt"
-    },
-    {
-      "title": "PS5・PlayStation Portal購入で『モンスターハンターワイルズ』が80％OFF！ 12月3日からキャンペーン開催 - ソニーショップ テックスタッフ",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PNDA0TGNoRVRIQ2I3am5FRlRodlNZTDBNelhrOXJwbDB3ajhqUG02ZlY1UU5VdTF6bFB0X2RGdWxvT1dvOWxPYmxQempQX0lTVDVtR3RmRmpqTjNCSzdsU0tYaXRya3JtNFVIbg?oc=5",
-      "summary": "PS5・PlayStation Portal購入で『モンスターハンターワイルズ』が80％OFF！ 12月3日からキャンペーン開催 ソニーショップ テックスタッフ 「モンハンワイルズ」80%オフクーポンをゲット！ PS5/PS Portal購入キャンペーンが期間限定で開催（GAME Watch） Yahoo!ニュース PS5®/PS Portal購入キャンペーンを12月3日より全国のPlayStation®取扱店で開催！ PlayStation.Blog 日本語 SIE、PS5・PS Portal購入で「モンスターハンターワイルズ」が80％OFFで購入でき",
-      "source": "Google News 日本",
-      "category": "头条",
-      "country": "JP",
-      "published_at": "2026-12-02T04:12:55Z",
-      "lang": "ja",
-      "t": "购买PS5和PlayStation Portal，即可享受《怪物猎人：荒野》八折优惠！ 活动将于12月3日开启 - 索尼专卖店技术人员"
-    },
-    {
       "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
       "link": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
       "summary": "Motion to ratify a 2019 referendum defeated by 81 votes to 25, after a decades-long pursuit by Bougainville to secede Papua New Guinea’s parliament has knocked back Bougainville’s bid for independence, refusing to ratify a referendum in which residents of the outlying islands ove",
@@ -1002,28 +991,6 @@
       "published_at": "2026-12-02T04:11:43Z",
       "lang": "en",
       "t": "巴布亚新几内亚拒绝布干维尔在太平洋国家“关键时刻”提出的独立申请"
-    },
-    {
-      "title": "体育总局：分类推进足篮排管理体制机制改革，积极调动社会力量参与“三大球”发展 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EaDQwNnlDbEhGbVF3aldqTG5FZ2VjRk5ZWlZXSTB3X0RrN0p0MkIzRHBWOTNoVTR3NDFZcXBfOFNFblA3REk4LXVITnp3SURMdDJMc1RxWUVEUDlqazJNRA?oc=5",
-      "summary": "体育总局：分类推进足篮排管理体制机制改革，积极调动社会力量参与“三大球”发展 ThePaper.cn 体育总局：着力推动“三大球”改革振兴 分类推进足球、篮球、排球管理体制机制改革 新浪财经 体育总局：提出建立政府主导、多元主体参与的中国特色竞技体育新型举国体制 懂球帝 体育总局印发关于改革完善竞技体育管理体制和运行机制的意见-36氪 36kr.com 开放办国家队！体育总局：明确多元化办队模式 凤凰网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "country": "CN",
-      "published_at": "2026-12-02T04:07:26Z",
-      "lang": "zh",
-      "t": "General Administration of Sport: Promoting reforms in the management systems and mechanisms of soccer, basketball, and volleyball in a categorized manner, and actively mobilizing social forces to participate in the development of the \"Big Three Sports\" - ThePaper.cn"
-    },
-    {
-      "title": "AI is reshaping how businesses value and store data - Gulf Business",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWFEbXRiYXhBcFBwNmJHaXJhTDFMdmlndmhsZmRuZFdRb3BzalVGNEFacVRHdDFxZHVmOU9hMmUtMXJtV1E0aHhkb0diVV9QZjBpdVBtRkZ3eUpSeEtyRTlheE5VdkdWQTRXWTJIOXBHdTNTbzZ6YVJ4SlJsazVFSGM0Nl80RzdyYnV0UGM0b00zYjltd2xpLU5hNUY5YWc?oc=5",
-      "summary": "AI is reshaping how businesses value and store data Gulf Business",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T04:02:05Z",
-      "lang": "en",
-      "t": "人工智能正在重塑企业评估和存储数据的方式 - Gulf Business"
     },
     {
       "title": "Researchers help to shape new AI publishing policy - Tech Xplore",
@@ -1037,20 +1004,9 @@
       "t": "研究人员助力制定新的AI发布政策 - Tech Xplore"
     },
     {
-      "title": "Vote for the Delimitation Bill is not to settle scores with the Congress, says Stalin - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdWdGY3RjNmZ0WjFFczU3eE1PSjNjVUs0YktMc3gxSDVFSHB0a3NTTHZndnVPNHZlZVctc1N3QjBTVUFLMi1PNG12SmJKQk44Yzdqci1FZ3VzYnY4bG5KYTdEcUNnSkxjcTdCWlNaNF9sQVFrRkJHXzdVR0ZZaWZTU0lmWWtKMno2M3Y5ZmtBSTJJTmxwdEtwUDlYb3JrVU1USWV2WW1jM1lCVVgyY0hUQWc5YzAwaEZIc1oyT0ZZeTJwQ1VEZmVDOU1LalRVTDBxSG5WRjIzQ0jSAd8BQVVfeXFMUGs0eUVpUGszVkhJWDBPbkg2REp5MU1CQTVyYkhEX01JNVBpNEpQNE9JZnkzRDIyUXJpYXZQMzdCZi1JQTJ6RXJGUzMwb25MQjV3bmp5YUZqX19fbHZKbW5uSkZoOTk5OGwxazVZZ013bWFPNGI4dTk4T3JIYTVySUs1VzVuZXhmOGdXZlBNRGxZM3FDeVlOZGlFZFRBQ3hkV2hQY0dSbl9UeW1PaUJCT0pjS0N1S1FVQnlYYU5kMFN0UVNxRVRJOWNwYlh0RTF6UXh3WFVzeEhxRWY2Tkxqcw?oc=5",
-      "summary": "Vote for the Delimitation Bill is not to settle scores with the Congress, says Stalin The Hindu தொகுதி மறுவரையறை மசோதாவை பரிசீலனைக்கு எடுத்துக்கொண்டது மாநிலங்களவை Hindu Tamil Thisai “மு.க.ஸ்டாலின் எடுத்த முன்னெடுப்பு சரி” - தொகுதி மறுவரையறை மசோதாவுக்கு ஆதரவளித்த கமல்ஹாசன்! Nakkhe",
-      "source": "Google News 印度",
-      "category": "头条",
-      "country": "IN",
-      "published_at": "2026-12-02T03:59:44Z",
-      "lang": "en",
-      "t": "斯塔林表示，对划界法案的投票并不是为了与国大党算账——《印度教徒报》"
-    },
-    {
       "title": "技术与工具越强大，我们越思考“人”本身 - 光明网",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBod1hHNGhrbXpWaW1JWGpRTTIxcnZKdURVTkNUSU5Rb0d2Y1dtSkh6d1N5cFpBY1NLS0hfNTJUalY2OXZpSC16OHUySElZUkNzWDg4VnB2RWJVSVZUejVzdA?oc=5",
-      "summary": "技术与工具越强大，我们越思考“人”本身 光明网 “词元”“夯爆了”入选2026年十大流行语 新浪新闻_手机新浪网 全球三大词典2026年度词汇出炉：有道选了“token”、牛津选了“slopaganda”，柯林斯选了“mogging” 凤凰网 中式DNA觉醒！AI时代流行语折射哪些时代新特征？ ThePaper.cn 《咬文嚼字》发布“2026年十大流行语”丨财经下午茶 中国经济网",
+      "summary": "技术与工具越强大，我们越思考“人”本身 光明网 “词元”“夯爆了”入选2026年十大流行语 新浪新闻_手机新浪网 全球三大词典2026年度词汇出炉：有道选了“token”、牛津选了“slopaganda”，柯林斯选了“mogging” 凤凰网 早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月 爱范儿 《咬文嚼字》发布“2026年十大流行语”丨财经下午茶 中国经济网",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
@@ -1070,6 +1026,17 @@
       "t": "了解机器学习：探索来自中国的未来领先皮肤分析仪产品背后的智能 - EIN Presswire"
     },
     {
+      "title": "邦泽创科（920113）今日申购，记得打新！ - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLdmNGWUdvTmx6cC1uZjRyTElON3l1VjNnZGhSMG5DRXlXdHV2WWVUT3RoOU1mTXA0Ny1jTkZLa3VWV2xtc0JNU3J2MmhTVFJwVG1FbENlTUN2RnZHOWNwdnN3?oc=5",
+      "summary": "邦泽创科（920113）今日申购，记得打新！ 证券之星 碎纸机出口龙头今日申购，另有国产PLC龙头上市丨打新早知道 新浪财经 邦泽创科（920113）上市交易首日换手率预测 凤凰网财经 邦泽创科北交所上市发行安排 同花顺财经 今日有1只新股申购，为北交所的邦泽创科 每日经济新闻",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T03:42:07Z",
+      "lang": "zh",
+      "t": "Bangze Innovation Technology (920113) is available for subscription today. Remember to apply for the IPO! - Securities Star"
+    },
+    {
       "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
       "link": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
       "summary": "Treasurer defends government reforms as national accounts figures show a slowing economy through the three months to September Get our daily political email , free app or daily news podcast The federal treasurer, Jim Chalmers, says the government has heard the message of angry vo",
@@ -1081,6 +1048,17 @@
       "t": "吉姆·查默斯承认联邦工党已收到警告，但拒绝了政策重置和天然气税的呼吁"
     },
     {
+      "title": "Parents suing Google over tech giant’s push for AI takeover in schools - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOck0xSTJwUXhNWEpjdXFuWWw1cXp0WEYzaDJXWF81ZVdmTGZmZDAtVjBWQnN2QmxIWFhleEtlSk00c1hXdm9JQmYtRzAzY292UF9USE92YTQxSEVVMGhNU1VINVFPOWlPZ3p0Vklud3ZaS1JzZEpmMkwwN3V4VWZFanZrOGliVTl0NzBreGFhS1BfV21uVjN2Q0JBSHhHejNNM2kydUtrcG92MGY3RGZYbl9udTQ1Wmk2ZVd4TU95STY3T2E4?oc=5",
+      "summary": "Parents suing Google over tech giant’s push for AI takeover in schools New York Post",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T03:39:00Z",
+      "lang": "en",
+      "t": "家长起诉谷歌，指控这家科技巨头推动人工智能在学校的普及——《纽约邮报》"
+    },
+    {
       "title": "多家机构发布最新数据 11月重点城市二手房交易保持较高活跃度 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclJCcS05Z2NYRXd6em9hUGdBZS1IcUhWbWRNNVExLVUzNFZ1Z2R1eXJWQkZRV3l6TVJoMUZDcnoxdldKamt2OUxjUzE4Z1F4RGd1Y0pMUWV6YXQydDRVVWV6b1ZtUEpReEphS0RuNnJtWXV5TGZqQ2NHT1B5V1dlOXpBZldoQXcw?oc=5",
       "summary": "多家机构发布最新数据 11月重点城市二手房交易保持较高活跃度 新华网 百城新房价格延续上涨态势，新势力车企销量回暖丨财经日日评 新浪财经 跑赢“金九银十”！上海11月二手房网签成交超2.6万套，同比涨15% ThePaper.cn 上海11月前29天二手房网签25624套 预计全月成交约2.6万套 凤凰网 前11月中国百城新房价格累计小涨 二手房价下跌 Sohu",
@@ -1090,6 +1068,17 @@
       "published_at": "2026-12-02T03:28:52Z",
       "lang": "zh",
       "t": "Multiple institutions release latest data: Resale home transactions in key cities remain highly active in November - Xinhua News"
+    },
+    {
+      "title": "Anthropic CEO calls for limits on AI development as Congress weighs new regulations - KATV",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVZwNE1QMUE5YkI0WGt0ZHRYanM3NkRHTllfRzR0WjdlRGdjdlJPWHFtTGRMb1ppZ0hvcEVYTHY0VzN3eFZSdkxTTFNIS3dYUnFZTURCeG13T2lxeXNrM1ZBZmZIbXk4VUJKdHhQZWRNNXFHZGhhQmxqMUpHcUowemFEOTJ4LUxJRTJpQ1h6VmRCN3otYUVRRUp3Q1Vmd2F3RkxDQ01LcjBwRmYtVUFhYnRpVm5ad2xna1E?oc=5",
+      "summary": "Anthropic CEO calls for limits on AI development as Congress weighs new regulations KATV",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T03:27:29Z",
+      "lang": "en",
+      "t": "Anthropic首席执行官呼吁限制人工智能的发展，而国会正在考虑出台新法规 - KATV"
     },
     {
       "title": "“京雄科创号”一箭十星任务发布，京企推动卫星应用迈向“多星组网” - 国际科技创新中心",
@@ -1136,6 +1125,17 @@
       "t": "Local policies to stimulate consumption target the peak season at the end of the year, the liquor sector continues to rebound, and Shunxin Agriculture hits the daily limit - www.caiwennews.com"
     },
     {
+      "title": "Google faces lawsuit from parents over AI in schools - myMotherLode.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3JsM0lrdXRabXJxMzRZaWxfamFFM2x5NEJJNUtQaTBJVlNxLUtpR3VZbGxDTTQyYXRoNkpTOGd1YWdVNFhHa3R5RUFNVVVZSHAxSnNlS0VBZ05CSV83bjhsVE1DMzNtZXoxQ0dBaWxUSHRCSEdrRld2UUZmaVJIX3czNEFkM1RaRTVrb2l4Y2xSRFZmU0NQT2pyMTJJUGhuNkFtUU82MjlSNVlzUVHSAa4BQVVfeXFMTV9ybDNJa3V0Wm1ycTM0WWlsX2phRTNseTRCSTVLUGkwSVZTcS1LaUd1WWxsQ000MmF0aDZKUzhndWFnVTRYR2t0eUVBTVVVWUhwMUpzZUtFQWdOQklfN244bFRNQzMzbWV6MUNHQWlsVEh0QkhHa0ZXdlFGZmlSSF93MzRBZDNUWkU1a29peGNsUkRWZlNDUE9qcjEySVBobjZBbVFPNjI5UjVZc1FR?oc=5",
+      "summary": "Google faces lawsuit from parents over AI in schools myMotherLode.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T03:05:09Z",
+      "lang": "en",
+      "t": "Google因学校使用人工智能而被家长起诉 - myMotherLode.com"
+    },
+    {
       "title": "Heatwave descends on Australia, with mainland state temperatures to climb as high as 40s",
       "link": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
       "summary": "Paramedics urge people to stay indoors as summer brings brutally hot weather across the nation The first days of summer in Australia are bringing the season’s first heatwave, with all mainland states forecast to have maximum temperatures above 40C (100F) and millions expected to ",
@@ -1169,20 +1169,31 @@
       "t": "停火期间医院遭轰炸——播客"
     },
     {
-      "title": "Tech firms extend rally as AI trade picks up pace - Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLXItNDhyZ3NvRVZmcG92QUlsSU44UkQ2MEhoVVVyUXdUbXExSDFNX1pYR3pIaElGZ1BPajZjeU5fNUdtQ1k0bUVnN1M2WGdadlN3ZTU3dlhiMW5IdUxiWTgxSEN2V2hXVS1RV25oTFlweXhqR0N3MkJLcWpyeDd1Mg?oc=5",
-      "summary": "Tech firms extend rally as AI trade picks up pace Yahoo Finance Singapore",
+      "title": "UNC Charlotte’s Gabriel Terejanu advances scientific discovery through trustworthy AI - Inside UNC Charlotte",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHpOX0V2anU1aXZldzFENjQ3THVqTVdkVEhWdExQckxuc0dtNnR4M3g2OVhEZGtJSVBCNWJmMmdWTEQyOVNmR29oa3NKa2RGZlRyVHRTSmZONGkwSFZNa21Gc2M0MW9BQ0tDeXRwbV9xTVJHVmpWSkhOdmlkWGJGeGRMYTdJWU5ZWDlIMmdBZw?oc=5",
+      "summary": "UNC Charlotte’s Gabriel Terejanu advances scientific discovery through trustworthy AI Inside UNC Charlotte",
       "source": "Google News AI",
       "category": "人工智能",
       "country": "US",
-      "published_at": "2026-12-02T02:48:00Z",
+      "published_at": "2026-12-02T02:50:12Z",
       "lang": "en",
-      "t": "随着人工智能交易升温，科技公司股价涨势延续 -  雅虎财经新加坡"
+      "t": "北卡罗来纳大学夏洛特分校的Gabriel Terejanu通过值得信赖的人工智能推动科学发现 - 北卡罗来纳大学夏洛特分校内部"
+    },
+    {
+      "title": "两协会联合召开金融产品网络营销集中自律约谈会 - 大河财立方",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1WUJxSW85SkdYdEpNSGRVM2E0Yi1DYml3WnpBYXdBUXpNdEM4NzJxWHM4di1MVVF1UElTd1RZS0JFWGdYRXg2eHA0SWlsU3hfXzBnbWRJVy1TLURvOEZ0ZVRBU05HNVRJRnc?oc=5",
+      "summary": "两协会联合召开金融产品网络营销集中自律约谈会 大河财立方 蓝鲸：遭中互金协会点名 百融智能旗下网贷App下架 中国经济网 遭中互金协会点名，百融智能旗下网贷App下架 中华网财经 互金协会通报8款违规营销App整改情况：已完成整改3款，已下架3款，逾期未整改1款，涉嫌冒名上架1款 Sohu 中互金、中国支付清算协会：部分互联网平台和支付机构仍存在默认开通贷款产品等违规_公司新闻_财经 证券之星",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T02:47:01Z",
+      "lang": "zh",
+      "t": "Joint Meeting of Two Associations on Self-Regulation of Online Marketing of Financial Products - Dahe Finance"
     },
     {
       "title": "华为算力概念盘中持续走高，恒为科技、深圳华强4天3板 - 钛媒体",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Sck80NVRKMjZxWDRKNTNlaXFHNmY0aWdSUGp4ZUdwV2M4SDU0OGJ4bE5DYXp6YnVJeEVZVTNOOGdrRFF1RGdQZm91TE8xLVM4LWM5NzNjdTlLUQ?oc=5",
-      "summary": "华为算力概念盘中持续走高，恒为科技、深圳华强4天3板 钛媒体 午评：科创50半日涨超1% 华为算力概念持续走高 新浪财经 临近上午收盘，A股直线拉升 凤凰网财经 300亿龙头，涨停，迎来5连板 同花顺财经 三大指数小幅上涨，沪指半日收涨0.25% 凤凰网",
+      "summary": "华为算力概念盘中持续走高，恒为科技、深圳华强4天3板 钛媒体 午评：科创50半日涨超1% 华为算力概念持续走高 新浪财经 临近上午收盘，A股直线拉升 凤凰网财经 A股三大股指震荡收涨，两市成交18182亿元 ThePaper.cn 300亿龙头，涨停，迎来5连板 同花顺财经",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
@@ -1215,7 +1226,7 @@
     {
       "title": "欧佩克+未能就石油配额达成协议 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTQxVEVXZEVrWnQyaVVqdzRBUFVFanl2aGNpMzJUcUJ3NDRCSmF1R3JFUnhJdklOa0ptM0dVNFpZQ1NMWTFxZDNpekxoRzFBZERSOVhnZ3FtNVNybVp0bDdNR041cFQ1Y2FZUVM5NG1XbUhnbG1hSjF3cVFGZU10Z1lUSFA4SzlZZ0pjVg?oc=5",
-      "summary": "欧佩克+未能就石油配额达成协议 Sohu 伊拉克与欧佩克磋商提高产量配额--国际 人民网 沙特能源大臣驳斥欧佩克“分裂”传闻：伊拉克并未提出退群，推迟产量决定系因中东局势动荡 新浪财经 欧佩克+推迟成员国产能评估工作，2027年石油生产配额讨论暂缓 ThePaper.cn 欧佩克+内部分歧难解，国际油价料录得6月以来首次月度下跌 凤凰网财经",
+      "summary": "欧佩克+未能就石油配额达成协议 Sohu 伊拉克与欧佩克磋商提高产量配额--国际 人民网 欧佩克+推迟成员国产能评估工作，2027年石油生产配额讨论暂缓 ThePaper.cn 欧佩克+内部分歧难解 国际油价料录得6月以来首次月度下跌 新浪财经 “欧佩克+”主要产油国呼吁确保能源供应安全 光明网",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
@@ -1235,28 +1246,6 @@
       "t": "韩国科学技术信息通信部长表示，韩国将于12月15日推出公共人工智能服务 - 路透社"
     },
     {
-      "title": "Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence - BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDdKUWFuMXA5eHRWVVlfX3hITWhHYVVadzRfcEpRaklUcDBPVmFJVTJyNVA1bUxFZVVET0NmR1AtdW1iN1BEa2lHZ2lmVWs5UVVQdzVnOWhDZTVtNDU3WW9mUm9HakpCUE5lQmlLQ2dLbWlOVWw5UF9ZaFJCTWM1ZldfQ016LUpWV1hUVnRWeE9BenRJb2VjWFFuREs5QXI4OFQzdk9hdmxRWGhXcUxmUHg1MUxIcUhoN1p5YTJhNTN5UQ?oc=5",
-      "summary": "Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence BioSpace",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T02:18:25Z",
-      "lang": "en",
-      "t": "Palantir和FIS利用人工智能技术革新制药制造——BioSpace"
-    },
-    {
-      "title": "Machine learning predicts global crop yields, but generalization limits remain - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUllvcl9VRU5wajktdlhxZFZIS3UzdWZJd294d2dLOWVDNzFjSjJ6WEg2YTgyN2JuWVhOR0UxT09rdWZWMlJxY2JTWWlvWGJwd2xKOW1XcXBBOWVxWklsZ2F3ekFoV3RkZmdoSm5oY3lZY2t5T1N2WFN4QTRCdGVES2dQbUMwT1VCVHF6bVc1d21XbXV2VnZxQVpkNWdCQUZ6SThGYw?oc=5",
-      "summary": "Machine learning predicts global crop yields, but generalization limits remain Bioengineer.org",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T02:14:05Z",
-      "lang": "en",
-      "t": "机器学习可预测全球作物产量，但仍存在泛化局限性 - Bioengineer.org"
-    },
-    {
       "title": "我国完成星地激光通信最高速率地面无线实验验证 - 中国科技网",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdzlPY1MzNDhkTVJDckRSSGxBUkswMDNOV2NhMld2QjBYSUE1dThsTHd6QXlzNkYway1MNTI0dmtOY0c4V1Q2TG1SbEJUVUFxejg2T2lTUmNabkV3YUZvM3ktU1JJWjVCUERGUTJjU0k?oc=5",
       "summary": "我国完成星地激光通信最高速率地面无线实验验证 中国科技网 在Google 新闻上查看更多头条新闻和观点",
@@ -1268,26 +1257,15 @@
       "t": "China Completes Ground Wireless Test Verification for Highest-Speed Satellite-to-Ground Laser Communication - China Science and Technology Network"
     },
     {
-      "title": "Nvidia’s Jensen Huang wraps up 12-hour hearing, warns chip curbs help Huawei - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2RFenNzSHNMYW5JdUNWV3otTTFOWHRzNmdZbUJvU0FLOE5meEo2c2NxenF1YzczVDA2cGNJUWRkMVBoRFJlelBIMzNJOUJ5WFVkQmFoZUhQRXRJcG11ZmpaOS1oMlIxSmlXX2Zua2JlQ1Fxa3hmSC1qMWhIeTZKVmR2RnpwXzB1d0JtVmJEcVYxQUZ5d2JvOGxhWWRjRU1NWlJuT2lKOGk3ZGZMeU9qME9QTFBSc0h3dUlWcWE0UFBra1Z3VkVv0gHHAUFVX3lxTE9NOFhldGI5UzVrQmp3N2tSRFZ3dHJ5cmFxaXFKcTRBWEg2alJTWjVJWWNsUzRvUlNIT0VheHJ0bmVSMElDU0lMQlJobnYwVlZXUUc4NVRmU2I2bWptRFBPRmw3a2ZlYVJYelZDOF81OTFVQjlsUzFpZWJ0VEN6cDBUaHhLeUxuM1pCR1pUd2NUczFabjBpcjJZSzY0dFpCeWJWR1NLTzlFWVhZZ3UtQWtXUHNGZDNoY0MtbVZrS1RZa1c1YmM4em8?oc=5",
-      "summary": "Nvidia’s Jensen Huang wraps up 12-hour hearing, warns chip curbs help Huawei South China Morning Post",
+      "title": "Product Watch: AI in clinical imaging - Dental Economics",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSUNzWW1qSVU5eHV3OWJmUHFDVElqM0RWVkZmVllmdjR5cHlMLWZhbmE1ZExDdng2X1Vta1o4aWNEeTdNYWduME4yYzhFY3NzNUdHQjVfU1NHMlJ5c3RFUExJUjJxYjBTSVllSzluQ3hfZ3FnMnY5eURjZUVjNnFHNFZTQWdQc3p4UDIwUkk4bXA5dWx2RXVna2F3NEFTbmVH?oc=5",
+      "summary": "Product Watch: AI in clinical imaging Dental Economics",
       "source": "Google News AI",
       "category": "人工智能",
       "country": "US",
-      "published_at": "2026-12-02T02:11:04Z",
+      "published_at": "2026-12-02T02:10:58Z",
       "lang": "en",
-      "t": "英伟达的黄仁勋结束了12小时的听证会，并警告称芯片限制措施将助华为一臂之力——《南华早报》"
-    },
-    {
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿 - 量子位",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkLWhCamVIbVNJZHZiLWRwUjRBNWtjcTFob09MZklvUFc3ekx5LTVrR3BiQ1FBajg4bjBPaTJXSWVwdXN2aVlvNF9GWlhaZnhzVndvZg?oc=5",
-      "summary": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿 量子位 李斌：自研芯片已经过美国认证！剧透明年新车规划 凤凰网 600 亿现金储备很稳，但三十万的车，账划不划算得算明白|萤火虫|蔚来|乐道|财报_新浪新闻 新浪网 蔚来港股大跌超10% Sohu 蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润8.38亿元 主品牌重回高端 虎嗅网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "country": "CN",
-      "published_at": "2026-12-02T02:10:47Z",
-      "lang": "zh",
-      "t": "NIO's profitability is no longer news, but Chief Investment Officer Xin made an additional $840 million this quarter - Qbit"
+      "t": "产品观察：临床影像中的人工智能 - 牙科经济学"
     },
     {
       "title": "给机器人新“大脑”！在北京，6G技术正加速走出实验室_北京要闻_首都之窗 - 北京市人民政府门户网站",
@@ -1310,6 +1288,17 @@
       "published_at": "2026-12-02T02:09:24Z",
       "lang": "zh",
       "t": "Spotlight on the Beijing Science and Technology Awards | Four companies' joint research project wins the second prize for Science and Technology Progress - International Science and Technology Innovation Center"
+    },
+    {
+      "title": "田湾核电7号机组正式具备商运条件 - 中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aRWhZQ29nR09MRlJQb0RTc28tNHRhSUk3V1FWTjFaWmQxZFBFdE5qd1I4VWRFRzBsUExJbTN2ckJVM2M3cW1Bc1ZVeGRueV9KM0U3R056Q21mY21iektPc2pNTGUxU094SEl1ZTYzM2c?oc=5",
+      "summary": "田湾核电7号机组正式具备商运条件 中国科技网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T02:08:13Z",
+      "lang": "zh",
+      "t": "Tianwan Nuclear Power Unit 7 Officially Ready for Commercial Operation - China Science Daily"
     },
     {
       "title": "Tech megadonor Chris Larsen calls for ban on self-improving AI - Politico",
@@ -1358,7 +1347,7 @@
     {
       "title": "央视财经 | 1428家“小巨人”！山东专精特新企业何以成长壮大？ - 山东省工业和信息化厅",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xcHBnSUFERFZyYTFTRENtWURTY2JkYzAtU3VyTTBtT1ppVU9TNU5TeldoQmZPRm1DUERWNkpJSTRTTWtwN3BPSnp5MkVkNTBtdmZmX05kNkRhMmxoU2w2SVNQM1RnYUZVVjFnUEJ0YkRnUQ?oc=5",
-      "summary": "央视财经 | 1428家“小巨人”！山东专精特新企业何以成长壮大？ 山东省工业和信息化厅 五届在南、首度向北：这次“小巨人”大会为何选择山东？ 凤凰网山东 2026专精特新中小企业发展大会在山东济南举行 新浪网 中小企业智转大模型发布，专精特新企业转型有了新向导 Sohu 高新优品接入国家级推广通道，全国高新区这次将目光投向济南 Sohu",
+      "summary": "央视财经 | 1428家“小巨人”！山东专精特新企业何以成长壮大？ 山东省工业和信息化厅 五届在南、首度向北：这次“小巨人”大会为何选择山东？ 凤凰网山东 2026专精特新中小企业发展大会在山东济南举行 新浪网 中小企业智转大模型发布，专精特新企业转型有了新向导 Sohu 政策红利持续释放，中信建投崔登辉详解并购重组实操“路线图” Sohu",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
@@ -1378,17 +1367,6 @@
       "t": "The three major A-share indices opened higher, with the ChiNext Index rising 0.68% - DongCaiJing"
     },
     {
-      "title": "Quantum-Si, Absea Partner To Train AI For Protein Sequencing - Quantum Zeitgeist",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkJqZ19PUm1NbnpqVi1pZERhUkY1eHZuZU5YUnE3QVhaTlRSUUVuMmhKY3A3Qnc4MzZTNzJWSjBnTUxQNDhJV2hXRi1uMUl0OEI2NG5jb01TTktaTmg3UEh1OWh5TzFDQ3Z3NmRsNE53TlJZR1REd2FsRDk2NEN1WQ?oc=5",
-      "summary": "Quantum-Si, Absea Partner To Train AI For Protein Sequencing Quantum Zeitgeist",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "country": "US",
-      "published_at": "2026-12-02T01:32:25Z",
-      "lang": "en",
-      "t": "Quantum-Si与Absea合作训练用于蛋白质测序的AI - Quantum Zeitgeist"
-    },
-    {
       "title": "Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom",
       "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
       "summary": "Billionaire investor gave shareholders his best business advice in his pithy annual letters – here’s a pick of his sharpest tips Warren Buffett, investor and philanthropist, dies aged 96 Warren Buffett, the billionaire investor who died on Tuesday aged 96, entertained and educate",
@@ -1398,6 +1376,17 @@
       "published_at": "2026-12-02T01:31:11Z",
       "lang": "en",
       "t": "用现金支付和“裸泳”：沃伦·巴菲特的智慧箴言"
+    },
+    {
+      "title": "稀土永磁板块午后掀起涨停潮 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96RUVDRE5pUkRpWjFQRnJwam9Hd1lzdl9nWjNqUGo1RkIyaHpieDFrRmM1emluaGhtTU8tMDZQaERPYVVRaHNLTmVLaFBtNl9vWUE2emhHYWlteE0wTlhRSg?oc=5",
+      "summary": "稀土永磁板块午后掀起涨停潮 ThePaper.cn 稀土永磁概念震荡回升 中科磁业涨超10% 新浪网 稀土缺口预测上调之后 定价权正从矿端移向订单端 同花顺财经 稀土股异动，千亿龙头股，直线涨停 凤凰网财经 异动快报：盛和资源（600392）12月1日14点7分触及涨停板 Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T01:30:56Z",
+      "lang": "zh",
+      "t": "Rare Earth Permanent Magnet Sector Hits Daily Limit in the Afternoon - ThePaper.cn"
     },
     {
       "title": "220家公司获机构调研（附名单） - 凤凰网财经",
@@ -1411,6 +1400,17 @@
       "t": "220 Companies Undergo Institutional Research (List Included) - IFeng Finance"
     },
     {
+      "title": "Fascinating: AI Expert Explains What Star Trek Teaches Us About AI - Georgia Institute of Technology",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORU1Vd1dRckhIcnF3YjRPZ0VoUDhiY2hFWW9ZVXE5WE95c2xORG5SY1FDajAwUnk1NEJmdmtCa09sRVhySHd0amU2S0hNR01INlg0eGl1YXItU2dfMl9MUG8xREZQTkRIN3AzTjJ0RUFpXzEyU3RtT2JoSW5QUkFqajBua3gyY2FZRU5GaXFFWmY3aVFWYU1WYmRMVVdaNHJkTmNIeHd1bTFBSmZ2ZWc?oc=5",
+      "summary": "Fascinating: AI Expert Explains What Star Trek Teaches Us About AI Georgia Institute of Technology",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T01:22:44Z",
+      "lang": "en",
+      "t": "引人入胜：人工智能专家阐述《星际迷航》带给我们的人工智能启示——佐治亚理工学院"
+    },
+    {
       "title": "Kernel Raises $60 Million to Help AI Agents Make Payments - PYMNTS.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVd6V3VDcm41bFZYeXFtb2MtaTA3dTlvcHlPOGFtWHhiN3VIYkRpRExIaWt1NXNoU3RNdXZRcGR1bV9NR1VCbjFnMzhaamlvb1EzalFqQUNFYUxFZ0FKQnh2S056T0c4bHc2S1dZMW5IMmFVVU1raVpnd0hiTUNkT2RIaGFndEpkWlNTVjNPNjFmdFdITGNJLW5VNUZjNUVXZzF0X0FuYlNRbVU4cGJMbXhHeHo?oc=5",
       "summary": "Kernel Raises $60 Million to Help AI Agents Make Payments PYMNTS.com",
@@ -1422,26 +1422,48 @@
       "t": "Kernel筹集6000万美元，帮助人工智能代理进行支付 - PYMNTS.com"
     },
     {
-      "title": "The FCC Just Gave SpaceX the Green Light to Launch 1 Million Orbital Artificial Intelligence (AI) Data Centers Into Space. Is SpaceX Stock a Buy Right Now? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQVFY5dHpxdnM0dHBjQzNFMndyaG9SWFNSVzBaWFdSSHY0QjhxbDlVU20tS29DaDkwc0lPQXdnY3VsTXlCRVZOQV9GUkNLUDZSdnJiTjRrODE5TTQ3b3FwWHhfenJEZEFIbU1GRmd3eldVaFNDTFRQU3d6cXp1ZmpwX1U5ZDIza3VEeWxlRzJVT0pub1pGUGZibnN3WG0zZlNqTVg0M2tMQlJLYTNZdEZKMHotMDZHUEdnbGxYTmNFQnIyUVhTUUx6Yjc2SGlueUxZaF80VGhTOEFfNTBmSDBqRVdBTnZCaUlfelAxWVNOdEtGNDFnQkV6Wkh2MkdLcVJaME5kS080bC1mMTZZWk1URl9qYlBCOHNQUHVLRUJnOUxBc3lEb0JUbWdqdERzcy1FOWVGVGg2dm5DQnpCbEhPTHhCRTBJZ1d2OTkzVWZURQ?oc=5",
-      "summary": "The FCC Just Gave SpaceX the Green Light to Launch 1 Million Orbital Artificial Intelligence (AI) Data Centers Into Space. Is SpaceX Stock a Buy Right Now? The Globe and Mail",
+      "title": "Technology experts weigh in on self-replicating AI running on devices - Northeastern Global News",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMFNwMlBObEhNWGVKN091QkZiT1ljanRxOHozZTZ5RHNEd2lvbG00MEFpMTR5RHRGaUlySDNqdVQ1ZkI0UzgtdTJ3aU1pZExDY1lUQ0pmZ2k3anhoZmlYLWJNbUtJRGtIbkxueUN5Sll2SmFURU1QQlB4ekc?oc=5",
+      "summary": "Technology experts weigh in on self-replicating AI running on devices Northeastern Global News",
       "source": "Google News AI",
       "category": "人工智能",
       "country": "US",
-      "published_at": "2026-12-02T01:12:33Z",
+      "published_at": "2026-12-02T01:17:34Z",
       "lang": "en",
-      "t": "美国联邦通信委员会 (FCC) 刚刚批准 SpaceX 将 100 万个轨道人工智能 (AI) 数据中心送入太空。现在是买入SpaceX股票的好时机吗？- 《环球邮报》"
+      "t": "技术专家对在设备上运行的自我复制人工智能发表看法 - 东北大学全球新闻"
+    },
+    {
+      "title": "期市早盘开盘，国内期货主力合约多数上涨 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uT05pYjA1c2Y3QU9Qa3RHM3lTbnU0ZkYwX0kyVlViSXFpZE0yakx3a2VsWDNDWDBCcUJrS2RNMDlDSllXSDlReHJRcmQwbzhyd3A2dndpclFJYjgwV3c?oc=5",
+      "summary": "期市早盘开盘，国内期货主力合约多数上涨 同花顺财经 商品期货早盘收盘 新浪网 期货午评：霍尔木兹海峡封锁引爆化工！甲醇暴涨超4% LPG狂飙近4% 同花顺财经 【今日盘面线索·12月1日复盘】成本需求共振驱动！甲醇涨超5%触底反弹，红枣下挫触及纪录低点 金十数据 生猪期货涨停！生猪产能加速去化叠加猪粮比跌破4.0关口，养殖板块景气底部企稳 Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "country": "CN",
+      "published_at": "2026-12-02T01:09:45Z",
+      "lang": "zh",
+      "t": "Futures market opens higher in the morning session, with most domestic futures main contracts rising - DongCaijing"
     },
     {
       "title": "美联储加息预期全面引爆！10年期美债收益率重新升破5% - 财联社",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93S3lQdENSRmZ5Y0RSTW94VW5QRmJMNFBLcEJXR0VtWnBzQkc4SFMtRHZsRzRSSG1aMS1TUjl1eWROcm9EbDNRdg?oc=5",
-      "summary": "美联储加息预期全面引爆！10年期美债收益率重新升破5% 财联社 美国10年期国债收益率升破5% 风险资产反弹叠加油价上涨 新浪财经_金融信息服务商 美联储加息预期全面引爆，10年期美债收益率重新升破5% 凤凰网财经 油价、美债收益率齐涨，美股为何“无动于衷”？市场逻辑正在改变-市场参考 金十数据 摩根资管：美联储加息前 目前美国债券市场“好得不能再好” Sohu",
+      "summary": "美联储加息预期全面引爆！10年期美债收益率重新升破5% 财联社 美国10年期国债收益率升破5% 风险资产反弹叠加油价上涨 新浪财经_金融信息服务商 油价、美债收益率齐涨，美股为何“无动于衷”？市场逻辑正在改变-市场参考 金十数据 摩根资管：美联储加息前 目前美国债券市场“好得不能再好” Sohu AI交易反弹动能减弱，美股期货回吐涨幅，纳指期货基本持平，油价与美债收益率同步走高 雪球",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
       "published_at": "2026-12-02T01:06:11Z",
       "lang": "zh",
       "t": "Expectations of a Federal Reserve interest rate hike have fully ignited! 10-Year U.S. Treasury Yields Rise Above 5% Again - CaiLianPress"
+    },
+    {
+      "title": "Rhode Island small business owners explore ways to use AI at Meta's summit - WLNE-TV (ABC6)",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdDUySVUtM0ZDWW5wU0V1Qm5VcXc2bnJYblliaXJDVFBVWVp6VENDQ3lwVU84QlFYeTRfQV83RVBUaXJ1SnhLWnJ1Tkdqck1WVFhVeXcwYXlSQ05fbEczX3VlNDFRUDI2Zm1RUzVnT2lfUWwyMDB5TDQtSmJOcy1IMUxEWlI3X0F6ZUVKalI5Y1FRMmVITnNRY0g4Z295c3dkWGtkdVpNQTBGNlpxYlFodFN4bVN2RmVOX2JyMk5ucU5QbWZvTFFHUUFGVzNxS2dlT1YxSVktMURwemI0dG50cnJXZ1R4Qno2M0s0R3VUZmM3RmtNdXoybk9sSFRJbnZEaHl4RDljSQ?oc=5",
+      "summary": "Rhode Island small business owners explore ways to use AI at Meta's summit WLNE-TV (ABC6)",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T01:00:22Z",
+      "lang": "en",
+      "t": "罗得岛州小企业主在Meta峰会上探索使用人工智能的方法 - WLNE-TV (ABC6)"
     },
     {
       "title": "GTA 6 Graphics 'Downgrade' Put to the Test After Patch - Push Square",
@@ -1475,17 +1497,6 @@
       "published_at": "2026-12-02T00:57:29Z",
       "lang": "zh",
       "t": "The yen exchange rate once fell below the 160 mark. Will there be another intervention? - Nikkei Asia"
-    },
-    {
-      "title": "邵阳液压：购买资产并募资事项获深交所审核通过 - caiwennews.com",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1Q1pVdXZ4LWhNXzIzUlNpNy1fQUpXWUc5T2tWM24tbkhGV3k1WE1IRDBhNjg3eDRXYzRVVnp6THY4QlZ6ODMzWmRTVFNrUjlWSUJ4WllYX1JIbnla?oc=5",
-      "summary": "邵阳液压：购买资产并募资事项获深交所审核通过 caiwennews.com 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 财经",
-      "category": "财经",
-      "country": "CN",
-      "published_at": "2026-12-02T00:57:02Z",
-      "lang": "zh",
-      "t": "Shaoyang Hydraulic: Purchase of assets and fundraising approved by Shenzhen Stock Exchange - caiwennews.com"
     },
     {
       "title": "坚决杜绝食品“贴牌代工”出事就“甩锅”（政策解读·问答） - 中国共产党新闻网",
@@ -1534,7 +1545,7 @@
     {
       "title": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家 - IT之家",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YcTRsY01zRmkyZ2xyLUl1RVJPVUxsa04tOGtoQWhjaXpybFQyT01UTzBYcDh2YWdPMlhkZ1ZSOTIwSkJ1TkdYYXNRdkQ?oc=5",
-      "summary": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家 IT之家 6600家、超1.2万亿元！我国人工智能产业规模迈上新台阶 央视网 先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌 Sohu 智能经济如何落地？2026“人工智能+”产业生态大会上找答案 中国新闻网 聊诚评 | 人工智能+，场景比概念更值得深耕 鲁网",
+      "summary": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家 IT之家 先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌 Sohu 智能经济如何落地？2026“人工智能+”产业生态大会上找答案 中国新闻网 我国AI核心产业规模超1.2万亿元，企业数量超6600家 凤凰网科技 梨花文化CEO杨楠：享老服务需要以AI技术创新回应民生需求 Sohu",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
@@ -1543,9 +1554,20 @@
       "t": "China's core AI industry exceeds 1.2 trillion yuan, with over 6,600 companies - IT Home"
     },
     {
+      "title": "California AG Bonta calls for tough new AI laws - Politico",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0lBWVg1NER2UzdrNW9yNEw4eHdXQ3kxYklqcVRGMzRzSnFWb1FhbXNkVTQ0UGoyaU84SF95RVpGbVo0QWplMU4yTnowdVdPbGxpa1dkS1VkOEdHcmpWaDB0QkJfeFk5eDZPczYycF85WTlzU19KNmROMFhBSTVZOS1MNUs?oc=5",
+      "summary": "California AG Bonta calls for tough new AI laws Politico",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T00:39:00Z",
+      "lang": "en",
+      "t": "加州总检察长邦塔呼吁出台严厉的新人工智能法律 - Politico"
+    },
+    {
       "title": "甘肃省6家企业再登“中国企业500强”榜单 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcEpRNTAyOTJ3TkhsaHRVX3Utb3RNcUFDcUFaclF3bjhuXzBGSHZvRV9pZTdMeVVEdmdaTVJ0OUZXNlhVWnl2SnVIVm5CdHA1NnN5VEk3QUlYSWgxUHdGaDlBbVJUa19feElFMzEteGlNQ1NpSktyQ1Q3azFtYXJ1SXFMNEppSWp0QXR3?oc=5",
-      "summary": "甘肃省6家企业再登“中国企业500强”榜单 Sohu 2026中国企业500强出炉！北京76家上榜 北京市人民政府门户网站 2026中国企业500强揭晓 国家电网蝉联榜首 小米跃升21位 新浪财经 “500强”，关键强在哪里 Sohu 雅戈尔领跑，海天、得力新入围，宁波13家企业上榜“2026中国企业500强” 浙江新闻",
+      "summary": "甘肃省6家企业再登“中国企业500强”榜单 Sohu 中国企业500强榜单上，江西这些老面孔有什么新变化 凤凰网江西 2026中国企业500强揭晓 国家电网蝉联榜首 小米跃升21位 新浪财经 “500强”，关键强在哪里 Sohu 2026中国企业500强，无锡7家企业上榜！ ThePaper.cn",
       "source": "Google News 财经",
       "category": "财经",
       "country": "CN",
@@ -1598,6 +1620,17 @@
       "t": "Google Messages 设置在 Android 上将进行全面重新设计 - 9to5Google"
     },
     {
+      "title": "Huntington University receives $5 million grant from Lilly Endowment Inc. for artificial intelligence (AI) programs - The Huntington County Tab",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaVdEWU5lZnF4ZWxtaEc3N3FkYzczYWdqc2ZDTEdFNC1DY3I5ZUV0Z1YybllrY2ZfbktHUDFuZU9lc1daODkxZmNVRzBST1ZPR1NScDkxZ3pHOXRwcGRTRzJlNWN5NXFpWnl5Y2p2ZWs2TkwyN0syMWxOWEc0OHJqN0xuS3kxb0QycEhVOEtaWi1ieDVxQU56UnZrcjV0RVJ1TDJsZE9yaUFfSzM2NjNld2tldTZyajJiMFRZZHkxaGNnMExQOWpFcjV4ZHFCeGt5QXBEMXpjZkFpN2VLMVctSGhEOXpqTmkyTGVrVVhYWTV2a2xWaUpSSElB?oc=5",
+      "summary": "Huntington University receives $5 million grant from Lilly Endowment Inc. for artificial intelligence (AI) programs The Huntington County Tab",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T00:19:57Z",
+      "lang": "en",
+      "t": "亨廷顿大学获得礼来捐赠基金会（Lilly Endowment Inc.）500万美元的资助，用于人工智能（AI）项目 - 亨廷顿县报"
+    },
+    {
       "title": "快讯：纽约汇市日元汇率贬值至160.76至160.86区间 - 共同网",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NZGFfNEVaVjlSMi1fZ0xKeTFqRUw2M0FhanFyeTRkOTFGQWtzblphM3NpbXlMN2Rhbm50ZV9WUW9UUUlVdHVTRGtpOFFtOERwSnF5N1ZmUQ?oc=5",
       "summary": "快讯：纽约汇市日元汇率贬值至160.76至160.86区间 共同网 早盘受挫！铠侠股价下跌12%，调查称日经指数明年或将上涨 Sohu 人工智能乐观情绪提振日本股市上涨 Moomoo 快讯：日本众院表决通过旨在削减比例代表31席的改革法案 共同网 日股11月30日收涨2.32% 日经225指数报60070.75点_公司新闻_财经 证券之星",
@@ -1620,15 +1653,15 @@
       "t": "People's Bank of China Announcement No. 30 [2026] - Government-Enterprise Communication - Hunan Provincial People's Government"
     },
     {
-      "title": "英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业 - IT之家",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Wb0pYbV9rT0dfYzVRVTQ2S2YtdFBHTWNTaXZSSEpBTkJ3aDByOVIwejVPWWMwQnpOc1EzT2J1UmlTZzVMTFdVYzV5RE0?oc=5",
-      "summary": "英伟达推出 AI 智能体“安全带”，OpenShell 免费开放给行业 IT之家 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 财经",
-      "category": "财经",
-      "country": "CN",
-      "published_at": "2026-12-02T00:07:56Z",
-      "lang": "zh",
-      "t": "Nvidia Launches AI Agent \"Safety Belt,\" OpenShell Available to the Industry for Free - IT Home"
+      "title": "‘A tool in human hands’: 4 US bishops reflect on AI, with insights from the faithful - OSV News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmNFdmVEVVdaSUdfTjZxM1p5QUFGSTBWWFdIekVYaDJjZXNsdHh3TDZCNFJSMG1jQW9NOVdZakRMbWVEc1MzUF9Ja0FDdThMcEY2ZXUtSkt0THlsN1pWRHNIS0luVzBsd3Y0QmpEWE9NbXI5UVNZTnJ3bE5JeXVOMnFUcU5sZFNfbms1a3JqQjBNdTMtalBza3o3N2puNU5JMTAtQ3J1YUY?oc=5",
+      "summary": "‘A tool in human hands’: 4 US bishops reflect on AI, with insights from the faithful OSV News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T00:12:35Z",
+      "lang": "en",
+      "t": "“人类手中的工具”：美国四位主教借鉴信众的见解，思考人工智能问题 - OSV News"
     },
     {
       "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
@@ -1664,26 +1697,15 @@
       "t": "Fitbit、Apple Watch和其他睡眠跟踪器的准确性可能会让您大吃一惊 - Engadget"
     },
     {
-      "title": "耐克关闭天猫官方折扣店 收紧线上销售渠道 - 大紀元",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UekRXaG50cGRCdDFZamNCQ1M5SHJOb2U4eGhVeTYybTZRVnZsVXUyRUVCekUtVlFWcjVpb053dUMxYVJwOU5HbTFtdmNTeDY4OXZLTGlmd0dKTmx4ekw2Qg?oc=5",
-      "summary": "耐克关闭天猫官方折扣店 收紧线上销售渠道 大紀元 不能“捡漏”了！耐克线上奥莱突然宣布闭店 新浪财经 SK海力士：尚未决定今年内在美国俄亥俄州启动DRAM工厂建设 36氪 知名品牌宣布关店，将不再接受新订单！年销量超40万，多渠道今后全面收紧 Sohu 耐克中国渠道再调整：滔搏、宝胜之后，官方outlets店也将闭店 市场策略大转变 中华网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "country": "CN",
-      "published_at": "2026-12-01T23:39:00Z",
-      "lang": "zh",
-      "t": "Nike Closes Official Tmall Discount Store, Tightens Online Sales Channels - The Epoch Times"
-    },
-    {
-      "title": "英伟达发布太空版Vera Rubin系统Kyber Galaxy 明年将进入近地轨道 - 驱动之家",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DYWloUU9DbmxZRlNTMDRnWGN1NGhWRDFHZmxYVWdxMDdoa3l2Q0JRbGk4M3ZmakgxRGR1dy00SHZrQTdJZmlrZ3BuWFJzWkgzeGdIZmlySGU?oc=5",
-      "summary": "英伟达发布太空版Vera Rubin系统Kyber Galaxy 明年将进入近地轨道 驱动之家 黄仁勋在闭门问询中错过GTC 新浪财经 黄仁勋马斯克达成宇宙级合作！NVIDIA CPU要上天了 驱动之家 携手SpaceX打造太空数据中心，英伟达密集披露多项业务进展 ThePaper.cn 英伟达：美国工厂复苏实现人机协同 凤凰网科技",
-      "source": "Google News 财经",
-      "category": "财经",
-      "country": "CN",
-      "published_at": "2026-12-01T23:11:00Z",
-      "lang": "zh",
-      "t": "Nvidia Launches Space Version of Vera Rubin System, Kyber Galaxy, to Enter Low Earth Orbit Next Year - MyDrivers"
+      "title": "Letter: Is artificial intelligence truly worth the cost? - LimaOhio.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUWxVbmw3VEM1dVI5ZUNFWmNUX3ZzTVBfZC1UMERsVWwwYkNVOHBZX2NKZzAwRmNHZm9pc1FrdG1YYWJhQXhlbXVOTVpsRll5WWlKZ05Za21wckRxQ0o0VklnRENoV0NDN3hkeDNFTWtsc1YtTXltZGpEbTJLZjdDZU1Bd3o3Wm1nUGFHNUhlMnNRTVNvM1RVRnREd3hNX2Yw?oc=5",
+      "summary": "Letter: Is artificial intelligence truly worth the cost? LimaOhio.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "country": "US",
+      "published_at": "2026-12-02T00:00:00Z",
+      "lang": "en",
+      "t": "来信：人工智能真的物有所值吗？- LimaOhio.com"
     },
     {
       "title": "Lampard praises 'invaluable' match-winner Thomas-Asante",
@@ -2115,17 +2137,6 @@
       "t": "焦点：北爱尔兰在友谊赛中击败希腊"
     },
     {
-      "title": "Intel's Single-Tile \"Nova Lake-S\" CPUs to Feature New 250 W Power Limits - TechPowerUp",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXUxRFBWMV9aeFdaNERuTVdJdWRZc1RfcnpXclRWRnBGbml0R20zVWh3RmlFMjE5aDRINEg4bDQtN2x0eDNsMmo4Tm45QThKZ0JOVVhSbzZwSUMtYmtjMnNvZ2F3QkZmdWx0NUxDbzRyZDFqX0ZRT1VFLVBOaTZWclNzNDI0bU9aRzNuNmRveGtobzNiSWFZN0VBVENzTGJkLWtneUtuSdIBrAFBVV95cUxNNW1NNGV0NFFoZEtjS1pZY0FlZHBJSEk4bGY4X2g2cDN3a2NqOWdIbWtjYmlDS0pWemEzd2xFYmFJNzBkSjhpRUp5THdpd0ltcmVGbEdldDYycGQ0RHFmVDA2c05tZG82RnhISjNJTTBBR0E1TjR4bGg2WU52WDJUQy1hZzB6SDUzRHFYNFg1OU5qV3lIVzdxalJhTEhYTjdZRkhBXzRKdHpqVU8x?oc=5",
-      "summary": "Intel's Single-Tile \"Nova Lake-S\" CPUs to Feature New 250 W Power Limits TechPowerUp Intel Posts First Teaser Video of Core Ultra Series 4 Processors TechPowerUp Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4 — chips are 'arriving soon,' expected to be revealed",
-      "source": "Google News 科技",
-      "category": "科技",
-      "country": "US",
-      "published_at": "2026-12-01T18:41:35Z",
-      "lang": "en",
-      "t": "英特尔的单片式“Nova Lake-S”CPU将采用新的250 W功耗限制 - TechPowerUp"
-    },
-    {
       "title": "Best Buy confirms Blu-ray discs are returning to most of its stores - Ars Technica",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHB6S3VoREZDaV9OMTB4MG80MHpQcU8yVkJZc21jYUtONUx0V1U3a2FvZTlwakhwelJiT2tqQUVNdm5EX3RMWFhndDdVUDlaVXBTako5MVZPcGtNR3d6d3FJcnpZN0lPdWZmWlE0X2E0eldFbnZaMjZCMkltSVdVSzdwUC1mQlJaOTRHRTQ5b2ZZZTIwNFZycEpyYndtS2R2WmxVaWpFY25NMzMyelpxQmdxWQ?oc=5",
       "summary": "Best Buy confirms Blu-ray discs are returning to most of its stores Ars Technica ‘The Odyssey’ Was Not a One-Off; Best Buy Putting 4K UHD Discs Back on Store Shelves Media Play News Best Buy is selling physical movies in stores again The Verge Best Buy puts 4K UHD discs back on s",
@@ -2258,6 +2269,17 @@
       "t": "英国首相表示，英国大使在基辅的官邸因“鲁莽的俄罗斯袭击”而受损——事件经过"
     },
     {
+      "title": "Intel's Single-Tile \"Nova Lake-S\" CPUs to Feature New 250 W Power Limits - TechPowerUp",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXUxRFBWMV9aeFdaNERuTVdJdWRZc1RfcnpXclRWRnBGbml0R20zVWh3RmlFMjE5aDRINEg4bDQtN2x0eDNsMmo4Tm45QThKZ0JOVVhSbzZwSUMtYmtjMnNvZ2F3QkZmdWx0NUxDbzRyZDFqX0ZRT1VFLVBOaTZWclNzNDI0bU9aRzNuNmRveGtobzNiSWFZN0VBVENzTGJkLWtneUtuSdIBrAFBVV95cUxNNW1NNGV0NFFoZEtjS1pZY0FlZHBJSEk4bGY4X2g2cDN3a2NqOWdIbWtjYmlDS0pWemEzd2xFYmFJNzBkSjhpRUp5THdpd0ltcmVGbEdldDYycGQ0RHFmVDA2c05tZG82RnhISjNJTTBBR0E1TjR4bGg2WU52WDJUQy1hZzB6SDUzRHFYNFg1OU5qV3lIVzdxalJhTEhYTjdZRkhBXzRKdHpqVU8x?oc=5",
+      "summary": "Intel's Single-Tile \"Nova Lake-S\" CPUs to Feature New 250 W Power Limits TechPowerUp Intel Posts First Teaser Video of Core Ultra Series 4 Processors TechPowerUp Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4 — chips are 'arriving soon,' expected to be revealed",
+      "source": "Google News 科技",
+      "category": "科技",
+      "country": "US",
+      "published_at": "2026-12-01T17:39:55Z",
+      "lang": "en",
+      "t": "英特尔的单片式“Nova Lake-S”CPU将采用新的250 W功耗限制 - TechPowerUp"
+    },
+    {
       "title": "Sir Michael Caine: A life on the big screen",
       "link": "https://www.bbc.co.uk/news/videos/cmde1697xx0lo?at_medium=RSS&at_campaign=rss",
       "summary": "Caine's films - from The Italian Job to Alfie and Batman - helped cement him as one of Britain's greatest actors.",
@@ -2359,7 +2381,7 @@
     {
       "title": "Xbox finds a way forward for its Blade game and Arkane - The Verge",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sRlhCSXlCOGpzVWZEcDh3dmNFbnBEVEw4UXdQZFZ5OVJ0c0NvaEVVUFE2YjRRV2xZNDZPWTJFaEhfblJ6SUVzbWcyQmZpMGRhVkU3LTVpdWptWU1oQUZpX1MyLUVwRWxiaGZyWjU3V2Vqa1hYXzRidjBaUlhiZU0?oc=5",
-      "summary": "Xbox finds a way forward for its Blade game and Arkane The Verge Arkane and Marvel's Blade may dodge Xbox graveyard after all: Microsoft reportedly close to a deal Yahoo Xbox nears Arkane Lyon sale as Blade slips to 2028, The Verge reports Digg Marvel’s Blade Reportedly Moves to ",
+      "summary": "Xbox finds a way forward for its Blade game and Arkane The Verge Arkane and Marvel's Blade may dodge Xbox graveyard after all: Microsoft reportedly close to a deal Yahoo Arkane Could Have a Deal to Save Blade Insider Gaming Marvel's Blade: Microsoft abandons Arkane Lyon – release",
       "source": "Google News 科技",
       "category": "科技",
       "country": "US",
@@ -2786,17 +2808,6 @@
       "t": "胰腺癌关键药物供应在短缺后有所改善"
     },
     {
-      "title": "Russell Brand accuser speaks out to criticise use of rape myths in court",
-      "link": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
-      "source": "BBC Entertainment",
-      "category": "娱乐",
-      "country": "UK",
-      "published_at": "2026-11-30T22:09:54Z",
-      "lang": "en",
-      "t": "指控拉塞尔·布兰德的受害人发声，批评法庭上使用强奸神话"
-    },
-    {
       "title": "'Slopaganda' named Oxford word of the year 2026",
       "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
       "summary": "It describes low quality propaganda produced using AI and distributed online, said Oxford University Press.",
@@ -2850,17 +2861,6 @@
       "published_at": "2026-11-30T17:37:03Z",
       "lang": "en",
       "t": "哪位英格兰球员入选了Opta的秋季最佳阵容？"
-    },
-    {
-      "title": "Family calls for clinical trials 'sooner' after son's brain tumour death",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4gq9vxe21o?at_medium=RSS&at_campaign=rss",
-      "summary": "Robbie Frew from Larkhall died in October after being diagnosed with an ependymoma in 2021.",
-      "source": "BBC Health",
-      "category": "健康",
-      "country": "UK",
-      "published_at": "2026-11-30T17:13:11Z",
-      "lang": "en",
-      "t": "儿子死于脑瘤后，家人呼吁“尽早”开展临床试验"
     },
     {
       "title": "Ricky Hatton's son opens up on mental health struggles",
