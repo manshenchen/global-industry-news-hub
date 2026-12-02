@@ -599,7 +599,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-02T18:06:39Z",
       "total_article_count": 22,
@@ -710,7 +710,7 @@
       "id": "2026-12-03-c2d48e3b829ed584cb0e",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-01T23:21:05Z",
       "latest_published_at": "2026-12-02T06:30:00Z",
       "total_article_count": 7,
@@ -796,7 +796,7 @@
       "id": "2026-12-03-4bd14e774aae6071d23a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T03:17:24Z",
       "latest_published_at": "2026-12-02T10:39:59Z",
       "total_article_count": 5,
@@ -1041,12 +1041,12 @@
       "id": "2026-12-03-b4b2ab4cfeb9e7f2ff57",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T10:10:13Z",
       "latest_published_at": "2026-12-02T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 13
     },
     "2026-12-03-379ac9ddc0d4f1c54ed4": {
       "title": "江苏3项入选！水利部公布第一批重要水利遗产名单 - 紫牛新闻",
@@ -1116,12 +1116,12 @@
       "id": "2026-12-03-379ac9ddc0d4f1c54ed4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T08:02:51Z",
       "latest_published_at": "2026-12-02T09:36:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 16
     },
     "2026-12-03-8e48f0ffb5b746d4c4ec": {
       "title": "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure - The Globe and Mail",
@@ -1190,12 +1190,12 @@
       "id": "2026-12-03-8e48f0ffb5b746d4c4ec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T07:45:01Z",
       "latest_published_at": "2026-12-02T08:10:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 18
     },
     "2026-12-03-aac058eeb4c12caa2971": {
       "title": "中国空间站第十一批科学实验样品顺利返回 将开展哪些研究？ - 华龙网",
@@ -1413,12 +1413,12 @@
       "id": "2026-12-03-a748436c7d4a37fe3c7a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-01T23:26:47Z",
       "latest_published_at": "2026-12-02T01:27:20Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-03-1943b3c92e83c73f554f": {
       "title": "Dan Walters: Artificial Intelligence Fears and Profits Play Yin-and-Yang Roles in California Politics - Noozhawk",
@@ -1432,12 +1432,13 @@
       "published_at": "2026-12-02T17:30:00Z",
       "lang": "en",
       "t": "Dan Walters:人工智能恐惧与盈利 扮演加州的阴阳角色-诺兹霍克",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Lompoc Record",
         "Noozhawk",
-        "San Mateo Daily Journal"
+        "San Mateo Daily Journal",
+        "Santa Maria Times"
       ],
       "articles": [
         {
@@ -1463,6 +1464,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Lompoc Record"
+        },
+        {
+          "title": "Artificial intelligence fears, profits play yin-and-yang roles in CA politics | Dan Walters - Santa Maria Times",
+          "t": "人工智能恐惧,利润在CA政治中扮演阴阳角色 丹·沃尔特斯-圣玛利亚时报.",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQaW1TN1dPMjBPZHFfTHB5NVkxekp0bG1oZHBTcVRfMnZ3WkllWjU0T0JFeDVIOGdJWlk2b19iWXJQTFhFUDVneGl4X3FuRGVCRGVjQk1hNzRNYW1hVnRXeXV6U3FINHdXWHduODhvYjJ6eEFFQnQxV29mNDdEZFJqSHdsRW1iaTc0eGpVX0VTZXh6ZHlCUzJjaEg0OHV2Vks2TGtXUDhMbVVoTDU5Qml4czBPTVJVd1o1MXI0UGN5S2k2OGJJUGttaXBSY1Y0elJ1aGh3NkpqWFc2V2cwNUdObHhLeDNRbmNLTE45aVNySDFpRXRYTE5DcUhVVkZFOUJOVXhKR29SdWkzUEtpUl9nUjBpSHNQMm8tbVY3Q29YVC1ydXUtY19LNUJQcEY0d9IBswJBVV95cUxOWUMtbUFMUGtjc0lRcTdlblVlWXdsM3o4aXlOVnlkeGcyUVFjMFgwWHNhenBNUDM2Y09xenNmalNPRTdlLUhJRnBXaUN6WkhfUGVDS3ViOUQxcnV1bEN3YlZsN2VzWkhWeTF0SFhKS3I1YXBxYkZJQ1VMcC1fT2JUc3NnT1RrZFR1N0l4YnlOZWd2OHNOUEtxQTVvNzNPUEZGcjRGaWhFMm9rY21rekZvVnJvVlRQdkJHZEJxeWlnTjVneEg4QkJ0aXRRcmpVVXduRUdBUzBiMUxVTFpfcVRZZ1ZCWWFrbDN1NHZnQk1ZeThoSWVGd2lqU0h1dlQ4NjM5R1BVU2x6ZFF1SWVjT2tETjBpbkN4RFdIOWhRYmhPblhrM2oyYVNrbUpIeUNFTWtxQ0NB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://santamariatimes.com",
+          "published_at": "2026-12-02T14:30:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Santa Maria Times"
         },
         {
           "title": "Artificial intelligence fears and profits play yin and yang in California politics | Columnists | smdailyjournal.com - San Mateo Daily Journal",
@@ -1524,12 +1537,12 @@
       "id": "2026-12-03-1943b3c92e83c73f554f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-01T22:09:24Z",
       "latest_published_at": "2026-12-02T17:30:00Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
-      "rank": 19
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 11
     },
     "2026-12-03-5375a94cb74cb01466d3": {
       "title": "国新办举行《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书新闻发布会 - 新华网",
@@ -1619,12 +1632,12 @@
       "id": "2026-12-03-5375a94cb74cb01466d3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T02:02:31Z",
       "latest_published_at": "2026-12-02T06:56:15Z",
       "total_article_count": 6,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-03-8a41423bb95c6da80c36": {
       "title": "2026年12月2日外交部发言人毛宁主持例行记者会 - zm.china-embassy.gov.cn",
@@ -1726,6 +1739,7 @@
           "t": "据吉姆·克莱默（Jim Cramer）称，这只人工智能（AI）股票是人工智能交易的关键（提示：不是英伟达） -  雅虎财经",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFlLVlNVTBWWHpveV9zRXJ1X0RtVXlTZF92elB5cENRU1l1a0NHSDI0YS10aGRVaWh4TGswdllxMGhLM2ZvbWJBVEN0aGM5ZXFPZFNfZFJKNlMwY0xwd21BeEdfSHU2ak50UkJVRjVyZEdIaElrSjJSOHAycHRzdTNwbG9jWlpMckszNWFkZzh5bUUwbUZyelBXbkg3QTdIQ2c?oc=5",
           "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
           "published_at": "2026-12-02T10:35:02Z",
           "lang": "en",
           "country": "US",
@@ -1737,6 +1751,7 @@
           "t": "吉姆·克莱默认为，这只人工智能（AI）股票是人工智能交易的关键（提示：不是英伟达） - 纳斯达克",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjFKZWJOZVFBekh5cmV5WXRhRmJET1BTWHJiVmdpeU5qRFg4Uy12UkZZRzFTR0E0TGtBLVZYaDhtSTg2cjNGQnhzYy16djR0S2kwRXJnMlRPU1pLWFlnOGQyUW84RUUzTFZ2cEdrZ2FxOVBlSm02Z2xzREZCRWdtSlFRYXV4TTlvOVBWWEQxYzZodmZfNWd0b3dnVUJ4Yno4N2tYVHJGSzhCMjlqcDNneGZ0WUtRem9OTXc?oc=5",
           "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
           "published_at": "2026-12-02T10:35:00Z",
           "lang": "en",
           "country": "US",
@@ -1748,6 +1763,7 @@
           "t": "吉姆·克莱默认为，这只人工智能（AI）股票是人工智能交易的关键（提示：不是英伟达）- The Motley Fool",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORUZDampydHZkV3FMazVsYVMwSld1UFV6cEozZTU0MTl2RG1HODFYemJUbDlqVW9kY2tHZEFjRXFVTFV0RUtxYUhGZ3AzTDNGZXNyM2xrbjBNSUlBR1hRUFpsRGh0cjlsMEU2QnZiVExVUVc3YzkyRi1pbmJzNUxzZjBmYWxXMjRhTkJoUjRKUXpDbXdOSFcyZXdLU2toamRrTWZzN3hfc3UzQ0hQNUtCN1VjVlE0QlZOOFd1NGZ4N0Z0dU14Wi1iaUV1WWRBa253Nm5SaWZJRWwtMXBnc2tJMmQxT0c2UDA?oc=5",
           "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
           "published_at": "2026-12-02T10:15:02Z",
           "lang": "en",
           "country": "US",
@@ -1758,12 +1774,12 @@
       "id": "2026-12-03-5aefebafb725da7c029f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T10:15:02Z",
       "latest_published_at": "2026-12-02T10:35:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 15
     },
     "2026-12-03-c70a5b075736924bcaba": {
       "title": "云南元阳“4·30”较大道路交通事故调查报告公布 - 新华网",
@@ -1952,23 +1968,38 @@
       "rank": 19
     },
     "2026-12-03-3e31d8262ec1b17981d8": {
-      "title": "习近平和彭丽媛同金正恩夫妇茶叙 - 中华人民共和国国防部",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tYzRSZHFJcmpaU1c4SGVsUm1sdnZsSUFwdGlBQ05CSm1wU1djMGF3a1F1RjVVakQzSFdXclJmV0E3Q1F6bkRFdDQ5ZGdkRGZ2dklIdGswYTFBdw?oc=5",
-      "summary": "习近平和彭丽媛同金正恩夫妇茶叙 中华人民共和国国防部 在Google 新闻上查看更多头条新闻和观点",
+      "title": "习近平和彭丽媛同金正恩夫妇茶叙 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yZVMyMUE1N2FvMEd2X01INVlOS1FMaTREWnRCOF9WN1BYT0x3Ykc0S1pUR3ZSYldILXU1WXdrcWhEMVFiVjhQNVlITjNqMXRnYVA3dlpwWnIwT3BkR3NMWFBZUDdKandOWkVMRTJJOA?oc=5",
+      "summary": "习近平和彭丽媛同金正恩夫妇茶叙 人民网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
+      "publisher": "人民网",
+      "publisher_url": "http://politics.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-02T08:27:20Z",
+      "published_at": "2026-12-02T22:17:00Z",
       "lang": "zh",
-      "t": "Xi Jinping and Peng Liyuan Have Tea with Kim Jong Un and His Wife - Ministry of National Defense of the People's Republic of China",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中华人民共和国国防部",
+        "人民网",
         "新华网",
         "财新"
       ],
       "articles": [
+        {
+          "title": "习近平和彭丽媛同金正恩夫妇茶叙 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yZVMyMUE1N2FvMEd2X01INVlOS1FMaTREWnRCOF9WN1BYT0x3Ykc0S1pUR3ZSYldILXU1WXdrcWhEMVFiVjhQNVlITjNqMXRnYVA3dlpwWnIwT3BkR3NMWFBZUDdKandOWkVMRTJJOA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-02T22:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
         {
           "title": "习近平和彭丽媛同金正恩夫妇茶叙 - 中华人民共和国国防部",
           "t": "Xi Jinping and Peng Liyuan Have Tea with Kim Jong Un and His Wife - Ministry of National Defense of the People's Republic of China",
@@ -2006,12 +2037,12 @@
       "id": "2026-12-03-3e31d8262ec1b17981d8",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-02T16:31:15Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T05:48:48Z",
-      "latest_published_at": "2026-12-02T08:27:20Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "latest_published_at": "2026-12-02T22:17:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
     },
     "2026-12-03-adf533de4037b86d0bc0": {
       "title": "中东地缘紧张刺激国际油价显著上涨 - 中国能源新闻网",
@@ -2083,12 +2114,12 @@
       "id": "2026-12-03-adf533de4037b86d0bc0",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:46:18Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T04:04:38Z",
       "latest_published_at": "2026-12-02T10:37:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-03-12bd29f05070a43910c3": {
       "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China - Yahoo Finance",
@@ -2293,12 +2324,12 @@
       "id": "2026-12-03-f6786c468eeb0f9ca6c9",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:16:05Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T16:14:02Z",
       "latest_published_at": "2026-12-02T16:47:23Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 12
     },
     "2026-12-03-cfd43040b6e60d26fced": {
       "title": "AI companies will likely come under EU financial supervision, regulators say - The Mighty 790 KFGO",
@@ -2386,7 +2417,7 @@
       "id": "2026-12-03-cfd43040b6e60d26fced",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:46:07Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T17:23:09Z",
       "latest_published_at": "2026-12-02T18:22:30Z",
       "total_article_count": 5,
@@ -2492,7 +2523,7 @@
       "id": "2026-12-03-eaabbf1f5547eed84479",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T17:21:13Z",
       "latest_published_at": "2026-12-02T17:25:27Z",
       "total_article_count": 6,
@@ -2502,13 +2533,13 @@
     "2026-12-03-5149b788499e7b16487d": {
       "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein - tagesschau.de",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CbzNHbTNHNnpTNnBNV0lyc01JOXAtYUVMOWNnY0hfeE1iNnQ0V3RINW42YUxyT0Y4ODIwYzZtWTBUR3FlNFNURmV2TkZoZWdBdHdWS200aF9kNkxQMTd4emhOQW1qcjZPb3Z6TGlReDNhcjQxak1ZTTZYOA?oc=5",
-      "summary": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein tagesschau.de Russische Drohne schlägt vor deutscher Botschaft in Kyjiw ein Spiegel Ukraine-News im Ticker: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab RND.de Kiew: Russische Drohne stürzt nahe deutscher ",
+      "summary": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein tagesschau.de Ukraine: Russische Drohne schlägt vor deutscher Botschaft in Kyjiw ein Spiegel „Bewusster und hinterhältiger Terror“ Deutsche Botschaft in Kyjiw bei russischem Drohnen-Einschlag beschädigt Tagesspiegel Ukr",
       "source": "Google News 德国",
       "category": "头条",
       "publisher": "tagesschau.de",
       "publisher_url": "https://www.tagesschau.de",
       "country": "DE",
-      "published_at": "2026-12-02T16:43:00Z",
+      "published_at": "2026-12-02T21:28:00Z",
       "lang": "de",
       "t": "俄罗斯无人机在德国驻基辅大使馆前出击-tagesschau.de",
       "source_count": 4,
@@ -2596,7 +2627,7 @@
       "id": "2026-12-03-5149b788499e7b16487d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T14:47:00Z",
       "latest_published_at": "2026-12-02T21:28:00Z",
       "total_article_count": 6,
@@ -2810,9 +2841,10 @@
       "published_at": "2026-12-02T20:16:41Z",
       "lang": "en",
       "t": "曾任WH顾问警告黄’的命运,",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
+        "13WHAM-TV",
         "KATU",
         "KATV",
         "KBOI",
@@ -2858,6 +2890,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KFOX"
+        },
+        {
+          "title": "Former WH advisor warns Huang’s fate could sway investors and US edge in AI race - 13WHAM-TV",
+          "t": "前WH顾问警告黄某1的命运会动摇投资者和美国在AI赛事中的优势-13WHAM-TV.",
+          "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPc18zTFBCN0c3U1pHbjNscll6SDhTM3NlZy10RF9kU29Nb0Jkd0NqUUhqTUFLQ19SOWh2dGRaODlPV3BiM3ZfTUlDTDJZLWdtU1VRcG5iVFFnZl9OZEM2QnZGRDJkbF91bUVsVW91T3NSNVJ0Y2hmVTVoSlpzeFJDNC1ETjU2NFd4UmZKWmFBdlFmTURrQVM0Rmc5c0dJQkR3WnFzczJsTzNpUFQ0NjBQSFBRUFlfaVVoTG00Y2lLTGxXU2hXOGxuRF9DVWhwZ1UxTjl0MTFvQjJRUnM2ZXFYUWU4d3huOW9fZW1XVGpialpSa3lIOEpYWmQyUEo5Q1ZuZGZQajQ0UExYdG80Uk5tY1pRa3cyeDRPZGpvVVFlc2daTnItY2g4ZDZjYkhwbGRfSWxxYjF4Q2dJVFFKdEx5RmV2cFNmem9vOXI2WTIydnpaNTlQS0FDWlFUeTBQNU83UG9tY1pObkVMUzc0RFNQYkFMdUotYWdVbFdBdTlkRQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://13wham.com",
+          "published_at": "2026-12-02T20:12:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "13WHAM-TV"
         },
         {
           "title": "Former WH advisor warns Huang’s fate could sway investors and US edge in AI race - WEAR-TV",
@@ -2923,11 +2967,11 @@
       "id": "2026-12-03-4486e249da19e33dceec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T20:08:56Z",
       "latest_published_at": "2026-12-02T20:16:41Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
+      "total_article_count": 9,
+      "total_source_count": 9,
       "rank": 3
     },
     "2026-12-03-31d9d577c209c04338ff": {
@@ -3081,7 +3125,7 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-02T20:15:00Z",
       "total_article_count": 10,
@@ -3157,12 +3201,12 @@
       "id": "2026-12-03-19aad213d60719149e5e",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:16:15Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T07:27:29Z",
       "latest_published_at": "2026-12-02T09:09:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-03-601d13ec8f86c32df673": {
       "title": "Bernie Sanders calls AI a national emergency, urges bold action - Al Jazeera",
@@ -3250,7 +3294,7 @@
       "id": "2026-12-03-601d13ec8f86c32df673",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:31:25Z",
-      "last_ranked_at": "2026-12-02T23:01:39Z",
+      "last_ranked_at": "2026-12-02T23:16:18Z",
       "first_published_at": "2026-12-02T19:18:03Z",
       "latest_published_at": "2026-12-02T21:57:14Z",
       "total_article_count": 5,
@@ -3325,5 +3369,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-02T23:01:39Z"
+  "updated_at": "2026-12-02T23:16:18Z"
 }
