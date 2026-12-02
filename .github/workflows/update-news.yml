@@ -4,6 +4,13 @@ on:
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '!scripts/translations.json'
+      - 'requirements-translation.txt'
+      - '.github/workflows/update-news.yml'
 
 permissions:
   contents: write
@@ -15,17 +22,46 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+    env:
+      ARGOS_DEVICE_TYPE: cpu
+      ARGOS_PACKAGES_DIR: ${{ github.workspace }}/.translation-models/packages
+      TRANSLATION_BUDGET_SECONDS: '180'
+      PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-translation.txt
+      - name: Restore translation models
+        uses: actions/cache@v4
+        with:
+          path: .translation-models
+          key: ${{ runner.os }}-argos-${{ hashFiles('requirements-translation.txt', 'scripts/offline_translate.py', 'scripts/setup_translation.py') }}
+      - name: Install CPU translation dependencies
+        id: dependencies
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          python -m pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements-translation.txt
+      - name: Prepare offline translation models
+        id: models
+        if: steps.dependencies.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python scripts/setup_translation.py
+      - name: Report translation availability
+        if: steps.dependencies.outcome != 'success' || steps.models.outcome != 'success'
+        run: echo '::warning::Offline translation preparation failed. News collection will continue; missing translations will be retried on later runs.'
       - run: python scripts/fetch_news.py
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/news.json archive/ scripts/translations.json
+          git add data/news.json data/hotspots.json archive/ scripts/translations.json
           git diff --cached --quiet || git commit -m "chore: update news [skip ci]"
+          git pull --rebase
           git push

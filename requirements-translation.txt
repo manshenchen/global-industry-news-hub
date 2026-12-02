@@ -1,0 +1,5 @@
+# Install the CPU torch wheel from the official PyTorch index before this file.
+# Full Argos dependencies are retained even though title inference does not use SBD.
+torch==2.6.0
+argostranslate==1.11.0
+ctranslate2==4.6.0

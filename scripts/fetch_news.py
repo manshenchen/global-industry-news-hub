@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """Fetch RSS feeds -> data/news.json + append-only archive/YYYY-MM.json.
 
-Stdlib only. One feed failing never stops the run.
+RSS parsing uses the stdlib; optional offline models translate titles.
+One feed or translation failure never stops the run.
 Archive rule: merge by link, never delete old items, only add new ones.
 news.json holds the newest items only (per-category max 40, total max 300);
 archive/<month>.json keeps everything ever seen for that month.
 """
-import html, json, re, sys, urllib.parse, urllib.request
+import html, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from offline_translate import translate_title
+from hotspots import build_hotspots
 
 ROOT = Path(__file__).resolve().parent.parent
 FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text("utf-8"))
@@ -76,6 +79,8 @@ def fetch(feed):
             "title": clean(title), "link": link,
             "summary": clean(txt("description")),
             "source": feed["source"], "category": feed["category"],
+            "publisher": clean(txt("source")) or feed["source"],
+            "publisher_url": child(n, "source").get("url", "") if child(n, "source") is not None else "",
             "country": feed.get("country", "GLOBAL"),
             "published_at": dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "lang": feed.get("lang", "en"), "_dt": dt})
@@ -127,49 +132,25 @@ def merge_archive(all_items, now):
         ensure_ascii=False, indent=2), "utf-8")
     return counts
 
-def translate_title(title, lang):
-    """Translate one title with the free MyMemory API (no key).
-    en/ja/de -> Chinese, zh -> English. Returns the translated text,
-    or None on any failure / empty / identical result. Never raises."""
-    pairs = {"en": "en|zh-CN", "ja": "ja|zh-CN", "de": "de|zh-CN",
-             "zh": "zh-CN|en"}
-    pair = pairs.get((lang or "en").lower())
-    if not pair:
-        return None
-    url = ("https://api.mymemory.translated.net/get?q="
-           + urllib.parse.quote(title) + "&langpair=" + pair)
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=10) as r:
-            data = json.loads(r.read().decode("utf-8", "replace"))
-    except Exception as e:
-        print(f"  translate failed ({title[:40]!r}): {e}", file=sys.stderr)
-        return None
-    try:
-        if data.get("responseStatus") != 200:
-            print(f"  translate API status {data.get('responseStatus')} "
-                  f"({title[:40]!r})", file=sys.stderr)
-            return None
-        out = (data.get("responseData") or {}).get("translatedText", "").strip()
-    except Exception:
-        return None
-    if not out or out.lower() == title.strip().lower():
-        return None
-    return out
-
-def auto_translate_new_titles(final_items, limit=30):
-    """Translate titles missing from scripts/translations.json (newest
-    first, at most `limit` per run, one request at a time). New
-    translations are saved back into translations.json so they
-    accumulate and are not re-fetched next run. Returns
-    (added, failed). Failures leave the item untranslated."""
+def auto_translate_new_titles(final_items, time_budget=180):
+    """Translate missing non-Chinese titles offline within a CPU-time budget.
+    Successful results persist; remaining titles can resume on the next run."""
     p = ROOT / "scripts" / "translations.json"
     tr = json.loads(p.read_text("utf-8")) if p.exists() else {}
-    needed = [it for it in final_items if it["title"] not in tr][:limit]
+    seen = set(tr)
+    needed = []
+    for it in final_items:
+        if it.get("lang", "en") not in {"en", "ja", "de"} or it["title"] in seen:
+            continue
+        needed.append(it)
+        seen.add(it["title"])
     if not needed:
         return 0, 0
     added, failed = 0, 0
+    started = time.monotonic()
     for it in needed:
+        if time.monotonic() - started >= time_budget:
+            break
         out = translate_title(it["title"], it.get("lang", "en"))
         if out:
             tr[it["title"]] = out
@@ -179,8 +160,8 @@ def auto_translate_new_titles(final_items, limit=30):
     if added:
         p.write_text(json.dumps(tr, ensure_ascii=False, indent=2,
                                 sort_keys=True), "utf-8")
-    print(f"  auto-translate: {added} new, {failed} failed "
-          f"(of {len(needed)} attempted)")
+    print(f"  offline-translate: {added} new, {failed} unavailable/failed, "
+          f"{len(needed) - added - failed} deferred")
     return added, failed
 
 def apply_translations():
@@ -237,11 +218,28 @@ def main():
             it["_dt"] = datetime.strptime(
                 it["published_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     archive_counts = merge_archive(all_items, now)
-    auto_translate_new_titles(final)
+    # Include archive stories from the rolling window, not only the 300-item view.
+    recent = []
+    for path in sorted(ARCHIVE_DIR.glob("*.json")):
+        if path.name == "index.json":
+            continue
+        for it in json.loads(path.read_text("utf-8")).get("items", []):
+            dt = parse_date(it.get("published_at"))
+            if dt and now - timedelta(hours=24) <= dt <= now:
+                recent.append(it)
+    recent.sort(key=lambda it: it["published_at"], reverse=True)
+    auto_translate_new_titles(final + recent, time_budget=float(os.getenv("TRANSLATION_BUDGET_SECONDS", "180")))
     apply_translations()
+    translations_path = ROOT / "scripts" / "translations.json"
+    translations = json.loads(translations_path.read_text("utf-8")) if translations_path.exists() else {}
+    candidates = [{**it, "t": translations.get(it["title"], it.get("t", ""))}
+                  for it in all_items + recent]
+    (OUT.parent / "hotspots.json").write_text(
+        json.dumps(build_hotspots(candidates, now), ensure_ascii=False, indent=2), "utf-8")
     print(f"OK: {len(final)} items in news.json; archive: {archive_counts}")
     for f in failed:
         print("FAILED:", f, file=sys.stderr)
 
 if __name__ == "__main__":
     main()
+

@@ -24,13 +24,21 @@ JSON files — it never calls the media sites directly.
   title plus a small translation line underneath (Chinese for non-Chinese
   items, English for Chinese items). Translations start hand-written
   (`scripts/translations.json`), marked "translation, original prevails /
-  译文以原文为准"; since 2026-11-28 the fetcher also **auto-attempts a
-  translation for each new title** via the free MyMemory API (no key,
-  at most 30 new titles per run, one request at a time). MyMemory's free
-  quota is small and rate-limited — when it fails or is exhausted, the
-  item simply shows no translation line and the run continues; successful
-  translations are saved into `scripts/translations.json` and accumulate,
-  so they are not re-fetched next run.
+  译文以原文为准". New English, Japanese and German titles are now translated
+  **offline on the GitHub Actions runner**, using Argos models and CTranslate2.
+  English translates directly to Chinese; Japanese and German go through English.
+  No translation API, API key or per-character service quota is needed.
+  Models/dependencies use Actions caches, and successful title translations persist
+  in `scripts/translations.json`. Each run allows 180 seconds for missing titles;
+  remaining or failed titles can be retried on later runs. Existing translations,
+  including hand-written English translations of Chinese titles, are preserved.
+- **Global Daily Top 20 · 全球每日热点前二十**: choose the Daily Top 20 channel.
+  A rolling 24-hour view of collected news, conservatively grouped by similar
+  original/translated titles and ranked by independent publisher count, article
+  count, then newest report time. Multiple BBC feeds count as one publisher;
+  Google News entries use the RSS publisher when available. Each event links to
+  an original report and lists its media sources. The ranking reflects this site's
+  RSS coverage, not global search volume. Fewer than 20 events are shown as-is.
 - **Monthly archive, folded**: news is grouped by publication month
   (Beijing time). The current month is open by default, older months are
   collapsed; click a month header to toggle, or use Expand all /
@@ -50,13 +58,17 @@ JSON files — it never calls the media sites directly.
 global-industry-news-hub/
 ├─ index.html                  Frontend (single file, no build, no external fonts/frameworks)
 ├─ data/
-│  └─ news.json                Generated: newest 300 items (per-category max 40)
+│  ├─ news.json                Generated: newest 300 items (per-category max 40)
+│  └─ hotspots.json            Generated: rolling 24-hour Top 20
 ├─ archive/
 │  ├─ index.json               Archive month index (month + count)
 │  └─ YYYY-MM.json             Append-only monthly archive, never deleted
 ├─ scripts/
 │  ├─ feeds.json               17 RSS feeds (14 from the plan + JP/DE/IN editions)
-│  ├─ fetch_news.py            Fetcher, Python stdlib only
+│  ├─ fetch_news.py            RSS fetcher and offline translation/ranking pipeline
+│  ├─ hotspots.py              Conservative event grouping and publisher ranking
+│  ├─ offline_translate.py     Cached CPU inference, no remote translation API
+│  ├─ setup_translation.py     Install models and smoke-test three source languages
 │  └─ translations.json        Hand-written title translations, keyed by exact title
 └─ .github/workflows/update-news.yml   Every 15 min: fetch → commit data + archive
 ```
@@ -98,12 +110,15 @@ original media. 只展示标题、简短摘要、来源与原文链接，版权�
 
 - The preview/snapshot in this repo is a static snapshot (see
   MEASUREMENT.md for its time); it updates only after deployment.
-- New items fetched after the snapshot have no hand-written translation
-  until the fetcher's MyMemory auto-translation succeeds for them
-  (free quota, rate-limited — a failed attempt just leaves the item
-  untranslated) or one is added to `scripts/translations.json` by hand —
-  they still show with their original title.
+- Offline translation quality varies, especially for names and titles translated
+  through English. The original title/link remains available. Model preparation
+  takes longer on the first run; if installation fails, collection continues with
+  cached translations and the workflow reports a warning. This removes a translation
+  service quota, but runtime, storage and GitHub Actions service limits still apply.
+- Hotspot grouping is heuristic: some events may remain split or be merged
+  incorrectly. Media/language coverage is limited to the configured feeds.
 - Archive items beyond the newest 300 (in `archive/2026-11.json`)
   are the durable store; the UI's current month renders from
   `data/news.json`. Older months render fully from their archive files.
 - Prime Day and Ramadan 2027 dates are estimates until officially announced.
+

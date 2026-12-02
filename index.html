@@ -92,6 +92,13 @@ article h2 a:hover{color:#7cc4ff;text-decoration:underline}
 .tag{font-size:11.5px;color:#fde68a;background:rgba(251,191,36,.14);border:1px solid rgba(251,191,36,.3);
   border-radius:6px;padding:2px 8px}
 .empty{color:var(--muted);text-align:center;padding:44px 0}
+/* ---------- daily hotspots ---------- */
+.hot-list{list-style:none;margin:0;padding:0}
+.hot-list>li{display:flex;gap:14px;border-bottom:1px solid var(--line);padding:18px 0}
+.hot-rank{flex:0 0 36px;font-size:24px;font-weight:800;color:var(--cyan)}
+.hot-list article{padding:0;border:0;min-width:0}
+.hot-list h2{margin-top:0}
+.hot-note{color:var(--muted);font-size:14px}
 /* ---------- events ---------- */
 .ev-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .ev{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--card2)}
@@ -168,7 +175,7 @@ footer b{color:var(--muted)}
 
 <script>
 const CATS = [
-  ["", "All · 全部"], ["头条", "Headlines · 头条"], ["国际", "World · 国际"],
+  ["", "All · 全部"], ["hotspots", "Daily Top 20 · 每日热点"], ["头条", "Headlines · 头条"], ["国际", "World · 国际"],
   ["财经", "Finance · 财经"], ["科技", "Tech · 科技"], ["人工智能", "AI · 人工智能"],
   ["体育", "Sports · 体育"], ["娱乐", "Entertainment · 娱乐"], ["健康", "Health · 健康"],
   ["科学", "Science · 科学"], ["waimao", "Shopping Events · 购物活动"]
@@ -196,6 +203,8 @@ const EVENTS = [
 const $ = s => document.querySelector(s);
 let NEWS = [], ARCHIVE = {}, CURRENT_MONTH = "", openMonths = new Set();
 let cat = "", country = "GLOBAL", sortDir = "new";
+let HOTSPOTS = null, hotspotsFailed = false;
+let lastSearchQuery = "", searchExpandedMonths = new Set();
 
 function beijingMonth(iso){
   const d = new Date(new Date(iso).getTime() + 8*3600*1000);
@@ -252,6 +261,7 @@ function renderCats(){
   const counts = {};
   NEWS.forEach(x => counts[x.category] = (counts[x.category]||0) + 1);
   counts.waimao = EVENTS.length;
+  counts.hotspots = HOTSPOTS ? HOTSPOTS.items.length : 0;
   $("#cats").innerHTML = CATS.map(([v,label]) => {
     const n = v === "" ? NEWS.length : (counts[v] || 0);
     return `<button type="button" class="chip ${cat===v?'on':''}" data-cat="${v}">${esc(label)} <span class="n">${n}</span></button>`;
@@ -276,6 +286,29 @@ function itemHTML(x){
 function render(){
   renderCats(); renderCountries();
   const list = $("#list");
+  const special = cat === "hotspots" || cat === "waimao";
+  $("#sort").disabled = special;
+  $("#expandAll").disabled = special;
+  $("#collapseAll").disabled = special;
+  $("#archiveNote").hidden = special;
+  // The daily ranking is global; country filters apply to ordinary news.
+  $("#countries").querySelectorAll("button").forEach(b => b.disabled = cat === "hotspots");
+  if (cat === "hotspots"){
+    if (!HOTSPOTS){
+      list.innerHTML = `<div class="empty">${hotspotsFailed ? "Hotspots temporarily unavailable · 热点榜暂时无法加载，请稍后刷新" : "Loading daily hotspots… · 正在加载每日热点…"}</div>`;
+      return;
+    }
+    const q = $("#q").value.trim().toLowerCase();
+    const ranked = HOTSPOTS.items.map((item, i) => ({item, rank:i+1}));
+    const matches = ranked.filter(({item:x}) => !q || [x.title, x.t, ...(x.sources || [])].join(" ").toLowerCase().includes(q));
+    const updated = new Date(HOTSPOTS.updated_at);
+    const stale = Date.now() - updated.getTime() > 2 * 3600000;
+    list.innerHTML = `<h2>Global Daily Top 20 · 全球每日热点前二十</h2>
+      <p class="hot-note">最近 24 小时已收录新闻，按独立媒体数、报道数、最新报道时间排序；相似标题自动聚合，可能有遗漏或误差。这是本站新闻源的报道热度，并非全网搜索量。每 15 分钟随抓取任务更新，不足 20 个事件时展示实际数量。</p>
+      <p class="hot-note">榜单更新：${esc(updated.toLocaleString("zh-CN", {timeZone:"Asia/Shanghai", hour12:false}))}（北京时间）${stale ? " · 当前显示较早的榜单，等待更新" : ""} · ${HOTSPOTS.items.length} 个事件</p>` +
+      (matches.length ? `<ol class="hot-list">${matches.map(({item:x,rank}) => `<li><span class="hot-rank" aria-label="第 ${rank} 名">${rank}</span><div>${itemHTML(x)}<p class="hot-note">${x.source_count} 家媒体 · ${x.article_count} 篇报道<br>${esc((x.sources || []).join(" · "))}</p></div></li>`).join("")}</ol>` : `<div class="empty">${q ? "No hotspots match this search · 未找到匹配的热点" : "No news in the current 24-hour window · 最近 24 小时暂无可用新闻"}</div>`);
+    return;
+  }
   if (cat === "waimao"){
     const evs = filteredEvents();
     const today = dayNum(new Date().toISOString().slice(0,10));
@@ -300,7 +333,11 @@ function render(){
   sorted.forEach(x => { const m = beijingMonth(x.published_at); (groups[m] = groups[m] || []).push(x); });
   const months = Object.keys(groups).sort().reverse();
   const q = $("#q").value.trim();
-  months.forEach(m => { if (q || m === CURRENT_MONTH) openMonths.add(m); });
+  // Search opens newly matched months once; later renders respect manual toggles.
+  if (q !== lastSearchQuery){ searchExpandedMonths.clear(); lastSearchQuery = q; }
+  if (q) months.forEach(m => {
+    if (!searchExpandedMonths.has(m)){ openMonths.add(m); searchExpandedMonths.add(m); }
+  });
   list.innerHTML = months.length ? months.map(m => {
     const open = openMonths.has(m);
     return `<section class="month ${open ? "" : "closed"}" data-month="${m}">
@@ -324,6 +361,15 @@ function loadArchiveMonths(idx){
     render();
   });
 }
+fetch("data/hotspots.json?t=" + Date.now()).then(r => {
+  if (!r.ok) throw new Error("Hotspots unavailable");
+  return r.json();
+}).then(d => {
+  if (!Array.isArray(d.items) || !Number.isFinite(Date.parse(d.updated_at))) throw new Error("Invalid hotspots data");
+  HOTSPOTS = d;
+  if (NEWS.length || cat === "hotspots") render();
+}).catch(() => { hotspotsFailed = true; if (cat === "hotspots") render(); });
+
 fetch("data/news.json?t=" + Date.now()).then(r => r.json()).then(d => {
   NEWS = d.items || [];
   CURRENT_MONTH = NEWS.length ? beijingMonth(NEWS[0].published_at) : "";
@@ -359,10 +405,11 @@ $("#expandAll").addEventListener("click", () => {
 $("#collapseAll").addEventListener("click", () => { openMonths.clear(); render(); });
 $("#list").addEventListener("click", e => {
   const b = e.target.closest("[data-month-btn]"); if (!b) return;
-  const m = b.dataset.month;
+  const m = b.dataset.monthBtn;
   if (openMonths.has(m)) openMonths.delete(m); else openMonths.add(m);
   render();
 });
 </script>
 </body>
 </html>
+
