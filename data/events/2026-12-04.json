@@ -62,13 +62,80 @@
       "id": "2026-12-04-34b8081b508213a4ab88",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:16:06Z",
-      "last_ranked_at": "2026-12-03T16:16:06Z",
+      "last_ranked_at": "2026-12-03T16:31:17Z",
       "first_published_at": "2026-12-03T09:56:35Z",
       "latest_published_at": "2026-12-03T11:53:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
+    },
+    "2026-12-04-7bc2299b66d7026ff83e": {
+      "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - National Catholic Reporter",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1dTeDBFM1RsUndQd2hSWV9fQm5RZ1FnNVlMcW1uTW0xaklzNmpseVphc3dIWTJFdGs5X2xDWW5saWtyek91V1p4YnFwVHF0UXRPU2F0cVRDY2xvV2g5WVhrNklqaXp0Z1V2bWpIcGIzMTRBMmN2ZjBKMGFxZlh2cFhjc0pJNnN3ZXQzLVd6dzVtdGZlNXVkdVFJWFNTY09zd0pEeVR3?oc=5",
+      "summary": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' National Catholic Reporter",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "National Catholic Reporter",
+      "publisher_url": "https://www.ncronline.org",
+      "country": "US",
+      "published_at": "2026-12-03T15:54:15Z",
+      "lang": "en",
+      "t": "教皇利奥十四世敦促诺贝尔奖获得者确保AI成为\"和平的工具\"——国家天主教记者.",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "National Catholic Reporter",
+        "OSV News",
+        "The Boston Pilot"
+      ],
+      "articles": [
+        {
+          "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - National Catholic Reporter",
+          "t": "教皇利奥十四世敦促诺贝尔奖获得者确保AI成为\"和平的工具\"——国家天主教记者.",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1dTeDBFM1RsUndQd2hSWV9fQm5RZ1FnNVlMcW1uTW0xaklzNmpseVphc3dIWTJFdGs5X2xDWW5saWtyek91V1p4YnFwVHF0UXRPU2F0cVRDY2xvV2g5WVhrNklqaXp0Z1V2bWpIcGIzMTRBMmN2ZjBKMGFxZlh2cFhjc0pJNnN3ZXQzLVd6dzVtdGZlNXVkdVFJWFNTY09zd0pEeVR3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ncronline.org",
+          "published_at": "2026-12-03T15:54:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "National Catholic Reporter"
+        },
+        {
+          "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace'. Published Dec. 3 2026. World. - The Boston Pilot",
+          "t": "教宗利奥十四世敦促诺贝尔奖获得者确保AI成为\"和平的工具\". 2026年12月3日出版. World. - Boston Pilot.",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LN3ZKX3RtZHFLUThRNm9ROWkxUk9EeXFTblZ4aDYwYnZMZTNrN1JESVludVFMT0g2SEd2WXYya3RabzkwU3NfOWVkdVd3V2hndnBSLVRMeENCY3VUNjFZcW9RNUJiYUJIaDVEZg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.thebostonpilot.com",
+          "published_at": "2026-12-03T13:10:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Boston Pilot"
+        },
+        {
+          "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes ‘an instrument of peace’ - OSV News",
+          "t": "教皇利奥十四世敦促诺贝尔奖获得者确保AI成为‘和平的工具'-OSV新闻",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVNUWDF6b19VSFl5SzVQSDhkUkFPX0pSbmZZLWhLcnZUTmhIVldXdUozUWs0Rmpxa1VpcnYwOGNGTjhSQ3ZvMUg4eXh3bW9fRXVkT3ZLa3U4c1BsdVFlOFo0UG9kaW1wYUctdEVKSTdZVXk4MzVBOGVfVlJudGRRT2VnM1FLdDNTOWp2TkMtclVUdGJaX0IwcUdxdHltWGFETTlDOG13?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.osvnews.com",
+          "published_at": "2026-12-02T19:52:44Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "OSV News"
+        }
+      ],
+      "id": "2026-12-04-7bc2299b66d7026ff83e",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T16:31:17Z",
+      "last_ranked_at": "2026-12-03T16:31:17Z",
+      "first_published_at": "2026-12-02T19:52:44Z",
+      "latest_published_at": "2026-12-03T15:54:15Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
     }
   },
-  "updated_at": "2026-12-03T16:16:06Z"
+  "updated_at": "2026-12-03T16:31:17Z"
 }
