@@ -62,12 +62,12 @@
       "id": "2026-12-04-34b8081b508213a4ab88",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:16:06Z",
-      "last_ranked_at": "2026-12-03T17:01:46Z",
+      "last_ranked_at": "2026-12-03T17:16:22Z",
       "first_published_at": "2026-12-03T09:56:35Z",
       "latest_published_at": "2026-12-03T11:53:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-04-7bc2299b66d7026ff83e": {
       "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - National Catholic Reporter",
@@ -129,7 +129,7 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-03T17:01:46Z",
+      "last_ranked_at": "2026-12-03T17:16:22Z",
       "first_published_at": "2026-12-02T19:52:44Z",
       "latest_published_at": "2026-12-03T15:54:15Z",
       "total_article_count": 3,
@@ -196,13 +196,147 @@
       "id": "2026-12-04-f834352922cdab274af6",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:01:46Z",
-      "last_ranked_at": "2026-12-03T17:01:46Z",
+      "last_ranked_at": "2026-12-03T17:16:22Z",
       "first_published_at": "2026-12-03T14:00:00Z",
       "latest_published_at": "2026-12-03T14:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
+      "rank": 16
+    },
+    "2026-12-04-43ea7597fbac81908d4d": {
+      "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUkRCcTRkdkUyZXJNbGRGMXBXVjAyWG5iTjIxODZwdGJGaFBpeWpYUW41Z0poR1lZcDE3UnNJdlFESWV6d3hmM21wLW5weXZVOEJDTFpwbldiM294UnZTNEJ4SXNnMW9M?oc=5",
+      "summary": "日媒：日本即将在北海道部署远程导弹 中国新闻网 日本自卫队将在北海道部署远程导弹 凤凰网 日媒：日本即将在北海道部署远程导弹，射程达数百公里 ThePaper.cn 处心积虑！日本加快发展“准轰炸机” Sohu 日本计划引进由运输机空投发射的远程导弹 新浪财经_金融信息服务商",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T14:14:11Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "ThePaper.cn",
+        "中国新闻网"
+      ],
+      "articles": [
+        {
+          "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUkRCcTRkdkUyZXJNbGRGMXBXVjAyWG5iTjIxODZwdGJGaFBpeWpYUW41Z0poR1lZcDE3UnNJdlFESWV6d3hmM21wLW5weXZVOEJDTFpwbldiM294UnZTNEJ4SXNnMW9M?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-03T14:14:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "日媒：日本即将在北海道部署远程导弹 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUVzY3F4cEJELUttNXEyajVHVmRHMjEtZGxKMW1xNkctOU85d2tsZW5WNFRCV0stWWNoR2VwOVdBdVBhazlBTHEzX0VJOWtIekdyZ0Qxc0M4cXh0S0Z4OWhad19mbWlMNTE5Z1NaMWg1b1dwOTZTUllSRFlRMC0xNkw5RmphSFpS?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-03T14:14:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "日媒：日本即将在北海道部署远程导弹，射程达数百公里 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zWTdKOTZMYlpHZ09zcWtKNFRCT0Z4YjVmdjVMOWpRYkJuWW1uNlFpUUpZQjdLSVJBYXROalB5aXd6WDk2UTEyR0tkOWcyajdwOTlYMXUySks0dno5VW1hWQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-03T07:47:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-04-43ea7597fbac81908d4d",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T17:16:22Z",
+      "last_ranked_at": "2026-12-03T17:16:22Z",
+      "first_published_at": "2026-12-03T07:47:00Z",
+      "latest_published_at": "2026-12-03T14:14:11Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
       "rank": 15
+    },
+    "2026-12-04-904e2b81be7147ee20c1": {
+      "title": "从“2026年十大流行语”看中国经济新动能 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9abHZVUlI4cldraWtSYndYdV81enRCeHhqZm9Md3EwN2VtYmJhN0pyVXpLM3lHZFlINElhQUNEWVVIT0RnUmpEQW13MEx2WUdQSGxYaDVheTlQUU9KQmdNM0VUWmE3TFpB?oc=5",
+      "summary": "从“2026年十大流行语”看中国经济新动能 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T13:53:18Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "上观新闻",
+        "中国新闻网",
+        "中国网新闻中心"
+      ],
+      "articles": [
+        {
+          "title": "从“2026年十大流行语”看中国经济新动能 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9abHZVUlI4cldraWtSYndYdV81enRCeHhqZm9Md3EwN2VtYmJhN0pyVXpLM3lHZFlINElhQUNEWVVIT0RnUmpEQW13MEx2WUdQSGxYaDVheTlQUU9KQmdNM0VUWmE3TFpB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-03T13:53:18Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "从“2026年十大流行语”看中国经济新动能 - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FbzVXQ2drVVdiZ3o2Y1lrcUU1Z0E1NmhOUDk1b3VDYTExSWN6cnpsSWhwM2FEUlZrLWVYdDl1WmVZM1R3OTlwSkZTcnpjVFhnNmdSQkxycHROQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-03T13:52:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观新闻"
+        },
+        {
+          "title": "从“2026年十大流行语”看中国经济新动能 - 中国网新闻中心",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlekVoNDh2cTV0OEhGQzFHSnN2VTFJZW05dXVIR1BnS3ZQYjdUbHhOX0wyR3dIeUZuVTBZdWxoY0RqZkdSN0szc3ZhcEtwQTJJa1A1cm5rMFpmbEw5b1BYN0wzZ3VEY3BERVFj?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://news.china.com.cn",
+          "published_at": "2026-12-03T13:26:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国网新闻中心"
+        }
+      ],
+      "id": "2026-12-04-904e2b81be7147ee20c1",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T17:16:22Z",
+      "last_ranked_at": "2026-12-03T17:16:22Z",
+      "first_published_at": "2026-12-03T13:26:00Z",
+      "latest_published_at": "2026-12-03T13:53:18Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-03T17:01:46Z"
+  "updated_at": "2026-12-03T17:16:22Z"
 }
