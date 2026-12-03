@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:01:31Z",
+  "updated_at": "2026-12-03T21:16:21Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -141,7 +141,7 @@
       "id": "2026-12-03-1da74118f7b8761f6cc4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T03:16:18Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T00:30:43Z",
       "latest_published_at": "2026-12-03T10:10:15Z",
       "total_article_count": 9,
@@ -512,7 +512,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 29,
@@ -737,7 +737,7 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-03T10:07:30Z",
       "total_article_count": 16,
@@ -830,7 +830,7 @@
       "id": "2026-12-03-5cb041fd2c8259b030f3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T12:16:17Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T07:46:00Z",
       "latest_published_at": "2026-12-03T08:16:29Z",
       "total_article_count": 5,
@@ -910,7 +910,7 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
@@ -1002,7 +1002,7 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-02T19:52:44Z",
       "latest_published_at": "2026-12-03T16:32:45Z",
       "total_article_count": 5,
@@ -1082,7 +1082,7 @@
       "id": "2026-12-03-172febaeb1f0181ed3d7",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T02:16:13Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-02T21:25:00Z",
       "latest_published_at": "2026-12-03T12:40:17Z",
       "total_article_count": 4,
@@ -1162,7 +1162,7 @@
       "id": "2026-12-03-b57aa34e0772e8347a17",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T10:16:04Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T09:21:00Z",
       "latest_published_at": "2026-12-03T09:37:36Z",
       "total_article_count": 4,
@@ -1242,7 +1242,7 @@
       "id": "2026-12-03-6465bba60d44849f2802",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T07:46:15Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T02:18:03Z",
       "latest_published_at": "2026-12-03T07:30:49Z",
       "total_article_count": 4,
@@ -1322,12 +1322,79 @@
       "id": "2026-12-03-19a6352e43a8a247ebb6",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T23:31:25Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-02T21:33:00Z",
       "latest_published_at": "2026-12-02T22:16:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 10
+    },
+    {
+      "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZcVNUeEp1SVE3VkVSX1R2UF9pdmVfUFVNMWlOenlfaXBjX3ozSDJwVnJsQ1o3U1JPUnJJOWg2MGVZYnJoWDI0TDZlWVppMy1EcUQ2c2dKaTE5dw?oc=5",
+      "summary": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” 上观新闻 美媒：特朗普私下讨论换防长 凤凰网 特朗普：《华盛顿邮报》关于我打算撤换美国防长赫格塞思的报道是虚假的、“毫无根据”，对赫格塞思的工作表现“非常满意” 新浪财经_金融信息服务商 美媒称特朗普私询国防部长新人选 赫格塞思去留再陷疑问 财新 油价跌，黄金涨！特朗普重申，他可以很快结束伊朗战争 Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "上观新闻",
+      "publisher_url": "https://www.jfdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-03T19:50:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "上观新闻",
+        "中国新闻网",
+        "央视网"
+      ],
+      "articles": [
+        {
+          "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZcVNUeEp1SVE3VkVSX1R2UF9pdmVfUFVNMWlOenlfaXBjX3ozSDJwVnJsQ1o3U1JPUnJJOWg2MGVZYnJoWDI0TDZlWVppMy1EcUQ2c2dKaTE5dw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-03T19:50:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观新闻"
+        },
+        {
+          "title": "特朗普否认考虑撤换美防长赫格塞思 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yUy0tamFpalNUbFZVU2dBbDVEUVVhbnd2NlJYYW05Z3JhbndXbUR0SFRmaFlhcHFXc3hESmxSV0xIT2U1Z2VWWG5IOEFnMm1EbVVKMV9aWjg5UTM3WE5BUWdOWnMwbGJo?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-03T16:33:03Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "特朗普否认考虑撤换美防长赫格塞思 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmYlBCdlBZaURNdEU2dUxYRDlCZTg2aXBmejdUZTNKMjY4SnNPZnpMSE5pNXhOT0x5eFFoTnZCNGQzandHRV9XMzR5a2dWaWJfMDNfM0lPMXVLb2JzeFFrR1hKR1J2dmp1Sm5LRXlwRDhpbjJnMjcydA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-03T14:43:30Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        }
+      ],
+      "id": "2026-12-04-43b2af91f47ac4916a3f",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T21:16:21Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
+      "first_published_at": "2026-12-03T14:43:30Z",
+      "latest_published_at": "2026-12-03T19:50:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     },
     {
       "title": "‘A tool in human hands’: 4 US bishops reflect on AI, with insights from the faithful - The Leaven Catholic Newspaper",
@@ -1389,12 +1456,12 @@
       "id": "2026-12-04-da159778c8348dc87d58",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:01:23Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T13:10:30Z",
       "latest_published_at": "2026-12-03T18:48:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Her boyfriend is addicted to AI, and it’s ruining their relationship - WESH",
@@ -1456,12 +1523,12 @@
       "id": "2026-12-04-9dc60ca26671aa2cc27a",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T18:31:16Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T17:18:00Z",
       "latest_published_at": "2026-12-03T17:18:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "外交部：日方应立即停止一切侵权挑衅举动 - 中国新闻网",
@@ -1523,12 +1590,12 @@
       "id": "2026-12-04-37dd54b1413b4133bf85",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:16:17Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T07:21:00Z",
       "latest_published_at": "2026-12-03T16:47:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "黄仁勋出席美国参议院听证会 - 新华网客户端",
@@ -1590,12 +1657,12 @@
       "id": "2026-12-04-9c3aecbddbd073f9b726",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:31:26Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T16:29:00Z",
       "latest_published_at": "2026-12-03T16:36:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
@@ -1657,12 +1724,12 @@
       "id": "2026-12-04-43ea7597fbac81908d4d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T07:47:00Z",
       "latest_published_at": "2026-12-03T14:14:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "Here are the winners of the 2026 App Store Awards - 9to5Mac",
@@ -1724,12 +1791,12 @@
       "id": "2026-12-04-f834352922cdab274af6",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:01:46Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T14:00:00Z",
       "latest_published_at": "2026-12-03T14:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "从“2026年十大流行语”看中国经济新动能 - 中国新闻网",
@@ -1791,12 +1858,12 @@
       "id": "2026-12-04-904e2b81be7147ee20c1",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T13:26:00Z",
       "latest_published_at": "2026-12-03T13:53:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "谢娜AI写真风波：赔偿责任归摄影师，谢娜是否“全身而退”要看这一点 - 中国新闻网",
@@ -1858,12 +1925,12 @@
       "id": "2026-12-03-922bcd0d616481c3ac0e",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T15:16:13Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T10:00:57Z",
       "latest_published_at": "2026-12-03T13:34:43Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "前10个月我国服务进出口总额同比增长8.7% - 中国科技网",
@@ -1925,76 +1992,9 @@
       "id": "2026-12-04-07db208dc2494960b41d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T18:16:07Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
+      "last_ranked_at": "2026-12-03T21:16:21Z",
       "first_published_at": "2026-12-03T10:17:00Z",
       "latest_published_at": "2026-12-03T12:36:19Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "央行将开展8000亿元买断式逆回购操作 - 中国基金报",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94Wml6WEZaSGF2ZTVXeVJEZUZLa051OUIyX016Nmd6ZldYczRoVktWbnRZdS1TZHdVWXh4TTZDelc4dnBwZVN5ZDVaQm1mTW9oZXVxRTZJZDJDbTRwUzk4YXkxa1l5akQ5VXd1ajJBdUdLUlhXV0hvM0x3?oc=5",
-      "summary": "央行将开展8000亿元买断式逆回购操作 中国基金报 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "中国基金报",
-      "publisher_url": "https://www.chnfund.com",
-      "country": "CN",
-      "published_at": "2026-12-03T11:53:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国基金报",
-        "人民网财经",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "央行将开展8000亿元买断式逆回购操作 - 中国基金报",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94Wml6WEZaSGF2ZTVXeVJEZUZLa051OUIyX016Nmd6ZldYczRoVktWbnRZdS1TZHdVWXh4TTZDelc4dnBwZVN5ZDVaQm1mTW9oZXVxRTZJZDJDbTRwUzk4YXkxa1l5akQ5VXd1ajJBdUdLUlhXV0hvM0x3?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.chnfund.com",
-          "published_at": "2026-12-03T11:53:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "中国基金报"
-        },
-        {
-          "title": "央行将开展8000亿元买断式逆回购操作 - 人民网财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJVXVQWFN5LTBMSkxiME1IRG9QUXpsY2hGUkxjZERjRDRyVkFxWWRzUFlRdnhYNmdJV2ZzWHNUZ0lGd215ZnpraUlkMktGWS1TQ1NUeUN2VVJFa080S0VpRktrR21WX2ZnMHAybHRn?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://finance.people.com.cn",
-          "published_at": "2026-12-03T10:06:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "人民网财经"
-        },
-        {
-          "title": "央行将开展8000亿元买断式逆回购操作 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQW12NnBZem9WNzVGa2F4MUlRQm44YTM3MzBsRFJWZ3JvaTVFeHNzY092N2lWeU45Mm1wUG1wa2FsSU8zVndRbTVhMER5ZXhIMjAxTXYxUVk4cFg1ZEp5VHFaWGdYN0tMWlh5TlZVVVJpSU1NaXdFWXp1SDFNUVJPeVB3?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-03T09:56:35Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-04-34b8081b508213a4ab88",
-      "detail_path": "data/events/2026-12-04.json",
-      "first_seen_at": "2026-12-03T16:16:06Z",
-      "last_ranked_at": "2026-12-03T21:01:31Z",
-      "first_published_at": "2026-12-03T09:56:35Z",
-      "latest_published_at": "2026-12-03T11:53:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
