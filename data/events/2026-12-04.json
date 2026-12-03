@@ -62,7 +62,7 @@
       "id": "2026-12-04-34b8081b508213a4ab88",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:16:06Z",
-      "last_ranked_at": "2026-12-03T19:16:17Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T09:56:35Z",
       "latest_published_at": "2026-12-03T11:53:00Z",
       "total_article_count": 3,
@@ -70,25 +70,37 @@
       "rank": 20
     },
     "2026-12-04-7bc2299b66d7026ff83e": {
-      "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - National Catholic Reporter",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1dTeDBFM1RsUndQd2hSWV9fQm5RZ1FnNVlMcW1uTW0xaklzNmpseVphc3dIWTJFdGs5X2xDWW5saWtyek91V1p4YnFwVHF0UXRPU2F0cVRDY2xvV2g5WVhrNklqaXp0Z1V2bWpIcGIzMTRBMmN2ZjBKMGFxZlh2cFhjc0pJNnN3ZXQzLVd6dzVtdGZlNXVkdVFJWFNTY09zd0pEeVR3?oc=5",
-      "summary": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' National Catholic Reporter",
+      "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - Detroit Catholic",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQVR0NmFUNTRpelRxS0lCaDR3aXRHZEZ2MkRyN2RTZnNyRF9Ha1Y5VkRZbFZua1dfcWtGejZMSjRBRGYzQWdFOTFzWk1pZXFtaUNTbGYyd05nQnRBNzBYV05EV3prbUZJV2R1VHFhck15MTdrWE10MFpGWlZYdWhCNGNpeXIxLW1TQWJuN3g2ME9FLTJGNm1sU3Q2Y2lnOHcxVk4xRWZJalNzcXBNZDhub0NydnB1QQ?oc=5",
+      "summary": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' Detroit Catholic",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "National Catholic Reporter",
-      "publisher_url": "https://www.ncronline.org",
+      "publisher": "Detroit Catholic",
+      "publisher_url": "https://www.detroitcatholic.com",
       "country": "US",
-      "published_at": "2026-12-03T15:54:25Z",
+      "published_at": "2026-12-03T16:32:45Z",
       "lang": "en",
-      "t": "教皇利奥十四世敦促诺贝尔奖获得者确保AI成为\"和平的工具\"——国家天主教记者.",
+      "t": "教皇利奥十四世敦促诺贝尔奖获得者确保AI成为‘和平的工具'——底特律天主教徒",
       "source_count": 3,
       "article_count": 3,
       "sources": [
+        "Detroit Catholic",
         "National Catholic Reporter",
-        "OSV News",
         "The Boston Pilot"
       ],
       "articles": [
+        {
+          "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - Detroit Catholic",
+          "t": "教皇利奥十四世敦促诺贝尔奖获得者确保AI成为‘和平的工具'——底特律天主教徒",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQVR0NmFUNTRpelRxS0lCaDR3aXRHZEZ2MkRyN2RTZnNyRF9Ha1Y5VkRZbFZua1dfcWtGejZMSjRBRGYzQWdFOTFzWk1pZXFtaUNTbGYyd05nQnRBNzBYV05EV3prbUZJV2R1VHFhck15MTdrWE10MFpGWlZYdWhCNGNpeXIxLW1TQWJuN3g2ME9FLTJGNm1sU3Q2Y2lnOHcxVk4xRWZJalNzcXBNZDhub0NydnB1QQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitcatholic.com",
+          "published_at": "2026-12-03T16:32:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Detroit Catholic"
+        },
         {
           "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - National Catholic Reporter",
           "t": "教皇利奥十四世敦促诺贝尔奖获得者确保AI成为\"和平的工具\"——国家天主教记者.",
@@ -129,12 +141,12 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-03T19:46:10Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-02T19:52:44Z",
-      "latest_published_at": "2026-12-03T15:54:25Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 16
+      "latest_published_at": "2026-12-03T16:32:45Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 14
     },
     "2026-12-04-f834352922cdab274af6": {
       "title": "Here are the winners of the 2026 App Store Awards - 9to5Mac",
@@ -196,12 +208,12 @@
       "id": "2026-12-04-f834352922cdab274af6",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:01:46Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T14:00:00Z",
       "latest_published_at": "2026-12-03T14:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-04-43ea7597fbac81908d4d": {
       "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
@@ -263,12 +275,12 @@
       "id": "2026-12-04-43ea7597fbac81908d4d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T07:47:00Z",
       "latest_published_at": "2026-12-03T14:14:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-04-904e2b81be7147ee20c1": {
       "title": "从“2026年十大流行语”看中国经济新动能 - 中国新闻网",
@@ -330,12 +342,12 @@
       "id": "2026-12-04-904e2b81be7147ee20c1",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T13:26:00Z",
       "latest_published_at": "2026-12-03T13:53:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-04-c4e103b2d01bf036769f": {
       "title": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness - The Globe and Mail",
@@ -410,12 +422,12 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-04-07db208dc2494960b41d": {
       "title": "前10个月我国服务进出口总额同比增长8.7% - 中国科技网",
@@ -477,12 +489,12 @@
       "id": "2026-12-04-07db208dc2494960b41d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T18:16:07Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T10:17:00Z",
       "latest_published_at": "2026-12-03T12:36:19Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-04-9dc60ca26671aa2cc27a": {
       "title": "Her boyfriend is addicted to AI, and it’s ruining their relationship - WESH",
@@ -544,12 +556,12 @@
       "id": "2026-12-04-9dc60ca26671aa2cc27a",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T18:31:16Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T17:18:00Z",
       "latest_published_at": "2026-12-03T17:18:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 11
     },
     "2026-12-04-da159778c8348dc87d58": {
       "title": "‘A tool in human hands’: 4 US bishops reflect on AI, with insights from the faithful - The Leaven Catholic Newspaper",
@@ -611,12 +623,12 @@
       "id": "2026-12-04-da159778c8348dc87d58",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:01:23Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T13:10:30Z",
       "latest_published_at": "2026-12-03T18:48:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 10
     },
     "2026-12-04-37dd54b1413b4133bf85": {
       "title": "外交部：日方应立即停止一切侵权挑衅举动 - 中国新闻网",
@@ -678,17 +690,17 @@
       "id": "2026-12-04-37dd54b1413b4133bf85",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:16:17Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T07:21:00Z",
       "latest_published_at": "2026-12-03T16:47:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 12
     },
     "2026-12-04-9c3aecbddbd073f9b726": {
       "title": "黄仁勋出席美国参议院听证会 - 新华网客户端",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGVqdkdDeXYtVUloXzBDUWw4c2tDTGRPVEV1TFkwOThnc2VfeElNTU83YjNNdW5ucEtsSzRSLV92OEVNSzY2MTZpNXRuSzg3cnBNWkR3X2NrNmRGMWxHbXhhWFZFaHF4djZWSG5Zbm0tRl9qV0ljcEQxek1zNGdxY19KSHkzUmtockNLQVREM001LWpjbnhLYXRB?oc=5",
-      "summary": "黄仁勋出席美国参议院听证会 新华网客户端 英伟达CEO黄仁勋出席参议院公开听证，参议员：如果先进芯片正流向中国“那扇门就必须关上” 美国之音 美国鹰派议员“来劲了”，随他们折腾吧 新浪新闻_手机新浪网 黄仁勋意外现身GTC现场：能和大家在一起真的太好了，感谢开发者、合作伙伴及所有员工 ThePaper.cn 黄仁勋乘坐迈巴赫现身美国国会，奔驰与英伟达自动驾驶合作已持续多年 观察者网",
+      "summary": "黄仁勋出席美国参议院听证会 新华网客户端 黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出” 美国之音 美国鹰派议员“来劲了”，随他们折腾吧 新浪新闻_手机新浪网 黄仁勋现身英伟达GTC大会：身着Dior夹克，调侃“两周没见到英伟达了” 凤凰网 黄仁勋现身GTC背后 太空算力账本比芯片更难算 同花顺",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新华网客户端",
@@ -745,13 +757,13 @@
       "id": "2026-12-04-9c3aecbddbd073f9b726",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:31:26Z",
-      "last_ranked_at": "2026-12-03T20:01:20Z",
+      "last_ranked_at": "2026-12-03T20:16:14Z",
       "first_published_at": "2026-12-03T16:29:00Z",
       "latest_published_at": "2026-12-03T16:36:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-03T20:01:20Z"
+  "updated_at": "2026-12-03T20:16:14Z"
 }
