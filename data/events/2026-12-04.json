@@ -62,12 +62,12 @@
       "id": "2026-12-04-34b8081b508213a4ab88",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:16:06Z",
-      "last_ranked_at": "2026-12-03T16:46:16Z",
+      "last_ranked_at": "2026-12-03T17:01:46Z",
       "first_published_at": "2026-12-03T09:56:35Z",
       "latest_published_at": "2026-12-03T11:53:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-04-7bc2299b66d7026ff83e": {
       "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - National Catholic Reporter",
@@ -129,13 +129,80 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-03T16:46:16Z",
+      "last_ranked_at": "2026-12-03T17:01:46Z",
       "first_published_at": "2026-12-02T19:52:44Z",
       "latest_published_at": "2026-12-03T15:54:15Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 13
+    },
+    "2026-12-04-f834352922cdab274af6": {
+      "title": "Here are the winners of the 2026 App Store Awards - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ZDUyRkotcWZsUmJCVzhlYzFDcFBZdDFnTzFYVkpWWTJxT3BzZzN2LTczQWdOWTR1TzFlc2ZtZkw3bjF2SXY3V3hlMVhtUHctMTNYa0tQajg2a1JZQ19kdlFYUzJ1UDEzSU5veEJR?oc=5",
+      "summary": "Here are the winners of the 2026 App Store Awards 9to5Mac Apple reveals the winners of the 2026 App Store Awards Apple Apple’s iPhone App of the Year is a playful camera app that shuns AI TechCrunch Apple Selects Ball x Pit and Big Walk As Its iOS and Mac Games of the Year IGN Ba",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "9to5Mac",
+      "publisher_url": "https://9to5mac.com",
+      "country": "US",
+      "published_at": "2026-12-03T14:00:00Z",
+      "lang": "en",
+      "t": "以下是2026年App Store奖的获奖者-9to5Mac",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "9to5Mac",
+        "Morningstar",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Here are the winners of the 2026 App Store Awards - 9to5Mac",
+          "t": "以下是2026年App Store奖的获奖者-9to5Mac",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ZDUyRkotcWZsUmJCVzhlYzFDcFBZdDFnTzFYVkpWWTJxT3BzZzN2LTczQWdOWTR1TzFlc2ZtZkw3bjF2SXY3V3hlMVhtUHctMTNYa0tQajg2a1JZQ19kdlFYUzJ1UDEzSU5veEJR?oc=5",
+          "source": "Google News 科技",
+          "publisher_url": "https://9to5mac.com",
+          "published_at": "2026-12-03T14:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "科技",
+          "publisher": "9to5Mac"
+        },
+        {
+          "title": "Apple reveals the winners of the 2026 App Store Awards - Yahoo Finance",
+          "t": "苹果披露2026App Store奖获奖者-雅虎财经.",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHdYMHRqNzIxQ0NaQWxIV251QVZqNnlBMENIV280MHpnVVhKRFVHamxKbmJmeHptSXpVTE5jNlRWQ3NwX2NhWUFxdXRUM25ZN2o0bG1yMlIybnN5R1czV3FJQU5LU0k3SWkzSnlZRXJrbGM0S25hUW9SZHVGNkszZWxBRnY2SUp3a0MwN2Z4dGEyS1FvQmc?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-03T14:00:00Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Apple reveals the winners of the 2026 App Store Awards - Morningstar",
+          "t": "苹果揭晓2026App Store奖获奖者-晨星",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmdzLUpRNVNldGw0ci1LSXZGU3BMYWxXUUtrWUV4ekxuTmVXSzF2LWdWODdyNEpBUk9LYU9KQzBoOFhER1E3UDNEUjVaUXhZLWRraTYyVzdnVDZzU2V5ZjhWVlRuTUhJY0ZFZU4tS3FlUFJ6NnhidDhxVWM4UFc2SndOcjlLVnVGS3Q5ZXVhYm9JdHJOLTFldEtPWXJvZHF0SUpQUlg5QWNnR1ZyWlpTZGxCaDR0bDQ?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.morningstar.com",
+          "published_at": "2026-12-03T14:00:00Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Morningstar"
+        }
+      ],
+      "id": "2026-12-04-f834352922cdab274af6",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T17:01:46Z",
+      "last_ranked_at": "2026-12-03T17:01:46Z",
+      "first_published_at": "2026-12-03T14:00:00Z",
+      "latest_published_at": "2026-12-03T14:00:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-03T16:46:16Z"
+  "updated_at": "2026-12-03T17:01:46Z"
 }
