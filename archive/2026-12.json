@@ -1,8 +1,89 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-03T01:31:21Z",
-  "total": 6310,
+  "updated_at": "2026-12-03T01:46:12Z",
+  "total": 6335,
   "items": [
+    {
+      "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+      "link": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+      "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier US lawmakers said Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huan",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-03T01:38:26Z",
+      "lang": "en",
+      "t": "美国立法者说,Nvidia的顶尖律师`绝对'在闭门作证中与黄克诚相矛盾。"
+    },
+    {
+      "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+      "link": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
+      "summary": "Vast bridge offers animals safe passage over one of America’s busiest roadways – and is already being used On a sunny Wednesday afternoon, a group of environmentalists, journalists and state officials gathered above a busy 10-lane freeway north of Los Angeles. Though the traffic ",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-03T01:31:42Z",
+      "lang": "en",
+      "t": "「我们被告知这是不可能的」:世界最大的野生生物桥在洛杉矶开通"
+    },
+    {
+      "title": "The Papers: 'Harry denied police guard' and 'Bank on a hack'",
+      "link": "https://www.bbc.co.uk/news/articles/cqzr5kd7p138o?at_medium=RSS&at_campaign=rss",
+      "summary": "Thursday's front pages carry stories on the Duke of Sussex's security arrangements and an AI minister's warning over bank accounts.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-03T01:30:42Z",
+      "lang": "en",
+      "t": "报纸:\"哈利否认了警察警卫\"和\"黑客银行\""
+    },
+    {
+      "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+      "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+      "summary": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-03T01:30:20Z",
+      "lang": "en",
+      "t": "以色列的贝内特拒绝由阿拉伯领导的政党支持的艾森科特政府"
+    },
+    {
+      "title": "‘Development is paramount’: Chinese AI experts reject US calls to slow research - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU1JnckR4UkdqVTZCNVpOWGZLTXFIb0RNYVhfSGZfRmV1dXF1alVWSXpPVmNjUWJpLUxWaHVQRXVOVzloYVhtR3dlbHFpUGgxRjZkYVBZMHVicG95MzdPc2g0OU1iZUVtMFpFMVVBNjFzRGtDX0ZDcHl3UkNZYk0yd0NpOEFQTkxCTnhrVms0VC16Ni1zTERGTjdnTFZKTUpCOEtUNXpvNUVWZFIxbktKbXpid3hUY3QzSEtSbmpmRFRLMUFs0gHEAUFVX3lxTE40OFRmVmtQSU80X3lRcHRUZVYxV01SNjlGQkFNZ3lRQlVZX3RNVVpBam5WVFpKNmlEZ0E5bEdqamhmdFJPdEc1UjM3a3czQlJQeThkMkpQRGgyZlRDclF5MTZIdllXWWNyYTY3WlpFRExEVEFxMXlBdk9fel9JTktTMmlKdUZSVWlpak5RcGpRU2dJUU1fczBHZjVRWTE2TG1CM2lRVU1ybWYwMGFiU3BtTUF4QlF1QTFrbWZWWURrUlRleng?oc=5",
+      "summary": "‘Development is paramount’: Chinese AI experts reject US calls to slow research South China Morning Post",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "South China Morning Post",
+      "publisher_url": "https://www.scmp.com",
+      "country": "US",
+      "published_at": "2026-12-03T01:30:15Z",
+      "lang": "en",
+      "t": "\"发展是最重要的\":中国AI专家拒绝美国延缓研究的呼声-南华早报"
+    },
+    {
+      "title": "SKKU Team Develops \"Doc2DT,\" AI That Turns Robot Drawings into Digital Twins | Newswise - Newswise",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTNLeHNvdnlFcVQ5bXJyQWxUN1lCRzlQaDJkczQzaFJ2YUprLWdYYWUtbVA4cGVnSWpCYTNlTzJaZnVOSVhHSzhsMHdMNUMtdGdwZGwydmkwYTB2eDVQWmFaWEpZbVRQMVM1SmlrOFB0OWgtTlZoXzZYcHliQ0NxdzJ4dmVBb0VYbjk1b0ZJWnNtcTJaempHTFF0TzZBU0g5OWJHcE84X2dVTTJTbzhLSkk2OHhveVFocnhwYXg4bld5NXZf0gHEAUFVX3lxTFBVM0t4c292eUVxVDltcnJBbFQ3WUJHOVBoMmRzNDNoUnZhSmstZ1hhZS1tUDhwZWdJakJhM2VPMlpmdU5JWEdLOGwwd0w1Qy10Z3BkbDJ2aTBhMHZ4NVBaYVpYSlltVFAxUzVKaWs4UHQ5aC1OVmhfNlhweWJDQ3F3Mnh2ZUFvRVhuOTVvRklac21xMlp6akdMUXRPNkFTSDk5YkdwTzhfZ1VNMlNvOEtKSTY4eG95UWhyeHBheDhuV3k1dl8?oc=5",
+      "summary": "SKKU Team Develops \"Doc2DT,\" AI That Turns Robot Drawings into Digital Twins | Newswise Newswise",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Newswise",
+      "publisher_url": "https://www.newswise.com",
+      "country": "US",
+      "published_at": "2026-12-03T01:30:00Z",
+      "lang": "en",
+      "t": "SKKU团队开发\"Doc2DT\",AI将机器人绘图转换为数字双子QQ 新闻-新闻-新闻"
+    },
     {
       "title": "[Good Business] ‘Kapwa’: A valuable Filipino contribution to leadership, future of work",
       "link": "https://www.rappler.com/business/good-kapwa-valuable-filipino-contribution-leadership-future-work/",
@@ -15,6 +96,19 @@
       "published_at": "2026-12-03T01:29:13Z",
       "lang": "en",
       "t": "[好商 `Kapwa ':菲律宾对领导和工作前途的宝贵贡献"
+    },
+    {
+      "title": "Korean AI Models Lag in Global Benchmark, Casting Doubt on 90% Claim - THE ELEC, Korea Electronics Industry Media",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80eTAxTkVCQXNmSy10eXo1clFvdDVUMnk1aS1tUlZuM1ZTcnhSZ1JUY0RCSWExb1B3cmlBMHBaZDB1dUdZT0tHazRMTzN5WHJrN196c2k0SU10bDh0dlJRMXBDX1Fza3M?oc=5",
+      "summary": "Korean AI Models Lag in Global Benchmark, Casting Doubt on 90% Claim THE ELEC, Korea Electronics Industry Media",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "THE ELEC, Korea Electronics Industry Media",
+      "publisher_url": "https://www.thelec.net",
+      "country": "US",
+      "published_at": "2026-12-03T01:24:58Z",
+      "lang": "en",
+      "t": "韩国AI Models Lag in Global Basic, 质疑90%索赔 - THE EEC, 韩国电子工业媒体"
     },
     {
       "title": "US detains Channel One journalist, Russian embassy says",
@@ -136,6 +230,18 @@
       "t": "人工智能的危险——科索沃警察部队"
     },
     {
+      "title": "基辅遭袭致多人死亡，英国、德国驻乌使馆遭损坏 - 新浪新闻_手机新浪网",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0k0MkFNSi1QUUY5SklPX1c1eDRNeE9fMmpidUkzUVZMbDRqV2lDdEN6ZkRfaksyWGEyYXdIbnAtWGFQelktd3U4R3g3RzkzemNSNmhmUWVIc1Y5MHFITVVQeHc5RUlTV0kwOHJ3Y2tfNEpCU2MzQkMwNjNubHdpT1B2c0ZmYWxMOHAwcVNfNUZRWUp3elJ0cw?oc=5",
+      "summary": "基辅遭袭致多人死亡，英国、德国驻乌使馆遭损坏 新浪新闻_手机新浪网 乌克兰首都基辅遭袭已致9死59伤 凤凰网 俄罗斯外交部发言人：呼吁各国驻外机构从基辅撤离 新浪网 乌方称基辅遭袭 德国称使馆在袭击中受损 Sohu 俄炸塌乌战略大桥意味着什么 双方互施压力升级 中华军事",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新浪新闻_手机新浪网",
+      "publisher_url": "https://news.sina.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T01:01:52Z",
+      "lang": "zh"
+    },
+    {
       "title": "MOI showcases AI governance tools, honors hackathon winners - Taipei Times",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wVjc5QzdDYVBMUVp6VS1PTEp6Q3FOdjgtaVJHMnhXZVFLVmN5TzN2QzFnMjhxZnVjVUM4SGFYNGp4akNpZEVYbzgxbEVGNDhZYmQwOWxGNk4wTmk4YlFKQURWc0NHbGFUZ0x5TDlzckZIU1J0QTJNSVhn?oc=5",
       "summary": "MOI showcases AI governance tools, honors hackathon winners Taipei Times",
@@ -200,6 +306,18 @@
       "published_at": "2026-12-03T00:55:43Z",
       "lang": "en",
       "t": "由于鲁比奥警告乌克兰战争可能蔓延,北约怎么会被牵扯进来?"
+    },
+    {
+      "title": "俄就船只在班加西港遭袭召见阿利两国驻俄大使--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05VnVjMmgtWmpKNlJ1N2NkUkl5X2F4OVBTandIdU5NSzJoMDJ0MTBReW1ZZHU0bDQ5SVZ3Wmc4dGxpV0FWUkZ4ZDBjbVVVeUk5TVpVVnE5dDZrT2QzeTBuUTNFaHdlVlQwcjZB?oc=5",
+      "summary": "俄就船只在班加西港遭袭召见阿利两国驻俄大使--国际 人民网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网",
+      "publisher_url": "http://world.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T00:55:00Z",
+      "lang": "zh"
     },
     {
       "title": "Panelists Debate Federal Preemption as States Take Lead on AI Regulation - Broadband Breakfast",
@@ -374,6 +492,19 @@
       "t": "Huang的Nvidia回来 给女人带来了令人不安的信息 科技领袖说"
     },
     {
+      "title": "Employers want workers who can use AI but think for themselves: Lumina, Gallup survey - WLOS",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZEl2alBmZWZ3b3JqekdVNVVjd2doRGk1RWsxT3RJY09WNHhHeklXWVk5V1pGRFA5Z0UweFY0SWZvLTAycVZaVndRS2VjWGdvcmh2U2NSX1VnSEtEWS04MWxRcEdwMHFGN0lEcGs5TF9zRHRqbkFYZk5sbFhxbkVqQ2ZGbXNyQmJ3Mm1janI5NEhOYkRWNnRMbmdPeDJNUklpaG5LUldBZklZcEhPTGE2V0kxN3ppNFZWSmc?oc=5",
+      "summary": "Employers want workers who can use AI but think for themselves: Lumina, Gallup survey WLOS",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WLOS",
+      "publisher_url": "https://wlos.com",
+      "country": "US",
+      "published_at": "2026-12-03T00:30:43Z",
+      "lang": "en",
+      "t": "雇主希望工人能够使用AI,但为自己着想:Lumina,Gallup调查-WLOS"
+    },
+    {
       "title": "左右分割の名門ZSA、ついにワイヤレスへ。バッテリー交換も簡単です（ギズモード・ジャパン） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XOHR2RlpVODJvQkF0SHRPWTJSSG16T1ZpZmFPYk9HRjlGSmltMzZkYmNVTndjZkRxdzdRSGZmbU12MktfLWRVa24xaV9fMUNFUWhTV0tPN1NPRjR4SWxrNXpuUnpDUEVpYUlYSFJpUjJpUUpiZm5OZFNuV21PWkk?oc=5",
       "summary": "左右分割の名門ZSA、ついにワイヤレスへ。バッテリー交換も簡単です（ギズモード・ジャパン） Yahoo!ニュース",
@@ -399,6 +530,18 @@
       "published_at": "2026-12-03T00:29:00Z",
       "lang": "en",
       "t": "法官驳回川普政府针对缅因州的变性体育案"
+    },
+    {
+      "title": "把好开辟管党治党、兴党强党新境界的着力点 - 人民网理论",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4eWV5SUl2UVRqTExzMkdLNVFOMll1enJrcXhzTlRvemhBcGZGUUVtdlZkSGtiX0RjRHIteDNiZ1A5eXVfc1o4WUl1bm9PVHRpSW1sMmRpY3p3SG5VNHNad09fU0hleThBYzF1a3ZR?oc=5",
+      "summary": "把好开辟管党治党、兴党强党新境界的着力点 人民网理论 顺义区学习贯彻党的二十届五中全会精神宣讲报告会举行_各区热点_首都之窗 北京市人民政府门户网站 田培炎主讲“形势任务报告会” 宣讲党的二十届五中全会精神 人民网理论 学习贯彻党的二十届五中全会精神县委宣讲团动员会召开 Sohu 深入学习贯彻党的二十届五中全会精神 | 广西校准政绩观 守牢民生线 新浪财经_金融信息服务商",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网理论",
+      "publisher_url": "http://theory.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T00:26:00Z",
+      "lang": "zh"
     },
     {
       "title": "榫卯相合 大器方成——“东方证券+上海证券”合并重组观察 - 经济参考报",
@@ -527,6 +670,18 @@
       "published_at": "2026-12-03T00:07:13Z",
       "lang": "ja",
       "t": "[韩信2日签约重建总结]高桥春子,工藤靖里在年薪\"爆炸\"连续冠军中签下\"闪耀\"(sponichi an QQ)——雅虎! 新闻!"
+    },
+    {
+      "title": "全国资源枯竭城市转型发展观察 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40UjZDMHdXbkNHQVRENTJPM001OEhKSjJKYWZueFpQcnp4V3hvajZobUJ6eWQwVmliX2lySzBVYzRBVWxKMUt2NjRXQ2Fua2xUWFpwSll4Nk5ISWk1ZVhjTmYzd0RMamktMUtzRS14OUlFZnNHLUQ4?oc=5",
+      "summary": "全国资源枯竭城市转型发展观察 新华网 新华全媒头条｜向新发力 向优而行——全国资源枯竭城市转型发展观察(1) 凤凰网 矿冶老城焕新颜 看湖北黄石资源转型之变 Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T00:07:07Z",
+      "lang": "zh"
     },
     {
       "title": "泽连斯基：德国驻乌克兰大使馆在俄军袭击中受损；德外长发声 - 每日经济新闻",
@@ -808,6 +963,19 @@
       "lang": "zh"
     },
     {
+      "title": "Taylor Swift warns about AI and digital identity risks - KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnQ2OWRiMjRudU5XQzFROTNyVFpUVUtadTlvVjliT1JfOWRWMVRFTm1PX0p2akFjNkxaVUJLNlV4VFlIY19KOHlWTndxN25Dc0l3UUdwV1ZuT2tIMXNmX01vcGdXeXRCV1lEWm15X3FjdURzbnpiWTdjNmRLX2tWNlFKYWM0cjc5NWkxS2MydUZnNW1wZzVjNUhLWVZtREVISzNBcGpzZzN3UjBuRnVkNktBSHVRSlU?oc=5",
+      "summary": "Taylor Swift warns about AI and digital identity risks KarloBag.eu",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KarloBag.eu",
+      "publisher_url": "https://karlobag.eu",
+      "country": "US",
+      "published_at": "2026-12-02T23:46:57Z",
+      "lang": "en",
+      "t": "泰勒·斯威夫特(英语:Taylor Swift)警告AI和数字身份风险-Karlo Bag.eu."
+    },
+    {
       "title": "巩俐首次下场拍剧集！张艺谋当年的告诫，如今终于被打破 - ThePaper.cn",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KTzJDbWsxREVrak45QV9ZOWVmQnc0Wnpqd0pTRlExdmFIWDFaRWRnNzAwRUI0ckRydFNFMEZSV21qSExXamRETFVOZ0FMcWE0dS1oWVNBbkNkMFI5SDNrMA?oc=5",
       "summary": "巩俐首次下场拍剧集！张艺谋当年的告诫，如今终于被打破 ThePaper.cn 领衔主演并担任创意总监，巩俐的首部电视剧要来了 观察者网 当年为电影艺术拒接电视剧，如今她选择走进新故事|张艺谋|巩俐|优酷|律政佳人|第一枪_新浪新闻 新浪网 出道39年首部剧集！巩俐身兼主演和创意总监 男主暂未敲定 驱动之家 出道39年首演电视剧，60岁的巩俐在内娱咖位有多高？ Sohu",
@@ -843,6 +1011,18 @@
       "published_at": "2026-12-02T23:45:00Z",
       "lang": "ja",
       "t": "左右介质 ZSA, 终于无线。 电池替换也很简单 - Gizmodo"
+    },
+    {
+      "title": "体育总局印发《关于改革完善竞技体育管理体制和运行机制的意见》 - 国家体育总局",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKZzQ2aGpxalVVMzNkSlI5SjRhYVhTOEk4REJmak01amdrNG9obmpaT3hxUGtIeTI5THkzeEMydlJ3Z2lGLUMtTC1Na3ptZmswQnBUMTNUcUs5c1loNHFPZnBGTkk1eUNoRHNOdnNfd2NhRG9nenc?oc=5",
+      "summary": "体育总局印发《关于改革完善竞技体育管理体制和运行机制的意见》 国家体育总局 国家体育总局明确多元化国家队办队模式 “三大球”为何要单独改革？ 央视网 深一度｜金牌之外，中国竞技体育的一场战略转型 ThePaper.cn 体育总局：着力推动“三大球”改革振兴 凤凰网 体育总局印发《关于改......_7x24快讯_新浪财经 新浪网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "国家体育总局",
+      "publisher_url": "https://www.sport.gov.cn",
+      "country": "CN",
+      "published_at": "2026-12-02T23:44:49Z",
+      "lang": "zh"
     },
     {
       "title": "短池游泳世锦赛 唐钱婷打破尘封13年世界纪录 - 国家体育总局",
@@ -984,6 +1164,19 @@
       "published_at": "2026-12-02T23:37:21Z",
       "lang": "ja",
       "t": "(原始内容存档于2018-09-21). Inos QQ and Collision bike Male Death - Yahoo! news."
+    },
+    {
+      "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Distribution - TMCnet",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSjlHRzZWR3Zna01JOEFFMkhKWWFDampmak5VQkYtbng1b2xjZXJpVDgwMGh4WFQwUEhsWEpGdWlSR2RET3BsWFZMSWhodWhzQUVyWGh0RTdzNmo4YWFtVEFrbmMyRUNEaVNRZnY4TDA2cWlVT0pvYmtRVEZ4Sm5DVGdMQmFNWFV0T1l6UEZoa2t3WWVJeDJVR3ZxemNzYWF0TjNhOG9MZUN3cXBJQmtubkwxODhfSjI2LXk0NUk4dldNM19TV3duREV2WmRVWHpXRTRv?oc=5",
+      "summary": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Distribution TMCnet",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "TMCnet",
+      "publisher_url": "https://www.tmcnet.com",
+      "country": "US",
+      "published_at": "2026-12-02T23:35:11Z",
+      "lang": "en",
+      "t": "Virtus人工智能和技术机会基金"
     },
     {
       "title": "漫画家 つのだじろうさん死去「恐怖新聞」「うしろの百太郎」 - NHKニュース",
@@ -1182,6 +1375,19 @@
       "lang": "zh"
     },
     {
+      "title": "Google faces lawsuit from parents over AI in schools - WJHG",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdmFYX0lpSHlDaDRjNWxaUmhvbmtXUFd3NFNhbEMtb01SX2FRQmNqRXpJTGpHaVk0YWV6UUFUTEE5ZzlDNnRDOXVvdDBPbG5pTDhScEZoVlVGcUt5LTFfOGlOdm9tTFdWTUpha2dsOFhXQlVhaWJrUDByY3lKb2d4N256N2dEdl9POWszYzBfLVlBZ0dUZmE40gGXAUFVX3lxTE52YVhfSWlIeUNoNGM1bFpSaG9ua1dQV3c0U2FsQy1vTVJfYVFCY2pFeklMakdpWTRhZXpRQVRMQTlnOUM2dEM5dW90ME9sbmlMOFJwRmhWVUZxS3ktMV84aU52b21MV1ZNSmFrZ2w4WFdCVWFpYmtQMHJjeUpvZ3g3bno3Z0R2X085azNjMF8tWUFnR1RmYTg?oc=5",
+      "summary": "Google faces lawsuit from parents over AI in schools WJHG",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WJHG",
+      "publisher_url": "https://www.wjhg.com",
+      "country": "US",
+      "published_at": "2026-12-02T23:17:44Z",
+      "lang": "en",
+      "t": "Google面临家长在学校对AI的诉讼-WJHG"
+    },
+    {
       "title": "ＳＡＣＯ３０年、普天間返還巡り期日見通せず…１２年ぶり保守県政誕生で県と政府が「明確化」議論へ - 読売新聞",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03Q2NITWJQeVI5WVhHNTgtekNGT0lQd18zTHJYcXl6Z1NHZl9CWnRLYkZMUHA3Y3dKZWFINzJtV3ZoZElJU0JsMk9sX2xmdF9iUlRVanB6eVRnZEFsMXlET184MjV0Zw?oc=5",
       "summary": "ＳＡＣＯ３０年、普天間返還巡り期日見通せず…１２年ぶり保守県政誕生で県と政府が「明確化」議論へ 読売新聞 住宅地から50m先の駐機場 移転したはずなのに… 形骸化する日米合意 30年経てもなお続く基地負担に住民は Yahoo!ニュース 普天間全面返還見通せず 日米「SACO最終報告」30年、中国進出で安保環境は様変わり 産経ニュース 【写真・画像】沖縄県の米軍４施設、返還未了 最終報告から３０年なお負担重く | | 全国のニュース 佐賀新聞 SACO最終報告から30年 いまだ残る基地負担 TBS NEWS DIG",
@@ -1232,6 +1438,19 @@
       "published_at": "2026-12-02T23:13:46Z",
       "lang": "en",
       "t": "Estevao的越狱行动 把切尔西经理Alonso从危机点带回来"
+    },
+    {
+      "title": "Exit Strategy: Offboarding AI Tools Without Disrupting Public Services - Center for Democracy and Technology",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmpRZHo4dDNuVGw5Q2NmVF9EdV81R1pKMkREcUJPZ1g3Y0drZ2xSNWFyYnNFX2t6UE55OVVtX3lBSGl3YTRTZGVFWWZPdC1MTkNmYkFZWE1GemlDWUdldFJ1Ym5IemNUc1lQc2dQTTZtbEJjbWx2S21vU2FMMVlsSGVUcEU2cTdXOXNYRkVMRU9wdWxPcGxyd01NMA?oc=5",
+      "summary": "Exit Strategy: Offboarding AI Tools Without Disrupting Public Services Center for Democracy and Technology",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Center for Democracy and Technology",
+      "publisher_url": "https://cdt.org",
+      "country": "US",
+      "published_at": "2026-12-02T23:12:12Z",
+      "lang": "en",
+      "t": "退出战略:在不干扰公共服务的情况下卸下AI工具----民主和技术中心"
     },
     {
       "title": "US senator calls artificial intelligence a ‘national emergency’ - Anadolu Ajansı",
@@ -1468,6 +1687,19 @@
       "t": "纽卡斯尔击败曼彻斯特曼联2比1负于总理联赛 伤痕累累"
     },
     {
+      "title": "Your AI agents know what they're supposed to do. Do you know what they're allowed to do? - teiss",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUW5HOVdSSWtTaWZ5UFVIY1Excmo1TThMV1B5cjg2elNlajhSSVFqOEQxUF9JUFFmenVsZlY0YjRNdFRTa0hZc2ZMdlVnWW4wTEJKRlgxazRFVGtDVUtHVl9sZUNUb2hXd01SYVVhRGlMNEdGc3lTLTJ1WGMwa1ptbkQzTDg4YWVDVTdXZGZfTzlYUmdFTW5mVkxRNmtselF4aE9tQ2ZnMWp6QXpFa3ZpVkMwWUNWTDdTV2o4MHNUOWpkQ1JsRmxzbHp6WXo?oc=5",
+      "summary": "Your AI agents know what they're supposed to do. Do you know what they're allowed to do? teiss",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "teiss",
+      "publisher_url": "https://www.teiss.co.uk",
+      "country": "US",
+      "published_at": "2026-12-02T22:57:19Z",
+      "lang": "en",
+      "t": "你的人工智能特工知道他们该做什么 你知道他们可以做什么吗?"
+    },
+    {
       "title": "Syrian ex-general accused over chemical weapons use held in France",
       "link": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
       "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terro",
@@ -1506,6 +1738,30 @@
       "published_at": "2026-12-02T22:54:25Z",
       "lang": "en",
       "t": "环境种族主义仍然存在。"
+    },
+    {
+      "title": "中餐申遗成功，鲁菜“和合”是底色 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOS05SFotQjlwY0ZHbThWNUZUUkNJd2tJdHdnRVQtakE0MEM0ellkNmZRbHpPNG1CV1dPUlpuNHI0eVlCelVwN041bEc1eGJWWVd4bEgyTXZ3RmpRN1hrVkE1cnJCZEZZaVMzeHBia2dhN1k5TmlzalVOLU5ncjlNYVYzXzYwY3BuMVFzTg?oc=5",
+      "summary": "中餐申遗成功，鲁菜“和合”是底色 Sohu 中餐，“舌尖上”的中华文脉 新华网 天天学习丨外交舞台上的“中国味道” China Daily 我国“非遗”最新全家福，来了！ 上海热线 “中餐”申遗成功，外媒关注折射中华饮食文化跨国界魅力 中国青年网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-02T22:54:00Z",
+      "lang": "zh"
+    },
+    {
+      "title": "埃森科特指责内塔尼亚胡在组阁问题上言行不一 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ20xeWp1a2Q1eUpRUHNweWYxNDNVZ1BfNFN1VHhTbWRnRXluVWw4ODYwMkdDX1ZZRl9YMmlGQURnaGlNZWE4bUV0emJ3a3JndGZqNVhKdjlHamc2M2YtYkRaX3M2T0lodjJyNGtuREhNTXR3WTJhRHhKT3RzM0tnRkdfWTlHNHFOZkJPUw?oc=5",
+      "summary": "埃森科特指责内塔尼亚胡在组阁问题上言行不一 21财经 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "21财经",
+      "publisher_url": "https://m.21jingji.com",
+      "country": "CN",
+      "published_at": "2026-12-02T22:53:00Z",
+      "lang": "zh"
     },
     {
       "title": "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation - Jacobs, Sara (.gov)",
@@ -2583,6 +2839,30 @@
       "published_at": "2026-12-02T21:50:37Z",
       "lang": "ja",
       "t": "ACLE最新QQ 川岛安特拉兹以不败战绩击败联赛舞台 甘巴大阪是首个黑星 日本是最终T类所有5家俱乐部-雅虎!新闻."
+    },
+    {
+      "title": "詹姆斯发文悼念巴菲特：世人叫你奥马哈先知 于我你是沃伦叔叔 - 企鹅体育",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XRVVlbzFvcTlnWkV3RFpLNzc2V1BZY0xkMUZsZ1U0ZEtfTUxsMFZETkY1Zl9fcDhLOVFEX2JYSjViRWUtbXhfRzJTSVRHVjllLU04TS04RmlvRERkNWhiaA?oc=5",
+      "summary": "詹姆斯发文悼念巴菲特：世人叫你奥马哈先知 于我你是沃伦叔叔 企鹅体育 各国领导人、商界高管悼念沃伦·巴菲特 美国之音 巴菲特并非圣人：一位商业传奇的三次争议 ThePaper.cn 天天可乐，拒绝大水，活到96岁，巴菲特是医学奇迹么？ 风闻 沃伦·巴菲特去世 享年96岁 东方财富",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "企鹅体育",
+      "publisher_url": "https://m.qie.tv",
+      "country": "CN",
+      "published_at": "2026-12-02T21:50:25Z",
+      "lang": "zh"
+    },
+    {
+      "title": "【退黨中心】仇恨不是中國人天性 - 新唐人電視台",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBLXdGeHFVN2hFSW5BWldrd2tEbTVFOVA5ZFBPRjFobzlrbVFXa0dvd0RST3AzU0JkVTlubjlGMWg1N1dUSHVPZVJfbENveFZKLUtHNE9LcDNOd2ZhcEN5RtIBZkFVX3lxTE90Y3d0YlltenlvTWdRdFBPQXVDNWxhbUZXN1RhTlFsTXU3bjdqWUVGOFFVQTdxclk1a0V4TzFJYUU2alF3M00taGtLUDNFa29lMnc1NWt5TVhvSzg1TjNVSnZmbVZhUQ?oc=5",
+      "summary": "【退黨中心】仇恨不是中國人天性 新唐人電視台 东京站台推人事件，日方须管束借机滋事者 凤凰网 怕疼所以选择杀人？他把无辜者当成了逼母亲现身的筹码|张雨轩|簗濑遥|情感勒索|家庭教育_新浪新闻 新浪网 20岁男子在东京将候车女子推下站台致死，被警方当场逮捕，两人此前并不相识 ThePaper.cn 非虚构故事｜他想见妈妈，就随手杀了一个人！ China Digital Times",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新唐人電視台",
+      "publisher_url": "https://www.ntdtv.com",
+      "country": "CN",
+      "published_at": "2026-12-02T21:47:36Z",
+      "lang": "zh"
     },
     {
       "title": "UNILAG showcases 20 innovations developed by Nigerian universities",
@@ -7022,6 +7302,18 @@
       "published_at": "2026-12-02T17:35:00Z",
       "lang": "en",
       "t": "EA Teases Marvel的铁人盔甲,Sets Full Trailer for 12月3日 - BigGo Financial (英语)."
+    },
+    {
+      "title": "五角大樓證實北京進行太空武器試驗 - 大紀元",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tUzV2NWhaR3JjNnI2WHlRRWVWMUxDWFJMVTR4Ujd5TlowY3ZyRDhleUp3eTRPUDlublZmaFlnYTd0WDU5RlhWT0trVzFkenM0Qk1qc1BUV2JJZjdHYjgyVdIBZkFVX3lxTFBoX2FJczV4Nl9KQUZ6ZkswWUJKQjR4NXJGc2ZjbU5qTGtPQkdMQS1ldTBiZkZoZGx0RDVoZzU1UjUxN2k3eEpmWTZXMTdIaTJFcXpva1lUX1EwbVgxVVFpSFFZZ2U3QQ?oc=5",
+      "summary": "五角大樓證實北京進行太空武器試驗 大紀元 五角大楼证实中国测试天基武器，美中俄太空竞赛持续升温 美国之音 美国国防部称中国测试新型太空武器，可击中卫星 BBC 媒体指中国测试新型太空武器 中国使馆：反对太空军备竞赛 DW.com 据报中国10月份在近地轨道测试新型太空武器 RFI",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "大紀元",
+      "publisher_url": "https://www.epochtimes.com",
+      "country": "CN",
+      "published_at": "2026-12-02T17:35:00Z",
+      "lang": "zh"
     },
     {
       "title": "‘No one will vote to go back’, Milei tel to business leaders:",
@@ -24168,6 +24460,19 @@
       "lang": "zh"
     },
     {
+      "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3VRSVBMNTJaMWFhSU1DLWhFbm1ZU2xvVHU4VGlfMjkyNUNZcE41bVJzbHRiUWVBZVVCeTNZQTdaRW5aWEdsemdDVHd2SUtNVkJ3R1FoRjBqZUxUMlFhU09VZ0xUcXVhWFRqdVVKUm9ESVlWUlFPOUV1YW5EbXkwUW44Mnd3QjhOQ01raWd5SFlrRm5LMWhwVmZINEREZHFHTW5VQm1FNmtnV0xUZWtfTlRfUHFsOWVNZHcxR9IBwgFBVV95cUxPYjh5TGdUWDVWUkhDV0VZbWpLR1VhUVhrbFpYcTE5dG43bEt3X2FIZ1F4M2c3bzREb3ZwMVM1Z1o4UlFfS1J3WncxVFZDWFpnbm5TLXNzb3FubUVkS0Q1Rno4S0ZmYkYxWHN1ZVdwR3FHUlRTN2xqTHdyRXpfZWRqQkVBRk8xc1QtUS1qV1dBTFNOdlZvQVNNdDNuV1V3RGs4eXBweVV4Tk5kbWdOVGo0TkQ5UzBFZkdEeE9KZzJqZFZoQQ?oc=5",
+      "summary": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports Crude Oil Prices Today | OilPrice.com Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions WSJ Oil prices rise as Hormuz attacks outweigh supply glut fears ET Chemicals Brent Tops $96 as Iran Repo",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Crude Oil Prices Today | OilPrice.com",
+      "publisher_url": "https://oilprice.com",
+      "country": "IN",
+      "published_at": "2026-12-02T06:30:00Z",
+      "lang": "en",
+      "t": "伊朗加剧海湾石油出口威胁,"
+    },
+    {
       "title": "Nvidia chief Jensen Huang acknowledged the diversion of AI chips to China - Українські Національні Новини (УНН)",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEM0Sk81VGRwaGtsZTA2UVVmcGxjQW94aDJxSWFZYWpLbFNEOF9PQmpLaXVfNmRhSEt5N1JQLUhxTlBVSnRtUk1ObkJRRFpTTWFmUjJ5cm1hWS1YekxpWnRxSU1fSkdQaFczd2pUQWplSm9xWVZPd2ZVLXhXVHdGTndjQWE5S1FTT1g2MUFrbXMwd3FfZGN6eXZPLXrSAZsBQVVfeXFMT1pjeFNVQXdTaklnSTFvNFUydjcwcTBlMmttRWtEWER4VWFEWTRka3JjeG4ySlF1bVZuOVQ0WEJoOGpTdkhuV1ExT3pBQW5wYWpiMGY1bzJmaGFLYmV5UUxYN1pFdXlnQWpSVXdCc1RjUldQalhvRTJteDgwdmxiWHBPYVU4WExyOFRDSXFTM0ZsWVYxUFphOHdPMUU?oc=5",
       "summary": "Nvidia chief Jensen Huang acknowledged the diversion of AI chips to China Українські Національні Новини (УНН)",
@@ -28340,6 +28645,19 @@
       "published_at": "2026-12-02T02:36:29Z",
       "lang": "en",
       "t": "妻子出轨，印度裔男子将她的名字纹在身上，然后将她杀害 - NDTV"
+    },
+    {
+      "title": "‘Harry Potter’: Dominic McLaughlin starrer to have two-episode Christmas premiere; global release dates, - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOdDRZYlByUjRUT01HRXBxWmtpcVNtUFJRaDNNZ19FZU1XeDJNOFp2cmFab21FcnlZWTYxTldoS0Q3eGJ0UEphRHU4RmhPNjZFcy1VakQ0VHRtcEJMbS13SFZjb0gxeEIyUUdIazBFOGs5SllwMEpXX001SmZvblIwc1MzWGFhRVg2N2dYUWpJWVIxTHd2eXpPUmJwR04wYllzWVkzMEVSeTczMFhhRjA0d2xOOXJRWWN2NmZqUl9QWUVfUTlDeFBRWTBGX1doVHdPZTNUTmxyUEdTdl9lQ2FwNlAxOU02WTlHQXhXOV9jSl9pU0IzR0NTeWRLUnVKVjZBblNwM3dhNFNPUEJpenFKYmpYTE1WQW1sc0FDQ1U4emJFcTFCdUJHOGtabW01U0xQdzhGeWJrMEV1eUJDcmxmdDNqczk?oc=5",
+      "summary": "‘Harry Potter’: Dominic McLaughlin starrer to have two-episode Christmas premiere; global release dates, The Times of India ‘Harry Potter’: HBO Sets Release Dates for All Episodes, Including Two-Episode Premiere Variety Harry Potter and the Philosopher’s Stone — Release date, epi",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "The Times of India",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "country": "IN",
+      "published_at": "2026-12-02T02:36:00Z",
+      "lang": "en",
+      "t": "\"哈利·波特\":多米尼克·麦克劳克林主演两集圣诞首映;全球发行日期-印度时报"
     },
     {
       "title": "【蔚来，股价大跌9%】2日，港股汽车股集体走低，蔚来-SW跌超9%， - 凤凰网",
