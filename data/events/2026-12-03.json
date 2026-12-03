@@ -616,12 +616,12 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-02T23:50:58Z",
       "total_article_count": 24,
       "total_source_count": 24,
-      "rank": 1
+      "rank": 2
     },
     "2026-12-03-c2d48e3b829ed584cb0e": {
       "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”等内容占比 - 21财经",
@@ -1579,12 +1579,12 @@
       "id": "2026-12-03-1943b3c92e83c73f554f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-01T22:09:24Z",
       "latest_published_at": "2026-12-02T17:30:00Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-03-5375a94cb74cb01466d3": {
       "title": "国新办举行《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书新闻发布会 - 新华网",
@@ -2376,12 +2376,12 @@
       "id": "2026-12-03-f6786c468eeb0f9ca6c9",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:16:05Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T16:14:02Z",
       "latest_published_at": "2026-12-02T16:47:23Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-03-cfd43040b6e60d26fced": {
       "title": "AI companies will likely come under EU financial supervision, regulators say - The Mighty 790 KFGO",
@@ -2469,12 +2469,12 @@
       "id": "2026-12-03-cfd43040b6e60d26fced",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:46:07Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T17:23:09Z",
       "latest_published_at": "2026-12-02T18:22:30Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-03-eaabbf1f5547eed84479": {
       "title": "Vancouver Island school district considers artificial intelligence implementation goals - Sooke News Mirror",
@@ -2588,7 +2588,7 @@
       "id": "2026-12-03-eaabbf1f5547eed84479",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T17:21:13Z",
       "latest_published_at": "2026-12-02T17:25:27Z",
       "total_article_count": 7,
@@ -2692,7 +2692,7 @@
       "id": "2026-12-03-5149b788499e7b16487d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T14:47:00Z",
       "latest_published_at": "2026-12-02T21:28:00Z",
       "total_article_count": 6,
@@ -2861,7 +2861,7 @@
       "id": "2026-12-03-f06982860f4614b2a71a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:31:23Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T13:23:46Z",
       "latest_published_at": "2026-12-03T07:59:49Z",
       "total_article_count": 6,
@@ -3112,7 +3112,7 @@
       "id": "2026-12-03-4486e249da19e33dceec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T20:08:56Z",
       "latest_published_at": "2026-12-02T20:21:48Z",
       "total_article_count": 12,
@@ -3131,10 +3131,11 @@
       "published_at": "2026-12-03T07:01:53Z",
       "lang": "en",
       "t": "",
-      "source_count": 14,
-      "article_count": 14,
+      "source_count": 15,
+      "article_count": 15,
       "sources": [
         "13WHAM-TV",
+        "KATU",
         "KATV",
         "KBAK",
         "kmph.com",
@@ -3185,6 +3186,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KBAK"
+        },
+        {
+          "title": "Fact Check Team: Will other school districts follow Los Angeles' decision to buck AI? - KATU",
+          "t": "事实调查组:其他校区会跟随洛杉矶决定打击AI吗?",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTlUzZ1JqWDdqSTBwVFlxNEJ1MmJJQXc1aEMzSnZCRlpyWXUwb3hraWNLOWM1bFpVMi01V0otdmNaZWE4bC10YWVVbmFrdXZ1eDRaWGwwN3EzNWpGZjhFNGpQUDk5MUdMbm9DbUpZX0R5MFZNMGVmYnVZdWw2bER5ZUZvWk9Ta2JGT05Ia0xLYkl4c1BWMUJMRHFPc2JMWFVUZ3d1bU1XcE5haV82a3E0Z2RndEFxNHBva2JtaldJazVUblJya2NSLWZLME5YZktrQzdsR0pRRlJyN3Rvb2ZxejVsdTVKa1Viak5jeA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katu.com",
+          "published_at": "2026-12-03T01:17:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATU"
         },
         {
           "title": "Fact Check Team: Will other school districts follow Los Angeles' decision to buck AI? - KATV",
@@ -3322,12 +3335,12 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-03T07:01:53Z",
-      "total_article_count": 14,
-      "total_source_count": 14,
-      "rank": 2
+      "total_article_count": 15,
+      "total_source_count": 15,
+      "rank": 1
     },
     "2026-12-03-19aad213d60719149e5e": {
       "title": "新央企来了！国务院国资委：组建中国特种化工集团 - 南方网",
@@ -3414,7 +3427,7 @@
       "publisher": "Al Jazeera",
       "publisher_url": "https://www.aljazeera.com",
       "country": "US",
-      "published_at": "2026-12-02T22:02:15Z",
+      "published_at": "2026-12-02T21:57:14Z",
       "lang": "en",
       "t": "Bernie Sanders称AI是国家紧急状态,",
       "source_count": 5,
@@ -3491,12 +3504,12 @@
       "id": "2026-12-03-601d13ec8f86c32df673",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:31:25Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T19:18:03Z",
       "latest_published_at": "2026-12-02T22:03:22Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-03-a67425f830013e8afbe3": {
       "title": "乌克兰称俄无人机袭击德国驻乌使馆，德方回应 - 观察者网",
@@ -3571,12 +3584,12 @@
       "id": "2026-12-03-a67425f830013e8afbe3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T22:16:09Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T16:07:25Z",
       "latest_published_at": "2026-12-03T04:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-03-19a6352e43a8a247ebb6": {
       "title": "PAVE Study Highlights Tissue-Based Cervical Biopsy and Compassionate Colposcopy in the Era of Artificial Intelligence - The Des Moines Register",
@@ -3651,7 +3664,7 @@
       "id": "2026-12-03-19a6352e43a8a247ebb6",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T23:31:25Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-02T21:33:00Z",
       "latest_published_at": "2026-12-02T22:16:04Z",
       "total_article_count": 4,
@@ -3803,12 +3816,13 @@
       "published_at": "2026-12-03T00:34:09Z",
       "lang": "en",
       "t": "雇主希望工人能够使用人工智能,",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "KATV",
         "KFOX",
         "WBFF",
+        "WGME",
         "WLOS"
       ],
       "articles": [
@@ -3835,6 +3849,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KFOX"
+        },
+        {
+          "title": "Employers want workers who can use AI but think for themselves: Lumina, Gallup survey - WGME",
+          "t": "雇主希望工人能够使用人工智能,但为自己着想:Lumina,Gallup调查-WGME",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVkMxSWJ4Z3VTWXJLMGk1VS1KUWVyMnMwTXhycXU5S0N2OE5TUGI1WlQyWG1WMHAtQllDNlNVMzcwQTBaX2R4THlUQXRfVFY0WlVoMVlNNFQyQnNFN2RPZXdHRnE0eW9FeDdaRGR4S1FVVGpfMjlZS05UR1o5cW5teWppRnlBRWt4TmpHV3g3QXkxMXhVQUtmWWtQeHZXMWFlWEhtbWxQMU1HWGQtNDI2WnJZclpyVlhzdFE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wgme.com",
+          "published_at": "2026-12-03T00:32:29Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WGME"
         },
         {
           "title": "Employers want workers who can use AI but think for themselves: Lumina, Gallup survey - WBFF",
@@ -3864,12 +3890,12 @@
       "id": "2026-12-03-1da74118f7b8761f6cc4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T03:16:18Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-03T00:30:43Z",
       "latest_published_at": "2026-12-03T00:34:09Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 6
     },
     "2026-12-03-e0b5072242d7211ed54a": {
       "title": "NH Legislators Seek to Regulate AI One Issue at a Time - Business NH Magazine",
@@ -3997,12 +4023,12 @@
       "id": "2026-12-03-6adf342aea83608cc08d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T04:46:15Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-03T00:29:00Z",
       "latest_published_at": "2026-12-03T03:47:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-03-6465bba60d44849f2802": {
       "title": "央行：进一步完善人工智能企业融资支持体系 - 中国科技网",
@@ -4064,7 +4090,7 @@
       "id": "2026-12-03-6465bba60d44849f2802",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T07:46:15Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-03T02:18:03Z",
       "latest_published_at": "2026-12-03T07:30:49Z",
       "total_article_count": 3,
@@ -4198,7 +4224,7 @@
       "id": "2026-12-03-f59b2d43c2510293bdc4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T08:46:12Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-03T06:56:30Z",
       "latest_published_at": "2026-12-03T07:24:00Z",
       "total_article_count": 3,
@@ -4265,17 +4291,17 @@
       "id": "2026-12-03-2b05f745ecc8df3af735",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T08:46:12Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-03T00:11:42Z",
       "latest_published_at": "2026-12-03T05:07:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-03-a0a71cfc1f6a3e8454dd": {
       "title": "外交部：希望美方停止将经贸问题政治化 - 习近平外交思想和新时代中国外交",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EU0dBcU5SN3h4dFc4Ym1HU2FWWjJ4Zm1iZzZEZWU4Y3pTOUZib0NHdElxWUttZXhmNmpQRFpYWGk4VVZZbnkycDVTR1BkaV9oUTY0S01IclRqZU5XZ285aXVKQUR4OUJzcnU2aWpBTERqTG9yLUE?oc=5",
-      "summary": "外交部：希望美方停止将经贸问题政治化 习近平外交思想和新时代中国外交 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "外交部：希望美方停止将经贸问题政治化 习近平外交思想和新时代中国外交 美方将就永久禁止中国汽车输美投票，外交部回应 凤凰网 美众议院拟于下周就禁止中国汽车法案进行投票 RFI 美国拟立法禁止中国汽车在美销售，如法案落地将至少持续至2042年 汽车之家 外交部：希望美方停止将经贸问题政治化-36氪 36kr.com",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "习近平外交思想和新时代中国外交",
@@ -4332,7 +4358,7 @@
       "id": "2026-12-03-a0a71cfc1f6a3e8454dd",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T09:16:04Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-03T07:23:00Z",
       "latest_published_at": "2026-12-03T09:05:14Z",
       "total_article_count": 3,
@@ -4399,13 +4425,80 @@
       "id": "2026-12-03-b57aa34e0772e8347a17",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T10:16:04Z",
-      "last_ranked_at": "2026-12-03T10:16:04Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
       "first_published_at": "2026-12-03T09:21:00Z",
       "latest_published_at": "2026-12-03T09:37:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 14
+    },
+    "2026-12-03-9a4a2028e52b451dc5a8": {
+      "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判有期徒刑5年 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzh2Q3FpVlBlNzhuN0E3X3pVdjZfbEFJMXFmRWdxNUZrLWJNWWdxdGpSMkliZUIzUFpTa0NVUkltZWpKMk1HSlFzOElPVjRvRjA2bTRnQzFDMlJDaTA0MmxoUHlnTmtFWWRvbDNEeGg5aVZvenM3TjR0OG9OdTBVcVViT0dTc3NqTjlZ?oc=5",
+      "summary": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判有期徒刑5年 Sohu 韩国前第一夫人金建希涉嫌“卖官鬻爵”案终审被判5年 中国网新闻中心 金建希“卖官鬻爵”案终审宣判，获刑5年 凤凰网 韩国戒严风波两年后：金建希两案获刑9年，尹锡悦11项指控仍待终审 Sohu 金建希终审维持二审5年判决 卖官鬻爵案落幕 中华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sohu",
+      "publisher_url": "https://www.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-03T06:59:29Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判有期徒刑5年 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzh2Q3FpVlBlNzhuN0E3X3pVdjZfbEFJMXFmRWdxNUZrLWJNWWdxdGpSMkliZUIzUFpTa0NVUkltZWpKMk1HSlFzOElPVjRvRjA2bTRnQzFDMlJDaTA0MmxoUHlnTmtFWWRvbDNEeGg5aVZvenM3TjR0OG9OdTBVcVViT0dTc3NqTjlZ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.sohu.com",
+          "published_at": "2026-12-03T06:59:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案终审被判5年 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3hTVjhHTUdFQ0x5ZmRmTklSRnFUYWJOY1ZvSUFieGNYVWpKeWlESDN3Z3V6cUE0R0tEZXJkTTVEQ0ROeGYzVGQ2YlFtOXZTTTRBZW9sS3VaM010YTFsd21zOXVLNXBZUUdlMzVEc1ZuSXZNS0JoQ21QUHNyRUhfb00tMGY0RHZ1Qkx5SWt6anE0UWhGNXJOWVd3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-03T04:18:17Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判5年 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHbVN0TE44Vy1ocUh3VkJXbGdYcGtnSlpId015c1AxS0J1bmdvOU80RS1IWFp3NjBHSkJRVUg3dDVVTFlrU2U2MTFLVVpQZ2d4V2pEa0o2dlBHaWljY2hIOXVoMXlyN0czemJwTjNobm9jTFZ2RXJJd0JYd3hrQ0k?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-03T02:22:07Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-03-9a4a2028e52b451dc5a8",
+      "detail_path": "data/events/2026-12-03.json",
+      "first_seen_at": "2026-12-03T10:31:13Z",
+      "last_ranked_at": "2026-12-03T10:31:13Z",
+      "first_published_at": "2026-12-03T02:22:07Z",
+      "latest_published_at": "2026-12-03T06:59:29Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-03T10:16:04Z"
+  "updated_at": "2026-12-03T10:31:13Z"
 }
