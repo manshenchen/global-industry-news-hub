@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T00:01:26Z",
+  "updated_at": "2026-12-03T00:16:03Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -298,7 +298,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-02T18:06:39Z",
       "total_article_count": 22,
@@ -317,11 +317,12 @@
       "published_at": "2026-12-02T20:15:00Z",
       "lang": "en",
       "t": "事实调查组:其他校区会遵循洛杉矶打击AI的决定吗?",
-      "source_count": 10,
-      "article_count": 10,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "KATV",
         "kmph.com",
+        "KRCG",
         "KRCR",
         "KTUL",
         "mynbc15.com",
@@ -405,6 +406,18 @@
           "publisher": "mynbc15.com"
         },
         {
+          "title": "Fact Check Team: Will other school districts follow Los Angeles' decision to buck AI? - KRCG",
+          "t": "事实调查组:其他校区会跟随洛杉矶决定打击AI吗?",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYVZxcm9wNmhhbS11U0NITWg4V1ZJc01BWDR3SFNsTlhxeGRkYmVhVVhFMG1LVDNrdDJqYXBKSEhCMXl3bW82dlQ3ZVdfQm0zY3dnMWFOSWYyYkxqY1RfMVJoZTlVN1VCRXpvQ1lQRzB3RXVaY0NublhYd0NkZlR2T0NlQW5qY2d1WFpXdk1TdXVwSG1QV0IxTnpyVXBpRWZrczg5YlIwT3RUcVE0UUlRb2I1M1VSMUw1SUIwTllrc2s3NGxaaWVlMzdfejdfdF9FYVF5MDBSbGk5ZkJSdjJIcV95dTFHTlBGWl9Fd1lVSQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://krcgtv.com",
+          "published_at": "2026-12-02T20:04:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KRCG"
+        },
+        {
           "title": "Fact Check Team: Will other school districts follow Los Angeles' decision to buck AI? - WJAC",
           "t": "事实调查组:其他校区会遵循洛杉矶打击AI的决定吗?",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcUhjYW00eWl5NVlnQWtkWF9NLXU2eThLQTB6UFBIbWxGT0U1VGpoV2pFTURTRFFORHRkOXJJMTExQWpYdFF6dW5FdjUwb0lNejc0SnRNY2luUlBvUGFIRFloNDBCRUVWOEw0SF82dWNnZXJKa3NJV2ZOTVduWU9pcjcwQndQWGgwaUIxMXRJc1JvbTk1SUdlY1BWNVRvX1V6aUhEVTBlQXNvNjZQTlJhSE1sd2lYOUItaUlxckZ1eUNUdU5hc09Ec0pzV0swXzJNMndaWi1RT3lxTFRWLVJpVU1MS2Z0UGJvMGFIUlRRMA?oc=5",
@@ -456,11 +469,11 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-02T20:15:00Z",
-      "total_article_count": 10,
-      "total_source_count": 10,
+      "total_article_count": 11,
+      "total_source_count": 11,
       "rank": 2
     },
     {
@@ -601,7 +614,7 @@
       "id": "2026-12-03-4486e249da19e33dceec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T20:08:56Z",
       "latest_published_at": "2026-12-02T20:16:41Z",
       "total_article_count": 9,
@@ -720,7 +733,7 @@
       "id": "2026-12-03-eaabbf1f5547eed84479",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T17:21:13Z",
       "latest_published_at": "2026-12-02T17:25:27Z",
       "total_article_count": 7,
@@ -729,14 +742,14 @@
     },
     {
       "title": "Bernie Sanders calls AI a national emergency, urges bold action - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0ZITV9oS3NaTVpocERhVlFyMVBncU9EWTN2NTQ5WFZfM2J2MjgwU2M5TjAtR2Y3dXVTUmZOLTV1cmM2YmVOeU1tdUhrYlZLenZ1VXpJbF9tVk9Hdy1sV0c2TUlBM0lvVXNjVFFNMkg4VzJnMUhkUE5OYVkwOC1VaWNyaVJrWkdLYVpMbkg1b1ZNWUZNWVhxaEp0WEwtT0xESGRuV0dYWHdCQdIBrwFBVV95cUxPTFBpMkttTWUyaWctUm1aRE1KckVpREJzMTJ2SmtaajRFSnVUZTY2VThVMmxoQVExQkpKR2JYcFdqd1RSR2M2Rzh4WnBrSUcyRjQzcVlzOEQ4VU85TW11bTdpektZZWVoM2hZR2ZGc0xKUkYyZzNXUnJncGZiOW1WaG05OS13NWt6XzJUU21nOW1Gb09pV3h3RS1aajQ0V29Kb2RBU0ZvQzg0aFJDMzZr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFBpMkttTWUyaWctUm1aRE1KckVpREJzMTJ2SmtaajRFSnVUZTY2VThVMmxoQVExQkpKR2JYcFdqd1RSR2M2Rzh4WnBrSUcyRjQzcVlzOEQ4VU85TW11bTdpektZZWVoM2hZR2ZGc0xKUkYyZzNXUnJncGZiOW1WaG05OS13NWt6XzJUU21nOW1Gb09pV3h3RS1aajQ0V29Kb2RBU0ZvQzg0aFJDMzZr0gGvAUFVX3lxTE9MUGkyS21NZTJpZy1SbVpETUpyRWlEQnMxMnZKa1pqNEVKdVRlNjZVOFUybGhBUTFCSkpHYlhwV2p3VFJHYzZHOHhacGtJRzJGNDNxWXM4RDhVTzlNbXVtN2l6S1llZWgzaFlHZkZzTEpSRjJnM1dScmdwZmI5bVZobTk5LXc1a3pfMlRTbWc5bUZvT2lXeHdFLVpqNDRXb0pvZEFTRm9DODRoUkMzNms?oc=5",
       "summary": "Bernie Sanders calls AI a national emergency, urges bold action Al Jazeera",
       "source": "Google News AI",
       "category": "人工智能",
       "publisher": "Al Jazeera",
       "publisher_url": "https://www.aljazeera.com",
       "country": "US",
-      "published_at": "2026-12-02T21:57:14Z",
+      "published_at": "2026-12-02T22:03:22Z",
       "lang": "en",
       "t": "Bernie Sanders称AI是国家紧急状态,",
       "source_count": 5,
@@ -752,10 +765,10 @@
         {
           "title": "Bernie Sanders calls AI a national emergency, urges bold action - Al Jazeera",
           "t": "Bernie Sanders称AI是国家紧急状态,",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0ZITV9oS3NaTVpocERhVlFyMVBncU9EWTN2NTQ5WFZfM2J2MjgwU2M5TjAtR2Y3dXVTUmZOLTV1cmM2YmVOeU1tdUhrYlZLenZ1VXpJbF9tVk9Hdy1sV0c2TUlBM0lvVXNjVFFNMkg4VzJnMUhkUE5OYVkwOC1VaWNyaVJrWkdLYVpMbkg1b1ZNWUZNWVhxaEp0WEwtT0xESGRuV0dYWHdCQdIBrwFBVV95cUxPTFBpMkttTWUyaWctUm1aRE1KckVpREJzMTJ2SmtaajRFSnVUZTY2VThVMmxoQVExQkpKR2JYcFdqd1RSR2M2Rzh4WnBrSUcyRjQzcVlzOEQ4VU85TW11bTdpektZZWVoM2hZR2ZGc0xKUkYyZzNXUnJncGZiOW1WaG05OS13NWt6XzJUU21nOW1Gb09pV3h3RS1aajQ0V29Kb2RBU0ZvQzg0aFJDMzZr?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFBpMkttTWUyaWctUm1aRE1KckVpREJzMTJ2SmtaajRFSnVUZTY2VThVMmxoQVExQkpKR2JYcFdqd1RSR2M2Rzh4WnBrSUcyRjQzcVlzOEQ4VU85TW11bTdpektZZWVoM2hZR2ZGc0xKUkYyZzNXUnJncGZiOW1WaG05OS13NWt6XzJUU21nOW1Gb09pV3h3RS1aajQ0V29Kb2RBU0ZvQzg0aFJDMzZr0gGvAUFVX3lxTE9MUGkyS21NZTJpZy1SbVpETUpyRWlEQnMxMnZKa1pqNEVKdVRlNjZVOFUybGhBUTFCSkpHYlhwV2p3VFJHYzZHOHhacGtJRzJGNDNxWXM4RDhVTzlNbXVtN2l6S1llZWgzaFlHZkZzTEpSRjJnM1dScmdwZmI5bVZobTk5LXc1a3pfMlRTbWc5bUZvT2lXeHdFLVpqNDRXb0pvZEFTRm9DODRoUkMzNms?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.aljazeera.com",
-          "published_at": "2026-12-02T21:57:14Z",
+          "published_at": "2026-12-02T22:03:22Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
@@ -813,9 +826,9 @@
       "id": "2026-12-03-601d13ec8f86c32df673",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:31:25Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T19:18:03Z",
-      "latest_published_at": "2026-12-02T21:57:14Z",
+      "latest_published_at": "2026-12-02T22:03:22Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 5
@@ -906,7 +919,7 @@
       "id": "2026-12-03-cfd43040b6e60d26fced",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:46:07Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T17:23:09Z",
       "latest_published_at": "2026-12-02T18:22:30Z",
       "total_article_count": 5,
@@ -992,7 +1005,7 @@
       "id": "2026-12-03-4bd14e774aae6071d23a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T03:17:24Z",
       "latest_published_at": "2026-12-02T10:39:59Z",
       "total_article_count": 5,
@@ -1000,118 +1013,9 @@
       "rank": 7
     },
     {
-      "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”等内容占比 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc28zYW5vQlladU9YdkNVQkJ6XzJKdjNMd0hhV1VkODA4NUhmMy1IWHVGQV8yejl1RHhvcVF4Q0pobXFnMkE4ZmlVOC1fbXh5U3FxZ2NPcU9GWlNZNktHemdlZzF5SllBYkZZWW03N01ieWkxM2NnM2V6eUZGbDJYNURTYl9VOWQtRTF5Zg?oc=5",
-      "summary": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”等内容占比 21财经 国家广播电视总局召开微短剧专项治理推进会 国家广播电视总局 胡锡进：短剧会重复“一放就乱、一管就死”的老套路吗？强烈希望不会 凤凰网 短剧大整顿，长剧怎么活？ 新浪网 推进微短剧专项治理 人民日报",
-      "source": "Google News 中文",
-      "category": "头条",
-      "country": "CN",
-      "published_at": "2026-12-02T06:30:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 4,
-      "article_count": 5,
-      "sources": [
-        "21财经",
-        "Sohu",
-        "广西新闻网",
-        "财联社电报"
-      ],
-      "articles": [
-        {
-          "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”等内容占比 - 21财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc28zYW5vQlladU9YdkNVQkJ6XzJKdjNMd0hhV1VkODA4NUhmMy1IWHVGQV8yejl1RHhvcVF4Q0pobXFnMkE4ZmlVOC1fbXh5U3FxZ2NPcU9GWlNZNktHemdlZzF5SllBYkZZWW03N01ieWkxM2NnM2V6eUZGbDJYNURTYl9VOWQtRTF5Zg?oc=5",
-          "source": "Google News 中文",
-          "published_at": "2026-12-02T06:30:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "21财经"
-        },
-        {
-          "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91azdfZF93eWZWYnVrSDNfOXBfZ1Yza3dIVC12enRyVWNvVVlCSFdrQ2gtOHJSbVhNWWh6LXFXc3VqR3Y4M2lJMldCaWRabHFmRnhz?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-02T01:40:43Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        },
-        {
-          "title": "广电总局部署微短剧专项治理，切实解决低俗化等问题 - 广西新闻网",
-          "t": "The National Radio and Television Administration Deploys Special Governance for Short-Form Dramas to Effectively Address Issues Such as Vulgarity - Guangxi News Network",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VczlId1ZjaEtxOHJNTXJCNTZHYkdiT1BJOFUtelY3djB5VklpUnlrTXhhckRrWkt4WVlWbmxYcVVUY3hNRmFkMEw3UEZMWm1oMnhFNEk2SWFpa1l0T2cxdWhtTVJqRGtaNExadW5LMDJQc19GOUg1Tmh0OG5kNzQ?oc=5",
-          "source": "Google News 中文",
-          "published_at": "2026-12-02T01:30:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "广西新闻网"
-        },
-        {
-          "title": "12月2日投资避雷针：广电总局部署微短剧专项治理 大幅降低“重生”“逆袭”等内容占比 - 财联社电报",
-          "t": "December 2 Investment Red Flags: The National Radio and Television Administration launches a special campaign to regulate short dramas, significantly reducing the proportion of content featuring themes like \"rebirth\" and \"comeback\" - CaiLian Press Telegram",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBPcnBRMm5KZGxTUkRncjNCMlRqOWplWmc1LXJjUWVVeHJ2d0RiUzJxemlNbkx5VDItXzlPeHRNY3U3dVBnRWc?oc=5",
-          "source": "Google News 中文",
-          "published_at": "2026-12-02T00:21:28Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "财联社电报"
-        },
-        {
-          "title": "12月2日投资避雷针：广电总局部署微短剧专项治理 大幅降低“重生”“逆袭”等内容占比 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGliZE1qZGxoeWt3RXNRa2F1SWlPbG0zS3Q0M2pfbnh1d0c2blRydnMzZnlnaTFPMVdTLXNtTDN0enRGN0ZSZWZiSDdaNXFfT25kRHNCWUVhUnc1aG5nV3E0aEdoUXBFWjdfLV9LeUFycXVCVllmVi0zWXJYbGUzMTl2RUVZLXYt?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-02T00:16:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        },
-        {
-          "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比 - 七一网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTXhIQkFGSmxZaUtFUUVvWVZUSV9aWFEwWnRhTFFYM3BGTEIzQzY2WlhPdGFfQVh3VGFHUE96WEtHR0dRazUtRkRDWV9iRlZET3o3LWdqNjFzT25tbGpEb2c3RmxTdFNPMnlXMXNiWm1scjBnaWZMZm1IWV9XSEpSYlBhczdlWG5nTm14YzdNUG1CQnljanhvcw?oc=5",
-          "source": "Google News 中文",
-          "published_at": "2026-12-01T23:59:09Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "七一网"
-        },
-        {
-          "title": "广电总局部署微短剧专项治理：切实解决流量至上、过度娱乐化、内容低俗化同质化、格调不高等问题 - IT之家",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FM29NeU05YklNbXlyeUVkTF96SXl1akMtLTg4d3B4eDREN3k3R1h4SGMyTDJzVUdpYUVOUGxvNUlWTzQ2NW1rYmFwTzg?oc=5",
-          "source": "Google News 中文",
-          "published_at": "2026-12-01T23:21:05Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "IT之家"
-        }
-      ],
-      "id": "2026-12-03-c2d48e3b829ed584cb0e",
-      "detail_path": "data/events/2026-12-03.json",
-      "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
-      "first_published_at": "2026-12-01T23:21:05Z",
-      "latest_published_at": "2026-12-02T06:30:00Z",
-      "total_article_count": 7,
-      "total_source_count": 6,
-      "rank": 8
-    },
-    {
       "title": "习近平和彭丽媛同金正恩夫妇茶叙 - 人民网",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yZVMyMUE1N2FvMEd2X01INVlOS1FMaTREWnRCOF9WN1BYT0x3Ykc0S1pUR3ZSYldILXU1WXdrcWhEMVFiVjhQNVlITjNqMXRnYVA3dlpwWnIwT3BkR3NMWFBZUDdKandOWkVMRTJJOA?oc=5",
-      "summary": "习近平和彭丽媛同金正恩夫妇茶叙 人民网 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈 新华网 大外交｜金正恩首次对华国事访问，专家：今年中朝互动密集程度历年少有 ThePaper.cn 此行间·这首友谊之歌，见证中朝传统友好“百尺竿头更进一步” China Daily 金正恩表态中的3个“最”释放了什么信号？ 凤凰网",
+      "summary": "习近平和彭丽媛同金正恩夫妇茶叙 人民网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "人民网",
@@ -1178,12 +1082,12 @@
       "id": "2026-12-03-3e31d8262ec1b17981d8",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T05:48:48Z",
       "latest_published_at": "2026-12-02T22:17:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "PAVE Study Highlights Tissue-Based Cervical Biopsy and Compassionate Colposcopy in the Era of Artificial Intelligence - The Des Moines Register",
@@ -1258,12 +1162,12 @@
       "id": "2026-12-03-19a6352e43a8a247ebb6",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T23:31:25Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T21:33:00Z",
       "latest_published_at": "2026-12-02T22:16:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein - tagesschau.de",
@@ -1362,12 +1266,12 @@
       "id": "2026-12-03-5149b788499e7b16487d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T14:47:00Z",
       "latest_published_at": "2026-12-02T21:28:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "Dan Walters: Artificial Intelligence Fears and Profits Play Yin-and-Yang Roles in California Politics - Noozhawk",
@@ -1486,12 +1390,12 @@
       "id": "2026-12-03-1943b3c92e83c73f554f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-01T22:09:24Z",
       "latest_published_at": "2026-12-02T17:30:00Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks. - The Globe and Mail",
@@ -1566,12 +1470,12 @@
       "id": "2026-12-03-f6786c468eeb0f9ca6c9",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:16:05Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T16:14:02Z",
       "latest_published_at": "2026-12-02T16:47:23Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "美国本流感季感染病例已超460万例 - www.gsjb.com",
@@ -1640,12 +1544,12 @@
       "id": "2026-12-03-b4b2ab4cfeb9e7f2ff57",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T10:10:13Z",
       "latest_published_at": "2026-12-02T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "中东地缘紧张刺激国际油价显著上涨 - 中国能源新闻网",
@@ -1717,12 +1621,12 @@
       "id": "2026-12-03-adf533de4037b86d0bc0",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:46:18Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T04:04:38Z",
       "latest_published_at": "2026-12-02T10:37:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia) - The Globe and Mail",
@@ -1797,12 +1701,12 @@
       "id": "2026-12-03-5aefebafb725da7c029f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T10:15:02Z",
       "latest_published_at": "2026-12-02T10:35:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "江苏3项入选！水利部公布第一批重要水利遗产名单 - 紫牛新闻",
@@ -1872,12 +1776,12 @@
       "id": "2026-12-03-379ac9ddc0d4f1c54ed4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T08:02:51Z",
       "latest_published_at": "2026-12-02T09:36:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "新央企来了！国务院国资委：组建中国特种化工集团 - 南方网",
@@ -1948,12 +1852,12 @@
       "id": "2026-12-03-19aad213d60719149e5e",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:16:15Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T07:27:29Z",
       "latest_published_at": "2026-12-02T09:09:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure - The Globe and Mail",
@@ -2022,11 +1926,120 @@
       "id": "2026-12-03-8e48f0ffb5b746d4c4ec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T07:45:01Z",
       "latest_published_at": "2026-12-02T08:10:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
+      "rank": 18
+    },
+    {
+      "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”等内容占比 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc28zYW5vQlladU9YdkNVQkJ6XzJKdjNMd0hhV1VkODA4NUhmMy1IWHVGQV8yejl1RHhvcVF4Q0pobXFnMkE4ZmlVOC1fbXh5U3FxZ2NPcU9GWlNZNktHemdlZzF5SllBYkZZWW03N01ieWkxM2NnM2V6eUZGbDJYNURTYl9VOWQtRTF5Zg?oc=5",
+      "summary": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”等内容占比 21财经 国家广播电视总局召开微短剧专项治理推进会 国家广播电视总局 胡锡进：短剧会重复“一放就乱、一管就死”的老套路吗？强烈希望不会 凤凰网 短剧大整顿，长剧怎么活？ 新浪网 推进微短剧专项治理 人民日报",
+      "source": "Google News 中文",
+      "category": "头条",
+      "country": "CN",
+      "published_at": "2026-12-02T06:30:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "21财经",
+        "Sohu",
+        "广西新闻网",
+        "财联社电报"
+      ],
+      "articles": [
+        {
+          "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”等内容占比 - 21财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc28zYW5vQlladU9YdkNVQkJ6XzJKdjNMd0hhV1VkODA4NUhmMy1IWHVGQV8yejl1RHhvcVF4Q0pobXFnMkE4ZmlVOC1fbXh5U3FxZ2NPcU9GWlNZNktHemdlZzF5SllBYkZZWW03N01ieWkxM2NnM2V6eUZGbDJYNURTYl9VOWQtRTF5Zg?oc=5",
+          "source": "Google News 中文",
+          "published_at": "2026-12-02T06:30:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "21财经"
+        },
+        {
+          "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91azdfZF93eWZWYnVrSDNfOXBfZ1Yza3dIVC12enRyVWNvVVlCSFdrQ2gtOHJSbVhNWWh6LXFXc3VqR3Y4M2lJMldCaWRabHFmRnhz?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-02T01:40:43Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "广电总局部署微短剧专项治理，切实解决低俗化等问题 - 广西新闻网",
+          "t": "The National Radio and Television Administration Deploys Special Governance for Short-Form Dramas to Effectively Address Issues Such as Vulgarity - Guangxi News Network",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VczlId1ZjaEtxOHJNTXJCNTZHYkdiT1BJOFUtelY3djB5VklpUnlrTXhhckRrWkt4WVlWbmxYcVVUY3hNRmFkMEw3UEZMWm1oMnhFNEk2SWFpa1l0T2cxdWhtTVJqRGtaNExadW5LMDJQc19GOUg1Tmh0OG5kNzQ?oc=5",
+          "source": "Google News 中文",
+          "published_at": "2026-12-02T01:30:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "广西新闻网"
+        },
+        {
+          "title": "12月2日投资避雷针：广电总局部署微短剧专项治理 大幅降低“重生”“逆袭”等内容占比 - 财联社电报",
+          "t": "December 2 Investment Red Flags: The National Radio and Television Administration launches a special campaign to regulate short dramas, significantly reducing the proportion of content featuring themes like \"rebirth\" and \"comeback\" - CaiLian Press Telegram",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBPcnBRMm5KZGxTUkRncjNCMlRqOWplWmc1LXJjUWVVeHJ2d0RiUzJxemlNbkx5VDItXzlPeHRNY3U3dVBnRWc?oc=5",
+          "source": "Google News 中文",
+          "published_at": "2026-12-02T00:21:28Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "财联社电报"
+        },
+        {
+          "title": "12月2日投资避雷针：广电总局部署微短剧专项治理 大幅降低“重生”“逆袭”等内容占比 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGliZE1qZGxoeWt3RXNRa2F1SWlPbG0zS3Q0M2pfbnh1d0c2blRydnMzZnlnaTFPMVdTLXNtTDN0enRGN0ZSZWZiSDdaNXFfT25kRHNCWUVhUnc1aG5nV3E0aEdoUXBFWjdfLV9LeUFycXVCVllmVi0zWXJYbGUzMTl2RUVZLXYt?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-02T00:16:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比 - 七一网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTXhIQkFGSmxZaUtFUUVvWVZUSV9aWFEwWnRhTFFYM3BGTEIzQzY2WlhPdGFfQVh3VGFHUE96WEtHR0dRazUtRkRDWV9iRlZET3o3LWdqNjFzT25tbGpEb2c3RmxTdFNPMnlXMXNiWm1scjBnaWZMZm1IWV9XSEpSYlBhczdlWG5nTm14YzdNUG1CQnljanhvcw?oc=5",
+          "source": "Google News 中文",
+          "published_at": "2026-12-01T23:59:09Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "七一网"
+        },
+        {
+          "title": "广电总局部署微短剧专项治理：切实解决流量至上、过度娱乐化、内容低俗化同质化、格调不高等问题 - IT之家",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FM29NeU05YklNbXlyeUVkTF96SXl1akMtLTg4d3B4eDREN3k3R1h4SGMyTDJzVUdpYUVOUGxvNUlWTzQ2NW1rYmFwTzg?oc=5",
+          "source": "Google News 中文",
+          "published_at": "2026-12-01T23:21:05Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "IT之家"
+        }
+      ],
+      "id": "2026-12-03-c2d48e3b829ed584cb0e",
+      "detail_path": "data/events/2026-12-03.json",
+      "first_seen_at": "2026-12-02T16:03:37Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
+      "first_published_at": "2026-12-01T23:21:05Z",
+      "latest_published_at": "2026-12-02T06:30:00Z",
+      "total_article_count": 7,
+      "total_source_count": 6,
       "rank": 19
     },
     {
@@ -2117,7 +2130,7 @@
       "id": "2026-12-03-5375a94cb74cb01466d3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T00:01:26Z",
+      "last_ranked_at": "2026-12-03T00:16:03Z",
       "first_published_at": "2026-12-02T02:02:31Z",
       "latest_published_at": "2026-12-02T06:56:15Z",
       "total_article_count": 6,
