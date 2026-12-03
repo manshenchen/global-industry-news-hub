@@ -1,8 +1,179 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-03T01:16:32Z",
-  "total": 6269,
+  "updated_at": "2026-12-03T01:31:21Z",
+  "total": 6310,
   "items": [
+    {
+      "title": "[Good Business] ‘Kapwa’: A valuable Filipino contribution to leadership, future of work",
+      "link": "https://www.rappler.com/business/good-kapwa-valuable-filipino-contribution-leadership-future-work/",
+      "summary": "'Kapwa' offers a foundation for what organizations will increasingly need",
+      "source": "Rappler",
+      "category": "国际",
+      "publisher": "Rappler",
+      "publisher_url": "",
+      "country": "PH",
+      "published_at": "2026-12-03T01:29:13Z",
+      "lang": "en",
+      "t": "[好商 `Kapwa ':菲律宾对领导和工作前途的宝贵贡献"
+    },
+    {
+      "title": "US detains Channel One journalist, Russian embassy says",
+      "link": "https://www.rappler.com/world/us-canada/us-detains-channel-one-russia-journalist-mikhail-akinchenko/",
+      "summary": "The Russian embassy in the US says it has sent an official diplomatic note to the US Department of State demanding journalist Mikhail Akinchenko's immediate release",
+      "source": "Rappler",
+      "category": "国际",
+      "publisher": "Rappler",
+      "publisher_url": "",
+      "country": "PH",
+      "published_at": "2026-12-03T01:24:25Z",
+      "lang": "en",
+      "t": "俄罗斯大使馆说,"
+    },
+    {
+      "title": "Albanese government approves largest coalmine expansion in NSW history",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+      "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley proje",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-03T01:24:16Z",
+      "lang": "en",
+      "t": "Albanese 政府批准新南威尔士州历史上最大的煤矿扩张"
+    },
+    {
+      "title": "A reality check on artificial intelligence - Investor Strategy News",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUMWJjQjdyMVlwU3ZGTDJrOEZENVBaYjFLajV1NHozWXJ5Vy1VX3prcDlMQ0NzWVpGZmM2VDd2N2t5SmlKWnRLWmhfMlZtX2dyTDVicE1uRVNSUElkM0tpWnFfd21IZWVfSm9hcVN2TQ?oc=5",
+      "summary": "A reality check on artificial intelligence Investor Strategy News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Investor Strategy News",
+      "publisher_url": "https://ioandc.com",
+      "country": "US",
+      "published_at": "2026-12-03T01:23:38Z",
+      "lang": "en",
+      "t": "人工智能现实检查-投资者战略新闻."
+    },
+    {
+      "title": "Sanders declares AI a ‘national emergency’ in social media screed - Washington Examiner",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0I1Y3BsN0RpU3o0VVZzcjBTU2o5RnFRZm43dEt2blFZRmFVZHBnWWFMMzFsb2YxVzJmMkRMSV9kVTBUWWNYdHFtQ3FfZThadS1OWGZMSGRCY3VjLXVzOGM0LXY3Y2lLSU1pTHRMdGdGeDlQQ2JseVRoSUI2WnYtbGxCQ3FvMzhDZnI4MEdJb0xNQlpVWlN0VjNCdEhDVnVCZFNIX0hsa3pRNnlHTGc3MUIxWQ?oc=5",
+      "summary": "Sanders declares AI a ‘national emergency’ in social media screed Washington Examiner",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Washington Examiner",
+      "publisher_url": "https://www.washingtonexaminer.com",
+      "country": "US",
+      "published_at": "2026-12-03T01:18:52Z",
+      "lang": "en",
+      "t": "Sanders在社交媒体中宣布大赦国际为“国家紧急状态”,"
+    },
+    {
+      "title": "AI cyberattacks stir business leaders on who should shoulder the costs - The Mighty 790 KFGO",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3gtWTJCRDVDZS1fbndpZVpqandpRVlHYUVPYU52UDRVaHBCNHFISk1GU3BkemxWcmRmNHYtS2sxb0I4aFE3Q1hJeXhhSEFZOUdUREVxZEwtS3puM0pkYl96Tm4xQU1kRnpuenpSZFVrRnRNTmloY25iYlA5a3dGYjl6MTdaUmFPUmlMWEtSOXZEY1BaY2pSUlFEZlNKNzVZ?oc=5",
+      "summary": "AI cyberattacks stir business leaders on who should shoulder the costs The Mighty 790 KFGO",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Mighty 790 KFGO",
+      "publisher_url": "https://kfgo.com",
+      "country": "US",
+      "published_at": "2026-12-03T01:18:45Z",
+      "lang": "en",
+      "t": "AI网络攻击激怒企业领袖,"
+    },
+    {
+      "title": "BRAINS: a deep learning framework for Braille recognition and audio conversion using YOLOv8 and triplet loss optimized CNNs - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1d2JhZEZnOTdRWTNvelpEdFBqVzhYWFlqWG10NjJYb3NUOVg1TjYzZE9YaEQza2Y4MC1PdEFmNUNnVzFoSkk1U2xuNWZHcTVtcUttZzctQUloajd1LV93?oc=5",
+      "summary": "BRAINS: a deep learning framework for Braille recognition and audio conversion using YOLOv8 and triplet loss optimized CNNs Nature",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Nature",
+      "publisher_url": "https://www.nature.com",
+      "country": "US",
+      "published_at": "2026-12-03T01:18:04Z",
+      "lang": "en",
+      "t": "BRAINS:使用YOLOv8和三重损失优化CNN的深层盲文识别和音频转换学习框架 - 自然"
+    },
+    {
+      "title": "Australians urged to limit time outside as all mainland states swelter through first summer heatwave",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
+      "summary": "Temperatures in the 40s forecast for parts of Western Australia, South Australia, Northern Territory, Queensland and New South Wales Millions of Australians have been urged to limit time outside, stay hydrated and monitor vulnerable community members this week as much of the coun",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-03T01:14:47Z",
+      "lang": "en",
+      "t": "澳洲民众要求限制外界时间,"
+    },
+    {
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some Afghan nationals - including those who had helped the US - have been issued deportation notices, and fear reprisal if they are to return home.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-03T01:13:05Z",
+      "lang": "en",
+      "t": "阿富汗人尽管担心安全,但仍面临被从美国驱逐出境的问题。"
+    },
+    {
+      "title": "The Dangers of Artificial Intelligence - KPFA",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WTzZzeld5SmYtSEZNLUE1QVVLZXd4dzZZX0R5b1pCY2ZTT3NLbGkzaDlRUkVNeUEwd3RzNTNNUW8xc3hsUkYwM1R4c21nQjc4V056M2JNMVJMTUhQSloyc2dKbw?oc=5",
+      "summary": "The Dangers of Artificial Intelligence KPFA",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KPFA",
+      "publisher_url": "https://kpfa.org",
+      "country": "US",
+      "published_at": "2026-12-03T01:04:07Z",
+      "lang": "en",
+      "t": "人工智能的危险——科索沃警察部队"
+    },
+    {
+      "title": "MOI showcases AI governance tools, honors hackathon winners - Taipei Times",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wVjc5QzdDYVBMUVp6VS1PTEp6Q3FOdjgtaVJHMnhXZVFLVmN5TzN2QzFnMjhxZnVjVUM4SGFYNGp4akNpZEVYbzgxbEVGNDhZYmQwOWxGNk4wTmk4YlFKQURWc0NHbGFUZ0x5TDlzckZIU1J0QTJNSVhn?oc=5",
+      "summary": "MOI showcases AI governance tools, honors hackathon winners Taipei Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Taipei Times",
+      "publisher_url": "https://www.taipeitimes.com",
+      "country": "US",
+      "published_at": "2026-12-03T01:00:01Z",
+      "lang": "en",
+      "t": "MOI展示AI治理工具,荣誉黑客奖得主-台北时报."
+    },
+    {
+      "title": "Ryzen 7 9800X3D＆RTX 5070搭載ゲーミングPC、見栄えにこだわる省スペースなミニタワーならこれ！ (1/3) - ASCII.jp",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYVREVE5hbDZ6RG9iejJ2RWZwdDdVMFhiYzFZLUJUdl9zN0J5dWxnMFJ5T01md0NWVGVFMDhkaTJSQnN6TThnYm10bDJDRzZwV25QMENIRXVoRV80eFBv?oc=5",
+      "summary": "Ryzen 7 9800X3D＆RTX 5070搭載ゲーミングPC、見栄えにこだわる省スペースなミニタワーならこれ！ (1/3) ASCII.jp Ryzen 7 9800X3D＆RTX 5070搭載ゲーミングPC、見栄えにこだわる省スペースなミニタワーならこれ！（アスキー） Yahoo!ニュース 東京ゲームショウ2026で先行展示した話題のゲーミングPCSTORM「SG2シリーズ」を11月28日より販売開始！ インサイド",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "ASCII.jp",
+      "publisher_url": "https://ascii.jp",
+      "country": "JP",
+      "published_at": "2026-12-03T01:00:00Z",
+      "lang": "ja",
+      "t": "Ryzen 7 9800X3D & RTX 5070ゲーミング PC,这是一座保存空间的迷你塔,看起来很棒! (1/3) - ASCII.jp"
+    },
+    {
+      "title": "Artificial intelligence on the main stage - The University of Hawaii Kaleo",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVNRZEJmcUdBeWNTZVkzTXhMRE5rSTBmOXhlLTg3YlU5S2tqM2dLX0NFTnRZV2R0a3pNNmplTzIwYy1DSmhQcjVnOHVVaF9TVDAzajNHN0pTWEd4Mm8wbXM0SnlFMXZ0cUticjhlX18tMWhyTVBtaHJIUWhtZTBiXzFlbzIzYnRjUlQ4S3o5bnU4OFNlNU9sTmZ6YUFPTVdSM2ZOYU5mQks0S0lIdXJHYVROaWtjNUpRRGww?oc=5",
+      "summary": "Artificial intelligence on the main stage The University of Hawaii Kaleo",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The University of Hawaii Kaleo",
+      "publisher_url": "https://www.kaleo.org",
+      "country": "US",
+      "published_at": "2026-12-03T01:00:00Z",
+      "lang": "en",
+      "t": "主舞台人工智能 - 夏威夷大学卡莱奥分校"
+    },
     {
       "title": "Got the winter itch? Here's why - and how to treat it",
       "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
@@ -42,6 +213,31 @@
       "published_at": "2026-12-03T00:54:56Z",
       "lang": "en",
       "t": "讨论联邦的先发制人,国家带头实施大赦国际条例 -- -- 宽带早餐"
+    },
+    {
+      "title": "谈崩了！阿联酋宣布“退群”，苏丹停火希望渺茫 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMUU0a0ItSjBJTEJndDY3MHdKTGFJdHFUc3ZKMjNmRENLNzRwY19zOVBFVnNibjA2OW9BSE5nR3NTVWRKS0Nya3ZZNFRCTGdFaFFmMFpCOThScWI0bDZMQTVlNTYxS1dW?oc=5",
+      "summary": "谈崩了！阿联酋宣布“退群”，苏丹停火希望渺茫 中国新闻网 阿联酋宣布退出：已通知美国 观察者网 阿联酋宣布退出苏丹问题四方机制 凤凰网 阿联酋宣布退出：已通报美国 新浪财经 阿联酋立即退出苏丹谈判小组——The National UA.NEWS",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T00:54:48Z",
+      "lang": "zh"
+    },
+    {
+      "title": "「有機リン酸エステル」を初検出 小惑星「ベンヌ」の砂から 北大など研究チーム - 十勝毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YWVpVZldSVHZvV0RYNmtCLWZHMHR2eFJPenlkSUxlX2xndWNyN2dnSkFMbDE3LWhXVU85aGZtUnRkc2NyekZpb2NSR3BoMWhwRVNyVkFxTDJZS0tkMGs3d0tZbUZZQQ?oc=5",
+      "summary": "「有機リン酸エステル」を初検出 小惑星「ベンヌ」の砂から 北大など研究チーム 十勝毎日新聞 生命活動に必須の物質、地球外で初確認 海洋機構が小惑星「ベンヌ」から 日本経済新聞 小惑星ベンヌに「生命の材料」、試料に有機リン酸エステル…生命誕生前の地球でも生成された可能性 読売新聞 海洋機構の記者会見（時事通信） Yahoo!ニュース 小惑星の砂から生命に不可欠なリンの化合物を検出 | NHKニュース | 宇宙 NHKニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "十勝毎日新聞",
+      "publisher_url": "https://kachimai.jp",
+      "country": "JP",
+      "published_at": "2026-12-03T00:54:36Z",
+      "lang": "ja",
+      "t": "有机磷酸酯Ester的首次检测 - Tokachi日报"
     },
     {
       "title": "Sara’s witness denies AMLC findings, says Cale88 didn’t get P776M in cash inflows",
@@ -96,6 +292,19 @@
       "published_at": "2026-12-03T00:49:03Z",
       "lang": "en",
       "t": "观察者发现ICE训练“无效”,"
+    },
+    {
+      "title": "Grace College receives $5M AI grant from Lilly Endowment - WPTA | 21Alive | Fort Wayne, IN",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeE8zUGVtVkxuenB0NHFsYXRGeXFOZ0syQmlFVHdFeUN0V25sMUpyMG44VWszbHpuT09WZEJPUlRkQTZJeW83bjhObjZ4bkh0SDhTMWExVnhRZjJpVDJRa0dLcTRmRVZqbEZlSTVkc0s5QkJHcnNCT0xGdVlfQUJLSW1aVGdiQkVqVFQtbUtmZ0lMbjVu0gGoAUFVX3lxTFBSWThjdjZxdzk2RmZkTFNKaUF0djVORkpmYWEybkxRdXltUGczaHlla01ld3h6c2R2UUk1czhwbUVXMU9iVzNDeGFzM0JBaGpJeWlOTlowOU9NRDBVSXN6bkpQemY1bWZSaXJKazlSYk1HZi1ONFk1MlpraUVCSU1WYlRFZ1pJNl9xQlBHVTFfcVU4MlJkeXVYNGo4OGhzUFlnV1VoUmxVag?oc=5",
+      "summary": "Grace College receives $5M AI grant from Lilly Endowment WPTA | 21Alive | Fort Wayne, IN",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WPTA | 21Alive | Fort Wayne, IN",
+      "publisher_url": "https://www.21alivenews.com",
+      "country": "US",
+      "published_at": "2026-12-03T00:46:00Z",
+      "lang": "en",
+      "t": "Grace College从Lilly捐赠获得5百万美元的AI赠款——WPTA 21Alive 韦恩堡,IN"
     },
     {
       "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
@@ -163,6 +372,19 @@
       "published_at": "2026-12-03T00:31:07Z",
       "lang": "en",
       "t": "Huang的Nvidia回来 给女人带来了令人不安的信息 科技领袖说"
+    },
+    {
+      "title": "左右分割の名門ZSA、ついにワイヤレスへ。バッテリー交換も簡単です（ギズモード・ジャパン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XOHR2RlpVODJvQkF0SHRPWTJSSG16T1ZpZmFPYk9HRjlGSmltMzZkYmNVTndjZkRxdzdRSGZmbU12MktfLWRVa24xaV9fMUNFUWhTV0tPN1NPRjR4SWxrNXpuUnpDUEVpYUlYSFJpUjJpUUpiZm5OZFNuV21PWkk?oc=5",
+      "summary": "左右分割の名門ZSA、ついにワイヤレスへ。バッテリー交換も簡単です（ギズモード・ジャパン） Yahoo!ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-03T00:30:02Z",
+      "lang": "ja",
+      "t": "ZSA,左右的正门,终于无线. 电池更换很简单(日语:G) - Yahoo! News"
     },
     {
       "title": "Judge dismisses Trump administration transgender sports case against Maine",
@@ -292,6 +514,31 @@
       "published_at": "2026-12-03T00:08:05Z",
       "lang": "en",
       "t": "曾经违反我的道德 年轻的国防企业家"
+    },
+    {
+      "title": "【阪神2日の契約更改まとめ】高橋遥人、工藤泰成が年俸“爆上げ”でサイン 連覇の立役者たちがオフも輝く（スポニチアネックス） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51WWszQlFyZzdnekU0ZmVkbUpRQWItTUtRNzJCbXhxNU1pbkhXcmxRd3pDRUc2QTFEajdleko5YVJzVGZPR1pZMWktQmV4Q1ZKVFI3el9OakdIRWZYWEJ2UXp0UUJzenFLRlFQQTVjQjRSdnpacTJGMjdGWjFoaTA?oc=5",
+      "summary": "【阪神2日の契約更改まとめ】高橋遥人、工藤泰成が年俸“爆上げ”でサイン 連覇の立役者たちがオフも輝く（スポニチアネックス） Yahoo!ニュース 球団日本人最速の163キロ！阪神の“大ブレイク右腕”が契約更改 今季57登板で防御率1.05（ベースボールチャンネル） Yahoo!ニュース ［プロ野球］契約更改続々 来季の飛躍誓う 沖縄タイムス社 沢村賞の阪神高橋遥人が１億円突破 14選手が１億円超え更改 全選手一覧／２日契約更改まとめ 日刊スポーツ 阪神・工藤泰成、650％増の年俸6300万円でサイン！ ご褒美は「最高級プロテイン」（サンケイスポーツ） Y",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-03T00:07:13Z",
+      "lang": "ja",
+      "t": "[韩信2日签约重建总结]高桥春子,工藤靖里在年薪\"爆炸\"连续冠军中签下\"闪耀\"(sponichi an QQ)——雅虎! 新闻!"
+    },
+    {
+      "title": "泽连斯基：德国驻乌克兰大使馆在俄军袭击中受损；德外长发声 - 每日经济新闻",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55SjNPTjVqa2lGdHVRcEh3dDZCZUd3cHZMYWxqSGowMlZ1aDU3U3kxSHRUYTJVaEZ2Rm1ZbExOM29JVWdDdlp6OVlKYlQ0SHh6NTJuYXZvQWtNdERwUnh6UnA5TGplQQ?oc=5",
+      "summary": "泽连斯基：德国驻乌克兰大使馆在俄军袭击中受损；德外长发声 每日经济新闻 乌克兰首都基辅遭袭已致9死59伤 凤凰网 俄罗斯外交部发言人：呼吁各国驻外机构从基辅撤离 新浪网 乌方称基辅遭袭 德国称使馆在袭击中受损 Sohu 俄炸塌乌战略大桥意味着什么 双方互施压力升级 中华军事",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "每日经济新闻",
+      "publisher_url": "https://www.nbd.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T00:05:00Z",
+      "lang": "zh"
     },
     {
       "title": "Pacific news in brief for 3 December",
@@ -637,6 +884,19 @@
       "t": "美国法院批准从爱泼斯坦庄园 给受害者的3500万美元赔偿"
     },
     {
+      "title": "イスラエル連立協議が難航、元首相がアラブ系政党の閣外協力を拒否（ＡＦＰ＝時事） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwR01pZVZJaVpzT3l5WHVuUm5OTlFFWWRJeWloWUNhNEt1dGx5MFE5Snk3Z293WWZ4VWNKNExaV2owT2hWSVEwUThYbjcwWDYtTk9RV2R3d2ZUSlRKdlZZZnE5V21GS05nUFJSakFnbDRFTGJGUGYzaHRjaWwxVmM?oc=5",
+      "summary": "イスラエル連立協議が難航、元首相がアラブ系政党の閣外協力を拒否（ＡＦＰ＝時事） Yahoo!ニュース イスラエル 新政権樹立に野党4党合意（ABEMA TIMES） Yahoo!ニュース トランプ氏とアイゼンコット氏が電話会談 イランへの対応など協議 CNN ユダヤ系野党4党が連立合意 政権樹立へ詰めの調整 イスラエル 毎日新聞 イスラエルの新政権樹立 一転、調整難航か 元首相が連立に条件 テレ朝NEWS",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-02T23:40:35Z",
+      "lang": "ja",
+      "t": "以色列领事协商困难 日本前首相-雅虎!"
+    },
+    {
       "title": "热点回应丨DeepSeek再开源 国产算力再提速 - 中国科技网",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VMGtIam15OHZqZG5EWHpkWS1rWlFqMkJWTTUybVpFZW1uQUxLWmlLbE5mZXFxR201Skh3LUtUVE1YRzBadWxKLWcyUnFXbE1GS09BUzBBZHA2aUJUalpBNEtmRHZ4M04zY2tWTVpNOHU?oc=5",
       "summary": "热点回应丨DeepSeek再开源 国产算力再提速 中国科技网 DeepSeek再开源 国产算力再提速 ThePaper.cn DeepSeek开源生产级昇腾推理代码 ThePaper.cn 昇腾950芯片被低估了：刻意做小、良率超美国人预期 驱动之家 12月3日每日研选 | 跑出经济性，国产算力由“备选”变“必选” Sohu",
@@ -910,6 +1170,18 @@
       "t": "Hanshin Kudo Yasunari签下60000万日元的650%年薪!"
     },
     {
+      "title": "双休日气温大回暖，最高27℃！上马官方发布高温提示 - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kNGRYUzY4NGVrY3RXY3ViNXZuRm5mNjRsRUQ5WGJybzRDcFR1dV8xVVN1U0UzdjNLb0Rwa2VRMEFSZ3pvWkVHeXVEZEFqdWxsTlFGNHAxQjI5UQ?oc=5",
+      "summary": "双休日气温大回暖，最高27℃！上马官方发布高温提示 上观新闻 12月冲30℃，这波回暖很“坏” 凤凰网 错乱了，冬天30度高温，到底是谁造成的？ ThePaper.cn 气象专家解读近期中国大部地区“异常偏暖” 中国日报网 多地大回暖，厄尔尼诺下真的出现暖冬了吗 新华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "上观新闻",
+      "publisher_url": "https://www.jfdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-02T23:18:00Z",
+      "lang": "zh"
+    },
+    {
       "title": "ＳＡＣＯ３０年、普天間返還巡り期日見通せず…１２年ぶり保守県政誕生で県と政府が「明確化」議論へ - 読売新聞",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03Q2NITWJQeVI5WVhHNTgtekNGT0lQd18zTHJYcXl6Z1NHZl9CWnRLYkZMUHA3Y3dKZWFINzJtV3ZoZElJU0JsMk9sX2xmdF9iUlRVanB6eVRnZEFsMXlET184MjV0Zw?oc=5",
       "summary": "ＳＡＣＯ３０年、普天間返還巡り期日見通せず…１２年ぶり保守県政誕生で県と政府が「明確化」議論へ 読売新聞 住宅地から50m先の駐機場 移転したはずなのに… 形骸化する日米合意 30年経てもなお続く基地負担に住民は Yahoo!ニュース 普天間全面返還見通せず 日米「SACO最終報告」30年、中国進出で安保環境は様変わり 産経ニュース 【写真・画像】沖縄県の米軍４施設、返還未了 最終報告から３０年なお負担重く | | 全国のニュース 佐賀新聞 SACO最終報告から30年 いまだ残る基地負担 TBS NEWS DIG",
@@ -1028,6 +1300,18 @@
       "t": "韩信和高桥春香以6×18亿日元川村奖重建 最大赢家全面复活(三井体育) 百分百升起-雅虎!"
     },
     {
+      "title": "12月4日起我国中东部将有大范围雨雪天气 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2tCSFFrdWFGM2paRS1MdHVpTUhHazVKd1BsT0J1MjJTN3RJcmZ4NjEwdUhRNDNoSHhwUHJEZ3Njc0lYbFVnSUdNU0xfZ3BUR29hRjFvLWVoQmZCeU1xVG9NNVh3VzNXOHU3YmVMT2tRdG5uWWJaSkpJOHlmUmVfWDF4Tk9qZzZh?oc=5",
+      "summary": "12月4日起我国中东部将有大范围雨雪天气 Sohu 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-02T23:06:35Z",
+      "lang": "zh"
+    },
+    {
       "title": "Fernandez 'sacrifice' unlocks qualities for Maresca & Man City",
       "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
       "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
@@ -1091,6 +1375,19 @@
       "published_at": "2026-12-02T23:02:26Z",
       "lang": "en",
       "t": "什么镜头是真实的,什么是假 从加利福尼亚洪水?"
+    },
+    {
+      "title": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead - Chess News | ChessBase",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2ak5CX29kQkVVT0ZiX09WaEJ2X0lIYm1LR3ctYTRIU3NHdGJwX0JMYTFkTzFsWlN4UVE2TE5uOTZWNEsyNVg1OG5GVjRtVnRma29MdXFrYlVaZDc2VFdxbm9RTmplZw?oc=5",
+      "summary": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead Chess News | ChessBase Gukesh stays two points behind Sindarov after eventful draw in game 7 of World Chess Championship ESPN India Gukesh vs Sindarov Game 7 updates: Gukesh shows resilience as",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Chess News | ChessBase",
+      "publisher_url": "https://en.chessbase.com",
+      "country": "IN",
+      "published_at": "2026-12-02T23:00:54Z",
+      "lang": "en",
+      "t": "世界锦标赛7:古凯什重拾立足点 辛达罗夫保留2分领先-国际象棋新闻QQ国际象棋Base"
     },
     {
       "title": "French parliament approves wider compensation for nuclear test victims",
@@ -1260,6 +1557,19 @@
       "published_at": "2026-12-02T22:46:46Z",
       "lang": "en",
       "t": "伊劳拉为赢得比赛的巴尔科拉欢呼\"大时刻\""
+    },
+    {
+      "title": "Five things that could shape this year's Scottish Budget",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss",
+      "summary": "With warnings of a \"black hole\" in Scotland's finances, something has got to give if the government is going to make the numbers work.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-02T22:46:39Z",
+      "lang": "en",
+      "t": "五件事可以决定今年的苏格兰预算"
     },
     {
       "title": "2026年12月2日にロシア軍がジェット自爆無人機でウクライナ首都キーウを昼間空襲し民間人が多数死傷（JSF） - エキスパート - Yahoo!ニュース",
@@ -1507,6 +1817,18 @@
       "published_at": "2026-12-02T22:30:00Z",
       "lang": "ja",
       "t": "日本福布斯"
+    },
+    {
+      "title": "太空电站，是科幻还是“刚需”？ - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85eWxUQWlmemlxdUltU3NlQk1kYWMtcm5wN1Z0RWVsdE92UTM5Mlcyblpmd0xpVWI5SW9vRG9DRXM5X1RRVm9Ud25HeTVTNlZRWVBhRGdVeUFaWE9sTldKNUdFQ1VTZ3I2?oc=5",
+      "summary": "太空电站，是科幻还是“刚需”？ 中国新闻网 太空發電、地球用電 中國首個空間太陽能電站基地揭牌 世界新聞網 空天科技创新与产业发展大会在重庆举行 Sohu 空天科技创新与产业发展大会在渝举行 重庆大学空间太阳能电站实验基地揭牌 华龙网 从太空把能源传输回来？重庆大学发布“空间能源无线传输双星计划” Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-02T22:28:14Z",
+      "lang": "zh"
     },
     {
       "title": "An AI-Powered Experiment Is Challenging Traditional Education - Governing",
@@ -1796,6 +2118,18 @@
       "lang": "zh"
     },
     {
+      "title": "第十六届中国航展开幕在即 空军多型战机展开适应性飞行训练 - 中华人民共和国国防部",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8weV8ybm0xRERLcWt3QkpjMm9DNmRrcS11c2tadjBxWmxYOF90MGRNclVDVmlhV1gwYzVDd2ktX2lsZWZwQXZiZTVzRFp2YWtFV1ZlR0dTNTc?oc=5",
+      "summary": "第十六届中国航展开幕在即 空军多型战机展开适应性飞行训练 中华人民共和国国防部 中国战机亮相珠海航展，高清大图来了 凤凰网 珠海航展：空军多型战机展开适应性训练 中国日报网 俄罗斯“勇士”飞行表演队抵达珠海 中国青年网 空军发布第十六届中国航展主题曲《长空王者》 新华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华人民共和国国防部",
+      "publisher_url": "http://www.mod.gov.cn",
+      "country": "CN",
+      "published_at": "2026-12-02T22:12:21Z",
+      "lang": "zh"
+    },
+    {
       "title": "Marvel’s Iron Man Is Suiting Up For Its First Trailer This Week - GameSpot",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VXc0SjI3cUxocDZCbm9jV0dqcFZqTHB3cTcySXFpdWRXSHhxd3NjNXFHTkFuX08xdE9WMmpJb1hhN25lMXNDeXFqZXNpVGVZUlMwUmp4SUZRMnk3d2tZQWFiOXoxOU1aZXc?oc=5",
       "summary": "Marvel’s Iron Man Is Suiting Up For Its First Trailer This Week GameSpot Reveal Trailer For Motive's Iron Man Game Debuts Tomorrow Game Informer At Long Last, Marvel’s Iron Man Teaser Sets Its Full Reveal for December 3, Over Four Years After Motive First Teased the Game Wccftech",
@@ -1874,6 +2208,19 @@
       "t": "PAVE 研究要点 人工智能时代基于组织的子宫颈生物检查和仁慈的缩影 - 底特律自由出版社"
     },
     {
+      "title": "ＮＹ市場サマリー（2日）ドル底堅い、利回り上昇 株まちまち - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjaUJnbVJpSWxuSXFBZW9ocnRFbVN1am4zNWZuOVRHWnE2Zi1YckpuZGZyWjdNYlIyQ0JzTGhhXzkzVUc4Xzk4dXJnbnNkSkFXMXFQOFZVeG1tSU1TV3JXSlU5bVZRMmd4T2pISUFsOVVEN0lOQUo3amh2WEpqZw?oc=5",
+      "summary": "ＮＹ市場サマリー（2日）ドル底堅い、利回り上昇 株まちまち Reuters ドル円、4カ月ぶりの160円台後半へ トウシル NY円、一時161円41銭 米追加利上げ観測を受けて円が売られる 産経ニュース 円一時161円、3度目の円買い介入あるか 相場環境は変化も侮れぬ理由 日本経済新聞 円売り加速１６１円台、「日米の経済の強さの差を反映」…米利上げ観測広がる 読売新聞",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "country": "JP",
+      "published_at": "2026-12-02T22:07:50Z",
+      "lang": "ja",
+      "t": "纽约市场摘要(2天) 美元下沉硬,Yield升股镇 - 路透社"
+    },
+    {
       "title": "PAVE Study Highlights Tissue-Based Cervical Biopsy and Compassionate Colposcopy in the Era of Artificial Intelligence - azcentral.com and The Arizona Republic",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ2ZfZTc4RW45Ujh0Y0lvWWJDSGhNa0UzTWxiclFTN09QdllENUV5bkVlcDVYZkhDUHBINFdrdHA5VDNEbVhZQTdCWXZzdFpfS0VXSENVcWI1RUJ2R2FJYktqdDg3ZUNoeFBjR3piM3M3NW5Xb0RNUjVmSnZxNXZOS21KUS03bTJObnd6ekFCZzVuQkprNExuYk5zVjg4bDk1cG9xTmp3b2lYSmR2WnVxVmlKSHJSNWJfa2x4eUEyVTdTei1udkpPVGVRV29BYktDaFFfU1o2Mk5YNWhiX1JKc2M1OUxrMVcxS0Jfbmp6bEMtNnhhc21aY1Z2SWJaV1JT?oc=5",
       "summary": "PAVE Study Highlights Tissue-Based Cervical Biopsy and Compassionate Colposcopy in the Era of Artificial Intelligence azcentral.com and The Arizona Republic",
@@ -1898,6 +2245,18 @@
       "published_at": "2026-12-02T22:05:27Z",
       "lang": "en",
       "t": "亚马逊移除AI-Powered Toys 后系列\"Chucky\"-类似事件-未来主义"
+    },
+    {
+      "title": "蔡奇陪同朝鲜劳动党总书记、国务委员长金正恩参访中共中央党校 - 人民日报",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91eFNLeDNJVHJhVDU4czJaLUdJX0Z4cXBPMHlEYkFSdVZsZm5IVDUyMnhMQW9vZzExYlJfRFVCeGxDRk1FM2o3dThVMjVwV19IR2lVZXFsM0pmMmtyVGZWdE1UQkd0Z3p0VUhLUi1QQTVoZXR6TkxOR1JJYldVN28?oc=5",
+      "summary": "蔡奇陪同朝鲜劳动党总书记、国务委员长金正恩参访中共中央党校 人民日报 金正恩首次对华国事访问，中朝各打什么算盘？ 美国之音 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈 北京市人民政府门户网站 此行间·这首友谊之歌，见证中朝传统友好“百尺竿头更进一步” China Daily 金正恩结束北京行程赴天津参观 据报已启程回国 联合早报",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民日报",
+      "publisher_url": "http://paper.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-02T22:05:03Z",
+      "lang": "zh"
     },
     {
       "title": "Huang's Marathon 12-Hour Interview Leaves Lawmakers Frustrated - Manufacturing.net",
@@ -2627,6 +2986,19 @@
       "t": "尽管在2月否认:粉红和凯里·哈特显然在结婚前 - WEB"
     },
     {
+      "title": "OpenAI､個人向けエージェント「ドッツ」提供拡大 メタと競争激しく - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wZmlCaFhHU2ltZXBKbVlPMDRBZThsOXp4N2IxRDc2VjZRb1huVl90VUVSa1FIOTZDNGh1TDZZSUd4VzdZZ0RNSUgzcTlNbGJwbXVoRWxZLVdac3VIOXlEOUlSOUljbVZ0SE5fXw?oc=5",
+      "summary": "OpenAI､個人向けエージェント「ドッツ」提供拡大 メタと競争激しく 日本経済新聞 ChatGPTで今いちばんラクができる機能「Dots」がPlusユーザーにも開放（ギズモード・ジャパン） Yahoo!ニュース 個人向け自律AI「ドッツ」展開拡大 オープンAI、日本含む世界の有料プラン利用者に 産経ニュース OpenAI、常時稼働AIエージェント「dots」をChatGPT Plusに開放 機能も強化 Impress Watch 米オープンAIのロゴ＝9月、サンフランシスコ（ロイター＝共同） - 個人向け自律型AI展開拡大 米オープンAI、日本でも -",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "country": "JP",
+      "published_at": "2026-12-02T21:17:03Z",
+      "lang": "ja",
+      "t": "OpenAI扩展提供私人代理\"Dots\" - Nikkei Inc."
+    },
+    {
       "title": "生後6か月の娘 床にたたきつけ死亡させた疑い 父親を逮捕 山梨 - NHKニュース",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYWQzMmptWG5FSFBvQnRtMWRZbWhZVk1sQ0ZjaVU4ZWNvbWRXVXNKa2dVdk1PcW9hSEFBYmtzQTNpWmJ0N0FZLUh1d3p5R0xEX3VQbFpGb2VIQ1M1V1dF?oc=5",
       "summary": "生後6か月の娘 床にたたきつけ死亡させた疑い 父親を逮捕 山梨 NHKニュース 乳児に暴行し死なせた疑い 父逮捕 Yahoo!ニュース 「泣きやまなかったのでイライラした」生後6か月の娘を床に叩きつけ死亡させた疑い 父親（39）を逮捕 TBS NEWS DIG 乳児に対する傷害致死疑いで男逮捕、山梨 カナロコ 生後６か月の長女を床にたたきつけ死なせた疑い、父親を逮捕「泣き止まずイライラした」 読売新聞",
@@ -2992,6 +3364,19 @@
       "published_at": "2026-12-02T20:55:21Z",
       "lang": "en",
       "t": "Mercado Libre 获得银行执照。 为什么这可能是一个游戏更改器 。"
+    },
+    {
+      "title": "‘GTA VI’ Approaches Staggering $5 Billion In Estimated Revenue, Has ‘Cratered’ Rest Of Gaming Ecosystem - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcU4xLUFIZTBEWnFGM1B6ZEE0SzA4V0d4U0lrZU41T2lMdnNKNUs5UWtaV2VlX2x3T3NHa3Vua1l5akZJQVFtVkhsTHJxWmxfZ3VNMXFMdm92Si1xVUVvZ3JqNkhuYVRkUXIwaFpEcUh3VmR6c0o2eWZOWEgzV1ptRERXT2h0bmN5TDZXRmp5MS1qd2F1YkFqTTNrd3h0c3c2SUV1TzhpMmR1c2FXM0tVbTNUMTVPNndTVHduZmJ2elYwTGVlUjdXOC1GMXZQX016clBYX3p1U283bkc0NHhqSEs1bHM?oc=5",
+      "summary": "‘GTA VI’ Approaches Staggering $5 Billion In Estimated Revenue, Has ‘Cratered’ Rest Of Gaming Ecosystem Forbes Game Mode: ‘Grand Theft Auto VI’ Is Finally Here : 1A NPR GTA 6 Got a 99 From Critics. I Paid $100 to Find Out They're Wrong PCMag GTA 6 Is a Major Cozy Game Competitor ",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Forbes",
+      "publisher_url": "https://www.forbes.com",
+      "country": "US",
+      "published_at": "2026-12-02T20:55:21Z",
+      "lang": "en",
+      "t": "\" GTA VI \" 方法将估计收入中的5亿美金相提并论,"
     },
     {
       "title": "Nvidia-Chef Huang blamiert sich im US-Kongress - heise online",
@@ -5047,6 +5432,19 @@
       "t": "Xbox 正在破解成绩堆栈 - Verge"
     },
     {
+      "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers - GamesIndustry.biz",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSktsMHBpNFhncFF1TlcydTlfNXNFOEFkV0otRUMyLVhqQm5COEUyQnBiZjdKQ0d2VGxVLWhLb3RNMjhyeE9ZNENHd21BMDZjNXQ1MzNVaE85Yl83WkRuaU9MVGU0Ml9tUXZDUDdQMEVyOE93RmJ6ZGM2enpoeWxEVC04b2JPSDlpdUpJWWxULWRLTFhLM1AzMFpjdFJxczZ4dVZWekVRNDRSVTUtdDI2ZHM4UW5hbk1hN3lEakZhck9LQmkxMWlPTzc5UDNfUi1OVGtRVmM5QVIyR0cyR0JXMmJ6b2xaei1HaDZXVjEtenlZTUUydkxn?oc=5",
+      "summary": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers GamesIndustry.biz Making It Easier to Build and Ship Games on XBOX XBOX Wire Microsoft's latest developer update makes changes to Xbox Achieveme",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "GamesIndustry.biz",
+      "publisher_url": "https://www.gamesindustry.biz",
+      "country": "US",
+      "published_at": "2026-12-02T19:00:00Z",
+      "lang": "en",
+      "t": "Xbox宣布了dev功能的木筏,包括更快的审批,AI准备的工作流程和对玩家和审查者的更方便的分发 - GamesIndustry.biz"
+    },
+    {
       "title": "A Huge Cache of Underage Goon Fodder Is Being Auctioned Off to the Highest Bidder - Futurism",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM1d6eldFQUpsQWVLYjY1NFpETmdIcmNJZTJSRllkNnNnZW50eEM5VXpPVTdKaDliZlBUOU54TUJHaDJGVE1weWllVUE0TlR5RF9XcnNvWnhobm1XQ3BkTFFmZGcyaG9jRVlReDhnR3M2ZTBsaVlfX1lrQ3hMSW9PVw?oc=5",
       "summary": "A Huge Cache of Underage Goon Fodder Is Being Auctioned Off to the Highest Bidder Futurism",
@@ -5308,6 +5706,19 @@
       "published_at": "2026-12-02T18:44:00Z",
       "lang": "en",
       "t": "Box增长加速强化了AI投资案例,"
+    },
+    {
+      "title": "Apple’s HomeView just got a new software update to version 27.2.2 - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLTk0ZVlTWmxwZVh5TUtjRzZENUF0UWxTaTMweVZ4V1d0elVJUF9NZzRzVllSWWJsOXlsc25wYW00aHo3WXVKYWgxTHdyR1FXMjNKbFFSbXFMMkxlUDlNbFhoVUhOVXpwREJ1YzhXanUtek1nZDR4a3Ixd1FRMkh4VHJXSC1PdW5faFBzdy1DOHVvaUp1QkpfY00xWks?oc=5",
+      "summary": "Apple’s HomeView just got a new software update to version 27.2.2 9to5Mac HomeView needs help. These 5 fixes are a good start Macworld Apple Releases 27.2.2 HomeView Software Update MacRumors Apple’s new ‘HomeView’ is exactly the home product I’ve been waiting for 9to5Mac Apple H",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "9to5Mac",
+      "publisher_url": "https://9to5mac.com",
+      "country": "US",
+      "published_at": "2026-12-02T18:44:00Z",
+      "lang": "en",
+      "t": "Apple的HomeView刚刚获得一个新的软件更新到27.2.2 - 9to5Mac版本"
     },
     {
       "title": "Business Insider cuts a quarter of its staff in major layoffs",
@@ -10432,6 +10843,19 @@
       "t": "2027年3月2日在PC的早期访问中3次发布-Gematsu"
     },
     {
+      "title": "Yeh Prem Mol Liya Pre-Release Business: Ayushmann Khurrana & Sharvari Wagh’s Film Recovers Its Entire Budget Through Non-Theatrical Deals Alone! - IMDb",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ocmI0Rlkya2VXMjVTT25vNjZ1ek96b1BOMm00WThvUGNONWJxQUlVUEdsRHQxUHR0R2Q0WjQtSzFIQU9TWUp0enhtQTd1N3VuS05KZXBvaXhkTmtCU2pVWDNR?oc=5",
+      "summary": "Yeh Prem Mol Liya Pre-Release Business: Ayushmann Khurrana & Sharvari Wagh’s Film Recovers Its Entire Budget Through Non-Theatrical Deals Alone! IMDb Yeh Prem Mol Liya vs Gunmaaster G9 Box Office Day 5: Emraan Hashmi's Film Picks Up Pace, But Can It Beat Ayushmann Khurrana Starre",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "IMDb",
+      "publisher_url": "https://www.imdb.com",
+      "country": "IN",
+      "published_at": "2026-12-02T15:12:19Z",
+      "lang": "en",
+      "t": "Yeh Prem Mol Liya预发业务:Ayushmann Khurrana & Sharvari Wagh的电影通过非戏剧交易回收其全预算! - IMDb"
+    },
+    {
       "title": "The race for AI: Nvidia under pressure over AI chip smuggling to China",
       "link": "https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china",
       "summary": "Nvidia CEO Jensen Huang's grilling at a closed-door Congressional committee hearing Tuesday is shining further light on how the company's high-end technology has been smuggled into China. Investigations by The New York Times and other media outlets have found that some of Nvidia'",
@@ -10471,6 +10895,19 @@
       "published_at": "2026-12-02T15:11:18Z",
       "lang": "en",
       "t": "以色列的Eisenkot法院在新政府宣布之前,"
+    },
+    {
+      "title": "Buy on rumours, sell on news: Profit-booking, weak rupee, and costly crude drag markets - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbTQ1RHRkYi1PVjYxcThYeHFNeVdoTkM5VEYyTnZnckFPTXhvOHJCZDJFRHJKaDhRQ08xdDRVT01SY19FQjFOa3hXajdiLVFaNUd1eXBkMEJBX1lMaG5YbThLLUxCRVM1UUl0U1hON3NHSTdFRXYzM1Rlb0xZTVlpMkl5Z0VXbHF4VEwzdk55ZnBOZlRUOXYxU0VETDhwaXlqdFpBSHJzRV96QnU3SDRkb0pTanp2ZnB3dV9NZjJhYnl1SVloRTdxZFNOdlRYZkdtRmpwNWI1cw?oc=5",
+      "summary": "Buy on rumours, sell on news: Profit-booking, weak rupee, and costly crude drag markets TradingView Stock markets fall for 2nd day; Sensex dives 852 pts The Shillong Times Stock Market: Sensex Plunges 852 Points, Nifty Falls Below 25,700; TCS and Titan Among Top Losers theopenpre",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "TradingView",
+      "publisher_url": "https://www.tradingview.com",
+      "country": "IN",
+      "published_at": "2026-12-02T15:11:03Z",
+      "lang": "en",
+      "t": "以谣言购买,以新闻方式出售:利润订货、卢比疲软和昂贵的粗糙拖拉市场-TradingView"
     },
     {
       "title": "『THE ONE PIECE』2027年2月4日(木)よりNetflixにて世界配信決定！本予告＆第二弾キーアート解禁！さらにゾロ、ナミ、ウソップ、サンジら声優発表！ - ONE PIECE.com",
@@ -10562,6 +10999,19 @@
       "published_at": "2026-12-02T15:07:04Z",
       "lang": "en",
       "t": "苹果推出5版(RED)并封顶其3M的苹果支付奖金 - The Rundown AI"
+    },
+    {
+      "title": "Sharvari recalls ‘awkward situation’ with Vedang Raina after rumours linked them post breakups with Sunny Kaushal and Khushi Kapoor | Bollywood - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYW0tRUxkNzhrZEFfVXBIRFUzemJDZGphSjlHRXFRWjVoQTZ5SHJHelRHbGZiMlI3QV80OE1nUW5iaF9aUmtvSm1HQlF3c3pzS05MSzdEQnI0eEc3V3BuMkJEMTIweGJEZEdGRDVJRVVZRk1zQUw1UC1hajQyaC1UdUM5TzdQZkh6SnZ6TDJHTmVPeU56N2ZsODRPTHZYdkRRRTlkVDBlTjZpWVNqYS1nRWZnU1F4RzVmUWNZZXFTNTNodktyUnFkbEN2RGZnUG1GY0x1QTFlb0dLS1plRnFEWW9DaTM1Q0hhQ0pGMUhiSEtQQ3B3eXFVdnoyTk9wbFVoQ0c2OFJOWnAzN0lKOHN6emRiekRnU05XNVJ5QVZPMW9mVVBWV0NFNHFab1HSAbICQVVfeXFMTzdGQ0ppUUd1VU96T0tadS0wS2VXRFNUSFAxN1M1RVFjY0Q2ZjJzM1F2MlE0TTdJUWVyei1IRlhPVkphbVFMbHRoRU9od3lRNmNkZUJOZmtXc3hhcnJTT19rVWUwZnM4LWJDcjV5eDB2Mm1CUTIxYjVoZmJMRjNucUJpVTZwZHVxdkFwSXJ3dDZVcmZOak9xQWhlOGFJSG12cUlEZk9udVd1Yk5JaUxXQS1UV3BLT3JNMHUwYk9JdmoxOUdTYlVSS3hQZzJVaWJpVllkOEJvSWhUdDFIaFlHbXdlazh1clM5UmNJNXZEbWwwbTdmRkt0VEh3SHNxQ2c2WXh4VDhWVkVIRjlsNHFGTTBXZXg5dmZnbThtMTVCNEtFTGpzSE84QjR6aTV5VlUxUmp3?oc=5",
+      "summary": "Sharvari recalls ‘awkward situation’ with Vedang Raina after rumours linked them post breakups with Sunny Kaushal and Khushi Kapoor | Bollywood Hindustan Times Vedang Raina confirms breakup with Khushi Kapoor on 'Koffee With Karan 9', saying, 'We ended things. I’m single'; Sharva",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Hindustan Times",
+      "publisher_url": "https://www.hindustantimes.com",
+      "country": "IN",
+      "published_at": "2026-12-02T15:06:39Z",
+      "lang": "en",
+      "t": "Sharvari在传言将他们与Sunny Kaushal和Khushi Kapoor的分手联系起来后,"
     },
     {
       "title": "Ramayana Box Office: Becomes 3rd Highest-Grossing Film In Karnataka, Beats Kgf Chapter 2 - IMDb",
@@ -13585,6 +14035,19 @@
       "t": "加密并未失效。那么，为什么感觉像是在争先恐后地破解加密？- Bitsight"
     },
     {
+      "title": "Youth Congress paints ‘traitor’ outside Kanimozhi’s house after DMK delimitation vote - The News Minute",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFl0cVVQNXgyZGJST0NNREdpa3lpV3VIYk9RdlcxRWpJZUJiSmZHeHQ0SUluWUNxWkpmVGRDOXZpX1Q1SmRGaHl0T1ZQTXNpOWZEY3ZxODk5RWVrNUNoaHk3a3M1QU92LTRBTkNVWlJfaEdQQ0J2NUEwY2ZJdU9ULUF6Vm0tTGJNcER3VDFaUlZXR19jYWZrUzJOcXVoQy1XQTZCUjI3N21GbHZHTlFhSmhhNGFPSmZzOG9vczI5STQ?oc=5",
+      "summary": "Youth Congress paints ‘traitor’ outside Kanimozhi’s house after DMK delimitation vote The News Minute DMK chief Stalin condemns vandalism at Kanimozhi’s Delhi residence, warns Congress of repercussions The Hindu DMK MP Kanimozhi's Delhi Residence Defaced, \"Traitor\" Written On Gat",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "The News Minute",
+      "publisher_url": "https://www.thenewsminute.com",
+      "country": "IN",
+      "published_at": "2026-12-02T13:11:35Z",
+      "lang": "en",
+      "t": "青年大会投票后,"
+    },
+    {
       "title": "Calling It Super Intelligence Does Not Make It So - Global Security Review",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbXlRNkkwX21IU0I0eTBOWTVjZXBuVFRkMkcwQjhJNWVDYU1QYU83MkltWkQzZWlZTjBuRG82V29ZX2VwVFpPYzJiU0dBWTNBYTFsOWJfQlQ1T0tncWZVVlFaMjhYdkhKSzU0bHhKcTIzLXNTQTBsbnRqcjZrVGVESjlpbTlCUTZRbGtn?oc=5",
       "summary": "Calling It Super Intelligence Does Not Make It So Global Security Review",
@@ -14205,6 +14668,19 @@
       "published_at": "2026-12-02T12:46:33Z",
       "lang": "zh",
       "t": "High oil prices drag down the economy, and the Indonesian currency exchange rate hits a new historical low - Xinhua News Agency"
+    },
+    {
+      "title": "When Did India's WTC Final Hopes Begin To Fade? - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS21RSDNCV2V1ak5KY1RxSWZPVldaZVhSb0ZDSnpoLUo1cmJXQnM2TkdTRS1BTElIYk5EYTZrZnZEcFlCUzBBckpLcDh5MEZ0aE5obDA5UEYzSGV0RVQyT0ZpRkFnckFfVXJkRHFHa2VNT3JPekdUbnAzWXRvYk1OaU11d2VVTUZudEhzQjQ0Q3hESGtzM2R5aXJn0gGfAUFVX3lxTE5tdGR6TXJuanJRZE9KaGxqNHM0MTJ3bEVOMUNIbVpHVTFpcnU4LVZyR3JVRWE4WGFGaktQbHFFUmtiQWktazJvcnBpT3F0TEV0b1VXaXJUZm96dUNyREw3eV9ybFAwZVBleXdKcTBqNEZLYjlGcU1YakZ6Vi1scGRCU3VJTTBGcUd0S0dCVmlhZ0pXRkg0Q3dYNHRQNXQySQ?oc=5",
+      "summary": "When Did India's WTC Final Hopes Begin To Fade? Rediff.com WTC scenarios: India running out of room after New Zealand stalemate Cricbuzz Rain washes away India's desperate dash: Would definitely have gone for the win, rues coach Telegraph India 'We dominated 7 out of 9 days': Shu",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Rediff.com",
+      "publisher_url": "https://m.rediff.com",
+      "country": "IN",
+      "published_at": "2026-12-02T12:45:47Z",
+      "lang": "en",
+      "t": "印度WTC最终希望何时开始淡出?. Rediff.com"
     },
     {
       "title": "AI Learns to Design Molecules with Desirable Drug-Like Properties | Newswise - Newswise",
@@ -18542,6 +19018,19 @@
       "t": "Rising oil prices and a stronger US dollar put pressure on the Indian rupee - www.tmgm.com"
     },
     {
+      "title": "\"The Axios Show\": Microsoft's AI boss on the thin line between AI wealth and ruin - Axios",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkpNbWdDWV9IMWtXNUZSM3NUZk5aUUwzeXY5OElHTm1yZkdIenhZa3BvTEtSaTExOEMzVVZhaHFoOHBFVlFFaEVJZ3ZXT29XT1pXTXI4SDdaLXFIbW5Zd1VnM0J2UWVIUmo4UGJaeFZtNXNPYlVLVTFrYi1YWEVEM2cyR3hBRWY3?oc=5",
+      "summary": "\"The Axios Show\": Microsoft's AI boss on the thin line between AI wealth and ruin Axios Microsoft’s AI CEO says Anthropic’s efforts to protect Claude’s feelings are ‘very dangerous’ Business Insider Post shared by Microsoft AI CEO quotes him predicting ‘Western millionaire’ livin",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Axios",
+      "publisher_url": "https://www.axios.com",
+      "country": "US",
+      "published_at": "2026-12-02T10:00:12Z",
+      "lang": "en",
+      "t": "\"Axios Show\":微软AI上司在AI财富与毁灭的薄线上-Axios"
+    },
+    {
       "title": "Fujifilm X-T6 Mirrorless Camera Is Packed With Upgrades - Gizmodo",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13WTlnTFB6SHlocFFxbS1nZE1qVnBuQk55b3RNVnRRcl9BSEVaWTJPc2IyempkS0M5TlZDWjFCMElwMjh1T25pQ2JoVTdjWnNVdVdMbWUwUF93bVU5N053QzA1dXc3ejRIOVdvMDduUS0?oc=5",
       "summary": "Fujifilm X-T6 Mirrorless Camera Is Packed With Upgrades Gizmodo Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus The Verge Where Tradition Moves Forward: Fujifilm Introduces FUJIFILM X-T6 Mirrorless Digital Camera Business Wire Fujifilm X-T6 Rev",
@@ -20068,6 +20557,18 @@
       "published_at": "2026-12-02T09:01:44Z",
       "lang": "de",
       "t": "孕期糖尿病新S3指南:早期筛查、甲状腺素和后护理-mgb-medizin.de"
+    },
+    {
+      "title": "中国U17男足主帅谈止步32强 世界杯体验成收获 - 中华网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DaEk0dm4zT2oxTmZSZ3JUMFlJdVBHR2pPUGhhYzRxOEh5MVN4N1hFUEp1ZVppdHhoM2daNHlUSU5aWHJSYUYyT3QzMGw5T20tZDBjUVVqaTlidU9VSE54c1JwZXNkZ1YzWkJmYzVNVEQ?oc=5",
+      "summary": "中国U17男足主帅谈止步32强 世界杯体验成收获 中华网 世少赛之后，中国足球的热情绪与冷思考 新华网 足球——中国队无缘U17男足世界杯16强(2) 凤凰网 四个丢球太轻松，但在绝境里进的两球，藏着成长的秩序感|U17 男足|塞尔维亚|邝兆镭|詹俊|万项_新浪新闻 新浪网 [流言板]贺炜寄语国少：不要失落，你们虽年轻，但已经是后人的榜样 虎扑",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华网",
+      "publisher_url": "https://news.china.com",
+      "country": "CN",
+      "published_at": "2026-12-02T09:00:32Z",
+      "lang": "zh"
     },
     {
       "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
@@ -40573,6 +41074,18 @@
       "t": "Second Stone 新增 PS5、Xbox Series 和 Switch 2 版本 - Gematsu"
     },
     {
+      "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate - GameSpot",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjZLT0N2MW5CT2NrQlljNE9OUTQzaWtHUndWallic3psWUxfOEJJbFY3aVJGYlNvWHVpaWlhSUJIRm16eER2N1NiMUp2bnUwd2RYdzlZWU1CeHYyTVI0VEtvbjRRcDUxbnBod29lYnBtd3VlUTBLVjhFMUNnaFV0QlI2Tnd6dXhiTVBTR3luTnRyZFktT2xKSEJ5cW51TkpVbExF?oc=5",
+      "summary": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate GameSpot New ‘GTA 6’ Patch Notes: Weather, Progression, Framerate, Money Fixes Forbes Grand Theft Auto VI: New Update Fixes Visual Bugs, Framerate Issues, Dynamic Weather Problems, And More Game Informer GTA 6 ",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "GameSpot",
+      "publisher_url": "https://www.gamespot.com",
+      "country": "US",
+      "published_at": "2026-12-01T15:30:27Z",
+      "lang": "en"
+    },
+    {
       "title": "With AI getting smarter, healthcare networks need to get more useful - Healthcare IT News",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTk1JUnlia1lLSms4YUpNNlFQVXFKWnYweFI2d2puMkl0WTlUR0FKVW5oMzJOM1pfN3RRMFpJZkM0VElrNnlKcG14YWxqelNlREkwa20wWVFLSnRsdmVheEkxVkY1YzJVeEJCckxYQlFvSHpCeVdTZU5TdlBYYzFmMVJQVS1ENjFNYlhaODJUYm1KNHIwUDlZSXFwTjMxQQ?oc=5",
       "summary": "With AI getting smarter, healthcare networks need to get more useful Healthcare IT News",
@@ -51665,6 +52178,18 @@
       "category": "头条",
       "publisher": "Yahoo Finance",
       "publisher_url": "https://finance.yahoo.com",
+      "country": "IN",
+      "published_at": "2026-12-01T08:00:00Z",
+      "lang": "en"
+    },
+    {
+      "title": "WORLD AIDS DAY OBSERVED AT YINGLI COLLEGE LONGLENG - DIPR Nagaland",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWtJbUpvWl92VFQ5VkppZHREZUpfUFptaVhEVDhmYkE0eEpMbnZpbzVwTTBjdTN0TkpkaEpKalVSQUhJV2l5VUNwYkVZeF9fRmlVZUlqSXhMVXJUN21TRHpabGpmbDJlbjhOX0JhYWFBV0RuRWgwTWN3MW1WT2VmMVRZMlVSV1AycHU5NC1RNnVxZw?oc=5",
+      "summary": "WORLD AIDS DAY OBSERVED AT YINGLI COLLEGE LONGLENG DIPR Nagaland World AIDS Day: Nagaland records progress in HIV response Nagaland Post Nagaland improves HIV detection, treatment coverage; four districts achieve ‘Surakshit’ status ThePrint Four Nagaland districts achieve ‘SURAKS",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "DIPR Nagaland",
+      "publisher_url": "https://ipr.nagaland.gov.in",
       "country": "IN",
       "published_at": "2026-12-01T08:00:00Z",
       "lang": "en"
