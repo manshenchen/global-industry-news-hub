@@ -62,7 +62,7 @@
       "id": "2026-12-04-34b8081b508213a4ab88",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:16:06Z",
-      "last_ranked_at": "2026-12-03T18:01:25Z",
+      "last_ranked_at": "2026-12-03T18:16:07Z",
       "first_published_at": "2026-12-03T09:56:35Z",
       "latest_published_at": "2026-12-03T11:53:00Z",
       "total_article_count": 3,
@@ -129,12 +129,12 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-03T18:01:25Z",
+      "last_ranked_at": "2026-12-03T18:16:07Z",
       "first_published_at": "2026-12-02T19:52:44Z",
       "latest_published_at": "2026-12-03T15:54:25Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-04-f834352922cdab274af6": {
       "title": "Here are the winners of the 2026 App Store Awards - 9to5Mac",
@@ -196,12 +196,12 @@
       "id": "2026-12-04-f834352922cdab274af6",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:01:46Z",
-      "last_ranked_at": "2026-12-03T18:01:25Z",
+      "last_ranked_at": "2026-12-03T18:16:07Z",
       "first_published_at": "2026-12-03T14:00:00Z",
       "latest_published_at": "2026-12-03T14:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-04-43ea7597fbac81908d4d": {
       "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
@@ -263,12 +263,12 @@
       "id": "2026-12-04-43ea7597fbac81908d4d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-03T18:01:25Z",
+      "last_ranked_at": "2026-12-03T18:16:07Z",
       "first_published_at": "2026-12-03T07:47:00Z",
       "latest_published_at": "2026-12-03T14:14:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-04-904e2b81be7147ee20c1": {
       "title": "从“2026年十大流行语”看中国经济新动能 - 中国新闻网",
@@ -330,12 +330,12 @@
       "id": "2026-12-04-904e2b81be7147ee20c1",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-03T18:01:25Z",
+      "last_ranked_at": "2026-12-03T18:16:07Z",
       "first_published_at": "2026-12-03T13:26:00Z",
       "latest_published_at": "2026-12-03T13:53:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     "2026-12-04-c4e103b2d01bf036769f": {
       "title": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness - The Globe and Mail",
@@ -410,13 +410,80 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-03T18:01:25Z",
+      "last_ranked_at": "2026-12-03T18:16:07Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 6
+    },
+    "2026-12-04-07db208dc2494960b41d": {
+      "title": "前10个月我国服务进出口总额同比增长8.7% - 中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tWHlQa3otVngyVktJVTZMRTlwUi1ZZlVmY1V3M0NJcm91RVl1bk9hbC03RWhMRmpIUk53OHJkZGdvamhzYmp3WTZYdlFla1psWU5lS2l5Y2lEUzFqXzhjaENxNnpQVjI0b1pOVEp3T20?oc=5",
+      "summary": "前10个月我国服务进出口总额同比增长8.7% 中国科技网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国科技网",
+      "publisher_url": "https://www.stdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-03T12:36:19Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国科技网",
+        "人民网财经",
+        "同花顺财经"
+      ],
+      "articles": [
+        {
+          "title": "前10个月我国服务进出口总额同比增长8.7% - 中国科技网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tWHlQa3otVngyVktJVTZMRTlwUi1ZZlVmY1V3M0NJcm91RVl1bk9hbC03RWhMRmpIUk53OHJkZGdvamhzYmp3WTZYdlFla1psWU5lS2l5Y2lEUzFqXzhjaENxNnpQVjI0b1pOVEp3T20?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.stdaily.com",
+          "published_at": "2026-12-03T12:36:19Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国科技网"
+        },
+        {
+          "title": "前10个月我国服务进出口总额同比增长8.7% - 同花顺财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81OU9BaTlZZEQyMi1MU1pmOVZqLVJKQnZ5WEwyYTJBQ0JMMk9rN2ltdkt0SWIyMkJQSUxCY1FscmZKb1pDb1RPT2hDaFBhWU1CMGo5NFRiME4zVmJ2Y19VTQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://news.10jqka.com.cn",
+          "published_at": "2026-12-03T10:52:53Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "同花顺财经"
+        },
+        {
+          "title": "前10个月我国服务进出口总额同比增长8.7% - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52VWR5MmhQZW1kUDB2dW5pWktQQ2s0X2lfQmNETUpTVTNvRC1jRUdqejktMW9Pa2tKeHFXdFhNM0MtYlBsRmpVU3NPZHl4eW9aTUMtd0RaVWdPSGgzd3M2VlpYYW50ZzJsUTViYkVn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-03T10:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        }
+      ],
+      "id": "2026-12-04-07db208dc2494960b41d",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T18:16:07Z",
+      "last_ranked_at": "2026-12-03T18:16:07Z",
+      "first_published_at": "2026-12-03T10:17:00Z",
+      "latest_published_at": "2026-12-03T12:36:19Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-03T18:01:25Z"
+  "updated_at": "2026-12-03T18:16:07Z"
 }
