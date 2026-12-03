@@ -616,7 +616,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-02T23:50:58Z",
       "total_article_count": 24,
@@ -1055,7 +1055,7 @@
       "id": "2026-12-03-b4b2ab4cfeb9e7f2ff57",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T10:10:13Z",
       "latest_published_at": "2026-12-02T12:00:00Z",
       "total_article_count": 4,
@@ -1461,13 +1461,14 @@
       "published_at": "2026-12-02T17:30:00Z",
       "lang": "en",
       "t": "Dan Walters:人工智能恐惧与盈利 扮演加州的阴阳角色-诺兹霍克",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Lompoc Record",
         "Noozhawk",
         "San Mateo Daily Journal",
-        "Santa Maria Times"
+        "Santa Maria Times",
+        "The Press Democrat"
       ],
       "articles": [
         {
@@ -1505,6 +1506,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Santa Maria Times"
+        },
+        {
+          "title": "Walters: Artificial intelligence fears and profits play yin-and-yang roles in California politics - The Press Democrat",
+          "t": "Walters:人工智能恐惧和利润在加州政治中扮演阴阳角色-新闻民主党人.",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVBOLWQyd0w1VjdpdWVBMFYtWVRKT3pkLXUyUzJIOFhUb1dqaDlNRVlQM2JMbFV2anhTQ2NraWtDMHF2S0lFWjIwQ1R6N19BaENFajlLRm5PaTg0NWxGQW1fME8xMDZjTl9WcHpObDZSSmhLeU9lN0c4MW1hUmQ1Smtka0dQU3Z0d3I5ZTl0M3N5YnBaaktXUFRadktfczBUa24zcjIyYmNKT1BDdm5kWlJlUUZOUHQ5WGtwczVJeTRycHRBZ3llaUc3VXVyckJGSzhCNw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pressdemocrat.com",
+          "published_at": "2026-12-02T12:26:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Press Democrat"
         },
         {
           "title": "Artificial intelligence fears and profits play yin and yang in California politics | Columnists | smdailyjournal.com - San Mateo Daily Journal",
@@ -1566,12 +1579,12 @@
       "id": "2026-12-03-1943b3c92e83c73f554f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-01T22:09:24Z",
       "latest_published_at": "2026-12-02T17:30:00Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
-      "rank": 13
+      "total_article_count": 9,
+      "total_source_count": 9,
+      "rank": 8
     },
     "2026-12-03-5375a94cb74cb01466d3": {
       "title": "国新办举行《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书新闻发布会 - 新华网",
@@ -1768,6 +1781,7 @@
           "t": "据吉姆·克莱默（Jim Cramer）称，这只人工智能（AI）股票是人工智能交易的关键（提示：不是英伟达） -  雅虎财经",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFlLVlNVTBWWHpveV9zRXJ1X0RtVXlTZF92elB5cENRU1l1a0NHSDI0YS10aGRVaWh4TGswdllxMGhLM2ZvbWJBVEN0aGM5ZXFPZFNfZFJKNlMwY0xwd21BeEdfSHU2ak50UkJVRjVyZEdIaElrSjJSOHAycHRzdTNwbG9jWlpMckszNWFkZzh5bUUwbUZyelBXbkg3QTdIQ2c?oc=5",
           "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
           "published_at": "2026-12-02T10:35:02Z",
           "lang": "en",
           "country": "US",
@@ -1802,7 +1816,7 @@
       "id": "2026-12-03-5aefebafb725da7c029f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T10:15:02Z",
       "latest_published_at": "2026-12-02T10:35:38Z",
       "total_article_count": 4,
@@ -2365,12 +2379,12 @@
       "id": "2026-12-03-f6786c468eeb0f9ca6c9",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:16:05Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T16:14:02Z",
       "latest_published_at": "2026-12-02T16:47:23Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-03-cfd43040b6e60d26fced": {
       "title": "AI companies will likely come under EU financial supervision, regulators say - The Mighty 790 KFGO",
@@ -2458,7 +2472,7 @@
       "id": "2026-12-03-cfd43040b6e60d26fced",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:46:07Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T17:23:09Z",
       "latest_published_at": "2026-12-02T18:22:30Z",
       "total_article_count": 5,
@@ -2577,7 +2591,7 @@
       "id": "2026-12-03-eaabbf1f5547eed84479",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T17:21:13Z",
       "latest_published_at": "2026-12-02T17:25:27Z",
       "total_article_count": 7,
@@ -2681,12 +2695,12 @@
       "id": "2026-12-03-5149b788499e7b16487d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T14:47:00Z",
       "latest_published_at": "2026-12-02T21:28:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-03-9c3bd4d42d2bb05239b0": {
       "title": "巩俐携手优酷，首次出演剧集并担任创意总监 - 凤凰网",
@@ -2850,7 +2864,7 @@
       "id": "2026-12-03-f06982860f4614b2a71a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:31:23Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T13:23:46Z",
       "latest_published_at": "2026-12-03T07:59:49Z",
       "total_article_count": 6,
@@ -3101,7 +3115,7 @@
       "id": "2026-12-03-4486e249da19e33dceec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T20:08:56Z",
       "latest_published_at": "2026-12-02T20:21:48Z",
       "total_article_count": 12,
@@ -3285,7 +3299,7 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-03T04:06:49Z",
       "total_article_count": 12,
@@ -3454,7 +3468,7 @@
       "id": "2026-12-03-601d13ec8f86c32df673",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:31:25Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T19:18:03Z",
       "latest_published_at": "2026-12-02T22:03:22Z",
       "total_article_count": 5,
@@ -3534,12 +3548,12 @@
       "id": "2026-12-03-a67425f830013e8afbe3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T22:16:09Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T16:07:25Z",
       "latest_published_at": "2026-12-03T04:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-03-19a6352e43a8a247ebb6": {
       "title": "PAVE Study Highlights Tissue-Based Cervical Biopsy and Compassionate Colposcopy in the Era of Artificial Intelligence - The Des Moines Register",
@@ -3614,12 +3628,12 @@
       "id": "2026-12-03-19a6352e43a8a247ebb6",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T23:31:25Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T21:33:00Z",
       "latest_published_at": "2026-12-02T22:16:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-03-172febaeb1f0181ed3d7": {
       "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Distribution - TMCnet",
@@ -3747,7 +3761,7 @@
       "id": "2026-12-03-018f6bf78a39c2436c25",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T02:31:16Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T11:19:34Z",
       "latest_published_at": "2026-12-03T02:13:24Z",
       "total_article_count": 3,
@@ -3827,12 +3841,12 @@
       "id": "2026-12-03-1da74118f7b8761f6cc4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T03:16:18Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-03T00:30:43Z",
       "latest_published_at": "2026-12-03T00:34:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-03-e0b5072242d7211ed54a": {
       "title": "NH Legislators Seek to Regulate AI One Issue at a Time - Business NH Magazine",
@@ -3893,7 +3907,7 @@
       "id": "2026-12-03-e0b5072242d7211ed54a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T03:46:15Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T10:03:10Z",
       "latest_published_at": "2026-12-03T02:51:56Z",
       "total_article_count": 3,
@@ -3960,7 +3974,7 @@
       "id": "2026-12-03-6adf342aea83608cc08d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T04:46:15Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-03T00:29:00Z",
       "latest_published_at": "2026-12-03T03:47:27Z",
       "total_article_count": 3,
@@ -4027,7 +4041,7 @@
       "id": "2026-12-03-6465bba60d44849f2802",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T07:46:15Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-03T02:18:03Z",
       "latest_published_at": "2026-12-03T07:30:49Z",
       "total_article_count": 3,
@@ -4094,7 +4108,7 @@
       "id": "2026-12-03-8ca0e4c8c240ce4a8e9c",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T08:16:17Z",
-      "last_ranked_at": "2026-12-03T08:16:17Z",
+      "last_ranked_at": "2026-12-03T08:31:16Z",
       "first_published_at": "2026-12-02T14:26:15Z",
       "latest_published_at": "2026-12-03T02:13:09Z",
       "total_article_count": 3,
@@ -4102,5 +4116,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-03T08:16:17Z"
+  "updated_at": "2026-12-03T08:31:16Z"
 }
