@@ -616,7 +616,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-02T23:50:58Z",
       "total_article_count": 24,
@@ -1055,32 +1055,47 @@
       "id": "2026-12-03-b4b2ab4cfeb9e7f2ff57",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T10:10:13Z",
       "latest_published_at": "2026-12-02T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-03-379ac9ddc0d4f1c54ed4": {
-      "title": "江苏3项入选！水利部公布第一批重要水利遗产名单 - 紫牛新闻",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xS3BvdDl6ZnZCbWVhaTRhbTlvWE1PRDNvVlRHS3kxbEprLVRWLXdxelBwenllR29NZ3MxcDg3Mi1XWFRQYXVuZXhvREVuc1hvVFQ1bkhJcG92UTdKTHc0eGdUaXRod3dvenE4R0dWSQ?oc=5",
-      "summary": "江苏3项入选！水利部公布第一批重要水利遗产名单 紫牛新闻 河南一项入选！第一批重要水利遗产名单公布 新浪财经 水利部第一批重要水利遗产名单公布重庆白鹤梁题刻入选 Sohu 都江堰、东风堰入选水利部首批重要水利遗产 新华网 江西两项入选！全国首批重要水利遗产公布 凤凰网江西",
+      "title": "水利部公布第一批重要水利遗产名单 - 光明网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11RTVvcEZSS1dlVUtwVDVNT1VPVm9NNnFoeW5uSEVuUkUwU3NGOWlFbERrN25Lc0ZPYy1mc3BoeVBSZVQzR1dqRjBmdkF4WWF5Z1BNRXVneVlrR0ctNWt0Vg?oc=5",
+      "summary": "水利部公布第一批重要水利遗产名单 光明网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
+      "publisher": "光明网",
+      "publisher_url": "https://news.gmw.cn",
       "country": "CN",
-      "published_at": "2026-12-02T09:36:00Z",
+      "published_at": "2026-12-02T20:40:00Z",
       "lang": "zh",
-      "t": "Three sites in Jiangsu have been selected! Ministry of Water Resources Announces First List of Important Water Conservancy Heritage Sites - Ziniu News",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "中国经济网",
         "中国青年网",
+        "光明网",
         "新华网",
         "紫牛新闻"
       ],
       "articles": [
+        {
+          "title": "水利部公布第一批重要水利遗产名单 - 光明网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11RTVvcEZSS1dlVUtwVDVNT1VPVm9NNnFoeW5uSEVuUkUwU3NGOWlFbERrN25Lc0ZPYy1mc3BoeVBSZVQzR1dqRjBmdkF4WWF5Z1BNRXVneVlrR0ctNWt0Vg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.gmw.cn",
+          "published_at": "2026-12-02T20:40:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "光明网"
+        },
         {
           "title": "江苏3项入选！水利部公布第一批重要水利遗产名单 - 紫牛新闻",
           "t": "Three sites in Jiangsu have been selected! Ministry of Water Resources Announces First List of Important Water Conservancy Heritage Sites - Ziniu News",
@@ -1130,12 +1145,12 @@
       "id": "2026-12-03-379ac9ddc0d4f1c54ed4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T08:02:51Z",
-      "latest_published_at": "2026-12-02T09:36:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 16
+      "latest_published_at": "2026-12-02T20:40:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     },
     "2026-12-03-8e48f0ffb5b746d4c4ec": {
       "title": "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure - The Globe and Mail",
@@ -1551,12 +1566,12 @@
       "id": "2026-12-03-1943b3c92e83c73f554f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-01T22:09:24Z",
       "latest_published_at": "2026-12-02T17:30:00Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-03-5375a94cb74cb01466d3": {
       "title": "国新办举行《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书新闻发布会 - 新华网",
@@ -1788,12 +1803,12 @@
       "id": "2026-12-03-5aefebafb725da7c029f",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T10:15:02Z",
       "latest_published_at": "2026-12-02T10:35:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-03-c70a5b075736924bcaba": {
       "title": "云南元阳“4·30”较大道路交通事故调查报告公布 - 新华网",
@@ -2351,12 +2366,12 @@
       "id": "2026-12-03-f6786c468eeb0f9ca6c9",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:16:05Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T16:14:02Z",
       "latest_published_at": "2026-12-02T16:47:23Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-03-cfd43040b6e60d26fced": {
       "title": "AI companies will likely come under EU financial supervision, regulators say - The Mighty 790 KFGO",
@@ -2444,12 +2459,12 @@
       "id": "2026-12-03-cfd43040b6e60d26fced",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T17:46:07Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T17:23:09Z",
       "latest_published_at": "2026-12-02T18:22:30Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-03-eaabbf1f5547eed84479": {
       "title": "Vancouver Island school district considers artificial intelligence implementation goals - Sooke News Mirror",
@@ -2563,7 +2578,7 @@
       "id": "2026-12-03-eaabbf1f5547eed84479",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T17:21:13Z",
       "latest_published_at": "2026-12-02T17:25:27Z",
       "total_article_count": 7,
@@ -2667,12 +2682,12 @@
       "id": "2026-12-03-5149b788499e7b16487d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:16:17Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T14:47:00Z",
       "latest_published_at": "2026-12-02T21:28:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-03-9c3bd4d42d2bb05239b0": {
       "title": "巩俐携手优酷，首次出演剧集并担任创意总监 - 凤凰网",
@@ -2823,7 +2838,7 @@
       "id": "2026-12-03-f06982860f4614b2a71a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T18:31:23Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T13:23:46Z",
       "latest_published_at": "2026-12-02T23:55:00Z",
       "total_article_count": 5,
@@ -3074,7 +3089,7 @@
       "id": "2026-12-03-4486e249da19e33dceec",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T20:08:56Z",
       "latest_published_at": "2026-12-02T20:21:48Z",
       "total_article_count": 12,
@@ -3258,7 +3273,7 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-03T04:06:49Z",
       "total_article_count": 12,
@@ -3427,7 +3442,7 @@
       "id": "2026-12-03-601d13ec8f86c32df673",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:31:25Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T19:18:03Z",
       "latest_published_at": "2026-12-02T22:03:22Z",
       "total_article_count": 5,
@@ -3507,12 +3522,12 @@
       "id": "2026-12-03-a67425f830013e8afbe3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T22:16:09Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T16:07:25Z",
       "latest_published_at": "2026-12-03T04:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-03-19a6352e43a8a247ebb6": {
       "title": "PAVE Study Highlights Tissue-Based Cervical Biopsy and Compassionate Colposcopy in the Era of Artificial Intelligence - The Des Moines Register",
@@ -3587,12 +3602,12 @@
       "id": "2026-12-03-19a6352e43a8a247ebb6",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T23:31:25Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T21:33:00Z",
       "latest_published_at": "2026-12-02T22:16:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-03-172febaeb1f0181ed3d7": {
       "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Distribution - TMCnet",
@@ -3720,7 +3735,7 @@
       "id": "2026-12-03-018f6bf78a39c2436c25",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T02:31:16Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T11:19:34Z",
       "latest_published_at": "2026-12-03T02:13:24Z",
       "total_article_count": 3,
@@ -3800,12 +3815,12 @@
       "id": "2026-12-03-1da74118f7b8761f6cc4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T03:16:18Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-03T00:30:43Z",
       "latest_published_at": "2026-12-03T00:34:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-03-e0b5072242d7211ed54a": {
       "title": "NH Legislators Seek to Regulate AI One Issue at a Time - Business NH Magazine",
@@ -3866,7 +3881,7 @@
       "id": "2026-12-03-e0b5072242d7211ed54a",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T03:46:15Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-02T10:03:10Z",
       "latest_published_at": "2026-12-03T02:51:56Z",
       "total_article_count": 3,
@@ -3933,13 +3948,80 @@
       "id": "2026-12-03-6adf342aea83608cc08d",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T04:46:15Z",
-      "last_ranked_at": "2026-12-03T07:31:20Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
       "first_published_at": "2026-12-03T00:29:00Z",
       "latest_published_at": "2026-12-03T03:47:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
+    },
+    "2026-12-03-6465bba60d44849f2802": {
+      "title": "央行：进一步完善人工智能企业融资支持体系 - 中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MNTZvV0ZtQm9BZDZaV0VvMFU0TmRlRmsxOS05bWhKVjNiMGNQV193QnViTTdhNWVOTG5XUXdOc1hKNW44OHF1RC1KV0tVMWZEUTZpVWc3QnZzMlN5WDhJOGxTaXppalZIZEZNRGJvR08?oc=5",
+      "summary": "央行：进一步完善人工智能企业融资支持体系 中国科技网 央行：将进一步完善人工智能企业融资支持体系 经济频道 潘功胜：全球AI产业链高度关联 金融风险跨境传染需警惕 财新 潘功胜：中国经济展现出强劲韧性和活力 新浪网 央行行长：进一步完善人工智能企业融资支持体系 观察者网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国科技网",
+      "publisher_url": "https://www.stdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-03T07:30:49Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国科技网",
+        "人民网财经",
+        "央广财经"
+      ],
+      "articles": [
+        {
+          "title": "央行：进一步完善人工智能企业融资支持体系 - 中国科技网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MNTZvV0ZtQm9BZDZaV0VvMFU0TmRlRmsxOS05bWhKVjNiMGNQV193QnViTTdhNWVOTG5XUXdOc1hKNW44OHF1RC1KV0tVMWZEUTZpVWc3QnZzMlN5WDhJOGxTaXppalZIZEZNRGJvR08?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.stdaily.com",
+          "published_at": "2026-12-03T07:30:49Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国科技网"
+        },
+        {
+          "title": "央行：进一步完善人工智能企业融资支持体系 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MZVlCVWxYR3RUZ24wUE9ZTi1Nb3Q1Y1RCMm1QWmM0ZkNPZWxTWHJscG9nd1F3eG9yTlRQM2RRZnBxN2dDb185OVE3UUQzZHZMTG9US2x2YVhJNjZzMXFnU01oOC16enI3UkVYUDFR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-03T06:52:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "潘功胜：进一步完善人工智能企业融资支持体系 - 央广财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tWHVxTUotSXQzU0hwOFhxbTJ2YXh2ZmZtUVhvMGFTNjBaaHo0T3BXYklscnFfQzgxSVN0Vmg0UkljNHQ2NktReTYzcFUyZU5TMFhUZEltelp4Q2lZWkUwTVoxOWxITkd1cDRneW5kQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.cnr.cn",
+          "published_at": "2026-12-03T02:18:03Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广财经"
+        }
+      ],
+      "id": "2026-12-03-6465bba60d44849f2802",
+      "detail_path": "data/events/2026-12-03.json",
+      "first_seen_at": "2026-12-03T07:46:15Z",
+      "last_ranked_at": "2026-12-03T07:46:15Z",
+      "first_published_at": "2026-12-03T02:18:03Z",
+      "latest_published_at": "2026-12-03T07:30:49Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-03T07:31:20Z"
+  "updated_at": "2026-12-03T07:46:15Z"
 }
