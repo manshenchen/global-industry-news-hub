@@ -316,13 +316,11 @@
       "published_at": "2026-12-03T19:50:00Z",
       "lang": "en",
       "t": "Google面临家长在学校AI的官司-KOCO",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
-        "Gulf Coast News and Weather",
         "KOCO",
         "WBAL-TV",
-        "WLKY",
         "WMTW",
         "WXII"
       ],
@@ -691,12 +689,12 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-04T19:31:24Z",
+      "last_ranked_at": "2026-12-04T19:46:18Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 31,
       "total_source_count": 31,
-      "rank": 6
+      "rank": 16
     },
     "2026-12-03-c2d48e3b829ed584cb0e": {
       "title": "广电总局部署微短剧专项治理：大幅降低“霸总”“重生”等内容占比 - 21财经",
@@ -5039,5 +5037,5 @@
       "rank": 14
     }
   },
-  "updated_at": "2026-12-04T19:31:24Z"
+  "updated_at": "2026-12-04T19:46:18Z"
 }
