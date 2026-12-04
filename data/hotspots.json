@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:46:11Z",
+  "updated_at": "2026-12-04T13:01:20Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -390,12 +390,105 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 31,
       "total_source_count": 31,
       "rank": 1
+    },
+    {
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - The Press Democrat",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sR0dKOHlkdWQ1Tkk3UHVVcXNwVnJSYThwOGxQRGtuZnN6S2JVVW9BbmJSTHhuRTZjYVdRdUUtVl9pQi1pZGdyanJVbVhnQWo0OEdyN3hOcFFaSnh3UWZtQjBzZFNuU0QwR0l0QmY3ZlFmWGhFeHZ2S2JIcw?oc=5",
+      "summary": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines The Press Democrat",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Press Democrat",
+      "publisher_url": "https://www.pressdemocrat.com",
+      "country": "US",
+      "published_at": "2026-12-04T12:51:37Z",
+      "lang": "en",
+      "t": "特朗普前往亚利桑那州,",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "Bozeman Daily Chronicle",
+        "KSAT",
+        "The Press Democrat",
+        "WRAL",
+        "WSLS"
+      ],
+      "articles": [
+        {
+          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - The Press Democrat",
+          "t": "特朗普前往亚利桑那州,",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sR0dKOHlkdWQ1Tkk3UHVVcXNwVnJSYThwOGxQRGtuZnN6S2JVVW9BbmJSTHhuRTZjYVdRdUUtVl9pQi1pZGdyanJVbVhnQWo0OEdyN3hOcFFaSnh3UWZtQjBzZFNuU0QwR0l0QmY3ZlFmWGhFeHZ2S2JIcw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pressdemocrat.com",
+          "published_at": "2026-12-04T12:51:37Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Press Democrat"
+        },
+        {
+          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - KSAT",
+          "t": "特朗普前往亚利桑那州,",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEV5c0FlbHJJVXA0YzBGcHdwZS1OcGs4XzFPdEt2NFZPVGZkNzNFVVlwbkxWbFh6MzBtREp4RXlPSlAtWnlUMHhSWEROXzkwNXlFWk80SnFpSnV6dngteW5Mcmt3X3RJU0kzM3puRXJOMlpHQ3RoWE1qWFVTUkxTZDlHd2c3bERpVTRraU1wSFBJb2tCR0xSYzBzOGZaOENFNXRnVmZSSF9KMV9taW9oS0RxU1NHbTF5X1RCUFpBX1E4OTk2amNqVEw4bGNfWnV4YTZoLU9xbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ksat.com",
+          "published_at": "2026-12-04T08:21:17Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KSAT"
+        },
+        {
+          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - WRAL",
+          "t": "特朗普前往亚利桑那州,",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0lyWEYtc1ZfcnREUVkxRmVyUmtKT1ZiWkxsSXdnWE0tNmJSSk5McE9ZWVpneHdXeWtaQloteHZTVG1IV2lnTnhiZkM4TlBEcmZRNERBOGx2WUplSjBqYlJoMnJoVkMxemJLX04tbTJzek5IRGdSbzBEbjg2QmxVTXQ4ei1ZeGQ3UWFYWlRvaUM3UWJDczhzbGhYSzM5SU0xNkluczdZYm1MLWE0b05IaU1meFhlOFJNaXo0LUdHbTlXYmczLXdXamZmUmF0V0k?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wral.com",
+          "published_at": "2026-12-04T05:10:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WRAL"
+        },
+        {
+          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - Bozeman Daily Chronicle",
+          "t": "特朗普前往亚利桑那州,",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMktVdWRXSlZqRkF5QmE0ajRMMDRWdG1EQlZXWVZvWWV4TTFqc293NURXaURUVGp3eFJ6VnllNUdoSUxFbklaVlRWTXprck50eHM0NFZ2SXhraVhOUGtBQnh2VWFRcW9RZFFUeDhxMGE5Z2V2MlJ1R25tQkZXQ3hFQ3BjTHlQU014amZWNTd4U01pX1ctc1FCLXVDWGlud3o3cExsNTBwUHdxNWhZMVhuMWtqLWI2UFpVS0N0Z3BVdDk0LUoxd2ZyMWpKX2JfN0ZxN0o3cGRtbE9tZGt1VkIzQUVxUHpJVGpBeGVsaEN3Rjdnb1J1Smt6T3h2cVU0cGI0LTI0dQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bozemandailychronicle.com",
+          "published_at": "2026-12-04T05:01:52Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bozeman Daily Chronicle"
+        },
+        {
+          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - WSLS",
+          "t": "特朗普前往亚利桑那州,",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUjl5dXBTQXA0c1lVT3ZCZU94eFBieXlmVTZ4WVdoX3JydUNQbTNzREJxenJ0a3I5bnl6YUdPUU5GbFRiczVCOS1ZdFZsQ2lLNmV3Zy1QYTh6X1c0VGl0LWxSSTJoX0xxc25ialpDdW1ZTkJOWWZTT0xFNEhraDlrR3lMU0U1N1dXcFpNLV9FVFczLTE5UTRvR1RDVGxxMVk2S0N3TU9VUWNKSmlwb2I0bWY1QWxaeEdnLVplakRVeWx2M0xaTFhYaUZBVWppVVlXVWFLNXlHWQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wsls.com",
+          "published_at": "2026-12-04T05:01:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSLS"
+        }
+      ],
+      "id": "2026-12-04-e08df87309e32b2c5841",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-04T06:16:00Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
+      "first_published_at": "2026-12-04T05:01:51Z",
+      "latest_published_at": "2026-12-04T12:51:37Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 2
     },
     {
       "title": "经合组织上调2026年全球经济增速预期至3.2% - 央视网",
@@ -483,12 +576,12 @@
       "id": "2026-12-04-1f442c9eec31d20499d0",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:15:57Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-04T10:01:42Z",
       "latest_published_at": "2026-12-04T10:46:50Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - IndyStar",
@@ -576,12 +669,92 @@
       "id": "2026-12-04-e886bb1eeb97befd2a5b",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:46:14Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T14:30:00Z",
       "latest_published_at": "2026-12-03T21:34:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "title": "Nvidia faces challenges despite Jensen Huang’s return, from congressional scrutiny to lack of successor - Chicago Tribune",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yS1N6Z1dHMXFoMENwYXFFNGRZT0E2ODRqU0FKbGdleW5fcm4zWmJ4WkdzWVhMLXV5a0pOZ2dXVzJBOEN1RFJhTHlYODA0RU83Ty1fSmI2eDQ5UmhqWGJYcUZQdUpOalUzQzZOT2xvOXBOd0duendmN05uWG5yUQ?oc=5",
+      "summary": "Nvidia faces challenges despite Jensen Huang’s return, from congressional scrutiny to lack of successor Chicago Tribune",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Chicago Tribune",
+      "publisher_url": "https://www.chicagotribune.com",
+      "country": "US",
+      "published_at": "2026-12-04T12:14:11Z",
+      "lang": "en",
+      "t": "Nvidia面临挑战,",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Bozeman Daily Chronicle",
+        "Chicago Tribune",
+        "The Herald Journal",
+        "U.S. News & World Report"
+      ],
+      "articles": [
+        {
+          "title": "Nvidia faces challenges despite Jensen Huang’s return, from congressional scrutiny to lack of successor - Chicago Tribune",
+          "t": "Nvidia面临挑战,",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yS1N6Z1dHMXFoMENwYXFFNGRZT0E2ODRqU0FKbGdleW5fcm4zWmJ4WkdzWVhMLXV5a0pOZ2dXVzJBOEN1RFJhTHlYODA0RU83Ty1fSmI2eDQ5UmhqWGJYcUZQdUpOalUzQzZOT2xvOXBOd0duendmN05uWG5yUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.chicagotribune.com",
+          "published_at": "2026-12-04T12:14:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Chicago Tribune"
+        },
+        {
+          "title": "Nvidia faces challenges despite Huang's return, from congressional scrutiny to lack of successor - The Herald Journal",
+          "t": "Nvidia面临挑战,尽管黄'回归,从国会审查到缺乏接班人-先驱杂志",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYUV0V3B4UlNkV1RzemZLNjA5N0VxTjlYSTVxVGwtck9QVVpmWUJ1M3U3aHM3c0xwUFR0WlZta0pFT3VPYWt1N1pkaHNoVmhJSmZrN3pURmQ3LUNFY2REOExBWTM0dy1LQy1idUZic3Ffd3o0ZUhrSkNBWnZIU0xPOXZocUsyWTI4d1Zlbzl1YmU1MEJNRHpGajVZUE1KeGRJTDZWSmcxSVlxZThBOGdtSThzQVF4b1lHUFotQmtLbDdfdUxFWTIzcW1rbUpiZ2NHb0JPZlJ6NnpVZlFVRkhicnplMEhfanp2MHVyaS03eEZMbjRILWZ3bEcxOWxJdFMwVGdtd2txVE8xaFVMRHc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.hjnews.com",
+          "published_at": "2026-12-04T05:01:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Herald Journal"
+        },
+        {
+          "title": "Nvidia faces challenges despite Huang's return, from congressional scrutiny to lack of successor - Bozeman Daily Chronicle",
+          "t": "Nvidia面临挑战,尽管黄'回归,从国会审查到没有继任者-博泽曼每日纪事.",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSTIyS3l2amFyVWV6cy1kNlZ1ZnVLeXdicVZ0UUVKUVRPTDI0OVRNemdSS2drRkFFU2ozTnlxX0NfdzRjanR4R2xrMXFVVXZFaVhnUHVGWXdNVWQydEk5cVRScGxPRk5PWTEzUWJ6Sk9wSDZlUmJ4Ujlnb29LMzVJSGJhZnVRakZEM3I5VzNPanVhU0hwU3RKb0VjYTdiOGU0YnJMY3ZtZUtlLWQza0dkYjFuQjd1ZmQwQUJOLWI3aVZQRzI3Y1FWODczU1JxVU55emVCejRSalZwWTE1OEFZQ0xCbTNPX3VhVzVCVnZwbE9CcXVhTnFZY0QtRzQ0b3A4cHU1clhGZFhleHVZYW5mb3F4SG1kSmJ4MXVSZEZxSUJwZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bozemandailychronicle.com",
+          "published_at": "2026-12-04T05:01:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bozeman Daily Chronicle"
+        },
+        {
+          "title": "Nvidia Faces Challenges Despite Huang's Return, From Congressional Scrutiny to Lack of Successor - U.S. News & World Report",
+          "t": "Nvidia面临挑战,尽管黄'回归,从国会审查到缺乏继承人-美国新闻与世界报道",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT00tR2llU0RGZlhCRVZJejRabnZJTGxwaTJ1eDYycXJpSkdnMWIxYTh3dm1DQjBSUDNxSW80Q2R5YTVJR2pMR0c4eUluSkZ2SVl5elZNdHRNS056ZTAxU0lzVW1udWpOY0hmS3pkS3pnUlBOUG5PZnJ0RnJabHBxTUtTMFRIRkM3c0YzT2lKejVYaHZNMl8wRlI5ZWs4UVhOdkgweWo1NW9SY2k5cDhldDVBUWJRZGg5NFA5ODFzeHNtZ1VBR3d0Z2FfYi1XbkhleVBjc1FZaGZWZVV1Vmc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.usnews.com",
+          "published_at": "2026-12-04T01:06:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "U.S. News & World Report"
+        }
+      ],
+      "id": "2026-12-04-d9fae7f5ebe81d361840",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-04T06:46:26Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
+      "first_published_at": "2026-12-04T01:06:00Z",
+      "latest_published_at": "2026-12-04T12:14:11Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     {
       "title": "我国新增16个国家先进制造业集群 - 中国科技网",
@@ -656,12 +829,12 @@
       "id": "2026-12-04-fe9994eefa6424b2a13c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T09:00:21Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-04T07:49:49Z",
       "latest_published_at": "2026-12-04T09:40:13Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "情暖大湾村 - 中国新闻网",
@@ -736,17 +909,17 @@
       "id": "2026-12-04-1f430e7d745b04d8e397",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:01:25Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T21:59:52Z",
       "latest_published_at": "2026-12-04T09:13:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "囲碁・新王座に福岡航太朗本因坊 一力遼王座破って二冠 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpWnlHYzY4endTM0I2QUd2RXM2VEV3R3luU2IyT2pxVW84M05YSTB3SjY3N29GN0RGNHNPSjdfRks4d2E2RmMyd1Njb1psaGZ2VXVEaVRWaDduOHJJNkNmZER4aEhfdlc3dlNnUw?oc=5",
-      "summary": "囲碁・新王座に福岡航太朗本因坊 一力遼王座破って二冠 日本経済新聞 囲碁王座戦第4局 実利稼ぐ一力王座vs模様張る福岡本因坊 日本経済新聞 福岡航太朗本因坊が王座奪取、二冠に 一力遼王座は天元の一冠に後退 朝日新聞 囲碁、福岡が王座奪取し二冠に 大分合同新聞 囲碁、福岡が王座奪取し二冠に 一力は一冠後退 岩手日報",
+      "summary": "囲碁・新王座に福岡航太朗本因坊 一力遼王座破って二冠 日本経済新聞 囲碁王座戦 福岡本因坊が勝って二冠に 一力は一冠に後退 NHKニュース 囲碁王座戦第4局 実利稼ぐ一力王座vs模様張る福岡本因坊 日本経済新聞 囲碁、福岡が王座奪取し二冠に 大分合同新聞 福岡航太朗本因坊が王座初奪取 20歳11カ月で2冠達成 囲碁・王座戦第4局（産経新聞） Yahoo!ニュース",
       "source": "Google News 日本",
       "category": "头条",
       "publisher": "日本経済新聞",
@@ -828,92 +1001,12 @@
       "id": "2026-12-04-be34262423e7205e3809",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T08:16:07Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T21:00:00Z",
       "latest_published_at": "2026-12-04T08:22:10Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
-    },
-    {
-      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - KSAT",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEV5c0FlbHJJVXA0YzBGcHdwZS1OcGs4XzFPdEt2NFZPVGZkNzNFVVlwbkxWbFh6MzBtREp4RXlPSlAtWnlUMHhSWEROXzkwNXlFWk80SnFpSnV6dngteW5Mcmt3X3RJU0kzM3puRXJOMlpHQ3RoWE1qWFVTUkxTZDlHd2c3bERpVTRraU1wSFBJb2tCR0xSYzBzOGZaOENFNXRnVmZSSF9KMV9taW9oS0RxU1NHbTF5X1RCUFpBX1E4OTk2amNqVEw4bGNfWnV4YTZoLU9xbw?oc=5",
-      "summary": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines KSAT",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "KSAT",
-      "publisher_url": "https://www.ksat.com",
-      "country": "US",
-      "published_at": "2026-12-04T08:21:17Z",
-      "lang": "en",
-      "t": "特朗普前往亚利桑那州,",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "Bozeman Daily Chronicle",
-        "KSAT",
-        "WRAL",
-        "WSLS"
-      ],
-      "articles": [
-        {
-          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - KSAT",
-          "t": "特朗普前往亚利桑那州,",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEV5c0FlbHJJVXA0YzBGcHdwZS1OcGs4XzFPdEt2NFZPVGZkNzNFVVlwbkxWbFh6MzBtREp4RXlPSlAtWnlUMHhSWEROXzkwNXlFWk80SnFpSnV6dngteW5Mcmt3X3RJU0kzM3puRXJOMlpHQ3RoWE1qWFVTUkxTZDlHd2c3bERpVTRraU1wSFBJb2tCR0xSYzBzOGZaOENFNXRnVmZSSF9KMV9taW9oS0RxU1NHbTF5X1RCUFpBX1E4OTk2amNqVEw4bGNfWnV4YTZoLU9xbw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.ksat.com",
-          "published_at": "2026-12-04T08:21:17Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KSAT"
-        },
-        {
-          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - WRAL",
-          "t": "特朗普前往亚利桑那州,",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0lyWEYtc1ZfcnREUVkxRmVyUmtKT1ZiWkxsSXdnWE0tNmJSSk5McE9ZWVpneHdXeWtaQloteHZTVG1IV2lnTnhiZkM4TlBEcmZRNERBOGx2WUplSjBqYlJoMnJoVkMxemJLX04tbTJzek5IRGdSbzBEbjg2QmxVTXQ4ei1ZeGQ3UWFYWlRvaUM3UWJDczhzbGhYSzM5SU0xNkluczdZYm1MLWE0b05IaU1meFhlOFJNaXo0LUdHbTlXYmczLXdXamZmUmF0V0k?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wral.com",
-          "published_at": "2026-12-04T05:10:24Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WRAL"
-        },
-        {
-          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - Bozeman Daily Chronicle",
-          "t": "特朗普前往亚利桑那州,",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMktVdWRXSlZqRkF5QmE0ajRMMDRWdG1EQlZXWVZvWWV4TTFqc293NURXaURUVGp3eFJ6VnllNUdoSUxFbklaVlRWTXprck50eHM0NFZ2SXhraVhOUGtBQnh2VWFRcW9RZFFUeDhxMGE5Z2V2MlJ1R25tQkZXQ3hFQ3BjTHlQU014amZWNTd4U01pX1ctc1FCLXVDWGlud3o3cExsNTBwUHdxNWhZMVhuMWtqLWI2UFpVS0N0Z3BVdDk0LUoxd2ZyMWpKX2JfN0ZxN0o3cGRtbE9tZGt1VkIzQUVxUHpJVGpBeGVsaEN3Rjdnb1J1Smt6T3h2cVU0cGI0LTI0dQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bozemandailychronicle.com",
-          "published_at": "2026-12-04T05:01:52Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bozeman Daily Chronicle"
-        },
-        {
-          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - WSLS",
-          "t": "特朗普前往亚利桑那州,",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUjl5dXBTQXA0c1lVT3ZCZU94eFBieXlmVTZ4WVdoX3JydUNQbTNzREJxenJ0a3I5bnl6YUdPUU5GbFRiczVCOS1ZdFZsQ2lLNmV3Zy1QYTh6X1c0VGl0LWxSSTJoX0xxc25ialpDdW1ZTkJOWWZTT0xFNEhraDlrR3lMU0U1N1dXcFpNLV9FVFczLTE5UTRvR1RDVGxxMVk2S0N3TU9VUWNKSmlwb2I0bWY1QWxaeEdnLVplakRVeWx2M0xaTFhYaUZBVWppVVlXVWFLNXlHWQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wsls.com",
-          "published_at": "2026-12-04T05:01:51Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSLS"
-        }
-      ],
-      "id": "2026-12-04-e08df87309e32b2c5841",
-      "detail_path": "data/events/2026-12-04.json",
-      "first_seen_at": "2026-12-04T06:16:00Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
-      "first_published_at": "2026-12-04T05:01:51Z",
-      "latest_published_at": "2026-12-04T08:21:17Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "AI破解风险导致加密资产价格暴跌 - 中国科技网",
@@ -988,12 +1081,12 @@
       "id": "2026-12-04-118d2563d440684fa8a9",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T05:31:09Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-04T01:41:39Z",
       "latest_published_at": "2026-12-04T05:25:11Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "日媒：日本即将在北海道部署远程导弹 - 新华网客户端",
@@ -1080,12 +1173,12 @@
       "id": "2026-12-04-43ea7597fbac81908d4d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T07:47:00Z",
       "latest_published_at": "2026-12-04T02:52:38Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津 - 习近平外交思想和新时代中国外交",
@@ -1172,12 +1265,12 @@
       "id": "2026-12-04-02fdcbfc836d6e9dd3e4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T01:45:58Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T04:08:56Z",
       "latest_published_at": "2026-12-04T00:45:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "国际油价3日显著下跌 - 中国证券报",
@@ -1252,12 +1345,12 @@
       "id": "2026-12-04-ab3c40bee970014854e5",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T20:31:19Z",
       "latest_published_at": "2026-12-04T00:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "黄仁勋出席美国参议院听证会 - 中国新闻网",
@@ -1332,12 +1425,12 @@
       "id": "2026-12-04-9c3aecbddbd073f9b726",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:31:26Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T16:32:30Z",
       "latest_published_at": "2026-12-03T23:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
@@ -1412,12 +1505,12 @@
       "id": "2026-12-04-e232812fb577b8d0031c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T22:09:00Z",
       "latest_published_at": "2026-12-03T22:58:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” - 上观新闻",
@@ -1492,12 +1585,12 @@
       "id": "2026-12-04-43b2af91f47ac4916a3f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:16:21Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T14:43:30Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness - The Globe and Mail",
@@ -1572,12 +1665,12 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - Detroit Catholic",
@@ -1664,12 +1757,12 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-02T19:52:44Z",
       "latest_published_at": "2026-12-03T16:32:45Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Niedriger Vitamin-D-Spiegel oft nur im Sommer ein Warnsignal - Biermann Medizin",
@@ -1731,12 +1824,12 @@
       "id": "2026-12-04-26dc170579ce34bfd95c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T12:46:11Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-04T03:03:12Z",
       "latest_published_at": "2026-12-04T12:39:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Five killed in fire at Russian nuclear research centre",
@@ -1772,8 +1865,8 @@
           "publisher": "The Guardian"
         },
         {
-          "title": "Five staff killed in fire ‘incident’ at Russian nuclear research centre - Al Jazeera",
-          "t": "5名工作人员在俄罗斯核研究中心 \" 事故 \" 中丧生 -- -- 半岛电视台",
+          "title": "Five staff killed in ‘incident’ at Russian nuclear research centre - Al Jazeera",
+          "t": "5名工作人员在俄罗斯核研究中心 \" 事件 \" 中丧生 -- -- 半岛电视台",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
           "source": "Google News 印度",
           "publisher_url": "https://www.aljazeera.com",
@@ -1799,12 +1892,12 @@
       "id": "2026-12-04-2fac4fc400cfc7ed5ad1",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T10:16:04Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-04T06:37:57Z",
       "latest_published_at": "2026-12-04T11:51:52Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "尹锡悦涉“无人机事件”案二审被判有期徒刑23年 - 新华网客户端",
@@ -1866,76 +1959,9 @@
       "id": "2026-12-04-d7c031dfa37eadb69a34",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:01:25Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
+      "last_ranked_at": "2026-12-04T13:01:20Z",
       "first_published_at": "2026-12-04T07:13:06Z",
       "latest_published_at": "2026-12-04T09:42:48Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "写在中老铁路开通运营五周年之际 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15R01NQlJ6X2RjRTRxQVdXSkYtVW05djAtVUZDMmJxRUh3OHEzZ09NX1YyQ3ZRblJzSG1LYXh5VnlUSlZ5R2JnQ19TeC0zNnJMWjBkYVp4aHFGZVhfd3pFQXF5bWZCLTlxMl8xSTZ4cU92Zw?oc=5",
-      "summary": "写在中老铁路开通运营五周年之际 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中国新闻网",
-      "publisher_url": "https://www.chinanews.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-04T09:16:19Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国新闻网",
-        "军网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "写在中老铁路开通运营五周年之际 - 中国新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15R01NQlJ6X2RjRTRxQVdXSkYtVW05djAtVUZDMmJxRUh3OHEzZ09NX1YyQ3ZRblJzSG1LYXh5VnlUSlZ5R2JnQ19TeC0zNnJMWjBkYVp4aHFGZVhfd3pFQXF5bWZCLTlxMl8xSTZ4cU92Zw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.chinanews.com.cn",
-          "published_at": "2026-12-04T09:16:19Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国新闻网"
-        },
-        {
-          "title": "写在中老铁路开通运营五周年之际 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNaDhqWl9UXy1mUVh6MFdESzIxMVFCLW5OYmZhUXBIbHFyNDRtYmFkanM1anE3UFlxSjF1YUVZNENpb3R3OUxTRUFLRTBTZXNhXzQxSE42cU1jc2JvRVJwNXk3V1MtUUhhMkFJUWFDTFNTUWpNa1VoUkFOZGZJUW8?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-03T23:25:10Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "大道越山河 友谊联万家——写在中老铁路开通运营五周年之际 - 军网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtRWVQRVdCSXBnTkVPbXE4dk5JWUxWUV9QclNmT2pnazBRNS1hcUx4dzZuRHBpa1ExZ1VLSGEyNlQ5SzF4WjA4RlRNS3c3cTN1MEE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.81.cn",
-          "published_at": "2026-12-03T14:35:25Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "军网"
-        }
-      ],
-      "id": "2026-12-04-694db0df646e7cbae389",
-      "detail_path": "data/events/2026-12-04.json",
-      "first_seen_at": "2026-12-04T10:16:04Z",
-      "last_ranked_at": "2026-12-04T12:46:11Z",
-      "first_published_at": "2026-12-03T14:35:25Z",
-      "latest_published_at": "2026-12-04T09:16:19Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
