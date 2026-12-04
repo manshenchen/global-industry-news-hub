@@ -75,7 +75,7 @@
       "id": "2026-12-05-2de1560e5a18b3b090ff",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T13:30:41Z",
       "latest_published_at": "2026-12-04T22:07:30Z",
       "total_article_count": 4,
@@ -207,7 +207,7 @@
       "id": "2026-12-05-ae11f31c950f8cc2a03f",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T12:56:00Z",
       "latest_published_at": "2026-12-04T12:57:43Z",
       "total_article_count": 8,
@@ -287,7 +287,7 @@
       "id": "2026-12-05-ef7660d9f7e28d0195cd",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T17:01:20Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T16:00:03Z",
       "latest_published_at": "2026-12-04T16:48:14Z",
       "total_article_count": 4,
@@ -421,12 +421,12 @@
       "id": "2026-12-05-f0ca206ded6d7f86f08d",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T18:16:10Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T16:26:31Z",
       "latest_published_at": "2026-12-04T16:34:35Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-05-36cbe76ef6808db080e6": {
       "title": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster - HPCwire",
@@ -555,12 +555,12 @@
       "id": "2026-12-05-6f7943914a010d6198d7",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T20:01:24Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T12:35:00Z",
       "latest_published_at": "2026-12-04T17:23:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-05-adeb8a474e7355f394f1": {
       "title": "AI advances raise new concerns about encryption and personal data security - WAPT",
@@ -622,12 +622,12 @@
       "id": "2026-12-05-adeb8a474e7355f394f1",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T20:31:22Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T19:44:00Z",
       "latest_published_at": "2026-12-04T19:49:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-05-40b59ac23263f01cabe6": {
       "title": "今夜起大范围雨雪就来了，暴雨暴雪强对流冻雨冰粒扎堆上线 - 华龙网",
@@ -689,12 +689,12 @@
       "id": "2026-12-05-40b59ac23263f01cabe6",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T20:31:22Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T10:12:46Z",
       "latest_published_at": "2026-12-04T14:32:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-05-677e15b62b022f96dca5": {
       "title": "视频丨教育部：我国基础教育总体达到世界高收入国家平均水平 - 中国日报网",
@@ -756,12 +756,12 @@
       "id": "2026-12-05-677e15b62b022f96dca5",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T21:01:32Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T02:17:31Z",
       "latest_published_at": "2026-12-04T14:04:41Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-05-9d7604c4bb24a6ae66bf": {
       "title": "泡桐树下｜总书记常念的县委书记 - 中国新闻网",
@@ -823,13 +823,92 @@
       "id": "2026-12-05-9d7604c4bb24a6ae66bf",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T22:16:18Z",
-      "last_ranked_at": "2026-12-04T23:01:28Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
       "first_published_at": "2026-12-04T12:24:00Z",
       "latest_published_at": "2026-12-04T13:43:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
+    },
+    "2026-12-05-40514b9b98fc7577d2c1": {
+      "title": "乌克兰首都基辅遭弹道导弹袭击致1死12伤--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFUHNrTmJ2ZEFlalQ5MWRQcVBTdUJDcmdxNEtHZnphMDNhS0hKcGJuaDhHaEEtTEt2dlU3S2J0MXQ5S0hxWHNxeVo4Ym0wTWtITi1qaWdyT2N6LW0tVlpEbTJSZWdYMnhGOVM0?oc=5",
+      "summary": "乌克兰首都基辅遭弹道导弹袭击致1死12伤--国际 人民网 德国召见俄罗斯大使 俄方斥其“无凭无据” 新华网 乌克兰基辅市内连续响起爆炸声 新浪网 俄罗斯袭击基辅导致5人死亡、购物中心遭袭，德英使馆受损召见俄使节 美国之音 美军代表团刚走，40枚导弹就到，基辅白天遭袭，俄军这回换了打法 凤凰网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网",
+      "publisher_url": "http://world.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-04T22:59:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 4,
+      "sources": [
+        "上观新闻",
+        "人民网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "乌克兰首都基辅遭弹道导弹袭击致1死12伤--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFUHNrTmJ2ZEFlalQ5MWRQcVBTdUJDcmdxNEtHZnphMDNhS0hKcGJuaDhHaEEtTEt2dlU3S2J0MXQ5S0hxWHNxeVo4Ym0wTWtITi1qaWdyT2N6LW0tVlpEbTJSZWdYMnhGOVM0?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-04T22:59:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "乌克兰首都基辅遭弹道导弹袭击致1死12伤 - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1UjFGQzVuNzJQT3UxMHdfUktJZHZ0ZEp4V0U4c3JWc3lib1BRYnByZ3NSRlZac0NxSlZHdjVrOFlkSXgxcHA1WEpveXZ6MTBfTV9YWHgyOHR1Zw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-04T22:22:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观新闻"
+        },
+        {
+          "title": "乌克兰首都基辅遭弹道导弹袭击致1死12伤 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1pnN0hGVm01aEwzVktBMC1QZ0NjX0pZYUhjdGpHMXpvQ3V4cGxnd1h3VmQyV2xKalI4dTJUeUpOTlMtckdUQ3RWeDBoZkhrTFdpTlE3Umo2YTZabGxUTTV0Y25DUU9TcGpMbTA3OE5RVFRVdUJfRW5lOXNHRHdmT0FYN2YtbTlwcTh6UUN2bWNUYi04bmdnYlJ3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-04T22:01:27Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "乌克兰首都基辅遭弹道导弹袭击 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQTRjNHg2V1N6SktrRFdpdWp6RXRTLWM4UTdyd3BSUjYzTHFacmw5dHo5NmNfZlNXeVRwQkVfU19WZVp5UmFvR0FDak4yZ3Q3X0Q4ZktLYnNiLVRxVkM2ZUFsSXhFb3ZMNmZ2bXM3R1pmMlE4NG50RTV1OWRFdWxKMWMxb2xmb1hLNDBOVlF2d2VSWlQxVENqWl9R?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-04T20:36:22Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-05-40514b9b98fc7577d2c1",
+      "detail_path": "data/events/2026-12-05.json",
+      "first_seen_at": "2026-12-04T23:16:16Z",
+      "last_ranked_at": "2026-12-04T23:16:16Z",
+      "first_published_at": "2026-12-04T20:36:22Z",
+      "latest_published_at": "2026-12-04T22:59:00Z",
+      "total_article_count": 4,
+      "total_source_count": 3,
+      "rank": 12
     }
   },
-  "updated_at": "2026-12-04T23:01:28Z"
+  "updated_at": "2026-12-04T23:16:16Z"
 }
