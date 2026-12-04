@@ -154,12 +154,12 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-02T19:52:44Z",
       "latest_published_at": "2026-12-03T16:32:45Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-04-f834352922cdab274af6": {
       "title": "Here are the winners of the 2026 App Store Awards - 9to5Mac",
@@ -229,25 +229,37 @@
       "rank": 20
     },
     "2026-12-04-43ea7597fbac81908d4d": {
-      "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUkRCcTRkdkUyZXJNbGRGMXBXVjAyWG5iTjIxODZwdGJGaFBpeWpYUW41Z0poR1lZcDE3UnNJdlFESWV6d3hmM21wLW5weXZVOEJDTFpwbldiM294UnZTNEJ4SXNnMW9M?oc=5",
-      "summary": "日媒：日本即将在北海道部署远程导弹 中国新闻网 日本自卫队将在北海道部署远程导弹 凤凰网 日媒：日本即将在北海道部署远程导弹，射程达数百公里 ThePaper.cn 处心积虑！日本加快发展“准轰炸机” Sohu 日本计划引进由运输机空投发射的远程导弹 新浪财经_金融信息服务商",
+      "title": "日即将在北海道部署远程导弹 - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVWmJSeDhLdmh6YWwwT1I2dkxkYnJBMDMyNHpnZDZMZ0NjMG9SQlVJSmlVaTVBTXVFdnU5MjAxT0FVMDBHYklGYk9PR2VoaEhUWUQyd2xBSDF3QV81cnR1MEcwbw?oc=5",
+      "summary": "日即将在北海道部署远程导弹 中国经济网 处心积虑！日本加快发展“准轰炸机” 新浪财经_金融信息服务商 日本自卫队将在北海道部署远程导弹 凤凰网 日媒：日本即将在北海道部署远程导弹，射程达数百公里 ThePaper.cn 威胁地区安全 日本将在北海道部署“25式高速滑翔弹” 中国网",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国新闻网",
-      "publisher_url": "https://www.chinanews.com.cn",
+      "publisher": "中国经济网",
+      "publisher_url": "http://intl.ce.cn",
       "country": "CN",
-      "published_at": "2026-12-03T14:14:11Z",
+      "published_at": "2026-12-03T23:39:00Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
       "article_count": 3,
       "sources": [
         "Sohu",
-        "ThePaper.cn",
-        "中国新闻网"
+        "中国新闻网",
+        "中国经济网"
       ],
       "articles": [
+        {
+          "title": "日即将在北海道部署远程导弹 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVWmJSeDhLdmh6YWwwT1I2dkxkYnJBMDMyNHpnZDZMZ0NjMG9SQlVJSmlVaTVBTXVFdnU5MjAxT0FVMDBHYklGYk9PR2VoaEhUWUQyd2xBSDF3QV81cnR1MEcwbw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://intl.ce.cn",
+          "published_at": "2026-12-03T23:39:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国经济网"
+        },
         {
           "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
           "t": "",
@@ -288,12 +300,12 @@
       "id": "2026-12-04-43ea7597fbac81908d4d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-04T01:31:07Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T07:47:00Z",
-      "latest_published_at": "2026-12-03T14:14:11Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "latest_published_at": "2026-12-03T23:39:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 16
     },
     "2026-12-04-904e2b81be7147ee20c1": {
       "title": "从“2026年十大流行语”看中国经济新动能 - 中国新闻网",
@@ -435,33 +447,46 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-04-07db208dc2494960b41d": {
-      "title": "前10个月我国服务进出口总额同比增长8.7% - 中国科技网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tWHlQa3otVngyVktJVTZMRTlwUi1ZZlVmY1V3M0NJcm91RVl1bk9hbC03RWhMRmpIUk53OHJkZGdvamhzYmp3WTZYdlFla1psWU5lS2l5Y2lEUzFqXzhjaENxNnpQVjI0b1pOVEp3T20?oc=5",
-      "summary": "前10个月我国服务进出口总额同比增长8.7% 中国科技网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "前10个月我国服务进出口总额同比增长8.7% - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfS0c1ZnFaRUJaN01ranI2bGZUb3Z1RXhQbGFQWHItVmxGQUFjRmxlUDlYdTF0ZUQyNzF3SG5zOWZnSUxWT0lGTHFtdHB3V05CMGdyVzVpX3FScFp0dWh5VV9ialBCMGYzMDQtbWg4WjFuZDVOdFBr?oc=5",
+      "summary": "前10个月我国服务进出口总额同比增长8.7% 中国经济网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "中国科技网",
-      "publisher_url": "https://www.stdaily.com",
+      "publisher": "中国经济网",
+      "publisher_url": "http://www.ce.cn",
       "country": "CN",
-      "published_at": "2026-12-03T12:36:19Z",
+      "published_at": "2026-12-03T23:16:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国科技网",
+        "中国经济网",
         "人民网财经",
         "同花顺财经"
       ],
       "articles": [
+        {
+          "title": "前10个月我国服务进出口总额同比增长8.7% - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfS0c1ZnFaRUJaN01ranI2bGZUb3Z1RXhQbGFQWHItVmxGQUFjRmxlUDlYdTF0ZUQyNzF3SG5zOWZnSUxWT0lGTHFtdHB3V05CMGdyVzVpX3FScFp0dWh5VV9ialBCMGYzMDQtbWg4WjFuZDVOdFBr?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.ce.cn",
+          "published_at": "2026-12-03T23:16:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国经济网"
+        },
         {
           "title": "前10个月我国服务进出口总额同比增长8.7% - 中国科技网",
           "t": "",
@@ -502,12 +527,12 @@
       "id": "2026-12-04-07db208dc2494960b41d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T18:16:07Z",
-      "last_ranked_at": "2026-12-03T23:01:41Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T10:17:00Z",
-      "latest_published_at": "2026-12-03T12:36:19Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "latest_published_at": "2026-12-03T23:16:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 6
     },
     "2026-12-04-9dc60ca26671aa2cc27a": {
       "title": "Her boyfriend is addicted to AI, and it’s ruining their relationship - WESH",
@@ -636,12 +661,12 @@
       "id": "2026-12-04-da159778c8348dc87d58",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:01:23Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T13:10:30Z",
       "latest_published_at": "2026-12-03T18:48:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-04-37dd54b1413b4133bf85": {
       "title": "外交部：日方应立即停止一切侵权挑衅举动 - 中国新闻网",
@@ -783,7 +808,7 @@
       "id": "2026-12-04-9c3aecbddbd073f9b726",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:31:26Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T16:32:30Z",
       "latest_published_at": "2026-12-03T23:47:00Z",
       "total_article_count": 4,
@@ -793,7 +818,7 @@
     "2026-12-04-43b2af91f47ac4916a3f": {
       "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” - 上观新闻",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZcVNUeEp1SVE3VkVSX1R2UF9pdmVfUFVNMWlOenlfaXBjX3ozSDJwVnJsQ1o3U1JPUnJJOWg2MGVZYnJoWDI0TDZlWVppMy1EcUQ2c2dKaTE5dw?oc=5",
-      "summary": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” 上观新闻 美媒：特朗普私下讨论换防长 凤凰网 特朗普：《华盛顿邮报》关于我打算撤换美国防长赫格塞思的报道是虚假的、“毫无根据”，对赫格塞思的工作表现“非常满意” 新浪财经_金融信息服务商 美媒称特朗普私询国防部长新人选 赫格塞思去留再陷疑问 财新 油价跌，黄金涨！特朗普重申，他可以很快结束伊朗战争 Sohu",
+      "summary": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” 上观新闻 美媒：特朗普私下讨论换防长 凤凰网 特朗普称撤换防长报道“毫无根据” ，美媒此前曝其已物色继任人选 ThePaper.cn 美媒称特朗普私询国防部长新人选 赫格塞思去留再陷疑问 财新 为其后两年执政扫除障碍，特朗普考虑撤换防长 Jiemian.com",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "上观新闻",
@@ -863,12 +888,12 @@
       "id": "2026-12-04-43b2af91f47ac4916a3f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:16:21Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T14:43:30Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-04-e886bb1eeb97befd2a5b": {
       "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - IndyStar",
@@ -956,7 +981,7 @@
       "id": "2026-12-04-e886bb1eeb97befd2a5b",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:46:14Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T14:30:00Z",
       "latest_published_at": "2026-12-03T21:34:05Z",
       "total_article_count": 5,
@@ -1036,12 +1061,12 @@
       "id": "2026-12-04-e232812fb577b8d0031c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T22:09:00Z",
       "latest_published_at": "2026-12-03T22:58:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-04-ab3c40bee970014854e5": {
       "title": "国际油价3日显著下跌 - 央广网",
@@ -1103,12 +1128,12 @@
       "id": "2026-12-04-ab3c40bee970014854e5",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T20:31:19Z",
       "latest_published_at": "2026-12-03T22:47:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-04-bdba6b2cd8732871a2cd": {
       "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署 - 中国新闻网",
@@ -1180,7 +1205,7 @@
     "2026-12-04-d287554236642492f51c": {
       "title": "法总统府：网传法英领导人涉俄乌冲突通话记录系伪造--国际 - 人民网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iTXMxaU9sQ1BiWXJta1hIbXh5RE1KMjExcUIxR0c1LWtHUk5xODFDRFRtb2huenlvakZicEU4OEN0dWNQVEVSaHBBZEJUdE9EbTltVFZOOW5TVmcxSmpwenpKMlhkcDBGX1ZZ?oc=5",
-      "summary": "法总统府：网传法英领导人涉俄乌冲突通话记录系伪造--国际 人民网 俄召见英法大使，两国忙否认：假的 观察者网 从通话风波到外交交锋 俄欧就乌克兰问题博弈升温 中国网 俄罗斯国防部：英法等国欲借波罗的海局势向俄施压，在必要情况下将坚决地利用既有力量和手段，维护俄罗斯的军事安全和领土完整 凤凰网 视频丨从通话风波到外交交锋，俄欧就乌克兰问题博弈升温 Sohu",
+      "summary": "法总统府：网传法英领导人涉俄乌冲突通话记录系伪造--国际 人民网 俄召见英法大使，两国忙否认：假的 观察者网 法总统府：网传法英领导人涉俄乌冲突通话记录系伪造 央视网 从通话风波到外交交锋 俄欧就乌克兰问题博弈升温 中国网 俄罗斯国防部：英法等国欲借波罗的海局势向俄施压，在必要情况下将坚决地利用既有力量和手段，维护俄罗斯的军事安全和领土完整 凤凰网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "人民网",
@@ -1237,12 +1262,12 @@
       "id": "2026-12-04-d287554236642492f51c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T01:16:09Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T19:31:21Z",
       "latest_published_at": "2026-12-04T00:57:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-04-02fdcbfc836d6e9dd3e4": {
       "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津 - 习近平外交思想和新时代中国外交",
@@ -1317,7 +1342,7 @@
       "id": "2026-12-04-02fdcbfc836d6e9dd3e4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T01:45:58Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T04:08:56Z",
       "latest_published_at": "2026-12-04T00:45:02Z",
       "total_article_count": 4,
@@ -1451,12 +1476,12 @@
       "id": "2026-12-04-4c04f1e605db16c819a6",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T02:31:19Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T23:24:20Z",
       "latest_published_at": "2026-12-04T02:18:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-04-92467ccc4cae4054a651": {
       "title": "主持人、演员那威去世 中国广电联合会演员委员会发文致哀 - 新浪新闻_手机新浪网",
@@ -1518,13 +1543,13 @@
       "id": "2026-12-04-92467ccc4cae4054a651",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T02:31:19Z",
-      "last_ranked_at": "2026-12-04T02:31:19Z",
+      "last_ranked_at": "2026-12-04T02:46:09Z",
       "first_published_at": "2026-12-03T14:49:23Z",
       "latest_published_at": "2026-12-03T23:28:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-04T02:31:19Z"
+  "updated_at": "2026-12-04T02:46:09Z"
 }
