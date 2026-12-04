@@ -692,7 +692,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-04T07:31:14Z",
+      "last_ranked_at": "2026-12-04T07:46:02Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 31,
@@ -4592,12 +4592,12 @@
       "id": "2026-12-03-b57aa34e0772e8347a17",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T10:16:04Z",
-      "last_ranked_at": "2026-12-04T07:31:14Z",
+      "last_ranked_at": "2026-12-04T07:46:02Z",
       "first_published_at": "2026-12-03T09:21:00Z",
       "latest_published_at": "2026-12-03T09:37:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 13
     },
     "2026-12-03-9a4a2028e52b451dc5a8": {
       "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判有期徒刑5年 - Sohu",
@@ -4678,13 +4678,12 @@
       "published_at": "2026-12-03T08:16:29Z",
       "lang": "zh",
       "t": "",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Sohu",
         "上观新闻",
         "新华网",
-        "新蓝网",
         "网易新闻客户端"
       ],
       "articles": [
@@ -4752,12 +4751,12 @@
       "id": "2026-12-03-5cb041fd2c8259b030f3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T12:16:17Z",
-      "last_ranked_at": "2026-12-04T07:31:14Z",
+      "last_ranked_at": "2026-12-04T07:46:02Z",
       "first_published_at": "2026-12-03T07:46:00Z",
       "latest_published_at": "2026-12-03T08:16:29Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 14
     },
     "2026-12-03-732b40e213e3aaab1f32": {
       "title": "外交部：中方对于美国对华出口芯片管制的立场是一贯的 - 观察者网",
@@ -5041,5 +5040,5 @@
       "rank": 14
     }
   },
-  "updated_at": "2026-12-04T07:31:14Z"
+  "updated_at": "2026-12-04T07:46:02Z"
 }
