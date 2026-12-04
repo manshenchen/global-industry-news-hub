@@ -1,8 +1,74 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-04T23:16:16Z",
-  "total": 11987,
+  "updated_at": "2026-12-04T23:31:16Z",
+  "total": 12000,
   "items": [
+    {
+      "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
+      "summary": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "publisher": "BBC Sport",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-04T23:23:04Z",
+      "lang": "en",
+      "t": "布拉德福德击败了第七级别 温伯恩订下第三轮点球"
+    },
+    {
+      "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+      "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
+      "summary": "The shooting is the latest in a series of incidents involving federal immigration officials since Trump returned to office A federal immigration officer shot someone on Friday afternoon in Texas, the San Antonio police department and the city’s mayor announced. Friday’s shooting ",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-04T23:19:36Z",
+      "lang": "en",
+      "t": "在德克萨斯州移民局官员对移民执法的监视中被枪杀"
+    },
+    {
+      "title": "Is your bank account safe from AI? What to know about the NSA's encryption warning - KOAT",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1R0YTdLd0lQdEdoeVBZZkpOS2VrcGRHRDdkYmxIdE5BSnhDVVVqUGhvTDJ4NTVGNlV2N0pOaG5tWi1rbW9fV0FoY0JaZEN0dmtYLUFTZWZ6eU55dmJnRVRDeHBEN0JiWGtoVWxLdTZRczlpTzBEMlJvUTM3bjZDTHJOdkY1Tkd6d09MNWN2ODloQUszRE1md0VCaHlEaWVxRVkzYWxFb0JEeHVoWnJrLVhtazlQUWlianc?oc=5",
+      "summary": "Is your bank account safe from AI? What to know about the NSA's encryption warning KOAT",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KOAT",
+      "publisher_url": "https://www.koat.com",
+      "country": "US",
+      "published_at": "2026-12-04T23:17:00Z",
+      "lang": "en",
+      "t": "你的银行账户安全吗?"
+    },
+    {
+      "title": "San Francisco schools block Google’s AI tools on student Chromebooks - San Francisco Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUJxREZSRUZ1cE55X3hsR3pIWXh6VVJfQ09RYmhLZGxrbFBOM2tTN2RQRS1QNFg4TGNfR3VQSHJCV1dFd2xiV3RhQm05d29UdS1IWjBaTGNyNU5YSE5jYjBZRXIzbE9PTVRPRUV0c2Q3cG14QzN6RXBmdjlOeHB0dXdTVXBsb2s0YkJybmc4RjFkdXpHbWRmOA?oc=5",
+      "summary": "San Francisco schools block Google’s AI tools on student Chromebooks San Francisco Chronicle",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "San Francisco Chronicle",
+      "publisher_url": "https://www.sfchronicle.com",
+      "country": "US",
+      "published_at": "2026-12-04T23:15:10Z",
+      "lang": "en",
+      "t": "旧金山学校封锁Google关于学生Chromebooks的AI工具-旧金山纪事"
+    },
+    {
+      "title": "「CAPCOM オープンカンファレンス RE:2026」セッション動画＆スライドを公開 RE ENGINEの最新技術とゲーム開発事例を紹介 - CGWORLD.jp",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lU2ZvWkJBWGxINGo3cXFubGRaMnlxclZSNjdGa3RPR0QxWDJaRmRYYnk1Mng5NDhYY3B6QW12QkVaUXBxdllFdXpPNXdTdXNJWHY4VmVBOUs4X3lGaDRjdy1KYw?oc=5",
+      "summary": "「CAPCOM オープンカンファレンス RE:2026」セッション動画＆スライドを公開 RE ENGINEの最新技術とゲーム開発事例を紹介 CGWORLD.jp",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "CGWORLD.jp",
+      "publisher_url": "https://cgworld.jp",
+      "country": "JP",
+      "published_at": "2026-12-04T23:12:14Z",
+      "lang": "ja",
+      "t": "“CAPCOM Open Conference RE:2026”会议视频和幻灯片发布。"
+    },
     {
       "title": "Feds, Tech Giants Urge Faster Encryption Overhaul Following AI Breakthroughs - Law.com",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUnB2cHdBMzlzdDFYaXA3bUpvNE5PMVp4QnRiWUtCZzFoUjFpTmY2c2FmdU5Xay1EQ1lfZWtSWjkzSU9TUmZnbS1RMjVXTnRyRnc2RkxVUkhDY3BWUDVRLU02eUhRNWhhZWJtQXBzOXR6X1plN2d2bEZnNXo1SENmWHd4N1ZoVE5xZV9kWHBSUW10UXo2eXViU2FXNmtNZkdFbkg0OV9IN0libmJpWlBxbXJDT0s2N1NEb0Vr?oc=5",
@@ -29,6 +95,18 @@
       "published_at": "2026-12-04T23:06:21Z",
       "lang": "en",
       "t": "特朗普发誓要介入把约翰·韦恩的名字从奥兰治县机场删除"
+    },
+    {
+      "title": "冷空气来袭！本周末北京雨雪过程上线 气温下降需保暖 - 天气网",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WNy1oVll5a0tGdzcyQ29jeWFuLVhNQkZiNmFaTTEzSm9McVBOTXowUVZVTE84VDROcnpKaVd1Ukx5WGxZc2N4dDQ4aHlBd1VIQTBmeTBXeks3NG9P?oc=5",
+      "summary": "冷空气来袭！本周末北京雨雪过程上线 气温下降需保暖 天气网 两场雨雪周末抵京，周日降水量相对明显，注意保暖！ 北京市人民政府门户网站 双休日北京雨雪轮番上阵，道路容易出现积雪和结冰 凤凰网 北京：雨雪降温将至，影响双休日和周一早高峰交通出行 Sohu 周末雨雪有2个阶段 注意交通安全 中华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "天气网",
+      "publisher_url": "http://news.weather.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-04T23:05:26Z",
+      "lang": "zh"
     },
     {
       "title": "News10 Investigates: AI helped deputies stop a stolen car in Gates, and now New York lawmakers are asking questions - WHEC.com",
@@ -68,6 +146,20 @@
       "published_at": "2026-12-04T23:03:49Z",
       "lang": "en",
       "t": "艾伯塔33号法案 目标AI-Gened Intimate Images:雇主需要知道的 - Ogletree"
+    },
+    {
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+      "summary": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-04T23:02:12Z",
+      "lang": "en",
+      "t": "23名移民中有4名儿童在突尼斯近海沉没后被发现死亡"
     },
     {
       "title": "Book Talk | Silicon Empires: The US–China Struggle Over the Future of Artificial Intelligence - Quincy Institute for Responsible Statecraft",
@@ -342,6 +434,19 @@
       "t": "杜塞尔-3出战帕德伯恩:FC Bayern暂时出道-欧洲体育"
     },
     {
+      "title": "China Proposes New Rules to Stop People From Falling in Love With Robots - Law Commentary",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzJncjdSUTdZX3VJZk4zOWszSGpzd182NDJCaEJ5a3F3T0tDX01pWGo0MFRySXM5TFkzVFpjMUlZVi1zdUE0YXdGSFlKc2tIWEphTHJhMG1vRlNqYnBVdG1WbGVxbzBDSVdnWVBXaC1Dd3RPS05wbXc0bTB0M3NudWt4akZjQnEwelE?oc=5",
+      "summary": "China Proposes New Rules to Stop People From Falling in Love With Robots Law Commentary",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Law Commentary",
+      "publisher_url": "https://www.lawcommentary.com",
+      "country": "US",
+      "published_at": "2026-12-04T22:17:00Z",
+      "lang": "en",
+      "t": "中国提出新规则阻止人们与机器人恋爱-法律评论."
+    },
+    {
       "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace - Religion News Service",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE9LTmZzYnFVNUMzVkprbE9yUENZNWt0WktmTmdSeHAyWUtjZ0xQSldRdWx6RDdfSWZwbHZhN0JUOGFZVVNFZkVuNEdPbnhNNHROSk1PQldhVm1tTFlYQ1JYaWJ4TGNQcWVVTDVwZURJSTY4RTEtSlVWRW9sQXVzRTE3VVN4ajdBQjBMOUdlamNWb3l3QkE?oc=5",
       "summary": "Nobel laureates join Pope Leo’s call to make AI a tool for peace Religion News Service",
@@ -379,6 +484,19 @@
       "published_at": "2026-12-04T22:07:00Z",
       "lang": "en",
       "t": "Nvidia说`高层管理失败 ' , 内部调查正在进行中 - NBC新闻"
+    },
+    {
+      "title": "How AI could help scientists uncover the causes of coral disease - EurekAlert!",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSTh6QkVXdXg1elFCQTZBNTRSNWhOVVlyWDhHdF83UE5iYzlicEtLazhuWWdpd1k3TkE0SHlBNGtkVjVFX1lKdWpMdzI5Q29jclRMWFdPZngxZnhD?oc=5",
+      "summary": "How AI could help scientists uncover the causes of coral disease EurekAlert!",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "EurekAlert!",
+      "publisher_url": "https://www.eurekalert.org",
+      "country": "US",
+      "published_at": "2026-12-04T22:06:42Z",
+      "lang": "en",
+      "t": "AI如何帮助科学家发现珊瑚病的病因——EurekAlert!"
     },
     {
       "title": "From AI Policies to Runtime Enforcement: Why Consent Must Become Verifiable - Communications of the ACM",
@@ -1293,6 +1411,19 @@
       "t": "哈姆扎特在与拉各斯体育界会晤时公布体育议程"
     },
     {
+      "title": "ビットコインが5万ドル割れ、『恐怖・強欲指数』が過去最低水準に 暗号技術巡る不安広がる - CoinPost",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9CRE1uYzJhc19SN0ZyWkZaVlVScExaWWdUYTc0d0ZGRGU0cEl4Q3lIclJ4bzdEOXBGTjIzdENuY2FPZXc?oc=5",
+      "summary": "ビットコインが5万ドル割れ、『恐怖・強欲指数』が過去最低水準に 暗号技術巡る不安広がる CoinPost ビットコイン5万ドル割れ 暗号技術のAI懸念で売り（共同通信） Yahoo!ニュース ビットコイン５万ドル割れ 下野新聞社 ビットコイン5万ドル割れ、約3年ぶり安値 暗号技術巡る不安続く 日本経済新聞 ＷＢＳ（ワールドビジネスサテライト） 12月11日 リアルタイム配信 ＷＢＳ｜テレ東｜見逃し無料配信はTVer！人気の動画見放題 TVer",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "CoinPost",
+      "publisher_url": "https://coinpost.jp",
+      "country": "JP",
+      "published_at": "2026-12-04T20:50:26Z",
+      "lang": "ja",
+      "t": "比特币打破5万美元 恐惧和性欲指数扩散到过去的最低水平 - CoinPost"
+    },
+    {
       "title": "Woods still off the pace in comeback tournament",
       "link": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
       "summary": "Tiger Woods cards five bogeys and two birdies in a marginally improved second round at the Hero World Challenge in the Bahamas.",
@@ -1343,6 +1474,19 @@
       "published_at": "2026-12-04T20:43:10Z",
       "lang": "de",
       "t": "特朗普庆祝\"BIG SIEG\":美国法官让肯尼迪中心关闭之路"
+    },
+    {
+      "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones - Android Authority",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVzZMVW5yNmFfa0dtbTExVmVyZU5fQlN1NFVJdjRTZG1OUjFMLVJRRFpzRTR3WmhFM3RGeHR4TW5fLU5qc2V6R1JyazBtUVBiU1BJTmR6aEZpbmZ5QVR3akU2TjY0dzcxbnlV?oc=5",
+      "summary": "Android 18 Beta 1 makes a surprise early debut for Pixel phones Android Authority See more headlines & perspectives on Google News",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Android Authority",
+      "publisher_url": "https://www.androidauthority.com",
+      "country": "US",
+      "published_at": "2026-12-04T20:43:00Z",
+      "lang": "en",
+      "t": "Android 18 Beta 1为像素手机出人意料的提前首播-Android Authority"
     },
     {
       "title": "Why Mathematical Thinking Could Transform Artificial Intelligence and Business Decision-Making - Rebellion Research",
@@ -1798,6 +1942,18 @@
       "published_at": "2026-12-04T20:15:00Z",
       "lang": "ja",
       "t": "6月 - d 菜单新闻"
+    },
+    {
+      "title": "乌克兰首都基辅遭弹道导弹袭击 - 大河财立方",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4td1hTXzhGMF9ISGEtbXdFS0NJaENWT3dpS1BJRHhLamMyaF9HbW9fV2xLZkRHUTdYSGczcTBVckhPd3NqaXlkSF9ycFNXVGZSZnNv?oc=5",
+      "summary": "乌克兰首都基辅遭弹道导弹袭击 大河财立方 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "大河财立方",
+      "publisher_url": "https://www.dahecube.com",
+      "country": "CN",
+      "published_at": "2026-12-04T20:11:48Z",
+      "lang": "zh"
     },
     {
       "title": "„Kein Staat dieser Welt macht seine Kriegstüchtigkeit vom Willen der Bevölkerung abhängig“ - WELT",
@@ -24856,6 +25012,19 @@
       "published_at": "2026-12-04T04:31:00Z",
       "lang": "en",
       "t": "Scammers使用AI图像攻击丢失宠物的主人 - KMOV"
+    },
+    {
+      "title": "ダンプカーが自転車の男性を巻き込み死亡ひき逃げ…足立区内で発見 50代運転手を現場に立ち会わせるなど事情聴く 東京・江戸川区 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zWmJMSzlOY2E0bV9qYW1lU3JNbWV4MW4xejZabDRCYm54b1lZc1l2T1Y2OW5EdlVQd1FXNnFRRnBSR0IwUWo4MUFHTTNnZjR0U2NQX3ZiYw?oc=5",
+      "summary": "ダンプカーが自転車の男性を巻き込み死亡ひき逃げ…足立区内で発見 50代運転手を現場に立ち会わせるなど事情聴く 東京・江戸川区 TBS NEWS DIG ダンプで死亡ひき逃げ疑い 逮捕 Yahoo!ニュース 【速報】自転車の男性死亡“ひき逃げ” ダンプカー運転手を逮捕「何かに乗り上げ…」 東京・江戸川区（2026年12月4日掲載） 日テレNEWS NNN きのう3日夜から今朝にかけて東京・神奈川でひき逃げ事件あわせて3件相次ぐ 東京・江戸川区と世田谷区 横浜・港北区 TBS NEWS DIG 【速報】ひき逃げなどの疑いでダンプカー運転の55歳男逮捕 一時逃",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "TBS NEWS DIG",
+      "publisher_url": "https://newsdig.tbs.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-04T04:31:00Z",
+      "lang": "ja",
+      "t": "TBS新闻数字"
     },
     {
       "title": "FACT CHECK: Old Hong Kong video used to falsely claim Duterte’s ICC release",
