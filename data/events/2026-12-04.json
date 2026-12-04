@@ -1099,7 +1099,7 @@
       "id": "2026-12-04-e232812fb577b8d0031c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-03T22:09:00Z",
       "latest_published_at": "2026-12-03T22:58:14Z",
       "total_article_count": 4,
@@ -1192,7 +1192,7 @@
       "id": "2026-12-04-ab3c40bee970014854e5",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-03T20:26:00Z",
       "latest_published_at": "2026-12-04T00:23:00Z",
       "total_article_count": 5,
@@ -1418,12 +1418,12 @@
       "id": "2026-12-04-02fdcbfc836d6e9dd3e4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T01:45:58Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-03T04:08:56Z",
       "latest_published_at": "2026-12-04T00:45:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-04-860e045cb0b84065285f": {
       "title": "China's central bank to assess AI impact, keep policy supportive - Yahoo Finance",
@@ -1833,12 +1833,12 @@
       "id": "2026-12-04-118d2563d440684fa8a9",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T05:31:09Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T01:41:39Z",
       "latest_published_at": "2026-12-04T05:25:11Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-04-e08df87309e32b2c5841": {
       "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - The Morning Call",
@@ -1965,7 +1965,7 @@
       "id": "2026-12-04-e08df87309e32b2c5841",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T06:16:00Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T05:01:51Z",
       "latest_published_at": "2026-12-04T12:53:59Z",
       "total_article_count": 8,
@@ -2125,7 +2125,7 @@
       "id": "2026-12-04-d9fae7f5ebe81d361840",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T06:46:26Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T01:06:00Z",
       "latest_published_at": "2026-12-04T13:04:27Z",
       "total_article_count": 5,
@@ -2284,12 +2284,12 @@
       "id": "2026-12-04-be34262423e7205e3809",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T08:16:07Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-03T21:00:00Z",
       "latest_published_at": "2026-12-04T09:02:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-04-fe9994eefa6424b2a13c": {
       "title": "我国新增16个国家先进制造业集群 - 中国科技网",
@@ -2364,12 +2364,12 @@
       "id": "2026-12-04-fe9994eefa6424b2a13c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T09:00:21Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T07:49:49Z",
       "latest_published_at": "2026-12-04T09:40:13Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-04-9de4a23072c0147a8878": {
       "title": "德国外长瓦德富尔将访华 - 军网",
@@ -2515,7 +2515,7 @@
       "coverage": "world",
       "publisher_url": "",
       "country": "UK",
-      "published_at": "2026-12-04T13:27:38Z",
+      "published_at": "2026-12-04T16:07:39Z",
       "lang": "en",
       "t": "5人死于俄罗斯核研究中心大火",
       "source_count": 3,
@@ -2532,7 +2532,7 @@
           "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
           "source": "The Guardian World",
           "publisher_url": "",
-          "published_at": "2026-12-04T13:27:38Z",
+          "published_at": "2026-12-04T16:07:39Z",
           "lang": "en",
           "country": "UK",
           "category": "国际",
@@ -2578,9 +2578,9 @@
       "id": "2026-12-04-2fac4fc400cfc7ed5ad1",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T10:16:04Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T06:37:57Z",
-      "latest_published_at": "2026-12-04T13:27:38Z",
+      "latest_published_at": "2026-12-04T16:07:39Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 15
@@ -2712,12 +2712,12 @@
       "id": "2026-12-04-d7c031dfa37eadb69a34",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:01:25Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T07:13:06Z",
       "latest_published_at": "2026-12-04T09:42:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-04-1f430e7d745b04d8e397": {
       "title": "情暖大湾村 - 中国新闻网",
@@ -2792,12 +2792,12 @@
       "id": "2026-12-04-1f430e7d745b04d8e397",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:01:25Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-03T21:59:52Z",
       "latest_published_at": "2026-12-04T09:13:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-04-1f442c9eec31d20499d0": {
       "title": "经合组织上调2026年全球经济增速预期至3.2% - 央视网",
@@ -2909,7 +2909,7 @@
       "id": "2026-12-04-1f442c9eec31d20499d0",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:15:57Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T10:01:42Z",
       "latest_published_at": "2026-12-04T10:46:50Z",
       "total_article_count": 7,
@@ -3043,12 +3043,12 @@
       "id": "2026-12-04-26dc170579ce34bfd95c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T12:46:11Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T03:03:12Z",
       "latest_published_at": "2026-12-04T12:39:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-04-db2c811ef3242f818e10": {
       "title": "King Charles III and tech leaders unveil principles to head off ‘existential risks’ of AI - myMotherLode.com",
@@ -3175,7 +3175,7 @@
       "id": "2026-12-04-db2c811ef3242f818e10",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:16:12Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T12:43:45Z",
       "latest_published_at": "2026-12-04T14:19:04Z",
       "total_article_count": 8,
@@ -3242,12 +3242,12 @@
       "id": "2026-12-04-9f18acd37698ed83b6a9",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:31:28Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T06:36:00Z",
       "latest_published_at": "2026-12-04T11:41:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-04-729982c28dde728fe4c0": {
       "title": "俄一核研究中心发生“紧急情况”致5人死亡，火灾已被扑灭 - Sohu",
@@ -3309,33 +3309,46 @@
       "id": "2026-12-04-729982c28dde728fe4c0",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:46:13Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T08:57:48Z",
       "latest_published_at": "2026-12-04T09:44:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-04-4d6acb643ab42a38feb4": {
-      "title": "Beyond Nvidia, Democrats Set Their Sights on Preventing AI’s Worst Harms - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVlQxdWUtaUdSWkNyYmM4VDV1bTY0WElFWjlCMWNfc0s1N0wtcHhtV1pmQnMxRWlMOGNGZGlzT1FKWDdobFNlRlotZzlZWHZYOG8yREMxZ1Y4dGRrQ0NmaVVnNVMyUlJBeWVRVm1fVFJZaHRGMGE0c2c1YVlDd2JpZjhpQ2pMenFSWVo0M1BTRi02aTVNbVRVYmc5ZVQxODZnYTNpaFRORVI1WHlxMEtCVFA4VlJOSksya2s5U3kyUjV0dlZIV1E?oc=5",
-      "summary": "Beyond Nvidia, Democrats Set Their Sights on Preventing AI’s Worst Harms U.S. News & World Report",
+      "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms - Orlando Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenRmcXNmNmMxMVNuczdIbTQ5M0pOOE5FcjJ3a2J5VzY5QjRwclBnVlllSWxtTEhtSzUwVlBaN0NuZ3NpSDgyRm9qZnhvcWFjMmpVZWFXclFUM1FhOUQtdDZ6cVNMQmx3eDQ5OFBpZHpuNnJBanBVeDRrN1VVRHlpNTZHQi1mSEJOTFFUXw?oc=5",
+      "summary": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms Orlando Sentinel",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "U.S. News & World Report",
-      "publisher_url": "https://www.usnews.com",
+      "publisher": "Orlando Sentinel",
+      "publisher_url": "https://www.orlandosentinel.com",
       "country": "US",
-      "published_at": "2026-12-04T15:02:32Z",
+      "published_at": "2026-12-04T16:09:32Z",
       "lang": "en",
-      "t": "除了Nvidia之外,民主党人还把他们的眼光放在防止AI最严重的伤害上——美国新闻和世界报道",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "除了Nvidia之外,民主党人还把目光放在防止AI最严重的伤害上 — Orlando Sentinel",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Orlando Sentinel",
         "The Washington Post",
         "U.S. News & World Report",
         "WSLS"
       ],
       "articles": [
+        {
+          "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms - Orlando Sentinel",
+          "t": "除了Nvidia之外,民主党人还把目光放在防止AI最严重的伤害上 — Orlando Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenRmcXNmNmMxMVNuczdIbTQ5M0pOOE5FcjJ3a2J5VzY5QjRwclBnVlllSWxtTEhtSzUwVlBaN0NuZ3NpSDgyRm9qZnhvcWFjMmpVZWFXclFUM1FhOUQtdDZ6cVNMQmx3eDQ5OFBpZHpuNnJBanBVeDRrN1VVRHlpNTZHQi1mSEJOTFFUXw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.orlandosentinel.com",
+          "published_at": "2026-12-04T16:09:32Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Orlando Sentinel"
+        },
         {
           "title": "Beyond Nvidia, Democrats Set Their Sights on Preventing AI’s Worst Harms - U.S. News & World Report",
           "t": "除了Nvidia之外,民主党人还把他们的眼光放在防止AI最严重的伤害上——美国新闻和世界报道",
@@ -3376,12 +3389,12 @@
       "id": "2026-12-04-4d6acb643ab42a38feb4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T15:16:18Z",
-      "last_ranked_at": "2026-12-04T16:16:19Z",
+      "last_ranked_at": "2026-12-04T16:31:23Z",
       "first_published_at": "2026-12-04T14:49:23Z",
-      "latest_published_at": "2026-12-04T15:02:32Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 14
+      "latest_published_at": "2026-12-04T16:09:32Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-04-7a2806127103faee3bdd": {
       "title": "Pimax、140g未満の超軽量PC VR『Dream Air SE』の標準仕様をアップデート！新型「ProFitフェイスクッション」が標準付属品として製品同梱で出荷開始 - オリコンニュース",
@@ -3451,5 +3464,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-04T16:16:19Z"
+  "updated_at": "2026-12-04T16:31:23Z"
 }
