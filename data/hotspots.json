@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:46:09Z",
+  "updated_at": "2026-12-04T03:01:24Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -391,12 +391,105 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 31,
       "total_source_count": 31,
       "rank": 1
+    },
+    {
+      "title": "日媒：日本即将在北海道部署远程导弹 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzZPTUJwUE1wS3IwejVVenF3R0pFbXpGb0g3ekk1anAzbzdPQUw3WGk5MG01Ry1JNkhsWnNTOGVqVjM0X21JMkhIYi1PWTQybktMeEc5WmRUOTZwdFpFMkpFQzNoMEQ5Tmc4OWkwM0V5VmgxbjljcFd4NElwc1NzZG16a1NaQVU5aWluWUkyQkhIMVRrRkY3TnlB?oc=5",
+      "summary": "日媒：日本即将在北海道部署远程导弹 新华网客户端 处心积虑！日本加快发展“准轰炸机” 新浪财经_金融信息服务商 日本自卫队将在北海道部署远程导弹 凤凰网 日媒：日本即将在北海道部署远程导弹，射程达数百公里 ThePaper.cn 威胁地区安全 日本将在北海道部署“25式高速滑翔弹” 中国网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-04T02:37:49Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "Sohu",
+        "ThePaper.cn",
+        "中国新闻网",
+        "中国经济网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "日媒：日本即将在北海道部署远程导弹 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzZPTUJwUE1wS3IwejVVenF3R0pFbXpGb0g3ekk1anAzbzdPQUw3WGk5MG01Ry1JNkhsWnNTOGVqVjM0X21JMkhIYi1PWTQybktMeEc5WmRUOTZwdFpFMkpFQzNoMEQ5Tmc4OWkwM0V5VmgxbjljcFd4NElwc1NzZG16a1NaQVU5aWluWUkyQkhIMVRrRkY3TnlB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-04T02:37:49Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "日即将在北海道部署远程导弹 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVWmJSeDhLdmh6YWwwT1I2dkxkYnJBMDMyNHpnZDZMZ0NjMG9SQlVJSmlVaTVBTXVFdnU5MjAxT0FVMDBHYklGYk9PR2VoaEhUWUQyd2xBSDF3QV81cnR1MEcwbw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://intl.ce.cn",
+          "published_at": "2026-12-03T23:39:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国经济网"
+        },
+        {
+          "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUkRCcTRkdkUyZXJNbGRGMXBXVjAyWG5iTjIxODZwdGJGaFBpeWpYUW41Z0poR1lZcDE3UnNJdlFESWV6d3hmM21wLW5weXZVOEJDTFpwbldiM294UnZTNEJ4SXNnMW9M?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-03T14:14:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "日媒：日本即将在北海道部署远程导弹 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUVzY3F4cEJELUttNXEyajVHVmRHMjEtZGxKMW1xNkctOU85d2tsZW5WNFRCV0stWWNoR2VwOVdBdVBhazlBTHEzX0VJOWtIekdyZ0Qxc0M4cXh0S0Z4OWhad19mbWlMNTE5Z1NaMWg1b1dwOTZTUllSRFlRMC0xNkw5RmphSFpS?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-03T14:14:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "日媒：日本即将在北海道部署远程导弹，射程达数百公里 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zWTdKOTZMYlpHZ09zcWtKNFRCT0Z4YjVmdjVMOWpRYkJuWW1uNlFpUUpZQjdLSVJBYXROalB5aXd6WDk2UTEyR0tkOWcyajdwOTlYMXUySks0dno5VW1hWQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-03T07:47:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-04-43ea7597fbac81908d4d",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T17:16:22Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
+      "first_published_at": "2026-12-03T07:47:00Z",
+      "latest_published_at": "2026-12-04T02:37:49Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 2
     },
     {
       "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - IndyStar",
@@ -484,12 +577,12 @@
       "id": "2026-12-04-e886bb1eeb97befd2a5b",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:46:14Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T14:30:00Z",
       "latest_published_at": "2026-12-03T21:34:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "戴平辉任湖州市代市长 - 新华网",
@@ -577,12 +670,12 @@
       "id": "2026-12-03-5cb041fd2c8259b030f3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T12:16:17Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T07:46:00Z",
       "latest_published_at": "2026-12-03T08:16:29Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津 - 习近平外交思想和新时代中国外交",
@@ -657,17 +750,17 @@
       "id": "2026-12-04-02fdcbfc836d6e9dd3e4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T01:45:58Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T04:08:56Z",
       "latest_published_at": "2026-12-04T00:45:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "黄仁勋出席美国参议院听证会 - ThePaper.cn",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hcmVCYUMyTFpjeEZsWWhjdTJ1WTRnVm5aVlVTd09makVKejFXWVJIcktaQW4wWWFZVm1BYk9nOUlRZElKNW1lcU8zaUYtd0NUWjJaOG1mcFlvelVuS1RKNg?oc=5",
-      "summary": "黄仁勋出席美国参议院听证会 ThePaper.cn 黄仁勋参议院听证会要点：婚外情新细节浮出水面 纽约时报中文网 黄仁勋出席美国参议院公开听证会，特朗普发文力挺 ThePaper.cn 英伟达CEO黄仁勋出席参议院公开听证，特朗普：“让黄仁勋专注发展英伟达” 美国之音 黄仁勋在国会遭遇的离谱提问：“你相信猫王还活着吗？”“晚上出发就能登陆太阳吗？”“你觉得这很好笑吗？”黄仁勋现场手写笔记曝光 凤凰网",
+      "summary": "黄仁勋出席美国参议院听证会 ThePaper.cn 黄仁勋参议院听证会要点：婚外情新细节浮出水面 纽约时报中文网 黄仁勋身着西装出席美参院听证会：谈及英伟达、特朗普、妻子家人 Sohu 英伟达CEO黄仁勋出席参议院公开听证，特朗普：“让黄仁勋专注发展英伟达” 美国之音 再赴美国会，黄仁勋否认婚外情泄密 观察者网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "ThePaper.cn",
@@ -737,12 +830,12 @@
       "id": "2026-12-04-9c3aecbddbd073f9b726",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:31:26Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T16:32:30Z",
       "latest_published_at": "2026-12-03T23:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "前10个月我国服务进出口总额同比增长8.7% - 中国经济网",
@@ -817,12 +910,12 @@
       "id": "2026-12-04-07db208dc2494960b41d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T18:16:07Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T10:17:00Z",
       "latest_published_at": "2026-12-03T23:16:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
@@ -897,12 +990,12 @@
       "id": "2026-12-04-e232812fb577b8d0031c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T22:09:00Z",
       "latest_published_at": "2026-12-03T22:58:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” - 上观新闻",
@@ -977,12 +1070,92 @@
       "id": "2026-12-04-43b2af91f47ac4916a3f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:16:21Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T14:43:30Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
+    },
+    {
+      "title": "外交部：日方应立即停止一切侵权挑衅举动 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95VlNBNnl1c3FGbjFhU2U4bG9LN2RsQnFmQVBqdmRZR09SbjRTVGRHYk9qYkRGd1BXRjdaTXh6aW5WREtGMmhpOGg4bzBiY0QxUEd2OWpzRmY5QkNrVGtIVWtpQ2E2R2VL?oc=5",
+      "summary": "外交部：日方应立即停止一切侵权挑衅举动 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T16:47:36Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "中国新闻网",
+        "中工网",
+        "京报网",
+        "人民网"
+      ],
+      "articles": [
+        {
+          "title": "外交部：日方应立即停止一切侵权挑衅举动 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95VlNBNnl1c3FGbjFhU2U4bG9LN2RsQnFmQVBqdmRZR09SbjRTVGRHYk9qYkRGd1BXRjdaTXh6aW5WREtGMmhpOGg4bzBiY0QxUEd2OWpzRmY5QkNrVGtIVWtpQ2E2R2VL?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-03T16:47:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "外交部：日方应立即停止一切侵权挑衅举动- 国际 - 中工网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EeEVuWG1HUzIzZl9fSkZhNVVBZTQ5QkdjQXk5UGVQZE1DMGhDSU5GclM5TkQ4b25LcjBFM21za1M1c3BmR3pySUlMdGc2ZzI5MHQtOGYzblZIeWZtTFBj?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.workercn.cn",
+          "published_at": "2026-12-03T13:42:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中工网"
+        },
+        {
+          "title": "外交部：日方应立即停止一切侵权挑衅举动--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NclZtaU5VSUJUQlNIT0tmSlBRTlZvdlVxWGdoclhGQ05CZXVIMTY1dm8wdFh0ckNMd1dMTU5MYTJmbHBJamI1OUg4aWtGekJoVU85Tlk2WXFpdmZsTE42OHVScFlrRXdzMGtZ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-03T07:21:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "外交部：日方应立即停止一切侵权挑衅举动 - 京报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iT1pWYlNvcFVpRTVOVWhWcTJlVTBmV0VlQWt4b1pVcGNablF3NHB5SnJBTzFSc1J2aHdUR1dnVEl6UGtiYnNfLUtRbmlyOFhKY0xSTnVWQ1RBaEt0d2c?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.bjd.com.cn",
+          "published_at": "2026-12-03T07:18:45Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "京报网"
+        }
+      ],
+      "id": "2026-12-04-37dd54b1413b4133bf85",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T19:16:17Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
+      "first_published_at": "2026-12-03T07:18:45Z",
+      "latest_published_at": "2026-12-03T16:47:36Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 10
     },
     {
       "title": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness - The Globe and Mail",
@@ -1057,12 +1230,12 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 11
     },
     {
       "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - Detroit Catholic",
@@ -1149,12 +1322,12 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-02T19:52:44Z",
       "latest_published_at": "2026-12-03T16:32:45Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 12
     },
     {
       "title": "Tech giants issue urgent call to upgrade encryption systems as cybersecurity fears mount - NBC Connecticut",
@@ -1229,12 +1402,12 @@
       "id": "2026-12-03-12ca17196cd2d78dd1af",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T15:46:08Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T10:58:00Z",
       "latest_published_at": "2026-12-03T14:58:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 13
     },
     {
       "title": "Fact Check Team: Will other school districts follow Los Angeles' decision to buck AI? - WZTV",
@@ -1453,12 +1626,12 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-03T10:07:30Z",
       "total_article_count": 16,
       "total_source_count": 16,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "Tech GAC, Connecting the World: The 2026 Global Artificial Intelligence Manufacturing and Electronics Expo Showcases GAC's World-Class Smart Manufacturing Quality - The Globe and Mail",
@@ -1533,12 +1706,12 @@
       "id": "2026-12-03-b57aa34e0772e8347a17",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T10:16:04Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T09:21:00Z",
       "latest_published_at": "2026-12-03T09:37:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "2026 Global Artificial Intelligence Manufacturing and Electronics Expo opens in Macao - China.org.cn",
@@ -1600,17 +1773,17 @@
       "id": "2026-12-04-4c04f1e605db16c819a6",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T02:31:19Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T23:24:20Z",
       "latest_published_at": "2026-12-04T02:18:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 16
     },
     {
       "title": "法总统府：网传法英领导人涉俄乌冲突通话记录系伪造--国际 - 人民网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iTXMxaU9sQ1BiWXJta1hIbXh5RE1KMjExcUIxR0c1LWtHUk5xODFDRFRtb2huenlvakZicEU4OEN0dWNQVEVSaHBBZEJUdE9EbTltVFZOOW5TVmcxSmpwenpKMlhkcDBGX1ZZ?oc=5",
-      "summary": "法总统府：网传法英领导人涉俄乌冲突通话记录系伪造--国际 人民网 俄召见英法大使，两国忙否认：假的 观察者网 法总统府：网传法英领导人涉俄乌冲突通话记录系伪造 央视网 从通话风波到外交交锋 俄欧就乌克兰问题博弈升温 中国网 俄罗斯国防部：英法等国欲借波罗的海局势向俄施压，在必要情况下将坚决地利用既有力量和手段，维护俄罗斯的军事安全和领土完整 凤凰网",
+      "summary": "法总统府：网传法英领导人涉俄乌冲突通话记录系伪造--国际 人民网 俄外长：网传的英法领导人通话记录“是真实的” 新华网 从通话风波到外交交锋 俄欧就乌克兰问题博弈升温 中国网 法总统府：网传法英领导人涉俄乌冲突通话记录系伪造 ThePaper.cn 俄召见英法大使，两国忙否认：假的 凤凰网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "人民网",
@@ -1667,91 +1840,12 @@
       "id": "2026-12-04-d287554236642492f51c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T01:16:09Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T19:31:21Z",
       "latest_published_at": "2026-12-04T00:57:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
-    },
-    {
-      "title": "日即将在北海道部署远程导弹 - 中国经济网",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVWmJSeDhLdmh6YWwwT1I2dkxkYnJBMDMyNHpnZDZMZ0NjMG9SQlVJSmlVaTVBTXVFdnU5MjAxT0FVMDBHYklGYk9PR2VoaEhUWUQyd2xBSDF3QV81cnR1MEcwbw?oc=5",
-      "summary": "日即将在北海道部署远程导弹 中国经济网 处心积虑！日本加快发展“准轰炸机” 新浪财经_金融信息服务商 日本自卫队将在北海道部署远程导弹 凤凰网 日媒：日本即将在北海道部署远程导弹，射程达数百公里 ThePaper.cn 威胁地区安全 日本将在北海道部署“25式高速滑翔弹” 中国网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中国经济网",
-      "publisher_url": "http://intl.ce.cn",
-      "country": "CN",
-      "published_at": "2026-12-03T23:39:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Sohu",
-        "中国新闻网",
-        "中国经济网"
-      ],
-      "articles": [
-        {
-          "title": "日即将在北海道部署远程导弹 - 中国经济网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVWmJSeDhLdmh6YWwwT1I2dkxkYnJBMDMyNHpnZDZMZ0NjMG9SQlVJSmlVaTVBTXVFdnU5MjAxT0FVMDBHYklGYk9PR2VoaEhUWUQyd2xBSDF3QV81cnR1MEcwbw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://intl.ce.cn",
-          "published_at": "2026-12-03T23:39:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国经济网"
-        },
-        {
-          "title": "日媒：日本即将在北海道部署远程导弹 - 中国新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mUkRCcTRkdkUyZXJNbGRGMXBXVjAyWG5iTjIxODZwdGJGaFBpeWpYUW41Z0poR1lZcDE3UnNJdlFESWV6d3hmM21wLW5weXZVOEJDTFpwbldiM294UnZTNEJ4SXNnMW9M?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.chinanews.com.cn",
-          "published_at": "2026-12-03T14:14:11Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国新闻网"
-        },
-        {
-          "title": "日媒：日本即将在北海道部署远程导弹 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUVzY3F4cEJELUttNXEyajVHVmRHMjEtZGxKMW1xNkctOU85d2tsZW5WNFRCV0stWWNoR2VwOVdBdVBhazlBTHEzX0VJOWtIekdyZ0Qxc0M4cXh0S0Z4OWhad19mbWlMNTE5Z1NaMWg1b1dwOTZTUllSRFlRMC0xNkw5RmphSFpS?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-03T14:14:11Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        },
-        {
-          "title": "日媒：日本即将在北海道部署远程导弹，射程达数百公里 - ThePaper.cn",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zWTdKOTZMYlpHZ09zcWtKNFRCT0Z4YjVmdjVMOWpRYkJuWW1uNlFpUUpZQjdLSVJBYXROalB5aXd6WDk2UTEyR0tkOWcyajdwOTlYMXUySks0dno5VW1hWQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.thepaper.cn",
-          "published_at": "2026-12-03T07:47:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "ThePaper.cn"
-        }
-      ],
-      "id": "2026-12-04-43ea7597fbac81908d4d",
-      "detail_path": "data/events/2026-12-04.json",
-      "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
-      "first_published_at": "2026-12-03T07:47:00Z",
-      "latest_published_at": "2026-12-03T23:39:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "主持人、演员那威去世 中国广电联合会演员委员会发文致哀 - 新浪新闻_手机新浪网",
@@ -1813,12 +1907,12 @@
       "id": "2026-12-04-92467ccc4cae4054a651",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T02:31:19Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T14:49:23Z",
       "latest_published_at": "2026-12-03T23:28:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "进一步完善人工智能企业融资支持体系 - 中国经济网",
@@ -1904,12 +1998,12 @@
       "id": "2026-12-03-6465bba60d44849f2802",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T07:46:15Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T02:18:03Z",
       "latest_published_at": "2026-12-03T23:13:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "国际油价3日显著下跌 - 央广网",
@@ -1971,76 +2065,9 @@
       "id": "2026-12-04-ab3c40bee970014854e5",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
+      "last_ranked_at": "2026-12-04T03:01:24Z",
       "first_published_at": "2026-12-03T20:31:19Z",
       "latest_published_at": "2026-12-03T22:47:29Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "‘A tool in human hands’: 4 US bishops reflect on AI, with insights from the faithful - The Leaven Catholic Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckpvUjhhWHpBaFRFMG91aDNtTVdxaUFpbTBCY2RBMThTd0E0cnViaG5IbU5TR3BuRWxYOVRBczBpeDlEV1cxT1dOUTVaQlYyVEtwTW12SWxuRm10blBubFdyOGdVNEV5eVJjT3lpaVFZNjNncURENFAxeUVoZ2JyTE1hZjM1NENPWE1mMGttRUh5enFxUERLX3lPUUVCS2o1RF9HSU5n?oc=5",
-      "summary": "‘A tool in human hands’: 4 US bishops reflect on AI, with insights from the faithful The Leaven Catholic Newspaper",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "The Leaven Catholic Newspaper",
-      "publisher_url": "https://theleaven.org",
-      "country": "US",
-      "published_at": "2026-12-03T18:48:16Z",
-      "lang": "en",
-      "t": "“人类手中的工具”:四位美国主教反思AI,",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Catholic Standard",
-        "The Boston Pilot",
-        "The Leaven Catholic Newspaper"
-      ],
-      "articles": [
-        {
-          "title": "‘A tool in human hands’: 4 US bishops reflect on AI, with insights from the faithful - The Leaven Catholic Newspaper",
-          "t": "“人类手中的工具”:四位美国主教反思AI,",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckpvUjhhWHpBaFRFMG91aDNtTVdxaUFpbTBCY2RBMThTd0E0cnViaG5IbU5TR3BuRWxYOVRBczBpeDlEV1cxT1dOUTVaQlYyVEtwTW12SWxuRm10blBubFdyOGdVNEV5eVJjT3lpaVFZNjNncURENFAxeUVoZ2JyTE1hZjM1NENPWE1mMGttRUh5enFxUERLX3lPUUVCS2o1RF9HSU5n?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://theleaven.org",
-          "published_at": "2026-12-03T18:48:16Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Leaven Catholic Newspaper"
-        },
-        {
-          "title": "'A tool in human hands': Four US bishops reflect on AI, with insights from the faithful - Catholic Standard",
-          "t": "“人类手中的工具”:四个美国主教反思AI,",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUF83ZTFqNnBTSlhBN2RVa1NGeVp2NHpfd3A4Wlh0YTludGhvcHNKU1BSZVVTbnprcEJrdlJwX0hlMHRCQVE2R2tRS3JFa3gtanZ5aDY2aWNXVWxqQW1XamFqM0tPYmVFNWF5N05fakFDems0NlhlMEFnS19OOWFKc1BsQ2xoNzlWRFNrOGRPa0FUa0htS25oeDhVYkxNaFQxR3BiM2hGQzFfTUtiQUpDb2xqQjZpZms?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.cathstan.org",
-          "published_at": "2026-12-03T18:10:34Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Catholic Standard"
-        },
-        {
-          "title": "'A tool in human hands': 4 US bishops reflect on AI, with insights from the faithful. Published Dec. 3 2026. Nation. - The Boston Pilot",
-          "t": "\"人类手中的工具\":4名美国主教反思AI,有信众的洞察力. 发布 Dec.3 2026. Nation. - 波士顿飞行员.",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fVjdFWU1aWFhKQW1DTVJLMGpQTWNSR3lfNC1jTXRwSUgxenhXT1Voc0cwNXZ3OFhmXzNqMDBNeThxc001OTdzZEFJX0I4dUx0OVo0eDZpQmZDMVNxWjc2cjNLNnNpNm5sSy1hNg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.thebostonpilot.com",
-          "published_at": "2026-12-03T13:10:30Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Boston Pilot"
-        }
-      ],
-      "id": "2026-12-04-da159778c8348dc87d58",
-      "detail_path": "data/events/2026-12-04.json",
-      "first_seen_at": "2026-12-03T19:01:23Z",
-      "last_ranked_at": "2026-12-04T02:46:09Z",
-      "first_published_at": "2026-12-03T13:10:30Z",
-      "latest_published_at": "2026-12-03T18:48:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
