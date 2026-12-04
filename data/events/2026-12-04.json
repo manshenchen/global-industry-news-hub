@@ -313,12 +313,12 @@
       "id": "2026-12-04-43ea7597fbac81908d4d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T07:47:00Z",
       "latest_published_at": "2026-12-04T02:52:38Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 12
     },
     "2026-12-04-904e2b81be7147ee20c1": {
       "title": "从“2026年十大流行语”看中国经济新动能 - 中国新闻网",
@@ -460,12 +460,12 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-04-07db208dc2494960b41d": {
       "title": "前10个月我国服务进出口总额同比增长8.7% - 中国经济网",
@@ -846,12 +846,12 @@
       "id": "2026-12-04-9c3aecbddbd073f9b726",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:31:26Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T16:32:30Z",
       "latest_published_at": "2026-12-03T23:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-04-43b2af91f47ac4916a3f": {
       "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” - 上观新闻",
@@ -926,12 +926,12 @@
       "id": "2026-12-04-43b2af91f47ac4916a3f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:16:21Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T14:43:30Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-04-e886bb1eeb97befd2a5b": {
       "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - IndyStar",
@@ -1019,12 +1019,12 @@
       "id": "2026-12-04-e886bb1eeb97befd2a5b",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:46:14Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T14:30:00Z",
       "latest_published_at": "2026-12-03T21:34:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-04-e232812fb577b8d0031c": {
       "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
@@ -1099,12 +1099,12 @@
       "id": "2026-12-04-e232812fb577b8d0031c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T22:09:00Z",
       "latest_published_at": "2026-12-03T22:58:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-04-ab3c40bee970014854e5": {
       "title": "国际油价3日显著下跌 - 中国证券报",
@@ -1118,9 +1118,10 @@
       "published_at": "2026-12-04T00:23:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "ThePaper.cn",
         "上观新闻",
         "中国证券报",
         "央广网",
@@ -1174,17 +1175,29 @@
           "country": "CN",
           "category": "头条",
           "publisher": "新华网"
+        },
+        {
+          "title": "国际油价3日显著下跌 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSSEFmc3JnZmkyTHNYYzZRRm5xbk43YU85d2ZQVktoMVdvOVVodkF3X3NrSTFPbXpyRHlMV0xmQmM2TW1tUEtqVWxWUzEySHlpNTlraWtiUTNUcHBsZld5QQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-03T20:26:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "ThePaper.cn"
         }
       ],
       "id": "2026-12-04-ab3c40bee970014854e5",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
-      "first_published_at": "2026-12-03T20:31:19Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
+      "first_published_at": "2026-12-03T20:26:00Z",
       "latest_published_at": "2026-12-04T00:23:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 12
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     "2026-12-04-bdba6b2cd8732871a2cd": {
       "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署 - 中国新闻网",
@@ -1405,12 +1418,12 @@
       "id": "2026-12-04-02fdcbfc836d6e9dd3e4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T01:45:58Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T04:08:56Z",
       "latest_published_at": "2026-12-04T00:45:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 13
     },
     "2026-12-04-860e045cb0b84065285f": {
       "title": "China's central bank to assess AI impact, keep policy supportive - Yahoo Finance",
@@ -1820,12 +1833,12 @@
       "id": "2026-12-04-118d2563d440684fa8a9",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T05:31:09Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-04T01:41:39Z",
       "latest_published_at": "2026-12-04T05:25:11Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 11
     },
     "2026-12-04-e08df87309e32b2c5841": {
       "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - The Press Democrat",
@@ -1926,7 +1939,7 @@
       "id": "2026-12-04-e08df87309e32b2c5841",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T06:16:00Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-04T05:01:51Z",
       "latest_published_at": "2026-12-04T12:51:37Z",
       "total_article_count": 6,
@@ -2086,7 +2099,7 @@
       "id": "2026-12-04-d9fae7f5ebe81d361840",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T06:46:26Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-04T01:06:00Z",
       "latest_published_at": "2026-12-04T13:04:27Z",
       "total_article_count": 5,
@@ -2245,12 +2258,12 @@
       "id": "2026-12-04-be34262423e7205e3809",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T08:16:07Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T21:00:00Z",
       "latest_published_at": "2026-12-04T08:22:10Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 10
     },
     "2026-12-04-fe9994eefa6424b2a13c": {
       "title": "我国新增16个国家先进制造业集群 - 中国科技网",
@@ -2325,12 +2338,12 @@
       "id": "2026-12-04-fe9994eefa6424b2a13c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T09:00:21Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-04T07:49:49Z",
       "latest_published_at": "2026-12-04T09:40:13Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 8
     },
     "2026-12-04-9de4a23072c0147a8878": {
       "title": "德国外长瓦德富尔将访华 - 军网",
@@ -2741,12 +2754,12 @@
       "id": "2026-12-04-1f430e7d745b04d8e397",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:01:25Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-03T21:59:52Z",
       "latest_published_at": "2026-12-04T09:13:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 9
     },
     "2026-12-04-1f442c9eec31d20499d0": {
       "title": "经合组织上调2026年全球经济增速预期至3.2% - 央视网",
@@ -2846,7 +2859,7 @@
       "id": "2026-12-04-1f442c9eec31d20499d0",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:15:57Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-04T10:01:42Z",
       "latest_published_at": "2026-12-04T10:46:50Z",
       "total_article_count": 6,
@@ -2980,7 +2993,7 @@
       "id": "2026-12-04-26dc170579ce34bfd95c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T12:46:11Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-04T03:03:12Z",
       "latest_published_at": "2026-12-04T12:39:30Z",
       "total_article_count": 3,
@@ -2999,12 +3012,13 @@
       "published_at": "2026-12-04T12:54:13Z",
       "lang": "en",
       "t": "Charles 三世国王和技术领袖 揭晓AI的“存在风险”原则 BNN Bloomberg",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "BNN Bloomberg",
         "Bozeman Daily Chronicle",
-        "WRAL"
+        "WRAL",
+        "Yahoo"
       ],
       "articles": [
         {
@@ -3042,17 +3056,29 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Bozeman Daily Chronicle"
+        },
+        {
+          "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - Yahoo",
+          "t": "国王Charles 三世和科技领袖们 揭开AI“存在风险”的原则 - Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOG1HaU03ZmVTa1g5OUNYVDM2NmJiZ0pHcFVldW5MbXFWeHdBTW8wQVk1clE5RG1weFRKSVhYZDJkNWVYLVZ6aWRZd3Y4bWttc2szQzY3OHVLZHU5VHVobTdmRnB2M1BBNjBvMXBqODRFZXc1c3ZjVVU3ZzFUUllDZ2JnSGwxelRQVktaU3RvYWwxSEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.yahoo.com",
+          "published_at": "2026-12-04T12:43:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo"
         }
       ],
       "id": "2026-12-04-db2c811ef3242f818e10",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:16:12Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
-      "first_published_at": "2026-12-04T12:43:46Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
+      "first_published_at": "2026-12-04T12:43:45Z",
       "latest_published_at": "2026-12-04T12:54:13Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 17
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-04-9f18acd37698ed83b6a9": {
       "title": "洽谈金额超7000亿元！2026深圳全球招商大会举办 - Sohu",
@@ -3089,10 +3115,10 @@
         {
           "title": "2026深圳全球招商大会洽谈金额超7000亿元 - 新华网",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVJEMDgwcXB1cEVkUEdoSE1tVmE1MDVaQjRZN1E2Q0czNk5feW9fajd3cGlCT1ZOdGx4R1Y1d08wYTI2dmkzejhkQjFaQl9TelV4QlAzYmdtT1hYU2dwbFFBeTRTWTZjcGlhWGw3M2FUSXVtQUl3Zmp3QzJ0Y1EyU29mQmlwSzk0?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamd1a1BleG9qamhKbkY3dW9GX0dsUXhZX0lIMVV0NDJMV3JyMEQ5SUg1c2tYTmdGYWlBWTd3cU5HcTZDaHZTcWhhQ3JVTHVtNHRPeVgtMzA4ZlNBYU40c1VEVnRraTJ6TGJpaGRfQ3hCQlFUcV96RGExVHlDazY0dWJLUlE2Zw?oc=5",
           "source": "Google News 财经",
           "publisher_url": "http://www.xinhuanet.com",
-          "published_at": "2026-12-04T08:25:48Z",
+          "published_at": "2026-12-04T10:31:41Z",
           "lang": "zh",
           "country": "CN",
           "category": "财经",
@@ -3114,13 +3140,80 @@
       "id": "2026-12-04-9f18acd37698ed83b6a9",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:31:28Z",
-      "last_ranked_at": "2026-12-04T13:31:28Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
       "first_published_at": "2026-12-04T06:36:00Z",
       "latest_published_at": "2026-12-04T11:41:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-04-729982c28dde728fe4c0": {
+      "title": "俄一核研究中心发生“紧急情况”致5人死亡，火灾已被扑灭 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMklUUkJlYmNhSXEzdzIwMEYxb1IwRkJMXzhHRG5hUDZHM2VISlhHSlE0SER4SXlwb2FFX3RTUmViN3R0bE1sZTdOM2NnbHZVYk5JN2cwS29HNEY0YW5RNnNLMmZPM3ZyRmJJbk94WF8tcUpncW9zYXBMdDFubzdBdUIwTXBld29idlpuZQ?oc=5",
+      "summary": "俄一核研究中心发生“紧急情况”致5人死亡，火灾已被扑灭 Sohu 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-04T09:44:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "新华网客户端",
+        "财联社"
+      ],
+      "articles": [
+        {
+          "title": "俄一核研究中心发生“紧急情况”致5人死亡，火灾已被扑灭 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMklUUkJlYmNhSXEzdzIwMEYxb1IwRkJMXzhHRG5hUDZHM2VISlhHSlE0SER4SXlwb2FFX3RTUmViN3R0bE1sZTdOM2NnbHZVYk5JN2cwS29HNEY0YW5RNnNLMmZPM3ZyRmJJbk94WF8tcUpncW9zYXBMdDFubzdBdUIwTXBld29idlpuZQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-04T09:44:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "俄一核研究中心发生“紧急情况”已致5人死亡 - 财联社",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Vcmg3dV9IQlhITTBOM2JwUWs3Mk54TkwtQWpodFNfRGZtWFJ4b0NoVE9rSmRLX0FPUExuVFpxODMtSVpJTV94cw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cls.cn",
+          "published_at": "2026-12-04T09:11:55Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "财联社"
+        },
+        {
+          "title": "俄一核研究中心发生“紧急情况”已致5人死亡 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzYzYXNnOXA5dmdMVkpiTEJva1ZtSkppWHl5ZFhHU0F3M1dKOVhGQzNnVFJYSml3T0xXR0V1aldtdkF3TDVXU2hsTU56c1NaRnpxWkp2ZWJqOVhZZnN0aDJreFlEY3c1VlVwNVl1LUhrdkxYcTJfYWhKZXJBQWtkbGZVekFueVk1eVJ2Q2JRck5DTHZQQmwyZGd3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-04T08:57:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-04-729982c28dde728fe4c0",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-04T13:46:13Z",
+      "last_ranked_at": "2026-12-04T13:46:13Z",
+      "first_published_at": "2026-12-04T08:57:48Z",
+      "latest_published_at": "2026-12-04T09:44:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
     }
   },
-  "updated_at": "2026-12-04T13:31:28Z"
+  "updated_at": "2026-12-04T13:46:13Z"
 }
