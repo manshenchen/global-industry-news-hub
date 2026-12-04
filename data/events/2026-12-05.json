@@ -75,7 +75,7 @@
       "id": "2026-12-05-2de1560e5a18b3b090ff",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T19:01:22Z",
+      "last_ranked_at": "2026-12-04T19:16:21Z",
       "first_published_at": "2026-12-04T13:30:41Z",
       "latest_published_at": "2026-12-04T18:21:13Z",
       "total_article_count": 4,
@@ -94,12 +94,13 @@
       "published_at": "2026-12-04T12:57:43Z",
       "lang": "de",
       "t": "专家组:大麻可能致癌-FAZ",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "FAZ",
         "General-Anzeiger Bonn",
         "Handelsblatt",
+        "main-echo.de",
         "Tagesspiegel",
         "Westdeutsche Zeitung",
         "WirtschaftsWoche"
@@ -154,6 +155,18 @@
           "publisher": "Handelsblatt"
         },
         {
+          "title": "Expertengruppe: Cannabis ist wahrscheinlich krebserregend - main-echo.de",
+          "t": "专家组:大麻可能具有致癌性 -- -- 主-echo.de",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlduZFpIeExJalUxems0TlVFSy04QWFHaHl0YVdnOWRCcWhMRF9RbXhLOWJwcHkxNC1Sa0dZRDh6bnRSdll0RW9KYzdqOWFGYjBTUjN0YTdZUk9jaC1Gb3FFZVlSLUtzNU1VTF9Lc0E5NWFVWjNtd21DQzF1dVVsRmszaE5uVl9uMjNlS3hqSUEyc2x5WEV0c1JiTjlLN1ZVaWhNZ0V6Vm40bUZ3bDhzQnBmeTJBUQ?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.main-echo.de",
+          "published_at": "2026-12-04T12:56:42Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "main-echo.de"
+        },
+        {
           "title": "Expertengruppe: Cannabis ist wahrscheinlich krebserregend - Westdeutsche Zeitung",
           "t": "专家组:大麻可能具有致癌性-Westdeutsche Zeitung",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXVOdVpkVFZoWWdaRnJqTlZPY3Z6dV9QZTNtX0pnUjlPR0dxSDFRVlpJcnI1LTdxdkVaSExTZmtnN2Q2eml5X2QtcDNWdGtSaE1ZNm1iS0NzX1RpdkFWY0JWbHhoUnFGcFIwYjRRbnFnazNGZUFTRzN0Z2xtTGh2R1JkN0RQUzVyU0hwUEZZX2dZeWlYTXBJRUVwWDNfQjAteU1QZzQ2anB0ei1ocXFz?oc=5",
@@ -181,12 +194,12 @@
       "id": "2026-12-05-ae11f31c950f8cc2a03f",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T19:01:22Z",
+      "last_ranked_at": "2026-12-04T19:16:21Z",
       "first_published_at": "2026-12-04T12:56:00Z",
       "latest_published_at": "2026-12-04T12:57:43Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 5
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 4
     },
     "2026-12-05-ef7660d9f7e28d0195cd": {
       "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - WEEX",
@@ -261,7 +274,7 @@
       "id": "2026-12-05-ef7660d9f7e28d0195cd",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T17:01:20Z",
-      "last_ranked_at": "2026-12-04T19:01:22Z",
+      "last_ranked_at": "2026-12-04T19:16:21Z",
       "first_published_at": "2026-12-04T16:00:03Z",
       "latest_published_at": "2026-12-04T16:48:14Z",
       "total_article_count": 4,
@@ -395,7 +408,7 @@
       "id": "2026-12-05-f0ca206ded6d7f86f08d",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T18:16:10Z",
-      "last_ranked_at": "2026-12-04T19:01:22Z",
+      "last_ranked_at": "2026-12-04T19:16:21Z",
       "first_published_at": "2026-12-04T16:26:31Z",
       "latest_published_at": "2026-12-04T16:34:35Z",
       "total_article_count": 3,
@@ -462,7 +475,7 @@
       "id": "2026-12-05-36cbe76ef6808db080e6",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T18:31:06Z",
-      "last_ranked_at": "2026-12-04T19:01:22Z",
+      "last_ranked_at": "2026-12-04T19:16:21Z",
       "first_published_at": "2026-12-03T20:25:00Z",
       "latest_published_at": "2026-12-04T18:23:49Z",
       "total_article_count": 3,
@@ -470,5 +483,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-04T19:01:22Z"
+  "updated_at": "2026-12-04T19:16:21Z"
 }
