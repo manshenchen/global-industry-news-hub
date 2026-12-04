@@ -1,32 +1,45 @@
 {
-  "updated_at": "2026-12-04T14:16:20Z",
+  "updated_at": "2026-12-04T14:31:24Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
     {
-      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - The Citizens' Voice",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KQ2Y1RmNSblh2WllxWkhMd1JTQW9SZGpKal94Wi04Vm9jMnRPalBINmNpWnhPNkxJMkNHTlBraDhWOU8yX2p2SmtCUEFId1JoT3RFcExwYUE2VllJcHNrLXFScGtxUlNwN0prZ3k2ZmF0S3JuQnpxenhncw?oc=5",
-      "summary": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines The Citizens' Voice",
+      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - The Morning Call",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xeWJETnZGQjl2YWhDbWtsTTA1RC01djZxMmFhbjdfa192eVB1U2l1U2xoeDVPczY0S0RSX19IcmZrdnVDWUt1TUxPZ3BGeWlEbkFFQUJPM1FBZy0zZVlTZ3o4emRGd3d3TF9YT2dwYVo?oc=5",
+      "summary": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines The Morning Call",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Citizens' Voice",
-      "publisher_url": "https://www.citizensvoice.com",
+      "publisher": "The Morning Call",
+      "publisher_url": "https://www.mcall.com",
       "country": "US",
-      "published_at": "2026-12-04T12:52:32Z",
+      "published_at": "2026-12-04T12:53:59Z",
       "lang": "en",
       "t": "特朗普前往亚利桑那州,",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "Bozeman Daily Chronicle",
         "KSAT",
         "New York Daily News",
         "The Citizens' Voice",
+        "The Morning Call",
         "The Press Democrat",
         "WRAL",
         "WSLS"
       ],
       "articles": [
+        {
+          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - The Morning Call",
+          "t": "特朗普前往亚利桑那州,",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xeWJETnZGQjl2YWhDbWtsTTA1RC01djZxMmFhbjdfa192eVB1U2l1U2xoeDVPczY0S0RSX19IcmZrdnVDWUt1TUxPZ3BGeWlEbkFFQUJPM1FBZy0zZVlTZ3o4emRGd3d3TF9YT2dwYVo?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mcall.com",
+          "published_at": "2026-12-04T12:53:59Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Morning Call"
+        },
         {
           "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines - The Citizens' Voice",
           "t": "特朗普前往亚利桑那州,",
@@ -115,11 +128,11 @@
       "id": "2026-12-04-e08df87309e32b2c5841",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T06:16:00Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T05:01:51Z",
-      "latest_published_at": "2026-12-04T12:52:32Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
+      "latest_published_at": "2026-12-04T12:53:59Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 1
     },
     {
@@ -134,12 +147,13 @@
       "published_at": "2026-12-04T13:14:20Z",
       "lang": "en",
       "t": "国王查理三世和AI科技领袖揭幕原则,",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "BNN Bloomberg",
         "Bozeman Daily Chronicle",
         "NBC News",
+        "U.S. News & World Report",
         "WRAL",
         "WTOP News",
         "Yahoo"
@@ -156,6 +170,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "NBC News"
+        },
+        {
+          "title": "King Charles III and Tech Leaders Unveil Principles to Head off 'Existential Risks' of AI - U.S. News & World Report",
+          "t": "国王查理三世和科技领袖Unveil原则 领导AI的\"存在风险\" - 美国新闻与世界报道",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObk5ldm1UWWp4ZTYwbllzeDlOZE16bWhuNEZBN2lWZFJucTRwZTg4b1NzR2ktUmdNM3RmUnZCUVRLeVBNZjNzSWR3QkRuSTJVcnJxQzdvZGJHZUtTVGF0TTdteGZfdlp0SFNGX0NkdndCZGhTYllHVVlrV0ZrR1dxSGFjcDYxVlJySkc2b2xaeE1keXRER1JPamdkU1V2Yk5IblBhUzJkS2pabTNBQk1jb0xHcFRqUzJfM1lkN3FoeWtGdm10NWZlTE9TbTVJb0NQRzhJREFIRUo4cENyZTI4?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.usnews.com",
+          "published_at": "2026-12-04T13:12:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "U.S. News & World Report"
         },
         {
           "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - BNN Bloomberg",
@@ -221,11 +247,11 @@
       "id": "2026-12-04-db2c811ef3242f818e10",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:16:12Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T12:43:45Z",
       "latest_published_at": "2026-12-04T13:14:20Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
+      "total_article_count": 7,
+      "total_source_count": 7,
       "rank": 2
     },
     {
@@ -615,7 +641,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 31,
@@ -732,7 +758,7 @@
       "id": "2026-12-04-1f442c9eec31d20499d0",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:15:57Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T10:01:42Z",
       "latest_published_at": "2026-12-04T10:46:50Z",
       "total_article_count": 7,
@@ -825,7 +851,7 @@
       "id": "2026-12-04-d9fae7f5ebe81d361840",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T06:46:26Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T01:06:00Z",
       "latest_published_at": "2026-12-04T13:04:27Z",
       "total_article_count": 5,
@@ -918,105 +944,12 @@
       "id": "2026-12-04-ab3c40bee970014854e5",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-03T20:26:00Z",
       "latest_published_at": "2026-12-04T00:23:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 6
-    },
-    {
-      "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - IndyStar",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFd5T256TWZ6Y1N5TTdKZmVBWUI1ajNKVzBYMXVIcUxkWTdpVXk2blNESXFTVnU3VUFQc09DNHZiWjY1V3VmMEMxcnk2YXFqa0FOSDQxOHc2RTB3WVNHZFIyR09BOGN3YkJZaWVScDAxYmtOTGJRRTlENXJKWk5CdEo4c0F4emZWVTA1OU9NSGJ5amxvYk95TzY1UmtBaTlHVUMzLWZwakwyaTZ6WEFOSW5sMVc0X2h3SkRqc3Z5VE0zQXZSVHc?oc=5",
-      "summary": "Patent Filing for New Enterprise Development Using Artificial Intelligence IndyStar",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "IndyStar",
-      "publisher_url": "https://www.indystar.com",
-      "country": "US",
-      "published_at": "2026-12-03T21:34:05Z",
-      "lang": "en",
-      "t": "利用人工智能为新企业发展申请专利-IndyStar",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "Cincinnati Enquirer",
-        "EIN News",
-        "EIN Presswire",
-        "IndyStar",
-        "The Tennessean"
-      ],
-      "articles": [
-        {
-          "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - IndyStar",
-          "t": "利用人工智能为新企业发展申请专利-IndyStar",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFd5T256TWZ6Y1N5TTdKZmVBWUI1ajNKVzBYMXVIcUxkWTdpVXk2blNESXFTVnU3VUFQc09DNHZiWjY1V3VmMEMxcnk2YXFqa0FOSDQxOHc2RTB3WVNHZFIyR09BOGN3YkJZaWVScDAxYmtOTGJRRTlENXJKWk5CdEo4c0F4emZWVTA1OU9NSGJ5amxvYk95TzY1UmtBaTlHVUMzLWZwakwyaTZ6WEFOSW5sMVc0X2h3SkRqc3Z5VE0zQXZSVHc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.indystar.com",
-          "published_at": "2026-12-03T21:34:05Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "IndyStar"
-        },
-        {
-          "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - Cincinnati Enquirer",
-          "t": "利用人工智能为新企业发展申请专利----辛辛那提咨询商",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1lWS3Ezc0kwWmhyaENuN2l3djA5WmdjeDNTczN2R0JoWkRyVmp2WmdjS0pRT3pEaVJWZG1QRHpwWDZDM05meS1fLWZ2dlE3blhScHpjdjNyaDVkdDkxWVVIUXE1d093ZWpEd3FtTXliSndabEkwVE1NcFVrXzZlS21wTWUyeDVlZmswRVlIbFZJdXoxM0tmakVkTUtvbWhRWldHRDM0Q1JqYUo1MUpQYnNqQTljZ1VwcTFJRGZXeFlVdGJWV1VNag?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.cincinnati.com",
-          "published_at": "2026-12-03T21:30:42Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Cincinnati Enquirer"
-        },
-        {
-          "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - The Tennessean",
-          "t": "利用人工智能为新企业发展申请专利----Tennesean",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2NaRHBOUURtbUJTMFpqSjUzaWd6akhERkRybGZaMmtCeDZaS1FBV2t0Wk5UVmF6LTBtT1UyWHJLWFFuUmt4MXNLcFR0aDJ4LUs3V0JOZG50MXl5UEJfXzlPZWVvVHIyTFNidFZ4VXFGN09fYkRtOEVhd1JSckRaSzlLUWhodU5XWFFKT3gtTFh6dGxlNElfbnREVjVoS2V5b19Yb3BTVWlqcExRRkhRbm5LbFlyOW9keUpMaE9HZXVOT2h1ODdBVw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.tennessean.com",
-          "published_at": "2026-12-03T21:26:04Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Tennessean"
-        },
-        {
-          "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - EIN News",
-          "t": "利用人工智能为新企业发展申请专利-EIN新闻",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMTZxTmpEVVlsYjhCQmRkaVdOZWlLMlp0dVZDMUIyS3g4a19NMUVTMndZSWFCMGJNcFdjMWk0NEo1NTUzMldfMDVndlo2bWVRcjhqcHJlTlZEU0lWT09xdTNET1JhX1BaYkZkZmxlUWxxNDNzLUNpYll2NVY1RzE1QkgxN0JCVEFkcy1jZGxGbzhLcXNKX3R0YlFEMUhPeTdKRmJ6b09WRjZfSGs5bExHMVVsQWw4Rk0?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.einnews.com",
-          "published_at": "2026-12-03T14:30:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "EIN News"
-        },
-        {
-          "title": "Patent Filing for New Enterprise Development Using Artificial Intelligence - EIN Presswire",
-          "t": "利用人工智能为新企业发展申请专利-EIN新闻网",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFVpMDNuLVZkMFNCeU5IeFo5dmdsaWtWTFlKYm52THpXUlkwXzd4SU9kcExnUDRZWll6bGl2N2VuR1hOY1lCMzR5dVdSS0M4WG1VdzQyU05RajFlNFZyRVg3enR4TkQ3S1NhTW5JOHdTSWJfMmhnMG93SFZIYUFyeDVoX1NOMzBhQ1hLakFEb2dETVc1VndQbkxyUV9DVGF6ck53N0Q3VGRCY05zckRLdEdZam4wLWx3a2Z5V0FB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.einpresswire.com",
-          "published_at": "2026-12-03T14:30:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "EIN Presswire"
-        }
-      ],
-      "id": "2026-12-04-e886bb1eeb97befd2a5b",
-      "detail_path": "data/events/2026-12-04.json",
-      "first_seen_at": "2026-12-03T21:46:14Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
-      "first_published_at": "2026-12-03T14:30:00Z",
-      "latest_published_at": "2026-12-03T21:34:05Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 7
     },
     {
       "title": "我国新增16个国家先进制造业集群 - 中国科技网",
@@ -1091,12 +1024,12 @@
       "id": "2026-12-04-fe9994eefa6424b2a13c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T09:00:21Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T07:49:49Z",
       "latest_published_at": "2026-12-04T09:40:13Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "情暖大湾村 - 中国新闻网",
@@ -1171,23 +1104,23 @@
       "id": "2026-12-04-1f430e7d745b04d8e397",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:01:25Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-03T21:59:52Z",
       "latest_published_at": "2026-12-04T09:13:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
-      "title": "ゲーム記録・速報 - 2026/27／J1リーグ 第18節 vs.ＦＣ東京 | KAWASAKI FRONTALE - 川崎フロンターレ公式サイト",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45cTZDX0NpNXdzVnZHMXBaNlhUZWVmY3A4WllIU3V3X0hSRnowT0xkSE1iNFpkTHF2UERURlZpb1gzemVLdFlpUTZLaFIta2NCd2Z6ZE1leFYxSkJka2FiYmpLa0RROWdlQktPXzFVcw?oc=5",
-      "summary": "ゲーム記録・速報 - 2026/27／J1リーグ 第18節 vs.ＦＣ東京 | KAWASAKI FRONTALE 川崎フロンターレ公式サイト 【FC東京】『相手のゲーム』でも勝ち切る力…松橋監督が評価する勝負強さ「目線が一切ぶれてない」（中日スポーツ） Yahoo!ニュース サッカーJ1【FC東京－川崎】 [写真特集6/20] 毎日新聞 FC東京―川崎 前半、先制ゴールを決め、祝福されるFC東京・長倉（中央）＝MUFG国立 - 首位FC東京、川崎下す J1第18節第1日 - 写真・画像(1/1) 西日本新聞me 首位FC東京、川崎を下して3試合ぶりの白",
+      "title": "囲碁・新王座に福岡航太朗本因坊 一力遼王座破って二冠 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpWnlHYzY4endTM0I2QUd2RXM2VEV3R3luU2IyT2pxVW84M05YSTB3SjY3N29GN0RGNHNPSjdfRks4d2E2RmMyd1Njb1psaGZ2VXVEaVRWaDduOHJJNkNmZER4aEhfdlc3dlNnUw?oc=5",
+      "summary": "囲碁・新王座に福岡航太朗本因坊 一力遼王座破って二冠 日本経済新聞 囲碁、福岡が王座奪取し二冠に 大分合同新聞 囲碁、福岡が王座奪取し二冠に 一力は一冠後退 岩手日報 【囲碁王座戦】ハタチの福岡航太朗本因坊が王座も奪い２冠に 一力遼５冠から無冠のピンチ 日刊スポーツ 福岡航太朗本因坊が王座初奪取 20歳11カ月で2冠達成 囲碁・王座戦第4局（写真・画像 1/1） 産経ニュース",
       "source": "Google News 日本",
       "category": "头条",
-      "publisher": "川崎フロンターレ公式サイト",
-      "publisher_url": "https://www.frontale.co.jp",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
       "country": "JP",
-      "published_at": "2026-12-04T09:02:46Z",
+      "published_at": "2026-12-04T08:22:10Z",
       "lang": "ja",
       "t": "版权所有。",
       "source_count": 4,
@@ -1263,12 +1196,12 @@
       "id": "2026-12-04-be34262423e7205e3809",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T08:16:07Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-03T21:00:00Z",
       "latest_published_at": "2026-12-04T09:02:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "AI破解风险导致加密资产价格暴跌 - 中国科技网",
@@ -1343,12 +1276,12 @@
       "id": "2026-12-04-118d2563d440684fa8a9",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T05:31:09Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T01:41:39Z",
       "latest_published_at": "2026-12-04T05:25:11Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津 - 习近平外交思想和新时代中国外交",
@@ -1435,12 +1368,12 @@
       "id": "2026-12-04-02fdcbfc836d6e9dd3e4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T01:45:58Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-03T04:08:56Z",
       "latest_published_at": "2026-12-04T00:45:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "黄仁勋出席美国参议院听证会 - 中国新闻网",
@@ -1515,12 +1448,12 @@
       "id": "2026-12-04-9c3aecbddbd073f9b726",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:31:26Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-03T16:32:30Z",
       "latest_published_at": "2026-12-03T23:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
@@ -1595,12 +1528,12 @@
       "id": "2026-12-04-e232812fb577b8d0031c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-03T22:09:00Z",
       "latest_published_at": "2026-12-03T22:58:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” - 上观新闻",
@@ -1675,12 +1608,12 @@
       "id": "2026-12-04-43b2af91f47ac4916a3f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:16:21Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-03T14:43:30Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness - The Globe and Mail",
@@ -1755,12 +1688,12 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "Niedriger Vitamin-D-Spiegel oft nur im Sommer ein Warnsignal - Biermann Medizin",
@@ -1822,12 +1755,12 @@
       "id": "2026-12-04-26dc170579ce34bfd95c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T12:46:11Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T03:03:12Z",
       "latest_published_at": "2026-12-04T12:39:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "洽谈金额超7000亿元！2026深圳全球招商大会举办 - Sohu",
@@ -1889,12 +1822,12 @@
       "id": "2026-12-04-9f18acd37698ed83b6a9",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:31:28Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T06:36:00Z",
       "latest_published_at": "2026-12-04T11:41:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "俄一核研究中心发生“紧急情况”致5人死亡，火灾已被扑灭 - Sohu",
@@ -1956,12 +1889,12 @@
       "id": "2026-12-04-729982c28dde728fe4c0",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:46:13Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T08:57:48Z",
       "latest_published_at": "2026-12-04T09:44:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "尹锡悦涉“无人机事件”案二审被判有期徒刑23年 - 新华网客户端",
@@ -2023,9 +1956,76 @@
       "id": "2026-12-04-d7c031dfa37eadb69a34",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:01:25Z",
-      "last_ranked_at": "2026-12-04T14:16:20Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
       "first_published_at": "2026-12-04T07:13:06Z",
       "latest_published_at": "2026-12-04T09:42:48Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "写在中老铁路开通运营五周年之际 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15R01NQlJ6X2RjRTRxQVdXSkYtVW05djAtVUZDMmJxRUh3OHEzZ09NX1YyQ3ZRblJzSG1LYXh5VnlUSlZ5R2JnQ19TeC0zNnJMWjBkYVp4aHFGZVhfd3pFQXF5bWZCLTlxMl8xSTZ4cU92Zw?oc=5",
+      "summary": "写在中老铁路开通运营五周年之际 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-04T09:16:19Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "军网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "写在中老铁路开通运营五周年之际 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15R01NQlJ6X2RjRTRxQVdXSkYtVW05djAtVUZDMmJxRUh3OHEzZ09NX1YyQ3ZRblJzSG1LYXh5VnlUSlZ5R2JnQ19TeC0zNnJMWjBkYVp4aHFGZVhfd3pFQXF5bWZCLTlxMl8xSTZ4cU92Zw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-04T09:16:19Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "写在中老铁路开通运营五周年之际 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNaDhqWl9UXy1mUVh6MFdESzIxMVFCLW5OYmZhUXBIbHFyNDRtYmFkanM1anE3UFlxSjF1YUVZNENpb3R3OUxTRUFLRTBTZXNhXzQxSE42cU1jc2JvRVJwNXk3V1MtUUhhMkFJUWFDTFNTUWpNa1VoUkFOZGZJUW8?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-03T23:25:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "大道越山河 友谊联万家——写在中老铁路开通运营五周年之际 - 军网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtRWVQRVdCSXBnTkVPbXE4dk5JWUxWUV9QclNmT2pnazBRNS1hcUx4dzZuRHBpa1ExZ1VLSGEyNlQ5SzF4WjA4RlRNS3c3cTN1MEE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.81.cn",
+          "published_at": "2026-12-03T14:35:25Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "军网"
+        }
+      ],
+      "id": "2026-12-04-694db0df646e7cbae389",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-04T10:16:04Z",
+      "last_ranked_at": "2026-12-04T14:31:24Z",
+      "first_published_at": "2026-12-03T14:35:25Z",
+      "latest_published_at": "2026-12-04T09:16:19Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
