@@ -75,7 +75,7 @@
       "id": "2026-12-05-2de1560e5a18b3b090ff",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T20:46:22Z",
+      "last_ranked_at": "2026-12-04T21:01:32Z",
       "first_published_at": "2026-12-04T13:30:41Z",
       "latest_published_at": "2026-12-04T18:21:13Z",
       "total_article_count": 4,
@@ -207,7 +207,7 @@
       "id": "2026-12-05-ae11f31c950f8cc2a03f",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T20:46:22Z",
+      "last_ranked_at": "2026-12-04T21:01:32Z",
       "first_published_at": "2026-12-04T12:56:00Z",
       "latest_published_at": "2026-12-04T12:57:43Z",
       "total_article_count": 8,
@@ -287,7 +287,7 @@
       "id": "2026-12-05-ef7660d9f7e28d0195cd",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T17:01:20Z",
-      "last_ranked_at": "2026-12-04T20:46:22Z",
+      "last_ranked_at": "2026-12-04T21:01:32Z",
       "first_published_at": "2026-12-04T16:00:03Z",
       "latest_published_at": "2026-12-04T16:48:14Z",
       "total_article_count": 4,
@@ -421,12 +421,12 @@
       "id": "2026-12-05-f0ca206ded6d7f86f08d",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T18:16:10Z",
-      "last_ranked_at": "2026-12-04T20:46:22Z",
+      "last_ranked_at": "2026-12-04T21:01:32Z",
       "first_published_at": "2026-12-04T16:26:31Z",
       "latest_published_at": "2026-12-04T16:34:35Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-05-36cbe76ef6808db080e6": {
       "title": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster - HPCwire",
@@ -504,7 +504,7 @@
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
       "country": "US",
-      "published_at": "2026-12-04T17:07:44Z",
+      "published_at": "2026-12-04T17:23:16Z",
       "lang": "en",
       "t": "Charles国王和技术巨头提出了以人为本的AI原则 - 路透社",
       "source_count": 3,
@@ -555,12 +555,12 @@
       "id": "2026-12-05-6f7943914a010d6198d7",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T20:01:24Z",
-      "last_ranked_at": "2026-12-04T20:46:22Z",
+      "last_ranked_at": "2026-12-04T21:01:32Z",
       "first_published_at": "2026-12-04T12:35:00Z",
       "latest_published_at": "2026-12-04T17:23:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-05-adeb8a474e7355f394f1": {
       "title": "AI advances raise new concerns about encryption and personal data security - WAPT",
@@ -622,12 +622,12 @@
       "id": "2026-12-05-adeb8a474e7355f394f1",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T20:31:22Z",
-      "last_ranked_at": "2026-12-04T20:46:22Z",
+      "last_ranked_at": "2026-12-04T21:01:32Z",
       "first_published_at": "2026-12-04T19:44:00Z",
       "latest_published_at": "2026-12-04T19:49:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-05-40b59ac23263f01cabe6": {
       "title": "今夜起大范围雨雪就来了，暴雨暴雪强对流冻雨冰粒扎堆上线 - 华龙网",
@@ -689,13 +689,80 @@
       "id": "2026-12-05-40b59ac23263f01cabe6",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T20:31:22Z",
-      "last_ranked_at": "2026-12-04T20:46:22Z",
+      "last_ranked_at": "2026-12-04T21:01:32Z",
       "first_published_at": "2026-12-04T10:12:46Z",
       "latest_published_at": "2026-12-04T14:32:31Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-05-677e15b62b022f96dca5": {
+      "title": "视频丨教育部：我国基础教育总体达到世界高收入国家平均水平 - 中国日报网",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51NnVZZVZCaFZDdnpfNU9ubG4wcHRfaHY0aTNleUxVclgyN3JjX2llcmRWVE1ZZWRDa210REFXX0VwbWRvLVN1WlFfMk82Nk9XdUt2RDlua0RicFNTQjNiX0RXaFk4b1pBWm4tYWU3ZGVlWm14bk02WGlVcE4?oc=5",
+      "summary": "视频丨教育部：我国基础教育总体达到世界高收入国家平均水平 中国日报网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国日报网",
+      "publisher_url": "https://cn.chinadaily.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-04T14:04:41Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "中国日报网",
+        "央视网"
+      ],
+      "articles": [
+        {
+          "title": "视频丨教育部：我国基础教育总体达到世界高收入国家平均水平 - 中国日报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51NnVZZVZCaFZDdnpfNU9ubG4wcHRfaHY0aTNleUxVclgyN3JjX2llcmRWVE1ZZWRDa210REFXX0VwbWRvLVN1WlFfMk82Nk9XdUt2RDlua0RicFNTQjNiX0RXaFk4b1pBWm4tYWU3ZGVlWm14bk02WGlVcE4?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://cn.chinadaily.com.cn",
+          "published_at": "2026-12-04T14:04:41Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国日报网"
+        },
+        {
+          "title": "教育部：我国基础教育总体达到世界高收入国家平均水平 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wVDdtVGtLa3I5aEwzQ0hMUTFaYXNFa1daWW9XZkhXYW9HQmM2SEZRbHVPdS1qd1dlY3Q4ZlhmanR2MWR3MEFDYXlaNTFkQTlYdUFrRE9vTGw4Nm9vOVJkcktQVTZETmcwV1E?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-04T02:42:08Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "教育部：我国基础教育总体达到世界高收入国家平均水平 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzNGdUUTRrcE1GWks3VWtwNUdETFhfTmUteHUtTzRYNEFCWTFJN01EaUtJMVJia0VNXzdCZ2YxRmhjN0VpRHE4dGVmMGRrdS1yVzFBbDh5UnR2Yi1HS0p4NHJTQVNSbDRZS3l5ZVY5dG9SbFFEakVBUw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-04T02:17:31Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        }
+      ],
+      "id": "2026-12-05-677e15b62b022f96dca5",
+      "detail_path": "data/events/2026-12-05.json",
+      "first_seen_at": "2026-12-04T21:01:32Z",
+      "last_ranked_at": "2026-12-04T21:01:32Z",
+      "first_published_at": "2026-12-04T02:17:31Z",
+      "latest_published_at": "2026-12-04T14:04:41Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
     }
   },
-  "updated_at": "2026-12-04T20:46:22Z"
+  "updated_at": "2026-12-04T21:01:32Z"
 }
