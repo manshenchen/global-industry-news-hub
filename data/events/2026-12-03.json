@@ -692,7 +692,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-04T01:31:07Z",
+      "last_ranked_at": "2026-12-04T01:45:58Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 31,
@@ -3406,12 +3406,12 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-04T01:31:07Z",
+      "last_ranked_at": "2026-12-04T01:45:58Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-03T10:07:30Z",
       "total_article_count": 16,
       "total_source_count": 16,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-03-19aad213d60719149e5e": {
       "title": "新央企来了！国务院国资委：组建中国特种化工集团 - 南方网",
@@ -4020,12 +4020,12 @@
       "id": "2026-12-03-1da74118f7b8761f6cc4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T03:16:18Z",
-      "last_ranked_at": "2026-12-04T01:31:07Z",
+      "last_ranked_at": "2026-12-04T01:45:58Z",
       "first_published_at": "2026-12-03T00:30:43Z",
       "latest_published_at": "2026-12-03T10:10:15Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-03-e0b5072242d7211ed54a": {
       "title": "NH Legislators Seek to Regulate AI One Issue at a Time - Business NH Magazine",
@@ -4161,26 +4161,39 @@
       "rank": 20
     },
     "2026-12-03-6465bba60d44849f2802": {
-      "title": "央行：进一步完善人工智能企业融资支持体系 - 中国科技网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MNTZvV0ZtQm9BZDZaV0VvMFU0TmRlRmsxOS05bWhKVjNiMGNQV193QnViTTdhNWVOTG5XUXdOc1hKNW44OHF1RC1KV0tVMWZEUTZpVWc3QnZzMlN5WDhJOGxTaXppalZIZEZNRGJvR08?oc=5",
-      "summary": "央行：进一步完善人工智能企业融资支持体系 中国科技网 央行：将进一步完善人工智能企业融资支持体系 经济频道 潘功胜：全球AI产业链高度关联 金融风险跨境传染需警惕 财新 潘功胜：中国经济展现出强劲韧性和活力 新浪网 央行行长：进一步完善人工智能企业融资支持体系 观察者网",
+      "title": "进一步完善人工智能企业融资支持体系 - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BSkhoN3ZtY2FNMFhFZWVYczNXX2tob090T0NLY1hheF9mOHRYUmp3UzJGZjVfSl90alRQU0RTbVZqSVItM3dVYTh6MEJ3ZzdLTUNXNVRRNXZXRklPSmpYY2RUMmdTVVdnZWgtRUxmUnZSdw?oc=5",
+      "summary": "进一步完善人工智能企业融资支持体系 中国经济网 潘功胜：全球AI产业链高度关联 金融风险跨境传染需警惕 财新 央行今日开展8000亿元买断式逆回购操作；潘功胜：进一步完善人工智能企业融资支持体系 同花顺 潘功胜：进一步完善人工智能企业融资支持体系 凤凰网 潘功胜：央行将坚持实施适度宽松的货币政策 新浪网",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "中国科技网",
-      "publisher_url": "https://www.stdaily.com",
+      "publisher": "中国经济网",
+      "publisher_url": "http://finance.ce.cn",
       "country": "CN",
-      "published_at": "2026-12-03T07:30:49Z",
+      "published_at": "2026-12-03T23:13:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "中国科技网",
+        "中国经济网",
         "人民网财经",
         "央广网",
         "央广财经"
       ],
       "articles": [
+        {
+          "title": "进一步完善人工智能企业融资支持体系 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BSkhoN3ZtY2FNMFhFZWVYczNXX2tob090T0NLY1hheF9mOHRYUmp3UzJGZjVfSl90alRQU0RTbVZqSVItM3dVYTh6MEJ3ZzdLTUNXNVRRNXZXRklPSmpYY2RUMmdTVVdnZWgtRUxmUnZSdw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.ce.cn",
+          "published_at": "2026-12-03T23:13:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国经济网"
+        },
         {
           "title": "央行：进一步完善人工智能企业融资支持体系 - 中国科技网",
           "t": "",
@@ -4233,12 +4246,12 @@
       "id": "2026-12-03-6465bba60d44849f2802",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T07:46:15Z",
-      "last_ranked_at": "2026-12-04T01:31:07Z",
+      "last_ranked_at": "2026-12-04T01:45:58Z",
       "first_published_at": "2026-12-03T02:18:03Z",
-      "latest_published_at": "2026-12-03T07:30:49Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 13
+      "latest_published_at": "2026-12-03T23:13:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 2
     },
     "2026-12-03-8ca0e4c8c240ce4a8e9c": {
       "title": "国际乒联混团世界杯：中国队力克法国队取得六连胜 - 新华网客户端",
@@ -4581,12 +4594,12 @@
       "id": "2026-12-03-b57aa34e0772e8347a17",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T10:16:04Z",
-      "last_ranked_at": "2026-12-04T01:31:07Z",
+      "last_ranked_at": "2026-12-04T01:45:58Z",
       "first_published_at": "2026-12-03T09:21:00Z",
       "latest_published_at": "2026-12-03T09:37:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-03-9a4a2028e52b451dc5a8": {
       "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判有期徒刑5年 - Sohu",
@@ -4741,12 +4754,12 @@
       "id": "2026-12-03-5cb041fd2c8259b030f3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T12:16:17Z",
-      "last_ranked_at": "2026-12-04T01:31:07Z",
+      "last_ranked_at": "2026-12-04T01:45:58Z",
       "first_published_at": "2026-12-03T07:46:00Z",
       "latest_published_at": "2026-12-03T08:16:29Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-03-732b40e213e3aaab1f32": {
       "title": "外交部：中方对于美国对华出口芯片管制的立场是一贯的 - 观察者网",
@@ -5022,13 +5035,13 @@
       "id": "2026-12-03-12ca17196cd2d78dd1af",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T15:46:08Z",
-      "last_ranked_at": "2026-12-04T01:31:07Z",
+      "last_ranked_at": "2026-12-04T01:45:58Z",
       "first_published_at": "2026-12-03T10:58:00Z",
       "latest_published_at": "2026-12-03T14:58:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-04T01:31:07Z"
+  "updated_at": "2026-12-04T01:45:58Z"
 }
