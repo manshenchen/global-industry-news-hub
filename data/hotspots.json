@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:46:10Z",
+  "updated_at": "2026-12-04T01:02:02Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -391,7 +391,7 @@
       "id": "2026-12-03-47eeb90247297bb61b27",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T16:03:37Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-02T01:29:44Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 31,
@@ -484,7 +484,7 @@
       "id": "2026-12-04-e886bb1eeb97befd2a5b",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:46:14Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T14:30:00Z",
       "latest_published_at": "2026-12-03T21:34:05Z",
       "total_article_count": 5,
@@ -709,7 +709,7 @@
       "id": "2026-12-03-31d9d577c209c04338ff",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-02T21:01:33Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-02T20:02:01Z",
       "latest_published_at": "2026-12-03T10:07:30Z",
       "total_article_count": 16,
@@ -802,12 +802,92 @@
       "id": "2026-12-03-5cb041fd2c8259b030f3",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T12:16:17Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T07:46:00Z",
       "latest_published_at": "2026-12-03T08:16:29Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 4
+    },
+    {
+      "title": "黄仁勋出席美国参议院听证会 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96ZVFJYmFJdkR2ek52SEhFY3ZfVDZhSlB4eDA1Wm5IQU5ZNGdPaWVRU1MxSi11cktLcXFJaGRZOXhuSV8wNVFLNG1tRHFCMmF2VDJwd0xDS0V6aVNPZm5JTkNOWUlhanQx?oc=5",
+      "summary": "黄仁勋出席美国参议院听证会 中国新闻网 英伟达CEO黄仁勋出席参议院公开听证，参议员：如果先进芯片正流向中国“那扇门就必须关上” 美国之音 再赴美国会，黄仁勋否认婚外情泄密 观察者网 美国鹰派议员“来劲了”，随他们折腾吧 新浪新闻_手机新浪网 中方回应 “黄仁勋承认运芯片到中国”：当事人至今没这么说过！ 驱动之家",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-03T23:04:06Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "中国新闻网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "黄仁勋出席美国参议院听证会 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96ZVFJYmFJdkR2ek52SEhFY3ZfVDZhSlB4eDA1Wm5IQU5ZNGdPaWVRU1MxSi11cktLcXFJaGRZOXhuSV8wNVFLNG1tRHFCMmF2VDJwd0xDS0V6aVNPZm5JTkNOWUlhanQx?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-03T23:04:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "黄仁勋出席美国参议院听证会 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGVqdkdDeXYtVUloXzBDUWw4c2tDTGRPVEV1TFkwOThnc2VfeElNTU83YjNNdW5ucEtsSzRSLV92OEVNSzY2MTZpNXRuSzg3cnBNWkR3X2NrNmRGMWxHbXhhWFZFaHF4djZWSG5Zbm0tRl9qV0ljcEQxek1zNGdxY19KSHkzUmtockNLQVREM001LWpjbnhLYXRB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-03T16:36:28Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "黄仁勋出席美国参议院听证会 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CMVRWU2QwLUFSeGRHZzZLd1RCNUJJZjN4T2w5WWtEUjJyMzVXQ0tzY0xYZ19qNE9sRmg1ZjRHUjk3cHBGVVMwd2Qza2dQM0dibThmUW1xSEtLV0w5LVlxREt5YWJrc3VGYWlKTlJHQk5Qc0lab0tYQi1WTVRWaHc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-03T16:32:30Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "黄仁勋出席美国参议院听证会 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45T3BLZWlJTmdoc0pBVWpiNElwTGk5MTdOWHpNS0FUMmkwMEdCa2NRRG1RQXBHSnBOcnF4d3NybHBVNThJVkhJeVVZUHQtVTU3VmhQTUNKS0ZjU2ZUZ3U5Tg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-03T16:29:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-04-9c3aecbddbd073f9b726",
+      "detail_path": "data/events/2026-12-04.json",
+      "first_seen_at": "2026-12-03T19:31:26Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
+      "first_published_at": "2026-12-03T16:29:00Z",
+      "latest_published_at": "2026-12-03T23:04:06Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     {
       "title": "Matthew Eric Completes Sci-Fi Horror Feature Dr. Alzheimer's, Exploring the Dark Intersection of Artificial Intelligence - Detroit Free Press",
@@ -882,12 +962,12 @@
       "id": "2026-12-04-e232812fb577b8d0031c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T22:09:00Z",
       "latest_published_at": "2026-12-03T22:58:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉” - 上观新闻",
@@ -962,12 +1042,12 @@
       "id": "2026-12-04-43b2af91f47ac4916a3f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T21:16:21Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T14:43:30Z",
       "latest_published_at": "2026-12-03T19:50:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Here's Every Artificial Intelligence (AI) Stock and Private Investment Owned by Leopold Aschenbrenner's Situational Awareness - The Globe and Mail",
@@ -1042,12 +1122,12 @@
       "id": "2026-12-04-c4e103b2d01bf036769f",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:31:16Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T16:15:01Z",
       "latest_published_at": "2026-12-03T16:35:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Pope Leo XIV urges Nobel laureates to ensure AI becomes 'an instrument of peace' - Detroit Catholic",
@@ -1134,12 +1214,12 @@
       "id": "2026-12-04-7bc2299b66d7026ff83e",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T16:31:17Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-02T19:52:44Z",
       "latest_published_at": "2026-12-03T16:32:45Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Tech giants issue urgent call to upgrade encryption systems as cybersecurity fears mount - NBC Connecticut",
@@ -1214,12 +1294,12 @@
       "id": "2026-12-03-12ca17196cd2d78dd1af",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T15:46:08Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T10:58:00Z",
       "latest_published_at": "2026-12-03T14:58:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Employers want workers who can use AI but think for themselves: Lumina, Gallup survey - KTVL",
@@ -1354,12 +1434,12 @@
       "id": "2026-12-03-1da74118f7b8761f6cc4",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T03:16:18Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T00:30:43Z",
       "latest_published_at": "2026-12-03T10:10:15Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Tech GAC, Connecting the World: The 2026 Global Artificial Intelligence Manufacturing and Electronics Expo Showcases GAC's World-Class Smart Manufacturing Quality - The Globe and Mail",
@@ -1434,12 +1514,12 @@
       "id": "2026-12-03-b57aa34e0772e8347a17",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T10:16:04Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T09:21:00Z",
       "latest_published_at": "2026-12-03T09:37:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "央行：进一步完善人工智能企业融资支持体系 - 中国科技网",
@@ -1514,12 +1594,12 @@
       "id": "2026-12-03-6465bba60d44849f2802",
       "detail_path": "data/events/2026-12-03.json",
       "first_seen_at": "2026-12-03T07:46:15Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T02:18:03Z",
       "latest_published_at": "2026-12-03T07:30:49Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "国际油价3日显著下跌 - 央广网",
@@ -1581,12 +1661,12 @@
       "id": "2026-12-04-ab3c40bee970014854e5",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:16:15Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T20:31:19Z",
       "latest_published_at": "2026-12-03T22:47:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "‘A tool in human hands’: 4 US bishops reflect on AI, with insights from the faithful - The Leaven Catholic Newspaper",
@@ -1648,12 +1728,12 @@
       "id": "2026-12-04-da159778c8348dc87d58",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:01:23Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T13:10:30Z",
       "latest_published_at": "2026-12-03T18:48:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Her boyfriend is addicted to AI, and it’s ruining their relationship - WESH",
@@ -1715,12 +1795,12 @@
       "id": "2026-12-04-9dc60ca26671aa2cc27a",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T18:31:16Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T17:18:00Z",
       "latest_published_at": "2026-12-03T17:18:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署 - 中国新闻网",
@@ -1782,12 +1862,12 @@
       "id": "2026-12-04-bdba6b2cd8732871a2cd",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T23:31:22Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T09:22:00Z",
       "latest_published_at": "2026-12-03T16:47:46Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "外交部：日方应立即停止一切侵权挑衅举动 - 中国新闻网",
@@ -1849,76 +1929,9 @@
       "id": "2026-12-04-37dd54b1413b4133bf85",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T19:16:17Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T07:21:00Z",
       "latest_published_at": "2026-12-03T16:47:36Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 17
-    },
-    {
-      "title": "黄仁勋出席美国参议院听证会 - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGVqdkdDeXYtVUloXzBDUWw4c2tDTGRPVEV1TFkwOThnc2VfeElNTU83YjNNdW5ucEtsSzRSLV92OEVNSzY2MTZpNXRuSzg3cnBNWkR3X2NrNmRGMWxHbXhhWFZFaHF4djZWSG5Zbm0tRl9qV0ljcEQxek1zNGdxY19KSHkzUmtockNLQVREM001LWpjbnhLYXRB?oc=5",
-      "summary": "黄仁勋出席美国参议院听证会 新华网客户端 黄仁勋再赴国会出席听证，誓言会将事件查个“水落石出” 美国之音 美国鹰派议员“来劲了”，随他们折腾吧 新浪新闻_手机新浪网 黄仁勋现身英伟达GTC大会：身着Dior夹克，调侃“两周没见到英伟达了” 凤凰网 黄仁勋现身GTC背后 太空算力账本比芯片更难算 同花顺",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新华网客户端",
-      "publisher_url": "https://app.xinhuanet.com",
-      "country": "CN",
-      "published_at": "2026-12-03T16:36:28Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "ThePaper.cn",
-        "新华网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "黄仁勋出席美国参议院听证会 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGVqdkdDeXYtVUloXzBDUWw4c2tDTGRPVEV1TFkwOThnc2VfeElNTU83YjNNdW5ucEtsSzRSLV92OEVNSzY2MTZpNXRuSzg3cnBNWkR3X2NrNmRGMWxHbXhhWFZFaHF4djZWSG5Zbm0tRl9qV0ljcEQxek1zNGdxY19KSHkzUmtockNLQVREM001LWpjbnhLYXRB?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-03T16:36:28Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "黄仁勋出席美国参议院听证会 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CMVRWU2QwLUFSeGRHZzZLd1RCNUJJZjN4T2w5WWtEUjJyMzVXQ0tzY0xYZ19qNE9sRmg1ZjRHUjk3cHBGVVMwd2Qza2dQM0dibThmUW1xSEtLV0w5LVlxREt5YWJrc3VGYWlKTlJHQk5Qc0lab0tYQi1WTVRWaHc?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-03T16:32:30Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "黄仁勋出席美国参议院听证会 - ThePaper.cn",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45T3BLZWlJTmdoc0pBVWpiNElwTGk5MTdOWHpNS0FUMmkwMEdCa2NRRG1RQXBHSnBOcnF4d3NybHBVNThJVkhJeVVZUHQtVTU3VmhQTUNKS0ZjU2ZUZ3U5Tg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.thepaper.cn",
-          "published_at": "2026-12-03T16:29:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "ThePaper.cn"
-        }
-      ],
-      "id": "2026-12-04-9c3aecbddbd073f9b726",
-      "detail_path": "data/events/2026-12-04.json",
-      "first_seen_at": "2026-12-03T19:31:26Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
-      "first_published_at": "2026-12-03T16:29:00Z",
-      "latest_published_at": "2026-12-03T16:36:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
@@ -1983,7 +1996,7 @@
       "id": "2026-12-04-43ea7597fbac81908d4d",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:16:22Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T07:47:00Z",
       "latest_published_at": "2026-12-03T14:14:11Z",
       "total_article_count": 3,
@@ -2050,7 +2063,7 @@
       "id": "2026-12-04-f834352922cdab274af6",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-03T17:01:46Z",
-      "last_ranked_at": "2026-12-04T00:46:10Z",
+      "last_ranked_at": "2026-12-04T01:02:02Z",
       "first_published_at": "2026-12-03T14:00:00Z",
       "latest_published_at": "2026-12-03T14:00:00Z",
       "total_article_count": 3,
