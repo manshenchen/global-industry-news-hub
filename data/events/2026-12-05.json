@@ -62,12 +62,12 @@
       "id": "2026-12-05-2de1560e5a18b3b090ff",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T16:46:11Z",
+      "last_ranked_at": "2026-12-04T17:01:20Z",
       "first_published_at": "2026-12-04T13:30:41Z",
       "latest_published_at": "2026-12-04T16:13:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-05-ae11f31c950f8cc2a03f": {
       "title": "Risiko für Hodenkrebs: Expertengruppe: Cannabis ist wahrscheinlich krebserregend - Tagesspiegel",
@@ -129,13 +129,80 @@
       "id": "2026-12-05-ae11f31c950f8cc2a03f",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T16:46:11Z",
+      "last_ranked_at": "2026-12-04T17:01:20Z",
       "first_published_at": "2026-12-04T12:56:00Z",
       "latest_published_at": "2026-12-04T12:57:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
+    },
+    "2026-12-05-ef7660d9f7e28d0195cd": {
+      "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdklwUU11WDRaMlJFUFN0eFpJdWZFUnhyc2laWmJXOVdoUjA3ejh1a3plc19VbTNReHRwR0ZVM2lnaHJ1U0ZtZ0duTXFYb24yY1ZnZDN2MjVuMC1kTE9Idm83UjRCN0dLLWdWcUpQUUFtcjE5ejdtU1NOclRKeDA0VGtkTl9ZYUtwcGtPRmpBeDc0Z0JINmtqckloMHJoQQ?oc=5",
+      "summary": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 Yahoo Finance",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Yahoo Finance",
+      "publisher_url": "https://finance.yahoo.com",
+      "country": "US",
+      "published_at": "2026-12-04T16:20:03Z",
+      "lang": "en",
+      "t": "2 人工智能(AI) 芯片股票在2027年之前买到手握——雅虎金融",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Nasdaq",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - Yahoo Finance",
+          "t": "2 人工智能(AI) 芯片股票在2027年之前买到手握——雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdklwUU11WDRaMlJFUFN0eFpJdWZFUnhyc2laWmJXOVdoUjA3ejh1a3plc19VbTNReHRwR0ZVM2lnaHJ1U0ZtZ0duTXFYb24yY1ZnZDN2MjVuMC1kTE9Idm83UjRCN0dLLWdWcUpQUUFtcjE5ejdtU1NOclRKeDA0VGtkTl9ZYUtwcGtPRmpBeDc0Z0JINmtqckloMHJoQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-04T16:20:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - Nasdaq",
+          "t": "2 人工智能(AI)芯片股票在2027年之前买下手掌-Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEJpelc3UkNOSDZVLUdIXzZHNkMtMjdkSWxpQ1h2X1JOUDFiLXI5LUtlU3pjbFYwVzlhUXJ1SnZXV2pzZDlVU2N0dnM3RTJPYkVLWnVOcHNHd2dmYmdQRzNWOUIzc3BZbmVGejV2YllBV0R6THZnbW4yVkUyWDJtT1hEN2pOTi1tZkJGamxpOFNPUHNEY055UGRLYUw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-04T16:20:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - The Motley Fool",
+          "t": "2 人工智能(AI) Chip stocks to Buy Hand Over Fist before 2027 - Motley Fool(英语:The Motley Fool) 互联网档案馆的存檔,存档日期2013-12-20.",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2tDN0NlWF93VFM3OG1hbnEzdVc1ZU9EQUt1RkxrX295MmpsQUZLLUtnOG15OWtnZHpjMF8xTThPT2JLTVB1TXJuUmNNTm10d1U5X3dDZzc1MThTRkZPbEZGb3dKN1I5RWZydWU4X1FnQjk1OTZWakFkLUNTWEtZa1VBNU5SZUN0S2llMDNMY2FfbUVXTmtDM0NvTE9tV282THdaeUZIS1llbTkyVG8zYl9HTFg4N1dE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-04T16:00:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-05-ef7660d9f7e28d0195cd",
+      "detail_path": "data/events/2026-12-05.json",
+      "first_seen_at": "2026-12-04T17:01:20Z",
+      "last_ranked_at": "2026-12-04T17:01:20Z",
+      "first_published_at": "2026-12-04T16:00:03Z",
+      "latest_published_at": "2026-12-04T16:20:03Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
     }
   },
-  "updated_at": "2026-12-04T16:46:11Z"
+  "updated_at": "2026-12-04T17:01:20Z"
 }
