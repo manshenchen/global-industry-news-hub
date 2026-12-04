@@ -62,12 +62,12 @@
       "id": "2026-12-05-2de1560e5a18b3b090ff",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T18:16:10Z",
+      "last_ranked_at": "2026-12-04T18:31:06Z",
       "first_published_at": "2026-12-04T13:30:41Z",
       "latest_published_at": "2026-12-04T16:13:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-05-ae11f31c950f8cc2a03f": {
       "title": "Risiko für Hodenkrebs: Expertengruppe: Cannabis ist wahrscheinlich krebserregend - Tagesspiegel",
@@ -81,9 +81,10 @@
       "published_at": "2026-12-04T12:57:29Z",
       "lang": "de",
       "t": "睾丸癌风险:专家组:大麻可能具有致癌性 - Tagesspiegel",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "General-Anzeiger Bonn",
         "Handelsblatt",
         "Tagesspiegel",
         "Westdeutsche Zeitung",
@@ -137,17 +138,29 @@
           "country": "DE",
           "category": "头条",
           "publisher": "Westdeutsche Zeitung"
+        },
+        {
+          "title": "Risiko für Hodenkrebs: Expertengruppe: Cannabis ist wahrscheinlich krebserregend - General-Anzeiger Bonn",
+          "t": "睾丸癌风险:专家组:大麻可能致癌-波恩通用-Anzeiger",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHZTWGtjek5PbHVEcWFwSERTZ3AtMGZ1czE3bjdpM0VBdzhjaFJHdHZMYm1QcExIbGlMOWpKY3hCdFU1a25HMEozblVKXy12M2doc2xtdFNoZkJFNWNCcWhOTXhKenpHdjNaVGQ5WDBmeWxMWGlrTW90VGVXdFpOUnhuNXNhc2RiWG9JRzRBb3BwT2JKaThpTElUWHljVEVNbEpDMnhfYk5WOVJYbVcxdDdBYzBIRFEyRGR1ZlBuWQ?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://ga.de",
+          "published_at": "2026-12-04T12:56:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "General-Anzeiger Bonn"
         }
       ],
       "id": "2026-12-05-ae11f31c950f8cc2a03f",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T16:31:23Z",
-      "last_ranked_at": "2026-12-04T18:16:10Z",
+      "last_ranked_at": "2026-12-04T18:31:06Z",
       "first_published_at": "2026-12-04T12:56:00Z",
       "latest_published_at": "2026-12-04T12:57:29Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 9
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     },
     "2026-12-05-ef7660d9f7e28d0195cd": {
       "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - WEEX",
@@ -222,12 +235,12 @@
       "id": "2026-12-05-ef7660d9f7e28d0195cd",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T17:01:20Z",
-      "last_ranked_at": "2026-12-04T18:16:10Z",
+      "last_ranked_at": "2026-12-04T18:31:06Z",
       "first_published_at": "2026-12-04T16:00:03Z",
       "latest_published_at": "2026-12-04T16:48:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-05-460fcba8dd087ced40e6": {
       "title": "单板大跳台世界杯北京站：苏翊鸣领衔四名中国选手晋级决赛 - 新华网客户端",
@@ -356,13 +369,80 @@
       "id": "2026-12-05-f0ca206ded6d7f86f08d",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T18:16:10Z",
-      "last_ranked_at": "2026-12-04T18:16:10Z",
+      "last_ranked_at": "2026-12-04T18:31:06Z",
       "first_published_at": "2026-12-04T16:26:31Z",
       "latest_published_at": "2026-12-04T16:34:35Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
+    },
+    "2026-12-05-36cbe76ef6808db080e6": {
+      "title": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster - HPCwire",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkhrZzRtVGQ0VXZjSHZoMXgyNTE0eWtvZlQ0a2QwXzBmVkFWY3Q0XzZrdVJKUkNnSzU3ZXNIXy1PNFVDb0FudFpPbmROWUcyR015VFhFM3R5V0hjTHl6RGhQLXNSLXNna3JQRDk5T2l3RXY0TjV0WXEwN0diaDh3VUZIbTZoNkZ6WFZBNUR5a3RIczQ5T2Z5TXRXZ0pEckVJZ09nN0tMbTVRWnZXTWhCREtLSVluckQ2?oc=5",
+      "summary": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster HPCwire",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "HPCwire",
+      "publisher_url": "https://www.hpcwire.com",
+      "country": "US",
+      "published_at": "2026-12-04T18:23:49Z",
+      "lang": "en",
+      "t": "Chandra 团队使用机器学习描述宇宙图像",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "HPCwire",
+        "Newswise",
+        "Phys.org"
+      ],
+      "articles": [
+        {
+          "title": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster - HPCwire",
+          "t": "Chandra 团队使用机器学习描述宇宙图像",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkhrZzRtVGQ0VXZjSHZoMXgyNTE0eWtvZlQ0a2QwXzBmVkFWY3Q0XzZrdVJKUkNnSzU3ZXNIXy1PNFVDb0FudFpPbmROWUcyR015VFhFM3R5V0hjTHl6RGhQLXNSLXNna3JQRDk5T2l3RXY0TjV0WXEwN0diaDh3VUZIbTZoNkZ6WFZBNUR5a3RIczQ5T2Z5TXRXZ0pEckVJZ09nN0tMbTVRWnZXTWhCREtLSVluckQ2?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.hpcwire.com",
+          "published_at": "2026-12-04T18:23:49Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "HPCwire"
+        },
+        {
+          "title": "Chandra team uses machine learning to describe cosmic images faster - Phys.org",
+          "t": "Chandra团队使用机器学习来描述更快的宇宙图像 - Phys.org",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvUlR5N1NQSjItVUZ3X2Jta3BwN2hhNmxIRTlvdE5NNklmVU5BQnV3ZjFJV1ByeE9xQm42ZEJ5X1RqbXJUeWk3cVpxLTdRWUVEZWVWel9JMXU0T21FZFRXVDNvWlJ2VWZ2U1JMeVRpd3BrMTJ3d1h5bw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://phys.org",
+          "published_at": "2026-12-04T18:00:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Phys.org"
+        },
+        {
+          "title": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster | Newswise - Newswise",
+          "t": "Chandra 团队使用机器学习来描述宇宙图像 更快 QQ 新闻 - 新闻",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWI4YnlyQ25IMHRRaUhwVHpHYTUtYXhJZ1pwYlJEZVhZa3lLMkE2alhBN0NTVDVLVEpOSElkUTNoVzJIcDdSMVFKRldzVlo4WjlGSHlwVDYyc1l4NjlMcXRCbkloWU1qWlIwTDVSblI5S1pjaW9sVFIwOVl0U2ZfUWJLeVJUVGFSVXh6T2w3Z2FkNlAxSWhXejVWbGZJT2t0SmU00gGjAUFVX3lxTE9JYjhieXJDbkgwdFFpSHBUekdhNS1heElnWnBiUkRlWFlreUsyQTZqWEE3Q1NUNUtUSk5ISWRRM2hXMkhwN1IxUUpGV3NWWjhaOUZIeXBUNjJzWXg2OUxxdEJuSWhZTWpaUjBMNVJuUjlLWmNpb2xUUjA5WXRTZl9RYkt5UlRUYVJVeHpPbDdnYWQ2UDFJaFd6NVZsZklPa3RKZTQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.newswise.com",
+          "published_at": "2026-12-03T20:25:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Newswise"
+        }
+      ],
+      "id": "2026-12-05-36cbe76ef6808db080e6",
+      "detail_path": "data/events/2026-12-05.json",
+      "first_seen_at": "2026-12-04T18:31:06Z",
+      "last_ranked_at": "2026-12-04T18:31:06Z",
+      "first_published_at": "2026-12-03T20:25:00Z",
+      "latest_published_at": "2026-12-04T18:23:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 17
     }
   },
-  "updated_at": "2026-12-04T18:16:10Z"
+  "updated_at": "2026-12-04T18:31:06Z"
 }
