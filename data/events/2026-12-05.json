@@ -311,7 +311,7 @@
       "id": "2026-12-05-ef7660d9f7e28d0195cd",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T17:01:20Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-04T16:00:03Z",
       "latest_published_at": "2026-12-04T16:48:14Z",
       "total_article_count": 5,
@@ -978,7 +978,7 @@
       "id": "2026-12-05-40514b9b98fc7577d2c1",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-04T23:16:16Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-04T20:11:48Z",
       "latest_published_at": "2026-12-05T01:57:31Z",
       "total_article_count": 8,
@@ -1081,12 +1081,12 @@
       "id": "2026-12-05-7d4280b9af08415d1cd8",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T00:46:08Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-04T13:16:22Z",
       "latest_published_at": "2026-12-05T08:21:57Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 16
+      "rank": 18
     },
     "2026-12-05-8c1ad6d0ca5f7cbb71ff": {
       "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs - The Seattle Times",
@@ -1187,7 +1187,7 @@
       "id": "2026-12-05-8c1ad6d0ca5f7cbb71ff",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T00:46:08Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-04T23:19:50Z",
       "latest_published_at": "2026-12-05T03:42:12Z",
       "total_article_count": 6,
@@ -1360,7 +1360,7 @@
       "id": "2026-12-05-eb2408be9f79195a6148",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T02:16:14Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-04T23:17:00Z",
       "latest_published_at": "2026-12-04T23:17:00Z",
       "total_article_count": 6,
@@ -1440,7 +1440,7 @@
       "id": "2026-12-05-17452fb87923255e130f",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T02:46:01Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-04T23:34:00Z",
       "latest_published_at": "2026-12-05T02:12:00Z",
       "total_article_count": 4,
@@ -1507,12 +1507,12 @@
       "id": "2026-12-05-97c6ea6625e7a0179eee",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T03:16:08Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-04T23:05:00Z",
       "latest_published_at": "2026-12-05T03:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-05-8e26971dd6b1efe31721": {
       "title": "英法驻俄大使否认网传英法领导人通话记录真实性 - 自贡网",
@@ -1582,25 +1582,37 @@
       "rank": 20
     },
     "2026-12-05-0616b6036af2aa48d1fd": {
-      "title": "‘Untrue’: Mark Waugh dismisses former Australia teammate Stuart Law’s claims | Cricket - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVlqWUpyWm1Td3BJMWxCTXk3cXFIR2xvTm54anJNbmVmeVNUSVROZ0xYTDY1cXV1NEpJTGpoX3Nicmc5ZUFxYU9tV0Q1UlpvSHB0QnRMelJCNjZwQTlJMmVsQ3hnMDV6enp2XzRrN2ZNUEFwUHFfdU4tWm1RaloxZkdDUWlEdWY0N2I3VU81X2xuZGNJWEwzYndSMy1rZ3dYWUNPM0FGbllQbk9LdWkyaG4wM0ZTNW1jTzZmTUt5Q0x4UlBuYkhtc3dKNzdoQdIB0wFBVV95cUxNWFNmcFBRZGp4RkZKd0hWczlWSkVWVl9CMDFia01WdFc1aTFvR2FRWVNSb2MxR1JqMV9WYnUtMEgxWHJHUVNWbVk4Ul9STGpxcHp1Zlg1QWdXYmM3bDQ4ZlNmTEFDZkNrSDE1UWw4ZWwwaDdueFAxZzJNdzhJSkZHblZaeGEwdG0yWjFYNUktNVFPNFhGVmd2akVFem45ck5pQTdjSG9PUWpFSWVlWGNtMnNPVzIwaVItN1BaNHNZRkU1SVhJemM0STBtZTVEWjl6S01N?oc=5",
-      "summary": "‘Untrue’: Mark Waugh dismisses former Australia teammate Stuart Law’s claims | Cricket Hindustan Times Completely untrue: Mark Waugh rejects ex-Australia teammate's retirement claims India Today 'I’m done': Cricketer who made Test debut alongside Ricky Ponting says Mark Waugh's c",
-      "source": "Google News 印度",
-      "category": "头条",
-      "publisher": "Hindustan Times",
-      "publisher_url": "https://www.hindustantimes.com",
-      "country": "IN",
-      "published_at": "2026-12-05T03:42:18Z",
+      "title": "Fact-checking Nvidia CEO Jensen Huang's comments about the company’s AI chips going to China - WRAL",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWVURTZfd2JSTmZLZHR1dGFfY3BCcVp0ZkUtdm04QkdrRnJoTVJDMTU3T1hHTFlvYzliQ1pab1VyM2NJMVhlZDcxbGtXN3pSWHZaUVk3cHRCei1jZV8wTG5DT0x4T2FicTl1Y0tfMFFXWnQwUWR5T1pmYnJnT0h3dTJXQnRoX005WVlvZ3ptTEZpWmIzdFRFWg?oc=5",
+      "summary": "Fact-checking Nvidia CEO Jensen Huang's comments about the company’s AI chips going to China WRAL",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WRAL",
+      "publisher_url": "https://www.wral.com",
+      "country": "US",
+      "published_at": "2026-12-05T13:31:43Z",
       "lang": "en",
       "t": "校对:Soup",
       "source_count": 3,
       "article_count": 3,
       "sources": [
         "GovTech",
-        "Hindustan Times",
-        "Phys.org"
+        "Phys.org",
+        "WRAL"
       ],
       "articles": [
+        {
+          "title": "Fact-checking Nvidia CEO Jensen Huang's comments about the company’s AI chips going to China - WRAL",
+          "t": "校对:Soup",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWVURTZfd2JSTmZLZHR1dGFfY3BCcVp0ZkUtdm04QkdrRnJoTVJDMTU3T1hHTFlvYzliQ1pab1VyM2NJMVhlZDcxbGtXN3pSWHZaUVk3cHRCei1jZV8wTG5DT0x4T2FicTl1Y0tfMFFXWnQwUWR5T1pmYnJnT0h3dTJXQnRoX005WVlvZ3ptTEZpWmIzdFRFWg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wral.com",
+          "published_at": "2026-12-05T13:31:43Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WRAL"
+        },
         {
           "title": "‘Untrue’: Mark Waugh dismisses former Australia teammate Stuart Law’s claims | Cricket - Hindustan Times",
           "t": "校对:Soup",
@@ -1636,29 +1648,17 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Phys.org"
-        },
-        {
-          "title": "Fact-checking Nvidia CEO Jensen Huang's comments about the company’s AI chips going to China - WRAL",
-          "t": "校对:Soup",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWVURTZfd2JSTmZLZHR1dGFfY3BCcVp0ZkUtdm04QkdrRnJoTVJDMTU3T1hHTFlvYzliQ1pab1VyM2NJMVhlZDcxbGtXN3pSWHZaUVk3cHRCei1jZV8wTG5DT0x4T2FicTl1Y0tfMFFXWnQwUWR5T1pmYnJnT0h3dTJXQnRoX005WVlvZ3ptTEZpWmIzdFRFWg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wral.com",
-          "published_at": "2026-12-04T09:05:24Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WRAL"
         }
       ],
       "id": "2026-12-05-0616b6036af2aa48d1fd",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T03:46:12Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
-      "first_published_at": "2026-12-04T09:05:24Z",
-      "latest_published_at": "2026-12-05T03:42:18Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
+      "first_published_at": "2026-12-04T15:20:12Z",
+      "latest_published_at": "2026-12-05T13:31:43Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 13
     },
     "2026-12-05-56d9a704220d83eba97d": {
       "title": "欧洲央行行长拉加德将出任世界经济论坛主席 - 观察者网",
@@ -1834,13 +1834,13 @@
       ],
       "id": "2026-12-05-242d3bc47e529cdd130a",
       "detail_path": "data/events/2026-12-05.json",
-      "first_seen_at": "2026-12-05T15:01:32Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "first_seen_at": "2026-12-05T15:16:06Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-05T03:38:34Z",
       "latest_published_at": "2026-12-05T14:34:00Z",
       "total_article_count": 7,
       "total_source_count": 6,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-05-a985ba6d44e123e0fa93": {
       "title": "国际油价12月4日下跌 - 极目新闻",
@@ -2006,7 +2006,7 @@
       "id": "2026-12-05-3dc86ded93df5796c45e",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T06:16:18Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-05T04:23:54Z",
       "latest_published_at": "2026-12-05T10:04:08Z",
       "total_article_count": 6,
@@ -2073,12 +2073,12 @@
       "id": "2026-12-05-93098a72902f28e73db8",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T06:31:23Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-05T03:47:59Z",
       "latest_published_at": "2026-12-05T06:11:44Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-05-b23acffb3824dd2fe427": {
       "title": "Maatrubhumi Box Office Collection Day 1 early report: Salman Khan film trails Shraddha’s Eetha - The Indian Express",
@@ -2217,7 +2217,7 @@
     "2026-12-05-ff79a46810f22335cf45": {
       "title": "海军参加第十六届中国航展舰艇编队夜泊珠海 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc0R0X1k4NDJJRE9kS0ZKWkFYUDY3cUpZV01IOXNGeXY4Q2ZvSWowRHdYQjIzU19XQ0R3c1FNM1NuR3V3UnlyMjhaM1BaSnZnOGhqTGxhNkxVSTNaTTFpQTZPS0h2NU1Idnl4OHVaSm9TdzM5WU1IR1d5TU9rMnBiSWJjU1Uwdw?oc=5",
-      "summary": "海军参加第十六届中国航展舰艇编队夜泊珠海 新华网 海军参加第十六届中国航展舰艇编队抵达珠海 人民网-图片频道 新万吨大驱183舰亮相！专家解读 新浪财经_金融信息服务商 海军三艘主战舰艇集中抵达珠海参加航展 中国青年网 中国航展现场｜“海上浮岛”：直击湖北舰靠泊珠海港口，台湾退役舰长现场激情讲解 ThePaper.cn",
+      "summary": "海军参加第十六届中国航展舰艇编队夜泊珠海 新华网 海军参加第十六届中国航展舰艇编队抵达珠海 人民网-图片频道 新万吨大驱183舰亮相！专家解读 新浪财经_金融信息服务商 海军三艘主战舰艇集中抵达珠海参加航展 中国青年网 海军舰艇编队陆续抵达航展现场，055大驱命名城市即将公开 凤凰网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新华网",
@@ -2311,7 +2311,7 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-05T00:52:27Z",
       "latest_published_at": "2026-12-05T14:20:32Z",
       "total_article_count": 6,
@@ -2512,12 +2512,12 @@
       "id": "2026-12-05-a58f06adf5318663c760",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:31:25Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-05T09:39:38Z",
       "latest_published_at": "2026-12-05T09:52:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-05-c354b72415c1e07e8005": {
       "title": "中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应 - ThePaper.cn",
@@ -2592,7 +2592,7 @@
       "id": "2026-12-05-c354b72415c1e07e8005",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T11:01:22Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-05T03:35:00Z",
       "latest_published_at": "2026-12-05T07:25:00Z",
       "total_article_count": 4,
@@ -2735,7 +2735,7 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-05T14:04:22Z",
       "total_article_count": 9,
@@ -2802,13 +2802,80 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-05T15:01:32Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T12:35:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
+    },
+    "2026-12-05-a77711cd8c78dfb381a9": {
+      "title": "国家级脑机接口数据中心在沪启动筹建 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaF9VcWZ3ajFEQlhZelR3UnZFcF8tYlAwN0FRVUlMNzNoaHdDaFlqanJzbVZPMV9oOGgwcW92b2NkanJ6UmpDSUx5WkM0eFhTS3p4R043ekJpb2dRbTdiMXJUUndnbDY5aTJuVURxckUwUEpDby1mWVFYeHlCMUJYTTA1RVVRRE40RVVMTA?oc=5",
+      "summary": "国家级脑机接口数据中心在沪启动筹建 Sohu 脑机接口，两个“元年” ThePaper.cn 复旦大学王守岩：脑机接口学科的核心是科学问题 新浪财经_金融信息服务商 脑机接口融资额是商业化收入8倍，投资者最看重什么？ Sohu 国家级脑机接口数据中心启动筹建 36Kr",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-05T12:24:07Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "IT之家",
+        "Sohu",
+        "光通信Pro"
+      ],
+      "articles": [
+        {
+          "title": "国家级脑机接口数据中心在沪启动筹建 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaF9VcWZ3ajFEQlhZelR3UnZFcF8tYlAwN0FRVUlMNzNoaHdDaFlqanJzbVZPMV9oOGgwcW92b2NkanJ6UmpDSUx5WkM0eFhTS3p4R043ekJpb2dRbTdiMXJUUndnbDY5aTJuVURxckUwUEpDby1mWVFYeHlCMUJYTTA1RVVRRE40RVVMTA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-05T12:24:07Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "国家级脑机接口数据中心启动筹建 - IT之家",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tVzhFWUpOcTItVVo3cnZMZ2h1N3kxc0NEeE9LaE4xaF9IX09reENmX2JiVE1sVnZlSVRKSmRMcnctYXlQbDdxdE5PcmQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.ithome.com",
+          "published_at": "2026-12-05T06:47:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "IT之家"
+        },
+        {
+          "title": "国家级脑机接口数据中心启动筹建- 云计算 - 光通信Pro",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90VUxiV0U0YWlmekllVUxEdGNhMUZNZnhPQm1YMkUtamx0cVozZVRHX2N5ZUR6enBKRFRtVHVXYVBFc0o3T25KQVhlRnlIeXhDQ0VsT1FjS1o?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.c114.net.cn",
+          "published_at": "2026-12-05T04:00:52Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "光通信Pro"
+        }
+      ],
+      "id": "2026-12-05-a77711cd8c78dfb381a9",
+      "detail_path": "data/events/2026-12-05.json",
+      "first_seen_at": "2026-12-05T15:16:06Z",
+      "last_ranked_at": "2026-12-05T15:16:06Z",
+      "first_published_at": "2026-12-05T04:00:52Z",
+      "latest_published_at": "2026-12-05T12:24:07Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-05T15:01:32Z"
+  "updated_at": "2026-12-05T15:16:06Z"
 }
