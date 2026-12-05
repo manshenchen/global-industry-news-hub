@@ -1,8 +1,74 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-05T16:31:28Z",
-  "total": 13558,
+  "updated_at": "2026-12-05T16:46:09Z",
+  "total": 13582,
   "items": [
+    {
+      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
+      "summary": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-05T16:39:43Z",
+      "lang": "en",
+      "t": "莱塔吉克·利物浦为保持伊劳拉强度而奋斗"
+    },
+    {
+      "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+      "summary": "Prosecutors are asking for life sentence for man who confessed to killing healthcare CEO Brian Thompson Luigi Mangione, the man who admitted to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024, urged a US judge to sentence him to n",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-05T16:39:24Z",
+      "lang": "en",
+      "t": "Luigi Mangione 要求美国法官对杀害医科首席执行官判处不超过25年徒刑。"
+    },
+    {
+      "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+      "summary": "Xabi Alonso says Chelsea produced their \"most complete performance of the year\" in a dominant 3-0 win against Liverpool at Stamford Bridge.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "publisher": "BBC Sport",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-05T16:36:06Z",
+      "lang": "en",
+      "t": "Caicedo in Midfield, Welbeck up top -- 阿隆索的切尔西点击"
+    },
+    {
+      "title": "Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNEdNMGlhOXBnRGhvbnVrQ3V2eUFGUjkyWFhvZnZFUTg1TllGNHpFbDNLWVdmRnppc0ZKanZyY0k2US10aHJkMFpWb3dqTzRvbTlvblA2QjJjeVo2YnJNeDN5cVk3OUdXVW51VlhzOGlJb2c2Rzd2ZDlxelU0RHlNWUVPa0FxczRPajYzblpaMlYyNUtya0Q2ajIxLVlkUXdTRVNVRFpkUmhLUUhibzg0TDgweG5ZenRreHJpQ1JtVU1mWGgyR2pqbEw3TXl0MHpiY1kxV1RCRDFJb09fRklzUTM3bjdBd2tjMzQyUks1VVRhUE9EQVU3ZUgtS3U4bzhFTWF3?oc=5",
+      "summary": "Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More Benzinga",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Benzinga",
+      "publisher_url": "https://www.benzinga.com",
+      "country": "US",
+      "published_at": "2026-12-05T16:30:09Z",
+      "lang": "en",
+      "t": "消费者技术(Nov 30-Dec 4):Nvidia CEO Admits Affair,特朗普想AI数据中心&比特币支付更多-本辛格加"
+    },
+    {
+      "title": "FBI Calls for Faster Cyber Defenses as AI Accelerates Attacks - CircleID",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0k2dTMwTFZUY3FKMzBOZE8xN2FMS25xRjFwN2tRdEx2anNYSEtJRWFIS0VPWHlEamQtU1ZWampFXy1ScHptWklLeHJBdHZkMVJrMXZ2UzRPdmxQdTloS1BES01uWUpMd3pjMG9qMW5mNThsbml5NUxPeWdsZ1JfbUVuTDlPOXZDeXJwcnpnYnkyQQ?oc=5",
+      "summary": "FBI Calls for Faster Cyber Defenses as AI Accelerates Attacks CircleID",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "CircleID",
+      "publisher_url": "https://circleid.com",
+      "country": "US",
+      "published_at": "2026-12-05T16:29:00Z",
+      "lang": "en",
+      "t": "FBI呼吁更快的网络防卫作为AI加速攻击 - CircleID"
+    },
     {
       "title": "YouTube ends subscription payouts for AI-generated music - UkrMedia News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NjMV9ZdVloTkE2RlZoLS15Z2licEFxM0NjZWFSbFJhNHZla3dnUUc5RWpZZ3JWa0p2MzVXcG1YMTRQOWxZbm9ZcmRDeFl0alJSMl8zejVQVXJjZHZqaUYyWWEta2d0NEVmcGZ3MkMxaEFYeXFJaFpob1JmZjlVUV9jcVJRMl91NTNHVUowUW1KdE1vRlozZ0MtT2Y?oc=5",
@@ -15,6 +81,34 @@
       "published_at": "2026-12-05T16:22:57Z",
       "lang": "en",
       "t": "YouTube 结束AI所生成音乐的订阅付费 - UkrMedia News"
+    },
+    {
+      "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
+      "summary": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibility A Texas Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to past felony convictions.",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-05T16:22:27Z",
+      "lang": "en",
+      "t": "得克萨斯州民主党当选州议会议员 被宣布没有资格在金融重罪中任职"
+    },
+    {
+      "title": "ICE officers shoot and critically injure Texas man",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+      "summary": "ICE officers shoot and critically injure Texas man",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-05T16:22:01Z",
+      "lang": "en",
+      "t": "刑警开枪打伤德克萨斯州人"
     },
     {
       "title": "Retail investors dump stocks as AI buying surges - USA Today",
@@ -41,6 +135,19 @@
       "published_at": "2026-12-05T16:18:00Z",
       "lang": "en",
       "t": "Jensen Huang说, 疑似中国间谍——今日美国"
+    },
+    {
+      "title": "TSA’s Resilient SI Initiative Brings Together Cybersecurity and AI Companies to Protect U.S. Critical Infrastructure - Homeland Security Today",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ2Z6SllVT3FFaDloZ1pKX19Xc0V3ajlqeTBHM3FOOGhmOVE5NlBBYlg2Si1jay02WmVVSmNLNWJuQTlmRGRyUEtDRHpzazJIaWJVYzE5OUdNZnhYdkpJSHFDR3VvMEk5dlF0cmVxQ3VaYXU4MDRqdl9hZldRRm1vRFRKRU5tZ2JwVm9GVDFkVmpOOEplTTJjcWtEWUl1VWpzTEx0RHBJVnR2SFRQSTE3dkllblBnY3hEU1NfRHRiZTlXSE0xbVM0LUxiRVVZSTJTRmxDcXhKN09QTjFXQTlRMmhVM3U5ZWo5S25aemwzbHhwanJ0VjFWeVhoZmlJTjZuQXRBUThZNFROSGZq?oc=5",
+      "summary": "TSA’s Resilient SI Initiative Brings Together Cybersecurity and AI Companies to Protect U.S. Critical Infrastructure Homeland Security Today",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Homeland Security Today",
+      "publisher_url": "https://www.hstoday.us",
+      "country": "US",
+      "published_at": "2026-12-05T16:15:23Z",
+      "lang": "en",
+      "t": "TSA的耐力强的SI倡议将网络安全和AI公司联合起来保护美国关键基础设施-今日国土安全"
     },
     {
       "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
@@ -417,6 +524,19 @@
       "t": "本地商业界期待理解,"
     },
     {
+      "title": "„Beispiellose Gefahr“ – Die düsteren Warnungen der MI6-Geheimdienstchefin - WELT",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTDdpQjd3QU9rdFZJZ2t1X0tnek5YbWF0Q0NYNTMxbTJxQUFYRko5RG1RRDJGMmRpWXd4YXBOT0lwMjIwV2ZwRHExMy13VWEtaWtLRjl6SXFnVUpLLWpSaERwTnRFOEtMUlhqQkZsRm5YbU85SUgxbWFvcnB5cXpGdlpJSU9TQTlMbDF2OGtaZWZiUG93SDNfQ3U3RW5xakZyRzFITEduaTdPVHN2NmpGSTZJbGdkejFiRzMtdEd1MWFOTHVQVEdRY21KeDMyLUlkS19XaTQxTmp6ODBURmtn?oc=5",
+      "summary": "„Beispiellose Gefahr“ – Die düsteren Warnungen der MI6-Geheimdienstchefin WELT Britischer Geheimdienst: MI6 warnt wegen KI vor »katastrophalen« Sicherheitsrisiken DIE ZEIT Künstliche Intelligenz: Britische Geheimdienstchefin sieht »katastrophale« Risiken Spiegel \"Katastrophale Ri",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "WELT",
+      "publisher_url": "https://www.welt.de",
+      "country": "DE",
+      "published_at": "2026-12-05T15:25:56Z",
+      "lang": "de",
+      "t": "“前所未有的危险” — — 军情六处情报主管的黑暗警告 — — WELT"
+    },
+    {
       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
       "summary": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears CNBC",
@@ -653,6 +773,19 @@
       "t": "上半部分显示未达到预期的“ 标准 ” - Iraola"
     },
     {
+      "title": "„Generation Untermiete gegen Generation Erbe“ – Brantner will stärkere Besteuerung von Superreichen - WELT",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMHQwM1BUMU04T25ULUlIWmRNalFBYzNSTmVPWGRrX1RIVjlWWk10b2kyMko5V3V3aDRjczFiRVlvQ093T3h4SnZpSzZYZGlrVkRGOVMzemF2TTRyTERQcVhSWThVQVgtSGpXZHZSMl9TSHlETDBpbHRwUER3eHFGR05xOV94aUhFYm13ck1CSmZBVlhBcXhENVdzenAyRGlzM0NxMm5ocnJrdXo3MERIQ3RxNzRqc2JHQTMyLTJsZEVlYUhfdXJOVWhEd3pwSlUzTUtIRzVMb1p0QUUyYnV4eEE4X3Y3Mm95cHE1YmhJS09rMElkRWg3emhzWGx6ekxrRUZVaGd6VUtOQVBRcEhhOVc5QzVmSmM?oc=5",
+      "summary": "„Generation Untermiete gegen Generation Erbe“ – Brantner will stärkere Besteuerung von Superreichen WELT Bundesparteitag: Grüne wählen Parteivorsitz neu tagesschau.de Ab 100 Millionen Euro: Grünen-Spitze unterliegt auf Parteitag bei der Vermögensteuer WELT Gleich zu Beginn des Pa",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "WELT",
+      "publisher_url": "https://www.welt.de",
+      "country": "DE",
+      "published_at": "2026-12-05T15:04:29Z",
+      "lang": "de",
+      "t": "布兰特纳希望对超富人征收更严厉的税收。"
+    },
+    {
       "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5",
       "summary": "Why Israel Matters in America’s Artificial Intelligence Competition with China Middle East Forum",
@@ -755,6 +888,19 @@
       "published_at": "2026-12-05T15:00:00Z",
       "lang": "en",
       "t": "本周的优秀科技故事来自网络周边(12月5日)-SingulityHub"
+    },
+    {
+      "title": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXNDNE9qZ1hXdDRwRnU0WUpVSENMd2VNT2tQR01IN0NjYmtIS3dXVWtCMTJpT05XcWE0NEhybENtd0FZTDRtNmliZGlCRmEyMkNPMDJudEs3M1RRdlBHMzNDSWJlTUNoWWpMLThZTWVfelNkSlZwcTZ6cEtPQlpvRFE4czhrakpRV2pHX0ZTTlJSZ1ZfNE9vcV9hMkF4MzUtQ3VQTGwzSzR4ZDI3ZFZQOEZvVERBRWFKMWoyV05VNA?oc=5",
+      "summary": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online Digital Foundry GTA 6 Has An Insane ‘33,000 Unique NPCs’, Rockstar Confirms Insider Gaming ‘You realize that it’s all been curated, considered, and created by a human hand, and you can’t quite believ",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Digital Foundry",
+      "publisher_url": "https://www.digitalfoundry.net",
+      "country": "US",
+      "published_at": "2026-12-05T15:00:00Z",
+      "lang": "en",
+      "t": "Grand Theft Auto 6's Biggest Open World Supplement + What it means for GTA 6 Online - Digital Foundry 互联网档案馆的存檔,存档日期2013-12-02. 大盗汽车6's Biggest Open World Supplement + GTA 6 Online - Digital Foundry - 数码创始人"
     },
     {
       "title": "Eguavoen blames loss of concentration for Super Falcons’ defeat to Algeria",
@@ -874,6 +1020,19 @@
       "t": "英国间谍头目警告AI的\"灾难性风险\"和前面的网络干扰——CNBC"
     },
     {
+      "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards - Polygon.com",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oWnM4TVd3UGNEajBjQmJyWWJkNUJxN0lmQ2EyaVQwaEpMaHFMdjVQLUl4ZUxXazI0OFRvRUR1R2Y2WGNUanpaUEpkQXFCY2hyNXVocjN4YU53akZLaVRXWTdB?oc=5",
+      "summary": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards Polygon.com ‘Iron Man’ Was Pulled From the Game Awards After Trailer Leak Bloomberg.com ‘Marvel’s Iron Man’ Gets Ready for Take Off in 2027 Marvel.com New ‘Iron Man’ Video Game Lets Players Soar Around Downto",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Polygon.com",
+      "publisher_url": "https://www.polygon.com",
+      "country": "US",
+      "published_at": "2026-12-05T14:37:32Z",
+      "lang": "en",
+      "t": "铁人出品能取出游戏启示录被踢出游戏奖-Polygon.com"
+    },
+    {
       "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
       "link": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
       "summary": "Iran's military headquarters said on Saturday that a US F-16 fighter ​jet ‌that crashed ⁠near the Strait of Hormuz on Friday was ‌mistakenly shot down by another ⁠US F-16. The US military said earlier that the pilot had been rescued after ejecting near the ⁠coast of Oman and was ",
@@ -951,6 +1110,19 @@
       "published_at": "2026-12-05T14:30:00Z",
       "lang": "de",
       "t": "Bundesliga - FC Augsburg vs. 1. FC 科隆今日直播滴滴:科隆压在奥格斯堡主场-Liveticker - Eurosport"
+    },
+    {
+      "title": "Bundesliga - Bayer Leverkusen vs. Borussia M'Gladbach heute live im Ticker: Werkself verpennt Start - Liveticker - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTlQMTNyM1FodmJxVkMteUFzaXVlWGItc0Jienk5dUppNmtKX0piWm41S1hEd1BnRVJOOEc1MnJ2UUNkbnVsNndtQmgwbXRuZG10OUZnM19QcHNoVmltei1lOGx5eFpJc295Qmt5bjVXNW8tajBDdThQN1Jtbl8yMjNVWXA0dnBtaUhpSlhaa2tIdXR1MmxtMlVKR21CTnpwcmk2c2RwVEduLVJibExkanZZa2ZPaUFLdF80dHdlQmZTeGJoSmtR?oc=5",
+      "summary": "Bundesliga - Bayer Leverkusen vs. Borussia M'Gladbach heute live im Ticker: Werkself verpennt Start - Liveticker Eurosport Liveticker | Bayer 04 Leverkusen - Bor. Mönchengladbach 3:1 | 12. Spieltag | Bundesliga 2026/27 Kicker Gladbach verliert nach Führung: Bayer wacht spät auf -",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Eurosport",
+      "publisher_url": "https://www.eurosport.de",
+      "country": "DE",
+      "published_at": "2026-12-05T14:30:00Z",
+      "lang": "de",
+      "t": "Bundesliga - Bayer Leverkusen vs. Borussia M'Gladbach 活在今天:Werkself战利品起步 - 活生生的 - 欧洲体育"
     },
     {
       "title": "Britischer Geheimdienst: MI6 warnt wegen KI vor »katastrophalen« Sicherheitsrisiken - DIE ZEIT",
@@ -1732,6 +1904,19 @@
       "lang": "zh"
     },
     {
+      "title": "Ukraine: EU verurteilt russische Angriffe als mögliche Kriegsverbrechen - Spiegel",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHdEdGxIeVNpb2JJRmVDOFBVTF85N2RISEZGd1BoeGo2aUxJU0EtYnI3LXVWMTBFTW1DX3hIcjhtYnJkNUpGRFpEdkZVMHdVV21OankxT3c4aTU2U0FPMzJ0UFdiVnF0amQ4VGg3RkYtV0t2SU04bFJMb1hkdVY2UHp3NEdSS1hBMm5XV1BCc1o5eWNtanplNzZRQVZEdjZOMG55Z21uOVZfNnNiN2Z4c21wM3ExcDJVN2pJLUVBUjQzX0VER3FOTjVUUWN4SVdOSVVpQXJ3SUg?oc=5",
+      "summary": "Ukraine: EU verurteilt russische Angriffe als mögliche Kriegsverbrechen Spiegel Ukraine-Ticker: Peskow - Gespräche mit Europäern \"sinnlos\" BR EU-Aussenbeauftragte Kaja Kallas: Frieden in Ukraine nicht in Sicht SRF Kallas geißelt Moskaus Terror: EU wertet russische Angriffe als mö",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Spiegel",
+      "publisher_url": "https://www.spiegel.de",
+      "country": "DE",
+      "published_at": "2026-12-05T13:04:00Z",
+      "lang": "de",
+      "t": "乌克兰:欧盟谴责俄罗斯袭击为可能犯下的战争罪-斯皮格尔"
+    },
+    {
       "title": "How Artificial Intelligence Got Its Name - Nautilus | Science Connected",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01R2R6c2V1UHp5bzAxRElMTXI2MGJoSkJMeDFHX2g3OEVsQW9Gdm94MjlOMWJfZ3plcXZXMlhRaU5zRkUwUzRjMTNQNldReUZ3N1BRWnpfb0wwdkR5ZWowQ3g0NmVaSnFBOGNCdThlUmZVZmNT?oc=5",
       "summary": "How Artificial Intelligence Got Its Name Nautilus | Science Connected",
@@ -2045,6 +2230,18 @@
       "published_at": "2026-12-05T12:49:21Z",
       "lang": "en",
       "t": "法国抗议者聚集一堂反对宴会,"
+    },
+    {
+      "title": "特斯拉FSD V14中国首考 表现超预期 - 中华网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RaEZ0aXNOMWNSY3lhSDE4RE9XZDQtWlljb0N2clROenQtUDE1NkRBSkoxYXpRVFJwd183SnEyYkFkWFRkTWtsc2ZwbVlxd1J6dGRSNTJ5ZkpzTmxBbDZTMzJxR01JY0xldUlIUjF2TE8?oc=5",
+      "summary": "特斯拉FSD V14中国首考 表现超预期 中华网 【网通社快报】广汽埃安宣布将使用辅助驾驶车型参与“智驾纽北2.0”路线测试 凤凰网汽车 埃安隔空喊话邀请特斯拉比拼智驾：马斯克称“智驾纽北2.0”很酷 新浪网 特斯拉FSD在华售价6.4万元！马斯克说能睡一觉就到 可它只是L2 驱动之家 特斯拉辅助驾驶在华推送意味什么 开启智能出行新篇章 中华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华网",
+      "publisher_url": "https://news.china.com",
+      "country": "CN",
+      "published_at": "2026-12-05T12:49:18Z",
+      "lang": "zh"
     },
     {
       "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
@@ -2652,6 +2849,19 @@
       "t": "Akan Ozawa>“佐佐木” 松田茂太和两人将参加9集\"Hadakan Butters\"的夜晚(每天清晨)播出,"
     },
     {
+      "title": "AfD-Ministerpräsident oder nicht: Politologe sieht keine stabile Konstellation in Sachsen-Anhalt - MDR.de",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTjNqSldKcEVBaUVuMkstaDVMekkxbkJJRUF4NkN3cmNiWE5nNWJaZlVxemdUQ21ndDMtcGNTTlVPaklPbTZWNlVqRGJ5WS0zVXlobTJJQXY4N2tvazNYaTdxUnNhcVhUd0VGZVh5bnh3N0pVYUFjVndIaVMtZENQcW51b3M2bnZiUVd2Sm90M0RJNjYzbFAzbjl0UDVwV2Zlc25ycGI3SmRHdWFjbnNBb3FSQ2JHTS10ck4tMWxubUpKVXdBajF2SUVqemJWOGdkZ3pSWWJtZUJpSWg5?oc=5",
+      "summary": "AfD-Ministerpräsident oder nicht: Politologe sieht keine stabile Konstellation in Sachsen-Anhalt MDR.de Insa-Erhebung: So bewerten die Deutschen laut Umfrage eine Wahl Ulrich Siegmunds zum Ministerpräsidenten WELT Umfrage vor Wahl im Landtag - Ost und West uneins über möglichen A",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "MDR.de",
+      "publisher_url": "https://www.mdr.de",
+      "country": "DE",
+      "published_at": "2026-12-05T12:06:43Z",
+      "lang": "de",
+      "t": "AfD总理与否:政治学家认为萨克森-安哈尔特-MDR.de没有稳定的星座."
+    },
+    {
       "title": "‘The public needs to know which voting records are AI’",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
       "summary": "‘The public needs to know which voting records are AI’",
@@ -2863,6 +3073,19 @@
       "t": "特朗普不顾Signal聊天丑闻,选择华尔兹为新闻秘书."
     },
     {
+      "title": "Auf Weihnachtsmarkt in Hamburg-Altona: Frau setzt Verkaufsstand in Brand - RND.de",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdDgzRFhDcXVmQzV0blhvWkh3SmYydTJIUWtHSE9NT1lEU3dVaklxVWdGTkVHTG5kYk93WmNUaHlJVWcxcFZJb09Fc2pfQl9RcG1KdHdqbVRHeGt5MlRTWWRQTUZsMEdOejVMX0pqVU1kc3oxSW1YeFF1MVhwcUN6aVRzWnFBMWxGMUc4cDdNN1doZjhCbm5oRGdaZFIxM1ZnVVVjcTZCODkzbTF6c09YbV9LQ3dnTkpqcXh5OW4wRGtmV2JEeE1XMS1vRFFhZw?oc=5",
+      "summary": "Auf Weihnachtsmarkt in Hamburg-Altona: Frau setzt Verkaufsstand in Brand RND.de Hamburger Weihnachtsmarkt-Verkäuferin wirft brennende Gasflasche auf Polizisten NDR.de Hamburg: Frau zündet Gasflasche auf Weihnachtsmarkt an BILD Folge 1000: 05.12.2026 Bild News Update 13 Uhr RTL+ F",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "RND.de",
+      "publisher_url": "https://www.rnd.de",
+      "country": "DE",
+      "published_at": "2026-12-05T11:59:00Z",
+      "lang": "de",
+      "t": "在汉堡-阿尔托纳的圣诞市场:女性放出销售站起火-RND.de"
+    },
+    {
       "title": "US army set for first execution since 1961 over 2009 Fort Hood killings",
       "link": "https://www.france24.com/en/us-army-set-for-first-execution-since-1961-over-2009-fort-hood-killings",
       "summary": "The US Supreme Court on Friday authorized the execution of Nidal Hasan, the perpetrator of a 2009 attack that left 13 people dead and dozens wounded at a military base in Texas. He is scheduled to be executed by firing squad on Saturday, the first such execution in the country si",
@@ -3036,6 +3259,19 @@
       "published_at": "2026-12-05T11:47:53Z",
       "lang": "en",
       "t": "埃塞俄比亚总理阿比·艾哈迈德(Abby Ahmed)在宪法大变革后,"
+    },
+    {
+      "title": "Besuch beim Quasi-Mond: Chinesische Sonde Kamo'oalewa nimmt Proben von erdnahem Asteroiden - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS2lYSEJwb003MjYyejFkM3J1VUZTZUt2Q0JDbW55c3VtYmN0T25tWnFYQWw2YUg3ZWZBN0lNSmFETHk4RWdfZmhOTURRS3NfNmNtY0xGdERTX1lMSGlFSVR6RzJqYkc4cW9KbTNGbnJoSDhGeU9hWGxnbEVRT0ZCb0s2d3RrclE5VmFLN2cxNDdKTWhYR3JvLUJUMFBlU1BSY2QtVk9RbVpFWW40aXg3YkRvUlBjdUI3WVViLXBuRm9INGRWTHgtSlMxNHBMcmc5cFU3MVlvVVpQTjdzdTkzMUxGQjRqdHkw?oc=5",
+      "summary": "Besuch beim Quasi-Mond: Chinesische Sonde Kamo'oalewa nimmt Proben von erdnahem Asteroiden FAZ »Tianwen 2«: China entnimmt erstmals Probe von einem Asteroiden Spiegel Raumfahrt - China sammelt erstmals erfolgreich Proben von Asteroiden Deutschlandfunk Raumsonde Tianwen-2 gelingt ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "FAZ",
+      "publisher_url": "https://www.faz.net",
+      "country": "DE",
+      "published_at": "2026-12-05T11:47:29Z",
+      "lang": "de",
+      "t": "访问克西月球:中国探险家卡莫\"奥阿莱瓦取近地小行星样本-FAZ"
     },
     {
       "title": "Sepp Müller zum neuen CDU-Chef gewählt – Schulze mahnt, sich „geschlossen nach außen“ zu zeigen - WELT",
@@ -3987,6 +4223,18 @@
       "t": "§ 地球内核的旋转,脱口粮和再配位."
     },
     {
+      "title": "重卡女司机在长沙开嗓 唱进全国十强 歌声传递卡车人的心声 - 中华网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96NVVObzFFcllUbmNlMjg4dWh2dGkyN08telZiOGVvQlhILUQxeXR6akpwUzJlbkxwMWFDbF9jeGdsLUc4ZFozZ0RyVDhlcmhTNkh1bzB0Z0VMZjFBUTcxajRHLWUtQ2g1eC1rTkE5M3Q?oc=5",
+      "summary": "重卡女司机在长沙开嗓 唱进全国十强 歌声传递卡车人的心声 中华网 榆林网约车司机的音乐逐梦路 Sohu 职工唱主角，光影庆收官——杨浦工会以文聚力厚植创新底色 人民网-上海频道 从平罗小酒吧唱到全国十强 外卖骑手罗梦凡的歌声与奔跑 https://www.nxshgzb.gov.cn/ 新浪网· 手机新浪网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华网",
+      "publisher_url": "https://news.china.com",
+      "country": "CN",
+      "published_at": "2026-12-05T10:47:11Z",
+      "lang": "zh"
+    },
+    {
       "title": "山田涼介、純白スーツ姿で六本木ヒルズにサプライズ登場で騒然 『Love Is a Gift ティファニー ホリデー 2026』点灯式 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WT1VwbmZ2V2lRMVQ3VlNDb1FCUUxMcTdDME5OWHdFeFdMQW5CLVBjaFNPM2tWcC1YQmVta1JOWjExeHdkTXpxVFVrd1ZZZHpj?oc=5",
       "summary": "山田涼介、純白スーツ姿で六本木ヒルズにサプライズ登場で騒然 『Love Is a Gift ティファニー ホリデー 2026』点灯式 Yahoo!ニュース Google ニュースで見出しと意見をもっと見る",
@@ -4724,6 +4972,19 @@
       "published_at": "2026-12-05T10:01:33Z",
       "lang": "en",
       "t": "在AI警告下如何保护个人数字信息,网络停机-WTNH.com"
+    },
+    {
+      "title": "How to protect your personal digital information amid AI warnings, online outages - WJHL",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObWJxUXRPVWlkOVZaZExYZXRlbG5NTDhRNWxMcXg0X2p5SU1rN0MzLVcyRGtEZEprdVdzUmkwdU5WcENUTU42NHBYSlJaRGF6eVA4a0Y3MkNDRktlTEFoNXNTUVdwTmdjVHBWSFRDRnVqb2NMUzM2NzRKSHFPaDRfTmRvc3N1WVZtY1BEdllORWJwOEstTnRpcTRmN3ZsQW8wS1M1X2FMd1lLcTNLSy1IME9NZ25rdExIU2pndNIBvAFBVV95cUxObWJxUXRPVWlkOVZaZExYZXRlbG5NTDhRNWxMcXg0X2p5SU1rN0MzLVcyRGtEZEprdVdzUmkwdU5WcENUTU42NHBYSlJaRGF6eVA4a0Y3MkNDRktlTEFoNXNTUVdwTmdjVHBWSFRDRnVqb2NMUzM2NzRKSHFPaDRfTmRvc3N1WVZtY1BEdllORWJwOEstTnRpcTRmN3ZsQW8wS1M1X2FMd1lLcTNLSy1IME9NZ25rdExIU2pndA?oc=5",
+      "summary": "How to protect your personal digital information amid AI warnings, online outages WJHL",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WJHL",
+      "publisher_url": "https://www.wjhl.com",
+      "country": "US",
+      "published_at": "2026-12-05T10:01:31Z",
+      "lang": "en",
+      "t": "如何在AI警告下保护个人数字信息,"
     },
     {
       "title": "「グランツーリスモ7」は発売5年近くでもユーザーがどんどん増えている。山内一典氏へインタビュー！ - GAME Watch",
@@ -5704,6 +5965,19 @@
       "t": "拉鲁·普拉萨德不会对任何议员采取任何行动,"
     },
     {
+      "title": "BSW-Großspender verlassen Partei wegen AfD-Annäherung - Spiegel",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFd0V0FaeVpwU21NVy1jN201MkR4U1UtLUVHRE5GMUQxS3VwYXNEcDlDNFNoQ3d4ZjNlcnFrQ0pwU1d2RXdDLTJtdWw5RXc2Y2Q5UjNPbDVjWGY4M19xUHRrRWwwN1dYWEVWMjJRU2lVUnVyNlU3T0dFTUFCRWdPTkltSjZwdDRDQTdMTGhGazR4dDQ3bEI0aDlZR2M5bUhad1RpN3hvaE1Wb3ZxcjVYRktNRWE5OXJZbUVfY3hRMXI1bGY5TnQ1NVRLMUVlWUlKMzA4?oc=5",
+      "summary": "BSW-Großspender verlassen Partei wegen AfD-Annäherung Spiegel Streit über Ausrichtung - Wagenknecht bedauert Austritt von Gründungsmitgliedern - Politik - SZ.de SZ.de Streit über Ausrichtung: Gründungsmitglieder und Großspender kehren BSW den Rücken RP Online Nordrhein-Westfalen:",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Spiegel",
+      "publisher_url": "https://www.spiegel.de",
+      "country": "DE",
+      "published_at": "2026-12-05T09:04:00Z",
+      "lang": "de",
+      "t": "BSW主要捐助者因AfD方式而离开聚会-Spiegel"
+    },
+    {
       "title": "沈海高速福鼎隧道着火事故：大巴司机被警方控制 - 华龙网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ROXNaMThQRFVuMFItSjNuVEswWVEtVnZSb0NJZ29OUVdqUmR6U216NVliVzNsTlpZZWRaSU5vVHp1S0xsdFZPTjVFS01aMTdicWxJeDRKOXMyekljM1p0SXlPM2llQVYwZi1j?oc=5",
       "summary": "沈海高速福鼎隧道着火事故：大巴司机被警方控制 华龙网 隧道起火怎么办？这些逃生知识要记住 新华网 沈海高速福鼎隧道着火事故最新画面，滞留车辆正在有序驶离 观察者网 沈海高速隧道着火事故致26人遇难，消防应急部门科普遇隧道起火如何逃生 新浪新闻_手机新浪网 关于沈海高速公路吉坑隧道火情处置情况的通报 中国日报网",
@@ -6102,6 +6376,18 @@
       "published_at": "2026-12-05T08:40:00Z",
       "lang": "de",
       "t": "科学 - 研究显示空气污染与糖尿病之间的联系 - 放射素"
+    },
+    {
+      "title": "巴基斯坦矿区遭恐袭已致5死，20余名人质待营救 - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZbUdodVFWaWZOSU5SZHNIdjZFR19udUtXc0ozTkwzTkpnTnFNOTFnWFRDTkV1dzF5Y25XNGMtMWotbmtnQWliRGVaN1lKU2JYNG96ZnlBQWh4QQ?oc=5",
+      "summary": "巴基斯坦矿区遭恐袭已致5死，20余名人质待营救 上观新闻 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "上观新闻",
+      "publisher_url": "https://www.jfdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-05T08:39:00Z",
+      "lang": "zh"
     },
     {
       "title": "特斯拉FSD即将落地中国市场？这十个车型符合开通条件 - Sohu",
@@ -7229,6 +7515,18 @@
       "published_at": "2026-12-05T07:37:27Z",
       "lang": "de",
       "t": "罗伯特·哈贝克:我在中国就是这样被恐吓的——BILD"
+    },
+    {
+      "title": "年产值达100亿元 张雪机车在重庆两江新区“安新家” - 中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50d1pCRnRqNGkyN3lGRER2Yms1NG9kbDdmRDB0aVJYSEtLUVEweW1VMnRvZDAxc1kyUEY4R1FzVFpzQjJ3SHdUNVNqSVNHVGF3U2ZjMGExSV9MM044ZkdkeTV0SzdZa2Ywc3FmbS1wcnY?oc=5",
+      "summary": "年产值达100亿元 张雪机车在重庆两江新区“安新家” 中国科技网 从国际赛场到世界市场：“张雪机车”等中国摩企高质量出海 新华网 “我上台的时候差点哭了”，张雪出席新工厂开工仪式，新基地可年产摩托车50万辆，张雪现场公布目标：冲刺全球前十 ThePaper.cn 张雪机车研发生产基地开工，建成后年产能将达到50万辆 凤凰网 张雪新工厂开工 网友拿胖东来梦之城对标 他打趣承建方：很多眼睛在盯你们 驱动之家",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国科技网",
+      "publisher_url": "https://www.stdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-05T07:34:07Z",
+      "lang": "zh"
     },
     {
       "title": "Steuer: Kippt jetzt die Einkommensteuerreform? - WirtschaftsWoche",
@@ -16014,6 +16312,18 @@
       "published_at": "2026-12-04T22:31:00Z",
       "lang": "en",
       "t": "地球26.2英里250英里以上:纳萨宇航员在太空跑马拉松 - 卫报."
+    },
+    {
+      "title": "美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低 - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LSEdvdnBub0lRQ1JLN0tSVWxhMWk0N0sydkJuUXJzOVRISWdrdFdxS2dTbERZUGhaX2ZhdU1WTXhOWjJ3UTY5eA?oc=5",
+      "summary": "美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低 财联社 市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件 财联社 12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走强 新浪财经_金融信息服务商 英伟达推迟发布季度财报，称公司内部财务管控存在“重大缺陷” 凤凰网 英伟达推迟提交10-Q报告，股价暴跌近8% 观察者网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "财联社",
+      "publisher_url": "https://www.cls.cn",
+      "country": "CN",
+      "published_at": "2026-12-04T22:30:35Z",
+      "lang": "zh"
     },
     {
       "title": "聚焦第十六届中国航展｜做中国航展的追梦人 - 中华人民共和国国防部",
