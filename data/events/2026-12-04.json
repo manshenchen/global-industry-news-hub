@@ -1987,7 +1987,7 @@
       "id": "2026-12-04-e08df87309e32b2c5841",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T06:16:00Z",
-      "last_ranked_at": "2026-12-05T12:31:16Z",
+      "last_ranked_at": "2026-12-05T12:46:11Z",
       "first_published_at": "2026-12-04T05:01:51Z",
       "latest_published_at": "2026-12-04T20:13:45Z",
       "total_article_count": 10,
@@ -3168,13 +3168,12 @@
       "published_at": "2026-12-04T19:02:47Z",
       "lang": "en",
       "t": "国王查理三世和科技领袖揭幕原则,",
-      "source_count": 19,
-      "article_count": 19,
+      "source_count": 16,
+      "article_count": 16,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "BNN Bloomberg",
         "Boston Herald",
-        "Bozeman Daily Chronicle",
         "Broadband Breakfast",
         "Daily Press",
         "Greeley Tribune",
@@ -3187,9 +3186,7 @@
         "The Citizens' Voice",
         "The Morning Call",
         "U.S. News & World Report",
-        "WRAL",
-        "WTOP News",
-        "Yahoo"
+        "WRAL"
       ],
       "articles": [
         {
@@ -3424,7 +3421,7 @@
       "id": "2026-12-04-db2c811ef3242f818e10",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:16:12Z",
-      "last_ranked_at": "2026-12-05T12:31:16Z",
+      "last_ranked_at": "2026-12-05T12:46:11Z",
       "first_published_at": "2026-12-04T12:43:45Z",
       "latest_published_at": "2026-12-04T19:02:47Z",
       "total_article_count": 19,
@@ -3781,7 +3778,7 @@
       "id": "2026-12-04-4d6acb643ab42a38feb4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T15:16:18Z",
-      "last_ranked_at": "2026-12-05T12:31:16Z",
+      "last_ranked_at": "2026-12-05T12:46:11Z",
       "first_published_at": "2026-12-04T14:49:23Z",
       "latest_published_at": "2026-12-04T17:24:36Z",
       "total_article_count": 15,
@@ -3856,5 +3853,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-05T12:31:16Z"
+  "updated_at": "2026-12-05T12:46:11Z"
 }
