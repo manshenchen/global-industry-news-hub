@@ -6,32 +6,32 @@
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "source": "BBC News",
-      "category": "头条",
-      "publisher": "BBC News",
+      "source": "BBC World",
+      "category": "国际",
+      "publisher": "BBC World",
+      "coverage": "world",
       "publisher_url": "",
       "country": "UK",
-      "published_at": "2026-12-05T12:28:39Z",
+      "published_at": "2026-12-05T19:04:15Z",
       "lang": "en",
       "t": "美国战斗机在霍尔木兹海峡坠毁后获救的飞行员",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
         "BBC",
-        "Premium Times",
-        "The Guardian"
+        "Premium Times"
       ],
       "articles": [
         {
           "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
           "t": "美国战斗机在霍尔木兹海峡坠毁后获救的飞行员",
           "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
+          "source": "BBC World",
           "publisher_url": "",
-          "published_at": "2026-12-05T12:28:39Z",
+          "published_at": "2026-12-05T19:04:15Z",
           "lang": "en",
           "country": "UK",
-          "category": "头条",
+          "category": "国际",
           "publisher": "BBC"
         },
         {
@@ -62,12 +62,12 @@
       "id": "2026-12-06-242d3bc47e529cdd130a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:01:30Z",
-      "last_ranked_at": "2026-12-05T16:31:28Z",
+      "last_ranked_at": "2026-12-05T23:16:20Z",
       "first_published_at": "2026-12-05T07:24:13Z",
-      "latest_published_at": "2026-12-05T12:28:39Z",
+      "latest_published_at": "2026-12-05T19:04:15Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 20
     },
     "2026-12-06-31b7fad22a3b94c60d71": {
       "title": "How to protect your personal digital information amid AI warnings, online outages - WRIC ABC 8News",
@@ -181,7 +181,7 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-05T23:01:19Z",
+      "last_ranked_at": "2026-12-05T23:16:20Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T16:02:19Z",
       "total_article_count": 7,
@@ -248,7 +248,7 @@
       "id": "2026-12-06-c9d47236c34510ff14c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T17:16:12Z",
-      "last_ranked_at": "2026-12-05T23:01:19Z",
+      "last_ranked_at": "2026-12-05T23:16:20Z",
       "first_published_at": "2026-12-05T06:48:44Z",
       "latest_published_at": "2026-12-05T11:17:00Z",
       "total_article_count": 3,
@@ -256,17 +256,17 @@
       "rank": 13
     },
     "2026-12-06-147943adee2b1075207a": {
-      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Seattle Times",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGJ5Tm1TOFI3aUpSQ21XclRraGpOUmJQRGVrRFlUc1B1SEFnMXRIWHY1WWJUdE9pU0lJQ1FHSk9Ia1NKczlIY2xmMUVIekhrbXRIYmxtWWFldzhuaXgtdDBybTZVd0ROc3VWWFBFNGZKcWhCM3ZjWWR0UTlwVFZZTzFxYkZSVFFqTWFxN1pBMmN4d0tRbzZxV29DdjdUWlRId3EwXzNYb3BxS2NhdkFKcnJfakwwa2hhNzMwd0EwYjdWNXh5emxHbXB1WjZweTJZT3c?oc=5",
-      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online The Seattle Times",
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - MySA",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkd2ajg2VUQ0TlE4dnRKaFRlQ3JRWU43QXVDU2NfLW0tWTlZclUySENLZUZHSER4dXFyMWlBOEM4S2M5aDBGS21YSzRxVVFTT1lhRHdZc1BHcWhZdGM1YmhlRzFHZVJwcGJIVk0wdk9JbU5RaTlpRG5QVXRDeHpMV0ZPeGkzcmhrM2ZkWUpUTWRQY25JYUhlcl85blFfWTBYb3c?oc=5",
+      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online MySA",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Seattle Times",
-      "publisher_url": "https://www.seattletimes.com",
+      "publisher": "MySA",
+      "publisher_url": "https://www.mysanantonio.com",
       "country": "US",
-      "published_at": "2026-12-05T22:53:20Z",
+      "published_at": "2026-12-05T21:59:25Z",
       "lang": "en",
-      "t": "来自Anthropic和OpenAI的AI模型发现一些数据在网上保护方式的弱点 - 西雅图时报",
+      "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方式的弱点 - MySA",
       "source_count": 11,
       "article_count": 11,
       "sources": [
@@ -419,7 +419,7 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-05T23:01:19Z",
+      "last_ranked_at": "2026-12-05T23:16:20Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-05T22:53:20Z",
       "total_article_count": 11,
@@ -473,12 +473,12 @@
       "id": "2026-12-06-adf13e0c4773d74c4ae9",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T22:01:28Z",
-      "last_ranked_at": "2026-12-05T22:46:17Z",
+      "last_ranked_at": "2026-12-05T23:16:20Z",
       "first_published_at": "2026-12-05T19:20:52Z",
       "latest_published_at": "2026-12-05T19:21:39Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-06-b259a3267c6da411a881": {
       "title": "扎根生活沃土 谱写时代华章 - 人民网",
@@ -527,13 +527,13 @@
       "id": "2026-12-06-b259a3267c6da411a881",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T23:01:19Z",
-      "last_ranked_at": "2026-12-05T23:01:19Z",
+      "last_ranked_at": "2026-12-05T23:16:20Z",
       "first_published_at": "2026-12-05T22:02:33Z",
       "latest_published_at": "2026-12-05T22:06:00Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 20
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-05T23:01:19Z"
+  "updated_at": "2026-12-05T23:16:20Z"
 }
