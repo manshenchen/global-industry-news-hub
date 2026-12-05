@@ -168,12 +168,12 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-05T21:46:13Z",
+      "last_ranked_at": "2026-12-05T22:01:28Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T12:03:38Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-06-c9d47236c34510ff14c6": {
       "title": "中国国际志愿者行动发布统一标识和服饰 - 紫牛新闻",
@@ -235,7 +235,7 @@
       "id": "2026-12-06-c9d47236c34510ff14c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T17:16:12Z",
-      "last_ranked_at": "2026-12-05T21:46:13Z",
+      "last_ranked_at": "2026-12-05T22:01:28Z",
       "first_published_at": "2026-12-05T06:48:44Z",
       "latest_published_at": "2026-12-05T11:17:00Z",
       "total_article_count": 3,
@@ -254,12 +254,15 @@
       "published_at": "2026-12-05T21:35:09Z",
       "lang": "en",
       "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点 - BNN Bloomberg",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "BNN Bloomberg",
         "Bozeman Daily Chronicle",
+        "chronicleonline.com",
+        "Idaho State Journal",
         "News4JAX",
+        "Ottumwa Courier",
         "The Killeen Daily Herald",
         "The Seattle Times"
       ],
@@ -301,6 +304,42 @@
           "publisher": "The Killeen Daily Herald"
         },
         {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - chronicleonline.com",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式存在缺陷 - listyleonline.com",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSHdnc3BfRUdwQl9uMFZPUklqak9weUc5VzhDRTcxekZkTjAzN3hTMnFXVDFMVG1Lb0Vlb0FXaG10OFBHT1QtQ3pmR0F5bzRzbEktYm14OVV2Y1RZV0NrWU80allfTjBEcG5nd3N1b2dsX2V4OU1JaGRqY3o5WkdwOVZNb2F1aG1yVlRITFVubjFMeTI3bndyakxGaEFVSnpDWGV6YXlXNjJqZC1tU0doeEdhaURJVHMyWndNOUxPUElodW9BcHNyd2hXQnhTYTg2YlJDTFJwUXN0dWFWdzByZm9HNlRQUlIzMTRMVWY3ZGt0TnBhcUdZVXF2Tjh2cjBVajRHMDhhUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.chronicleonline.com",
+          "published_at": "2026-12-05T21:25:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "chronicleonline.com"
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在网上保护方式的弱点 - 爱达荷州杂志",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOR2NDVE5nZjhWS0c4aVNITEdQRDdnS2lFSG5SYXNJQTJONG5EWXhBQW5raFBlRDRMQWVNbElBNzV0ajlsNXJJb25hc2ZFYnVXam54aVZzM0N2eHduNjhEblFUaGlmYWpWdF9IS285OWRiRTdkN3VHVExZcjluMFd0ZENzeEM3MlYwaGoyRzkxd0NKRkxSZXc2anZRZ0xfZExFMUxLTkZybGYzdHVsV3JmUXp4a1VQYlNKZGZTSVV6MWxQSUFSTC10NWxOMFRVOHh3azRwVktfZUd5dV9Pc0V4ZTNfbzJBb2xLM2xScnFZc1ZKSDFoRU9DNnNfX1JZR1F2VEdNRVVqejk?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "http://www.idahostatejournal.com",
+          "published_at": "2026-12-05T21:25:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Idaho State Journal"
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Ottumwa Courier",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方式的弱点 - Ottumwa Courier",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQdjhyMWpOUW5OWS1SNndLSkM3LXh6djk0Tm54WEw5aTZLTWNSc3VTdEZfN3c0TnM1bFMzQ1pvRm9TNFRVXzFiRFFwTGZDNHJfMlN2cVFVVUtEajJlTW4xQy15aW9KakMyWDJOYnhZQTZ5N2JDbW5JcVpsWlctZVBTLTlicE4zUUpRaFNSWFlsX3hqV1FSS2RaM1I5WG5XaF8zQWJDLUtSYk91akFnSFhTTVRmSGVaODRjcjJIUXVHTVpfX1RRQnROSEUwQ2ZWNE84eWZXUTY4WXoyVW0zZmZKOUFmZ0NMQ1RZUWdqTVlkZFM4VUZYMVhPQ0pIak9nSFdodzB6RUVacEk5ODVm?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ottumwacourier.com",
+          "published_at": "2026-12-05T21:25:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Ottumwa Courier"
+        },
+        {
           "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Bozeman Daily Chronicle",
           "t": "来自Anthropic和OpenAI的AI模型发现了数据在线保护方式的一些弱点 - Bozeman Daily Chronicle",
           "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU0o0R0pTRHBzRzZORWJ6dHE3UDVWNWdKaEgtbFlLS1JsLWxPd1Bsc3Y1dzZWSDdSQ0N6ZHBkckNOV1NxQm1KYnhSbjlyQUZ4WkpTZHJBWm9FTGRBZmIxbTNZYzZ6by1pdW56Y3dOS0VYUzZqUkxGVHpMejg0R2txd2pPTWFNWUd1OWhkd213bUZfVWltUkcweks5TDQwOGVzV3lraFUyV21WZndfRndsejdtYUt6ZkNmNEsxSXItSXNPZzAxNS1JYUtUOHVyYXFqWlo5QUdfcVRlUnlaNndOQzdSTVA4Uy11VjJWUm05eGR5aEVYRFpVanR3Z01YaFpjNGRxZFAwNFlaREZaWUFv?oc=5",
@@ -328,13 +367,67 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-05T21:46:13Z",
+      "last_ranked_at": "2026-12-05T22:01:28Z",
       "first_published_at": "2026-12-05T21:25:24Z",
       "latest_published_at": "2026-12-05T21:35:09Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 7
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 2
+    },
+    "2026-12-06-adf13e0c4773d74c4ae9": {
+      "title": "Man pleads guilty to using AI to produce, share child sexual abuse material - local21news.com",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeDRkQ0FrcE4xQ2lET2JxVEpjdGtRd1IxRDFLX0Z0Rm81cGtFSXpmOU1IWFFCLXZWb3ZXb3pmdjRxRk82N0FBWUNoV3JqbmVmLW11RHFvWEJTYzVaTXdvUkhNemowbHo0VDhoZ1VsX0FXTXgtcDNSeHJnbkxEX0hGUnVpQTluYzFPTmhUY0lGSlVuSnFTa3l2My05NDVReko2c3RkYXFONEFpMFUtNmM0U3VuUGdjUGFCY0pVOVpLcDdwNmZTbmxVXzM3Rzh0RHVnZWx3Y2pHcWpCTU5WaGVJVE9PUEFDWFZaLVl4VDdxVTRxckRpdDlEZ2lac3lqRTYyRU1RVjBmNmc0bC1f?oc=5",
+      "summary": "Man pleads guilty to using AI to produce, share child sexual abuse material local21news.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "local21news.com",
+      "publisher_url": "https://local21news.com",
+      "country": "US",
+      "published_at": "2026-12-05T19:21:39Z",
+      "lang": "en",
+      "t": "Man认罪利用AI制作,分享儿童性虐待材料-local21news.com",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "local21news.com",
+        "WHP Harrisburg"
+      ],
+      "articles": [
+        {
+          "title": "Man pleads guilty to using AI to produce, share child sexual abuse material - local21news.com",
+          "t": "Man认罪利用AI制作,分享儿童性虐待材料-local21news.com",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeDRkQ0FrcE4xQ2lET2JxVEpjdGtRd1IxRDFLX0Z0Rm81cGtFSXpmOU1IWFFCLXZWb3ZXb3pmdjRxRk82N0FBWUNoV3JqbmVmLW11RHFvWEJTYzVaTXdvUkhNemowbHo0VDhoZ1VsX0FXTXgtcDNSeHJnbkxEX0hGUnVpQTluYzFPTmhUY0lGSlVuSnFTa3l2My05NDVReko2c3RkYXFONEFpMFUtNmM0U3VuUGdjUGFCY0pVOVpLcDdwNmZTbmxVXzM3Rzh0RHVnZWx3Y2pHcWpCTU5WaGVJVE9PUEFDWFZaLVl4VDdxVTRxckRpdDlEZ2lac3lqRTYyRU1RVjBmNmc0bC1f?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://local21news.com",
+          "published_at": "2026-12-05T19:21:39Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "local21news.com"
+        },
+        {
+          "title": "Man pleads guilty to using AI to produce, share child sexual abuse material - WHP Harrisburg",
+          "t": "男子对利用AI制作、分享儿童性虐待材料表示认罪-WHP Harrisburg",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVTVHN2E2Zld4S3VqeXRmTUNaQTZLSFloZF9vU2xadWV3V3IwODJmUGNMN3h5SDB3ZkRhQjJLLXJRSTZpNUtSajhMSFRoeGN2ZTgxaDFhSDN3QnZ2WTl3UXlRRU5vR3F1d0dZMG5mUjFuM1NtbFJNakZINjRST1l5aW5fcFFwS19KZU1NQ2tNa2NZT2N6cy1OLUszVk1PWVh6Uzl5Vi1rZjlKWG5mX3NGc1hRTXVlY1hfT2JpSU54R1B0TmJ1ZWk0dUNyZmdHUm5wd2lYT2w1OWZvaVRXUDVWc2dySnJrOGRNb2RYcF9ha3ZSc1hRT3hQMDlXUkJqZXFxeVE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://local21news.com",
+          "published_at": "2026-12-05T19:20:52Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WHP Harrisburg"
+        }
+      ],
+      "id": "2026-12-06-adf13e0c4773d74c4ae9",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-05T22:01:28Z",
+      "last_ranked_at": "2026-12-05T22:01:28Z",
+      "first_published_at": "2026-12-05T19:20:52Z",
+      "latest_published_at": "2026-12-05T19:21:39Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-05T21:46:13Z"
+  "updated_at": "2026-12-05T22:01:28Z"
 }
