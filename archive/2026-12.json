@@ -1,8 +1,102 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-05T20:46:06Z",
-  "total": 13920,
+  "updated_at": "2026-12-05T21:01:26Z",
+  "total": 13937,
   "items": [
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "source": "BBC Technology",
+      "category": "科技",
+      "publisher": "BBC Technology",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-05T20:56:26Z",
+      "lang": "en",
+      "t": "OpenAI和Anthropic说,他们的发现引起了美国加密警告"
+    },
+    {
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "summary": "",
+      "source": "The Verge",
+      "category": "科技",
+      "publisher": "The Verge",
+      "publisher_url": "",
+      "country": "US",
+      "published_at": "2026-12-05T20:55:57Z",
+      "lang": "en",
+      "t": "哟,最没用的应用程序之一,回来了"
+    },
+    {
+      "title": "AI models used to plan 'viable' attack plots in test despite safeguards: Government report - Genocide Watch",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV1dzbEhtaGlHZDNvM2JNdUo2OVpiZHp5SThpZE05R2hZakhRcWl5VWtKQUNnR1lhNDNVbmhia3RKcHkyTE1VVmN6Z0ZfN01Rb3dCODdIcTR0SlhfdzdiYVJCX2w1RUJPbkxlajU0WWRvbjdiVExrSUQ4X3V3cWhrd0ZSTER5bW9uRXdURFBhVXRNeklaNmZnZ20tdW54Zmd5cXFhZ3BZM2RGZ0k0bnI4bG5XaXFuNFRHbFg5VFc0NnVNeWVjNmNBZw?oc=5",
+      "summary": "AI models used to plan 'viable' attack plots in test despite safeguards: Government report Genocide Watch",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Genocide Watch",
+      "publisher_url": "https://www.genocidewatch.com",
+      "country": "US",
+      "published_at": "2026-12-05T20:54:51Z",
+      "lang": "en",
+      "t": "AI模式用于计划“可行”攻击地块,"
+    },
+    {
+      "title": "'We've grafted for two years, we deserve this' - McCabe",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckq6eq0een5ro?at_medium=RSS&at_campaign=rss",
+      "summary": "Republic of Ireland captain Katie McCabe says \"it was amazing\" to lead the side out in front of a record crowd as they beat Poland to seal 2027 World Cup qualification.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "publisher": "BBC Sport",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-05T20:51:25Z",
+      "lang": "en",
+      "t": "两年了,我们活该"
+    },
+    {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as friends and family attest to his character",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "source": "BBC World",
+      "category": "国际",
+      "publisher": "BBC World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-05T20:46:13Z",
+      "lang": "en",
+      "t": "Luigi Mangione的律师要求最高刑期25年 作为朋友和家人的证明"
+    },
+    {
+      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+      "summary": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-05T20:34:40Z",
+      "lang": "en",
+      "t": "美国军队在胡德堡用行刑队处决了尼达尔·哈桑"
+    },
+    {
+      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+      "summary": "Protesters marched in London against UK immigration reforms due to take effect in January.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-05T20:34:22Z",
+      "lang": "en",
+      "t": "抗议者在抗议英国移民改革时,"
+    },
     {
       "title": "WIB Report: Black Americans using AI for mental health - AFRO News",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWM3ZHV6SGY5ZEhOblBFbm9sZnlRbWRyazVDZGlFQUF2eHhQQnpDejBBa2gwZzVqM0lBZnBOVTJFWkRJMnpXTFVwLWNuRzRvSUx1TFlCY1BrNjFYQzFOWjdackk2c1l1TmRVYmRJcmx0ektrWHdhRFBIaHBHd3AyR2dQSnM4YjB1SHc3VGtwLTRjd1Q4d20zbDdB?oc=5",
@@ -332,6 +426,19 @@
       "t": "阿塞拜疆和美国在华盛顿签署重大能源和AI交易——美国-阿塞拜疆商会"
     },
     {
+      "title": "„Ronzheimer“: „Im Grunde lassen die Chinesen Russland doch ausbluten“, diagnostiziert Robert Habeck - WELT",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUdUTlA5T2RoeUNlYlZIaU12ZXh6Tl9vUGMxb2pTbS1lOVVkblBmSmQzVkNFLWZ3bk0xQUlzX2lKeUpUck5CXzFwSlpOZGlFVkFQZ1BFdkRBZzY0Q3BkWlhMdnplSUQyX0Q4TmdKX2RhZG5fSkVCdExFYVZ5VlpHS3hlSEt5MjdBTlN5MnlZXzBFdHRodk5MYmtZTnFnSDhaSW83OGZTaHpzbXdiQ1VrcThHWUVFQlpPUUNNODRiNVFkSFFVNXhQa194c3dza1dXMG82Z3FwWHdWMk9JcDQ1eV82RUtYT3p6a2pfb3pxS1c2aWduN2hmWENlUTJOdXc?oc=5",
+      "summary": "„Ronzheimer“: „Im Grunde lassen die Chinesen Russland doch ausbluten“, diagnostiziert Robert Habeck WELT Habeck wurde in China mit \"unheimlichem\" Foto neben seinem Bett eingeschüchtert n-tv.de Robert Habeck teilt \"spooky\" Erlebnis bei China-Reise als Vizekanzler WEB.DE Früherer V",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "WELT",
+      "publisher_url": "https://www.welt.de",
+      "country": "DE",
+      "published_at": "2026-12-05T19:43:53Z",
+      "lang": "de",
+      "t": "\"Ronzheimer\":\"基本上,中国人让俄罗斯出血\",诊断出罗伯特·哈贝克(Robert Habeck-WELT)"
+    },
+    {
       "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
       "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
       "summary": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
@@ -477,6 +584,19 @@
       "published_at": "2026-12-05T19:29:09Z",
       "lang": "en",
       "t": "高原袭击:刚果人民军、人民民主党暂停政治活动造成62人死亡"
+    },
+    {
+      "title": "Fort-Hood-Attentäter hingerichtet - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblpQLXRCTU9UTDJXTWlISGNZSWZIMEdFWUJ5eG8ycXdXTmQ1U3NLV0F0c3Zmbi1kdTB0RFNLalk0Q0pEUVROSFNITjd5eEJNa2pHUGp2dEQzakdYei1lRHV5dy1rYnRUVkp6U2I1ZnFJSmdORTUzeEdScnF3NGlTMlNaeldFYW1EUGUwcDRJZ1hNQVZoVnBORw?oc=5",
+      "summary": "Fort-Hood-Attentäter hingerichtet FAZ Erste Militärhinrichtung in den USA seit 65 Jahren vollstreckt DIE ZEIT Der Kommandant habe die Anklagepunkte verlesen, heißt es. Dann gab er den Befehl zum Schießen Spiegel Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird tage",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "FAZ",
+      "publisher_url": "https://www.faz.net",
+      "country": "DE",
+      "published_at": "2026-12-05T19:27:40Z",
+      "lang": "de",
+      "t": "胡德堡刺客被处决 - FAZ"
     },
     {
       "title": "Food fighters & the French feast police",
@@ -917,6 +1037,32 @@
       "t": "约克让卡莱尔走六圈 到达第三回合"
     },
     {
+      "title": "Grand Theft Auto VI : Zelda erobert die Metacritic-Krone zurück - XboxDynasty",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRRNUFKWXpOay1yYlg4QVhVdzBESWwtOC05LU5WWjdFVjRkNHhQcEtVdTFPOXRZdkFWSVJXRFd2ZmxXWnlWalA0dGRMd0VQX0JmMi1nY1Z5SWY2bkMyUWhPYUY1SXhvSkZRSFpUdmF6a2pfOHpMX0FoV1Y3a0ctdzRyazY3ZWFwdDE2akU1M25HczE4cHJLSzgtUQ?oc=5",
+      "summary": "Grand Theft Auto VI : Zelda erobert die Metacritic-Krone zurück XboxDynasty »GTA VI«: Toll, jetzt kann ich auch in »GTA« im Stau stehen DIE ZEIT „GTA 6“: Die Spiele im Spiel heise online Wegen Videospiel GTA VI: Fehlende und übermüdete Schüler – Schule im Ostalbkreis verschickt E",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "XboxDynasty",
+      "publisher_url": "https://www.xboxdynasty.de",
+      "country": "DE",
+      "published_at": "2026-12-05T18:20:00Z",
+      "lang": "de",
+      "t": "大被窃汽车VI:塞尔达复出Metacritic Crown - XboxDynasty (英语)."
+    },
+    {
+      "title": "AI Found Crypto Flaws, Labs Told Washington First - StartupHub.ai",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV1c0ZlNiR2hhbWl6eFQ3Y2xwSUQ2clBBeUxFdV91blplUDdpRjJxMEhSZWQ1YlZ6Q090SUlNMGl2cVJ1ZmtXR2VlaUpseGlWMEhqNUVHVWs0bEFjbGtwQW01QU9TMjZhXzFUZHEwYXJSX3lWYkFibWFaclFMWGxGcW5Say1pU2dERV8ta0NfTUl4UGlBaHJXWEtJVmdWRUhSNkd4T1ROSi1KTU9BMC1Cbw?oc=5",
+      "summary": "AI Found Crypto Flaws, Labs Told Washington First StartupHub.ai",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "StartupHub.ai",
+      "publisher_url": "https://www.startuphub.ai",
+      "country": "US",
+      "published_at": "2026-12-05T18:16:30Z",
+      "lang": "en",
+      "t": "AI 发现 Crypto Flaws, Labs Told Washington First - startupHub.ai (英语)."
+    },
+    {
       "title": "Why Cerebras Systems Stock Surged This Week - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95eVNFVUw5OG1vZEg0ZDNFc2Jsb21kVlFPNDE0aWcydXhWZFFmWER1bzFNR3NoSUMyWkk2R3l1SWRFNk5pN3BrVlJueENZTlJsa2ZSUk1JQkRZcEN2WGxvTGV4OExmbXIyVG9iUTJBTXIwT0NoSVVIUjdB?oc=5",
       "summary": "Why Cerebras Systems Stock Surged This Week Nasdaq",
@@ -1006,6 +1152,19 @@
       "published_at": "2026-12-05T18:00:22Z",
       "lang": "en",
       "t": "Nvidia错过了证监会季度报告的最后期限,因为它调查了Jensen Huang的事务-WHEC.com"
+    },
+    {
+      "title": "AI blessings do not outweigh curses, so far - The Seattle Times",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQkZXUVRyVXA0aDdoOG9UcXl0WmtEanp1VjhNeExqdHlWWHk4RkFLNW5lY2hoSTFXSTdDT2FzdDY0NWEzckNhdHdXS0pzVF9CVkpRaXNiMnFWdDB2QVcxa2M1OHNYdE1sRmZWS1Y1MHVLRGRJMHJlU3JDSG5qY0dSczFMc3I4VWc?oc=5",
+      "summary": "AI blessings do not outweigh curses, so far The Seattle Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Seattle Times",
+      "publisher_url": "https://www.seattletimes.com",
+      "country": "US",
+      "published_at": "2026-12-05T18:00:00Z",
+      "lang": "en",
+      "t": "AI祝福不会超过诅咒,"
     },
     {
       "title": "Trump beats Chang to reach third UK final in a row",
@@ -1110,6 +1269,19 @@
       "published_at": "2026-12-05T17:48:42Z",
       "lang": "en",
       "t": "英国间谍头目警告AI的‘潜在灾难性'风险,"
+    },
+    {
+      "title": "Ilka Bessin: Arbeitsamt nannte ihre Hilfe „Hampelmann-Finanzierung“ - BZ Berlin",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY3QyMDFTenFJNVU1dllua0ZIV1hLSFlhclN1SjNmMFc5ODctSEJnWktnRndtNVBpd1hZVkwyX1JJU2w4MDYyNzEzenIxM3h6eEptaTN5T3p6NTNHRGdzVEJxX0JBUkg3ekhTS01pQ0tCMV91eTBPNWlpYzZ6VEMzdVZlaFA3OXlsWFVWR05wYVl6WC1VYXI1NUJyNVNwc0pyVzI0bmFxWFI1QVB2NDNBdFVrak1ab3hTTDh5MGRUZ1M3V3diMnc?oc=5",
+      "summary": "Ilka Bessin: Arbeitsamt nannte ihre Hilfe „Hampelmann-Finanzierung“ BZ Berlin Ilka Bessin: Spott, Tränen, süße Rache! Das erlebte Cindy aus Marzahn auf dem Arbeitsamt BILD Ilka Bessin stellt klar: „Dick zu sein, ist eine Krankheit“ FOCUS online Ilka Bessin: Habe mich aufgerappelt",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "BZ Berlin",
+      "publisher_url": "https://www.bz-berlin.de",
+      "country": "DE",
+      "published_at": "2026-12-05T17:45:09Z",
+      "lang": "de",
+      "t": "Ilka Bessin:劳工局称他们的帮助为\"Hampelmann融资\"-BZ柏林"
     },
     {
       "title": "Werder Bremen im Liveticker gegen Eintracht Frankfurt: Bundesliga-Topspiel JETZT LIVE - TOOOR - Die DeichStube",
@@ -3030,6 +3202,19 @@
       "published_at": "2026-12-05T15:08:00Z",
       "lang": "ja",
       "t": "[Result] 2026 F1 第23届GP资格赛-自动体育网"
+    },
+    {
+      "title": "Yograj Singh Asked To Comment On Gautam Gambhir's 'NRI' Jibe. His Reply - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbnB6MTNmUDYtTFFwVjlLRXZGS3p3RncxeVM4UW9tRUpxSE5OWWR0aWtqdjY0aUlfWmNYTkszQlZ6b1huVmphMjNQYW5uYXo3Tm15M0E4Y0VfVmNoVk14N2tOajdzbnNYNU5sVWlmU3liSFQtTVBGbWt6RldYUlVrUDUyTWRNYTV5aUJiWUZzNVlRYTRvM1lqTEVIcmRpVC1EXzZxMzJRNndteDdu?oc=5",
+      "summary": "Yograj Singh Asked To Comment On Gautam Gambhir's 'NRI' Jibe. His Reply NDTV Sports Kapil Dev says comments from Gautam Gambhir about Gavaskar, Shastri were ‘below the belt’ Sportstar Gautam Gambhir Must Learn That Coaching India Is Not Running a Boardroom The Quint 'Gautam Gambh",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "NDTV Sports",
+      "publisher_url": "https://sports.ndtv.com",
+      "country": "IN",
+      "published_at": "2026-12-05T15:07:32Z",
+      "lang": "en",
+      "t": "Yograj Singh 要求评论 Gautam Gambhir 的 “ NRI ” Jibe。他的回答 - NDTV Sports"
     },
     {
       "title": "巴菲特最赚钱的两笔中国投资 从石油到电动车 - 中华网",
@@ -6958,6 +7143,19 @@
       "t": "海军拦截外国船只,11名船员因涉嫌原油盗窃被捕"
     },
     {
+      "title": "New-look IOA headed by Olympic medallist Gagan Narang takes charge | Hindustan Times - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUDRHbWlIbW5sNkQxcGs5dDljaXNuQ2hJUlFQUnJaSU9yMmcxU1NHUlVvU050VnBIcnRvb3JYTDBwaEhvaVU1WEJseG9nREpQa1QxdXNJNXJiWWx2ZE9SQ3JocWRITm9JLWY3QWxXS2dBbTh0T3F6ZE9GMzFDSWhiX3pENEplSjcwTS1NYW9mc01seDV5VG1yNFZ2cjV5RmhRS0RlSnl6WlB5SDRuVzhaNkNFMWZ1LWVibVZYWnlvQUNNSHZLbUh0RTdvNNIB0AFBVV95cUxOS1NZZjBTRGFfMGxRMHFjSS1zdmJQRnYyMm02Y3ZjY3lkVl9VaHExOWcxVnZ6VXE4RldTd2xCbE5LeFdWVG1HT21GYld1MXNYME1uM3JkSkJjSTh4Yk83eldtbG1vdl96VDZtUE8zTGRGVERFamhzemp0YWI0aWpWYlAxOUtuejQ1MF8wQWpCeWNkTkNfQjFkanloWDNyUjZNVThhdWhCSmJXS1NoeFRLVTMycXFuNnhSVDAwWTVnczdrRmNDSzQ3SjdaUkVBSmEz?oc=5",
+      "summary": "New-look IOA headed by Olympic medallist Gagan Narang takes charge | Hindustan Times Hindustan Times New IOA chief Narang vows athletes-first approach The Hindu Gagan Narang elected IOA chief unopposed, Virendra Sachdeva defeats Vijender in VP contest Telegraph India Gagan Narang",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Hindustan Times",
+      "publisher_url": "https://www.hindustantimes.com",
+      "country": "IN",
+      "published_at": "2026-12-05T11:27:06Z",
+      "lang": "en",
+      "t": "新相貌IOA由奥运会奖牌得主Gagan Narang领导。"
+    },
+    {
       "title": "WTF-Moment in Leipziger Gym: Hier trainiert plötzlich ein weltbekannter Hollywood-Star! - TAG24",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT0xmQlhpODZ2bTJ3NzZxVnZzMzlIT215bWhPenJzRzExUFU2SnNlb1JjbklqQk1HeEdwczIwc1VNSWh3T0pDMEY4b3VKdllzaWhNUW0xRFhpX2o4UXJPRXA3ZlQyMUFyTVI0QjZiemhHcmFid040LVRPY2R2VU5KdEloenJKVkxLaW9IWVl0ZnljNDJ4eUxyaWY4X1ZiR2piSW5wXzcycFZZS2IxNjMtNnp2Z1E4LXk4eVNmNmVPLURXOW03bW9PRjhtUFpPZEJ0?oc=5",
       "summary": "WTF-Moment in Leipziger Gym: Hier trainiert plötzlich ein weltbekannter Hollywood-Star! TAG24 „Wetten, dass..?“: Dwayne „The Rock“ Johnson stemmt vor Auftritt Gewichte im Fitnessstudio BILD Dwayne Johnson über „Wetten: Hollywoodstar freut sich auf seinen Auftritt STERN.de \"Stellt",
@@ -7966,6 +8164,19 @@
       "published_at": "2026-12-05T10:29:26Z",
       "lang": "ja",
       "t": "[Mecha × 2] 夏美美的\"Okameshi\"时代视频发布 3年前死亡SNS反响\"夏老师\",\"谢谢你\"(Oricon) - 雅虎!"
+    },
+    {
+      "title": "Falling gold prices no concern for economy; borrowers should get time to reclaim pledged gold: Sitharaman - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUGFtT016QzQ5dzdpdlcwYnJLSl9uLVp1ZHFVQUU2NGNNaDBfb3lrNXdHdTJpVjBKRHpIaGZseGF1YV94MFVwRHFEUjE5a0lDNDV4RDhTR21LMm1VWER4bWNPM3F1OVNtSk9sYmlteEJ4eEI5RWdMMkJhR0pwaWNzdUZ3UzFpSVRfcEZMVkpLdWo5dEk3V0FFRmVRaTFyaU81cHp5eHdCOVh4RXppZkIyRjAzWl9GcUpnSGRmaVVfNDAtblFSS3IzRjNiM09aU2VZRV9mSHpTVGtySmNaS2xDclNMVE42TnlNRzJMdmZlRUV5SDN2VTFHZnlfRnPSAYICQVVfeXFMT1pUQ0pkTXpiTXdjVklDamtncjlvamYxRmFfUG02dno5SzN5VWQ5R1plV1RuOHdQTEtPTmMtdmdqRTRQS0YwdmV0anNLQ0xUalBuT0ZZZ19lRVU2bW03RjZlcTlCcC1XQ2Q0aWtQR1dVRks1eTVIbmNuVUl5N2NjcGVUckw1d2N1aXFIelZpRm5id1ZhRkdMUjZqSHRHTEY5eVdFcUYtc19xNElCbkMxbVRoZ0gwT0FPc2NZNHEwLXZHcWdDYXg4RmlUUUVpOTJLZ3BLamIyZHh5Sk9ZY05kcWtTTEprazYyaURDcjg4UVdqeFRpQmo4U2VlS3E0ZlFWc1l3?oc=5",
+      "summary": "Falling gold prices no concern for economy; borrowers should get time to reclaim pledged gold: Sitharaman Moneycontrol.com RBI sees no systemic risk in gold loans; flags stress at aggressive NBFCs The Hindu Gold loan stress may weigh on retail credit appetite and consumption bfsi",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Moneycontrol.com",
+      "publisher_url": "https://www.moneycontrol.com",
+      "country": "IN",
+      "published_at": "2026-12-05T10:28:55Z",
+      "lang": "en",
+      "t": "黄金价格下跌与经济无关;借款人应该有时间收回承诺的黄金:Sitharaman - Moneycontrol.com"
     },
     {
       "title": "华高莱斯李忠：科学养生，吸引年轻人来平谷 - 京报网",
@@ -40491,6 +40702,18 @@
       "published_at": "2026-12-04T09:39:07Z",
       "lang": "ja",
       "t": "核开发基地事故5人死亡 俄罗斯-雅虎!新闻."
+    },
+    {
+      "title": "Today’s NYT Strands answers, clues, and hints on December 4 (puzzle #1006) - PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzlKT2FybHJ3OVM2QkVYUTBSbWZFT3ByNzNYelh6UEc1ejd5d2p6YjFGTTJMSVJyRjhydnpCNmpSdjBOTUluMGNqYlBLUkMyVUxUVUJxYXZFV1VtWFU4UFZPR2Q0TE5lbE16dHNGdmx6cFU4N1hjQ0xWN19iSXAzX1d1RF8zNFAxSFFoUmhTaFBrN0prNGNZUDJPRmU0YzQ?oc=5",
+      "summary": "Today’s NYT Strands answers, clues, and hints on December 4 (puzzle #1006) PC Guide NYT Strands Hints for December 5, 2026 The New York Times NYT Strands Answers for December 4 (Puzzle 1006), Including Every Word, the Spangram and Hints Gadget Bridge NYT Strands hints and answers",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "PC Guide",
+      "publisher_url": "https://www.pcguide.com",
+      "country": "IN",
+      "published_at": "2026-12-04T09:38:36Z",
+      "lang": "en"
     },
     {
       "title": "俄罗斯一核研究中心突发火灾 已致5人死亡 - 中国新闻网",
