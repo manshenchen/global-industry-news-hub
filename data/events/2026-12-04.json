@@ -3416,12 +3416,12 @@
       "id": "2026-12-04-db2c811ef3242f818e10",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:16:12Z",
-      "last_ranked_at": "2026-12-05T15:46:11Z",
+      "last_ranked_at": "2026-12-05T16:01:30Z",
       "first_published_at": "2026-12-04T12:43:45Z",
       "latest_published_at": "2026-12-04T19:02:47Z",
       "total_article_count": 19,
       "total_source_count": 19,
-      "rank": 2
+      "rank": 1
     },
     "2026-12-04-9f18acd37698ed83b6a9": {
       "title": "洽谈金额超7000亿元！2026深圳全球招商大会举办 - Sohu",
@@ -3569,8 +3569,8 @@
       "published_at": "2026-12-04T17:24:36Z",
       "lang": "en",
       "t": "除了Nvidia之外,民主党人还建立了防止AI最恶劣伤害的视野——宽带早餐",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "Boston Herald",
         "Broadband Breakfast",
@@ -3580,7 +3580,6 @@
         "Macomb Daily",
         "Monterey Herald",
         "Orlando Sentinel",
-        "The Mercury News",
         "The Morning Call",
         "The Standard-Speaker",
         "Trentonian"
@@ -3770,12 +3769,12 @@
       "id": "2026-12-04-4d6acb643ab42a38feb4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T15:16:18Z",
-      "last_ranked_at": "2026-12-05T15:46:11Z",
+      "last_ranked_at": "2026-12-05T16:01:30Z",
       "first_published_at": "2026-12-04T14:49:23Z",
       "latest_published_at": "2026-12-04T17:24:36Z",
       "total_article_count": 15,
       "total_source_count": 15,
-      "rank": 1
+      "rank": 2
     },
     "2026-12-04-7a2806127103faee3bdd": {
       "title": "Pimax、140g未満の超軽量PC VR『Dream Air SE』の標準仕様をアップデート！新型「ProFitフェイスクッション」が標準付属品として製品同梱で出荷開始 - オリコンニュース",
@@ -3845,5 +3844,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-05T15:46:11Z"
+  "updated_at": "2026-12-05T16:01:30Z"
 }

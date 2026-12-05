@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "events": {
+    "2026-12-06-242d3bc47e529cdd130a": {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-05T12:28:39Z",
+      "lang": "en",
+      "t": "美国战斗机在霍尔木兹海峡坠毁后获救的飞行员",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "BBC",
+        "Premium Times",
+        "The Guardian"
+      ],
+      "articles": [
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "t": "美国战斗机在霍尔木兹海峡坠毁后获救的飞行员",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "publisher_url": "",
+          "published_at": "2026-12-05T12:28:39Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "头条",
+          "publisher": "BBC"
+        },
+        {
+          "title": "US fighter jet downed in Strait of Hormuz",
+          "t": "美国战斗机在霍尔木兹海峡坠毁",
+          "link": "https://www.premiumtimesng.com/news/top-news/930261-us-fighter-jet-downed-in-strait-of-hormuz.html",
+          "source": "Premium Times",
+          "publisher_url": "",
+          "published_at": "2026-12-05T09:40:30Z",
+          "lang": "en",
+          "country": "NG",
+          "category": "国际",
+          "publisher": "Premium Times"
+        },
+        {
+          "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+          "t": "美国F-16战斗机飞行员在Hormuz海峡附近坠毁后获救",
+          "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-05T07:24:13Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        }
+      ],
+      "id": "2026-12-06-242d3bc47e529cdd130a",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-05T16:01:30Z",
+      "last_ranked_at": "2026-12-05T16:01:30Z",
+      "first_published_at": "2026-12-05T07:24:13Z",
+      "latest_published_at": "2026-12-05T12:28:39Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
+    }
+  },
+  "updated_at": "2026-12-05T16:01:30Z"
+}
