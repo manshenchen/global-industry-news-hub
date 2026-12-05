@@ -81,9 +81,10 @@
       "published_at": "2026-12-05T10:02:03Z",
       "lang": "en",
       "t": "如何在AI警告下保护个人数字信息,",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "ABC27",
         "FOX8 WGHP",
         "WJHL",
         "WOWK 13 News",
@@ -101,6 +102,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WOWK 13 News"
+        },
+        {
+          "title": "How to protect your personal digital information amid AI warnings, online outages - ABC27",
+          "t": "如何在AI警告下保护个人数字信息, 网络停机 - ABC27",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmNmOFc1QjZDWWdUT1BoVHNKZ0E0ZXl5dFRyQTdQeFhUczYtR2dkeVpaRUpxS1lWNTVxa0l3YWt0Q3RWazFtVGtUMHpvdmdQb3Zjby0yRjlqVVJ5TmZXNG93amctcUNySUQ4SVd4NTJocTFKczVWbGZSM1UyVG1QU2J5bE9OSFVqZkI3bHBnNVUtUEFWSmQxWDA3VElOX3lVeVMxZzJ4R0szMVYyUXdPalF30gGyAUFVX3lxTE9GY2Y4VzVCNkNZZ1RPUGhUc0pnQTRleXl0VHJBN1B4WFRzNi1HZ2R5WlpFSnFLWVY1NXFrSXdha3RDdFZrMW1Ua1Qwem92Z1BvdmNvLTJGOWpVUnlOZlc0b3dqZy1xQ3JJRDhJV3g1MmhxMUpzNVZsZlIzVTJUbVBTYnlsT05IVWpmQjdscGc1VS1QQVZKZDFYMDdUSU5feVV5UzFnMnhHSzMxVjJRd09qUXc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.abc27.com",
+          "published_at": "2026-12-05T10:02:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC27"
         },
         {
           "title": "How to protect your personal digital information amid AI warnings, online outages - WTNH.com",
@@ -142,13 +155,80 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-05T17:01:20Z",
+      "last_ranked_at": "2026-12-05T17:16:12Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T10:02:03Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 7
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 6
+    },
+    "2026-12-06-c9d47236c34510ff14c6": {
+      "title": "中国国际志愿者行动发布统一标识和服饰 - 紫牛新闻",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRjVveURDRXNKTTlNV2VEYUwwZTU5ME9xT01TOEFDNFJINFhqT0Y1M0VTMnpkNjBOd3ZBQmhQS1BQYUE2U3RlbHRrbDU5WTlHdko5eVFwZmVtWU9GY2F1RU1aeVZxdnZOQXc?oc=5",
+      "summary": "中国国际志愿者行动发布统一标识和服饰 紫牛新闻 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "紫牛新闻",
+      "publisher_url": "https://www.yzwb.net",
+      "country": "CN",
+      "published_at": "2026-12-05T11:17:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "光明网",
+        "新华网",
+        "紫牛新闻"
+      ],
+      "articles": [
+        {
+          "title": "中国国际志愿者行动发布统一标识和服饰 - 紫牛新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRjVveURDRXNKTTlNV2VEYUwwZTU5ME9xT01TOEFDNFJINFhqT0Y1M0VTMnpkNjBOd3ZBQmhQS1BQYUE2U3RlbHRrbDU5WTlHdko5eVFwZmVtWU9GY2F1RU1aeVZxdnZOQXc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.yzwb.net",
+          "published_at": "2026-12-05T11:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "紫牛新闻"
+        },
+        {
+          "title": "中国国际志愿者行动发布统一标识和服饰 - 光明网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92Nkt2SjkzX2I0a05nM1RUWDViVnpFZV8zRXVBU2hXcnd1a1hIU1lBZlVBdFh3bjItSlhuTC1tUVBfT3ptS05kMGJsSUVQTmhvZFNOVGM5WG9tQ1llOUw4bjFINGw5Zw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://politics.gmw.cn",
+          "published_at": "2026-12-05T09:30:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "光明网"
+        },
+        {
+          "title": "中国国际志愿者行动发布统一标识和服饰 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GeUpmZHRWOHZhMGNYZ3JsZ2F3OG9IdHlSNjhjNU1vejJkOE9uWG1DeVJ3NGZJVW94bEYtcGJCRTgweE5wZnpwdXJveEdOelVGdDM4WkhqUWhsVFYwYlFhVG5RSUNKNGJtLXpWOHlPOWMyZlRENWwzc1NOQzFnWEU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-05T06:48:44Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-06-c9d47236c34510ff14c6",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-05T17:16:12Z",
+      "last_ranked_at": "2026-12-05T17:16:12Z",
+      "first_published_at": "2026-12-05T06:48:44Z",
+      "latest_published_at": "2026-12-05T11:17:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-05T17:01:20Z"
+  "updated_at": "2026-12-05T17:16:12Z"
 }
