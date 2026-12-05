@@ -168,12 +168,12 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-05T21:31:17Z",
+      "last_ranked_at": "2026-12-05T21:46:13Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T12:03:38Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-06-c9d47236c34510ff14c6": {
       "title": "中国国际志愿者行动发布统一标识和服饰 - 紫牛新闻",
@@ -235,13 +235,106 @@
       "id": "2026-12-06-c9d47236c34510ff14c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T17:16:12Z",
-      "last_ranked_at": "2026-12-05T21:31:17Z",
+      "last_ranked_at": "2026-12-05T21:46:13Z",
       "first_published_at": "2026-12-05T06:48:44Z",
       "latest_published_at": "2026-12-05T11:17:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
+    },
+    "2026-12-06-147943adee2b1075207a": {
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - BNN Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFdEaTRhNWNRWThmX0llS3NlYjBpdXVsN1hZVVo0OGtBZ2Z1NjY4RnRnRVk5b1haTUh5WEVpWjBrcC1KUHlGVGVrNW9jSzR3V19uOEhxT3o3U3prenpteDJsQ1ptYlNCalMxLWxXb1gyTWoySjlOTFd5eFp0bmROaUNyLS1BM0lMVmQ0RmF4VmhQQk9jTmtVMGdUeFVMNDhBVEFoSUpfWHRqQjB0ZzBJX2FONU5wemU4SzBGaDJVTTJGbnkxdDJqVldDemp1NFNNbVZJTEc3em9IM2VmUXVsM2ZjOVVNRjM1SGtEX2F3?oc=5",
+      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online BNN Bloomberg",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "BNN Bloomberg",
+      "publisher_url": "https://www.bnnbloomberg.ca",
+      "country": "US",
+      "published_at": "2026-12-05T21:35:09Z",
+      "lang": "en",
+      "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点 - BNN Bloomberg",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "BNN Bloomberg",
+        "Bozeman Daily Chronicle",
+        "News4JAX",
+        "The Killeen Daily Herald",
+        "The Seattle Times"
+      ],
+      "articles": [
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - BNN Bloomberg",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点 - BNN Bloomberg",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFdEaTRhNWNRWThmX0llS3NlYjBpdXVsN1hZVVo0OGtBZ2Z1NjY4RnRnRVk5b1haTUh5WEVpWjBrcC1KUHlGVGVrNW9jSzR3V19uOEhxT3o3U3prenpteDJsQ1ptYlNCalMxLWxXb1gyTWoySjlOTFd5eFp0bmROaUNyLS1BM0lMVmQ0RmF4VmhQQk9jTmtVMGdUeFVMNDhBVEFoSUpfWHRqQjB0ZzBJX2FONU5wemU4SzBGaDJVTTJGbnkxdDJqVldDemp1NFNNbVZJTEc3em9IM2VmUXVsM2ZjOVVNRjM1SGtEX2F3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bnnbloomberg.ca",
+          "published_at": "2026-12-05T21:35:09Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "BNN Bloomberg"
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Seattle Times",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在网上保护方式的弱点 - 西雅图时报",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGJ5Tm1TOFI3aUpSQ21XclRraGpOUmJQRGVrRFlUc1B1SEFnMXRIWHY1WWJUdE9pU0lJQ1FHSk9Ia1NKczlIY2xmMUVIekhrbXRIYmxtWWFldzhuaXgtdDBybTZVd0ROc3VWWFBFNGZKcWhCM3ZjWWR0UTlwVFZZTzFxYkZSVFFqTWFxN1pBMmN4d0tRbzZxV29DdjdUWlRId3EwXzNYb3BxS2NhdkFKcnJfakwwa2hhNzMwd0EwYjdWNXh5emxHbXB1WjZweTJZT3c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.seattletimes.com",
+          "published_at": "2026-12-05T21:26:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Seattle Times"
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点 - Killeen Daily Herald",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWk96UV9HNUVYY095NXZVOWpSMkF2SG43bEtEeGNwNTJPcXpnMzlabTA5U1FwbkM2RWZmbFRUNmdOeDhjamt4cHUxVERYM215VkVpaGNGQXNYeGdhZmpfbXZNNm8tYkNkVTgyNTVHZDM3RjlkUURLQ0hiZklyQUFFakRDa0RCc3l3enRXREsxUWJvWnRSTXRNcG9EU0hwYm1BQlhRSVZuR2ZXUWU3OU9kUDNrZzRGVmxtblpGMDFtV1hNZk5HVk10UTFmNUNrM0FTanRyTUprWXpKSnQ5NTJlMi1MeVNBbVM4WTlOSG9zRXNPWU1B?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kdhnews.com",
+          "published_at": "2026-12-05T21:25:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Killeen Daily Herald"
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Bozeman Daily Chronicle",
+          "t": "来自Anthropic和OpenAI的AI模型发现了数据在线保护方式的一些弱点 - Bozeman Daily Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU0o0R0pTRHBzRzZORWJ6dHE3UDVWNWdKaEgtbFlLS1JsLWxPd1Bsc3Y1dzZWSDdSQ0N6ZHBkckNOV1NxQm1KYnhSbjlyQUZ4WkpTZHJBWm9FTGRBZmIxbTNZYzZ6by1pdW56Y3dOS0VYUzZqUkxGVHpMejg0R2txd2pPTWFNWUd1OWhkd213bUZfVWltUkcweks5TDQwOGVzV3lraFUyV21WZndfRndsejdtYUt6ZkNmNEsxSXItSXNPZzAxNS1JYUtUOHVyYXFqWlo5QUdfcVRlUnlaNndOQzdSTVA4Uy11VjJWUm05eGR5aEVYRFpVanR3Z01YaFpjNGRxZFAwNFlaREZaWUFv?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bozemandailychronicle.com",
+          "published_at": "2026-12-05T21:25:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bozeman Daily Chronicle"
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - News4JAX",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方法的弱点 - News4JAX",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTlRiQWVmMnl6TzNHRTBrQUJPYnZxeXRXYzBZejNwelJnM2ZROVFXUTZuYzg2eEN2aDB3MFUxRTd0aTVoWVVxZ016SER3bVdLbWVhdFgtN0luX2RBNUdZOW56RzRqNUhXRlowYnd3UzBtc09PRFloVGNaeHl5emoxb2w0NjFROVlia0lBRGFLYU9qTkdsc2I2d2U5WmtLU1d4UG1wVGpTdGlfRkQ4R19VMGdWdlNUVXJuWnJPTmdKTGZCVVFyYzlpYVpMUEIxaVpHTlduYXBIQ3dOM2M?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.news4jax.com",
+          "published_at": "2026-12-05T21:25:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "News4JAX"
+        }
+      ],
+      "id": "2026-12-06-147943adee2b1075207a",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-05T21:46:13Z",
+      "last_ranked_at": "2026-12-05T21:46:13Z",
+      "first_published_at": "2026-12-05T21:25:24Z",
+      "latest_published_at": "2026-12-05T21:35:09Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     }
   },
-  "updated_at": "2026-12-05T21:31:17Z"
+  "updated_at": "2026-12-05T21:46:13Z"
 }
