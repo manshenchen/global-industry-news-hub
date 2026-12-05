@@ -1076,7 +1076,7 @@
       "id": "2026-12-05-7d4280b9af08415d1cd8",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T00:46:08Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-04T13:16:22Z",
       "latest_published_at": "2026-12-05T08:21:57Z",
       "total_article_count": 6,
@@ -1095,15 +1095,12 @@
       "published_at": "2026-12-05T18:00:22Z",
       "lang": "en",
       "t": "Nvidia错过了证监会季度报告的最后期限,因为它调查了Jensen Huang的事务-WHEC.com",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
-        "Bangor Daily News",
         "The Seattle Times",
         "WHEC.com",
-        "WKMG",
-        "WPLG Local 10",
         "WTOP News"
       ],
       "articles": [
@@ -1195,12 +1192,12 @@
       "id": "2026-12-05-8c1ad6d0ca5f7cbb71ff",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T00:46:08Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-04T23:19:50Z",
       "latest_published_at": "2026-12-05T18:00:22Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 3
+      "rank": 8
     },
     "2026-12-05-ded12af70782f4c98f24": {
       "title": "新时代贵州“桥”变 - 中国共产党新闻网",
@@ -1461,12 +1458,12 @@
       "id": "2026-12-05-17452fb87923255e130f",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T02:46:01Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-04T23:34:00Z",
       "latest_published_at": "2026-12-05T22:10:56Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 6
     },
     "2026-12-05-97c6ea6625e7a0179eee": {
       "title": "Missouri bill would bar minors from AI companion chatbots - KFVS12",
@@ -1857,7 +1854,7 @@
       "id": "2026-12-05-242d3bc47e529cdd130a",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T15:46:11Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T03:38:34Z",
       "latest_published_at": "2026-12-05T14:34:00Z",
       "total_article_count": 7,
@@ -2054,12 +2051,12 @@
       "id": "2026-12-05-3dc86ded93df5796c45e",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T06:16:18Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T04:23:54Z",
       "latest_published_at": "2026-12-05T21:46:35Z",
       "total_article_count": 8,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 5
     },
     "2026-12-05-93098a72902f28e73db8": {
       "title": "美军证实坠毁F-16战机飞行员获救 - 央广网",
@@ -2121,7 +2118,7 @@
       "id": "2026-12-05-93098a72902f28e73db8",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T06:31:23Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T03:47:59Z",
       "latest_published_at": "2026-12-05T06:11:44Z",
       "total_article_count": 3,
@@ -2263,21 +2260,22 @@
       "rank": 20
     },
     "2026-12-05-ff79a46810f22335cf45": {
-      "title": "海军参加第十六届中国航展舰艇编队抵达珠海 - 中国网",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRUVnRDBZNVQyeXNkZ0ZxQmdCWVBwaVdwTmlHckdTR0E1S0JvMTQyTVRoOTNKOG9BQXVyeU5fWHFHMTNPMFBzYmN2ZHhweWJUNDRIV0J1b1JzUmRxU2RlZlpfalAxSXl2ZmdRdkYyYw?oc=5",
-      "summary": "海军参加第十六届中国航展舰艇编队抵达珠海 中国网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "海军参加第十六届中国航展舰艇编队抵达珠海 - 光明网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxWExRbnNtM0VZR0ZLVktibExqQjlwcEVBUHlKel9BSm1KS1g4S3d1WDJ5cW9iNFkxNnpuWWxVVXU2dy1TemRjdm82S3FLSVhFTnlQQnJueVNxMjYwRzF5Sg?oc=5",
+      "summary": "海军参加第十六届中国航展舰艇编队抵达珠海 光明网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国网",
-      "publisher_url": "http://www.china.com.cn",
+      "publisher": "光明网",
+      "publisher_url": "https://news.gmw.cn",
       "country": "CN",
-      "published_at": "2026-12-05T17:23:00Z",
+      "published_at": "2026-12-05T18:10:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 6,
-      "article_count": 8,
+      "source_count": 7,
+      "article_count": 9,
       "sources": [
         "中国网",
+        "光明网",
         "军网",
         "凤凰网",
         "新华网",
@@ -2285,6 +2283,18 @@
         "紫牛新闻"
       ],
       "articles": [
+        {
+          "title": "海军参加第十六届中国航展舰艇编队抵达珠海 - 光明网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxWExRbnNtM0VZR0ZLVktibExqQjlwcEVBUHlKel9BSm1KS1g4S3d1WDJ5cW9iNFkxNnpuWWxVVXU2dy1TemRjdm82S3FLSVhFTnlQQnJueVNxMjYwRzF5Sg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.gmw.cn",
+          "published_at": "2026-12-05T18:10:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "光明网"
+        },
         {
           "title": "海军参加第十六届中国航展舰艇编队抵达珠海 - 中国网",
           "t": "",
@@ -2385,12 +2395,12 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T00:52:27Z",
-      "latest_published_at": "2026-12-05T17:23:00Z",
-      "total_article_count": 8,
-      "total_source_count": 6,
-      "rank": 5
+      "latest_published_at": "2026-12-05T18:10:00Z",
+      "total_article_count": 9,
+      "total_source_count": 7,
+      "rank": 3
     },
     "2026-12-05-7c6d259f08e07cf187e1": {
       "title": "オフィシャルコラボが実現！RED HOT CHILI PEPPERS × JOURNAL STANDARD ファンにはたまらない90s復刻デザインや別注デザインをローンチ - 繊研新聞",
@@ -2586,7 +2596,7 @@
       "id": "2026-12-05-a58f06adf5318663c760",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:31:25Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T09:39:38Z",
       "latest_published_at": "2026-12-05T09:52:06Z",
       "total_article_count": 3,
@@ -2666,12 +2676,12 @@
       "id": "2026-12-05-c354b72415c1e07e8005",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T11:01:22Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T03:35:00Z",
       "latest_published_at": "2026-12-05T07:25:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-05-263be154e01476998dca": {
       "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - Los Angeles Times",
@@ -2913,7 +2923,7 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-05T22:41:19Z",
       "total_article_count": 17,
@@ -3006,12 +3016,12 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T13:04:32Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 7
     },
     "2026-12-05-a77711cd8c78dfb381a9": {
       "title": "国家级脑机接口数据中心在沪启动筹建 - Sohu",
@@ -3073,7 +3083,7 @@
       "id": "2026-12-05-a77711cd8c78dfb381a9",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T15:16:06Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T04:00:52Z",
       "latest_published_at": "2026-12-05T12:24:07Z",
       "total_article_count": 3,
@@ -3140,7 +3150,7 @@
       "id": "2026-12-05-e722f72a9c445e84221d",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T15:46:11Z",
-      "last_ranked_at": "2026-12-05T23:16:20Z",
+      "last_ranked_at": "2026-12-05T23:27:34Z",
       "first_published_at": "2026-12-05T06:46:20Z",
       "latest_published_at": "2026-12-05T09:38:41Z",
       "total_article_count": 3,
@@ -3148,5 +3158,5 @@
       "rank": 15
     }
   },
-  "updated_at": "2026-12-05T23:16:20Z"
+  "updated_at": "2026-12-05T23:27:34Z"
 }
