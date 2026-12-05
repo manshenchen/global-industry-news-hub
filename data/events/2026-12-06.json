@@ -168,7 +168,7 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-05T22:31:16Z",
+      "last_ranked_at": "2026-12-05T22:46:17Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T12:03:38Z",
       "total_article_count": 6,
@@ -235,7 +235,7 @@
       "id": "2026-12-06-c9d47236c34510ff14c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T17:16:12Z",
-      "last_ranked_at": "2026-12-05T22:31:16Z",
+      "last_ranked_at": "2026-12-05T22:46:17Z",
       "first_published_at": "2026-12-05T06:48:44Z",
       "latest_published_at": "2026-12-05T11:17:00Z",
       "total_article_count": 3,
@@ -243,19 +243,19 @@
       "rank": 14
     },
     "2026-12-06-147943adee2b1075207a": {
-      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
-      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online AP News",
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - MySA",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkd2ajg2VUQ0TlE4dnRKaFRlQ3JRWU43QXVDU2NfLW0tWTlZclUySENLZUZHSER4dXFyMWlBOEM4S2M5aDBGS21YSzRxVVFTT1lhRHdZc1BHcWhZdGM1YmhlRzFHZVJwcGJIVk0wdk9JbU5RaTlpRG5QVXRDeHpMV0ZPeGkzcmhrM2ZkWUpUTWRQY25JYUhlcl85blFfWTBYb3c?oc=5",
+      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online MySA",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
+      "publisher": "MySA",
+      "publisher_url": "https://www.mysanantonio.com",
       "country": "US",
-      "published_at": "2026-12-05T21:39:02Z",
+      "published_at": "2026-12-05T21:59:25Z",
       "lang": "en",
-      "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点 - AP新闻",
-      "source_count": 10,
-      "article_count": 10,
+      "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方式的弱点 - MySA",
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "Associated Press",
         "Audacy",
@@ -263,12 +263,25 @@
         "Bozeman Daily Chronicle",
         "chronicleonline.com",
         "Idaho State Journal",
+        "MySA",
         "News4JAX",
         "Ottumwa Courier",
         "The Killeen Daily Herald",
         "The Seattle Times"
       ],
       "articles": [
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - MySA",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方式的弱点 - MySA",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkd2ajg2VUQ0TlE4dnRKaFRlQ3JRWU43QXVDU2NfLW0tWTlZclUySENLZUZHSER4dXFyMWlBOEM4S2M5aDBGS21YSzRxVVFTT1lhRHdZc1BHcWhZdGM1YmhlRzFHZVJwcGJIVk0wdk9JbU5RaTlpRG5QVXRDeHpMV0ZPeGkzcmhrM2ZkWUpUTWRQY25JYUhlcl85blFfWTBYb3c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mysanantonio.com",
+          "published_at": "2026-12-05T21:59:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "MySA"
+        },
         {
           "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News",
           "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点 - AP新闻",
@@ -393,11 +406,11 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-05T22:31:16Z",
+      "last_ranked_at": "2026-12-05T22:46:17Z",
       "first_published_at": "2026-12-05T21:25:00Z",
-      "latest_published_at": "2026-12-05T21:39:02Z",
-      "total_article_count": 10,
-      "total_source_count": 10,
+      "latest_published_at": "2026-12-05T21:59:25Z",
+      "total_article_count": 11,
+      "total_source_count": 11,
       "rank": 2
     },
     "2026-12-06-adf13e0c4773d74c4ae9": {
@@ -447,7 +460,7 @@
       "id": "2026-12-06-adf13e0c4773d74c4ae9",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T22:01:28Z",
-      "last_ranked_at": "2026-12-05T22:31:16Z",
+      "last_ranked_at": "2026-12-05T22:46:17Z",
       "first_published_at": "2026-12-05T19:20:52Z",
       "latest_published_at": "2026-12-05T19:21:39Z",
       "total_article_count": 2,
@@ -455,5 +468,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-05T22:31:16Z"
+  "updated_at": "2026-12-05T22:46:17Z"
 }
