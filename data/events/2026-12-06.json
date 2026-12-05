@@ -168,7 +168,7 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-05T22:16:07Z",
+      "last_ranked_at": "2026-12-05T22:31:16Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T12:03:38Z",
       "total_article_count": 6,
@@ -235,7 +235,7 @@
       "id": "2026-12-06-c9d47236c34510ff14c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T17:16:12Z",
-      "last_ranked_at": "2026-12-05T22:16:07Z",
+      "last_ranked_at": "2026-12-05T22:31:16Z",
       "first_published_at": "2026-12-05T06:48:44Z",
       "latest_published_at": "2026-12-05T11:17:00Z",
       "total_article_count": 3,
@@ -243,20 +243,22 @@
       "rank": 14
     },
     "2026-12-06-147943adee2b1075207a": {
-      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFdEaTRhNWNRWThmX0llS3NlYjBpdXVsN1hZVVo0OGtBZ2Z1NjY4RnRnRVk5b1haTUh5WEVpWjBrcC1KUHlGVGVrNW9jSzR3V19uOEhxT3o3U3prenpteDJsQ1ptYlNCalMxLWxXb1gyTWoySjlOTFd5eFp0bmROaUNyLS1BM0lMVmQ0RmF4VmhQQk9jTmtVMGdUeFVMNDhBVEFoSUpfWHRqQjB0ZzBJX2FONU5wemU4SzBGaDJVTTJGbnkxdDJqVldDemp1NFNNbVZJTEc3em9IM2VmUXVsM2ZjOVVNRjM1SGtEX2F3?oc=5",
-      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online BNN Bloomberg",
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
+      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online AP News",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "BNN Bloomberg",
-      "publisher_url": "https://www.bnnbloomberg.ca",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
       "country": "US",
-      "published_at": "2026-12-05T21:35:09Z",
+      "published_at": "2026-12-05T21:39:02Z",
       "lang": "en",
-      "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点 - BNN Bloomberg",
-      "source_count": 8,
-      "article_count": 8,
+      "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点 - AP新闻",
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
+        "Associated Press",
+        "Audacy",
         "BNN Bloomberg",
         "Bozeman Daily Chronicle",
         "chronicleonline.com",
@@ -267,6 +269,18 @@
         "The Seattle Times"
       ],
       "articles": [
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点 - AP新闻",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://apnews.com",
+          "published_at": "2026-12-05T21:39:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Associated Press"
+        },
         {
           "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - BNN Bloomberg",
           "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点 - BNN Bloomberg",
@@ -362,16 +376,28 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "News4JAX"
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点 - Audacy",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdfWjhJbk1wLWRRd0hRQ1A5aWlVX3AyUVVMVVRUTkg3MU9qUWgwTWRKaXE4TFZ4THhCczNzVzd0cXVwdzdrWWpLek8xbFVxMGtjR0hGMUc4eWZjUXY5S3c4MkVieW5BREVQSFRmcG53SUJLRnlLbnJUaEZqVkhMTDNzX2Q2QXVTdzljeGF6ZjJRX2c0LWJTQ1Izb0VtRWQ0MFlqYTVMREdxY09OX2N0ek1Pb0hocnAxODJLVDY1UnBaZVluckZiNGZ6aWtvMnNvbHd5NWZLWWQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.audacy.com",
+          "published_at": "2026-12-05T21:25:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Audacy"
         }
       ],
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-05T22:16:07Z",
-      "first_published_at": "2026-12-05T21:25:24Z",
-      "latest_published_at": "2026-12-05T21:35:09Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
+      "last_ranked_at": "2026-12-05T22:31:16Z",
+      "first_published_at": "2026-12-05T21:25:00Z",
+      "latest_published_at": "2026-12-05T21:39:02Z",
+      "total_article_count": 10,
+      "total_source_count": 10,
       "rank": 2
     },
     "2026-12-06-adf13e0c4773d74c4ae9": {
@@ -421,7 +447,7 @@
       "id": "2026-12-06-adf13e0c4773d74c4ae9",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T22:01:28Z",
-      "last_ranked_at": "2026-12-05T22:16:07Z",
+      "last_ranked_at": "2026-12-05T22:31:16Z",
       "first_published_at": "2026-12-05T19:20:52Z",
       "latest_published_at": "2026-12-05T19:21:39Z",
       "total_article_count": 2,
@@ -429,5 +455,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-05T22:16:07Z"
+  "updated_at": "2026-12-05T22:31:16Z"
 }
