@@ -1987,12 +1987,12 @@
       "id": "2026-12-04-e08df87309e32b2c5841",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T06:16:00Z",
-      "last_ranked_at": "2026-12-05T10:01:12Z",
+      "last_ranked_at": "2026-12-05T10:16:09Z",
       "first_published_at": "2026-12-04T05:01:51Z",
       "latest_published_at": "2026-12-04T20:13:45Z",
       "total_article_count": 10,
       "total_source_count": 10,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-04-0affbf0359ed86c5bbed": {
       "title": "US likely added a solid 90,000 jobs in November as AI boom creates factory and construction work - The Herald Journal",
@@ -2856,13 +2856,11 @@
       "published_at": "2026-12-04T12:40:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 7,
-      "article_count": 9,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
-        "上观新闻",
         "中青在线",
         "人民网财经",
-        "同花顺财经",
         "央视网",
         "新华网",
         "新华网客户端"
@@ -2980,12 +2978,12 @@
       "id": "2026-12-04-1f442c9eec31d20499d0",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T11:15:57Z",
-      "last_ranked_at": "2026-12-05T10:01:12Z",
+      "last_ranked_at": "2026-12-05T10:16:09Z",
       "first_published_at": "2026-12-04T10:01:42Z",
       "latest_published_at": "2026-12-04T12:40:00Z",
       "total_article_count": 9,
       "total_source_count": 7,
-      "rank": 4
+      "rank": 10
     },
     "2026-12-04-a0834daaef5f0a4b0e8f": {
       "title": "违规收集个人信息、过度索取权限 多款App被通报 - http://www.jingjiribao.cn/",
@@ -3151,7 +3149,7 @@
       "id": "2026-12-04-26dc170579ce34bfd95c",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T12:46:11Z",
-      "last_ranked_at": "2026-12-05T10:01:12Z",
+      "last_ranked_at": "2026-12-05T10:16:09Z",
       "first_published_at": "2026-12-04T03:03:12Z",
       "latest_published_at": "2026-12-05T06:25:55Z",
       "total_article_count": 5,
@@ -3426,7 +3424,7 @@
       "id": "2026-12-04-db2c811ef3242f818e10",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T13:16:12Z",
-      "last_ranked_at": "2026-12-05T10:01:12Z",
+      "last_ranked_at": "2026-12-05T10:16:09Z",
       "first_published_at": "2026-12-04T12:43:45Z",
       "latest_published_at": "2026-12-04T19:02:47Z",
       "total_article_count": 19,
@@ -3783,7 +3781,7 @@
       "id": "2026-12-04-4d6acb643ab42a38feb4",
       "detail_path": "data/events/2026-12-04.json",
       "first_seen_at": "2026-12-04T15:16:18Z",
-      "last_ranked_at": "2026-12-05T10:01:12Z",
+      "last_ranked_at": "2026-12-05T10:16:09Z",
       "first_published_at": "2026-12-04T14:49:23Z",
       "latest_published_at": "2026-12-04T17:24:36Z",
       "total_article_count": 15,
@@ -3858,5 +3856,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-05T10:01:12Z"
+  "updated_at": "2026-12-05T10:16:09Z"
 }
