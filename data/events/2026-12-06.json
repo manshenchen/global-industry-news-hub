@@ -207,7 +207,7 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T17:10:05Z",
       "total_article_count": 9,
@@ -497,7 +497,7 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-06T02:11:48Z",
       "total_article_count": 15,
@@ -672,12 +672,12 @@
       "id": "2026-12-06-56781bec1c2743baa4ad",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T23:27:34Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T11:07:18Z",
       "latest_published_at": "2026-12-05T22:53:56Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
     },
     "2026-12-06-236035668b8ce89c7e36": {
       "title": "Today's Wordle Hints & Answer - December 5, 2026 (Puzzle #1995) - ScreenRant",
@@ -751,12 +751,12 @@
       "id": "2026-12-06-236035668b8ce89c7e36",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T23:31:20Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T02:00:00Z",
       "latest_published_at": "2026-12-05T14:00:18Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-06-8fb5351649b72b0aaaf6": {
       "title": "柬埔寨推出夜游吴哥活动吸引游客 - 东方财富网",
@@ -939,7 +939,7 @@
       "id": "2026-12-06-72f8950e21d514c5b9d7",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T00:46:08Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-06T00:00:00Z",
       "latest_published_at": "2026-12-06T00:23:07Z",
       "total_article_count": 4,
@@ -1247,7 +1247,7 @@
       "id": "2026-12-06-30e9cf7ccf8e29fd6642",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:31:23Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T23:04:00Z",
       "latest_published_at": "2026-12-06T01:37:26Z",
       "total_article_count": 4,
@@ -1368,33 +1368,57 @@
       "id": "2026-12-06-369e2bbc2639e6c2137a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T23:34:00Z",
       "latest_published_at": "2026-12-06T01:17:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 16
     },
     "2026-12-06-99bd3218496bd7c24409": {
-      "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 - 中国金融信息网",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4taGlROTFBZ0dOSTlSX3J0NW1VX1BZdlU4dUdzdXVBam5wZUEyQnBSMTE0VEhmNllrekwyaUQwbVZvSnlzR2VfZzJyM0MxTkd2cnNIR1RBUTB0NFhjelNpYmZMUWZHa3pfelE?oc=5",
-      "summary": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 中国金融信息网 我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 Sohu 海洋能源新赛道，谁在乘风破浪 见道网 中國新發現5個海洋油氣田 產量估9300萬噸創新高 世界新聞網 中国2027年海洋石油产量有望突破7000万吨 维度网",
+      "title": "我国海上风电装机容量突破5000万千瓦 - 中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSGtSdVNxQ2JNaEItOWZhQVllMWZZVzVjSC1XTWhnb0VtZWdqQ1lXTmc4ZFF3NnJ2TWw4QmtaSGFLcEtxUnhWakRZaTRTNW5ZbXRoWno3LTAxUmRtRHp5R2YyRzAwcV9ueDBpZURTUFg?oc=5",
+      "summary": "我国海上风电装机容量突破5000万千瓦 中国科技网 我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 Sohu 深水超深水领域成为全球油气储产量增长的核心阵地 星岛环球网 中國新發現5個海洋油氣田 產量估9300萬噸創新高 世界新聞網 中国2027年海洋石油产量有望突破7000万吨 维度网",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "中国金融信息网",
-      "publisher_url": "https://www.cnfin.com",
+      "publisher": "中国科技网",
+      "publisher_url": "https://www.stdaily.com",
       "country": "CN",
-      "published_at": "2026-12-06T02:36:00Z",
+      "published_at": "2026-12-06T05:28:25Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
       "article_count": 3,
       "sources": [
-        "中国金融信息网",
-        "央视网",
-        "观察者网"
+        "中国科技网",
+        "央广网",
+        "新华网"
       ],
       "articles": [
+        {
+          "title": "我国海上风电装机容量突破5000万千瓦 - 中国科技网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSGtSdVNxQ2JNaEItOWZhQVllMWZZVzVjSC1XTWhnb0VtZWdqQ1lXTmc4ZFF3NnJ2TWw4QmtaSGFLcEtxUnhWakRZaTRTNW5ZbXRoWno3LTAxUmRtRHp5R2YyRzAwcV9ueDBpZURTUFg?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.stdaily.com",
+          "published_at": "2026-12-06T05:28:25Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国科技网"
+        },
+        {
+          "title": "我国海上风电装机容量突破5000万千瓦 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVU5Ud1ZVNlV6Vmo1TG9JaUloMVNUSzllMkU5d3pKRmVQNXhxWGpZSEFZTWdpOXJOUnBwZmEwTTdJX0VCUVZmSmpSTGJodWw2anFuLWpQYXNXaGhvSUFvUGFad3R1b2FLM2lqQkZJcTczekxtUVBvWTZuRUdMTXlrYnJ5WQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-06T05:03:52Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        },
         {
           "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 - 中国金融信息网",
           "t": "",
@@ -1447,12 +1471,12 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-06T01:00:00Z",
-      "latest_published_at": "2026-12-06T02:36:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 10
+      "latest_published_at": "2026-12-06T05:28:25Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 9
     },
     "2026-12-06-161a8d04bcddd7b02114": {
       "title": "松本人志、待望の復帰 壮絶だった入院生活を回顧「毎日が地獄」 - 産経ニュース",
@@ -1514,12 +1538,12 @@
       "id": "2026-12-06-161a8d04bcddd7b02114",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:46:16Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T13:13:00Z",
       "latest_published_at": "2026-12-06T01:31:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 15
     },
     "2026-12-06-3618c233d594fddfcaa6": {
       "title": "CR450动车组完成设计定型 主要技术指标国际领先 - 中国经济网",
@@ -1581,12 +1605,12 @@
       "id": "2026-12-06-3618c233d594fddfcaa6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:46:16Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T12:03:00Z",
       "latest_published_at": "2026-12-05T23:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-06-2c9b9a1b3c7dce683697": {
       "title": "日本民众抗议本国在北海道部署远程导弹 - 大武夷新闻网",
@@ -1648,12 +1672,12 @@
       "id": "2026-12-06-2c9b9a1b3c7dce683697",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T03:31:36Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-05T12:28:01Z",
       "latest_published_at": "2026-12-06T01:38:44Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-06-c1e968d0b1721030a362": {
       "title": "我国专精特新“小巨人”企业超1.9万家 科技和创新型中小企业超60万家 - 求是",
@@ -1769,12 +1793,12 @@
       "id": "2026-12-06-501a7325bc57d233edd9",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T04:16:00Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-06T03:35:00Z",
       "latest_published_at": "2026-12-06T03:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 11
     },
     "2026-12-06-59fbc3d75c02e4be0223": {
       "title": "学习手记丨维护宪法权威弘扬宪法精神 - 求是",
@@ -1836,13 +1860,147 @@
       "id": "2026-12-06-59fbc3d75c02e4be0223",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:31:24Z",
-      "last_ranked_at": "2026-12-06T05:31:24Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
       "first_published_at": "2026-12-06T01:29:00Z",
       "latest_published_at": "2026-12-06T02:21:15Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 13
+    },
+    "2026-12-06-cf3a7b8d3e8cabad05c6": {
+      "title": "中国足协：安东尼奥出任中国U21男足主教练 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRGt6U2ZQLURxX3RrejlsOUJ6LWZJNGgwVXl3bVlFWlZZODZ5SXZWNkRFanc4TW94YVdmRXBrU29KTnJQdU5uMGpLSXNNaENGMUZ4eVJPQ1pEa3U0WEVsV0xJelU1aG9ob2pSSEdYNVY2alUxWmsw?oc=5",
+      "summary": "中国足协：安东尼奥出任中国U21男足主教练 新华网 国足官宣新帅！曾被质疑不懂球，如今他是带队冲击奥运会最佳人选 凤凰网 从 U15 到 U21，这位熟面孔要带05 年龄段冲击洛杉矶奥预赛|中国 U21 男足|安东尼奥·普切|中国足协_新浪新闻 新浪网 官方：安东尼奥-普切出任中国U21男足主帅，将率队冲击洛杉矶奥运会 懂球帝 亚运铜牌班底12人是新国奥适龄球员 备战洛杉矶奥运 中华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-06T05:27:45Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "上观新闻",
+        "华龙网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "中国足协：安东尼奥出任中国U21男足主教练 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRGt6U2ZQLURxX3RrejlsOUJ6LWZJNGgwVXl3bVlFWlZZODZ5SXZWNkRFanc4TW94YVdmRXBrU29KTnJQdU5uMGpLSXNNaENGMUZ4eVJPQ1pEa3U0WEVsV0xJelU1aG9ob2pSSEdYNVY2alUxWmsw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-06T05:27:45Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "中国足协：安东尼奥·普切出任U21国足主教练 - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YVGF0Vkd3OVcxQzlwbDR3MzVPNFZvLWw3X0VpY2F0WkR1UTVueXZ1SlR3VzhqVTBsRjA2MzdocThmT3ozbEhUYTVYNlV1MW5VY1B3eU5FUm9NZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-06T03:21:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观新闻"
+        },
+        {
+          "title": "中国足协：安东尼奥·普切出任U21国足主教练 - 华龙网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HWlFSMUJhbnJndzlqaUxMcktUMVh2UG5tYTFiQzRyZVByTnljSVh1ZGZhN0pQY0tUYmtQMFZJTkN0aXBtTjlZTGpVZDVfUEVLalJORmJRQTNhT3Q5Q25yZk5LTmJFaVNNU1pV?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cqnews.net",
+          "published_at": "2026-12-06T02:53:26Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "华龙网"
+        }
+      ],
+      "id": "2026-12-06-cf3a7b8d3e8cabad05c6",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-06T05:46:05Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
+      "first_published_at": "2026-12-06T02:53:26Z",
+      "latest_published_at": "2026-12-06T05:27:45Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
+    },
+    "2026-12-06-12ff15240cc51d29c430": {
+      "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 - 中国金融信息网",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4taGlROTFBZ0dOSTlSX3J0NW1VX1BZdlU4dUdzdXVBam5wZUEyQnBSMTE0VEhmNllrekwyaUQwbVZvSnlzR2VfZzJyM0MxTkd2cnNIR1RBUTB0NFhjelNpYmZMUWZHa3pfelE?oc=5",
+      "summary": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 中国金融信息网 我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 Sohu 海洋能源新赛道，谁在乘风破浪 见道网 中國新發現5個海洋油氣田 產量估9300萬噸創新高 世界新聞網 中国2027年海洋石油产量有望突破7000万吨 维度网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国金融信息网",
+      "publisher_url": "https://www.cnfin.com",
+      "country": "CN",
+      "published_at": "2026-12-06T02:36:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国金融信息网",
+        "央视网",
+        "观察者网"
+      ],
+      "articles": [
+        {
+          "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 - 中国金融信息网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4taGlROTFBZ0dOSTlSX3J0NW1VX1BZdlU4dUdzdXVBam5wZUEyQnBSMTE0VEhmNllrekwyaUQwbVZvSnlzR2VfZzJyM0MxTkd2cnNIR1RBUTB0NFhjelNpYmZMUWZHa3pfelE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cnfin.com",
+          "published_at": "2026-12-06T02:36:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国金融信息网"
+        },
+        {
+          "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50UzdlZEc4V052elNPU0FLQjNBSFBpWDlubk9wclgtWDN6QkRtbGxLdkpPb1JzQTg4VklBMGFLb1FxREZ6d0Fjb2dfNHdCc1B5YnNIS2ExTGJ6ZlN6bFZDOHFyaExhdDdYbW5KNzNxQXRJdUIzWmVKdA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-06T02:01:33Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央视网"
+        },
+        {
+          "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 观察者网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96RXBxUURkNEVYUGt1aTdzaWhlcUpUaU90WERBNHk4b005TVZ5Y2Ria2w1TjA1N0R3d3BtZ2RiMl93ekdHS3plZm9Ba0ZwX0doaFdGcWZpQ1I1Rk5MVGhXQnczTlRubHhPb0lNNmszbWM?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://m.guancha.cn",
+          "published_at": "2026-12-06T01:37:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "观察者网"
+        }
+      ],
+      "id": "2026-12-06-12ff15240cc51d29c430",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-06T05:46:05Z",
+      "last_ranked_at": "2026-12-06T05:46:05Z",
+      "first_published_at": "2026-12-06T01:37:00Z",
+      "latest_published_at": "2026-12-06T02:36:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 12
     }
   },
-  "updated_at": "2026-12-06T05:31:24Z"
+  "updated_at": "2026-12-06T05:46:05Z"
 }
