@@ -2387,7 +2387,7 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-06T10:16:07Z",
+      "last_ranked_at": "2026-12-06T10:31:29Z",
       "first_published_at": "2026-12-05T00:52:27Z",
       "latest_published_at": "2026-12-05T18:10:00Z",
       "total_article_count": 9,
@@ -2686,8 +2686,8 @@
       "published_at": "2026-12-06T01:30:00Z",
       "lang": "en",
       "t": "英国间谍头目警告AI的\"灾难性风险\"和网络前方干扰 - Telegraph Herald.com",
-      "source_count": 25,
-      "article_count": 27,
+      "source_count": 26,
+      "article_count": 28,
       "sources": [
         "10TV",
         "ABC News - Breaking News, Latest News and Videos",
@@ -2700,6 +2700,7 @@
         "KPTV",
         "KVUE",
         "KWQC",
+        "KXII",
         "Los Angeles Times",
         "Oskaloosa Herald",
         "Post Register",
@@ -2775,6 +2776,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WKYT"
+        },
+        {
+          "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - KXII",
+          "t": "间谍头目警告AI的\"灾难性风险\"和网络前方的干扰——KXII",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3I0WjQwSFVqazNXUldXeUtORGF3YlVKR3UwaXNFdzQ2MUlBQzlRYklPUzJzTmNSVF9MOXZmRk0zdDlzT2JvT0xCdnF5SXkta0RrQVVlNmZUOEdURVJNYkgwOHZZOGhqWk8zMFVCSEJ1cEY4V1NjMDd0b0w1VHVUdFBsLWlxamRMWkRSUkNnYWtBTm9NMzVQSFF3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kxii.com",
+          "published_at": "2026-12-06T01:16:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KXII"
         },
         {
           "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - KBTX News 3",
@@ -3044,11 +3057,11 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T10:16:07Z",
+      "last_ranked_at": "2026-12-06T10:31:29Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
-      "total_article_count": 27,
-      "total_source_count": 25,
+      "total_article_count": 28,
+      "total_source_count": 26,
       "rank": 1
     },
     "2026-12-05-c0d8f824f3897443787c": {
@@ -3137,7 +3150,7 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-06T10:16:07Z",
+      "last_ranked_at": "2026-12-06T10:31:29Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T13:04:32Z",
       "total_article_count": 5,
@@ -3291,5 +3304,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-06T10:16:07Z"
+  "updated_at": "2026-12-06T10:31:29Z"
 }
