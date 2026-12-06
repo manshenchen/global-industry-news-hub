@@ -2387,12 +2387,12 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-06T10:01:24Z",
+      "last_ranked_at": "2026-12-06T10:16:07Z",
       "first_published_at": "2026-12-05T00:52:27Z",
       "latest_published_at": "2026-12-05T18:10:00Z",
       "total_article_count": 9,
       "total_source_count": 7,
-      "rank": 11
+      "rank": 10
     },
     "2026-12-05-7c6d259f08e07cf187e1": {
       "title": "オフィシャルコラボが実現！RED HOT CHILI PEPPERS × JOURNAL STANDARD ファンにはたまらない90s復刻デザインや別注デザインをローンチ - 繊研新聞",
@@ -2686,8 +2686,8 @@
       "published_at": "2026-12-06T01:30:00Z",
       "lang": "en",
       "t": "英国间谍头目警告AI的\"灾难性风险\"和网络前方干扰 - Telegraph Herald.com",
-      "source_count": 23,
-      "article_count": 25,
+      "source_count": 25,
+      "article_count": 27,
       "sources": [
         "10TV",
         "ABC News - Breaking News, Latest News and Videos",
@@ -2696,8 +2696,10 @@
         "CNBC",
         "Fox 59",
         "Idaho State Journal",
+        "KBTX News 3",
         "KPTV",
         "KVUE",
+        "KWQC",
         "Los Angeles Times",
         "Oskaloosa Herald",
         "Post Register",
@@ -2773,6 +2775,30 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WKYT"
+        },
+        {
+          "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - KBTX News 3",
+          "t": "间谍头目警告AI\"灾难性风险\"及网络前方中断-KBTX新闻3",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcXFQV0JNQm9xMUYyOFRISUs3N3NFTWVlbkNteGxkSEdySFREZUVJWjZNRlBxNzBoT2Q4VHdUVVJmUVJ0SHVZb2VyY3VMTlJVOG43d1NfbmNzWkdiUEYwM0xHVjc2czItWHVROFNHVk5QMXJZVndfVXZFbnhUSmtwYm4yTXBuTFZaY1FUVlNqMlQ1Uk9qZGg5NkVn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kbtx.com",
+          "published_at": "2026-12-06T01:16:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KBTX News 3"
+        },
+        {
+          "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - KWQC",
+          "t": "间谍头目警告AI的\"灾难性风险\"和未来的网络干扰——KWQC",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFB1QWY4ZEpyYWlNR2lXNmxDd3MtcUxheW5uTzB1dk42YWQxVzBRZG1hMDVUYkNJOXhHTmZrVFgydjRxaGFGb1V6OTQtZVcweVlEVUVtZTQ2S2tyN1duVGllMG9PcmJlb0g0M0p4TkJQU2M4dElBVHJmT21VVUxtYnlqNFI1enlUQ1UyVTF3UHdicW5jYm41SmJR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kwqc.com",
+          "published_at": "2026-12-06T01:16:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KWQC"
         },
         {
           "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - WTVG",
@@ -3018,11 +3044,11 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T10:01:24Z",
+      "last_ranked_at": "2026-12-06T10:16:07Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
-      "total_article_count": 25,
-      "total_source_count": 23,
+      "total_article_count": 27,
+      "total_source_count": 25,
       "rank": 1
     },
     "2026-12-05-c0d8f824f3897443787c": {
@@ -3111,12 +3137,12 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-06T10:01:24Z",
+      "last_ranked_at": "2026-12-06T10:16:07Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T13:04:32Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 4
     },
     "2026-12-05-a77711cd8c78dfb381a9": {
       "title": "国家级脑机接口数据中心启动筹建 - 东方财富网",
@@ -3265,5 +3291,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-06T10:01:24Z"
+  "updated_at": "2026-12-06T10:16:07Z"
 }
