@@ -207,7 +207,7 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T17:10:05Z",
       "total_article_count": 9,
@@ -274,7 +274,7 @@
       "id": "2026-12-06-c9d47236c34510ff14c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T17:16:12Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T06:48:44Z",
       "latest_published_at": "2026-12-05T11:17:00Z",
       "total_article_count": 3,
@@ -293,8 +293,8 @@
       "published_at": "2026-12-05T22:22:59Z",
       "lang": "en",
       "t": "来自Anthropic和OpenAI的AI模型发现一些数据在网上保护方式的弱点-CityNews Montreal",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "Associated Press",
         "Audacy",
@@ -306,6 +306,7 @@
         "MySA",
         "News4JAX",
         "Ottumwa Courier",
+        "Santa Fe New Mexican",
         "The Killeen Daily Herald",
         "The Seattle Times"
       ],
@@ -453,16 +454,28 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Audacy"
+        },
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Santa Fe New Mexican",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点——Santa Fe New Mexican",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQldhelpkWlJ0cm5ZZlB4UjBKTm1fOXF3VWF6M2J2UnVpQmZndGQ3RnNfNlhxS2dGSFo4LXFFLXBrSkVrNlk5ajFPR1pqNThEbTNYYXlFQkNpSlpzMGJON0hRNlpITUhNekV6VExCMzNmM1VxSlFMMGlwRHVncWUyd1BzTEpIUmVyLTE5QnYybjhXZTNIdXJidWJ6WVBFLXBscEdFVnVEMlYtY09jMXRJVTVjTFlJb3VWTmgtcVhzSGszejdNbzY0a05Sek5ZVkhKN0V0b0Z2c1N1TjMxZ1VXeDdqOHkxR0VPMW1JYzl1ZlQyM2tualNiY0lPRHl4Zw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.santafenewmexican.com",
+          "published_at": "2026-12-05T21:25:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Santa Fe New Mexican"
         }
       ],
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-05T22:53:20Z",
-      "total_article_count": 12,
-      "total_source_count": 12,
+      "total_article_count": 13,
+      "total_source_count": 13,
       "rank": 2
     },
     "2026-12-06-adf13e0c4773d74c4ae9": {
@@ -633,7 +646,7 @@
       "id": "2026-12-06-56781bec1c2743baa4ad",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T23:27:34Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T11:07:18Z",
       "latest_published_at": "2026-12-05T22:53:56Z",
       "total_article_count": 3,
@@ -712,7 +725,7 @@
       "id": "2026-12-06-236035668b8ce89c7e36",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T23:31:20Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T02:00:00Z",
       "latest_published_at": "2026-12-05T14:00:18Z",
       "total_article_count": 4,
@@ -828,25 +841,38 @@
       "rank": 20
     },
     "2026-12-06-72f8950e21d514c5b9d7": {
-      "title": "Prediction: The AI Trade Will Do This by the End of 2027 - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mcnU0VWJfMjJDV3RiZnNMQ2pocE5Rc0FDSFpuZXIwOUM2NFBWaUhwa0c5MzVqcEFheGxlTWNwb0xlU0RMOVFiSzdhQ2hlYUtKYk9NNzV6YklkVVZTMVFxWFVIX0NhSUtuVi0xaWh6Q1NZOHR4S09FOVdFTUQ?oc=5",
-      "summary": "Prediction: The AI Trade Will Do This by the End of 2027 AOL.com",
+      "title": "Prediction: The AI Trade Will Do This by the End of 2027 - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOakhFYklrRkFhSE42ZFJEcG8xZ3BaNHlBME1OS2pxdG9xT1pNeHJpeWwtall1TkZkVm9fa0c3Tk5uYThESnc1TWhSX3NDSTZJeXhUclUwS3dwT3JVVzF5RlRVSWtpck9TMGh2eFVYYVFteFpVd21vS0FYUWhydkZic2UwTC10VE52OUZzLXc4ZDZCNTNpYlZ3V2wxdjBqUThVUURyTFFKZV9HeXpGTlMtcG1zdWhQcVZzc29Ja25mc2NhR3R1T3hqNWZ5ZFJjSThtdTVjcmhwOVI2QQ?oc=5",
+      "summary": "Prediction: The AI Trade Will Do This by the End of 2027 The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "AOL.com",
-      "publisher_url": "https://www.aol.com",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-06T00:20:00Z",
+      "published_at": "2026-12-06T00:23:07Z",
       "lang": "en",
-      "t": "预测:AI贸易将在2027年底完成这项工作 - AOL.com",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "预测:AI贸易将在2027年末完成这项工作——环球邮报",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "AOL.com",
+        "The Globe and Mail",
         "The Motley Fool",
         "Yahoo Finance"
       ],
       "articles": [
+        {
+          "title": "Prediction: The AI Trade Will Do This by the End of 2027 - The Globe and Mail",
+          "t": "预测:AI贸易将在2027年末完成这项工作——环球邮报",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOakhFYklrRkFhSE42ZFJEcG8xZ3BaNHlBME1OS2pxdG9xT1pNeHJpeWwtall1TkZkVm9fa0c3Tk5uYThESnc1TWhSX3NDSTZJeXhUclUwS3dwT3JVVzF5RlRVSWtpck9TMGh2eFVYYVFteFpVd21vS0FYUWhydkZic2UwTC10VE52OUZzLXc4ZDZCNTNpYlZ3V2wxdjBqUThVUURyTFFKZV9HeXpGTlMtcG1zdWhQcVZzc29Ja25mc2NhR3R1T3hqNWZ5ZFJjSThtdTVjcmhwOVI2QQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-06T00:23:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
         {
           "title": "Prediction: The AI Trade Will Do This by the End of 2027 - AOL.com",
           "t": "预测:AI贸易将在2027年底完成这项工作 - AOL.com",
@@ -887,12 +913,12 @@
       "id": "2026-12-06-72f8950e21d514c5b9d7",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T00:46:08Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-06T00:00:00Z",
-      "latest_published_at": "2026-12-06T00:20:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 11
+      "latest_published_at": "2026-12-06T00:23:07Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
     },
     "2026-12-06-9906d7e5fd98ffa8e34a": {
       "title": "美国胡德堡枪击案凶手已被执行死刑 - 央广网",
@@ -1195,7 +1221,7 @@
       "id": "2026-12-06-30e9cf7ccf8e29fd6642",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:31:23Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T23:04:00Z",
       "latest_published_at": "2026-12-06T01:37:26Z",
       "total_article_count": 4,
@@ -1316,12 +1342,12 @@
       "id": "2026-12-06-369e2bbc2639e6c2137a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T23:34:00Z",
       "latest_published_at": "2026-12-06T01:17:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-06-99bd3218496bd7c24409": {
       "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 观察者网",
@@ -1437,17 +1463,17 @@
       "id": "2026-12-06-161a8d04bcddd7b02114",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:46:16Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T13:13:00Z",
       "latest_published_at": "2026-12-06T01:31:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-06-3618c233d594fddfcaa6": {
       "title": "CR450动车组完成设计定型 主要技术指标国际领先 - 中国经济网",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PRVB4dHQyYVRGUmJjZERjUU1kLVJSVXNnaWNxaDlicnFtNGgzLUphWnE4elNVVXBJZ0htSXBobk16R2Z3X0g2ZjJtVE5FcVVRd291aTBPM19vTkhIaXR5Zy1oX2VwbGctUF9NOG5HUQ?oc=5",
-      "summary": "CR450动车组完成设计定型 主要技术指标国际领先 中国经济网 时速400公里中国制造，世界最快高铁列车要来了；42岁华人厨师在纽约遭3名未成年人围殴身亡，当地网友已为他众筹152万美元 | 三工晨报 ThePaper.cn 官宣！时速400公里高铁，要来了 新浪财经_金融信息服务商 世界最快高铁列车完成设计定型 中国网 CR450动车组完成设计定型：运营时速将达400公里 观察者网",
+      "summary": "CR450动车组完成设计定型 主要技术指标国际领先 中国经济网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国经济网",
@@ -1504,7 +1530,7 @@
       "id": "2026-12-06-3618c233d594fddfcaa6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:46:16Z",
-      "last_ranked_at": "2026-12-06T03:01:32Z",
+      "last_ranked_at": "2026-12-06T03:16:10Z",
       "first_published_at": "2026-12-05T12:03:00Z",
       "latest_published_at": "2026-12-05T23:25:00Z",
       "total_article_count": 3,
@@ -1512,5 +1538,5 @@
       "rank": 12
     }
   },
-  "updated_at": "2026-12-06T03:01:32Z"
+  "updated_at": "2026-12-06T03:16:10Z"
 }
