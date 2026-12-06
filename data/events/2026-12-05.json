@@ -2387,12 +2387,12 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-06T09:01:29Z",
+      "last_ranked_at": "2026-12-06T09:16:17Z",
       "first_published_at": "2026-12-05T00:52:27Z",
       "latest_published_at": "2026-12-05T18:10:00Z",
       "total_article_count": 9,
       "total_source_count": 7,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-05-7c6d259f08e07cf187e1": {
       "title": "オフィシャルコラボが実現！RED HOT CHILI PEPPERS × JOURNAL STANDARD ファンにはたまらない90s復刻デザインや別注デザインをローンチ - 繊研新聞",
@@ -2686,8 +2686,8 @@
       "published_at": "2026-12-06T01:30:00Z",
       "lang": "en",
       "t": "英国间谍头目警告AI的\"灾难性风险\"和网络前方干扰 - Telegraph Herald.com",
-      "source_count": 20,
-      "article_count": 22,
+      "source_count": 21,
+      "article_count": 23,
       "sources": [
         "10TV",
         "ABC News - Breaking News, Latest News and Videos",
@@ -2708,7 +2708,8 @@
         "The Seattle Times",
         "WEAU",
         "WHIO TV",
-        "WRAL"
+        "WRAL",
+        "WTVG"
       ],
       "articles": [
         {
@@ -2746,6 +2747,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WEAU"
+        },
+        {
+          "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - WTVG",
+          "t": "间谍头目警告AI的\"灾难性风险\"和网络前方的干扰-WTVG",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbnEwVUpZYTZlNzhmQ3MxcExTeGhfc3djcENodk1DWUxqbGtVTHBpX3duak16SzdYV01xLWNidEFwSEtuZzZucHU0NE90bW5OY1lCdUpZcTdUeTRtUG9YVTdnWEZGc3ItaUx2ZVA5eHhyTll2MVRwQWNDdjNrMFRya1pmWHJuSU4wMV9OdjJhYjNBZldHOWZPZEhabw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.13abc.com",
+          "published_at": "2026-12-06T01:16:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTVG"
         },
         {
           "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - The Korea Times",
@@ -2979,11 +2992,11 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T09:01:29Z",
+      "last_ranked_at": "2026-12-06T09:16:17Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
-      "total_article_count": 22,
-      "total_source_count": 20,
+      "total_article_count": 23,
+      "total_source_count": 21,
       "rank": 1
     },
     "2026-12-05-c0d8f824f3897443787c": {
@@ -3072,7 +3085,7 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-06T09:01:29Z",
+      "last_ranked_at": "2026-12-06T09:16:17Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T13:04:32Z",
       "total_article_count": 5,
@@ -3226,5 +3239,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-06T09:01:29Z"
+  "updated_at": "2026-12-06T09:16:17Z"
 }
