@@ -2689,8 +2689,8 @@
       "source_count": 17,
       "article_count": 17,
       "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
         "Broadband Breakfast",
-        "CNBC",
         "Fox 59",
         "Idaho State Journal",
         "KBTX News 3",
@@ -2865,6 +2865,18 @@
           "publisher": "Broadband Breakfast"
         },
         {
+          "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - ABC News - Breaking News, Latest News and Videos",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFWTHNNOTB3SVlVOTZkZlJLM183LWRhdzlhcjdTVE5PaU5QRUxxeGhGZC1Nb1hfNnlzamh5VTEzXzZVT09RY3NxNDJhM2g5YkktM0VPRW5MdThzWDI3ejhXNnNkV3I3aG94WklQQTR1QWtFcHZYdXVmbmlkdUpvR1J0RnJyenRpbnlOQVpuRWtMV0RZM1k4WkdlLWNxVzR3YndEUG1R0gGrAUFVX3lxTE44NlRVVUlkWUxvQjc3eFJrZTZXaU93MzBxWFZSajVSU0lKTWU0Rmt1bkxBUkVfMHZiLU1TMko3UnQ3UWVlN0hzWGdWN01jOWpXTFQ2elhmTEtZSWQ1RjRPR2RHTFlFcFVmbEIyWUVhdkNMYWZQVlM1UnN3MmJaX0NkenNkZTM5Qk9WNS1HR2xLZzhnWmxrWmxyUTdqNGo3QXlWVGJ0cHJYWW1UZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-05T17:39:18Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
           "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - The New Region",
           "t": "英国间谍头目警告AI的\"灾难性风险\"和网络前方的干扰——新区.",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pYTFFQ2ZqekZ3T2RQeHdfOFNvb2FaM3NrbEIwWE0wZkQ3Y2NRRDlOdlA2aUJxNHdGUVFRc01sWGQtVTNzVE56VU9Daw?oc=5",
@@ -2923,18 +2935,6 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Seattle Times"
-        },
-        {
-          "title": "British spy chief warns of AI peril and cyber disruption ahead - ABC News - Breaking News, Latest News and Videos",
-          "t": "英国间谍头目警告AI危险和网络破坏 - ABC新闻 - 突破新闻,最新新闻和视频",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFWTHNNOTB3SVlVOTZkZlJLM183LWRhdzlhcjdTVE5PaU5QRUxxeGhGZC1Nb1hfNnlzamh5VTEzXzZVT09RY3NxNDJhM2g5YkktM0VPRW5MdThzWDI3ejhXNnNkV3I3aG94WklQQTR1QWtFcHZYdXVmbmlkdUpvR1J0RnJyenRpbnlOQVpuRWtMV0RZM1k4WkdlLWNxVzR3YndEUG1R0gGrAUFVX3lxTE44NlRVVUlkWUxvQjc3eFJrZTZXaU93MzBxWFZSajVSU0lKTWU0Rmt1bkxBUkVfMHZiLU1TMko3UnQ3UWVlN0hzWGdWN01jOWpXTFQ2elhmTEtZSWQ1RjRPR2RHTFlFcFVmbEIyWUVhdkNMYWZQVlM1UnN3MmJaX0NkenNkZTM5Qk9WNS1HR2xLZzhnWmxrWmxyUTdqNGo3QXlWVGJ0cHJYWW1UZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abcnews.com",
-          "published_at": "2026-12-05T13:07:30Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
         },
         {
           "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - Oskaloosa Herald",
@@ -3048,7 +3048,7 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T14:31:13Z",
+      "last_ranked_at": "2026-12-06T14:46:15Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
       "total_article_count": 28,
@@ -3294,5 +3294,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-06T14:31:13Z"
+  "updated_at": "2026-12-06T14:46:15Z"
 }
