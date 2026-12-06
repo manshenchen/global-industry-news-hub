@@ -2388,7 +2388,7 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-06T05:46:05Z",
+      "last_ranked_at": "2026-12-06T06:01:35Z",
       "first_published_at": "2026-12-05T00:52:27Z",
       "latest_published_at": "2026-12-05T18:10:00Z",
       "total_article_count": 9,
@@ -2687,8 +2687,8 @@
       "published_at": "2026-12-06T01:30:00Z",
       "lang": "en",
       "t": "英国间谍头目警告AI的\"灾难性风险\"和网络前方干扰 - Telegraph Herald.com",
-      "source_count": 19,
-      "article_count": 21,
+      "source_count": 20,
+      "article_count": 22,
       "sources": [
         "10TV",
         "ABC News - Breaking News, Latest News and Videos",
@@ -2707,6 +2707,7 @@
         "The Korea Times",
         "The New Region",
         "The Seattle Times",
+        "WEAU",
         "WHIO TV",
         "WRAL"
       ],
@@ -2734,6 +2735,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KPTV"
+        },
+        {
+          "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - WEAU",
+          "t": "间谍头目警告AI的\"灾难性风险\"和未来的网络干扰——WEAU",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVZDeXpHaDlCalE3dTA3VVlWQ3ZyVEJ4NjJ4dFpXcUJwUmNIRVlwT0lINFBkcjZCTjI3dWRzQ2N1LXp6Vk1vRXRpUGQ2QkFSTHE4bzY0ZGNxMjVNdy1nNGNtVm5hMVV5U1l5SDQ1cElBaTc1ZkFhTFB4TlBOYTljVVFsSmZyRm5PdWlKM0MxamlPTUVhSGx1dGtB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.weau.com",
+          "published_at": "2026-12-06T01:16:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WEAU"
         },
         {
           "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - The Korea Times",
@@ -2967,11 +2980,11 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T05:46:05Z",
+      "last_ranked_at": "2026-12-06T06:01:35Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
-      "total_article_count": 21,
-      "total_source_count": 19,
+      "total_article_count": 22,
+      "total_source_count": 20,
       "rank": 1
     },
     "2026-12-05-c0d8f824f3897443787c": {
@@ -3060,7 +3073,7 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-06T05:46:05Z",
+      "last_ranked_at": "2026-12-06T06:01:35Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T13:04:32Z",
       "total_article_count": 5,
@@ -3139,12 +3152,12 @@
       "id": "2026-12-05-a77711cd8c78dfb381a9",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T15:16:06Z",
-      "last_ranked_at": "2026-12-06T05:46:05Z",
+      "last_ranked_at": "2026-12-06T06:01:35Z",
       "first_published_at": "2026-12-05T04:00:52Z",
       "latest_published_at": "2026-12-05T20:11:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-05-e722f72a9c445e84221d": {
       "title": "近70部影片定档 2026年电影贺岁档票房已超3亿元 - 新浪新闻_手机新浪网",
@@ -3214,5 +3227,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-06T05:46:05Z"
+  "updated_at": "2026-12-06T06:01:35Z"
 }
