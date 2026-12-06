@@ -2387,7 +2387,7 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-06T09:31:15Z",
+      "last_ranked_at": "2026-12-06T09:46:12Z",
       "first_published_at": "2026-12-05T00:52:27Z",
       "latest_published_at": "2026-12-05T18:10:00Z",
       "total_article_count": 9,
@@ -2686,8 +2686,8 @@
       "published_at": "2026-12-06T01:30:00Z",
       "lang": "en",
       "t": "英国间谍头目警告AI的\"灾难性风险\"和网络前方干扰 - Telegraph Herald.com",
-      "source_count": 21,
-      "article_count": 23,
+      "source_count": 23,
+      "article_count": 25,
       "sources": [
         "10TV",
         "ABC News - Breaking News, Latest News and Videos",
@@ -2706,8 +2706,10 @@
         "The Korea Times",
         "The New Region",
         "The Seattle Times",
+        "WCTV",
         "WEAU",
         "WHIO TV",
+        "WKYT",
         "WRAL",
         "WTVG"
       ],
@@ -2723,6 +2725,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "TelegraphHerald.com"
+        },
+        {
+          "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - WCTV",
+          "t": "间谍头目警告AI的\"灾难性风险\"和未来的网络干扰-WCTV.",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWE4RkVWbWptNEpmZTZHQ3ZvbjduQ3lHSDM5YW1uRGtWLVhmSkVxdWFJTjRZOER5NWpXWnVyOXNEdl9MWGdETGM4NV9OT1c5V0UxNEt3WEFWa045S2x6aWxwVzlheVVlZHdkOWdSSG0wV0tCb0xIRHlhYnBRV0RnYjRfcXFyWkN5M0lYUk9kVWZCc1EwMGZySQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wctv.tv",
+          "published_at": "2026-12-06T01:16:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCTV"
         },
         {
           "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - KPTV",
@@ -2747,6 +2761,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WEAU"
+        },
+        {
+          "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - WKYT",
+          "t": "间谍头目警告AI的\"灾难性风险\"和未来的网络干扰——WKYT",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ3Rabkl4RjNYa3NXXzhoUWowbzd4N21vQjk2ekdqakJpVFBWYndpdjRRcXljZFF5Mi0zV2FYZWN4MVZlTGxLOS12bzlUV2dBanV6S3Jsbk1LM2J3Ymt5Z1VnSmYySUZrcHF5WjEzODVNaFE3V0I2Tk9qMDlaMVRSZGZYQnBWOHFHN21oeWdvZFpYR3IxZjNMVEpB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wkyt.com",
+          "published_at": "2026-12-06T01:16:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKYT"
         },
         {
           "title": "Spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - WTVG",
@@ -2992,11 +3018,11 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T09:31:15Z",
+      "last_ranked_at": "2026-12-06T09:46:12Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
-      "total_article_count": 23,
-      "total_source_count": 21,
+      "total_article_count": 25,
+      "total_source_count": 23,
       "rank": 1
     },
     "2026-12-05-c0d8f824f3897443787c": {
@@ -3085,7 +3111,7 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-06T09:31:15Z",
+      "last_ranked_at": "2026-12-06T09:46:12Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T13:04:32Z",
       "total_article_count": 5,
@@ -3239,5 +3265,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-06T09:31:15Z"
+  "updated_at": "2026-12-06T09:46:12Z"
 }
