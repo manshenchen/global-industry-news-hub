@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:46:02Z",
+  "updated_at": "2026-12-06T08:01:33Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -308,7 +308,7 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
       "total_article_count": 22,
@@ -531,7 +531,7 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-06T02:11:48Z",
       "total_article_count": 15,
@@ -676,12 +676,105 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T17:10:05Z",
       "total_article_count": 9,
       "total_source_count": 9,
       "rank": 3
+    },
+    {
+      "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUIwUlQ0MFRabHBwV2dLT3J4a2Y3SEswRVZqby1PeUd1OVFLR0VJRzVHZG1VeGhuaVVzUHI4YnpocHV1cTRDTVEwM1RudE5ucUY1MGFjU0lDbnVET3BVdnRBUVZOc2d4bnBxRThNMzd2cmNIUHhOOEpXS0xrR1U2NF9hUWVfTDA2Zk1McGdhQU4tcTRzMWcyVGhB?oc=5",
+      "summary": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 新华网客户端 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-06T04:53:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "上观新闻",
+        "东方财富网",
+        "新华网",
+        "新华网客户端",
+        "财联社"
+      ],
+      "articles": [
+        {
+          "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUIwUlQ0MFRabHBwV2dLT3J4a2Y3SEswRVZqby1PeUd1OVFLR0VJRzVHZG1VeGhuaVVzUHI4YnpocHV1cTRDTVEwM1RudE5ucUY1MGFjU0lDbnVET3BVdnRBUVZOc2d4bnBxRThNMzd2cmNIUHhOOEpXS0xrR1U2NF9hUWVfTDA2Zk1McGdhQU4tcTRzMWcyVGhB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-06T04:53:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 东方财富网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xck9LQk5nR2pfU3N0Z0p0V09SdGxjWEVmam9KYmtMN2JfTURBU0NyZWd0dXNpWEgzcW8xdjNoT0t5SzBCSlpEMEU1N3psMWhIaW9jT3Q3b3ZrZnlZdHRZMw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://wap.eastmoney.com",
+          "published_at": "2026-12-06T04:47:14Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富网"
+        },
+        {
+          "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2h5ZnFkc1hmdmcyX0QtRmZBU2VmQVVQeEVRU1kwU2FYN0ljSk5CQmZ6VkNPYVZISzdIOWJpME1nY1N3d2NRck8yRThWZm9ydlVZMUJXNTdvRG9HWDcwWU9lYUJ5UndyRnRfQWJySnB0VFRiVGRhZWZsNEJZdW9XbGJuSQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-06T04:45:50Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zNndLcUdYZjljeTJacC1XRFk2V3JuZlhZOEV0UnRzVkxPbndjaFZlN1JLb0dnYTNfeWp0R25xNk5VUk1JR1pLckdFMllVNzN6LThfOEhMZl95Zw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-06T04:44:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观新闻"
+        },
+        {
+          "title": "12:33:58【国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈】 - 财联社",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jUGU5TVhvc2dmeEVmbEg4aWROSEkzUWFQaG1rcUFRRHQtMkxXbFBrc0ZqU2FXQkpGNWZzelBYZjl3M2JYMFo2WA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cls.cn",
+          "published_at": "2026-12-06T04:33:58Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "财联社"
+        }
+      ],
+      "id": "2026-12-06-9460092df0060a44663e",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-06T07:16:05Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
+      "first_published_at": "2026-12-06T04:33:58Z",
+      "latest_published_at": "2026-12-06T04:53:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 4
     },
     {
       "title": "海军参加第十六届中国航展舰艇编队抵达珠海 - 光明网",
@@ -817,12 +910,12 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T00:52:27Z",
       "latest_published_at": "2026-12-05T18:10:00Z",
       "total_article_count": 9,
       "total_source_count": 7,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle. - The Globe and Mail",
@@ -910,91 +1003,11 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T13:04:32Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
-    },
-    {
-      "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUIwUlQ0MFRabHBwV2dLT3J4a2Y3SEswRVZqby1PeUd1OVFLR0VJRzVHZG1VeGhuaVVzUHI4YnpocHV1cTRDTVEwM1RudE5ucUY1MGFjU0lDbnVET3BVdnRBUVZOc2d4bnBxRThNMzd2cmNIUHhOOEpXS0xrR1U2NF9hUWVfTDA2Zk1McGdhQU4tcTRzMWcyVGhB?oc=5",
-      "summary": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 新华网客户端 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新华网客户端",
-      "publisher_url": "https://app.xinhuanet.com",
-      "country": "CN",
-      "published_at": "2026-12-06T04:53:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "上观新闻",
-        "新华网",
-        "新华网客户端",
-        "财联社"
-      ],
-      "articles": [
-        {
-          "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUIwUlQ0MFRabHBwV2dLT3J4a2Y3SEswRVZqby1PeUd1OVFLR0VJRzVHZG1VeGhuaVVzUHI4YnpocHV1cTRDTVEwM1RudE5ucUY1MGFjU0lDbnVET3BVdnRBUVZOc2d4bnBxRThNMzd2cmNIUHhOOEpXS0xrR1U2NF9hUWVfTDA2Zk1McGdhQU4tcTRzMWcyVGhB?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-06T04:53:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2h5ZnFkc1hmdmcyX0QtRmZBU2VmQVVQeEVRU1kwU2FYN0ljSk5CQmZ6VkNPYVZISzdIOWJpME1nY1N3d2NRck8yRThWZm9ydlVZMUJXNTdvRG9HWDcwWU9lYUJ5UndyRnRfQWJySnB0VFRiVGRhZWZsNEJZdW9XbGJuSQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-06T04:45:50Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 上观新闻",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zNndLcUdYZjljeTJacC1XRFk2V3JuZlhZOEV0UnRzVkxPbndjaFZlN1JLb0dnYTNfeWp0R25xNk5VUk1JR1pLckdFMllVNzN6LThfOEhMZl95Zw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.jfdaily.com",
-          "published_at": "2026-12-06T04:44:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "上观新闻"
-        },
-        {
-          "title": "12:33:58【国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈】 - 财联社",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jUGU5TVhvc2dmeEVmbEg4aWROSEkzUWFQaG1rcUFRRHQtMkxXbFBrc0ZqU2FXQkpGNWZzelBYZjl3M2JYMFo2WA?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.cls.cn",
-          "published_at": "2026-12-06T04:33:58Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "财联社"
-        }
-      ],
-      "id": "2026-12-06-9460092df0060a44663e",
-      "detail_path": "data/events/2026-12-06.json",
-      "first_seen_at": "2026-12-06T07:16:05Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
-      "first_published_at": "2026-12-06T04:33:58Z",
-      "latest_published_at": "2026-12-06T04:53:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
       "rank": 6
     },
     {
@@ -1070,7 +1083,7 @@
       "id": "2026-12-06-369e2bbc2639e6c2137a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T23:34:00Z",
       "latest_published_at": "2026-12-06T03:11:00Z",
       "total_article_count": 4,
@@ -1150,7 +1163,7 @@
       "id": "2026-12-06-30e9cf7ccf8e29fd6642",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:31:23Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T23:04:00Z",
       "latest_published_at": "2026-12-06T01:37:26Z",
       "total_article_count": 4,
@@ -1230,7 +1243,7 @@
       "id": "2026-12-06-72f8950e21d514c5b9d7",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T00:46:08Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-06T00:00:00Z",
       "latest_published_at": "2026-12-06T00:23:07Z",
       "total_article_count": 4,
@@ -1333,12 +1346,91 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-06T01:00:00Z",
       "latest_published_at": "2026-12-06T06:53:05Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 10
+    },
+    {
+      "title": "中国国际志愿者行动统一标识发布，五色祥云纹样环抱成圆、汇聚成“心” - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nZVBxQ0lZTGpXZ1lIMmo5ODVsa3R6YmZIazZGd0V2LXNQZmtTTlM4TnNXMEkzbUpRY01rWVAyaUNBb1FUSjR0czhNUlVsYTQ0RGVVWEI4ZkhZOUQ4VFY1bg?oc=5",
+      "summary": "中国国际志愿者行动统一标识发布，五色祥云纹样环抱成圆、汇聚成“心” ThePaper.cn 志愿服务献爱心 光明网 来罗定赶场文明集市，解锁不一样的国际志愿者日 Sohu 志愿同心 世界同行——南通市举办2026年“12·5”国际志愿者日主题活动 China Daily 志愿同心聚微光 携手同行启新程——山东省文化馆开展国际志愿者日主题活动 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "ThePaper.cn",
+      "publisher_url": "https://www.thepaper.cn",
+      "country": "CN",
+      "published_at": "2026-12-06T06:30:37Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "ThePaper.cn",
+        "光明网",
+        "紫牛新闻"
+      ],
+      "articles": [
+        {
+          "title": "中国国际志愿者行动统一标识发布，五色祥云纹样环抱成圆、汇聚成“心” - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nZVBxQ0lZTGpXZ1lIMmo5ODVsa3R6YmZIazZGd0V2LXNQZmtTTlM4TnNXMEkzbUpRY01rWVAyaUNBb1FUSjR0czhNUlVsYTQ0RGVVWEI4ZkhZOUQ4VFY1bg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-06T06:30:37Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "中国国际志愿者行动发布统一标识和服饰 - 紫牛新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRjVveURDRXNKTTlNV2VEYUwwZTU5ME9xT01TOEFDNFJINFhqT0Y1M0VTMnpkNjBOd3ZBQmhQS1BQYUE2U3RlbHRrbDU5WTlHdko5eVFwZmVtWU9GY2F1RU1aeVZxdnZOQXc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.yzwb.net",
+          "published_at": "2026-12-05T11:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "紫牛新闻"
+        },
+        {
+          "title": "中国国际志愿者行动发布统一标识和服饰 - 光明网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92Nkt2SjkzX2I0a05nM1RUWDViVnpFZV8zRXVBU2hXcnd1a1hIU1lBZlVBdFh3bjItSlhuTC1tUVBfT3ptS05kMGJsSUVQTmhvZFNOVGM5WG9tQ1llOUw4bjFINGw5Zw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://politics.gmw.cn",
+          "published_at": "2026-12-05T09:30:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "光明网"
+        },
+        {
+          "title": "中国国际志愿者行动发布统一标识和服饰 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GeUpmZHRWOHZhMGNYZ3JsZ2F3OG9IdHlSNjhjNU1vejJkOE9uWG1DeVJ3NGZJVW94bEYtcGJCRTgweE5wZnpwdXJveEdOelVGdDM4WkhqUWhsVFYwYlFhVG5RSUNKNGJtLXpWOHlPOWMyZlRENWwzc1NOQzFnWEU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-05T06:48:44Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-06-c9d47236c34510ff14c6",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-05T17:16:12Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
+      "first_published_at": "2026-12-05T06:48:44Z",
+      "latest_published_at": "2026-12-06T06:30:37Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     },
     {
       "title": "中国足协：安东尼奥出任中国U21男足主教练 - 新华网",
@@ -1400,12 +1492,12 @@
       "id": "2026-12-06-cf3a7b8d3e8cabad05c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-06T02:53:26Z",
       "latest_published_at": "2026-12-06T05:27:46Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "AI Helping Hackers Automate Attacks On US Targets, Warns FBI - NDTV",
@@ -1467,12 +1559,12 @@
       "id": "2026-12-06-ccba8ab8a6bab8743e7d",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T06:46:08Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T17:27:40Z",
       "latest_published_at": "2026-12-06T05:27:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix. - Yahoo Finance",
@@ -1534,12 +1626,12 @@
       "id": "2026-12-06-501a7325bc57d233edd9",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T04:16:00Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-06T03:35:00Z",
       "latest_published_at": "2026-12-06T03:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 - 中国金融信息网",
@@ -1601,12 +1693,12 @@
       "id": "2026-12-06-12ff15240cc51d29c430",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-06T01:37:00Z",
       "latest_published_at": "2026-12-06T02:36:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "学习手记丨维护宪法权威弘扬宪法精神 - 求是",
@@ -1668,12 +1760,12 @@
       "id": "2026-12-06-59fbc3d75c02e4be0223",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:31:24Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-06T01:29:00Z",
       "latest_published_at": "2026-12-06T02:21:15Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "我国专精特新“小巨人”企业超1.9万家 - 央广网",
@@ -1735,12 +1827,12 @@
       "id": "2026-12-06-a66b1e6b9368cdbe2916",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:16:04Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T22:06:00Z",
       "latest_published_at": "2026-12-06T02:17:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "巴基斯坦矿区恐袭人质已解救，7名恐怖分子全被打死，巴总理：向遇难者家属表示诚挚慰问 - Sohu",
@@ -1802,12 +1894,12 @@
       "id": "2026-12-06-9899a096b3ec91b96f6f",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T06:16:19Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T22:58:10Z",
       "latest_published_at": "2026-12-06T01:41:14Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "日本民众抗议本国在北海道部署远程导弹 - 大武夷新闻网",
@@ -1869,12 +1961,12 @@
       "id": "2026-12-06-2c9b9a1b3c7dce683697",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T03:31:36Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T12:28:01Z",
       "latest_published_at": "2026-12-06T01:38:44Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "松本人志、待望の復帰 壮絶だった入院生活を回顧「毎日が地獄」 - 産経ニュース",
@@ -1936,76 +2028,9 @@
       "id": "2026-12-06-161a8d04bcddd7b02114",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:46:16Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
+      "last_ranked_at": "2026-12-06T08:01:33Z",
       "first_published_at": "2026-12-05T13:13:00Z",
       "latest_published_at": "2026-12-06T01:31:06Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "CR450动车组完成设计定型 主要技术指标国际领先 - 中国经济网",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PRVB4dHQyYVRGUmJjZERjUU1kLVJSVXNnaWNxaDlicnFtNGgzLUphWnE4elNVVXBJZ0htSXBobk16R2Z3X0g2ZjJtVE5FcVVRd291aTBPM19vTkhIaXR5Zy1oX2VwbGctUF9NOG5HUQ?oc=5",
-      "summary": "CR450动车组完成设计定型 主要技术指标国际领先 中国经济网 时速400公里中国制造，世界最快高铁列车要来了；42岁华人厨师在纽约遭3名未成年人围殴身亡，当地网友已为他众筹152万美元 | 三工晨报 ThePaper.cn 官宣！时速400公里高铁，要来了 新浪财经_金融信息服务商 世界最快高铁列车完成设计定型 中国网 CR450动车组完成设计定型：运营时速将达400公里 观察者网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中国经济网",
-      "publisher_url": "http://www.ce.cn",
-      "country": "CN",
-      "published_at": "2026-12-05T23:25:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国经济网",
-        "中安在线",
-        "紫牛新闻"
-      ],
-      "articles": [
-        {
-          "title": "CR450动车组完成设计定型 主要技术指标国际领先 - 中国经济网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PRVB4dHQyYVRGUmJjZERjUU1kLVJSVXNnaWNxaDlicnFtNGgzLUphWnE4elNVVXBJZ0htSXBobk16R2Z3X0g2ZjJtVE5FcVVRd291aTBPM19vTkhIaXR5Zy1oX2VwbGctUF9NOG5HUQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.ce.cn",
-          "published_at": "2026-12-05T23:25:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国经济网"
-        },
-        {
-          "title": "国际领先！CR450动车组完成设计定型 - 紫牛新闻",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2WHVGaTJoMjZqSUJLUmhLb3o1M1lvNUs2dGlyRUxDS0pCTGhFU2hzbUg2dXFJYWdpT3hubHZ1QmQwYWhDa05Cc19OWThSY0FWZ05EMGhWUGJBM2NSYlFPbG56ck1qTEotclE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.yzwb.net",
-          "published_at": "2026-12-05T23:00:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "紫牛新闻"
-        },
-        {
-          "title": "视频丨CR450动车组完成设计定型 主要技术指标国际领先 - 中安在线",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KS2ZJbjBEU2N5Tm13YUZCaklBeWQ2OTR4bmlLV1BheE5KcUI0WkIyczdiR1pZNXIzeDFESk9Wc2hxazlSNC1xS05vYWpBVUItMjBpdUZ2YkktVG9XNUZaamFYNWRTZDk2MkFFem1B?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://news.anhuinews.com",
-          "published_at": "2026-12-05T12:03:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中安在线"
-        }
-      ],
-      "id": "2026-12-06-3618c233d594fddfcaa6",
-      "detail_path": "data/events/2026-12-06.json",
-      "first_seen_at": "2026-12-06T02:46:16Z",
-      "last_ranked_at": "2026-12-06T07:46:02Z",
-      "first_published_at": "2026-12-05T12:03:00Z",
-      "latest_published_at": "2026-12-05T23:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
