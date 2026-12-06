@@ -311,11 +311,10 @@
       "published_at": "2026-12-06T08:29:46Z",
       "lang": "en",
       "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点——Chattanooga Times Free Press",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Chattanooga Times Free Press",
-        "CityNews Montreal",
         "CityNews Ottawa",
         "TelegraphHerald.com",
         "The Korea Times"
@@ -529,12 +528,12 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-06T08:29:46Z",
       "total_article_count": 17,
       "total_source_count": 17,
-      "rank": 4
+      "rank": 8
     },
     "2026-12-06-adf13e0c4773d74c4ae9": {
       "title": "Man pleads guilty to using AI to produce, share child sexual abuse material - local21news.com",
@@ -984,12 +983,12 @@
       "id": "2026-12-06-72f8950e21d514c5b9d7",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T00:46:08Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-06T00:00:00Z",
       "latest_published_at": "2026-12-06T00:23:07Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-06-9906d7e5fd98ffa8e34a": {
       "title": "美国胡德堡枪击案凶手已被执行死刑 - 央广网",
@@ -1305,12 +1304,12 @@
       "id": "2026-12-06-30e9cf7ccf8e29fd6642",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:31:23Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-05T23:04:00Z",
       "latest_published_at": "2026-12-06T01:37:26Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-06-27a0689c08fd3f43f099": {
       "title": "超速報!!／2027年スタート！ 【PROJECT R.E.D.】第３弾 『鉄火ノ超理人メシアガレイド』情報解禁！ | エンタテインメント - 東映株式会社",
@@ -1439,33 +1438,46 @@
       "id": "2026-12-06-369e2bbc2639e6c2137a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-05T23:34:00Z",
       "latest_published_at": "2026-12-06T03:11:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-06-99bd3218496bd7c24409": {
-      "title": "我国海上风电装机容量突破5000万千瓦 - 中国科技网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSGtSdVNxQ2JNaEItOWZhQVllMWZZVzVjSC1XTWhnb0VtZWdqQ1lXTmc4ZFF3NnJ2TWw4QmtaSGFLcEtxUnhWakRZaTRTNW5ZbXRoWno3LTAxUmRtRHp5R2YyRzAwcV9ueDBpZURTUFg?oc=5",
-      "summary": "我国海上风电装机容量突破5000万千瓦 中国科技网 我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 Sohu 深水超深水领域成为全球油气储产量增长的核心阵地 星岛环球网 中國新發現5個海洋油氣田 產量估9300萬噸創新高 世界新聞網 中国2027年海洋石油产量有望突破7000万吨 维度网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "中国科技网",
-      "publisher_url": "https://www.stdaily.com",
+      "title": "我国海上风电装机容量超5000万千瓦 - 人民日报",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DOFpLWERibEc5a2ZPY3lOd3d3VlpodWZqM2RRcWJRekpKTnUySTcza1YyTmJhUFZxWGF4eXZtMVRvMkwwTExYQ3Uyd3FYV0EzM19HTXdXNzhkblBuZ29pSE5adEQ1ZDdlUk4yLTRPQWFmQV9VRS1CaVl0R2pIaDA?oc=5",
+      "summary": "我国海上风电装机容量超5000万千瓦 人民日报 中国海上风电占全球一半以上 年发电量突破1000亿度 驱动之家 我国在建离岸最远海风项目完成首台吊装 Sohu 深水超深水领域成为全球油气储产量增长的核心阵地 星岛环球网 海上风电装机破5000 万千瓦，相当于天津全社会用电量|国家能源局|海上风电_新浪新闻 新浪网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民日报",
+      "publisher_url": "http://paper.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-06T05:28:25Z",
+      "published_at": "2026-12-06T22:19:22Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国科技网",
+        "人民日报",
         "央广网",
         "新华网"
       ],
       "articles": [
+        {
+          "title": "我国海上风电装机容量超5000万千瓦 - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DOFpLWERibEc5a2ZPY3lOd3d3VlpodWZqM2RRcWJRekpKTnUySTcza1YyTmJhUFZxWGF4eXZtMVRvMkwwTExYQ3Uyd3FYV0EzM19HTXdXNzhkblBuZ29pSE5adEQ1ZDdlUk4yLTRPQWFmQV9VRS1CaVl0R2pIaDA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-06T22:19:22Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民日报"
+        },
         {
           "title": "我国海上风电装机容量突破5000万千瓦 - 中国科技网",
           "t": "",
@@ -1542,12 +1554,12 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T16:45:57Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-06T01:00:00Z",
-      "latest_published_at": "2026-12-06T06:53:05Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 20
+      "latest_published_at": "2026-12-06T22:19:22Z",
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 6
     },
     "2026-12-06-161a8d04bcddd7b02114": {
       "title": "松本人志、待望の復帰 壮絶だった入院生活を回顧「毎日が地獄」 - 産経ニュース",
@@ -2011,12 +2023,12 @@
       "id": "2026-12-06-cf3a7b8d3e8cabad05c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-06T02:53:26Z",
       "latest_published_at": "2026-12-06T05:54:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-06-12ff15240cc51d29c430": {
       "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 - 中国金融信息网",
@@ -2158,12 +2170,12 @@
       "id": "2026-12-06-9899a096b3ec91b96f6f",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T06:16:19Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-05T22:58:10Z",
       "latest_published_at": "2026-12-06T06:48:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-06-ccba8ab8a6bab8743e7d": {
       "title": "AI Helping Hackers Automate Attacks On US Targets, Warns FBI - NDTV",
@@ -2318,12 +2330,12 @@
       "id": "2026-12-06-9460092df0060a44663e",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T07:16:05Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-06T04:33:58Z",
       "latest_published_at": "2026-12-06T04:53:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 4
     },
     "2026-12-06-6baee860018c74f278c4": {
       "title": "知情人士：初步迹象显示美军误击己方F-16战机 - 央视网",
@@ -2532,7 +2544,7 @@
       "id": "2026-12-06-40021e74dd2e6a5f5633",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T09:16:17Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-06T08:30:02Z",
       "latest_published_at": "2026-12-06T08:50:02Z",
       "total_article_count": 4,
@@ -2664,7 +2676,7 @@
       "id": "2026-12-06-a6c742520e45388ef596",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T10:31:29Z",
-      "last_ranked_at": "2026-12-06T22:15:58Z",
+      "last_ranked_at": "2026-12-06T22:31:17Z",
       "first_published_at": "2026-12-06T09:05:00Z",
       "latest_published_at": "2026-12-06T19:31:02Z",
       "total_article_count": 8,
@@ -3191,5 +3203,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-06T22:15:58Z"
+  "updated_at": "2026-12-06T22:31:17Z"
 }
