@@ -62,12 +62,12 @@
       "id": "2026-12-07-077ecee224dfa18b89ed",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T16:45:57Z",
-      "last_ranked_at": "2026-12-06T18:01:22Z",
+      "last_ranked_at": "2026-12-06T18:16:16Z",
       "first_published_at": "2026-12-06T13:54:16Z",
       "latest_published_at": "2026-12-06T15:31:47Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-07-78a73116238b0eb287cb": {
       "title": "我国自研500兆瓦冲击式水轮机转轮在西藏安装就位 - 人民网财经",
@@ -129,12 +129,12 @@
       "id": "2026-12-07-78a73116238b0eb287cb",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T17:01:27Z",
-      "last_ranked_at": "2026-12-06T18:01:22Z",
+      "last_ranked_at": "2026-12-06T18:16:16Z",
       "first_published_at": "2026-12-06T08:01:05Z",
       "latest_published_at": "2026-12-06T08:15:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-07-ea9ce3cc443fc3708a11": {
       "title": "泰国公布2027年水果季产销管理计划 力争出口增长5% - 中国新闻网",
@@ -196,13 +196,80 @@
       "id": "2026-12-07-ea9ce3cc443fc3708a11",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T17:16:12Z",
-      "last_ranked_at": "2026-12-06T18:01:22Z",
+      "last_ranked_at": "2026-12-06T18:16:16Z",
       "first_published_at": "2026-12-06T00:27:25Z",
       "latest_published_at": "2026-12-06T14:48:10Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
+    },
+    "2026-12-07-ec0a778af93da9a2827b": {
+      "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears - Bitcoin Magazine",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTlpYYzN4N2YzYzJ4OTdJX2hOZVdoNG9DdkJkV1hJOUFPcmFEVnY5T0dnX3JSRklvWEdQMnVjckRLZkZtbHM1RGxCaU81TnlvdnFPTFNHc3lXR0pLTW9ydUpBbzFubmJDbHpvOVJSOWFmWGM?oc=5",
+      "summary": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears Bitcoin Magazine",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Bitcoin Magazine",
+      "publisher_url": "https://bitcoinmagazine.com",
+      "country": "US",
+      "published_at": "2026-12-06T18:00:00Z",
+      "lang": "en",
+      "t": "校对:Soup",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Bioengineer.org",
+        "Bitcoin Magazine",
+        "The Guardian"
+      ],
+      "articles": [
+        {
+          "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears - Bitcoin Magazine",
+          "t": "校对:Soup",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTlpYYzN4N2YzYzJ4OTdJX2hOZVdoNG9DdkJkV1hJOUFPcmFEVnY5T0dnX3JSRklvWEdQMnVjckRLZkZtbHM1RGxCaU81TnlvdnFPTFNHc3lXR0pLTW9ydUpBbzFubmJDbHpvOVJSOWFmWGM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://bitcoinmagazine.com",
+          "published_at": "2026-12-06T18:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bitcoin Magazine"
+        },
+        {
+          "title": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
+          "t": "校对:Soup",
+          "link": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-06T06:00:48Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Review Finds Machine Learning Infection Models Lack Proven Clinical Benefit - Bioengineer.org",
+          "t": "校对:Soup",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGVPdHFYVmNrQVRzN01EV2xVRDNkSjQ2a2V3SEFNckFzVmVrNzdTVzRGVjVFUElRSW10OWEtczZ1NHpuYzY2WFdmYlZsYTRDUWN2QlRHakJvRjNaakpEcjg0cGRfVC1QTDkySS0zcGY4eWZ6aF9wY0tlMnpQcC0xa3EzSTVOeFhjVGJzMjVqWmRBR20tV0tWS1JmMHB2QlhaOUE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://bioengineer.org",
+          "published_at": "2026-12-06T05:00:38Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bioengineer.org"
+        }
+      ],
+      "id": "2026-12-07-ec0a778af93da9a2827b",
+      "detail_path": "data/events/2026-12-07.json",
+      "first_seen_at": "2026-12-06T18:16:16Z",
+      "last_ranked_at": "2026-12-06T18:16:16Z",
+      "first_published_at": "2026-12-06T05:00:38Z",
+      "latest_published_at": "2026-12-06T18:00:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     }
   },
-  "updated_at": "2026-12-06T18:01:22Z"
+  "updated_at": "2026-12-06T18:16:16Z"
 }
