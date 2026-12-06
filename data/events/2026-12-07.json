@@ -62,7 +62,7 @@
       "id": "2026-12-07-077ecee224dfa18b89ed",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T16:45:57Z",
-      "last_ranked_at": "2026-12-06T19:01:20Z",
+      "last_ranked_at": "2026-12-06T19:16:16Z",
       "first_published_at": "2026-12-06T13:54:16Z",
       "latest_published_at": "2026-12-06T15:31:47Z",
       "total_article_count": 3,
@@ -129,12 +129,12 @@
       "id": "2026-12-07-78a73116238b0eb287cb",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T17:01:27Z",
-      "last_ranked_at": "2026-12-06T19:01:20Z",
+      "last_ranked_at": "2026-12-06T19:16:16Z",
       "first_published_at": "2026-12-06T08:07:03Z",
       "latest_published_at": "2026-12-06T08:57:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-07-ea9ce3cc443fc3708a11": {
       "title": "泰国公布2027年水果季产销管理计划 力争出口增长5% - 中国新闻网",
@@ -196,7 +196,7 @@
       "id": "2026-12-07-ea9ce3cc443fc3708a11",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T17:16:12Z",
-      "last_ranked_at": "2026-12-06T19:01:20Z",
+      "last_ranked_at": "2026-12-06T19:16:16Z",
       "first_published_at": "2026-12-06T00:27:25Z",
       "latest_published_at": "2026-12-06T14:48:10Z",
       "total_article_count": 3,
@@ -263,13 +263,147 @@
       "id": "2026-12-07-ec0a778af93da9a2827b",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T18:16:16Z",
-      "last_ranked_at": "2026-12-06T19:01:20Z",
+      "last_ranked_at": "2026-12-06T19:16:16Z",
       "first_published_at": "2026-12-06T05:00:38Z",
       "latest_published_at": "2026-12-06T18:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 11
+    },
+    "2026-12-07-25a3fd0430f07216de4a": {
+      "title": "Vor Revierderby: Schlägerei zwischen Schalke- und BVB-Fans - sportschau.de",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUlp5WjQyUTBCZkEzeHl4RzB3a3E0SF9BVTZRMXJJaUNSRDFDbEJReFJNM1VtMTZzZ255ZnBXV1lPNHR4TWh4YXl3V2E2cDFvaUtZVUN5emtuU0xweUNIX2xTRjJVTjVNRlppOExmRWk4OUxTTGVPR29fdHhtTFkwVmpyazd1b2tlUXhlMUxud0R4VWV0X3Z6MQ?oc=5",
+      "summary": "Vor Revierderby: Schlägerei zwischen Schalke- und BVB-Fans sportschau.de BVB droht im Derby gegen Schalke ein Ausfall BILD Massenschlägerei beim Revierderby – Fans stürmen Block T-Online Schalke gegen Dortmund live: Wer zeigt das Revierderby im TV und Stream? Sportbuzzer Bundesli",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "sportschau.de",
+      "publisher_url": "https://www.sportschau.de",
+      "country": "DE",
+      "published_at": "2026-12-06T14:32:00Z",
+      "lang": "de",
+      "t": "在Revierderby之前:在Schalke和BVB的球迷之间漫步 - sportschau.de",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "DIE ZEIT",
+        "sportschau.de",
+        "tagesschau.de"
+      ],
+      "articles": [
+        {
+          "title": "Vor Revierderby: Schlägerei zwischen Schalke- und BVB-Fans - sportschau.de",
+          "t": "在Revierderby之前:在Schalke和BVB的球迷之间漫步 - sportschau.de",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUlp5WjQyUTBCZkEzeHl4RzB3a3E0SF9BVTZRMXJJaUNSRDFDbEJReFJNM1VtMTZzZ255ZnBXV1lPNHR4TWh4YXl3V2E2cDFvaUtZVUN5emtuU0xweUNIX2xTRjJVTjVNRlppOExmRWk4OUxTTGVPR29fdHhtTFkwVmpyazd1b2tlUXhlMUxud0R4VWV0X3Z6MQ?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.sportschau.de",
+          "published_at": "2026-12-06T14:32:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "sportschau.de"
+        },
+        {
+          "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans - tagesschau.de",
+          "t": "Bundesliga足球:在Schalke和BVB球迷之间布劳尔-tagesschau.de.",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGhiMDZtNkdvQ3h4bFV0Q2xDeHdOR1Y3SEg1Qk83VXdrVE1SX2JCcFZ4clpkZFFFbmcxMmI0a2tJeERURG1aMXRlR1ZsTlRzcU53ZjBJOHhDZ2piUGdNc0JxeDNEZm1zeUMtdW02UWJSblEwUU1oR0g2QTR5WmhWeGtSNEQxTGw1cUJxMV9mb2l5engzcEM3VHVkallzNFNPdlRKOERSQ3BobDc0ZkRSOFpMdFA0QV9UUzh6cTN3?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.tagesschau.de",
+          "published_at": "2026-12-06T14:32:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "tagesschau.de"
+        },
+        {
+          "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans vor Revierderby - DIE ZEIT",
+          "t": "Bundesliga足球:在Revierderby前在Schalke和BVB球迷之间攀登-DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNTA5MFE0eU5lYUFfR0RRcGRMZVNvNnJwaFM5VXk3dF9KWXpIUHZnY3Y5cjNPa3VHV1I2UTQ4VTFSQVNiaEtZTndYcHBhR1lpeWZWN28yLWZKNWhTaWxnRnl6NGxLVnBBTFZyeVN0REdtejNmYmtwVUpJTEZnQ2Q5YzI1bFh0Q2x2TTdBbVRkbFdXWGhLUkVEZQ?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.zeit.de",
+          "published_at": "2026-12-06T14:18:42Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "DIE ZEIT"
+        }
+      ],
+      "id": "2026-12-07-25a3fd0430f07216de4a",
+      "detail_path": "data/events/2026-12-07.json",
+      "first_seen_at": "2026-12-06T19:16:16Z",
+      "last_ranked_at": "2026-12-06T19:16:16Z",
+      "first_published_at": "2026-12-06T14:18:42Z",
+      "latest_published_at": "2026-12-06T14:32:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
+    },
+    "2026-12-07-4e5ac5830e373414d60d": {
+      "title": "巴菲特长子：父亲已下葬，葬礼规模较小，其三个孩子和妹妹出席 - 观察者网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiUmlaN3NuX1VPNmdnVjc2VmlQNTAyaEpUbFB2TVIwdkNxRlNHWVZfMmJaRGF5aWY5Z2ZFempaT2djbnNLYWRZY3V0dE4yd0xiX0xfX0hhTVJPczk4NGdtelVzbTN2UHlIRUpvU2RCWURFOTQ?oc=5",
+      "summary": "巴菲特长子：父亲已下葬，葬礼规模较小，其三个孩子和妹妹出席 观察者网 美媒：巴菲特长子称父亲已下葬，葬礼规模较小，其三个孩子和妹妹出席葬礼 凤凰网 最新 | 巴菲特，已下葬！ ThePaper.cn 逝者｜巴菲特：财富、时间与平常心 财新周刊 巴菲特信徒无数，但四千基金经理几人买了伯克希尔？ 新浪财经_金融信息服务商",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "观察者网",
+      "publisher_url": "https://www.guancha.cn",
+      "country": "CN",
+      "published_at": "2026-12-06T12:57:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "凤凰网",
+        "观察者网"
+      ],
+      "articles": [
+        {
+          "title": "巴菲特长子：父亲已下葬，葬礼规模较小，其三个孩子和妹妹出席 - 观察者网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiUmlaN3NuX1VPNmdnVjc2VmlQNTAyaEpUbFB2TVIwdkNxRlNHWVZfMmJaRGF5aWY5Z2ZFempaT2djbnNLYWRZY3V0dE4yd0xiX0xfX0hhTVJPczk4NGdtelVzbTN2UHlIRUpvU2RCWURFOTQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.guancha.cn",
+          "published_at": "2026-12-06T12:57:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "观察者网"
+        },
+        {
+          "title": "美媒：巴菲特长子称父亲已下葬，葬礼规模较小，其三个孩子和妹妹出席葬礼 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83a2JsTVFla0NCaTJzVkZaUUg0S01STmN5YkVsTGpTMHVtNFdjUlhRU2stY3FyNlgySDVQeGJGZV9Va0lua29GUUdDT2gyUmRXb1E?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.sohu.com",
+          "published_at": "2026-12-06T05:06:18Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "美媒：巴菲特长子称父亲已下葬，葬礼规模较小，其三个孩子和妹妹出席葬礼 - 凤凰网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CektZMktUWGpCLWU2di1oYVFleEc5YjN0bnNRTVhub1NKM3dhNjhIUFFzeGx0NlVUV051cTJQYk5HOUhUSjVHYW9aR1c?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.ifeng.com",
+          "published_at": "2026-12-06T05:06:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "凤凰网"
+        }
+      ],
+      "id": "2026-12-07-4e5ac5830e373414d60d",
+      "detail_path": "data/events/2026-12-07.json",
+      "first_seen_at": "2026-12-06T19:16:16Z",
+      "last_ranked_at": "2026-12-06T19:16:16Z",
+      "first_published_at": "2026-12-06T05:06:00Z",
+      "latest_published_at": "2026-12-06T12:57:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-06T19:01:20Z"
+  "updated_at": "2026-12-06T19:16:16Z"
 }
