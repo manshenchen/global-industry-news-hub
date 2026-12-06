@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:46:07Z",
+  "updated_at": "2026-12-06T09:01:29Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -308,7 +308,7 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
       "total_article_count": 22,
@@ -316,24 +316,25 @@
       "rank": 1
     },
     {
-      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - TelegraphHerald.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFFQSHVhWlYteTFLTEVrel8wbk1kcGRDUjFNWHdzT0NHc0RqcUNWdEt1MWFjVW5WOXFfc0R6algzbUNNY0pmY3dEVGt5NXRJWW03SzJRQS02ckVBbzZEb1FndWVBcVp3eWRwLXZHREtuZEF6MkJnMU5vVm9OckMtXzJUVHl3V3M2WFh5TzFrZ3N0SllSTzdsX054TEwzbjJwV2Rj?oc=5",
-      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online TelegraphHerald.com",
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Chattanooga Times Free Press",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzVxNEVDblVuVEtRWUlQbmM2RWR3cU9fdFhHN1J4M3VVNEFVY2RMR2J0a1ZObkplc0hMMzQzVk5mWEJvdDd4MEYyOHFYaUFRWkYzZ0plRDZNMnFZcUFSY3FRQXdCU3RHU2gzbVVQU2IyS2tRQzBIUk1UVlhtSDlERzc5UUw3N0o4dWVqdldZLUhEUHZlZjhPUW9tQk84Z1NSdldUdHE0MjkzMnZhZkN3alNVUGFXV3J4Y1Uza2JjUDZqVGxKblB5b2tUdTZPMW1pN3BHX3NKYXNLU0o4UXVv?oc=5",
+      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online Chattanooga Times Free Press",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "TelegraphHerald.com",
-      "publisher_url": "https://www.telegraphherald.com",
+      "publisher": "Chattanooga Times Free Press",
+      "publisher_url": "https://www.timesfreepress.com",
       "country": "US",
-      "published_at": "2026-12-06T06:30:00Z",
+      "published_at": "2026-12-06T08:29:46Z",
       "lang": "en",
-      "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点-Telegraph Herald.com",
-      "source_count": 16,
-      "article_count": 16,
+      "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点——Chattanooga Times Free Press",
+      "source_count": 17,
+      "article_count": 17,
       "sources": [
         "Associated Press",
         "Audacy",
         "BNN Bloomberg",
         "Bozeman Daily Chronicle",
+        "Chattanooga Times Free Press",
         "chronicleonline.com",
         "CityNews Montreal",
         "CityNews Ottawa",
@@ -348,6 +349,18 @@
         "The Seattle Times"
       ],
       "articles": [
+        {
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Chattanooga Times Free Press",
+          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点——Chattanooga Times Free Press",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzVxNEVDblVuVEtRWUlQbmM2RWR3cU9fdFhHN1J4M3VVNEFVY2RMR2J0a1ZObkplc0hMMzQzVk5mWEJvdDd4MEYyOHFYaUFRWkYzZ0plRDZNMnFZcUFSY3FRQXdCU3RHU2gzbVVQU2IyS2tRQzBIUk1UVlhtSDlERzc5UUw3N0o4dWVqdldZLUhEUHZlZjhPUW9tQk84Z1NSdldUdHE0MjkzMnZhZkN3alNVUGFXV3J4Y1Uza2JjUDZqVGxKblB5b2tUdTZPMW1pN3BHX3NKYXNLU0o4UXVv?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.timesfreepress.com",
+          "published_at": "2026-12-06T08:29:46Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Chattanooga Times Free Press"
+        },
         {
           "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - TelegraphHerald.com",
           "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点-Telegraph Herald.com",
@@ -544,11 +557,11 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T21:25:00Z",
-      "latest_published_at": "2026-12-06T06:30:00Z",
-      "total_article_count": 16,
-      "total_source_count": 16,
+      "latest_published_at": "2026-12-06T08:29:46Z",
+      "total_article_count": 17,
+      "total_source_count": 17,
       "rank": 2
     },
     {
@@ -689,7 +702,7 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T17:10:05Z",
       "total_article_count": 9,
@@ -782,7 +795,7 @@
       "id": "2026-12-06-9460092df0060a44663e",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T07:16:05Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-06T04:33:58Z",
       "latest_published_at": "2026-12-06T04:53:00Z",
       "total_article_count": 5,
@@ -875,12 +888,92 @@
       "id": "2026-12-05-c0d8f824f3897443787c",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T13:46:07Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T12:15:02Z",
       "latest_published_at": "2026-12-05T13:04:32Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 5
+    },
+    {
+      "title": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死 - 中华网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3cDUxMzA2ZjhCM1pQNTBWMEgwUWhveUlDTFFSZ3BQX2ViV21RY1RVeDB3NUpTVEhpZzlySjRsbC11bHJiY05oUDhadUtMT0dSVkFPUUI3YjQ3V1pNcW54MEZNNnhKRjJuOHMtczRmVVNBdw?oc=5",
+      "summary": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死 中华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华网",
+      "publisher_url": "https://news.china.com",
+      "country": "CN",
+      "published_at": "2026-12-06T06:48:09Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Sohu",
+        "中华网",
+        "人民网",
+        "央视网"
+      ],
+      "articles": [
+        {
+          "title": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死 - 中华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3cDUxMzA2ZjhCM1pQNTBWMEgwUWhveUlDTFFSZ3BQX2ViV21RY1RVeDB3NUpTVEhpZzlySjRsbC11bHJiY05oUDhadUtMT0dSVkFPUUI3YjQ3V1pNcW54MEZNNnhKRjJuOHMtczRmVVNBdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.china.com",
+          "published_at": "2026-12-06T06:48:09Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中华网"
+        },
+        {
+          "title": "巴基斯坦矿区恐袭人质已解救，7名恐怖分子全被打死，巴总理：向遇难者家属表示诚挚慰问 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2hWZnpWZlRMTlpkYzF6UDV3NWd6SE45YXVsTTZUa3Z6bGNDVG9NeXA4MmhsMTdfZ2VPb3d2WFAzRFRYeVZuWFE0cDJ2MVBlUTlnQUs2SkFSSXJFVTVsQ0VPUTQzaVRDUXdIWk1GaTNpbDVBXzEwckRfM0ZDd2doNDBDV0N0YksyQjRjbg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-06T01:41:14Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "巴基斯坦矿区恐袭人质已解救7名恐怖分子全被打死--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3VTE3ZDJCRElvZDFaNWFFZFFMVm9JMThvdFoxMThQdmJlY2FQamw3UFliMlhVYnQ1T2FoMEhHWDgxQ3NjZ2xsNEpHenFuWnkwNlJOeG5iQmFsUnRrVW5hbHgyVVNhOVhIVlZTbQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://world.people.com.cn",
+          "published_at": "2026-12-06T01:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1RXM2VzV0NXpFQVdUX3BSUmt3eUFJZG9sWE9WLXZTaVBTSUsyMldsUVVNNUNtSVRVcEZIX083NGdjNzBBZFhodmpQNmwzYVBIZzJWYm4xUXdkV3pBZkNEN3lzRUxnNVRxQUhVanprZ2h6Yl9FOERDdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-05T22:58:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        }
+      ],
+      "id": "2026-12-06-9899a096b3ec91b96f6f",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-06T06:16:19Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
+      "first_published_at": "2026-12-05T22:58:10Z",
+      "latest_published_at": "2026-12-06T06:48:09Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 6
     },
     {
       "title": "美国胡德堡军事基地枪击案凶手被执行死刑 - 自贡网",
@@ -955,12 +1048,12 @@
       "id": "2026-12-06-369e2bbc2639e6c2137a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T23:34:00Z",
       "latest_published_at": "2026-12-06T03:11:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "大雾、暴雪、寒潮、强对流中央气象台四预警齐发-新闻中心 - 中国宁波网",
@@ -1035,12 +1128,12 @@
       "id": "2026-12-06-30e9cf7ccf8e29fd6642",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:31:23Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T23:04:00Z",
       "latest_published_at": "2026-12-06T01:37:26Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Prediction: The AI Trade Will Do This by the End of 2027 - The Globe and Mail",
@@ -1115,12 +1208,12 @@
       "id": "2026-12-06-72f8950e21d514c5b9d7",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T00:46:08Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-06T00:00:00Z",
       "latest_published_at": "2026-12-06T00:23:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "海军参加第十六届中国航展舰艇编队抵达珠海 - 光明网",
@@ -1255,12 +1348,79 @@
       "id": "2026-12-05-ff79a46810f22335cf45",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T10:01:12Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T00:52:27Z",
       "latest_published_at": "2026-12-05T18:10:00Z",
       "total_article_count": 9,
       "total_source_count": 7,
-      "rank": 9
+      "rank": 10
+    },
+    {
+      "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只- 湖北日报新闻客户端 - 湖北日报传媒集团",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjcVd0VHMzODUwUEFwbmZiRC1Xc0RLTF96SlA0WjMta2llUWJEeFNLRVpVQzhXQ3VKZVV3YmNuaVBSbEZhekN0bWFfQTc1cFVuU0M0RFZNVVE?oc=5",
+      "summary": "中国海警依法驱离日非法进入我钓鱼岛领海船只- 湖北日报新闻客户端 湖北日报传媒集团 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "湖北日报传媒集团",
+      "publisher_url": "https://news.hubeidaily.net",
+      "country": "CN",
+      "published_at": "2026-12-06T07:34:06Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中华人民共和国国防部",
+        "新华网",
+        "湖北日报传媒集团"
+      ],
+      "articles": [
+        {
+          "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只- 湖北日报新闻客户端 - 湖北日报传媒集团",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjcVd0VHMzODUwUEFwbmZiRC1Xc0RLTF96SlA0WjMta2llUWJEeFNLRVpVQzhXQ3VKZVV3YmNuaVBSbEZhekN0bWFfQTc1cFVuU0M0RFZNVVE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.hubeidaily.net",
+          "published_at": "2026-12-06T07:34:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "湖北日报传媒集团"
+        },
+        {
+          "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只 - 中华人民共和国国防部",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KSFgydklFak5DS2laeDMxNHVjWi14bVZwSmdiX3JHSzA3ak5QbkVneG9IcmNHcHhjZDFsQ0RlT0M5TDVTOTBLNjFjV3h2Y0gxODBiOC1ORWw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.mod.gov.cn",
+          "published_at": "2026-12-06T07:00:23Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中华人民共和国国防部"
+        },
+        {
+          "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00ZGlVeU5sR1gya2VpWXhsRHAzZnB0QVpzdzNVOUVuTTFqekZmcWY3RzNCbm9ObFpsY0hCOFA3Q2JIV0ZGamd0UnVfQ0tsMXk3MFRKU1IzVDBnZXhTREV0aHdrQXRVTDNFQTBVRzAtdnpRWGdnY0ow?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-06T07:00:13Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-06-e2ea3a1da97df226d512",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-06T09:01:29Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
+      "first_published_at": "2026-12-06T07:00:13Z",
+      "latest_published_at": "2026-12-06T07:34:06Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     },
     {
       "title": "我国海上风电装机容量突破5000万千瓦 - 中国科技网",
@@ -1358,17 +1518,17 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-06T01:00:00Z",
       "latest_published_at": "2026-12-06T06:53:05Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 10
+      "rank": 12
     },
     {
       "title": "中国国际志愿者行动统一标识发布，五色祥云纹样环抱成圆、汇聚成“心” - ThePaper.cn",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nZVBxQ0lZTGpXZ1lIMmo5ODVsa3R6YmZIazZGd0V2LXNQZmtTTlM4TnNXMEkzbUpRY01rWVAyaUNBb1FUSjR0czhNUlVsYTQ0RGVVWEI4ZkhZOUQ4VFY1bg?oc=5",
-      "summary": "中国国际志愿者行动统一标识发布，五色祥云纹样环抱成圆、汇聚成“心” ThePaper.cn 各地开展志愿服务活动 弘扬志愿精神 凤凰网 来罗定赶场文明集市，解锁不一样的国际志愿者日 Sohu 中国国际志愿者行动发布统一标识和服饰 中国网新闻中心 志愿同心 世界同行——南通市举办2026年“12·5”国际志愿者日主题活动 China Daily",
+      "summary": "中国国际志愿者行动统一标识发布，五色祥云纹样环抱成圆、汇聚成“心” ThePaper.cn 志愿服务献爱心 光明网 来罗定赶场文明集市，解锁不一样的国际志愿者日 Sohu 志愿同心 世界同行——南通市举办2026年“12·5”国际志愿者日主题活动 China Daily 志愿同心聚微光 携手同行启新程——山东省文化馆开展国际志愿者日主题活动 ThePaper.cn",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "ThePaper.cn",
@@ -1437,12 +1597,12 @@
       "id": "2026-12-06-c9d47236c34510ff14c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T17:16:12Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T06:48:44Z",
       "latest_published_at": "2026-12-06T06:30:37Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 13
     },
     {
       "title": "知情人士：初步迹象显示美军误击己方F-16战机 - 央视网",
@@ -1504,12 +1664,12 @@
       "id": "2026-12-06-6baee860018c74f278c4",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T08:31:27Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-06T03:26:16Z",
       "latest_published_at": "2026-12-06T06:16:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "中国足协：安东尼奥出任中国U21男足主教练 - 新华网",
@@ -1571,12 +1731,12 @@
       "id": "2026-12-06-cf3a7b8d3e8cabad05c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-06T02:53:26Z",
       "latest_published_at": "2026-12-06T05:27:46Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "AI Helping Hackers Automate Attacks On US Targets, Warns FBI - NDTV",
@@ -1638,12 +1798,12 @@
       "id": "2026-12-06-ccba8ab8a6bab8743e7d",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T06:46:08Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T17:27:40Z",
       "latest_published_at": "2026-12-06T05:27:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 16
     },
     {
       "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix. - Yahoo Finance",
@@ -1705,12 +1865,12 @@
       "id": "2026-12-06-501a7325bc57d233edd9",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T04:16:00Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-06T03:35:00Z",
       "latest_published_at": "2026-12-06T03:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     {
       "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 - 中国金融信息网",
@@ -1772,12 +1932,12 @@
       "id": "2026-12-06-12ff15240cc51d29c430",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-06T01:37:00Z",
       "latest_published_at": "2026-12-06T02:36:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
     },
     {
       "title": "学习手记丨维护宪法权威弘扬宪法精神 - 求是",
@@ -1839,17 +1999,17 @@
       "id": "2026-12-06-59fbc3d75c02e4be0223",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:31:24Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-06T01:29:00Z",
       "latest_published_at": "2026-12-06T02:21:15Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     {
       "title": "我国专精特新“小巨人”企业超1.9万家 - 央广网",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52cms4R0pZUDE2NDBRV0RHYjl1WnE3WTNlanVwbnVaajEwaHBZN05Ycm93MjVwYTdxaWtOdUFjREZIZlZleF9KdER1LUJJUUx5XzNLOHg4ZDNiX2prankzSWdIUGk0dU1YQzVkSWRjYV8?oc=5",
-      "summary": "我国专精特新“小巨人”企业超1.9万家 央广网 中国专精特新企业以创新合作拓展共赢空间 新华网 单项冠军274家，山东工业“高原”如何再攀“高峰”？ 凤凰网山东 链主企业登台亮需求，专精特新企业现场找位置 Sohu 从“一株苗”到“一片林” 山东中小企业何以“向新成势” 新浪财经_金融信息服务商",
+      "summary": "我国专精特新“小巨人”企业超1.9万家 央广网 我国专精特新“小巨人”企业超1.9万家 科技和创新型中小企业超60万家 北京市人民政府门户网站 中国专精特新企业以创新合作拓展共赢空间 新华网 单项冠军274家，山东工业“高原”如何再攀“高峰”？ 凤凰网山东 链主企业登台亮需求，专精特新企业现场找位置 Sohu",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "央广网",
@@ -1906,143 +2066,9 @@
       "id": "2026-12-06-a66b1e6b9368cdbe2916",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:16:04Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
+      "last_ranked_at": "2026-12-06T09:01:29Z",
       "first_published_at": "2026-12-05T22:06:00Z",
       "latest_published_at": "2026-12-06T02:17:54Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
-    },
-    {
-      "title": "巴基斯坦矿区恐袭人质已解救，7名恐怖分子全被打死，巴总理：向遇难者家属表示诚挚慰问 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2hWZnpWZlRMTlpkYzF6UDV3NWd6SE45YXVsTTZUa3Z6bGNDVG9NeXA4MmhsMTdfZ2VPb3d2WFAzRFRYeVZuWFE0cDJ2MVBlUTlnQUs2SkFSSXJFVTVsQ0VPUTQzaVRDUXdIWk1GaTNpbDVBXzEwckRfM0ZDd2doNDBDV0N0YksyQjRjbg?oc=5",
-      "summary": "巴基斯坦矿区恐袭人质已解救，7名恐怖分子全被打死，巴总理：向遇难者家属表示诚挚慰问 Sohu 巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死 央视网 巴基斯坦向澳大利亚和南非表示哀悼 RFI 巴基斯坦矿区恐袭中被劫持的三名外国人质已遇害 新浪网 多人在巴基斯坦一采矿项目营地遭袭时被劫持，巴总统、总理发声 凤凰网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "Sohu",
-      "publisher_url": "https://m.sohu.com",
-      "country": "CN",
-      "published_at": "2026-12-06T01:41:14Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Sohu",
-        "人民网",
-        "央视网"
-      ],
-      "articles": [
-        {
-          "title": "巴基斯坦矿区恐袭人质已解救，7名恐怖分子全被打死，巴总理：向遇难者家属表示诚挚慰问 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2hWZnpWZlRMTlpkYzF6UDV3NWd6SE45YXVsTTZUa3Z6bGNDVG9NeXA4MmhsMTdfZ2VPb3d2WFAzRFRYeVZuWFE0cDJ2MVBlUTlnQUs2SkFSSXJFVTVsQ0VPUTQzaVRDUXdIWk1GaTNpbDVBXzEwckRfM0ZDd2doNDBDV0N0YksyQjRjbg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-06T01:41:14Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        },
-        {
-          "title": "巴基斯坦矿区恐袭人质已解救7名恐怖分子全被打死--国际 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3VTE3ZDJCRElvZDFaNWFFZFFMVm9JMThvdFoxMThQdmJlY2FQamw3UFliMlhVYnQ1T2FoMEhHWDgxQ3NjZ2xsNEpHenFuWnkwNlJOeG5iQmFsUnRrVW5hbHgyVVNhOVhIVlZTbQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://world.people.com.cn",
-          "published_at": "2026-12-06T01:17:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
-        },
-        {
-          "title": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死 - 央视网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1RXM2VzV0NXpFQVdUX3BSUmt3eUFJZG9sWE9WLXZTaVBTSUsyMldsUVVNNUNtSVRVcEZIX083NGdjNzBBZFhodmpQNmwzYVBIZzJWYm4xUXdkV3pBZkNEN3lzRUxnNVRxQUhVanprZ2h6Yl9FOERDdw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.cctv.com",
-          "published_at": "2026-12-05T22:58:10Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "央视网"
-        }
-      ],
-      "id": "2026-12-06-9899a096b3ec91b96f6f",
-      "detail_path": "data/events/2026-12-06.json",
-      "first_seen_at": "2026-12-06T06:16:19Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
-      "first_published_at": "2026-12-05T22:58:10Z",
-      "latest_published_at": "2026-12-06T01:41:14Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "日本民众抗议本国在北海道部署远程导弹 - 大武夷新闻网",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nU1JJQ3Y4c1lsOHR0cVEwNTRTdDFPd2ZrRjRINW4wOW1MNlVMc3l0SWIzcGJCbi1VR01QUmpaVm0weG5PZEd1ME16Y2dwYjlKWjZicl95LUdyVy02Ynd5MzlKZ2JPVXR0bXJZY3BWMA?oc=5",
-      "summary": "日本民众抗议本国在北海道部署远程导弹 大武夷新闻网 日媒：日本即将在北海道部署远程导弹 凤凰网 处心积虑！日本加快发展“准轰炸机” 新浪财经_金融信息服务商 日本民众抗议日本军方在北海道部署远程导弹“25式高速滑翔弹” Sohu 视频丨日本北海道民众集会反对部署长射程导弹：漠视宪法 强烈愤怒 昆明信息港",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "大武夷新闻网",
-      "publisher_url": "https://www.greatwuyi.com",
-      "country": "CN",
-      "published_at": "2026-12-06T01:38:44Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "人民网",
-        "大武夷新闻网",
-        "新浪财经_金融信息服务商"
-      ],
-      "articles": [
-        {
-          "title": "日本民众抗议本国在北海道部署远程导弹 - 大武夷新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nU1JJQ3Y4c1lsOHR0cVEwNTRTdDFPd2ZrRjRINW4wOW1MNlVMc3l0SWIzcGJCbi1VR01QUmpaVm0weG5PZEd1ME16Y2dwYjlKWjZicl95LUdyVy02Ynd5MzlKZ2JPVXR0bXJZY3BWMA?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.greatwuyi.com",
-          "published_at": "2026-12-06T01:38:44Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "大武夷新闻网"
-        },
-        {
-          "title": "日本民众抗议本国在北海道部署远程导弹--国际 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93S1oxMGhJdm1nb0NQRkR1dGxHdmxnNFNYMTk0blBiaWYzZWNMd3R4NFoydWtudEtERklOdkd5c2NJOGlzZFpSV0VPaU11TmxoUkVmQ0FzZ1FwQzhNa29sX1VJMlg5QWZlWTBz?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://world.people.com.cn",
-          "published_at": "2026-12-06T01:25:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
-        },
-        {
-          "title": "日本民众抗议本国在北海道部署远程导弹 - 新浪财经_金融信息服务商",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MVDQ2djdWYzNoNkhqSFk4Y1RCQ015OFVtdUhyR01DelRfLTBLMzN5VHlxSDluUXk5M3poRWw1VDhSbE8tTHF4d2pNR19WM0RXamQ3aV9Bb1N4LUp1eC1OWmtwbEh5ZmlZMW9aSWwyOVNGdmxWYVh3Rw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://finance.sina.cn",
-          "published_at": "2026-12-05T12:28:01Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新浪财经_金融信息服务商"
-        }
-      ],
-      "id": "2026-12-06-2c9b9a1b3c7dce683697",
-      "detail_path": "data/events/2026-12-06.json",
-      "first_seen_at": "2026-12-06T03:31:36Z",
-      "last_ranked_at": "2026-12-06T08:46:07Z",
-      "first_published_at": "2026-12-05T12:28:01Z",
-      "latest_published_at": "2026-12-06T01:38:44Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
