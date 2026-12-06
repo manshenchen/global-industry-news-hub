@@ -202,7 +202,7 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T17:10:05Z",
       "total_article_count": 9,
@@ -530,7 +530,7 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-06T08:29:46Z",
       "total_article_count": 17,
@@ -911,10 +911,11 @@
       "published_at": "2026-12-06T00:23:07Z",
       "lang": "en",
       "t": "预测:AI贸易将在2027年末完成这项工作——环球邮报",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "AOL.com",
+        "Nasdaq",
         "The Globe and Mail",
         "The Motley Fool",
         "Yahoo Finance"
@@ -931,6 +932,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Prediction: The AI Trade Will Do This by the End of 2027 - Nasdaq",
+          "t": "预测:AI贸易将在2027年末完成 - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NV3hjdnV3cDNpTXFyX2ViSFNib0pXV2NYc2txV3l4X2lYdmQzVnhjc1p6Q1BuY3NNMFVDWW1KVEk2WDF0NWg3T3VIUkttYVBtVmVFeUpOUWZsX2J4aXdYMXhsNy1tMVBOS042My0tZ2R2R0RvS3I0?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-06T00:20:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
         },
         {
           "title": "Prediction: The AI Trade Will Do This by the End of 2027 - AOL.com",
@@ -972,12 +985,12 @@
       "id": "2026-12-06-72f8950e21d514c5b9d7",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T00:46:08Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T00:00:00Z",
       "latest_published_at": "2026-12-06T00:23:07Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 4
     },
     "2026-12-06-9906d7e5fd98ffa8e34a": {
       "title": "美国胡德堡枪击案凶手已被执行死刑 - 央广网",
@@ -1293,12 +1306,12 @@
       "id": "2026-12-06-30e9cf7ccf8e29fd6642",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:31:23Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-05T23:04:00Z",
       "latest_published_at": "2026-12-06T01:37:26Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-06-27a0689c08fd3f43f099": {
       "title": "超速報!!／2027年スタート！ 【PROJECT R.E.D.】第３弾 『鉄火ノ超理人メシアガレイド』情報解禁！ | エンタテインメント - 東映株式会社",
@@ -1427,23 +1440,23 @@
       "id": "2026-12-06-369e2bbc2639e6c2137a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-05T23:34:00Z",
       "latest_published_at": "2026-12-06T03:11:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-06-99bd3218496bd7c24409": {
       "title": "我国海上风电装机容量突破5000万千瓦 - 中国科技网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NWUttTEg3TlNDZUx6M2lzRFJNbHVtbVRqNnlRMjJON1hZa0k5S2tjRVNWRVFZNklHYWpDX1ZSV0oyaVVsVnJEdUxuUGRZV2hnVmJjX0pfeG9FRVh0cHdCN3lJczhUcHRPVXVQMWxTOUQ?oc=5",
-      "summary": "我国海上风电装机容量突破5000万千瓦 中国科技网 我国海上风电装机容量突破5000万千瓦 占全球比重超过一半 新浪财经_金融信息服务商 中国海上风电占全球一半以上 年发电量突破1000亿度 驱动之家 走向深远海 Sohu 中国2027年海洋石油产量有望突破7000万吨 维度网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSGtSdVNxQ2JNaEItOWZhQVllMWZZVzVjSC1XTWhnb0VtZWdqQ1lXTmc4ZFF3NnJ2TWw4QmtaSGFLcEtxUnhWakRZaTRTNW5ZbXRoWno3LTAxUmRtRHp5R2YyRzAwcV9ueDBpZURTUFg?oc=5",
+      "summary": "我国海上风电装机容量突破5000万千瓦 中国科技网 我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 Sohu 深水超深水领域成为全球油气储产量增长的核心阵地 星岛环球网 中國新發現5個海洋油氣田 產量估9300萬噸創新高 世界新聞網 中国2027年海洋石油产量有望突破7000万吨 维度网",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "中国科技网",
       "publisher_url": "https://www.stdaily.com",
       "country": "CN",
-      "published_at": "2026-12-06T06:53:05Z",
+      "published_at": "2026-12-06T05:28:25Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
@@ -1530,12 +1543,12 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T01:00:00Z",
       "latest_published_at": "2026-12-06T06:53:05Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-06-161a8d04bcddd7b02114": {
       "title": "松本人志、待望の復帰 壮絶だった入院生活を回顧「毎日が地獄」 - 産経ニュース",
@@ -1999,12 +2012,12 @@
       "id": "2026-12-06-cf3a7b8d3e8cabad05c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T02:53:26Z",
       "latest_published_at": "2026-12-06T05:54:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-06-12ff15240cc51d29c430": {
       "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半 - 中国金融信息网",
@@ -2146,12 +2159,12 @@
       "id": "2026-12-06-9899a096b3ec91b96f6f",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T06:16:19Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-05T22:58:10Z",
       "latest_published_at": "2026-12-06T06:48:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-06-ccba8ab8a6bab8743e7d": {
       "title": "AI Helping Hackers Automate Attacks On US Targets, Warns FBI - NDTV",
@@ -2213,7 +2226,7 @@
       "id": "2026-12-06-ccba8ab8a6bab8743e7d",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T06:46:08Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-05T17:27:40Z",
       "latest_published_at": "2026-12-06T05:27:21Z",
       "total_article_count": 3,
@@ -2306,7 +2319,7 @@
       "id": "2026-12-06-9460092df0060a44663e",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T07:16:05Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T04:33:58Z",
       "latest_published_at": "2026-12-06T04:53:00Z",
       "total_article_count": 5,
@@ -2373,12 +2386,12 @@
       "id": "2026-12-06-6baee860018c74f278c4",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T08:31:27Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T03:26:16Z",
       "latest_published_at": "2026-12-06T06:16:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-06-e2ea3a1da97df226d512": {
       "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只- 湖北日报新闻客户端 - 湖北日报传媒集团",
@@ -2440,7 +2453,7 @@
       "id": "2026-12-06-e2ea3a1da97df226d512",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T09:01:29Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T07:00:13Z",
       "latest_published_at": "2026-12-06T07:34:06Z",
       "total_article_count": 3,
@@ -2507,7 +2520,7 @@
       "id": "2026-12-06-40021e74dd2e6a5f5633",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T09:16:17Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T08:30:02Z",
       "latest_published_at": "2026-12-06T08:50:02Z",
       "total_article_count": 3,
@@ -2587,12 +2600,12 @@
       "id": "2026-12-06-a6c742520e45388ef596",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T10:31:29Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T09:05:00Z",
       "latest_published_at": "2026-12-06T09:16:13Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-06-69794107a96fe3d6ca7a": {
       "title": "Anthropic, OpenAI Find Cryptography ‘Weaknesses’ but Rule Out Immediate Threat - ASHARQ AL-AWSAT English",
@@ -2654,7 +2667,7 @@
       "id": "2026-12-06-69794107a96fe3d6ca7a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T10:31:29Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T02:49:39Z",
       "latest_published_at": "2026-12-06T08:29:10Z",
       "total_article_count": 3,
@@ -2814,12 +2827,12 @@
       "id": "2026-12-06-1cd3576da173e7dd5932",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T11:01:13Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-05T19:24:53Z",
       "latest_published_at": "2026-12-05T21:56:42Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-06-f6471a93fadfe3f2f565": {
       "title": "公安部原党委委员、副部长孟庆丰被查 - 东方财富网",
@@ -2881,7 +2894,7 @@
       "id": "2026-12-06-f6471a93fadfe3f2f565",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T11:01:13Z",
-      "last_ranked_at": "2026-12-06T11:16:12Z",
+      "last_ranked_at": "2026-12-06T11:31:16Z",
       "first_published_at": "2026-12-06T08:03:13Z",
       "latest_published_at": "2026-12-06T08:07:16Z",
       "total_article_count": 3,
@@ -2889,5 +2902,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-06T11:16:12Z"
+  "updated_at": "2026-12-06T11:31:16Z"
 }
