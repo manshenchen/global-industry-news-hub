@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:31:20Z",
+  "updated_at": "2026-12-06T16:45:57Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -245,7 +245,7 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-06T08:29:46Z",
       "total_article_count": 17,
@@ -623,7 +623,7 @@
       "id": "2026-12-05-263be154e01476998dca",
       "detail_path": "data/events/2026-12-05.json",
       "first_seen_at": "2026-12-05T12:16:08Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-05T11:23:00Z",
       "latest_published_at": "2026-12-06T01:30:00Z",
       "total_article_count": 28,
@@ -716,7 +716,7 @@
       "id": "2026-12-06-a6c742520e45388ef596",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T10:31:29Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T09:05:00Z",
       "latest_published_at": "2026-12-06T09:16:13Z",
       "total_article_count": 5,
@@ -809,7 +809,7 @@
       "id": "2026-12-06-9460092df0060a44663e",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T07:16:05Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T04:33:58Z",
       "latest_published_at": "2026-12-06T04:53:00Z",
       "total_article_count": 5,
@@ -902,7 +902,7 @@
       "id": "2026-12-06-72f8950e21d514c5b9d7",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T00:46:08Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T00:00:00Z",
       "latest_published_at": "2026-12-06T00:23:07Z",
       "total_article_count": 5,
@@ -982,7 +982,7 @@
       "id": "2026-12-06-9899a096b3ec91b96f6f",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T06:16:19Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-05T22:58:10Z",
       "latest_published_at": "2026-12-06T06:48:09Z",
       "total_article_count": 4,
@@ -1062,7 +1062,7 @@
       "id": "2026-12-06-cf3a7b8d3e8cabad05c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T02:53:26Z",
       "latest_published_at": "2026-12-06T05:54:21Z",
       "total_article_count": 4,
@@ -1142,7 +1142,7 @@
       "id": "2026-12-06-369e2bbc2639e6c2137a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-05T23:34:00Z",
       "latest_published_at": "2026-12-06T03:11:00Z",
       "total_article_count": 4,
@@ -1222,7 +1222,7 @@
       "id": "2026-12-06-30e9cf7ccf8e29fd6642",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:31:23Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-05T23:04:00Z",
       "latest_published_at": "2026-12-06T01:37:26Z",
       "total_article_count": 4,
@@ -1338,12 +1338,79 @@
       "id": "2026-12-06-1cd3576da173e7dd5932",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T11:01:13Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-05T16:04:23Z",
       "latest_published_at": "2026-12-06T15:37:26Z",
       "total_article_count": 7,
       "total_source_count": 5,
       "rank": 10
+    },
+    {
+      "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96cG5pdUZfREt5bUVKVFQ2eC1zU3RfSkZ4bmU1M1FfbS1hSG1ka21iXzJNZ0hZejlHbWRMR09ZeEpOWk1uM1ZfQ3dkb2Uwa2lBMmRnd1EycnQtOXQwV2Rjc2lqcEgzWmpEU05qZQ?oc=5",
+      "summary": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt tagesschau.de Sachsen-Anhalt: Überraschende Wendung – CDU bleibt im Saal und kandidiert Spiegel Sachsen-Anhalt: CDU plant eigenen Kandidaten gegen Siegmund BILD CDU in Sachsen-Anhalt: Sepp Müllers neuer AfD-Ku",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "tagesschau.de",
+      "publisher_url": "https://www.tagesschau.de",
+      "country": "DE",
+      "published_at": "2026-12-06T15:31:47Z",
+      "lang": "de",
+      "t": "CDU州立董事会在萨克森-安哈尔特-tagesschau.de为自己的候选人开辟了道路.",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "DIE ZEIT",
+        "tagesschau.de",
+        "WELT"
+      ],
+      "articles": [
+        {
+          "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt - tagesschau.de",
+          "t": "CDU州立董事会在萨克森-安哈尔特-tagesschau.de为自己的候选人开辟了道路.",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96cG5pdUZfREt5bUVKVFQ2eC1zU3RfSkZ4bmU1M1FfbS1hSG1ka21iXzJNZ0hZejlHbWRMR09ZeEpOWk1uM1ZfQ3dkb2Uwa2lBMmRnd1EycnQtOXQwV2Rjc2lqcEgzWmpEU05qZQ?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.tagesschau.de",
+          "published_at": "2026-12-06T15:31:47Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "tagesschau.de"
+        },
+        {
+          "title": "CDU-Landesvorstand will eigenen Kandidaten in Sachsen-Anhalt - DIE ZEIT",
+          "t": "CDU州董事会希望自己的候选人在萨克森-安哈尔特 - DIE ZEIT",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV1NvQjcwb1lWal9velRuZUpYUlRSTUtIYlpta28wTl9ZRDhDQUNBdmw2MUxWMVRveVRnY19VS2NGWDRXdmFZZDVCMlJxdWYwVzJYNnJlMjlpWXRoTXI5dnNKY0FhbzNTc2pUSEVXZUVPTTNkeVJhaXdtdldjUVNFRGE1QzRzWGJQb3NVTkc3b2lscVhhT2JpZ3B2aHdPSUZZM29IMkpHbVY3aWVy?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.zeit.de",
+          "published_at": "2026-12-06T14:56:57Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "DIE ZEIT"
+        },
+        {
+          "title": "Ministerpräsidentenwahl: CDU-Landesvorstand will eigenen Kandidaten in Sachsen-Anhalt - WELT",
+          "t": "总理选举:CDU州委员会希望自己的候选人在萨克森-安哈尔特-WELT",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNm05X0NMeGhqZnpsNFE3YkZ3OHhEc3Y5eTk4S2RYNTBVSmpGLXpNM05tZFZNelhPRTVlNnhCck45NFFfb2lSQy1HSkxJRWJTcVRSRE1vYnlWaHltbGNETTZab3BkamZrXzNwYmxfNjk0TWJPVTdjX240SDg3dGcxd3BVWGlqaUV4RjZkbTdBWkc5ZTBVMEJfeEJNWEJ4eTVzSnJrNHFUU0RNS0hKNWpqODlHcUdUZjI0OG9iT2NyTzB2dnlfejQwcUVNQ3k1aEJTcndMQTFZRjdYZXVwcXZkM1dkTlp0TGhPMmhkRTNmTW9ZZEZ4?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.welt.de",
+          "published_at": "2026-12-06T13:54:16Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "WELT"
+        }
+      ],
+      "id": "2026-12-07-077ecee224dfa18b89ed",
+      "detail_path": "data/events/2026-12-07.json",
+      "first_seen_at": "2026-12-06T16:45:57Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
+      "first_published_at": "2026-12-06T13:54:16Z",
+      "latest_published_at": "2026-12-06T15:31:47Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     },
     {
       "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
@@ -1406,12 +1473,12 @@
       "id": "2026-12-06-fa44e834b5c4dd880bf1",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T12:16:01Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T02:28:16Z",
       "latest_published_at": "2026-12-06T13:22:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Yahoo Finance",
@@ -1473,12 +1540,12 @@
       "id": "2026-12-06-40021e74dd2e6a5f5633",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T09:16:17Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T08:30:02Z",
       "latest_published_at": "2026-12-06T08:50:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Anthropic, OpenAI Find Cryptography ‘Weaknesses’ but Rule Out Immediate Threat - ASHARQ AL-AWSAT English",
@@ -1540,12 +1607,12 @@
       "id": "2026-12-06-69794107a96fe3d6ca7a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T10:31:29Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T02:49:39Z",
       "latest_published_at": "2026-12-06T08:29:10Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "公安部原党委委员、副部长孟庆丰被查 - 东方财富网",
@@ -1607,12 +1674,12 @@
       "id": "2026-12-06-f6471a93fadfe3f2f565",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T11:01:13Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T08:03:13Z",
       "latest_published_at": "2026-12-06T08:07:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "“六张网”背后的资金密码丨工程建设加力提效 重大水网工程资金如何保障？ - 凤凰网",
@@ -1674,12 +1741,12 @@
       "id": "2026-12-06-7a5499853bc6ca9ccdab",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T12:01:22Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T01:10:49Z",
       "latest_published_at": "2026-12-06T07:54:19Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只- 湖北日报新闻客户端 - 湖北日报传媒集团",
@@ -1741,12 +1808,12 @@
       "id": "2026-12-06-e2ea3a1da97df226d512",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T09:01:29Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T07:00:13Z",
       "latest_published_at": "2026-12-06T07:34:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "稳市升级！“国家队”进场为何受到市场追随？蕴含三重收益 - 东方财富网",
@@ -1808,12 +1875,12 @@
       "id": "2026-12-06-b3d9ff365a4fc7bc6c69",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T13:16:06Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T00:07:00Z",
       "latest_published_at": "2026-12-06T06:56:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "知情人士：初步迹象显示美军误击己方F-16战机 - 央视网",
@@ -1875,12 +1942,12 @@
       "id": "2026-12-06-6baee860018c74f278c4",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T08:31:27Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T03:26:16Z",
       "latest_published_at": "2026-12-06T06:16:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "我国海上风电装机容量突破5000万千瓦 - 中国科技网",
@@ -1978,78 +2045,11 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
+      "last_ranked_at": "2026-12-06T16:45:57Z",
       "first_published_at": "2026-12-06T01:00:00Z",
       "latest_published_at": "2026-12-06T06:53:05Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 19
-    },
-    {
-      "title": "AI Helping Hackers Automate Attacks On US Targets, Warns FBI - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGxsNHhxT3VjUmxVaElra3IzanF1R3pmZEo1QUhBYVlGTmhvQXV0TE5VRno1ekc4RnRDYXJ2LVBHNnQtWWlKck5ScjNsLVhCSFh2YVlZWHRPa1VIa3V5VWdublgtRTN4dGtWUzltdWt4cU0zNWVMMVd2ZXZ0bHEzcWZIVHhYc2szMUxOTnRJbWpqa19raVh0ZW9GZ0M3elZsR1HSAaoBQVVfeXFMTjMzLWhmV2JJNHVLakdIUmdVWTF4ZlZMZFVOR0wyY2Vqa212VGNZMXUxZDVLUFFXWmtSWVFnd2pQQTVpcm5kR3IxZmZOUmN5dzRzeDBweXpyZTQta2xrcFVLaVgzNHNoXzFmUFU0NmtDdUIxWHVFMi1Nd0o5eGhGMnV5LUQwTjRYOE1mX2R1d3Q4LWZybng5WWlyQkhubk9aZzV6WFBQZjdqTFE?oc=5",
-      "summary": "AI Helping Hackers Automate Attacks On US Targets, Warns FBI NDTV",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "NDTV",
-      "publisher_url": "https://www.ndtv.com",
-      "country": "US",
-      "published_at": "2026-12-06T05:27:21Z",
-      "lang": "en",
-      "t": "AI帮助黑客自动攻击美国目标,Warns FBI - NDTV",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Bloomberg.com",
-        "NDTV",
-        "Yahoo Finance"
-      ],
-      "articles": [
-        {
-          "title": "AI Helping Hackers Automate Attacks On US Targets, Warns FBI - NDTV",
-          "t": "AI帮助黑客自动攻击美国目标,Warns FBI - NDTV",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGxsNHhxT3VjUmxVaElra3IzanF1R3pmZEo1QUhBYVlGTmhvQXV0TE5VRno1ekc4RnRDYXJ2LVBHNnQtWWlKck5ScjNsLVhCSFh2YVlZWHRPa1VIa3V5VWdublgtRTN4dGtWUzltdWt4cU0zNWVMMVd2ZXZ0bHEzcWZIVHhYc2szMUxOTnRJbWpqa19raVh0ZW9GZ0M3elZsR1HSAaoBQVVfeXFMTjMzLWhmV2JJNHVLakdIUmdVWTF4ZlZMZFVOR0wyY2Vqa212VGNZMXUxZDVLUFFXWmtSWVFnd2pQQTVpcm5kR3IxZmZOUmN5dzRzeDBweXpyZTQta2xrcFVLaVgzNHNoXzFmUFU0NmtDdUIxWHVFMi1Nd0o5eGhGMnV5LUQwTjRYOE1mX2R1d3Q4LWZybng5WWlyQkhubk9aZzV6WFBQZjdqTFE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.ndtv.com",
-          "published_at": "2026-12-06T05:27:21Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "NDTV"
-        },
-        {
-          "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets - Yahoo Finance",
-          "t": "FBI Warns AI 是帮助黑客自动攻击美国目标——雅虎金融",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmJZQkN3X0lsVmxJclRvb0E2dGxISjlfMHdHdHB3czRwTjh1VGV5VHVxRmNyMExFS3g2eEowRWc3WnZIU3Buckhkc0N4dU1FYlF1bWhCYUpHRUV0ODVJbjR0ZThVWGJHRnZyY2U1dU5kaXpEQ0xkYURTa3BKcmU5QXFRblRKR0l0ZjlzV2NLWTJVZ0ptNUdF?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
-          "published_at": "2026-12-05T17:27:40Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets - Bloomberg.com",
-          "t": "FBI Warns AI是帮助黑客自动攻击美国目标 - Bloomberg.com.",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjk5NVgyMEtnWkJnSVhvOUJOYjVfV3ViMDZ2bnZYR1NVQmpjdThhVmtSX3BRb2xPRkM5N1FseGZzeTBzYVFjSWRtRTFwUFVoOVRBMm5SVXhsd25HdGg0VUZFUXllS2ZTVE1nbVdtOF9GXzlPNUdqUmFiRFg5a3BScE9VVjE5SExnNWowdUV6UUxzTFR5Y2M4SWZ0Rmd3MWxxQm9xOGN2VENDMndIckdaTjJfcw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bloomberg.com",
-          "published_at": "2026-12-05T17:27:40Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bloomberg.com"
-        }
-      ],
-      "id": "2026-12-06-ccba8ab8a6bab8743e7d",
-      "detail_path": "data/events/2026-12-06.json",
-      "first_seen_at": "2026-12-06T06:46:08Z",
-      "last_ranked_at": "2026-12-06T16:31:20Z",
-      "first_published_at": "2026-12-05T17:27:40Z",
-      "latest_published_at": "2026-12-06T05:27:21Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
       "rank": 20
     }
   ]
