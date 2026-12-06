@@ -207,7 +207,7 @@
       "id": "2026-12-06-31b7fad22a3b94c60d71",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T16:31:28Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T10:01:03Z",
       "latest_published_at": "2026-12-05T17:10:05Z",
       "total_article_count": 9,
@@ -274,7 +274,7 @@
       "id": "2026-12-06-c9d47236c34510ff14c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T17:16:12Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T06:48:44Z",
       "latest_published_at": "2026-12-05T11:17:00Z",
       "total_article_count": 3,
@@ -458,7 +458,7 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-05T22:53:20Z",
       "total_article_count": 12,
@@ -633,7 +633,7 @@
       "id": "2026-12-06-56781bec1c2743baa4ad",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T23:27:34Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T11:07:18Z",
       "latest_published_at": "2026-12-05T22:53:56Z",
       "total_article_count": 3,
@@ -712,7 +712,7 @@
       "id": "2026-12-06-236035668b8ce89c7e36",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T23:31:20Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T02:00:00Z",
       "latest_published_at": "2026-12-05T14:00:18Z",
       "total_article_count": 4,
@@ -887,12 +887,12 @@
       "id": "2026-12-06-72f8950e21d514c5b9d7",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T00:46:08Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-06T00:00:00Z",
       "latest_published_at": "2026-12-06T00:20:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-06-9906d7e5fd98ffa8e34a": {
       "title": "美国胡德堡枪击案凶手已被执行死刑 - 央广网",
@@ -1123,25 +1123,38 @@
       "rank": 20
     },
     "2026-12-06-30e9cf7ccf8e29fd6642": {
-      "title": "大雾、暴雪、寒潮、强对流 中央气象台四预警齐发 - 中安在线",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hanpFVlZhTE5zbVY0SGJXLUk5MGFJNjdPcUNRRU1VWFVuLUdpc0ljVEZGRkRLYnprc0ctazZDNEpnODV3dWd0TWJoNlBGQUgyNTYyX0pIa0wxa3BVTHh3SFFhMVlMT0VJMHN6bg?oc=5",
-      "summary": "大雾、暴雪、寒潮、强对流 中央气象台四预警齐发 中安在线 中东部大范围雨雪持续 寒潮携剧烈降温来袭 新华网 4预警齐发，中央气象台：今早至明天，陕西、山西、河北、北京、吉林、辽宁、西藏等地有大到暴雪，安徽、江苏等地将有雷暴大风或冰雹天气 ThePaper.cn 大雾、暴雪、寒潮、强对流天气预警齐发 光明网 暴雨、暴雪、寒潮、大降温来了！ 新浪财经_金融信息服务商",
+      "title": "大雾、暴雪、寒潮、强对流中央气象台四预警齐发-新闻中心 - 中国宁波网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6RERybEJOSGVOS2JPdjhxdnNJVFJ3SnR0YW9IS25SeWJOUVFkUnNqYnl0Qy1RYVNyQ3hWMUQ0cEp4aXZSQlV0dDJHbnRoR0lXRUc5Nk5WLWdEandwaHRia1ZBbWE2bHlN?oc=5",
+      "summary": "大雾、暴雪、寒潮、强对流中央气象台四预警齐发-新闻中心 中国宁波网 中东部大范围雨雪持续 寒潮携剧烈降温来袭 新华网 强对流蓝色预警：安徽江苏等地部分地区有8至10级雷暴大风或冰雹 央视网 暴雨、暴雪、寒潮、大降温来了！ 新浪财经_金融信息服务商 中东部将有大范围雨雪和强降温天气 四川盆地等地有大雾天气 Sohu",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中安在线",
-      "publisher_url": "http://news.anhuinews.com",
+      "publisher": "中国宁波网",
+      "publisher_url": "http://news.cnnb.com.cn",
       "country": "CN",
-      "published_at": "2026-12-06T00:13:00Z",
+      "published_at": "2026-12-06T01:37:26Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "ThePaper.cn",
+        "中国宁波网",
         "中安在线",
         "京报网"
       ],
       "articles": [
+        {
+          "title": "大雾、暴雪、寒潮、强对流中央气象台四预警齐发-新闻中心 - 中国宁波网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6RERybEJOSGVOS2JPdjhxdnNJVFJ3SnR0YW9IS25SeWJOUVFkUnNqYnl0Qy1RYVNyQ3hWMUQ0cEp4aXZSQlV0dDJHbnRoR0lXRUc5Nk5WLWdEandwaHRia1ZBbWE2bHlN?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://news.cnnb.com.cn",
+          "published_at": "2026-12-06T01:37:26Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国宁波网"
+        },
         {
           "title": "大雾、暴雪、寒潮、强对流 中央气象台四预警齐发 - 中安在线",
           "t": "",
@@ -1182,12 +1195,12 @@
       "id": "2026-12-06-30e9cf7ccf8e29fd6642",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T01:31:23Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T23:04:00Z",
-      "latest_published_at": "2026-12-06T00:13:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 11
+      "latest_published_at": "2026-12-06T01:37:26Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-06-27a0689c08fd3f43f099": {
       "title": "超速報!!／2027年スタート！ 【PROJECT R.E.D.】第３弾 『鉄火ノ超理人メシアガレイド』情報解禁！ | エンタテインメント - 東映株式会社",
@@ -1303,12 +1316,12 @@
       "id": "2026-12-06-369e2bbc2639e6c2137a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T23:34:00Z",
       "latest_published_at": "2026-12-06T01:17:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-06-99bd3218496bd7c24409": {
       "title": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半 - 观察者网",
@@ -1424,12 +1437,12 @@
       "id": "2026-12-06-161a8d04bcddd7b02114",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:46:16Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T13:13:00Z",
       "latest_published_at": "2026-12-06T01:31:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-06-3618c233d594fddfcaa6": {
       "title": "CR450动车组完成设计定型 主要技术指标国际领先 - 中国经济网",
@@ -1491,7 +1504,7 @@
       "id": "2026-12-06-3618c233d594fddfcaa6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:46:16Z",
-      "last_ranked_at": "2026-12-06T02:46:16Z",
+      "last_ranked_at": "2026-12-06T03:01:32Z",
       "first_published_at": "2026-12-05T12:03:00Z",
       "latest_published_at": "2026-12-05T23:25:00Z",
       "total_article_count": 3,
@@ -1499,5 +1512,5 @@
       "rank": 12
     }
   },
-  "updated_at": "2026-12-06T02:46:16Z"
+  "updated_at": "2026-12-06T03:01:32Z"
 }
