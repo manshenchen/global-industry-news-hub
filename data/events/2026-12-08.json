@@ -63,12 +63,12 @@
       "id": "2026-12-08-d839230b3d48f81c61e8",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T16:01:41Z",
-      "last_ranked_at": "2026-12-07T17:31:30Z",
+      "last_ranked_at": "2026-12-07T17:46:14Z",
       "first_published_at": "2026-12-07T14:50:45Z",
       "latest_published_at": "2026-12-07T15:55:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-08-d0c64504cf9de65cc0bd": {
       "title": "美军称坠毁F-16系遭美军飞机误击-欧时大参–欧时网 - 欧洲时报",
@@ -130,13 +130,81 @@
       "id": "2026-12-08-d0c64504cf9de65cc0bd",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T17:01:32Z",
-      "last_ranked_at": "2026-12-07T17:31:30Z",
+      "last_ranked_at": "2026-12-07T17:46:14Z",
       "first_published_at": "2026-12-06T22:29:35Z",
       "latest_published_at": "2026-12-07T13:31:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
+    },
+    "2026-12-08-da0cb447dd7457d5d858": {
+      "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+      "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+      "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish ",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-07T17:33:27Z",
+      "lang": "en",
+      "t": "巴黎圣母院揭开有争议的新玻璃窗",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "BBC",
+        "France 24 English",
+        "The Guardian"
+      ],
+      "articles": [
+        {
+          "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+          "t": "巴黎圣母院揭开有争议的新玻璃窗",
+          "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-07T17:33:27Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Controversial new Notre-Dame windows unveiled in Paris",
+          "t": "在巴黎揭幕的有争议的新圣母院窗户",
+          "link": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-07T15:59:11Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+          "t": "在圣母大教堂揭幕的新彩色玻璃窗",
+          "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "publisher_url": "",
+          "published_at": "2026-12-07T13:43:25Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "BBC"
+        }
+      ],
+      "id": "2026-12-08-da0cb447dd7457d5d858",
+      "detail_path": "data/events/2026-12-08.json",
+      "first_seen_at": "2026-12-07T17:46:14Z",
+      "last_ranked_at": "2026-12-07T17:46:14Z",
+      "first_published_at": "2026-12-07T13:43:25Z",
+      "latest_published_at": "2026-12-07T17:33:27Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-07T17:31:30Z"
+  "updated_at": "2026-12-07T17:46:14Z"
 }
