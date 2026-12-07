@@ -1,8 +1,87 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-07T20:31:14Z",
-  "total": 19288,
+  "updated_at": "2026-12-07T20:46:23Z",
+  "total": 19313,
   "items": [
+    {
+      "title": "California’s AI Health Ban Could Worsen Its Doctor Shortage - Penn LDI",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFpLbjE1WFlUTTI5R1A0S0JrLTFraDVHNklmQXF4RjlLT0xlNzBkOFljMmVjVi1sbzlQTVVDUjQyTWpwZnlDbGpuazZiY0hKMnZhSl9Hd05kNmdQbDJ4ampYN3c2NnBiOFptQllyZnBuR2hSXzhvTTZMcm1MbTA2RmQ2ZVJLWVExVjktaFd2MDEzUnBLbnFubVBVWTBZR09ST3daU0RINUJQRms?oc=5",
+      "summary": "California’s AI Health Ban Could Worsen Its Doctor Shortage Penn LDI",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Penn LDI",
+      "publisher_url": "https://ldi.upenn.edu",
+      "country": "US",
+      "published_at": "2026-12-07T20:37:34Z",
+      "lang": "en",
+      "t": "加州的AI健康禁令可能让医生的缺医少药 — Penn LDI"
+    },
+    {
+      "title": "As AI slides into healthcare workflows, experts warn of 'drift' - Managed Healthcare Executive",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTFhfQWlPb1RpcW5NUGRDME4wSnFONkdnWEo0RGhCTXBxZEg0MDBMYURtNVB2R0hlbmR6Ulgtb2JtVVhEdHBlRnNuUEdVNG5qc3JkNWo5ZmthOUVWa1BONGxFQmVTendtcnhxX1hfcTJWOHpIV3RsaXZFY2tETkd3MGdhbDJMVGl0VzctTWJROFNqazJ4ZFE?oc=5",
+      "summary": "As AI slides into healthcare workflows, experts warn of 'drift' Managed Healthcare Executive",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Managed Healthcare Executive",
+      "publisher_url": "https://www.managedhealthcareexecutive.com",
+      "country": "US",
+      "published_at": "2026-12-07T20:31:30Z",
+      "lang": "en",
+      "t": "随着AI滑入医疗保健工作流程,专家警告\"行走\"(\"drift\")——管理医疗保健执行官."
+    },
+    {
+      "title": "The Big Idea: Preparing Students to Use AI in the Workplace - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX3o5blhpMGlYS0NjNTNDUjB4eUcyeG9HZ05oZlVIbUJpV3dpSW9MQ1NHWWFmMzhTVlJucF91RXdfSzYyS0E0Y1FrWDZTbnhXMnYwRHdrWUVSeno3Q1Rub3NEZEUzVGZGeWtJVGdLdnVKRlc1bUdHelB1alBGT3cydjI3Y3FiU3FxTklGQ2k4RGI4YWlFSVhVbTJsWHppQ18xSVNTNGlsQWZqRm96M2JYaUJ1MUhGZDc5Z3BhbWJn?oc=5",
+      "summary": "The Big Idea: Preparing Students to Use AI in the Workplace U.S. News & World Report",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "U.S. News & World Report",
+      "publisher_url": "https://www.usnews.com",
+      "country": "US",
+      "published_at": "2026-12-07T20:31:00Z",
+      "lang": "en",
+      "t": "大思想:让学生做好在工作场所使用AI的准备-美国新闻与世界报道."
+    },
+    {
+      "title": "From Learning AI to Building With It: A&M System Students Put New Skills to Work - Texas A&M University System",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xZjRLTm8yOVN5NkMwTWtZSmFjeVRMTG9SSnNXUXVLcWpiUTZWOUJCRHNxeGkxWldYSWRyaG85SFdpNVpJS3o2MjliRGJMV01jU2s4YWJsa1d6SHFYTndQUzdsTmQwLUFfdVpOb0FzUUVCc3Y3cGVyVFF0RQ?oc=5",
+      "summary": "From Learning AI to Building With It: A&M System Students Put New Skills to Work Texas A&M University System",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Texas A&M University System",
+      "publisher_url": "https://tamus.edu",
+      "country": "US",
+      "published_at": "2026-12-07T20:30:53Z",
+      "lang": "en",
+      "t": "从学习AI到建设它:A&M系统的学生将新技能投入工作-德克萨斯A&M大学系统"
+    },
+    {
+      "title": "Compact AI shows promise for real-time brain monitoring under general anesthesia - Medical Xpress",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tQ05hcDNHT0RvczlIZDE4UzBSaHJHRGxzQzlnQzk1N2FJcGFObGltRm5ma0FjRzlXWG8wM3dqYWhJaWVvTVozYTJHdzQyM2hqUDhkWERMSm0zZW5UUVAtQlV4cWRtektIa2sxVDZDYklHcTIxa3hSODR2NmcwUQ?oc=5",
+      "summary": "Compact AI shows promise for real-time brain monitoring under general anesthesia Medical Xpress",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Medical Xpress",
+      "publisher_url": "https://medicalxpress.com",
+      "country": "US",
+      "published_at": "2026-12-07T20:30:01Z",
+      "lang": "en",
+      "t": "Contact AI显示在一般麻醉下实时脑监测的希望 - Medical Xpress"
+    },
+    {
+      "title": "Mexico raises minimum wage by 10.5 percent for 2027",
+      "link": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
+      "summary": "The increase continues a push to lift living standards despite concerns from businesses over rising labour costs.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-07T20:28:30Z",
+      "lang": "en",
+      "t": "墨西哥将2027年的最低工资提高10.5%"
+    },
     {
       "title": "New York sues to block ICE from opening upstate detention center",
       "link": "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
@@ -31,6 +110,19 @@
       "t": "塔里波·韦斯特(Taribo West)重新计票,"
     },
     {
+      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+      "summary": "",
+      "source": "The Verge",
+      "category": "科技",
+      "publisher": "The Verge",
+      "publisher_url": "",
+      "country": "US",
+      "published_at": "2026-12-07T20:22:14Z",
+      "lang": "en",
+      "t": "亚马逊的回声时间回到了黑色星期五的价格"
+    },
+    {
       "title": "Founders of Tennessee whiskey brand charged in $250m fraud scheme",
       "link": "https://www.theguardian.com/us-news/2026/dec/07/uncle-nearest-whisky-founders-fraud-charges",
       "summary": "Fawn and Keith Weaver of Uncle Nearest federally indicted over claims of defrauding investors and lenders The founders of a Tennessee whiskey maker once valued at $1.1bn were federally charged on Monday with defrauding investors and lenders of more $250m in order to present the c",
@@ -45,6 +137,20 @@
       "t": "田纳西威士忌品牌的创始人 以2.5亿美元欺诈计划收费"
     },
     {
+      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+      "link": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
+      "summary": "The latest fast-growing COVID-19 variant has been detected in at least 18 countries and 30 US states.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-07T20:17:46Z",
+      "lang": "en",
+      "t": "新的 \" Perijove \" COVID变体是什么? 它在哪里传播?"
+    },
+    {
       "title": "Police train officers on election security management",
       "link": "https://www.premiumtimesng.com/news/more-news/930861-police-train-officers-on-election-security-management.html",
       "summary": "“Officers were charged to reject inducements, resist political pressure and enforce the law impartially, irrespective of the status or political affiliation of those involved.” The post Police train officers on election security management appeared first on Premium Times Nigeria ",
@@ -56,6 +162,19 @@
       "published_at": "2026-12-07T20:17:06Z",
       "lang": "en",
       "t": "警察就选举安全管理对警官进行培训"
+    },
+    {
+      "title": "Neues Hochsicherheitslabor in Frankfurt: Was in den Laboren für gefährliche Viren geplant ist - Radio Frankfurt",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLVZZb25KSTdlYVdFZElMeDlmMTRFM29pM1B4R0FELVZhQ0tyLWxGUWRVbVJydVFwNXRqdE9JbE5rTkNObWxKdXRrcTZVbGI5cEEyVkgyNTRxZWpyMWhSV0RNVEMwQUNZZWx5ZVhOZS0tYjd2TmNHMmZvNnk3a2d1eFVQZmlaT3luekh5dW1MQlpUdkRNQS1od1BScWJMMHdOMWpGMzhrV25ad0RhVjRmR2otMzFIcDRtZ2FSXzJ3?oc=5",
+      "summary": "Neues Hochsicherheitslabor in Frankfurt: Was in den Laboren für gefährliche Viren geplant ist Radio Frankfurt Achtung, gefährliche Viren: Warum Frankfurt ein neues Hochsicherheitslabor bekommt hessenschau.de Goethe-Universität baut S3-Labor für Virologie HESSEN Landesregierung Sp",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Radio Frankfurt",
+      "publisher_url": "https://radiofrankfurt.de",
+      "country": "DE",
+      "published_at": "2026-12-07T20:12:07Z",
+      "lang": "de",
+      "t": "法兰克福新的高安全性实验室:危险病毒实验室的计划 - 法兰克福电台"
     },
     {
       "title": "The Surprising Ways Social Media and AI Impact Users On and Offline - Carnegie Mellon University",
@@ -363,6 +482,19 @@
       "t": "BigBear.ai vs. Nebius:哪些人工智能股票是2027年的更好买?."
     },
     {
+      "title": "„Es ist ein Witz“: Wackelt jetzt die Rentenreform? - Tagesspiegel",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVTZoLUozYUpwQnk0M1k4QnBvb1ZicmdPckp3SW1HRDFWdTZ2ODRyTU9xN0NIckJ1M1ZCR1EzRWRyVzBoc0pnX0h6SkN2NGFra2d4VjZGS2tTbnh3S09vME5LUzBMZVZVNUo0czJBUkpqcklvUDVjbmh4ZnRYQjVOX2RyaUE2R1ZtTkFGMnZYM1N4NEZFOFhCejdaS3A?oc=5",
+      "summary": "„Es ist ein Witz“: Wackelt jetzt die Rentenreform? Tagesspiegel Liveblog zur Bundespolitik: CDU-Generalsekretärin Hoppermann: Rentenkompromiss „so nicht mehrheitsfähig“ SZ.de Bundesregierung: So verschleppt Arbeitsminister Schweitzer den wahren Kern der Rentenreform WELT »So würg",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Tagesspiegel",
+      "publisher_url": "https://www.tagesspiegel.de",
+      "country": "DE",
+      "published_at": "2026-12-07T19:34:12Z",
+      "lang": "de",
+      "t": "“这是个笑话”:养老金改革是否在摇摆?"
+    },
+    {
       "title": "New Book Traces Cognition from Bacteria to Artificial Intelligence - StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRVFOdkNucS10R19KcVBkTTBiMHpHazY1d0d6MXBOWWhqZnNIaGVYamVQODVObXpKb1VPaTdCQVBKTFB0RzY4alNiTGVMU1gwaUVlOGl0Y3pTdGdLNHpiV1NLSDI4QnZ3OHFQNHhkYzBVUXBOVl9ubXpSRzI5TjdlLVF3TnBFbmNwY2JsZGFXMi13TGJVSENlVURNMktZWVhGYVhpaHpEUGNnRW9DemlUU08tbEhhbXNWajZQQ1F3?oc=5",
       "summary": "New Book Traces Cognition from Bacteria to Artificial Intelligence StreetInsider",
@@ -454,6 +586,19 @@
       "t": "2027年:国选委面临对伊莫模拟选举中疑似假结果的审查."
     },
     {
+      "title": "Deutschland importiert erstmals mehr Maschinen aus China als umgekehrt - Spiegel",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjd0UjlELVREQTB4Xzd4NTFBdl9CLUJhNHJiYTREbE1vNW5kOE4tYlVoWjNYcV95QTRrcThsRFlEYjd0T3JISFozVTVHSmtxYzlhcU1nY3MwUGkwVGZCN1YzMFVNdVZKaXV4OTVuc2ZfNXl3M3R6cnBHaEhCcTh3SFpwT1BFTVVGbVI4NHdNQVF6Y1FyOTdkZUlDYTdtY1VBY2hXVTlzeGRMaGxxSlo5WVJIeVBwMVctXzl3TWlQd2VGZHk1a2d6VHltOVQ5SGMyU1pLbXhlOA?oc=5",
+      "summary": "Deutschland importiert erstmals mehr Maschinen aus China als umgekehrt Spiegel Es wird frostig: Die Konflikte zwischen Deutschland und China spitzen sich zu T-Online Deutsche Firmen setzen trotz Gegenwinds auf China WELT Bei uns verpönt, in China Weisheit: Die 36 Listen, die Deut",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Spiegel",
+      "publisher_url": "https://www.spiegel.de",
+      "country": "DE",
+      "published_at": "2026-12-07T19:23:00Z",
+      "lang": "de",
+      "t": "德国首次从中国进口的机器比反之多-Spiegel"
+    },
+    {
       "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
       "link": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
       "summary": "Swedish activist was expelled from France after authorities accused him of supporting radical ecology and celebrating Palestinian violence The Swedish academic Andreas Malm who was deported last week by French police has called their claims against him “pure slander and fabricati",
@@ -479,6 +624,19 @@
       "published_at": "2026-12-07T19:22:25Z",
       "lang": "en",
       "t": "AI 治理正在重新塑造信息技术职业——ACM的通信"
+    },
+    {
+      "title": "So geht es beim BVB jetzt mit Gregor Kobel weiter - BILD",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWg1WVFwM25NYjdmQUx0b0ZyMjJsUjJuREphczVOYWFlejVGNzRweU8yRXMydXl6Y3M4YTBXWXVkb21uRkNPUHZIVENFZ3Z6cmkzcjM4bXY4eEIxMmZqRzFOZEN0QllfOXN2Nk9VcmZGcXlPcnBDRGlpU1Y1ejB6X1J6Rll6WTZoem9KM0U0NEZYRzExWFJvVGt5Rlc1NUU?oc=5",
+      "summary": "So geht es beim BVB jetzt mit Gregor Kobel weiter BILD 21:13 Dem BVB stehen komplizierte Vertragsgespräche ins Haus n-tv.de BVB droht Millionen-Poker um Derbyheld Kobel sport.de BVB-Torhüter auf der Liste der Top-Klubs Sky.de Matthäus erwartet Angebote von Topklubs für einen BVB-",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "BILD",
+      "publisher_url": "https://www.bild.de",
+      "country": "DE",
+      "published_at": "2026-12-07T19:18:58Z",
+      "lang": "de",
+      "t": "这就是BVB现在继续和Gregor Kobel - BILD的关系"
     },
     {
       "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
@@ -600,6 +758,19 @@
       "published_at": "2026-12-07T19:08:29Z",
       "lang": "en",
       "t": "苏丹军长要求无国界记者解除武装 阿联酋停止支持"
+    },
+    {
+      "title": "【阪神】ドキュメンタリー映画「熱覇の記憶」の舞台挨拶ゲスト決定！公開日は18日から（日刊スポーツ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UVThBd2JNOV9Va1NGWjhHM1ZON2dlRHJ3UWJ6QnB0X0RXenFaRXBQLXRWNWdLRG1IX01LMFJFcXhGZm5BTmJfcFVmLVAzNndKekhOY3FVaDVfYndQU1pNbldtckt5cWxzdnZCY0lMeHlPdGc1OVZ4OGlNNElNNDA?oc=5",
+      "summary": "【阪神】ドキュメンタリー映画「熱覇の記憶」の舞台挨拶ゲスト決定！公開日は18日から（日刊スポーツ） Yahoo!ニュース 阪神タイガース連覇の裏側を描く映画、段田安則＆山本彩がナレーション 坂本誠志郎、大山悠輔ら登壇の舞台あいさつも決定 Yahoo!ニュース 【阪神】リーグ連覇の道のりを追った公式映画「阪神タイガースＴＨＥ ＯＦＦＩＣＩＡＬ ＭＯＶＩＥ ２０２６―熱覇（ねっぱ）の記憶―」１２月１８日から全国の映画館で公開 段田安則＆山本彩がナレーション au Webポータル 【阪神】ドキュメンタリー映画「熱覇の記憶」の舞台挨拶ゲスト決定！公開日は18日か",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-07T19:07:50Z",
+      "lang": "ja",
+      "t": "[韩信] *** 电影\"热赢的记忆\" 舞台问候嘉宾宣布!公共日从18日起 (台克体育)-雅虎! 新闻"
     },
     {
       "title": "以集群之“势”促现代化产业体系建设 - 东方财富网",
@@ -912,6 +1083,19 @@
       "t": "任天堂官方微博主要开关2节假日发售-Polygon.com"
     },
     {
+      "title": "The Next Battlefield Is Space: Orbital Warfare - Artificial Intelligence and the Global Competition for Military and Industrial Supremacy - https://debuglies.com",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVlR0bkNQTmRUS2F4UUNQS0FONDhlanEwQk5BUmxCM2F4cS1vRVdwU1gwQWppMWZwM1FiTlNZLVRGdlJ6eE5XTWlQSUh6RDNja09jWUFSbmVtd2Fqdm9vcmwyY3k1VkxmRURBVmItYkpFeVN3SEdZbjU2em5SMVpwR19aZTJLb0FKMU1GRUR5WkJTeHNyTUNTdEd5NFd0YnBZb0ZaeWpKRnBJbDBReUFfazVqcllkVkVMOXY0bFh4VjVleDM0TEgzYlpwbXFnYVh5UERjRDRPRmFlSUIwS2VXeUVnY2JaWmN6LWY2ZnhtbmFsVi1xUXpZd3ZkOGs?oc=5",
+      "summary": "The Next Battlefield Is Space: Orbital Warfare - Artificial Intelligence and the Global Competition for Military and Industrial Supremacy https://debuglies.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "https://debuglies.com",
+      "publisher_url": "https://debuglies.com",
+      "country": "US",
+      "published_at": "2026-12-07T18:40:57Z",
+      "lang": "en",
+      "t": "下个战地是空间:轨道战-人工智能与全球军事和工业优势竞争-https://debuglies.com"
+    },
+    {
       "title": "Morningstar Expands Direct AI Access for Advisor Firms - Wealth Management",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWdkeTJ6Q3ZHV3RMVTBiZFNjZkYwTXlfN3lvTWVIU3FhRElNU2hnWEo2ZWFXalpZQ3VtTUFFVlBuNXdUQXh6M0dfWGRZV3BUMVR4ZHRZaHZaVnBiSkJfd0FKaUNOajFHZC1SaEJtMS0wVVF3QnZiOEFtMWZoN1VOZXhxWkVRUVAyTEluZjZkLXVDWlpoTG9zdFRLZVVTYktyNWhDWWhlS01Wdw?oc=5",
       "summary": "Morningstar Expands Direct AI Access for Advisor Firms Wealth Management",
@@ -1150,6 +1334,18 @@
       "t": "Kilmarnock任命前Hibs老板Gray为经理"
     },
     {
+      "title": "英伟达称正重新评估部分专业级产品对台出货情况 外交部回应 - 东方财富网",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLcnVWX3RPZXNKeWlmMjBhb2VKdll6dzBUWVRJQlQ2YkNySGp2X0Q5SXF3MVdMT05HazBnUHZhdENic1BDZWpmZ2lINGZxaTdyNGx6cGZMLTZ1QlJ1OUVtellwMDMwUQ?oc=5",
+      "summary": "英伟达称正重新评估部分专业级产品对台出货情况 外交部回应 东方财富网 外媒称英伟达正重新评估在中国台湾地区的部分产品出货，外交部回应 新浪财经_金融信息服务商 英伟达AI服务器暂停出货传闻发酵 华硕与仁宝澄清业务及出货正常 凤凰网 英伟达正重新评估其产品出口，外交部：对美方的出口管制措施，中方立场是一贯的 Sohu 台湾正与美国展开合作调查拟加强先进芯片出口管控，周一台北股市大跌超5% RFI",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东方财富网",
+      "publisher_url": "https://finance.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-07T18:23:54Z",
+      "lang": "zh"
+    },
+    {
       "title": "Detty ‌‌‍‌‍⁠⁠‍⁠‍⁠‌‍‌⁠‌December: FRSC cautions motorists against reckless, drink-driving",
       "link": "https://www.premiumtimesng.com/news/more-news/930785-detty-%e2%81%a0%e2%81%a0%e2%81%a0%e2%81%a0%e2%81%a0december-frsc-cautions-motorists-against-reckless.html",
       "summary": "He acknowledged the economic and social benefits of the festivities, including concerts, carnivals, beach activities, nightlife, tourism and increased commercial engagements. The post Detty ‌‌‍‌‍⁠⁠‍⁠‍⁠‌‍‌⁠‌December: FRSC cautions motorists against reckless, drink-driving appeared",
@@ -1253,6 +1449,19 @@
       "published_at": "2026-12-07T18:15:29Z",
       "lang": "en",
       "t": "在人造情报公司破解加密之前将其抓获 - FOREVER WARS由斯宾塞·阿克曼出品."
+    },
+    {
+      "title": "Family tucks into gran's final Christmas pudding made in 1974",
+      "link": "https://www.bbc.co.uk/news/articles/c5pv9x7x1zkjo?at_medium=RSS&at_campaign=rss",
+      "summary": "A man gives his verdict after gathering with family to bravely try his late gran's final Christmas pudding.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-07T18:15:14Z",
+      "lang": "en",
+      "t": "1974年做的最后圣诞布丁"
     },
     {
       "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography - Nasdaq",
@@ -2291,6 +2500,19 @@
       "published_at": "2026-12-07T16:59:56Z",
       "lang": "de",
       "t": "BVB:德比英雄神户越来越贵了!"
+    },
+    {
+      "title": "UWF announces winners of inaugural Research Revolution Challenge - University of West Florida",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWFBMjBXajdmcG1HQ1VKTUpEbThfNk1ISTNzWGZqYTltWExRY05zd191R2Z3b2tnM25qX29RMGRzd0RISmtYV19hXzBFM1JxNmE5MTRuUFNqZkZzQjBXVC11NkMweXdmZjhrNzJfNmZ2OXphd0FUTWROZ3pUa3hhTjd3TkpkSks5UlEwdTQtMA?oc=5",
+      "summary": "UWF announces winners of inaugural Research Revolution Challenge University of West Florida",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "University of West Florida",
+      "publisher_url": "https://news.uwf.edu",
+      "country": "US",
+      "published_at": "2026-12-07T16:59:20Z",
+      "lang": "en",
+      "t": "UWF宣布首届\"研究革命挑战\"获奖者—西佛罗里达大学"
     },
     {
       "title": "Press release from the Mathematics Section of the Academy of Sciences | The changing nature of the mathematician’s profession in the age of artificial intelligence - Académie des sciences",
@@ -3567,6 +3789,19 @@
       "t": "Capital One合伙人如何在AWS AI联盟-亚马逊网络服务(AWS)中构建代理AI技能."
     },
     {
+      "title": "Audi setzt Axt an: Offenbar sollen 12.500 weitere Stellen in Deutschland wegfallen - Donaukurier",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZjVDdzVWdnJNM3RXMklSSF9tZjBzVlZCTzd4SWhSV1RzbUI3MFlnY0Q1WUdFaUplZnFZWFh6NGZCamNhbUdJbjNKV2N5LXpJYWN2a2ExTkNMT01TZU9UMnBwWkN2RmRCLVZ2XzFZVXdhMkJ5T0V1OVExYmRmQmxFa3JhY0JuZUx2TmlyRFBPdDk3aTdmUjVFaWpSai1IZnNrdVZzMGJsVS05WTRHUnBObDViN2J6STloTXlhNWVvLURlSjluaWpLdTY4N3dyaUo3?oc=5",
+      "summary": "Audi setzt Axt an: Offenbar sollen 12.500 weitere Stellen in Deutschland wegfallen Donaukurier Weitere Schlagzeilen und Meinungen in Google News",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Donaukurier",
+      "publisher_url": "https://www.donaukurier.de",
+      "country": "DE",
+      "published_at": "2026-12-07T16:00:16Z",
+      "lang": "de",
+      "t": "奥迪设下轴心:显然德国还有12,500个工作岗位要被取消 — Donaukurier."
+    },
+    {
       "title": "„Operation Kahlschlag“ – Vorstand will bis zu 12.500 Stellen streichen - Handelsblatt",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaUt4Zl90d1dhR2xFbmVpOGpjZkQ1cjRMc0VmcDVmZmFnT0p0TlhQTDdJZFMzM0VZSnVOLUcxLUFfQ3RDM3YzdUlpMTYyUXN1RE1nUTExcTM2THZYbWRHdHVPUHpMNzZ4VW1qNDd0UC0yU05ma2VLQVgwRk13QnU3dTBvQnlfQXpSTVdmSUszLWExZzZaRFU3QzV4enV1MV9hb0k0RnRMeGhSRHcxdkFkOG9yVEpYNjMxZEc2cVYxRGJZNkdqMnNmRjQ5Y1AtOWhOaWJr?oc=5",
       "summary": "„Operation Kahlschlag“ – Vorstand will bis zu 12.500 Stellen streichen Handelsblatt Weitere Schlagzeilen und Meinungen in Google News",
@@ -4633,6 +4868,19 @@
       "published_at": "2026-12-07T15:17:09Z",
       "lang": "en",
       "t": "关于芒市违反财务规则的完整判决: 你需要知道的一切"
+    },
+    {
+      "title": "Aiwangers wohl wichtigstes Erbe: Wird seine Lebensgefährtin Partei-Chefin? - Mittelbayerische Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbS1XSEFMT2d1SzgwaldXbjVXOXE4b1pUYnJ5Wkx0X1IyYllFTnQ1MnFLZXFRWjI0TUNwbHhOdlBxXzNhanZPcjFScWZUZHlleWRmcHktWGRGWmRNVUttNVppb1k5V0pOajh6dW5HcTNMWkQxbTA0cnlNV0FBMUF0b3pQQTM1cGlTVmM0bm54ZjBld1RxUFRNQW1KNVl2OTNGdnRtN1hnVW9Rb1B3LVprcENIWEN2bm02UnlfSkNmeGRiRlNreHNQMXJLT3BhUQ?oc=5",
+      "summary": "Aiwangers wohl wichtigstes Erbe: Wird seine Lebensgefährtin Partei-Chefin? Mittelbayerische Zeitung FW-Fraktionschef will Klarheit über Aiwangers Todesursache Staatszeitung Tod von Hubert Aiwanger: Fraktionschef der Freien Wähler fordert Klarheit über Tod von Aiwanger DIE ZEIT Ei",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Mittelbayerische Zeitung",
+      "publisher_url": "https://www.mittelbayerische.de",
+      "country": "DE",
+      "published_at": "2026-12-07T15:17:04Z",
+      "lang": "de",
+      "t": "Aiwanger最重要的遗产:他的搭档会成为党魁吗?"
     },
     {
       "title": "Kabellose Tastatur und Maus von Logitech im Set jetzt bei Amazon deutlich günstiger - Golem.de",
@@ -8092,6 +8340,19 @@
       "t": "Rockstar揭示了为什么NPC在GTA 6中如此愤怒和咄咄逼人——玩家抱怨-The Tab"
     },
     {
+      "title": "Golden Globe 2027 Nominations Revealed - ScreenRant",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUTTNKTk1paGFlY01sY3dFY2dKc2Z5akFMNmdpRXJiNmVDX0l1aWdISmc3ajk1cExUVVhLcE1GQVB5YUYtTklCU0VEaGpQQWM2U0dRVUF2clByQWpwNGpIZVRFWEdDbnVQY1Jn?oc=5",
+      "summary": "Golden Globe 2027 Nominations Revealed ScreenRant The Odyssey, The Invite and La Bola Negra lead Golden Globe 2027 nominations BBC Christopher Nolan’s The Odyssey takes command of awards season with Golden Globes surge The Guardian Golden Globes Nominations 2027: ‘The Odyssey’ Do",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "ScreenRant",
+      "publisher_url": "https://screenrant.com",
+      "country": "IN",
+      "published_at": "2026-12-07T12:55:54Z",
+      "lang": "en",
+      "t": "金球奖2027提名揭晓-ScreenRant"
+    },
+    {
       "title": "Man Utd blame Premier League for Yoro injury",
       "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
       "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
@@ -8166,6 +8427,19 @@
       "country": "CN",
       "published_at": "2026-12-07T12:52:02Z",
       "lang": "zh"
+    },
+    {
+      "title": "BVB droht Wettlauf gegen die Zeit - sport.de",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uWHF5VzltNFlWMmcxZmhVMDgwV0h4VmVfQVY4MlZTaEt6WmFGRFdpRzBHTWZmdTFub05PNFhPLXdSX3I1MUxGTmp6bjhJRVFNci15WVN0akEweGZyT0E5bnpYWUt3OHNWQjFvRTMtNG53S3AzNGc0UkxtSQ?oc=5",
+      "summary": "BVB droht Wettlauf gegen die Zeit sport.de Eklatanter Leistungsabfall: Beim BVB zählt nur der Derbysieg sportschau.de BVB-Ultras stürmten Block – Polizei äußert sich zur Gewalt auf Schalke BILD Plötzlich mittendrin! Zwei Derbysieger, mit denen niemand rechnete BVB.de Revierderby:",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "sport.de",
+      "publisher_url": "https://www.sport.de",
+      "country": "DE",
+      "published_at": "2026-12-07T12:52:00Z",
+      "lang": "de",
+      "t": "BVB威胁种族对抗时间 - sport.de"
     },
     {
       "title": "\"Wieder das Herzflimmern\": Ralph Siegels Witwe spricht über Todesursache - n-tv.de",
@@ -9679,6 +9953,18 @@
       "publisher_url": "https://www.ithome.com",
       "country": "CN",
       "published_at": "2026-12-07T11:58:41Z",
+      "lang": "zh"
+    },
+    {
+      "title": "国际乒联主席索林：混团赛制成功 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QU2lxd29tVy03anFMWmV1T3lCc1ZmdThXbjNOTWpJaXBhYmd1WEtLS3h2TkM1MmxVUW5STjFFd3RTN2JnQ082ZXR2Q2JXbGxEazZVei1qM1lCY3I1VzZseHRrMlU5ZGRmTDUzT2FadE9adWl6V21tdUlYa0hnTDA?oc=5",
+      "summary": "国际乒联主席索林：混团赛制成功 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "http://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-07T11:58:11Z",
       "lang": "zh"
     },
     {
@@ -15581,6 +15867,18 @@
       "t": "谢尔盖·布林回归谷歌AI:为何他回来-比特币基金会"
     },
     {
+      "title": "黄金储备连续25个月增加，11月增加64万盎司 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oMno0bjZoMUZRQ05jX0dlYkhaVWdnM0VnYjVJSGlsOTFkM2g3a01NSVlJWnFJdHJIOV80YUFaMFpIVXllRU4xR0JldmtGNC1nLTZnNkpNbWlORXRERWFEZw?oc=5",
+      "summary": "黄金储备连续25个月增加，11月增加64万盎司 ThePaper.cn 11月末我国外汇储备规模为33841亿美元 中国日报网 央行出手，继续狂买黄金 凤凰网财经 金价冲上3800 又回落，这金镯子还值得入手吗|央行|现货黄金_新浪新闻 新浪网 中国央行黄金储备“25连增” 报7894万盎司 Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "ThePaper.cn",
+      "publisher_url": "https://www.thepaper.cn",
+      "country": "CN",
+      "published_at": "2026-12-07T09:05:21Z",
+      "lang": "zh"
+    },
+    {
       "title": "Logging records an AI agent’s mistakes. It doesn’t stop them - InfoWorld",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaThuZjM1aE9FeF9udmc2OWk5R3E5UUVvb0N5ak4tRW54QnFyYWY0bjNhcG1kLXBpa3BXaXVVQnJKRWk3QUREY25rX2kwMjRBdFozd2FWOTdRaUprZlA2TDVKdDl5TlpaWTBvRnFydDVQZloyUG5yd2tOVTM1SnNoeXZnNnhfX1R2WjZEajc1djF5QThDXzZEQk9WOGZGem84Z1JEWmZoTQ?oc=5",
       "summary": "Logging records an AI agent’s mistakes. It doesn’t stop them InfoWorld",
@@ -21072,6 +21370,19 @@
       "country": "CN",
       "published_at": "2026-12-07T06:20:04Z",
       "lang": "zh"
+    },
+    {
+      "title": "小田原市職員を収賄容疑で逮捕 生活保護業務で便宜、２５万円受け取ったか - カナロコ",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWDQxdHNkWnl0Mmg4T2FrRVMyMDAtbzBZNVdqYUU1UjQ1SGxpam91dnA2RnpyaWNfV3BGMmJOb09OZWZQUTFfUmFrM0oxc2tfLVc3Q05VQ2VJeDJvS3FGMkFHQ00zMmN2ZXZSa1ZB?oc=5",
+      "summary": "小田原市職員を収賄容疑で逮捕 生活保護業務で便宜、２５万円受け取ったか カナロコ 小田原市職員を収賄の疑いで逮捕 “家財処分”を優先し紹介の謝礼か（FNNプライムオンライン（フジテレビ系）） Yahoo!ニュース 生活保護受給者らを特定業者に紹介し見返り得たか 小田原市職員の男を逮捕 テレ朝NEWS 生活保護受給者を業者に紹介して現金授受か 収賄容疑で市職員を逮捕 [神奈川県] 朝日新聞 収賄容疑で小田原市職員を逮捕 生活保護受給者の家財処分巡り Infoseek",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "カナロコ",
+      "publisher_url": "https://www.kanaloco.jp",
+      "country": "JP",
+      "published_at": "2026-12-07T06:20:00Z",
+      "lang": "ja",
+      "t": "被捕的织田瓦拉市的工作人员带着一百万两千五百万元 为了方便生命保护工作?"
     },
     {
       "title": "1. Bundesliga: Ein Tor-Spektakel gegen die Krise: SV Elversberg gewinnt Partie gegen VfB Stuttgart - Saarbrücker Zeitung",
@@ -29203,6 +29514,19 @@
       "country": "CN",
       "published_at": "2026-12-07T01:06:16Z",
       "lang": "zh"
+    },
+    {
+      "title": "米版凱旋門建設に和解金使用か TikTok支払いの480億円 - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOEx6M2Z5cDVfQ3JBc2hyZW8zWWVZNzQtb2JvN0ROTEJpdXRVcXFEOFlEQWtqbHdqanIwT3FUaUdjTVUydVFMd1cxQVU3QTRJOGpMU3g1SzJfdllsS1h4djdsWDN6Rm5lTHpvN2dQMExld2N3Y3BCWWJqMC1SYTFVb2stNVE4ZGRyc3fSAY8BQVVfeXFMTks1dHhiSnhpcTJSRVZBZmRQb1lFc3JOS0laUjJyUHlTQjRlbUJzS0o0S2YzQXFIWk5pblQza1QtLTd5Y0VqYWtUbG5ocmRickZPLUN3NFF6eTZoblNfUm9LVm1nb1Z4eThuVkdOTm5SUGtIb3ZQOW1xT0FjMDlCVXdFOUM2d0Q1bUF3WGUta0k?oc=5",
+      "summary": "米版凱旋門建設に和解金使用か TikTok支払いの480億円 ｄメニューニュース トランプ政権、ＴｉｋＴｏｋ和解金を凱旋門建設に投入へ＝当局筋（ロイター） Yahoo!ニュース トランプ米大統領が首都ワシントンへの設置を提案した凱旋門の模型＝6月30日撮影/Julia Demaree Nikhinson/AP CNN.co.jp トランプ米政権が建設を計画する凱旋門の模型＝6月、ワシントン（AP＝共同） - 米版凱旋門建設に和解金使用か TikTok支払いの480億円 - 写真・画像(1/1) 西日本新聞me TikTok和解金、トランプ氏が進める凱旋門",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "ｄメニューニュース",
+      "publisher_url": "https://topics.smt.docomo.ne.jp",
+      "country": "JP",
+      "published_at": "2026-12-07T01:06:00Z",
+      "lang": "ja",
+      "t": "TikTok 支付 4亿日元 - d 菜单新闻"
     },
     {
       "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
