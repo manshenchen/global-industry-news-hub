@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:31:18Z",
+  "updated_at": "2026-12-07T01:46:08Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -128,7 +128,7 @@
       "id": "2026-12-06-a6c742520e45388ef596",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T10:31:29Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T09:05:00Z",
       "latest_published_at": "2026-12-06T19:31:02Z",
       "total_article_count": 8,
@@ -247,12 +247,105 @@
       "id": "2026-12-07-26c3e0880d85beefdce5",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T20:46:07Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T19:27:00Z",
       "latest_published_at": "2026-12-06T19:29:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 2
+    },
+    {
+      "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmhUaVpwVUFnYnhmT0ZJWFBtbTM3OEp4bmtTd3BoWXp2V05tcndJVDh3TFVPUWM3WjhLcFFHZ2t5RGI0TWEwM2FURzVmU3RLbHlPTHFrdGRaSXJybnA5WUJyYW5KQUxyZWppZWFnOGpTaFFqY2RxczczMGtaOWM0QldnLURFeUxSMU1GWmRXUWU1V1VMUzhQaTRCbDJmTzJScWJncGxUbGRWTnh1WTVjeG5nN2FMd25VVzZKNnlYcF9BTi1wczVpenlsQUhVSGc4TUlzUzdIZEdsbXJJQ1ZQRXNnZVFmbC1ORk5kbi1YbmVKNnJxMzRN?oc=5",
+      "summary": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-06T08:51:45Z",
+      "lang": "en",
+      "t": "2 人工智能( AI) 芯片股票, 可以帮助你建立生命- 环球与邮件",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "AOL.com",
+        "Nasdaq",
+        "The Globe and Mail",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Globe and Mail",
+          "t": "2 人工智能( AI) 芯片股票, 可以帮助你建立生命- 环球与邮件",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmhUaVpwVUFnYnhmT0ZJWFBtbTM3OEp4bmtTd3BoWXp2V05tcndJVDh3TFVPUWM3WjhLcFFHZ2t5RGI0TWEwM2FURzVmU3RLbHlPTHFrdGRaSXJybnA5WUJyYW5KQUxyZWppZWFnOGpTaFFqY2RxczczMGtaOWM0QldnLURFeUxSMU1GWmRXUWU1V1VMUzhQaTRCbDJmTzJScWJncGxUbGRWTnh1WTVjeG5nN2FMd25VVzZKNnlYcF9BTi1wczVpenlsQUhVSGc4TUlzUzdIZEdsbXJJQ1ZQRXNnZVFmbC1ORk5kbi1YbmVKNnJxMzRN?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-06T08:51:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - AOL.com",
+          "t": "2 人工智能(AI)芯片股票,能帮助你升起终身-AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckZnLWZ4b0JldXJ3a2hNd2pScmRXbXRqQU1idERDaUlrTUdFRWRwblpiRUdCMUlYMlV1WTVwZU14bVdrWEc5bjA5STkzQnVVYUZOelFmNHdkZ01hZ0hIbDl0WC1kZ2tFekd2c3dWSmRWMWNnalpid3hULW9XS1ZlSE11NA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-06T08:50:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Yahoo Finance",
+          "t": "2 人工智能(AI) 有助于你终生成长的芯片股票-雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-06T08:50:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Nasdaq",
+          "t": "2 人工智能(AI)芯片股票,能帮助你为生-Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0pkcDEzUU9hd1JiUmlSQktSQVViZTBnNmczSWE4Zm5MUWRDOUZRZlFNMUFlRXJkSkxDN3BoOHczU3VPaU5KajRGQlpxd0VuZ2tLTjdrX2hLTHhSTmYwRU5kZVc5MFU3S1ZMU0pxZTZXUVFPcWRXTXpabVhmRU5OYUtRSl95eHdhdGVydGpaVV8tdlgyWHVPQU9xcVY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-06T08:50:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Motley Fool",
+          "t": "2 人工智能(AI)芯片股票,可以帮助你为生活而崛起——莫特利傻瓜",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-06T08:30:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-06-40021e74dd2e6a5f5633",
+      "detail_path": "data/events/2026-12-06.json",
+      "first_seen_at": "2026-12-06T09:16:17Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
+      "first_published_at": "2026-12-06T08:30:02Z",
+      "latest_published_at": "2026-12-06T08:51:45Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 3
     },
     {
       "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈 - 新华网客户端",
@@ -340,12 +433,12 @@
       "id": "2026-12-06-9460092df0060a44663e",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T07:16:05Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T04:33:58Z",
       "latest_published_at": "2026-12-06T04:53:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "我国海上风电装机容量超5000万千瓦--经济·科技 - 人民网财经",
@@ -468,91 +561,11 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T01:00:00Z",
       "latest_published_at": "2026-12-06T22:22:00Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 4
-    },
-    {
-      "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckZnLWZ4b0JldXJ3a2hNd2pScmRXbXRqQU1idERDaUlrTUdFRWRwblpiRUdCMUlYMlV1WTVwZU14bVdrWEc5bjA5STkzQnVVYUZOelFmNHdkZ01hZ0hIbDl0WC1kZ2tFekd2c3dWSmRWMWNnalpid3hULW9XS1ZlSE11NA?oc=5",
-      "summary": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life AOL.com",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "AOL.com",
-      "publisher_url": "https://www.aol.com",
-      "country": "US",
-      "published_at": "2026-12-06T08:50:02Z",
-      "lang": "en",
-      "t": "2 人工智能(AI)芯片股票,能帮助你升起终身-AOL.com",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "AOL.com",
-        "Nasdaq",
-        "The Motley Fool",
-        "Yahoo Finance"
-      ],
-      "articles": [
-        {
-          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - AOL.com",
-          "t": "2 人工智能(AI)芯片股票,能帮助你升起终身-AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckZnLWZ4b0JldXJ3a2hNd2pScmRXbXRqQU1idERDaUlrTUdFRWRwblpiRUdCMUlYMlV1WTVwZU14bVdrWEc5bjA5STkzQnVVYUZOelFmNHdkZ01hZ0hIbDl0WC1kZ2tFekd2c3dWSmRWMWNnalpid3hULW9XS1ZlSE11NA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.aol.com",
-          "published_at": "2026-12-06T08:50:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "AOL.com"
-        },
-        {
-          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Yahoo Finance",
-          "t": "2 人工智能(AI) 有助于你终生成长的芯片股票-雅虎金融",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
-          "published_at": "2026-12-06T08:50:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Nasdaq",
-          "t": "2 人工智能(AI)芯片股票,能帮助你为生-Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0pkcDEzUU9hd1JiUmlSQktSQVViZTBnNmczSWE4Zm5MUWRDOUZRZlFNMUFlRXJkSkxDN3BoOHczU3VPaU5KajRGQlpxd0VuZ2tLTjdrX2hLTHhSTmYwRU5kZVc5MFU3S1ZMU0pxZTZXUVFPcWRXTXpabVhmRU5OYUtRSl95eHdhdGVydGpaVV8tdlgyWHVPQU9xcVY?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nasdaq.com",
-          "published_at": "2026-12-06T08:50:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Nasdaq"
-        },
-        {
-          "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Motley Fool",
-          "t": "2 人工智能(AI)芯片股票,可以帮助你为生活而崛起——莫特利傻瓜",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.fool.com",
-          "published_at": "2026-12-06T08:30:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Motley Fool"
-        }
-      ],
-      "id": "2026-12-06-40021e74dd2e6a5f5633",
-      "detail_path": "data/events/2026-12-06.json",
-      "first_seen_at": "2026-12-06T09:16:17Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
-      "first_published_at": "2026-12-06T08:30:02Z",
-      "latest_published_at": "2026-12-06T08:50:02Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
       "rank": 5
     },
     {
@@ -628,7 +641,7 @@
       "id": "2026-12-06-cf3a7b8d3e8cabad05c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T02:53:26Z",
       "latest_published_at": "2026-12-06T05:54:21Z",
       "total_article_count": 4,
@@ -695,7 +708,7 @@
       "id": "2026-12-07-bbcdf17dfff0d633add1",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T01:16:15Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T22:19:22Z",
       "latest_published_at": "2026-12-07T00:04:00Z",
       "total_article_count": 3,
@@ -703,9 +716,76 @@
       "rank": 7
     },
     {
+      "title": "特朗普敦促美联储大幅降息 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56UzFTR3k3R2haNWsyX3FDSTE5blRQWEtzckZzSHoxQWNUekhCV0ZIMGZJM2NLWGRtalhRNXNVZ29NbVU3NWIyTHdaOVdKS1Uw?oc=5",
+      "summary": "特朗普敦促美联储大幅降息 凤凰网 特朗普指责美联储利率过高，呼吁大幅降息 新浪网 存储芯片走强！SK海力士、三星电子涨超2%，特朗普喊话美联储赶紧大幅降息 Sohu 前以太坊基金会成员Binji澄清普通钱包内ETH和代币资产不受BN254风险影响 富途牛牛 特朗普非农前夕再催美联储降息 炮轰FED患有“通胀焦虑” 财联社",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "凤凰网",
+      "publisher_url": "https://finance.ifeng.com",
+      "country": "CN",
+      "published_at": "2026-12-06T23:47:40Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "凤凰网",
+        "央广网",
+        "央视网"
+      ],
+      "articles": [
+        {
+          "title": "特朗普敦促美联储大幅降息 - 凤凰网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56UzFTR3k3R2haNWsyX3FDSTE5blRQWEtzckZzSHoxQWNUekhCV0ZIMGZJM2NLWGRtalhRNXNVZ29NbVU3NWIyTHdaOVdKS1Uw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.ifeng.com",
+          "published_at": "2026-12-06T23:47:40Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "凤凰网"
+        },
+        {
+          "title": "特朗普敦促美联储大幅降息 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aWjhVMzFjT1ZUWU5VRWs3VVZMTTlFbEhtQ2VMbmR4UlRiLU9vZG1nZ2dfV1NJcnl0Y0J1akhHMTFRMXJ0a1FqbnRPbkhoS203ZVdfTE1JSlVPMUczN3VEOHZHQWNtekd4aWRaVFBpZUxjbGt6bTdVOA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-06T16:10:52Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央视网"
+        },
+        {
+          "title": "特朗普敦促美联储大幅降息 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRcjRHTnViUWpOaC13Xzg0VUVTU3pBcVVKY1JrUjVoVDdCckFPTXFFTEpyVWl6UTVGRWs0dXRCMV95ODhFMHVZYmN3MXcwdUtWbTl0dkxiY2IzMlc3UnBnLUVlRU80X1NY?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cnr.cn",
+          "published_at": "2026-12-06T16:01:13Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广网"
+        }
+      ],
+      "id": "2026-12-07-f3b9217ebbdbf866734d",
+      "detail_path": "data/events/2026-12-07.json",
+      "first_seen_at": "2026-12-07T01:46:08Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
+      "first_published_at": "2026-12-06T16:01:13Z",
+      "latest_published_at": "2026-12-06T23:47:40Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 8
+    },
+    {
       "title": "美国证券交易所新增隔夜交易时段 每日交易时间延至23小时 - 央广网",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9od21Xek5TN3dJZ2JiZ0RuTkVmY0RhRnJpM2hpZENOV2ZtaHlPSUVTSEZQVV8wdkxkMzNBZEpLVXFOU0VWZk5sTF9DV2Ixai1KZS1jajlENmV2dEtoN3NBQmE1MHJEU1l2?oc=5",
-      "summary": "美国证券交易所新增隔夜交易时段 每日交易时间延至23小时 央广网 股民要“睡不好觉了”？美股今起开启“通宵”模式，与A股重合3.5小时 新浪财经 今日10点，纳斯达克等开启23小时交易，影响几何？ 凤凰网 剑指亚洲市场！美股即将开启23小时交易时代，流动性风险待解 ThePaper.cn 投资界24h | 今天起，美股开始通宵了；MiniMax闫俊杰登台分享；江苏70亿并购基金成立 投资界",
+      "summary": "美国证券交易所新增隔夜交易时段 每日交易时间延至23小时 央广网 23:15:55【美股下周进入“23小时交易”时代：北京时间上午10时新增交易时段 22:30常规开盘不变】 财联社 股民要“睡不好觉了”？美股今起开启“通宵”模式，与A股重合3.5小时 新浪财经 证券时报：美国纳斯达克等开启“23/5”交易，全球交易所为何竞相加时 ThePaper.cn 美股“通宵交易”倒计时，亚洲资金成争夺焦点；英伟达推迟提交10-Q报告，市值跌穿“黄仁勋复职时点”；美联储下周加息几成定局，2027年加息预期降温；比特币跌破45000美元 | 一周国际财经 凤凰网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "央广网",
@@ -762,12 +842,12 @@
       "id": "2026-12-07-713d386409847b09bec6",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T23:46:11Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T20:14:41Z",
       "latest_published_at": "2026-12-06T23:37:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "伊朗外长：若美国满足伊方要求，霍尔木兹海峡将立即开放 - 上观新闻",
@@ -829,12 +909,12 @@
       "id": "2026-12-07-9bcb800d06e5501d6aa7",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T23:46:11Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T20:52:23Z",
       "latest_published_at": "2026-12-06T22:14:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "AI can be new beginning for science, say Nobel medicine laureates - Phys.org",
@@ -896,12 +976,12 @@
       "id": "2026-12-07-77c602744cd69ddb7702",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T22:15:58Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T16:29:39Z",
       "latest_published_at": "2026-12-06T20:29:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 - Yahoo Finance",
@@ -963,12 +1043,12 @@
       "id": "2026-12-07-3a3d1eff7d3451a29161",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T21:01:23Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T20:00:02Z",
       "latest_published_at": "2026-12-06T20:20:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "驻冲绳美军士兵涉嫌酒驾被逮捕 - 共同网",
@@ -1030,12 +1110,12 @@
       "id": "2026-12-07-af93204d90c05e915c13",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T20:46:07Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T10:01:00Z",
       "latest_published_at": "2026-12-06T19:23:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears - Bitcoin Magazine",
@@ -1097,12 +1177,12 @@
       "id": "2026-12-07-ec0a778af93da9a2827b",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T18:16:16Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T05:00:38Z",
       "latest_published_at": "2026-12-06T18:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "梅德韦杰夫再次当选统一俄罗斯党主席 - 央广网",
@@ -1164,12 +1244,12 @@
       "id": "2026-12-07-5ae0d8e1e62a34b8f1a9",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T23:01:28Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T13:08:26Z",
       "latest_published_at": "2026-12-06T16:54:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "What Should AI Guardrails Look Like? A Guide to the Proposals - Bloomberg",
@@ -1231,12 +1311,12 @@
       "id": "2026-12-07-551e78cf386c3f2f6f6e",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T22:15:58Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T16:00:00Z",
       "latest_published_at": "2026-12-06T16:00:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt - tagesschau.de",
@@ -1298,12 +1378,12 @@
       "id": "2026-12-07-077ecee224dfa18b89ed",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T16:45:57Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T13:54:16Z",
       "latest_published_at": "2026-12-06T15:57:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "民调：美国人对美军信心跌至新低 - 商洛之窗",
@@ -1365,12 +1445,12 @@
       "id": "2026-12-07-2cfa045785b11255f366",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T22:15:58Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T14:14:00Z",
       "latest_published_at": "2026-12-06T15:20:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Vor Revierderby: Schlägerei zwischen Schalke- und BVB-Fans - sportschau.de",
@@ -1432,12 +1512,12 @@
       "id": "2026-12-07-25a3fd0430f07216de4a",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T19:16:16Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T14:18:42Z",
       "latest_published_at": "2026-12-06T18:30:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "巴菲特长子：父亲已下葬，葬礼规模较小，其三个孩子和妹妹出席 - 观察者网",
@@ -1499,246 +1579,11 @@
       "id": "2026-12-07-4e5ac5830e373414d60d",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T19:16:16Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
+      "last_ranked_at": "2026-12-07T01:46:08Z",
       "first_published_at": "2026-12-06T05:06:00Z",
       "latest_published_at": "2026-12-06T12:57:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Chattanooga Times Free Press",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzVxNEVDblVuVEtRWUlQbmM2RWR3cU9fdFhHN1J4M3VVNEFVY2RMR2J0a1ZObkplc0hMMzQzVk5mWEJvdDd4MEYyOHFYaUFRWkYzZ0plRDZNMnFZcUFSY3FRQXdCU3RHU2gzbVVQU2IyS2tRQzBIUk1UVlhtSDlERzc5UUw3N0o4dWVqdldZLUhEUHZlZjhPUW9tQk84Z1NSdldUdHE0MjkzMnZhZkN3alNVUGFXV3J4Y1Uza2JjUDZqVGxKblB5b2tUdTZPMW1pN3BHX3NKYXNLU0o4UXVv?oc=5",
-      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online Chattanooga Times Free Press",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Chattanooga Times Free Press",
-      "publisher_url": "https://www.timesfreepress.com",
-      "country": "US",
-      "published_at": "2026-12-06T08:29:46Z",
-      "lang": "en",
-      "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点——Chattanooga Times Free Press",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Chattanooga Times Free Press",
-        "CityNews Ottawa",
-        "TelegraphHerald.com"
-      ],
-      "articles": [
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Chattanooga Times Free Press",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点——Chattanooga Times Free Press",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzVxNEVDblVuVEtRWUlQbmM2RWR3cU9fdFhHN1J4M3VVNEFVY2RMR2J0a1ZObkplc0hMMzQzVk5mWEJvdDd4MEYyOHFYaUFRWkYzZ0plRDZNMnFZcUFSY3FRQXdCU3RHU2gzbVVQU2IyS2tRQzBIUk1UVlhtSDlERzc5UUw3N0o4dWVqdldZLUhEUHZlZjhPUW9tQk84Z1NSdldUdHE0MjkzMnZhZkN3alNVUGFXV3J4Y1Uza2JjUDZqVGxKblB5b2tUdTZPMW1pN3BHX3NKYXNLU0o4UXVv?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.timesfreepress.com",
-          "published_at": "2026-12-06T08:29:46Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Chattanooga Times Free Press"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - TelegraphHerald.com",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点-Telegraph Herald.com",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFFQSHVhWlYteTFLTEVrel8wbk1kcGRDUjFNWHdzT0NHc0RqcUNWdEt1MWFjVW5WOXFfc0R6algzbUNNY0pmY3dEVGt5NXRJWW03SzJRQS02ckVBbzZEb1FndWVBcVp3eWRwLXZHREtuZEF6MkJnMU5vVm9OckMtXzJUVHl3V3M2WFh5TzFrZ3N0SllSTzdsX054TEwzbjJwV2Rj?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.telegraphherald.com",
-          "published_at": "2026-12-06T06:30:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "TelegraphHerald.com"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - CityNews Ottawa",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方法的弱点 - CityNews Wantawa",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTWM2Q21DT3NZM1Q3NXM2QnE4SGNxYWt2Q25Hc3FiaW5fNkNFZkRzWEQyRndXUGR3MjI5eVJyQVUwZTZJX1B2cmI2LUlmSnBNamNXc3Foa0o5Q0JZeW5zOVlpNUZCcEhIUlF2UEJxZ1g0N3RpamR0WXo5N2xpbmZVeXFwUjhDRmMxdHY4UjdNY2l2UmFaUThWa0dLQm9kQjQzWlVvU3p3T3I0NDBIRVF3NkswTnZpZFE0STc3dHFlbUNMQWcxU0tzMjV5bjY2clczekE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://ottawa.citynews.ca",
-          "published_at": "2026-12-06T02:11:48Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "CityNews Ottawa"
-        },
-        {
-          "title": "AI models from Anthropic, OpenAI find weaknesses in how data is protected online - The Korea Times",
-          "t": "来自Anthropic的AI模型,OpenAI发现数据如何在线保护的弱点-韩国时报",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmhfUzRZMXFYUU1rRzl5V1hOdlpiWmd1eXdyNHNQS0xyLTRsSUZ0YWViMEx0c054YUZGUnc0S1ZfTlVpcERhUjdQdzRNZHVTY0drWks5SXBYQm1QZG1tOGRfckozSDRVT3BUblZPME5heTJjOXJJTnAtVWhVUmZLalR2Tm42UUVhYkVad0pPa0RwLUdFZjFKSXkwNms5RFpseVJwb1FKRzMzdzNlSFlxUWh5WDhrb3Z5cEFuX3pFLWpPaW9ZNHfSAcYBQVVfeXFMTlJoX1M0WTFxWFFNa0c5eVdYTnZaYlpndXl3cjRzUEtMci00bElGdGFlYjBMdHNOeGFGRlJ3NEtWX05VaXBEYVI3UHc0TWR1U2NHa1pLOUlwWEJtUGRtbThkX3JKM0g0VU9wVG5WTzBOYXkyYzlySU5wLVVoVVJmS2pUdk5uNlFFYWJFWndKT2tEcC1HRWYxSkl5MDZrOURabHlScG9RSkczM3czZUhZcVFoeVg4a292eXBBbl96RS1qT2lvWTR3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.koreatimes.co.kr",
-          "published_at": "2026-12-06T01:17:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Korea Times"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Seattle Times",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在网上保护方式的弱点 - 西雅图时报",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGJ5Tm1TOFI3aUpSQ21XclRraGpOUmJQRGVrRFlUc1B1SEFnMXRIWHY1WWJUdE9pU0lJQ1FHSk9Ia1NKczlIY2xmMUVIekhrbXRIYmxtWWFldzhuaXgtdDBybTZVd0ROc3VWWFBFNGZKcWhCM3ZjWWR0UTlwVFZZTzFxYkZSVFFqTWFxN1pBMmN4d0tRbzZxV29DdjdUWlRId3EwXzNYb3BxS2NhdkFKcnJfakwwa2hhNzMwd0EwYjdWNXh5emxHbXB1WjZweTJZT3c?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.seattletimes.com",
-          "published_at": "2026-12-05T22:53:20Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Seattle Times"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - CityNews Montreal",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在网上保护方式的弱点-CityNews Montreal",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYnlHeDFMMkhoMnpSbnloVGpPTmc0dUJrS1lXVzhVNDlSbE1WTUdjTDlScHk4QmdHRjA3UGZXTVF5MDVWamVpcUlVYjczWmJmTERHb2pjY1ZCZzlNNlMxbjdtUEhIdW5RZ3ZrdEF5cGRzRTVkR1lTV1F4aGZOT01ld2JKS3BwUU5Wb0dxc1BleGNuTXVJRmhfdVZ1eFlSMW55c0tQYy00akZ3ZU13YkZJYmJ2UmpCWjZoV29QenFtRlVHMGd0dDR2aFN1cDc2eUNXeDNLYw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://montreal.citynews.ca",
-          "published_at": "2026-12-05T22:22:59Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "CityNews Montreal"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - MySA",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方式的弱点 - MySA",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkd2ajg2VUQ0TlE4dnRKaFRlQ3JRWU43QXVDU2NfLW0tWTlZclUySENLZUZHSER4dXFyMWlBOEM4S2M5aDBGS21YSzRxVVFTT1lhRHdZc1BHcWhZdGM1YmhlRzFHZVJwcGJIVk0wdk9JbU5RaTlpRG5QVXRDeHpMV0ZPeGkzcmhrM2ZkWUpUTWRQY25JYUhlcl85blFfWTBYb3c?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.mysanantonio.com",
-          "published_at": "2026-12-05T21:59:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "MySA"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点 - AP新闻",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://apnews.com",
-          "published_at": "2026-12-05T21:39:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Associated Press"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - BNN Bloomberg",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点 - BNN Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaFdEaTRhNWNRWThmX0llS3NlYjBpdXVsN1hZVVo0OGtBZ2Z1NjY4RnRnRVk5b1haTUh5WEVpWjBrcC1KUHlGVGVrNW9jSzR3V19uOEhxT3o3U3prenpteDJsQ1ptYlNCalMxLWxXb1gyTWoySjlOTFd5eFp0bmROaUNyLS1BM0lMVmQ0RmF4VmhQQk9jTmtVMGdUeFVMNDhBVEFoSUpfWHRqQjB0ZzBJX2FONU5wemU4SzBGaDJVTTJGbnkxdDJqVldDemp1NFNNbVZJTEc3em9IM2VmUXVsM2ZjOVVNRjM1SGtEX2F3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bnnbloomberg.ca",
-          "published_at": "2026-12-05T21:35:09Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "BNN Bloomberg"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点 - Killeen Daily Herald",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWk96UV9HNUVYY095NXZVOWpSMkF2SG43bEtEeGNwNTJPcXpnMzlabTA5U1FwbkM2RWZmbFRUNmdOeDhjamt4cHUxVERYM215VkVpaGNGQXNYeGdhZmpfbXZNNm8tYkNkVTgyNTVHZDM3RjlkUURLQ0hiZklyQUFFakRDa0RCc3l3enRXREsxUWJvWnRSTXRNcG9EU0hwYm1BQlhRSVZuR2ZXUWU3OU9kUDNrZzRGVmxtblpGMDFtV1hNZk5HVk10UTFmNUNrM0FTanRyTUprWXpKSnQ5NTJlMi1MeVNBbVM4WTlOSG9zRXNPWU1B?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://kdhnews.com",
-          "published_at": "2026-12-05T21:25:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Killeen Daily Herald"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - chronicleonline.com",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式存在缺陷 - listyleonline.com",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSHdnc3BfRUdwQl9uMFZPUklqak9weUc5VzhDRTcxekZkTjAzN3hTMnFXVDFMVG1Lb0Vlb0FXaG10OFBHT1QtQ3pmR0F5bzRzbEktYm14OVV2Y1RZV0NrWU80allfTjBEcG5nd3N1b2dsX2V4OU1JaGRqY3o5WkdwOVZNb2F1aG1yVlRITFVubjFMeTI3bndyakxGaEFVSnpDWGV6YXlXNjJqZC1tU0doeEdhaURJVHMyWndNOUxPUElodW9BcHNyd2hXQnhTYTg2YlJDTFJwUXN0dWFWdzByZm9HNlRQUlIzMTRMVWY3ZGt0TnBhcUdZVXF2Tjh2cjBVajRHMDhhUQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.chronicleonline.com",
-          "published_at": "2026-12-05T21:25:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "chronicleonline.com"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在网上保护方式的弱点 - 爱达荷州杂志",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOR2NDVE5nZjhWS0c4aVNITEdQRDdnS2lFSG5SYXNJQTJONG5EWXhBQW5raFBlRDRMQWVNbElBNzV0ajlsNXJJb25hc2ZFYnVXam54aVZzM0N2eHduNjhEblFUaGlmYWpWdF9IS285OWRiRTdkN3VHVExZcjluMFd0ZENzeEM3MlYwaGoyRzkxd0NKRkxSZXc2anZRZ0xfZExFMUxLTkZybGYzdHVsV3JmUXp4a1VQYlNKZGZTSVV6MWxQSUFSTC10NWxOMFRVOHh3azRwVktfZUd5dV9Pc0V4ZTNfbzJBb2xLM2xScnFZc1ZKSDFoRU9DNnNfX1JZR1F2VEdNRVVqejk?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "http://www.idahostatejournal.com",
-          "published_at": "2026-12-05T21:25:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Idaho State Journal"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Ottumwa Courier",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方式的弱点 - Ottumwa Courier",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQdjhyMWpOUW5OWS1SNndLSkM3LXh6djk0Tm54WEw5aTZLTWNSc3VTdEZfN3c0TnM1bFMzQ1pvRm9TNFRVXzFiRFFwTGZDNHJfMlN2cVFVVUtEajJlTW4xQy15aW9KakMyWDJOYnhZQTZ5N2JDbW5JcVpsWlctZVBTLTlicE4zUUpRaFNSWFlsX3hqV1FSS2RaM1I5WG5XaF8zQWJDLUtSYk91akFnSFhTTVRmSGVaODRjcjJIUXVHTVpfX1RRQnROSEUwQ2ZWNE84eWZXUTY4WXoyVW0zZmZKOUFmZ0NMQ1RZUWdqTVlkZFM4VUZYMVhPQ0pIak9nSFdodzB6RUVacEk5ODVm?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.ottumwacourier.com",
-          "published_at": "2026-12-05T21:25:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Ottumwa Courier"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Bozeman Daily Chronicle",
-          "t": "来自Anthropic和OpenAI的AI模型发现了数据在线保护方式的一些弱点 - Bozeman Daily Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU0o0R0pTRHBzRzZORWJ6dHE3UDVWNWdKaEgtbFlLS1JsLWxPd1Bsc3Y1dzZWSDdSQ0N6ZHBkckNOV1NxQm1KYnhSbjlyQUZ4WkpTZHJBWm9FTGRBZmIxbTNZYzZ6by1pdW56Y3dOS0VYUzZqUkxGVHpMejg0R2txd2pPTWFNWUd1OWhkd213bUZfVWltUkcweks5TDQwOGVzV3lraFUyV21WZndfRndsejdtYUt6ZkNmNEsxSXItSXNPZzAxNS1JYUtUOHVyYXFqWlo5QUdfcVRlUnlaNndOQzdSTVA4Uy11VjJWUm05eGR5aEVYRFpVanR3Z01YaFpjNGRxZFAwNFlaREZaWUFv?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bozemandailychronicle.com",
-          "published_at": "2026-12-05T21:25:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bozeman Daily Chronicle"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - News4JAX",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方法的弱点 - News4JAX",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTlRiQWVmMnl6TzNHRTBrQUJPYnZxeXRXYzBZejNwelJnM2ZROVFXUTZuYzg2eEN2aDB3MFUxRTd0aTVoWVVxZ016SER3bVdLbWVhdFgtN0luX2RBNUdZOW56RzRqNUhXRlowYnd3UzBtc09PRFloVGNaeHl5emoxb2w0NjFROVlia0lBRGFLYU9qTkdsc2I2d2U5WmtLU1d4UG1wVGpTdGlfRkQ4R19VMGdWdlNUVXJuWnJPTmdKTGZCVVFyYzlpYVpMUEIxaVpHTlduYXBIQ3dOM2M?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.news4jax.com",
-          "published_at": "2026-12-05T21:25:24Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "News4JAX"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些在线数据保护方法的弱点 - Audacy",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdfWjhJbk1wLWRRd0hRQ1A5aWlVX3AyUVVMVVRUTkg3MU9qUWgwTWRKaXE4TFZ4THhCczNzVzd0cXVwdzdrWWpLek8xbFVxMGtjR0hGMUc4eWZjUXY5S3c4MkVieW5BREVQSFRmcG53SUJLRnlLbnJUaEZqVkhMTDNzX2Q2QXVTdzljeGF6ZjJRX2c0LWJTQ1Izb0VtRWQ0MFlqYTVMREdxY09OX2N0ek1Pb0hocnAxODJLVDY1UnBaZVluckZiNGZ6aWtvMnNvbHd5NWZLWWQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.audacy.com",
-          "published_at": "2026-12-05T21:25:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Audacy"
-        },
-        {
-          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Santa Fe New Mexican",
-          "t": "来自Anthropic和OpenAI的AI模型发现一些数据在线保护方式的弱点——Santa Fe New Mexican",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQldhelpkWlJ0cm5ZZlB4UjBKTm1fOXF3VWF6M2J2UnVpQmZndGQ3RnNfNlhxS2dGSFo4LXFFLXBrSkVrNlk5ajFPR1pqNThEbTNYYXlFQkNpSlpzMGJON0hRNlpITUhNekV6VExCMzNmM1VxSlFMMGlwRHVncWUyd1BzTEpIUmVyLTE5QnYybjhXZTNIdXJidWJ6WVBFLXBscEdFVnVEMlYtY09jMXRJVTVjTFlJb3VWTmgtcVhzSGszejdNbzY0a05Sek5ZVkhKN0V0b0Z2c1N1TjMxZ1VXeDdqOHkxR0VPMW1JYzl1ZlQyM2tualNiY0lPRHl4Zw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.santafenewmexican.com",
-          "published_at": "2026-12-05T21:25:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Santa Fe New Mexican"
-        }
-      ],
-      "id": "2026-12-06-147943adee2b1075207a",
-      "detail_path": "data/events/2026-12-06.json",
-      "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-07T01:31:18Z",
-      "first_published_at": "2026-12-05T21:25:00Z",
-      "latest_published_at": "2026-12-06T08:29:46Z",
-      "total_article_count": 17,
-      "total_source_count": 17,
       "rank": 20
     }
   ]
