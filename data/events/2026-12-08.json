@@ -63,12 +63,12 @@
       "id": "2026-12-08-d839230b3d48f81c61e8",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T16:01:41Z",
-      "last_ranked_at": "2026-12-07T18:31:21Z",
+      "last_ranked_at": "2026-12-07T18:46:09Z",
       "first_published_at": "2026-12-07T14:50:45Z",
       "latest_published_at": "2026-12-07T18:08:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-08-d0c64504cf9de65cc0bd": {
       "title": "美军称坠毁F-16系遭美军飞机误击-欧时大参–欧时网 - 欧洲时报",
@@ -198,13 +198,93 @@
       "id": "2026-12-08-da0cb447dd7457d5d858",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T17:46:14Z",
-      "last_ranked_at": "2026-12-07T18:31:21Z",
+      "last_ranked_at": "2026-12-07T18:46:09Z",
       "first_published_at": "2026-12-07T13:43:25Z",
       "latest_published_at": "2026-12-07T17:33:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
+    },
+    "2026-12-08-de655f664f8e068f512c": {
+      "title": "韩国LG新能源公司遭网络攻击，暂停全球生产 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZVNrTzFRNWczaGN5M2g2MzdzbUxNUy1uaGhueEFOTUZta3oyVG56Y3R1RkJwUGdWNE1jSnV0UWhybGZyVWhEbXd2MHlaMUl0Z21HZkVpQ2ZKemZ4djZMcw?oc=5",
+      "summary": "韩国LG新能源公司遭网络攻击，暂停全球生产 ThePaper.cn 韩国LG新能源公司因遭网络攻击全面暂停生产活动，韩媒：实属罕见 凤凰网 韩国电池巨头突遭网络攻击 全球15个生产基地一度停产 驱动之家 LG新能源网安事件发酵：IT服务企业LG CNS反馈关联公司云PC环境疑遭入侵 Sohu 网络攻击接连冲击全球企业迫使LG新能源暂停生产、日本最大IPO推迟_7x24快讯_新浪财经 手机新浪网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "ThePaper.cn",
+      "publisher_url": "https://www.thepaper.cn",
+      "country": "CN",
+      "published_at": "2026-12-07T07:09:21Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "上观新闻",
+        "中国宁波网",
+        "央广网"
+      ],
+      "articles": [
+        {
+          "title": "韩国LG新能源公司遭网络攻击，暂停全球生产 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZVNrTzFRNWczaGN5M2g2MzdzbUxNUy1uaGhueEFOTUZta3oyVG56Y3R1RkJwUGdWNE1jSnV0UWhybGZyVWhEbXd2MHlaMUl0Z21HZkVpQ2ZKemZ4djZMcw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-07T07:09:21Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "韩国LG新能源公司遭网络攻击暂停全球生产-新闻中心 - 中国宁波网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNXdubHZ4dHBpNlpnLWk5dURWVnNjWEhKQy1nSFJUNFV6Q18zakFQd3dPYW9OWlFYbEZEOG5rOTc3NzVsZXhYVHF2bHdNTlVYSFIxR3NqR0JlVUZOVHMtb2gzYzkzTGt0?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://news.cnnb.com.cn",
+          "published_at": "2026-12-07T06:36:08Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国宁波网"
+        },
+        {
+          "title": "韩国LG新能源公司遭网络攻击 暂停全球生产 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94dEtHLXEwS1BVendpdDRSUFBGbnFvMkRXX2kzT3dlYUxkdjBzcG1xSWRvaHRINC04cXd2RlZfaVBEbUF6eDlWeEFYVzRHTzFiVzlJckJDSlduT01LNUZWM2JlaHJobS1fQmVZR1Q2SQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cnr.cn",
+          "published_at": "2026-12-07T06:28:34Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广网"
+        },
+        {
+          "title": "韩国LG新能源公司遭网络攻击，暂停全球生产 - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FdGNQRVl6dUFVaEdZRWoxRnBvalJqdGFJME1sV1lEZUFYNG9JZ2RLUzRHbzluX1ljSmJyY25DQ3hOQnVldHpPV0xJNGhoZzlTVkV1ZFZWZ3gtUQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-07T06:24:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "上观新闻"
+        }
+      ],
+      "id": "2026-12-08-de655f664f8e068f512c",
+      "detail_path": "data/events/2026-12-08.json",
+      "first_seen_at": "2026-12-07T18:46:09Z",
+      "last_ranked_at": "2026-12-07T18:46:09Z",
+      "first_published_at": "2026-12-07T06:24:00Z",
+      "latest_published_at": "2026-12-07T07:09:21Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-07T18:31:21Z"
+  "updated_at": "2026-12-07T18:46:09Z"
 }
