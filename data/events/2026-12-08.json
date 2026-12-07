@@ -63,7 +63,7 @@
       "id": "2026-12-08-d839230b3d48f81c61e8",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T16:01:41Z",
-      "last_ranked_at": "2026-12-07T21:16:24Z",
+      "last_ranked_at": "2026-12-07T21:31:18Z",
       "first_published_at": "2026-12-07T14:50:45Z",
       "latest_published_at": "2026-12-07T18:08:42Z",
       "total_article_count": 3,
@@ -198,7 +198,7 @@
       "id": "2026-12-08-da0cb447dd7457d5d858",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T17:46:14Z",
-      "last_ranked_at": "2026-12-07T21:16:24Z",
+      "last_ranked_at": "2026-12-07T21:31:18Z",
       "first_published_at": "2026-12-07T13:43:25Z",
       "latest_published_at": "2026-12-07T17:33:27Z",
       "total_article_count": 3,
@@ -278,7 +278,7 @@
       "id": "2026-12-08-de655f664f8e068f512c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T18:46:09Z",
-      "last_ranked_at": "2026-12-07T21:16:24Z",
+      "last_ranked_at": "2026-12-07T21:31:18Z",
       "first_published_at": "2026-12-07T06:24:00Z",
       "latest_published_at": "2026-12-07T07:09:21Z",
       "total_article_count": 4,
@@ -345,7 +345,7 @@
       "id": "2026-12-08-cc201c2b3c1b787b9c02",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T19:35:29Z",
-      "last_ranked_at": "2026-12-07T21:16:24Z",
+      "last_ranked_at": "2026-12-07T21:31:18Z",
       "first_published_at": "2026-12-07T17:55:45Z",
       "latest_published_at": "2026-12-07T18:34:17Z",
       "total_article_count": 3,
@@ -364,12 +364,13 @@
       "published_at": "2026-12-07T18:47:20Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "ThePaper.cn",
         "中华网",
         "凤凰网",
+        "新华网",
         "新浪财经_金融信息服务商"
       ],
       "articles": [
@@ -396,6 +397,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "中华网"
+        },
+        {
+          "title": "巴特尔同志任自然资源部党组书记 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT25GSGZfWk1qVUU4ME1YV2ptLVF6QS1ab1V4Y0hsYmlKdUJRcExGYUg0V09WZlU2b2k4aDhYenBNcWdyZnJOSWN6d1pyVlRTbHY4bUNrTnUxZTd4bGh3cDQ4Z1p3ZTBSaUM1bFlLZEdSWFl3bXBaYkk1NmR2Qi1ONU5Rbw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-07T13:20:44Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
         },
         {
           "title": "巴特尔任自然资源部党组书记 - 凤凰网",
@@ -425,13 +438,13 @@
       "id": "2026-12-08-dfa7b02a39fafd3585d7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T19:46:16Z",
-      "last_ranked_at": "2026-12-07T21:16:24Z",
+      "last_ranked_at": "2026-12-07T21:31:18Z",
       "first_published_at": "2026-12-07T12:28:29Z",
       "latest_published_at": "2026-12-07T18:47:20Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 7
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 4
     }
   },
-  "updated_at": "2026-12-07T21:16:24Z"
+  "updated_at": "2026-12-07T21:31:18Z"
 }
