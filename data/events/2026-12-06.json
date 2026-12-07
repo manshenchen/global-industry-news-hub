@@ -528,7 +528,7 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-07T01:01:28Z",
+      "last_ranked_at": "2026-12-07T01:16:15Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-06T08:29:46Z",
       "total_article_count": 17,
@@ -1445,25 +1445,38 @@
       "rank": 10
     },
     "2026-12-06-99bd3218496bd7c24409": {
-      "title": "我国海上风电装机容量超5000万千瓦 - 人民日报",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DOFpLWERibEc5a2ZPY3lOd3d3VlpodWZqM2RRcWJRekpKTnUySTcza1YyTmJhUFZxWGF4eXZtMVRvMkwwTExYQ3Uyd3FYV0EzM19HTXdXNzhkblBuZ29pSE5adEQ1ZDdlUk4yLTRPQWFmQV9VRS1CaVl0R2pIaDA?oc=5",
-      "summary": "我国海上风电装机容量超5000万千瓦 人民日报 中国海上风电占全球一半以上 年发电量突破1000亿度 驱动之家 我国在建离岸最远海风项目完成首台吊装 Sohu 深水超深水领域成为全球油气储产量增长的核心阵地 星岛环球网 海上风电装机破5000 万千瓦，相当于天津全社会用电量|国家能源局|海上风电_新浪新闻 新浪网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "人民日报",
-      "publisher_url": "http://paper.people.com.cn",
+      "title": "我国海上风电装机容量超5000万千瓦--经济·科技 - 人民网财经",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pelhneFY0S0pJUmRoNU1WOG0yemdHUnJ4X2Jnb3VONUQyYlgwNVBoRk1ESkxLTTEyMjF1WGx4cmRZcVdhV09nczltUUFyM1lPYTNZYjFfNmJzNG9mYVRpRzJRTndJbnVLYUlXSjVn?oc=5",
+      "summary": "我国海上风电装机容量超5000万千瓦--经济·科技 人民网财经 我国海上风电装机容量超5000万千瓦 中国共产党新闻网 中国海上风电占全球一半以上 年发电量突破1000亿度 驱动之家 走向深远海 Sohu 深水超深水领域成为全球油气储产量增长的核心阵地 星岛环球网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "人民网财经",
+      "publisher_url": "http://finance.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-06T22:19:22Z",
+      "published_at": "2026-12-06T22:22:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国科技网",
         "人民日报",
+        "人民网财经",
         "新华网"
       ],
       "articles": [
+        {
+          "title": "我国海上风电装机容量超5000万千瓦--经济·科技 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pelhneFY0S0pJUmRoNU1WOG0yemdHUnJ4X2Jnb3VONUQyYlgwNVBoRk1ESkxLTTEyMjF1WGx4cmRZcVdhV09nczltUUFyM1lPYTNZYjFfNmJzNG9mYVRpRzJRTndJbnVLYUlXSjVn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-06T22:22:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
         {
           "title": "我国海上风电装机容量超5000万千瓦 - 人民日报",
           "t": "",
@@ -1552,12 +1565,12 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-07T01:01:28Z",
+      "last_ranked_at": "2026-12-07T01:16:15Z",
       "first_published_at": "2026-12-06T01:00:00Z",
-      "latest_published_at": "2026-12-06T22:19:22Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
-      "rank": 9
+      "latest_published_at": "2026-12-06T22:22:00Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 4
     },
     "2026-12-06-161a8d04bcddd7b02114": {
       "title": "松本人志、待望の復帰 壮絶だった入院生活を回顧「毎日が地獄」 - 産経ニュース",
@@ -2021,7 +2034,7 @@
       "id": "2026-12-06-cf3a7b8d3e8cabad05c6",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T05:46:05Z",
-      "last_ranked_at": "2026-12-07T01:01:28Z",
+      "last_ranked_at": "2026-12-07T01:16:15Z",
       "first_published_at": "2026-12-06T02:53:26Z",
       "latest_published_at": "2026-12-06T05:54:21Z",
       "total_article_count": 4,
@@ -2328,12 +2341,12 @@
       "id": "2026-12-06-9460092df0060a44663e",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T07:16:05Z",
-      "last_ranked_at": "2026-12-07T01:01:28Z",
+      "last_ranked_at": "2026-12-07T01:16:15Z",
       "first_published_at": "2026-12-06T04:33:58Z",
       "latest_published_at": "2026-12-06T04:53:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
+      "rank": 3
     },
     "2026-12-06-6baee860018c74f278c4": {
       "title": "知情人士：初步迹象显示美军误击己方F-16战机 - 央视网",
@@ -2542,7 +2555,7 @@
       "id": "2026-12-06-40021e74dd2e6a5f5633",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T09:16:17Z",
-      "last_ranked_at": "2026-12-07T01:01:28Z",
+      "last_ranked_at": "2026-12-07T01:16:15Z",
       "first_published_at": "2026-12-06T08:30:02Z",
       "latest_published_at": "2026-12-06T08:50:02Z",
       "total_article_count": 4,
@@ -2674,12 +2687,12 @@
       "id": "2026-12-06-a6c742520e45388ef596",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T10:31:29Z",
-      "last_ranked_at": "2026-12-07T01:01:28Z",
+      "last_ranked_at": "2026-12-07T01:16:15Z",
       "first_published_at": "2026-12-06T09:05:00Z",
       "latest_published_at": "2026-12-06T19:31:02Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 2
+      "rank": 1
     },
     "2026-12-06-69794107a96fe3d6ca7a": {
       "title": "Anthropic, OpenAI Find Cryptography ‘Weaknesses’ but Rule Out Immediate Threat - ASHARQ AL-AWSAT English",
@@ -3201,5 +3214,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-07T01:01:28Z"
+  "updated_at": "2026-12-07T01:16:15Z"
 }
