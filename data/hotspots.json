@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:01:32Z",
+  "updated_at": "2026-12-07T03:16:03Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -128,7 +128,7 @@
       "id": "2026-12-06-a6c742520e45388ef596",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T10:31:29Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T09:05:00Z",
       "latest_published_at": "2026-12-06T19:31:02Z",
       "total_article_count": 8,
@@ -247,7 +247,7 @@
       "id": "2026-12-07-26c3e0880d85beefdce5",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T20:46:07Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T19:27:00Z",
       "latest_published_at": "2026-12-06T19:29:00Z",
       "total_article_count": 7,
@@ -388,7 +388,7 @@
       "id": "2026-12-06-99bd3218496bd7c24409",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T02:16:01Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T01:00:00Z",
       "latest_published_at": "2026-12-07T00:01:00Z",
       "total_article_count": 9,
@@ -481,7 +481,7 @@
       "id": "2026-12-06-40021e74dd2e6a5f5633",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T09:16:17Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T08:30:02Z",
       "latest_published_at": "2026-12-06T08:51:45Z",
       "total_article_count": 5,
@@ -574,7 +574,7 @@
       "id": "2026-12-06-9460092df0060a44663e",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-06T07:16:05Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T04:33:58Z",
       "latest_published_at": "2026-12-06T04:53:00Z",
       "total_article_count": 5,
@@ -654,12 +654,92 @@
       "id": "2026-12-07-78a73116238b0eb287cb",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T17:01:27Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T08:07:03Z",
       "latest_published_at": "2026-12-07T02:22:10Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 6
+    },
+    {
+      "title": "寒潮+强对流+暴雪+大雾 中央气象台四预警齐发 - 国际在线",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qTWFDSnU5cDFJdWVxVnozTkZSWnlnUjQ3NWI1YnpoQXJFSGJfSFhOSVprV1JuS3NfS1pQdDdDVVRSUy1rYUR6WHVfUXdCWUV5TndiU2l1dlVpMm9Nc21LdmYtWk5qQ3hmcUpuWGo1MTJUTkw2S2M0VVJR?oc=5",
+      "summary": "寒潮+强对流+暴雪+大雾 中央气象台四预警齐发 国际在线 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "国际在线",
+      "publisher_url": "https://news.cri.cn",
+      "country": "CN",
+      "published_at": "2026-12-07T00:28:06Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "上观新闻",
+        "中国青年网",
+        "国际在线"
+      ],
+      "articles": [
+        {
+          "title": "寒潮+强对流+暴雪+大雾 中央气象台四预警齐发 - 国际在线",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qTWFDSnU5cDFJdWVxVnozTkZSWnlnUjQ3NWI1YnpoQXJFSGJfSFhOSVprV1JuS3NfS1pQdDdDVVRSUy1rYUR6WHVfUXdCWUV5TndiU2l1dlVpMm9Nc21LdmYtWk5qQ3hmcUpuWGo1MTJUTkw2S2M0VVJR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cri.cn",
+          "published_at": "2026-12-07T00:28:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "国际在线"
+        },
+        {
+          "title": "寒潮+强对流+暴雪+大雾，中央气象台四预警齐发，湖南局地降温可达18℃以上 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZQ05zZDNwT3NiMUJwZDZqdW1NeWFjbXlmOTYwTnZCWDh5ekJYZFFmQWV4UU4zaldZUXRiMlI1WTZrRkdqS0FfTHRNUlVMZUFSU3BZX1FRR0doVS1tNVY5bQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-06T23:18:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "寒潮+强对流+暴雪+大雾 中央气象台四预警齐发 - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XTHdyVnlJZm13LWpBcUNMN2hyNzU0cTVsS24zNkpROFBucVFhZDdSN1p2SC1aM05XQ1VwZGhxLVlOWUFfWFpzRjRIYnBvdEl1d01XYjNNMEliaHJOa01SbHJSQ3MtdUE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-06T23:09:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国青年网"
+        },
+        {
+          "title": "寒潮+强对流+暴雪+大雾，中央气象台四预警齐发 - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TX2pkdUxlOFRxM0NpeHVvMTIzOHNPSVBrZmYyMzhSQVNrMnl4dElHZjg5eDE4SG5HS25FN3I2SW5BMHljUU0wWXRmTFl0cjJKeDRsYjVXMkszQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-06T23:00:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观新闻"
+        }
+      ],
+      "id": "2026-12-07-f5dc66401b1105b39707",
+      "detail_path": "data/events/2026-12-07.json",
+      "first_seen_at": "2026-12-07T02:50:52Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
+      "first_published_at": "2026-12-06T23:00:00Z",
+      "latest_published_at": "2026-12-07T00:28:06Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     {
       "title": "因地制宜推动高质量发展 - 人民网",
@@ -734,12 +814,12 @@
       "id": "2026-12-07-bbcdf17dfff0d633add1",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T01:16:15Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T22:19:22Z",
       "latest_published_at": "2026-12-07T00:25:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Japan Today",
@@ -994,12 +1074,12 @@
       "id": "2026-12-06-147943adee2b1075207a",
       "detail_path": "data/events/2026-12-06.json",
       "first_seen_at": "2026-12-05T21:46:13Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-05T21:25:00Z",
       "latest_published_at": "2026-12-06T21:00:00Z",
       "total_article_count": 19,
       "total_source_count": 19,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "纽约股市启动每日23小时交易--国际 - 人民网",
@@ -1061,12 +1141,79 @@
       "id": "2026-12-07-d7aa2089a2562f5b3270",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T02:46:14Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-07T02:10:34Z",
       "latest_published_at": "2026-12-07T02:33:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
+    },
+    {
+      "title": "多家地方性中小银行下调存款利率 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3kyVGpzNTRTUVVfUnhhUkNDS3FzTHRDRm9CVEZyaEtfZG91eDc0LUlnNkJKeXFtRVpjaHRZODBvczJfVHV6YVZMdEVkWnhNS3RFY0g4ZEx0cDByRXBtWGVIYkFTR21LM19aR0wtQXJXWDRzY205UG91XzV1UnlDVWxIZnlnU0tZMmFYMk5oTjhoQzlzcE9nSFhR?oc=5",
+      "summary": "多家地方性中小银行下调存款利率 新华网客户端 岁末揽储时点，多家中小银行为何下调存款利率？ 央视网 多家银行，下调存款利率 新浪财经_金融信息服务商 同业活期降息15基点 银行负债成本与非银资金再配置的再平衡 同花顺财经 多家银行宣布：下调 凤凰网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-07T01:53:56Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "新华网",
+        "新华网客户端",
+        "联合早报"
+      ],
+      "articles": [
+        {
+          "title": "多家地方性中小银行下调存款利率 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3kyVGpzNTRTUVVfUnhhUkNDS3FzTHRDRm9CVEZyaEtfZG91eDc0LUlnNkJKeXFtRVpjaHRZODBvczJfVHV6YVZMdEVkWnhNS3RFY0g4ZEx0cDByRXBtWGVIYkFTR21LM19aR0wtQXJXWDRzY205UG91XzV1UnlDVWxIZnlnU0tZMmFYMk5oTjhoQzlzcE9nSFhR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-07T01:53:56Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "多家地方性中小银行下调存款利率 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xS3NGN3FyY3VjUmhtUmN2aDJMSkl5UE1RLXQ4dDJWUU8zaGh5QUJSY2o0V2JLYVhkZl8yVGU4YmdKdjM3RTlvOGFqS2Jjem1NRnUtWGUzOFUweFNxTWdLbHdhd1NjcktJaWctLVVHSDU2ZXB0MlBheGFjaHF3cmc?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-07T01:50:09Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        },
+        {
+          "title": "中国多家地方中小银行下调存款利率 - 联合早报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlUDVucXBGNXZSSGpIQkN3S1Z4REtmRWVBakZaamItRVV0cENMU3RXbExuOWx6N3pXandLWWgzTldiVFNZemhySzdieDM5UGZjNG8ydVNiZnNZVGdiYlBYcTlEcXBBRGQyOGhn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.zaobao.com.sg",
+          "published_at": "2026-12-06T06:43:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "联合早报"
+        }
+      ],
+      "id": "2026-12-07-03286b841e54d887a869",
+      "detail_path": "data/events/2026-12-07.json",
+      "first_seen_at": "2026-12-07T03:16:03Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
+      "first_published_at": "2026-12-06T06:43:00Z",
+      "latest_published_at": "2026-12-07T01:53:56Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     },
     {
       "title": "惩治内幕交易、“老鼠仓” 证监会拟出台两项新规 - 经济参考报",
@@ -1128,12 +1275,12 @@
       "id": "2026-12-07-1f7ffcbf5246f8ede682",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T02:31:10Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T21:20:21Z",
       "latest_published_at": "2026-12-07T01:06:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 12
     },
     {
       "title": "OpenAI's Altman says US government to oversee cryptography - France 24",
@@ -1195,12 +1342,12 @@
       "id": "2026-12-07-74a47c9be16cff955b81",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T02:31:10Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-07T00:24:00Z",
       "latest_published_at": "2026-12-07T00:27:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 13
     },
     {
       "title": "特朗普敦促美联储大幅降息 - 凤凰网",
@@ -1262,12 +1409,12 @@
       "id": "2026-12-07-f3b9217ebbdbf866734d",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T01:46:08Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T16:01:13Z",
       "latest_published_at": "2026-12-06T23:47:40Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "美国证券交易所新增隔夜交易时段 每日交易时间延至23小时 - 央广网",
@@ -1329,79 +1476,12 @@
       "id": "2026-12-07-713d386409847b09bec6",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T23:46:11Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T20:14:41Z",
       "latest_published_at": "2026-12-06T23:37:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
-    },
-    {
-      "title": "寒潮+强对流+暴雪+大雾，中央气象台四预警齐发，湖南局地降温可达18℃以上 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZQ05zZDNwT3NiMUJwZDZqdW1NeWFjbXlmOTYwTnZCWDh5ekJYZFFmQWV4UU4zaldZUXRiMlI1WTZrRkdqS0FfTHRNUlVMZUFSU3BZX1FRR0doVS1tNVY5bQ?oc=5",
-      "summary": "寒潮+强对流+暴雪+大雾，中央气象台四预警齐发，湖南局地降温可达18℃以上 ThePaper.cn 降温来袭！设施农业防范指南来了 北京市人民政府门户网站 中央气象台12月7日06时继续发布寒潮黄色预警 新华网 河南大雪、大暴雪来了！ 新浪财经_金融信息服务商 从雨到雪再到冻雨：一场降水如何“变脸” 中国青年网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "ThePaper.cn",
-      "publisher_url": "https://www.thepaper.cn",
-      "country": "CN",
-      "published_at": "2026-12-06T23:18:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "ThePaper.cn",
-        "上观新闻",
-        "中国青年网"
-      ],
-      "articles": [
-        {
-          "title": "寒潮+强对流+暴雪+大雾，中央气象台四预警齐发，湖南局地降温可达18℃以上 - ThePaper.cn",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZQ05zZDNwT3NiMUJwZDZqdW1NeWFjbXlmOTYwTnZCWDh5ekJYZFFmQWV4UU4zaldZUXRiMlI1WTZrRkdqS0FfTHRNUlVMZUFSU3BZX1FRR0doVS1tNVY5bQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.thepaper.cn",
-          "published_at": "2026-12-06T23:18:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "ThePaper.cn"
-        },
-        {
-          "title": "寒潮+强对流+暴雪+大雾 中央气象台四预警齐发 - 中国青年网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XTHdyVnlJZm13LWpBcUNMN2hyNzU0cTVsS24zNkpROFBucVFhZDdSN1p2SC1aM05XQ1VwZGhxLVlOWUFfWFpzRjRIYnBvdEl1d01XYjNNMEliaHJOa01SbHJSQ3MtdUE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.youth.cn",
-          "published_at": "2026-12-06T23:09:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国青年网"
-        },
-        {
-          "title": "寒潮+强对流+暴雪+大雾，中央气象台四预警齐发 - 上观新闻",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TX2pkdUxlOFRxM0NpeHVvMTIzOHNPSVBrZmYyMzhSQVNrMnl4dElHZjg5eDE4SG5HS25FN3I2SW5BMHljUU0wWXRmTFl0cjJKeDRsYjVXMkszQQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.jfdaily.com",
-          "published_at": "2026-12-06T23:00:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "上观新闻"
-        }
-      ],
-      "id": "2026-12-07-f5dc66401b1105b39707",
-      "detail_path": "data/events/2026-12-07.json",
-      "first_seen_at": "2026-12-07T02:50:52Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
-      "first_published_at": "2026-12-06T23:00:00Z",
-      "latest_published_at": "2026-12-06T23:18:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "伊朗外长：若美国满足伊方要求，霍尔木兹海峡将立即开放 - 上观新闻",
@@ -1463,12 +1543,12 @@
       "id": "2026-12-07-9bcb800d06e5501d6aa7",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T23:46:11Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T20:52:23Z",
       "latest_published_at": "2026-12-06T22:14:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "AI can be new beginning for science, say Nobel medicine laureates - Phys.org",
@@ -1530,12 +1610,12 @@
       "id": "2026-12-07-77c602744cd69ddb7702",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T22:15:58Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T16:29:39Z",
       "latest_published_at": "2026-12-06T20:29:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 - Yahoo Finance",
@@ -1597,12 +1677,12 @@
       "id": "2026-12-07-3a3d1eff7d3451a29161",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T21:01:23Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T20:00:02Z",
       "latest_published_at": "2026-12-06T20:20:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "驻冲绳美军士兵涉嫌酒驾被逮捕 - 共同网",
@@ -1664,12 +1744,12 @@
       "id": "2026-12-07-af93204d90c05e915c13",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T20:46:07Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T10:01:00Z",
       "latest_published_at": "2026-12-06T19:23:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears - Bitcoin Magazine",
@@ -1731,76 +1811,9 @@
       "id": "2026-12-07-ec0a778af93da9a2827b",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-06T18:16:16Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
+      "last_ranked_at": "2026-12-07T03:16:03Z",
       "first_published_at": "2026-12-06T05:00:38Z",
       "latest_published_at": "2026-12-06T18:00:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "梅德韦杰夫再次当选统一俄罗斯党主席 - 央广网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtYjJKdkZRSTBtUWhyMEJ2bXdDc0VhcjYyWVcwQ1VaU3FEMWxsQ2V1REV3cTZ2WTVMOWUzeC1JN2d4MVV3RGM2Yk9WMEl6NXZZOG1wVUN1TnBhc2ZuZTdJcVFwekpjNUQ2?oc=5",
-      "summary": "梅德韦杰夫再次当选统一俄罗斯党主席 央广网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "央广网",
-      "publisher_url": "https://news.cnr.cn",
-      "country": "CN",
-      "published_at": "2026-12-06T16:54:23Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "东方财富网",
-        "中国新闻网",
-        "央广网"
-      ],
-      "articles": [
-        {
-          "title": "梅德韦杰夫再次当选统一俄罗斯党主席 - 央广网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtYjJKdkZRSTBtUWhyMEJ2bXdDc0VhcjYyWVcwQ1VaU3FEMWxsQ2V1REV3cTZ2WTVMOWUzeC1JN2d4MVV3RGM2Yk9WMEl6NXZZOG1wVUN1TnBhc2ZuZTdJcVFwekpjNUQ2?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.cnr.cn",
-          "published_at": "2026-12-06T16:54:23Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "央广网"
-        },
-        {
-          "title": "梅德韦杰夫再次当选统一俄罗斯党主席 - 东方财富网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XZmhkdi1UQXRSMzNDZVhyYjZsajJKdnBnLWpaN0tZRFRNNXdNMHNfQ2wxY2l5b3FoN05BSjYzVU9DaUJ5SEZzeUp6czdMQ2s4YU8yU2hlRGJILUJ3OW1WMVkwNXZCdw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://finance.eastmoney.com",
-          "published_at": "2026-12-06T13:24:34Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "东方财富网"
-        },
-        {
-          "title": "梅德韦杰夫再次当选统一俄罗斯党主席 - 中国新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfYnRPelRTLXJ1SnNpa3lxY21xVDRVZ2VOQnpzVVdOcmdHR040cVl1M1Z5YVE4cXJ6MWlnX1NyMzFSQnpKUUdEWnBoS1o0SHMyZktodG5rUC1mZzdmQmVhTTRZU3MwSmxs?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.chinanews.com.cn",
-          "published_at": "2026-12-06T13:08:26Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国新闻网"
-        }
-      ],
-      "id": "2026-12-07-5ae0d8e1e62a34b8f1a9",
-      "detail_path": "data/events/2026-12-07.json",
-      "first_seen_at": "2026-12-06T23:01:28Z",
-      "last_ranked_at": "2026-12-07T03:01:32Z",
-      "first_published_at": "2026-12-06T13:08:26Z",
-      "latest_published_at": "2026-12-06T16:54:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
