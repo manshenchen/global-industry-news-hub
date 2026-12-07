@@ -62,12 +62,12 @@
       "id": "2026-12-08-d839230b3d48f81c61e8",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T16:01:41Z",
-      "last_ranked_at": "2026-12-07T23:01:39Z",
+      "last_ranked_at": "2026-12-07T23:16:08Z",
       "first_published_at": "2026-12-07T14:50:45Z",
       "latest_published_at": "2026-12-07T18:08:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-08-d0c64504cf9de65cc0bd": {
       "title": "美军称坠毁F-16系遭美军飞机误击-欧时大参–欧时网 - 欧洲时报",
@@ -197,12 +197,12 @@
       "id": "2026-12-08-da0cb447dd7457d5d858",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T17:46:14Z",
-      "last_ranked_at": "2026-12-07T23:01:39Z",
+      "last_ranked_at": "2026-12-07T23:16:08Z",
       "first_published_at": "2026-12-07T13:43:25Z",
       "latest_published_at": "2026-12-07T17:33:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-08-de655f664f8e068f512c": {
       "title": "韩国LG新能源公司遭网络攻击，暂停全球生产 - ThePaper.cn",
@@ -277,7 +277,7 @@
       "id": "2026-12-08-de655f664f8e068f512c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T18:46:09Z",
-      "last_ranked_at": "2026-12-07T23:01:39Z",
+      "last_ranked_at": "2026-12-07T23:16:08Z",
       "first_published_at": "2026-12-07T06:24:00Z",
       "latest_published_at": "2026-12-07T07:09:21Z",
       "total_article_count": 4,
@@ -344,12 +344,12 @@
       "id": "2026-12-08-cc201c2b3c1b787b9c02",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T19:35:29Z",
-      "last_ranked_at": "2026-12-07T23:01:39Z",
+      "last_ranked_at": "2026-12-07T23:16:08Z",
       "first_published_at": "2026-12-07T17:55:45Z",
       "latest_published_at": "2026-12-07T18:34:17Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-08-dfa7b02a39fafd3585d7": {
       "title": "中央决定：巴特尔任自然资源部党组书记 - 新浪财经_金融信息服务商",
@@ -437,13 +437,80 @@
       "id": "2026-12-08-dfa7b02a39fafd3585d7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T19:46:16Z",
-      "last_ranked_at": "2026-12-07T23:01:39Z",
+      "last_ranked_at": "2026-12-07T23:16:08Z",
       "first_published_at": "2026-12-07T12:28:29Z",
       "latest_published_at": "2026-12-07T18:47:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 4
+    },
+    "2026-12-08-cc5f3b1ef681606c57f0": {
+      "title": "寒潮、暴雪、强对流天气预警齐发 - 紫牛新闻",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04dmJsQTJnRFAyMExQR2cyMGxyVXMzZVRHUnZhRW1UZzlLamY2SnpQdnp1RW1na0cxZEpKemVqa0hGQ1RaOHV1ejRNY21WMTVWUkRWTGhfMURsaEJNRGtCRWY5YnVxTjFVY2c?oc=5",
+      "summary": "寒潮、暴雪、强对流天气预警齐发 紫牛新闻 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "紫牛新闻",
+      "publisher_url": "https://www.yzwb.net",
+      "country": "CN",
+      "published_at": "2026-12-07T11:00:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国日报网",
+        "手机搜狐网",
+        "紫牛新闻"
+      ],
+      "articles": [
+        {
+          "title": "寒潮、暴雪、强对流天气预警齐发 - 紫牛新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04dmJsQTJnRFAyMExQR2cyMGxyVXMzZVRHUnZhRW1UZzlLamY2SnpQdnp1RW1na0cxZEpKemVqa0hGQ1RaOHV1ejRNY21WMTVWUkRWTGhfMURsaEJNRGtCRWY5YnVxTjFVY2c?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.yzwb.net",
+          "published_at": "2026-12-07T11:00:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "紫牛新闻"
+        },
+        {
+          "title": "寒潮、暴雪、强对流天气预警齐发 - 中国日报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uSW9QaVlIVE1lQVhrRXF3SjdGQUtxdUFTaE93T0pFY2xyLU5INFI2VUdCREZWTlRqdXphNWtZUFc5TUFTNkVIV0lveDdFN3Q2NDhkMk1nbjlTaFZXZndKQV8zY3FMMVprblpLWFAtdmQ1UkdqMEszeVNSSQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cn.chinadaily.com.cn",
+          "published_at": "2026-12-07T10:58:37Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国日报网"
+        },
+        {
+          "title": "寒潮、暴雪、强对流天气预警齐发 - 手机搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPam5UV2lsVlk3SHdyT2V4SzBNM0EzZFJGVU83dk9yUVBsQVVZZS1vcGdTUDNTRTAxRHo4dzJyeE9uTXZGUDJhMDdRbjZTTWxsRUZQMnJkM3B3OWxyQ1g0ZE5tQTFKeWMtRkcxeTRjM2EycU14VVpEMEw1ZFFGQlk4VlVtTmR0UjgzYVZaSw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-07T10:37:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "手机搜狐网"
+        }
+      ],
+      "id": "2026-12-08-cc5f3b1ef681606c57f0",
+      "detail_path": "data/events/2026-12-08.json",
+      "first_seen_at": "2026-12-07T23:16:08Z",
+      "last_ranked_at": "2026-12-07T23:16:08Z",
+      "first_published_at": "2026-12-07T10:37:20Z",
+      "latest_published_at": "2026-12-07T11:00:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-07T23:01:39Z"
+  "updated_at": "2026-12-07T23:16:08Z"
 }
