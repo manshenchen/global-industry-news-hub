@@ -1,8 +1,100 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-07T16:46:13Z",
-  "total": 18864,
+  "updated_at": "2026-12-07T17:01:32Z",
+  "total": 18899,
   "items": [
+    {
+      "title": "Reddit is now using its age prediction tech globally",
+      "link": "https://www.theverge.com/tech/1050910/reddit-age-prediction-teen-safeguards",
+      "summary": "",
+      "source": "The Verge",
+      "category": "科技",
+      "publisher": "The Verge",
+      "publisher_url": "",
+      "country": "US",
+      "published_at": "2026-12-07T17:00:00Z",
+      "lang": "en",
+      "t": "Reddit现在在全球使用它的年龄预测技术"
+    },
+    {
+      "title": "Reddit is now using age prediction globally",
+      "link": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+      "summary": "",
+      "source": "The Verge",
+      "category": "科技",
+      "publisher": "The Verge",
+      "publisher_url": "",
+      "country": "US",
+      "published_at": "2026-12-07T17:00:00Z",
+      "lang": "en",
+      "t": "Reddit现在在全球使用年龄预测"
+    },
+    {
+      "title": "NSA reportedly slows AI encryption research as labs rush to upgrade - The Rundown AI",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aT05kc2NYSk53MmttTjFEaTZ5MVF5dFZVT25oMW4wOHRfTnplbW9UWnR1SktFNDZaUW84M2RQV0Y1eGhtS3ZweGNjY295OFR1dEt3OGoyMUs2aHRsY2phT01RakdtcmlfWUl5aTQxWnZaS28x?oc=5",
+      "summary": "NSA reportedly slows AI encryption research as labs rush to upgrade The Rundown AI",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Rundown AI",
+      "publisher_url": "https://www.therundown.ai",
+      "country": "US",
+      "published_at": "2026-12-07T16:55:23Z",
+      "lang": "en",
+      "t": "据报道,由于实验室急于升级,国安局减缓了AI加密研究 - The Rundown AI."
+    },
+    {
+      "title": "19 groups ask Nigerian govt to release detained journalists Soyombo, Ojukwu",
+      "link": "https://www.premiumtimesng.com/news/top-news/930769-19-groups-ask-nigerian-govt-to-release-detained-journalists-soyombo-ojukwu.html",
+      "summary": "The organisations asked the Attorney-General of the Federation, Lateef Fagbemi, to take over and discontinue the prosecution of the FIJ journalists, while urging the National Assembly to repeal Section 24 of the Act. The post 19 groups ask Nigerian govt to release detained journa",
+      "source": "Premium Times",
+      "category": "国际",
+      "publisher": "Premium Times",
+      "publisher_url": "",
+      "country": "NG",
+      "published_at": "2026-12-07T16:54:50Z",
+      "lang": "en",
+      "t": "19个团体要求尼日利亚政府释放被拘留的记者Soyombo、Ojukwu"
+    },
+    {
+      "title": "AI video startup Higgsfield nears $15-billion valuation, almost tripling in four months - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa1dXQVlLR0RzNHhBV0RYOVJpdmlKRUZ2T0xQYWFyYjF6TE5JNVRBcUpPZFMwYjNkbFM5OHpZUEVuWFhnQzhEeVNFM3lXTU8zX2FCV2JpajA2TVVheFNqS25mdEZVUHJDYTV5RmFXU1NxbDNMN2F3T1pZNFJ3QjF0UHA5bHdWZnpOQW1ndEkzb040Y2lyQTdIMS0zSFhxWlBaYlJYaXNxZWZrVlplNWcwd3Axa2RIWDZBS1ZmcWJibEpoanc1QmFEUEdhSXZwZzBl?oc=5",
+      "summary": "AI video startup Higgsfield nears $15-billion valuation, almost tripling in four months Los Angeles Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Los Angeles Times",
+      "publisher_url": "https://www.latimes.com",
+      "country": "US",
+      "published_at": "2026-12-07T16:51:00Z",
+      "lang": "en",
+      "t": "AI视频启动希格斯菲尔德接近150亿美元估值,4个月内几乎翻了三倍-洛杉矶时报."
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+      "source": "BBC World",
+      "category": "国际",
+      "publisher": "BBC World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-07T16:46:39Z",
+      "lang": "en",
+      "t": "黄帝的事拖了财务申报,恩维迪亚股票进一步下跌"
+    },
+    {
+      "title": "How Commonwealth Bank of Australia built agentic data lineage - Amazon Web Services (AWS)",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3MyVnpNcUJVQ3Ayc2N0UW5NUVZuTWJZa2l4bWtscVF5UEFvcjZfc0ZLTGowa0Q4VExiRjhiODVoc0pScGNsTHE5eWc4VENnMFZ0UHlfTjlLVDFnODZQSWwzb0JJMV9YWXZ6azk2U0ZQM0ktOVhMSGtDeFZZekxYa0dxdjJrNGRlZFF3bjY3UnlvN083cnZhcEVCUHlZclRfWE0taENqY2sxbWEy?oc=5",
+      "summary": "How Commonwealth Bank of Australia built agentic data lineage Amazon Web Services (AWS)",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Amazon Web Services (AWS)",
+      "publisher_url": "https://aws.amazon.com",
+      "country": "US",
+      "published_at": "2026-12-07T16:45:13Z",
+      "lang": "en",
+      "t": "澳大利亚联邦银行如何构建代理数据行-亚马逊网络服务(AWS)"
+    },
     {
       "title": "Makinde expresses willingness to sacrifice presidential ambition for consensus opposition candidate",
       "link": "https://www.premiumtimesng.com/news/headlines/930767-makinde-expresses-willingness-to-sacrifice-presidential-ambition-for-consensus-opposition-candidate.html",
@@ -29,6 +121,33 @@
       "published_at": "2026-12-07T16:41:10Z",
       "lang": "en",
       "t": "法国24周年纪念:观察者背后的一面"
+    },
+    {
+      "title": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein - heise online",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWmJSVDZjcXk1OGYzbVQtZXRjTW8wNW52eGpMRWlMMVdsM3IzMGdBcFRxT256aFFVZjFUWnVXMHZtekNLRmRaTU9ma0padTd6NFZ4aWhvYm5DYzRNY2lRaElGcGptTjMtWGVpVF9FYUhTSG81Vm5xWFdRNmx1T2JZX3IwQkplUENnbnRhZlFBbWtMbXdiQjF6MGxrNnNUREpQZkktN0Q5Qkwtdw?oc=5",
+      "summary": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein heise online G.Skill: Webseite von RAM-Hersteller verbreitet Malware Golem.de G.Skill gehackt: Offizielle Software-Downloads verteilen Schadsoftware ComputerBase Manipulierte G.Skill-Downloads: Angreifer verbreit",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "heise online",
+      "publisher_url": "https://www.heise.de",
+      "country": "DE",
+      "published_at": "2026-12-07T16:36:00Z",
+      "lang": "de",
+      "t": "G.Skill:下载介绍后门特洛伊人一周 - 网上热播"
+    },
+    {
+      "title": "Pochettino blames Premier League over Yoro injury",
+      "link": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
+      "summary": "French defender injured after shortened warm-up before Manchester United game against Coventry caused by fan protests.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-07T16:34:03Z",
+      "lang": "en",
+      "t": "波切蒂诺将约罗受伤归咎于总理联盟"
     },
     {
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
@@ -71,6 +190,19 @@
       "t": "Hochul建议提高纽约富人和企业的税收,为普及儿童保育提供资金"
     },
     {
+      "title": "New IRA suspected to have sent letter bomb to army barracks in England",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss",
+      "summary": "A senior security source has described the bombs to BBC News as \"crude\", but capable of causing injury.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-07T16:29:28Z",
+      "lang": "en",
+      "t": "新爱尔兰共和军疑似向英国军营发了信封炸弹"
+    },
+    {
       "title": "Sierra International Machinery introduces patent pending AI solution for REB balers - Waste Today -",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd20xM2xLMzVHYUdvVFZIWFpuLWJYZ2Q0SGpqb1JRVjB0QXdtOEd5ZnVqdDU5cHhTWGE5bHpPYkg0a3QyRnRuMVhTaGFFdGdMSWZBZm5FQXhBNWhBdUFqdERfdVZGcnVmVzdxcG5hN3dNNGo3ckdpOThla1MxcDNjNTNzeFlDS3N4X05wNE85NjFNU081eFROYVZUYnpXWXlMVDM2dzBoeUJRRUd5?oc=5",
       "summary": "Sierra International Machinery introduces patent pending AI solution for REB balers Waste Today -",
@@ -82,6 +214,19 @@
       "published_at": "2026-12-07T16:29:00Z",
       "lang": "en",
       "t": "Sierra International Machine为REB分解器(今天的废物)引入了专利,等待AI解决方案"
+    },
+    {
+      "title": "Sierra International Machinery introduces patent pending AI solution for REB balers - Recycling Today",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcTk2X2oyWTg2OHpXZ0V1U2pjM1JlSm51V1FmV2txT3FhRzY4aUtIZWRxUTJWQnl5QWhhS3luX2w5T295SDgzT24tanNWbmU1ZXdRNlg1alkzNl9LSWFnUEJWeWg1Y1Q2LXVpbGxsVzlBY0JNUzFZYlk0OG9XZVQtSFMzXzJqWGk3YjhqTWdxcUxQTUhjWlN5bzZqNmJDQUxaRmI0NDJlNA?oc=5",
+      "summary": "Sierra International Machinery introduces patent pending AI solution for REB balers Recycling Today",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Recycling Today",
+      "publisher_url": "https://www.recyclingtoday.com",
+      "country": "US",
+      "published_at": "2026-12-07T16:29:00Z",
+      "lang": "en",
+      "t": "Sierra International Machine为REB 瓦器引入专利,等待AI解决方案 - 今天回收"
     },
     {
       "title": "EFCC arraigns alleged fake Dubai prince, seven others for €3 million fraud",
@@ -242,6 +387,20 @@
       "t": "克劳斯乌拉决赛:河中队在足球赛季最后一场比赛中出场."
     },
     {
+      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+      "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+      "summary": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-07T16:22:49Z",
+      "lang": "en",
+      "t": "政府宣布尼日利亚42天后无埃博拉病毒感染"
+    },
+    {
       "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore - Amazon Web Services (AWS)",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbTU4OXpsTmZVYmJXUWQxQnBmVDV4RlNDY3BZaFc2bVE5NVkySWUxT1c1aFM0UXFWbDdLVzVWNnZIdmFQMmF0TFJoZ0JqdVBGOHJrZmEzNFE2NHhkRWpDVUFlUUwwajlxazlsNC1VOTV5SDY5MkI2RWlHZnp3MTZIRktTeVE4UFI0TVlHZDhJTThneVFVb1hxX2luOGJCdVNRNW45ODNrbnFhU1BWamJCTksyTlc4SXVtTWxvWExYVUZWNVU?oc=5",
       "summary": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore Amazon Web Services (AWS)",
@@ -292,6 +451,20 @@
       "published_at": "2026-12-07T16:19:03Z",
       "lang": "en",
       "t": "如何在 Amazon SageMaker AI - Amazon Web Services (AWS) 上对 LLMs 使用快速缓存"
+    },
+    {
+      "title": "Qatari political analyst hits back at Doha Forum critics",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss",
+      "summary": "Qatari political analyst Sheikha Alanoud Hamad Saud Al Thani has hit back at online critics of the Doha Forum.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-07T16:19:02Z",
+      "lang": "en",
+      "t": "卡塔尔政治分析师回击多哈论坛批评者"
     },
     {
       "title": "How Should Christians Respond to the Rapid Growth of AI? - Crosswalk.com",
@@ -397,6 +570,20 @@
       "published_at": "2026-12-07T16:13:08Z",
       "lang": "en",
       "t": "两人在海峡过境点死亡后被捕"
+    },
+    {
+      "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
+      "summary": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-07T16:12:57Z",
+      "lang": "en",
+      "t": "耶路撒冷日报:艾森科特组建政府威胁内塔尼亚胡的权力"
     },
     {
       "title": "Foundation first: an agentic approach to foundation model development - Amazon Web Services (AWS)",
@@ -648,6 +835,19 @@
       "t": "2027年:我们把95%的选举材料送到各州 — — 国家统计和人口普查研究所"
     },
     {
+      "title": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware - Kotaku",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejAyMTluamhqNG95V1B1WnAtazJVQklQRXZ1YnUxU2JUSDJwaWtYVWo0TlI2dktGTE1Gdi02VHk1dDVxVENXVURaZHlUbVJRQTZWWGdPVkx3c2NDc1cyWDNralNhaWdvblRFa0pDZXNiQWJOYWhqMm1tNUdhVTc0empLVU43clpQVlJtLUJXVnpZOFo3U3dkYQ?oc=5",
+      "summary": "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware Kotaku Unwrap the savings with a limited-time offer on Nintendo Switch 2 + Nintendo Switch Sports Resort bundle Nintendo Nintendo Discounts Another Switch 2 Bundle Just In Time For Christmas (US) Nintendo Life Nint",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Kotaku",
+      "publisher_url": "https://kotaku.com",
+      "country": "US",
+      "published_at": "2026-12-07T16:00:50Z",
+      "lang": "en",
+      "t": "任天堂在Switch 2 Games和硬件上的放假交易 - Kotaku"
+    },
+    {
       "title": "How Capital One associates built agentic AI skills in the AWS AI League - Amazon Web Services (AWS)",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0tfSlcxZklycEtDRW81ZjRBdTVkeGI3ZnZLRUxqT2ZsbXptM1VybVBoTlRoc1h6NFllVHJiNExfUVY5SHUyaUxPdW5zeVlmU2l3V3pmejZlcGxYbE9xeVJPak03WlMxSERyQVlaLXVQUm8yazU0UGVJcGdlUzc5eVYyR1NDdjJTTE5PeXBGdHM1UWdHVFBWRDk3OTBQb2d6NzZvenZyUld2YUN4c1R1Q1M0U0IxNjEzakE?oc=5",
       "summary": "How Capital One associates built agentic AI skills in the AWS AI League Amazon Web Services (AWS)",
@@ -711,6 +911,32 @@
       "published_at": "2026-12-07T16:00:00Z",
       "lang": "en",
       "t": "两党两党合议庭的提案 将创造前沿AI安全要求 - 50路"
+    },
+    {
+      "title": "Audi will weitere 12.500 Jobs streichen - Spiegel",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV1FFN1licUdlLW12YWxYV1lVN2ZldGdaOFF4d1FDOWxxOGVqQ1VtXzhEOGY0TUt0T0I5b1pMUExkQTVjUV9hUzBLT1dfUmQydFBRLVkydXJyYm5MWHVvSnZkMlc1Tnk1cGxoOG5leDdkQktyM1VBMDZONURGaUEtWUdVTUk5N1N1TzlwUGw5YlBSQUh1Qm5KX2Z5d2plR21iekQxbnFnMnoweG1rMDU2Ry1ZTDFsRGFTUmF5cjRqSTdJdw?oc=5",
+      "summary": "Audi will weitere 12.500 Jobs streichen Spiegel „Operation Kahlschlag“: Audi will weitere 12.500 Stellen abbauen BILD Laut IG Metall sind bis zu 12.500 Stellen bei Audi in Deutschland bedroht WELT Audi will laut Betriebsrat 12.500 weitere Stellen streichen BR Audi will weitere 12",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Spiegel",
+      "publisher_url": "https://www.spiegel.de",
+      "country": "DE",
+      "published_at": "2026-12-07T16:00:00Z",
+      "lang": "de",
+      "t": "奥迪想再裁掉12,500个工作,"
+    },
+    {
+      "title": "AI and the music industry: YouTube takes a stand - Qazinform",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXdSQ1VGek03Nk5CUWpRS0hTZUdtNFRlaEVjQ1BBN2tqNUFuZEdHVkk0aU1NUS1rOXRnRVJkZFREZFRneVFFRVBCT3pSZTFndzJmd1JMSXJHaXpFUHBwcVF5TmY5LXlUalQ0NFBmVXpjV0NaRVJkNVFGYzJMRnh5YWZILWF0TFV40gGIAUFVX3lxTE5hd1JDVUZ6TTc2TkJRalFLSFNlR200VGVoRWNDUEE3a2o1QW5kR0dWSTRpTU1RLWs5dGdFUmRkVERkVGd5UUVFUEJPelJlMWd3MmZ3UkxJckdpekVQcHBxUXlOZjkteVRqVDQ0UGZVemNXQ1pFUmQ1UUZjMkxGeHlhZkgtYXRMVXg?oc=5",
+      "summary": "AI and the music industry: YouTube takes a stand Qazinform",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Qazinform",
+      "publisher_url": "https://qazinform.com",
+      "country": "US",
+      "published_at": "2026-12-07T15:59:46Z",
+      "lang": "en",
+      "t": "AI与音乐产业:YouTube采取立场-Qazinform"
     },
     {
       "title": "Controversial new Notre-Dame windows unveiled in Paris",
@@ -873,6 +1099,19 @@
       "t": "Uba Sani介绍2027年综合、包容和可持续性预算"
     },
     {
+      "title": "Sharvari reacts to comments about having it easy in the industry because her maternal grandfather was CM, says she can't respond to every opinion | Bollywood - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQcGk0dTg5SW9NbklIZUkxRlFBc3NuYjd2OXotbDg3MjlFckRMUTVNUkVZeFBJbTRRY0xRYy1SRVFVOW1tdHc0YndzYlUxYXJvRWx4NXRqZFpzcFIyQzBxa1dkQkEtVUJqX2xWWjFqT3R1QXFHOFdvdFVyM252SEtDaDlBQW9GME1NVUViX0J5RUlDSmhFMFlsOWU4MjkxNG13X1hFLVZJZEpOSE1zQ25PNGU4NVlnY0IwM3IybDIxZk02RHc1QXIwNnBfSGstV0x6US01TE9VWEFmd3F0OTR0ME1wcnFZczR2dTVuaUx6SEdTdlhyOTktMVRZVWR3dVctNVhkZF9VeXFOanQ2T1p3NEd4Z0pQM0pjcldXVzZVSEpVaFlQaDF5Zko2UW1YbmIyS0tabjhUcHdKZWlHOHZXZ9IBxgJBVV95cUxQR3RkdnNoV0pnNlR4S3VVejE3X0ZGblU0eVNGa2dUbzhvd3J0dzVDMmJleWp5ZFZsVklUdHpIQ3BueGxINEI1b2xNUzVjZ2Y5RGNXYVAzbXo3Q0ktWFN2VTFBeGk5QUdObjhxZExJeU1LLTVJUTNzVkRmdXNzSkxabWJBY1NfRHQ5Zkw2R2FFQkQ3Q0Rfa0NCR0owVjhpWU5jbThFcDZET202bWM1cVdyTnNEdTNXcVUtUkRBdHJXejQwcUJUa0pJbDRidDd1Q1Nzb2hvTXRtQlZGS3c0RUFSVGdZRHhDZ1dLYkllSDYzUHZtaDRXRDZGd3FqNER0LXYxNk9sQ0VaSzFPSXdzb3BDb0llcWszaFUzbWpNeS1HUnpNMnA4clpaYnVmVnlHV2FHWFZVYzVVUUZNWXUxLWp3cjJnRXdOdw?oc=5",
+      "summary": "Sharvari reacts to comments about having it easy in the industry because her maternal grandfather was CM, says she can't respond to every opinion | Bollywood Hindustan Times",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Hindustan Times",
+      "publisher_url": "https://www.hindustantimes.com",
+      "country": "IN",
+      "published_at": "2026-12-07T15:49:06Z",
+      "lang": "en",
+      "t": "Sharvari在评论中表示,"
+    },
+    {
       "title": "Panola County emerges in Gabriel Prado Mississippi AI campus search - The Clarion-Ledger",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMXlVbXRKWnVRd3RLNWRTTVlJeTBKbkl2eGJ3djM5dkxtZWFjUmRCd2FIbTZyTHZ3cGxoWDhVZnplc1g0WU8tNDh3cXFtWXFnczluZFcwV3UyT0xRdE9Qc2hmM0lnckpmaXJGeFRsM1RQdEw0dENNdVQ1aE9zOVhQb2ZqZThGOUlJZW1jQ19UT3N6VTBpVlV0NWViS1hURFNsdDBMcE9SbmJwR25RdlhPWkpreWFrdC1mQjZka0M1UFhXR3RkZDFfdjR1M1dxQnd4LVg1cTR1dVBJS0h2OU1GSWFCLUdsNE5HaTAxM0lEdGVjWWlUMUQ4U19Vdw?oc=5",
       "summary": "Panola County emerges in Gabriel Prado Mississippi AI campus search The Clarion-Ledger",
@@ -884,6 +1123,19 @@
       "published_at": "2026-12-07T15:46:00Z",
       "lang": "en",
       "t": "帕诺拉县出现于加布里埃尔·普拉多·密西西比AI校园搜索 - The Clarion-Ledger"
+    },
+    {
+      "title": "Xiaomi New Smart Glasses Beat Meta Ray-Bans to 4K Video - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93Z1BmRzVPMmJJQ2dYTnBUYllxbUdQa0NtOWtWOWNKWUw5ckdfRmVYQTh3VmU1UjNMWkdWaUJGdG5qQzhsNlVFU0hMRlNfRHk4TjhReG1XM00ycXFyVEZHQ3JFLUxCY2NhNW1RcGxUV2tqTF92TTUyRzk4bHU?oc=5",
+      "summary": "Xiaomi New Smart Glasses Beat Meta Ray-Bans to 4K Video Gizmodo Xiaomi's AI Glasses Pro Brings 4K Video and Eye Tracking, Outpacing Meta's Specs Ahead of Dec. 10 Launch BigGo Finance Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera TechNode Xiaomi AI Glasses: 1-",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Gizmodo",
+      "publisher_url": "https://gizmodo.com",
+      "country": "US",
+      "published_at": "2026-12-07T15:45:08Z",
+      "lang": "en",
+      "t": "小米新智能眼镜击败梅塔雷班斯到4K视频-吉兹莫多"
     },
     {
       "title": "Nierensteine und Organschäden: Warum die zusätzliche Einnahme von Vitamin D riskant sein kann - Joyn",
@@ -1343,6 +1595,19 @@
       "t": "比尔·盖茨(Bill Gates)概述了他想从国会看到的关于AI的步骤——\"西雅图时报\""
     },
     {
+      "title": "Vicky Leandros: Platz 2! „Ich liebe das Leben“ erobert iTunes-Charts - BILD",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTjJFVFM5MXh5ZkpJZHBtM0VTRGVDVTRibFRzd3Z1TzBMdi1VaGlVVmhjSVBwaXJYcUlxMUNGWmJubGZZeHVvbzAyWkNlVWVrMF9yY0Zhb2lQV3lCbThCMDVDSmdzT2MxRi1LWGFxWEhHNDV6UjluLXp3M1g3Vm1OWkVtQXFyQkVraTc3RWkzSnZEZENMYWNRT3QxTWEtNURzVmR4eUoySkw0SWtTbXU2NVk0eFZYaUo4Y3J3ek1VaVdpWktXNXdaRm15Rk1ETDQ3aUpEeA?oc=5",
+      "summary": "Vicky Leandros: Platz 2! „Ich liebe das Leben“ erobert iTunes-Charts BILD »Wetten, dass..?«: Vicky Leandros erobert die Charts (zumindest bei iTunes) Spiegel Nina Chuba erlebt Fangirl-Moment bei „Wetten, dass..?“ mit Kaulitz-Brüdern SWR3 «Wetten, dass..?»: Nina Chuba und Vicky Le",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "BILD",
+      "publisher_url": "https://www.bild.de",
+      "country": "DE",
+      "published_at": "2026-12-07T15:13:02Z",
+      "lang": "de",
+      "t": "Vicky Leandros:#2! “我热爱生命”征服了iTunes图表"
+    },
+    {
       "title": "SSO Unveils SSO Evolution, Its 2027 Enterprise Software and AI Expansion - The Detroit News",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVDlSOUZOYndFRjVQMHFTSE1ieWx4UjgtOTNRWS1FSWh3R0RaRDh4emZMZUFQMmQ3RXRSQ29MOUQweWlqcWNwQnlfTFhRZ3JiWkY3NGROYm5qQ2c0MjRTdXkyTVJkcDItcGVITFlucDQ4Z1V0WFU1TjlmY3ppc2F2bE9RT1ZkN2loOFpiOFhmc25oZmdfeEpqV0thNXRnRWtQMGE2X093Q3lGVGxYa2MxU0pvXzFkVTBvNGI1Wm9xY19TRlE2X1E?oc=5",
       "summary": "SSO Unveils SSO Evolution, Its 2027 Enterprise Software and AI Expansion The Detroit News",
@@ -1354,6 +1619,19 @@
       "published_at": "2026-12-07T15:12:36Z",
       "lang": "en",
       "t": "SSO Unveils SSO Evolution, Its 2027 企业软件和AI扩展 - 底特律新闻"
+    },
+    {
+      "title": "„Putin erhielt rosigere Einschätzungen über Ukraine-Lage“, sagt der CIA-Chef – und gibt Prognose ab - WELT",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMWROWnNpeFI0dTBPWUs2LUZRalJTeFZCSFRRQ0NtekxNVk5QTlVNdEpkU1BaYWdQWURfeUNFcmFBNmp3dWwwdEVtbGl2aXhJVUpGUzdELVJwSlNIY29Nck1ESFNIdG9SV3JnU2VlX05pcmNEeHNVaFJMd256WmZoNkdNU3hqYldLUVFsNjJBOEVKSG93ZEk5MzdUcXNXMllUTlZtOG9QcElXNElGMDFGd1pWRzdHZFVwLVJUd2hHY0hROVJiSF9xVGFsTVl3UmIxQVFoQTJNQk9IMzFpS3BBYkhiLXF0RkhESDlkb1VaV0ItVG9LZEZZNlh6bFBfUQ?oc=5",
+      "summary": "„Putin erhielt rosigere Einschätzungen über Ukraine-Lage“, sagt der CIA-Chef – und gibt Prognose ab WELT CIA-Chef: Putin könnte im Frühjahr verhandeln müssen +++ Stromausfall in russisch besetzten Gebieten der Ukraine RND.de Russlands Angriffskrieg: CIA-Chef Ratcliffe glaubt offe",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "WELT",
+      "publisher_url": "https://www.welt.de",
+      "country": "DE",
+      "published_at": "2026-12-07T15:10:47Z",
+      "lang": "de",
+      "t": "“Putin收到了关于乌克兰局势的更罗素评估,”中央情报局负责人说,"
     },
     {
       "title": "Paternal Deaths Highlight Gaps in Perinatal Mortality Surveillance - EMJ",
@@ -1419,6 +1697,19 @@
       "published_at": "2026-12-07T15:07:00Z",
       "lang": "en",
       "t": "“以色列以全球平均水平的两倍采用AI,"
+    },
+    {
+      "title": "US defence giant GE Aerospace ships 16th F404 engine for India's Tejas Mark 1A - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONlpSZjU5LXRIdGl5Mk9CcWx0TGZMTW44SEZ5UUY5RkFhaVhBZGxCWFdKNndEWXp0VnhXbXpfMWp6OWR0NWJsSjdwWTRkVzVMak1LMkstV1Z2R3g5MWZCT0ZkVFhxTHUwdlFpLUNnMHVMckFwN3FpQ1VWNWlsei1mVGtzMGc1b2NhWm4zenZwRU9uUkRGMU9RdlpEZFhmanZ6bXRaVG0xYUh5SjY3RnkyaW1ZR2RlQXdET0hYankycFc5R1BhZkJ5Ty1RTmJKc3Ffa2lpNTFIRUg3NGJQeS10UzlES21aR0U?oc=5",
+      "summary": "US defence giant GE Aerospace ships 16th F404 engine for India's Tejas Mark 1A The Times of India GE Aerospace Delivers 16th Engine For Tejas Mk1A, HAL Targets February Handover NDTV India’s Urgently Needed Tejas Mk2 Fighter Sees First Flight Further Delayed Military Watch Magazi",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "The Times of India",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "country": "IN",
+      "published_at": "2026-12-07T15:06:00Z",
+      "lang": "en",
+      "t": "美国国防巨型GE航空航天飞船 印度Tejas Mark 1A 第16架F404发动机 - 印度时报"
     },
     {
       "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
@@ -1695,6 +1986,19 @@
       "published_at": "2026-12-07T14:49:00Z",
       "lang": "en",
       "t": "以色列网络启动A安全公司收购Kritt - CTech"
+    },
+    {
+      "title": "Schiffe kollidieren auf der Ems - Binnenschiff liegt halb versunken in Schleuse - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdEJwbmpDTnFPLVNOUUhmQldaWFFqS1d5U1pjVkdvYTZkM1BVb3VaOHY4QjAzSlpnTUVnbHVmeDJZRjRiX1JKd3FDZTczQTZOaHdIVmFRc2hsMDlVSUwxLTZfQUNnRmNyQm9LYmpwYmI3U3VLZTVJMVl2bHZMdlctSGduVTZmcko0cEJ6WXFNYTRMUjRES2FISXJXMnVqVW1mRHVDdVl2U3BfSGJJMTVPYW1GbzdoNWxJTkttdlM0enFEY1JqZ3phWGVfS1VLVkw0NS1QS2dBaw?oc=5",
+      "summary": "Schiffe kollidieren auf der Ems - Binnenschiff liegt halb versunken in Schleuse tagesschau.de Weitere Schlagzeilen und Meinungen in Google News",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "tagesschau.de",
+      "publisher_url": "https://www.tagesschau.de",
+      "country": "DE",
+      "published_at": "2026-12-07T14:49:00Z",
+      "lang": "de",
+      "t": "在埃姆斯河上相撞的船舶 - 内河航道被半沉入锁中 - tagesschau.de."
     },
     {
       "title": "'Ukraine has to have its own, on-the-ground independent voice': The Kyiv Independent",
@@ -3070,6 +3374,19 @@
       "t": "BMW的大迷你困境 — — 以及Group想如何解决这个问题 — — Handelsblatt"
     },
     {
+      "title": "「史上最大の企業合併」スペースＸとテスラの経営統合、交渉打ち切り…企業価値の算定で折り合えず - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjaWN6Wk1ubmd4dm80VWVJTVdsanM3N2FoRTJUV0Y1cEJEUk9kMzcxYl9xT1lZVWpYNzlRajR1bXZtb2hSdDBQLVl1OHlCU2F6UXF5NGNwXzRidWZqeUV3djFkd2Q?oc=5",
+      "summary": "「史上最大の企業合併」スペースＸとテスラの経営統合、交渉打ち切り…企業価値の算定で折り合えず 読売新聞 テスラとSpaceX合併協議打ち切り Yahoo!ニュース 米テスラ株が一時13%安、スペースXも4%安 統合断念を嫌気 日本経済新聞 テスラのロゴ（ロイター＝共同） - 統合協議打ち切り 米テスラとスペースX - 写真・画像(1/1) 西日本新聞me 米テスラとスペースＸ、統合破談 「条件合意できず」 時事ドットコム",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "読売新聞",
+      "publisher_url": "https://www.yomiuri.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-07T13:34:00Z",
+      "lang": "ja",
+      "t": "\"历史上最大的公司并购\" Space X和特斯拉的管理整合,谈判. 在计算公司价值时没有折叠 - Yomiuri Shimbun"
+    },
+    {
       "title": "Israel’s war and economic crisis worsen food insecurity in Lebanon",
       "link": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
       "summary": "Conflict and government mismanagement mean 1 in 4 people could soon struggle to get enough to eat.",
@@ -3171,6 +3488,18 @@
       "publisher_url": "https://www.vaticannews.va",
       "country": "CN",
       "published_at": "2026-12-07T13:31:38Z",
+      "lang": "zh"
+    },
+    {
+      "title": "美军称坠毁F-16系遭美军飞机误击-欧时大参–欧时网 - 欧洲时报",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDFUeVQ5S1lqLWlYc2V2SE90XzVQdmdjc3NoOFdTci1EX2V1eTMxTnJkT0NPUXN4VkwwU1FwckdLdGNWRXVLMFJuUXU2WXJXY2w2RFZ4M25WUldianBKNVlaSzFGV042YkszeTJWNWNXd29CbGtKMUJ4eG5rWWNyanFLYlYwN0x2SFdIWEFyREVwT2pPTlIyb2dsWDM1eERH?oc=5",
+      "summary": "美军称坠毁F-16系遭美军飞机误击-欧时大参–欧时网 欧洲时报 美军：在霍尔木兹海峡附近坠毁的F-16战机系遭另一美军飞机“错误瞄准” 美国之音 五角大楼确认坠毁F-16系遭美军飞机“错误瞄准”，弃用“友军误击”说法 ThePaper.cn 美军F16突然被击落，无人艇捞回飞行员，伊朗远程防空网重返前线 凤凰网 霍尔木兹海峡美军战机误击事件发生后，美国防部宣布：停用“友军误击”，启用一个新术语 新浪财经_金融信息服务商",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "欧洲时报",
+      "publisher_url": "https://www.oushinet.com",
+      "country": "CN",
+      "published_at": "2026-12-07T13:31:22Z",
       "lang": "zh"
     },
     {
@@ -4150,6 +4479,19 @@
       "lang": "zh"
     },
     {
+      "title": "Accenture fires John Walsh as Americas CEO after undisclosed employee relationship probe, Manish Sharma takes over | Hindustan Times - Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOazBzSnk1MFNfTXdtR2xWZ2FkMnJHUEs1cFIySzFVTzdDNm5DRDRtczlkLWcxWUE4QVoxdVdMZ2c5MHMwVk5ZYUxLaDNOSk1uak5CdGNYcWZUQVJIRWt2bFRLbEhHdU11Yno0QVNDZEhGNVlvRVNjRVpNdXJFWnhSbHctQlg4QUd3Z2ttbnJrUzhSU0FvSzFmbnp5d080S0p4aEZ3a3FSQm1DV0ZIckdRdUg5YW9JYjNFY3FOcVZ5RzZtem1hUnBzb3pRX1RwamY3Nk5zaldWZ056YnA2d2s5S2l1YXprNWvSAewBQVVfeXFMT2hzakNoYzFlZ21JdEpCZW51TGVTT2lzVDJiRnpEd2s5dHBHQ0pyV0dyMVROdnFDbTBKVU51U1JWaUNUTEtqX05POG1oeFlmMTVlWkdjaW5YR2F4UnVNTG1lSFJxcjNfTnpmeV9UQVlqbW1yUXR6VlBEek9vTjlESm80bzBUVmw3cmRwcWpIMHB6Z3ZwN3phdEtXNzZVNlJNZ3pSa3diVE9lazY1bXlXOVd0R1FYR3E2WGFaMHVSWGFnYXRFYlh6V0ZsYVZSSGVSV3RCYjhEOEYwLWhSdG40elM1X1RuQkFIbDlwNTI?oc=5",
+      "summary": "Accenture fires John Walsh as Americas CEO after undisclosed employee relationship probe, Manish Sharma takes over | Hindustan Times Hindustan Times Accenture Dismisses Americas CEO John Walsh Over Employee Relationship WSJ Accenture Americas CEO John Walsh fired for Relationship",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Hindustan Times",
+      "publisher_url": "https://www.hindustantimes.com",
+      "country": "IN",
+      "published_at": "2026-12-07T12:47:36Z",
+      "lang": "en",
+      "t": "Accenture在未公开的员工关系调查后解雇了John Walsh作为美洲CEO,Manish Sharma接管了\"印度斯坦时报\"-\"印度斯坦时报\"."
+    },
+    {
       "title": "NI and Republic of Ireland learn Euro 2028 qualifying dates",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnje4w7v8o?at_medium=RSS&at_campaign=rss",
       "summary": "Northern Ireland and the Republic of Ireland's fixture details are confirmed for the Euro 2028 qualifiers.",
@@ -4571,6 +4913,19 @@
       "published_at": "2026-12-07T12:26:46Z",
       "lang": "ja",
       "t": "初问:由米慈和股份有限公司前总裁Akimi Iijima先生出任职业棒球第16任委员长,\"现在,但曾经是\"巨型球迷\"(Sankei Sports)-Yahoo! News."
+    },
+    {
+      "title": "Lkw-Irrfahrt über Darmstädter Weihnachtsmarkt - hessenschau.de",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSThIeHRtRk9OQ1UyQkFHOGRlYzUyeWxUUFFDOUhuLWJFZHExT3FGQVkxTHBQSDV2eW5lZi0xS2NKMTVab2VZdUVIZEhHV3ZjTVlEY2lNV2NzYlNPaUF1eVBNTjkzcVd4RzZpV2tCa2p6VXAzQWFQZk96Ynp1UF9YT0JxX0tYZzRwUFdxSWw2Uy1oN09TakxmVEdCZ3F3MDcyQnVoM1hTU1lsUTd1VHp3NkpqZ3UxbDNJT29nZ1NXZ1c2Z0k?oc=5",
+      "summary": "Lkw-Irrfahrt über Darmstädter Weihnachtsmarkt hessenschau.de Schild hinderte Fahrer nicht: Lkw-Irrfahrt offenbart Sicherheitslücke auf Darmstadts Weihnachtsmarkt n-tv.de Lkw-Irrfahrt auf dem Darmstädter Weihnachtsmarkt: Was sind die Folgen? Echo Online Verfahren in der Innenstadt",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "hessenschau.de",
+      "publisher_url": "https://www.hessenschau.de",
+      "country": "DE",
+      "published_at": "2026-12-07T12:26:41Z",
+      "lang": "de",
+      "t": "卡车驾车过达姆施塔特圣诞市场-hessenschau.de"
     },
     {
       "title": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture — 5.6-second AI thinking time slows each step to 9 seconds - Tom's Hardware",
@@ -5772,6 +6127,19 @@
       "published_at": "2026-12-07T11:46:54Z",
       "lang": "en",
       "t": "AI 必要性:银行如何平衡回报、风险和转型 - S&P Global"
+    },
+    {
+      "title": "BR24 Sport: FCB gegen Prag unter Druck: So gelingt die direkte Qualifikation - sportschau.de",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFgxWmVKeEtrVU5nTGhEWDZ4bXpfanpSLV83Q191Y3JfaEpDa2RBbFU3eGtDdlNBTzRFR3JSOWxlT0lYQV9veUtEVUc5ODFsVzk4ZXhVcnhwU0xaZ3BPN0Y4X0oxb3laWmVNYXhzX1VvQzREcWtkNVRVTXFFclhVYmNUR3gxVzlLRWxISHE4TjM3eWdfMHVGQTUwTFNINjRiM2NUQ3d1RGNuaHc4VHJzYmJOTQ?oc=5",
+      "summary": "BR24 Sport: FCB gegen Prag unter Druck: So gelingt die direkte Qualifikation sportschau.de 6. Spieltag der Champions League: Siege für die Bundesligisten sind fast schon Pflicht sportschau.de Bayern gegen Slavia Prag: Die Top 8 mit einem Sieg im Visier behalten FC Bayern FC Bayer",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "sportschau.de",
+      "publisher_url": "https://www.sportschau.de",
+      "country": "DE",
+      "published_at": "2026-12-07T11:46:47Z",
+      "lang": "de",
+      "t": "BR24 Sport:FCB在压力下对抗布拉格:这是直接资格赛成功的方式- sportschau.de."
     },
     {
       "title": "French billionaire media tycoon Bolloré stands trial on corruption charges",
@@ -7122,6 +7490,19 @@
       "t": "我女儿的新男友来吃晚饭了 他让我意识到一些关于我儿子的坏事"
     },
     {
+      "title": "If you ordered this Apple product, you might not see it for a while - Cleveland.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZnNNRFFYZUtXYmNlTEt4TW9DMnV1eGJfaUcyRF9WSHBvVDloT0hNNG90TG9EV1huTlllWkI5dXBzT09OUzdZcWRrOXVZSVA3a25tZnVrNmNvMDluTnlCeTAzdTJpOGhmVG84V3cwTnlpamk4ekZLUVJBRENrd3hNNm5GU3ZZRldzZXVXR1N0bGV5X0pNdXVJUDkxa3FtUGFZZmoxVHU1blMzSlVETWp30gHDAUFVX3lxTE02TnBaZENjU3BQM0Y4cFlxUFBNNXVCNEQ1RTdITFlvUEFFU0pXd0FxVzV0N2llSEF0Xy1BZk5sbXdNbHpDeDlySE9DSFpaOHYwSWtvM3JyTUZFdDluQjVNZk5YTU4ybGtRbEtKV29CcUxsdnc5NW9pMWtPelRRNDJvazFYc21md055SFRwV2tfSkpDczhlREk2ejJPUVNWdkR6OFdDaURiY0V2ajlpd3NZY1hVNkFsc1NrS3hBZzBjc0k4WQ?oc=5",
+      "summary": "If you ordered this Apple product, you might not see it for a while Cleveland.com The Apple device you want is already sold out Macworld Apple's HomeView is Backordered Into February MacRumors HomeView 27.2.2 arrives as the smart home device's second update AppleInsider Apple ann",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Cleveland.com",
+      "publisher_url": "https://www.cleveland.com",
+      "country": "US",
+      "published_at": "2026-12-07T11:00:00Z",
+      "lang": "en",
+      "t": "如果你订购了苹果这个产品,你可能会在一段时间内看不到它 - Cleveland.com"
+    },
+    {
       "title": "中国海警舰艇编队12月7日在我钓鱼岛及其附属岛屿领海内维权巡航 - 中国日报网",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XOEYzTDk4TWxfb1I1LVc2MmhvUjBnaW9PbXUwRktnQ3lER3lLU18yakhCT3NvWjVDUEE1NndqZkhkOTRXeS1BNVJLeUwtNi1hTnl0LUJudzhfQk5ZT1liWmpkdENoNG95cUxmaFYzMGNaMmp1eHN2dDhzd1c?oc=5",
       "summary": "中国海警舰艇编队12月7日在我钓鱼岛及其附属岛屿领海内维权巡航 中国日报网 在Google 新闻上查看更多头条新闻和观点",
@@ -7629,6 +8010,19 @@
       "t": "Anthropic and OpenAI 加速量子-安全安全计划 AI Uncovers 加密 Vulnerabilitys - Citybiz"
     },
     {
+      "title": "Glatteis-Alarm in ganz Franken: Wetterexperte warnt vor „massiven Behinderungen“ - Appell an Autofahrer - Nordbayern",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdjhkZlNPYjYtLWNXV3FkUUhUMkxTYWIyQllqaHdBWG80Q252a3N3X2kyc2E0TzlzaDlFUUhUMG5lNFBjVXlSOGZPX0FvbE1FRkxOeUNxRUdGWkRhVE04LUVtYXplRVVXQWFsVVVDYV9FNUlvQTQzMVVTUU9PN3lVaVp0TWUxZ3llMmtqX2ZUbWNGOGM5Rl9yUUpjeHpveHl2NlgyTVVoSDJ0V1lkODRvTHY4a0FXY29pLVZacHZtX2p2NU1Qc05EUm9vVUs?oc=5",
+      "summary": "Glatteis-Alarm in ganz Franken: Wetterexperte warnt vor „massiven Behinderungen“ - Appell an Autofahrer Nordbayern WetterTicker: Morgen Eisregen und Schnee dabei WetterOnline Gefrierender Regen: Deutschland droht gefährliche Eisregen-Welle BILD Bayern schneit ein: Bis zu 30 cm Ne",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Nordbayern",
+      "publisher_url": "https://www.nordbayern.de",
+      "country": "DE",
+      "published_at": "2026-12-07T10:42:44Z",
+      "lang": "de",
+      "t": "气候专家警告“大规模残疾 ” — — 对驾车者有吸引力 — — 巴伐利亚北部"
+    },
+    {
       "title": "香取慎吾&井ノ原快彦 イベでハグ - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94LURobDgzUXJZUXpmczBvaHM4bHBfSEVEaG9lc2VfWDZBcXZZeURWeXY0YkFVU1Ayb3BFZ2VlT1VKQ3JVYzlnTzY1Vl9MU3ZD?oc=5",
       "summary": "香取慎吾&井ノ原快彦 イベでハグ Yahoo!ニュース オリコンニュース：影山優佳、劇中バンドでサックス生演奏 元々は吹かない予定も「練習の1音目で音が出て」 毎日新聞 本田望結、憧れの香取慎吾前に“乙女の顔”出てしまい「俳優としてはあるまじき行為」 テレ朝NEWS 10歳・永尾柚乃、大緊張の22歳・本田望結に助言 大人顔負けのコメントにMC感心「勉強になりますね」 au Webポータル INI木村柾哉、映画で「ゴリゴリの脚」初解禁 香取慎吾からは猛烈ツッコミ「緊張しすぎ！（笑）」 オリコンニュース",
@@ -7976,6 +8370,19 @@
       "published_at": "2026-12-07T10:30:55Z",
       "lang": "en",
       "t": "法国总统选举:勒庞领先是否滑倒?."
+    },
+    {
+      "title": "Windows 11: Dieses Update löst ein Problem, das Nutzer schon seit Jahrzehnten nervt - t3n",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjkxTHV2S1BmMkVXWDh5Zm9fMDNmalhKNXFfRlV0azVlV09ZcDNRb0hfUnp1aXg3a3EzLVhXcHVvMFBZY2ExeWZwX3UzU3hRaXpSMFFrR0cyMmdvSmpzLVFMUVJtU2VPaC1pa2F6ei0zR3JsNWo4SXFySTFROWNKVkpCLUtrWnJOamZYRXpoQjJKOXIteHZqenhFOFhiYkNOaFlTOUhIeXVQb0hsVlpCdw?oc=5",
+      "summary": "Windows 11: Dieses Update löst ein Problem, das Nutzer schon seit Jahrzehnten nervt t3n Windows 11 bekommt praktische Neuerung beim Bearbeiten von Dateien BILD Windows 11 verrät künftig, welche Apps Sie ausbremsen Computer Bild Ordner lässt sich nicht löschen? Windows 11 nennt ba",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "t3n",
+      "publisher_url": "https://t3n.de",
+      "country": "DE",
+      "published_at": "2026-12-07T10:30:21Z",
+      "lang": "de",
+      "t": "Windows 11: 此更新解决了一个困扰用户几十年的问题 - t3n"
     },
     {
       "title": "TCL says you no longer need a high-end GPU for 4K gaming: its new monitor handles AI upscaling on its own - VideoCardz.com",
@@ -8376,6 +8783,19 @@
       "published_at": "2026-12-07T10:14:01Z",
       "lang": "ja",
       "t": "\"Don!\" FireQQ在护理设施屋顶上. 都道府县议会在回答时停止,12月最大降雨量为9分-雅虎!新闻."
+    },
+    {
+      "title": "Inappropriate for PM Modi to speak on Deepam when matter in SC, says Stalin - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMHlURk96VWhkZXg0T1JhQjA1YzhmZWI5X3FLeUdtT0NBc2JoX2hIczlQR2p3U0toNGtkdnJfeG15LTV0czBrSV94Y0lWTmpkNVFsdTRab3BXWmo4QjBNUHZIQW5HS1ZxRGxkcjNUSTlHdUpnemlXVUdqbTdCTDVfUW1aVXFFdGdaa2lIcTJYQUtmTER0Szg4WmpJVkRmRXk0bmpFUG1zUE95N1MtTHZKT290eElSY0QtOHJ5X29aUDZNemRaZnJISnlNRUJSQndKOU5ENWFkdkNoU3djZTVlalJ1dWhVWTQ?oc=5",
+      "summary": "Inappropriate for PM Modi to speak on Deepam when matter in SC, says Stalin The Indian Express Why is CM Vijay silent on PM Modi’s stand on Thirupparankundram, asks DMK chief Stalin The Hindu DMK chief Stalin questions CM Vijay’s silence on Thiruparankundram deepam, delimitation ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "The Indian Express",
+      "publisher_url": "https://indianexpress.com",
+      "country": "IN",
+      "published_at": "2026-12-07T10:13:42Z",
+      "lang": "en",
+      "t": "斯大林 - 印度快报"
     },
     {
       "title": "ＣＩＡ長官「プーチン氏はウクライナとの和平交渉望まず」、トランプ氏の主張を否定 - 読売新聞",
@@ -10391,6 +10811,19 @@
       "published_at": "2026-12-07T09:17:00Z",
       "lang": "ja",
       "t": "版权所有 TBS NEWS DIG 所有权利保留。"
+    },
+    {
+      "title": "出産無償化 基本単価55万円程度で調整 妊婦本人に現金給付も - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UZDRaV3N3OXJVSkxSVk9Ba3VIVTNIXzl1aGdHdG9BQXh4VTBjSmd1b3ZQUFRaMTVIRGcyaGNPN2NfeGc1Wm0zYzU0S1hObXhfRUxiWmJWM2N2LXhlZTFZ?oc=5",
+      "summary": "出産無償化 基本単価55万円程度で調整 妊婦本人に現金給付も NHKニュース 分娩の基本単価 全国一律で「55万円」で検討 全額医療保険で賄い自己負担なし 出産費用無償化の新制度 厚労省が12月中決定へ（TBS NEWS DIG Powered by JNN） Yahoo!ニュース 帝王切開は現金給付を上乗せ 出産の基本単価、55万円程度 ｄメニューニュース 出産費用ゼロの新制度、医療機関の収入単価は55万円程度 厚労省案 日本経済新聞 出産単価、５０万円台半ばに 現金給付は１０万円未満―厚労省方針 時事ドットコム",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "NHKニュース",
+      "publisher_url": "https://news.web.nhk",
+      "country": "JP",
+      "published_at": "2026-12-07T09:17:00Z",
+      "lang": "ja",
+      "t": "基本单价55万日元免费NHK-NHK新闻"
     },
     {
       "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
@@ -12824,6 +13257,19 @@
       "country": "CN",
       "published_at": "2026-12-07T07:59:08Z",
       "lang": "zh"
+    },
+    {
+      "title": "レフティー初の男子ゴルフ年間王者の細野勇策、最優秀選手賞・賞金ランキング賞など５冠獲得 - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qcUVXSTFLb3pFUmNCRFVURW1lU1otZG40cjhJbXR1TFlRdVgxeDNUV1Q2SXkyaGVpaTdzYWJfSW9iZWNNMS12SGpodnFmdkI1TnJqMHU4M2dTMzFGY3VxN0FNOTJJU0IxQ2c?oc=5",
+      "summary": "レフティー初の男子ゴルフ年間王者の細野勇策、最優秀選手賞・賞金ランキング賞など５冠獲得 読売新聞 ＜国内男子ゴルフ＞今年も主役不在の表彰式。細野を支えたピンゴルフの穂積さんが代打で登壇 スポーツナビ 年間王者・細野勇策が“5冠” 稲森佑貴はFWキープ率1位奪還、河本力は5季連続飛ばし王／男子ツアー表彰式 GDOゴルフニュース 細野勇策、左打ち初の栄誉 ベテラン勢にも脚光―国内男子ゴルフ 時事ドットコム 23歳の細野勇策が最優秀選手など５冠、最優秀新人賞には26歳の許竜一 男子ゴルフ表彰式 日刊スポーツ",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "読売新聞",
+      "publisher_url": "https://www.yomiuri.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-07T07:59:00Z",
+      "lang": "ja",
+      "t": "左起先出道男子高尔夫球会年度冠军由相克·霍索诺出道,球员奖项,得分排名等-Yomiuri Shimbun"
     },
     {
       "title": "声动丨张亚勤：大模型是AI时代的操作系统，智能体将取代SaaS和APP - 潮新闻客户端",
@@ -132672,6 +133118,18 @@
       "published_at": "2026-12-03T14:03:36Z",
       "lang": "en",
       "t": "公司让大赦国际在没有监督的情况下作出决定——CIO潜水"
+    },
+    {
+      "title": "Photos: Jerry Seinfeld’s restored 580-hp ‘Le Mans’ Porsche returns to auction - Interesting Engineering",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2hTaVRhdmtyTUJDSktoeUM3UkkzMzBkV2RMQ1JEX3VUYldvZE1xVE5jY1BESUtLNUxua2J4dVE4WjJUamdyZ2RWVjlqT0tPR2RjenA3OG9ZZDBzWEk3SWRXLWpBZGZ5aU9GY3hmd25TNmktOTBFeXVoS2REUXdfalE0aE4xN1NoQm1ZLUw3TQ?oc=5",
+      "summary": "Photos: Jerry Seinfeld’s restored 580-hp ‘Le Mans’ Porsche returns to auction Interesting Engineering Steve McQueen’s Race Car from ‘Le Mans’ May Set the Record as the Most Valuable Porsche of All Time Car and Driver Steve McQueen's Le Mans Porsche 917K Heads to Auction and Could",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Interesting Engineering",
+      "publisher_url": "https://interestingengineering.com",
+      "country": "US",
+      "published_at": "2026-12-03T14:03:00Z",
+      "lang": "en"
     },
     {
       "title": "Delta blames ‘brief’ IT disruption for morning flight delays",
