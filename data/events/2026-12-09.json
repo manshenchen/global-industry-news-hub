@@ -129,12 +129,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T17:46:03Z",
+      "last_ranked_at": "2026-12-08T18:01:35Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-09-6107e8f92593d7160fb8": {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
@@ -209,7 +209,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T17:46:03Z",
+      "last_ranked_at": "2026-12-08T18:01:35Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 4,
@@ -277,7 +277,7 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T17:46:03Z",
+      "last_ranked_at": "2026-12-08T18:01:35Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T16:45:29Z",
       "total_article_count": 3,
@@ -344,12 +344,12 @@
       "id": "2026-12-09-bf68804ba4d4112c27fc",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:16:23Z",
-      "last_ranked_at": "2026-12-08T17:46:03Z",
+      "last_ranked_at": "2026-12-08T18:01:35Z",
       "first_published_at": "2026-12-08T15:35:02Z",
       "latest_published_at": "2026-12-08T15:55:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-09-a23ccac5423f57546dd0": {
       "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - The Press Democrat",
@@ -363,13 +363,14 @@
       "published_at": "2026-12-08T16:23:58Z",
       "lang": "en",
       "t": "微软总裁加入业界呼吁AI安全护栏,",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "Audacy",
         "KTVN",
         "Orange County Register",
         "Orlando Sentinel",
+        "Reading Eagle",
         "Sun Sentinel",
         "The Morning Call",
         "The Press Democrat",
@@ -437,6 +438,18 @@
           "publisher": "Orange County Register"
         },
         {
+          "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - Reading Eagle",
+          "t": "微软总裁加入业界呼吁AI安全护栏,",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLU5aVGw1M1NmVmVTcTdwbFIycmlQS0FhZ0ZRUDVXLXRXTzQtVmtBcFNMbzJROHVhQURHTm1MMEVvOVN3TkZmTzFGOFJpamxfYjB3akdqZlVRMzJ2cVVZd3AxMFZyUHFXVy04dE9ORzg2ZkRFWkJVdWctY2lhQWV6cGJtX3hDaW5p?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.readingeagle.com",
+          "published_at": "2026-12-08T16:17:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reading Eagle"
+        },
+        {
           "title": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits' - WRAL",
           "t": "微软总裁加入业界呼吁AI安全护栏,",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHRyTGUwQ0U0dXZldDRoQWJkeGVyVEpCN21uVUx3OENTVXBrdFVfQk5hVzF5NzFXd2ZhSXNfT2N0eXdocUlXNGxXWTljQ1BZQTBtaVZDZ1VyMlQwTHpwZkFnWWlMTUptdm5mMlRUMG9HcV9uRmRHNHFYQXZWcURjLXRsOGFDYktqYzVHaURIWkIwQzFDalFZX3hGaGhDVWxrU3NOWHZOYnduQjZXN1RzYm1jVVhCSnJTdnZUZEpLeDVWdw?oc=5",
@@ -476,13 +489,80 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T17:46:03Z",
+      "last_ranked_at": "2026-12-08T18:01:35Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
-      "rank": 3
+      "total_article_count": 9,
+      "total_source_count": 9,
+      "rank": 2
+    },
+    "2026-12-09-37c65d6d1edb2cb9a1e8": {
+      "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - AFP.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ITGs2c0N1QkpMUG9UcmRocmhuejI3NDA0eFN0TW5IY1FlcUVodEs4NXU1MjR4bzFXdWlLc1FzQ3RVd000elgtNTVzRQ?oc=5",
+      "summary": "OpenAI and Anthropic unveil AI speedometers but no brakes AFP.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "AFP.com",
+      "publisher_url": "https://www.afp.com",
+      "country": "US",
+      "published_at": "2026-12-08T16:33:34Z",
+      "lang": "en",
+      "t": "OpenAI和Anthropic揭幕AI速度计但无刹车 - AFP.com",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "AFP.com",
+        "France 24",
+        "Tech Xplore"
+      ],
+      "articles": [
+        {
+          "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - AFP.com",
+          "t": "OpenAI和Anthropic揭幕AI速度计但无刹车 - AFP.com",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ITGs2c0N1QkpMUG9UcmRocmhuejI3NDA0eFN0TW5IY1FlcUVodEs4NXU1MjR4bzFXdWlLc1FzQ3RVd000elgtNTVzRQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.afp.com",
+          "published_at": "2026-12-08T16:33:34Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AFP.com"
+        },
+        {
+          "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - Tech Xplore",
+          "t": "OpenAI 和 Anthropic 打开AI 速度计但无制动器 - Tech Xplore",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU9xMFl5OWtUNVcyS0VUWFNycm5iTXZnUExPUFYxMGtuWFRsV3BiZzlDT3RJWlRkM2tBRFF4WVloZm9SbXZadmxxdGtkLWF5ZE9qbFpQRXVGdTZLYUhqUHN3UHNheENReGdvYldHYkFSQ3ZNUVVNUVhWcFVvVzdqLVVxMjhYWnc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://techxplore.com",
+          "published_at": "2026-12-08T10:00:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Tech Xplore"
+        },
+        {
+          "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - France 24",
+          "t": "OpenAI和Anthropic 揭幕AI速度计但没有刹车 - 法国 24",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZURkZS02TnlaOEJoNUtMLUtOSG5ZMHZDN203MGNnZXZYNjdLWHY2QUN5Vmc2MmoySG5MWDQ5cmh6NENDS0hpRnBaZHY0dHctc2txWGJLZWRkWkwyZXN0VlBZZ0k5cllsNC1LWl9FcWQ4b2w1LWVOYzNRR1hNNm9tTDQxcTlTc3ZENmFTczZBYk5fSnd0YmlvQVBYTm1zdERQaXpsMWpQVQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.france24.com",
+          "published_at": "2026-12-08T07:05:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "France 24"
+        }
+      ],
+      "id": "2026-12-09-37c65d6d1edb2cb9a1e8",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T18:01:35Z",
+      "last_ranked_at": "2026-12-08T18:01:35Z",
+      "first_published_at": "2026-12-08T07:05:20Z",
+      "latest_published_at": "2026-12-08T16:33:34Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-08T17:46:03Z"
+  "updated_at": "2026-12-08T18:01:35Z"
 }
