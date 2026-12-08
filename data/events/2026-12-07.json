@@ -2335,7 +2335,7 @@
       "lang": "en",
       "t": "全球股票主要随着AI相关股票的谨慎而下降 - KTVN",
       "source_count": 7,
-      "article_count": 10,
+      "article_count": 8,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "Idaho State Journal",
@@ -2482,12 +2482,12 @@
       "id": "2026-12-07-3113ec86e417e4d0305f",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T07:31:34Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T05:02:00Z",
       "latest_published_at": "2026-12-07T09:26:25Z",
       "total_article_count": 11,
       "total_source_count": 8,
-      "rank": 3
+      "rank": 2
     },
     "2026-12-07-ccb9bd92bec78d94779f": {
       "title": "巴内政部长：1693人在俾路支省矿区恐袭中获救 - 新华网",
@@ -2629,7 +2629,7 @@
       "id": "2026-12-07-b7f123b1683f517a63b3",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T07:31:34Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T06:53:00Z",
       "latest_published_at": "2026-12-07T09:40:01Z",
       "total_article_count": 4,
@@ -2648,17 +2648,14 @@
       "published_at": "2026-12-08T00:35:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "中国共产党员网",
-        "凤凰网",
         "国务院台湾事务办公室",
-        "新华网",
         "求是",
         "湖北省人民政府",
-        "紫牛新闻",
-        "财联社"
+        "紫牛新闻"
       ],
       "articles": [
         {
@@ -2761,12 +2758,12 @@
       "id": "2026-12-07-f8fc78164a20be8ec0db",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T08:46:02Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T06:35:13Z",
       "latest_published_at": "2026-12-08T00:35:00Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 2
+      "rank": 3
     },
     "2026-12-07-54f7322614394134002d": {
       "title": "李在明夫妇正式入住青瓦台总统官邸 - 人民网韩国频道",
@@ -2921,7 +2918,7 @@
       "id": "2026-12-07-141ec18bb8707dbe30fd",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T09:46:08Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T08:16:07Z",
       "latest_published_at": "2026-12-07T14:02:01Z",
       "total_article_count": 4,
@@ -3471,7 +3468,7 @@
       "id": "2026-12-07-102115182069653c1615",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T12:16:21Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T08:33:42Z",
       "latest_published_at": "2026-12-07T14:41:15Z",
       "total_article_count": 4,
@@ -3683,7 +3680,7 @@
       "id": "2026-12-07-c5c3c40e6f6b989af399",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T12:46:09Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T10:00:00Z",
       "latest_published_at": "2026-12-07T21:23:07Z",
       "total_article_count": 9,
@@ -3763,7 +3760,7 @@
       "id": "2026-12-07-20e47bcc045190f22613",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T13:01:31Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T10:21:56Z",
       "latest_published_at": "2026-12-07T11:25:17Z",
       "total_article_count": 4,
@@ -3782,11 +3779,12 @@
       "published_at": "2026-12-08T00:27:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "中国共产党新闻网",
         "人民网",
+        "新华报业网",
         "新华网",
         "新华网客户端"
       ],
@@ -3828,6 +3826,18 @@
           "publisher": "新华网"
         },
         {
+          "title": "上海市委主要负责同志职务调整 - 新华报业网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrQWNvTWdFTzF4VWE5ckJzMkV4ejRtMjlFQmV4MVhFMFV4Y0tHSFpNOERIVXNfTE00dWlMTkdySUJycHBnU1dCbTlKZE9MWXpDbzRCeFhvb2dYS0ptUnNULU5VSTFnWHdMZjQw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.xhby.net",
+          "published_at": "2026-12-07T10:06:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华报业网"
+        },
+        {
           "title": "上海市委主要负责同志职务调整 - 人民网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCUkhUUklqdjBEQm5ZYjhjSWwwRm9uYTRhWHozdUVhUHRkUWN4d25OWWh0WFNXSncxZjRZWXo5cWF6Z3FpcURUT1RsMUtoV19CVjlvdkNLRk9BdThCOS1ZX21Kelh4NWg5MzVOY1Z5OA?oc=5",
@@ -3843,12 +3853,12 @@
       "id": "2026-12-07-5965cd62ca5cdfc85e7d",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T13:16:16Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T10:06:00Z",
       "latest_published_at": "2026-12-08T00:27:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 6
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 4
     },
     "2026-12-07-bb7b3112fafc5e33a0db": {
       "title": "中国海警舰艇编队在中国钓鱼岛及其附属岛屿领海内维权巡航 - 中国新闻网",
@@ -3923,7 +3933,7 @@
       "id": "2026-12-07-bb7b3112fafc5e33a0db",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T13:46:27Z",
-      "last_ranked_at": "2026-12-08T06:31:13Z",
+      "last_ranked_at": "2026-12-08T06:46:08Z",
       "first_published_at": "2026-12-07T08:36:00Z",
       "latest_published_at": "2026-12-07T13:17:39Z",
       "total_article_count": 4,
@@ -3931,5 +3941,5 @@
       "rank": 10
     }
   },
-  "updated_at": "2026-12-08T06:31:13Z"
+  "updated_at": "2026-12-08T06:46:08Z"
 }
