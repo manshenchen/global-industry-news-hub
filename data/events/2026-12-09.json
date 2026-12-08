@@ -142,7 +142,7 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:46:14Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 4,
@@ -235,7 +235,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:46:14Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -243,18 +243,18 @@
       "rank": 5
     },
     "2026-12-09-097a6b0424bbf3ae3659": {
-      "title": "Alexandria Ocasio-Cortez announces run for US Senate",
-      "link": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate",
-      "summary": "Alexandria Ocasio-Cortez, the popular, progressive Democrat known as AOC, has announced she will run for the US Senate in 2028, seeking to succeed Senate Democratic leader Chuck Schumer. It will disappoint many left-wing Democrats who had hoped Ocasio-Cortez would launch a presid",
-      "source": "France 24 English",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "source": "BBC World",
       "category": "国际",
-      "publisher": "France 24 English",
+      "publisher": "BBC World",
       "coverage": "world",
       "publisher_url": "",
-      "country": "FR",
-      "published_at": "2026-12-08T16:45:29Z",
+      "country": "UK",
+      "published_at": "2026-12-08T19:31:06Z",
       "lang": "en",
-      "t": "亚历山德里亚·奥卡西奥-科尔特斯宣布竞选美国参议院",
+      "t": "亚历山大·奥卡西奥-科特斯在2028年竞选参议院议员.",
       "source_count": 3,
       "article_count": 3,
       "sources": [
@@ -263,6 +263,18 @@
         "The Guardian"
       ],
       "articles": [
+        {
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "t": "亚历山大·奥卡西奥-科特斯在2028年竞选参议院议员.",
+          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "publisher_url": "",
+          "published_at": "2026-12-08T19:31:06Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "BBC"
+        },
         {
           "title": "Alexandria Ocasio-Cortez announces run for US Senate",
           "t": "亚历山德里亚·奥卡西奥-科尔特斯宣布竞选美国参议院",
@@ -274,18 +286,6 @@
           "country": "FR",
           "category": "国际",
           "publisher": "France 24 English"
-        },
-        {
-          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-          "t": "亚历山大·奥卡西奥-科特斯在2028年竞选参议院议员.",
-          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "publisher_url": "",
-          "published_at": "2026-12-08T15:59:24Z",
-          "lang": "en",
-          "country": "UK",
-          "category": "国际",
-          "publisher": "BBC"
         },
         {
           "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
@@ -303,12 +303,12 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:46:14Z",
       "first_published_at": "2026-12-08T15:43:55Z",
-      "latest_published_at": "2026-12-08T16:45:29Z",
+      "latest_published_at": "2026-12-08T19:31:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-09-bf68804ba4d4112c27fc": {
       "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
@@ -370,7 +370,7 @@
       "id": "2026-12-09-bf68804ba4d4112c27fc",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:16:23Z",
-      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:46:14Z",
       "first_published_at": "2026-12-08T15:35:02Z",
       "latest_published_at": "2026-12-08T15:55:02Z",
       "total_article_count": 3,
@@ -541,7 +541,7 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:46:14Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
@@ -608,7 +608,7 @@
       "id": "2026-12-09-37c65d6d1edb2cb9a1e8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:01:35Z",
-      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:46:14Z",
       "first_published_at": "2026-12-08T07:05:20Z",
       "latest_published_at": "2026-12-08T16:33:34Z",
       "total_article_count": 3,
@@ -688,7 +688,7 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:46:14Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
@@ -755,13 +755,13 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:46:14Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-08T19:06:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-08T19:31:17Z"
+  "updated_at": "2026-12-08T19:46:14Z"
 }
