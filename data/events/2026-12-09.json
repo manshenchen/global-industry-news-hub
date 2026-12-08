@@ -62,12 +62,12 @@
       "id": "2026-12-09-43ced061c5a32cfa62a9",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:01:28Z",
-      "last_ranked_at": "2026-12-08T16:31:31Z",
+      "last_ranked_at": "2026-12-08T16:46:06Z",
       "first_published_at": "2026-12-08T09:40:03Z",
       "latest_published_at": "2026-12-08T12:35:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-09-cd941b651f25c289908a": {
       "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
@@ -129,13 +129,80 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T16:31:31Z",
+      "last_ranked_at": "2026-12-08T16:46:06Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
+    },
+    "2026-12-09-6107e8f92593d7160fb8": {
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Boston Herald",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1weVR4MHladmRqUUNwMHowclhnRHZqQlRSajM1dE5PeXdCYjBKVHAzMGItOGprUi1oTlMwOVRxSnI5UWFQV21zaG9WcHpiclluSjJfdjRJN0N3akNfMENIUzhpcnJnQ3pQT1l3dS05YjA1bnRZT3hzak1RNDg?oc=5",
+      "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges Boston Herald",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Boston Herald",
+      "publisher_url": "https://www.bostonherald.com",
+      "country": "US",
+      "published_at": "2026-12-08T16:22:30Z",
+      "lang": "en",
+      "t": "中国首席执行官代表兆高速将Nvidia AI芯片转移到中国 美国起诉指控 - 波士顿先驱报",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Boston Herald",
+        "New York Daily News",
+        "WSLS"
+      ],
+      "articles": [
+        {
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Boston Herald",
+          "t": "中国首席执行官代表兆高速将Nvidia AI芯片转移到中国 美国起诉指控 - 波士顿先驱报",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1weVR4MHladmRqUUNwMHowclhnRHZqQlRSajM1dE5PeXdCYjBKVHAzMGItOGprUi1oTlMwOVRxSnI5UWFQV21zaG9WcHpiclluSjJfdjRJN0N3akNfMENIUzhpcnJnQ3pQT1l3dS05YjA1bnRZT3hzak1RNDg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bostonherald.com",
+          "published_at": "2026-12-08T16:22:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Boston Herald"
+        },
+        {
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - New York Daily News",
+          "t": "中国CEO代表兆速将Nvidia AI芯片转移到中国 美国起诉指控 - 纽约每日新闻",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DOFN4SUN4bHA3WUd5YnhCbjNTN1R3X1pBM204dW5SR2dyR3BTYjdSZ1BDbkhwUFpXTTlQeGpBVFdCMXlYZHR4c2cxUEFqVU1QZWlnMkI2eGJZdzdNdVVCa2oxRk1RcUsxXzZSa3lPT0ZYbVdjTFJkOUQ0RQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nydailynews.com",
+          "published_at": "2026-12-08T16:17:27Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "New York Daily News"
+        },
+        {
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - WSLS",
+          "t": "中国首席执行官代表兆速将Nvidia AI芯片转移到了中国,美国起诉书指称 - WSLS",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFZaSWMyWlJVWkp2YzJ3QVY0MklXanZQbWgwRlo4QnVQUmJWdHF0N1BiMTFTNEx5Rk1tUjNSV2EyZDZhMkRFRHowUVBCaFBxd2p1QkxoREExSmtnanBCajNfakVORlVwNVEteFBSTlEtTHM2WFJLQ0JTSWZzWDViTm5BYTR3S0tkRF83cEw5YmlSVS1MbUM3dFk1NWFJWFJPMjV5NEpLR2QyVGstRFlHVUVCMGJURzBVZ1h1YmU2UWcwTnBLSmpYWDRVUEdjZEl0LVhZTVRoSQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wsls.com",
+          "published_at": "2026-12-08T16:05:10Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSLS"
+        }
+      ],
+      "id": "2026-12-09-6107e8f92593d7160fb8",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T16:46:06Z",
+      "last_ranked_at": "2026-12-08T16:46:06Z",
+      "first_published_at": "2026-12-08T16:05:10Z",
+      "latest_published_at": "2026-12-08T16:22:30Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-08T16:31:31Z"
+  "updated_at": "2026-12-08T16:46:06Z"
 }
