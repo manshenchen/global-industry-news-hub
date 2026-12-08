@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:01:29Z",
+  "updated_at": "2026-12-08T05:16:02Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -141,7 +141,7 @@
       "id": "2026-12-07-c5c3c40e6f6b989af399",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T12:46:09Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T10:00:00Z",
       "latest_published_at": "2026-12-07T21:23:07Z",
       "total_article_count": 9,
@@ -273,7 +273,7 @@
       "id": "2026-12-07-f8fc78164a20be8ec0db",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T08:46:02Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T06:35:13Z",
       "latest_published_at": "2026-12-08T00:35:00Z",
       "total_article_count": 8,
@@ -440,7 +440,7 @@
       "id": "2026-12-07-3113ec86e417e4d0305f",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T07:31:34Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T05:02:00Z",
       "latest_published_at": "2026-12-07T09:26:25Z",
       "total_article_count": 11,
@@ -533,7 +533,7 @@
       "id": "2026-12-08-dfa7b02a39fafd3585d7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T19:46:16Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T12:28:29Z",
       "latest_published_at": "2026-12-07T18:47:20Z",
       "total_article_count": 5,
@@ -626,105 +626,12 @@
       "id": "2026-12-07-4f853f68d2125db5fca5",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T06:46:08Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T05:46:00Z",
       "latest_published_at": "2026-12-07T06:37:09Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 5
-    },
-    {
-      "title": "Asian shares trade mixed as caution sets in over AI-related shares - KTVN",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRDVCQ3dyU1h1cWpyR3kwLXMzamZMZ1UzeXVzVU5lUHFlUWt6Y29FTXRwVk0tbVF1M1JIWVRQbXJEaHZkZ1RIdHJLamJhWFkwU1ktVGNnb0N1a19IdzlzSlNoeFAzNnFZUlNKMTFjNHF4M0laT29iOTg4bkdZRkRzZFdhbm02V3JaVTU5N3dicWxvczhXcEJFbFNLSGlCVXhqWnJab0JHd2lteno4RXM1cXZ6SERBUmZyaTBRQjBWZklyZ1VaTHZLN19odHZpenFGSHREc2JRRzlidnNRVzdod3preFFwUzQ?oc=5",
-      "summary": "Asian shares trade mixed as caution sets in over AI-related shares KTVN",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "KTVN",
-      "publisher_url": "https://www.2news.com",
-      "country": "US",
-      "published_at": "2026-12-07T05:02:19Z",
-      "lang": "en",
-      "t": "亚洲股票贸易因对AI相关股票的警告而混合-KTVN",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "Bozeman Daily Chronicle",
-        "KTVN",
-        "Post Register",
-        "U.S. News & World Report",
-        "Yahoo Finance"
-      ],
-      "articles": [
-        {
-          "title": "Asian shares trade mixed as caution sets in over AI-related shares - KTVN",
-          "t": "亚洲股票贸易因对AI相关股票的警告而混合-KTVN",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRDVCQ3dyU1h1cWpyR3kwLXMzamZMZ1UzeXVzVU5lUHFlUWt6Y29FTXRwVk0tbVF1M1JIWVRQbXJEaHZkZ1RIdHJLamJhWFkwU1ktVGNnb0N1a19IdzlzSlNoeFAzNnFZUlNKMTFjNHF4M0laT29iOTg4bkdZRkRzZFdhbm02V3JaVTU5N3dicWxvczhXcEJFbFNLSGlCVXhqWnJab0JHd2lteno4RXM1cXZ6SERBUmZyaTBRQjBWZklyZ1VaTHZLN19odHZpenFGSHREc2JRRzlidnNRVzdod3preFFwUzQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.2news.com",
-          "published_at": "2026-12-07T05:02:19Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KTVN"
-        },
-        {
-          "title": "Asian shares trade mixed as caution sets in over AI-related shares - Post Register",
-          "t": "亚洲股票贸易因对AI相关股票的警告而混合-邮政登记",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONTgxY1F4Z2VESlhRSS1KWkdVUFdSNFZPQUt2MXU0eTdtRmlaNzFLSVM1NVZ6TVVDQkMycEs1YzdyNnVDNXNIUnN5cXQ3Zkp4aFBBaUxwanJHUWNyV3ZzZFpfMHNQN2xPV1Y1MThZUVVEendHXzhmRzRnaFRIUnI0RlZxYjYxNmJjRE9vN2JndmxfamtwWTVZbjZYN0w3eXU1d3ROSUFmWmFxRDVYUDVfdlVmSWNmVktQLThJNDEzMDRmb0FFeXVpNDh5b0loLWlMdVZPU3NfemJQLS1Na3RKTWtBVG94U0VudWc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.postregister.com",
-          "published_at": "2026-12-07T05:02:19Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Post Register"
-        },
-        {
-          "title": "Asian shares trade mixed as caution sets in over AI-related shares - Bozeman Daily Chronicle",
-          "t": "亚洲股权交易混合,",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa3J2NGQ1TFpaVGdQb0pMSFc0cnJMamoxY25La2ZiZ1FkZGYxNUFrTWs4TWE2QlZ0U2NQVkxQM0pQWGVvRl9oMmllaEJkemRoTklpVzJsM19uSEJIS2dXNjZGM3JvdmhDTkczQTZTTXN5WTUtNFBHaklEeVNXZmhyT0hUY3I5LXQxcnhOU1hXcFFEZjR0MDZ3cVItQ1hCb1BfZlN5UkZFVnJhN3VfcnhiamdZVXJ2bUN6a1luZDVBSjE2dV9CZXBqSUE5b2hNS0ZoQzFydTFxaWVZb1gxZDVUZVJaNUs1OF8tTE9lY3RqTTV0OVBxWE1UbFVvUTA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bozemandailychronicle.com",
-          "published_at": "2026-12-07T05:02:19Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bozeman Daily Chronicle"
-        },
-        {
-          "title": "Asian shares trade mixed as caution sets in over AI-related shares - Yahoo Finance",
-          "t": "亚洲股票贸易因对AI相关股票的警告而混合-雅虎金融.",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTkFlTXpuRnMzWjFIZ0NUSmptdGxVcXBpV1NhbWJ0LURic1Vtcm5RY0tLU1E2U3ZFUDVmazdRd2ZlRzlzcVhaVXdTbEtRbGUyVEQ1dmc5amx3MGVYbndKdmtoLU45QUU5S0xtWDh0N2ZCY3FyUlVsY0s3N3B3b3NHOXVfMUhhY0ZMa2dva0hONG9icGw3VnQ0ZU1rU184WktOYkJhbGNoVQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
-          "published_at": "2026-12-07T05:02:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "Asian Shares Trade Mixed as Caution Sets in Over AI-Related Shares - U.S. News & World Report",
-          "t": "《亚洲股份贸易混合集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集集集集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集集成集成集成集成集集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集成集集成集成集",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdl83UkZGOFJfc3VqcjZUT192OFB6UmE0SnlaeXNLbDJTbVZDOFVxMmF0TUM0bGxBVE1GbzJDa0RuSVFVcGE3SHZCa05KTkZtc3pZcDA0WlVyX0MyZm1MS19fRm9HSWhqeC0zSjdmUmp6azBObmhNOGdDN3lzd3doWXVVMnNBcjZyRlJHSVZlSDRoc0JDb3ZOb0UtejFJTHNLd1dsUjhhRlZIUzFBektkbXo5NlhMV3NNNVFQUkRLSzU?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.usnews.com",
-          "published_at": "2026-12-07T05:02:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "U.S. News & World Report"
-        }
-      ],
-      "id": "2026-12-07-b9fa105adcfb70d42b70",
-      "detail_path": "data/events/2026-12-07.json",
-      "first_seen_at": "2026-12-07T05:46:04Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
-      "first_published_at": "2026-12-07T05:02:00Z",
-      "latest_published_at": "2026-12-07T05:02:19Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
     },
     {
       "title": "NASA veröffentlicht erste Bilder von neuem Weltraumteleskop - FAZ",
@@ -799,12 +706,12 @@
       "id": "2026-12-08-1f7f64b62371692f7d66",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T01:46:14Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T23:20:15Z",
       "latest_published_at": "2026-12-08T03:29:13Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "上海市委主要负责同志职务调整 - 中国共产党新闻网",
@@ -879,12 +786,12 @@
       "id": "2026-12-07-5965cd62ca5cdfc85e7d",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T13:16:16Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T10:06:00Z",
       "latest_published_at": "2026-12-08T00:27:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "胡塞武装称沙特空袭也门多地 致6人死亡 - 中国新闻网",
@@ -959,12 +866,12 @@
       "id": "2026-12-08-e4dd59c1717cb45e4f3c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T00:46:12Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T21:33:40Z",
       "latest_published_at": "2026-12-07T22:12:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "迎来里程碑，特斯拉上海超级工厂第500万辆整车下线 - 汽车之家",
@@ -1039,12 +946,12 @@
       "id": "2026-12-07-102115182069653c1615",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T12:16:21Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T08:33:42Z",
       "latest_published_at": "2026-12-07T14:41:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "The NineHertz Launches AI-Native Offshore Development Centers with Measured Delivery Metrics for 2027 - AiThority",
@@ -1119,12 +1026,12 @@
       "id": "2026-12-07-141ec18bb8707dbe30fd",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T09:46:08Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T08:16:07Z",
       "latest_published_at": "2026-12-07T14:02:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "中国海警舰艇编队在中国钓鱼岛及其附属岛屿领海内维权巡航 - 中国新闻网",
@@ -1199,12 +1106,12 @@
       "id": "2026-12-07-bb7b3112fafc5e33a0db",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T13:46:27Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T08:36:00Z",
       "latest_published_at": "2026-12-07T13:17:39Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "美媒：美国拒绝日本增产“爱国者”导弹请求 - 中国新闻网",
@@ -1279,12 +1186,12 @@
       "id": "2026-12-07-20e47bcc045190f22613",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T13:01:31Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T10:21:56Z",
       "latest_published_at": "2026-12-07T11:25:17Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "伊朗称有油轮触雷起火 - 中国能源新闻网",
@@ -1359,12 +1266,12 @@
       "id": "2026-12-07-2b5aa78e682c3efa7ec1",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T07:01:36Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T05:51:01Z",
       "latest_published_at": "2026-12-07T09:56:50Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "Anthropic boss backs global AI pause if China included - Tech Xplore",
@@ -1439,12 +1346,12 @@
       "id": "2026-12-07-b7f123b1683f517a63b3",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T07:31:34Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T06:53:00Z",
       "latest_published_at": "2026-12-07T09:40:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "韩国LG新能源公司遭网络攻击，暂停全球生产 - ThePaper.cn",
@@ -1519,12 +1426,12 @@
       "id": "2026-12-08-de655f664f8e068f512c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T18:46:09Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T06:24:00Z",
       "latest_published_at": "2026-12-07T07:09:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8% - 中国经济网",
@@ -1586,12 +1493,12 @@
       "id": "2026-12-08-9779b04776500ebc7b2d",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:01:29Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-08T02:35:45Z",
       "latest_published_at": "2026-12-08T02:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "日本政府拟大幅增加防卫费 “扩军胃口”远超财政承受力 - 中国新闻网",
@@ -1653,12 +1560,12 @@
       "id": "2026-12-08-4cd301339c685e549577",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:01:29Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T22:45:39Z",
       "latest_published_at": "2026-12-08T02:49:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "中国代表强调必须保护武装冲突中的医务人员和设施 - 习近平外交思想和新时代中国外交",
@@ -1720,12 +1627,12 @@
       "id": "2026-12-08-53c44b86b4e83f200004",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T04:46:20Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T23:18:00Z",
       "latest_published_at": "2026-12-08T00:58:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "县里的店越来越好逛（大数据观察·县域消费） - 中国共产党新闻网",
@@ -1787,9 +1694,76 @@
       "id": "2026-12-08-08af8b36703b17a5bafc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T01:16:12Z",
-      "last_ranked_at": "2026-12-08T05:01:29Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
       "first_published_at": "2026-12-07T22:19:00Z",
       "latest_published_at": "2026-12-08T00:44:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "国际油价7日下跌 - 新蓝网",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkMmp3SWVnb0NCQkU5c2I4TGkwa3lDazNndm1vb1N5Z2VSSDNVVFdwS3lvaUJXVmIzdjZsWXdsWjRuNEl4TE5Cd09lNzBuNFE?oc=5",
+      "summary": "国际油价7日下跌 新蓝网 （图表）国际油价12月2日上涨 Sohu 国际油价迎来上涨 机构预计2027年油价有望回落 新浪财经_金融信息服务商 12月6日凌晨国际原油收盘：WTI、布伦特最新价格整理 news.qq.com 国际油价12月4日下跌 凤凰网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "新蓝网",
+      "publisher_url": "https://www.cztv.com",
+      "country": "CN",
+      "published_at": "2026-12-08T00:12:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "央广网",
+        "新华网",
+        "新蓝网"
+      ],
+      "articles": [
+        {
+          "title": "国际油价7日下跌 - 新蓝网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkMmp3SWVnb0NCQkU5c2I4TGkwa3lDazNndm1vb1N5Z2VSSDNVVFdwS3lvaUJXVmIzdjZsWXdsWjRuNEl4TE5Cd09lNzBuNFE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cztv.com",
+          "published_at": "2026-12-08T00:12:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新蓝网"
+        },
+        {
+          "title": "国际油价7日下跌 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EWm1aMFBEazRBN2tOZUVQa3FkOGpncFFmNzZqdlhRTFBMREdjTW5LNTNsX1FzSDBGU1Jrc21kRjNrMENpS184SURtd2JUX1lPcm53OXFKM21GM3ZzZ0hweFdaRV8zOFVJ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cnr.cn",
+          "published_at": "2026-12-07T23:01:21Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广网"
+        },
+        {
+          "title": "国际油价7日下跌 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GNHpRRkhvbjRDOXZUZVVkU3pBRUduNXF6QVJQU2FLbWVWcGVCS2NpdzRxRTNpcHRwV2twR2tCTGxZTEV6a09NNDF1OFVyYVdENkNNLUw5ZGt6Z1BsWXdGMmViaFBELWpCLVVReWNqV3ZGR1N3OThV?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-07T21:09:55Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-08-45dba6fd5411f3845cb4",
+      "detail_path": "data/events/2026-12-08.json",
+      "first_seen_at": "2026-12-08T02:46:16Z",
+      "last_ranked_at": "2026-12-08T05:16:02Z",
+      "first_published_at": "2026-12-07T21:09:55Z",
+      "latest_published_at": "2026-12-08T00:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
