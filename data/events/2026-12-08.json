@@ -583,12 +583,12 @@
       "id": "2026-12-08-2d873ab1ea0f206fe973",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T23:46:03Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-07T22:00:02Z",
       "latest_published_at": "2026-12-07T22:24:44Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 11
     },
     "2026-12-08-c32d0c2dd1874d71fbed": {
       "title": "BigBear.ai vs. Nebius: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -730,12 +730,12 @@
       "id": "2026-12-08-e4dd59c1717cb45e4f3c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T00:46:12Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-07T21:33:40Z",
       "latest_published_at": "2026-12-07T22:12:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 12
     },
     "2026-12-08-08af8b36703b17a5bafc": {
       "title": "县里的店越来越好逛（大数据观察·县域消费） - 央视网",
@@ -908,25 +908,38 @@
       "rank": 19
     },
     "2026-12-08-95ce6895a40d9084545a": {
-      "title": "中俄蒙举行安全事务高级代表会晤 - 新华网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM0RVZmdBXzdVclZVNERxYy1yMU1VTVRYRGdBb240QkJyai00b1ZBenlTOUdHM2FzQlhLY2hxRWJ4X3d5X21IT29FME5zSWVtRjM2aGxoNTJCRDkwdTYzRGwyN3lRLU5RbDFMMkx1TDZNZjN6VWc2SklvYzBLTjA?oc=5",
-      "summary": "中俄蒙举行安全事务高级代表会晤 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "中俄蒙举行安全事务高级代表会晤 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGY4RHNWN01UV2NmbUd4MmQzSUYzZU9FQWlFZ25iWFN0a3NBYURMeGY3TDJRS211RVlTREZzR0U1WW5jamQ2cGJKbEFWdHo0dzB4U1ptc2lkQUpUMzZMNS1oNkxEbXg2eFFNb3otWTJoRXZUa2xyT014Wjg5VTNWNWlZbjR4VE5NdkE3U3BPRG4zbUpEN0ZhTTRB?oc=5",
+      "summary": "中俄蒙举行安全事务高级代表会晤 新华网客户端 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "新华网",
-      "publisher_url": "https://www.news.cn",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
       "country": "CN",
-      "published_at": "2026-12-08T15:42:26Z",
+      "published_at": "2026-12-08T15:47:34Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "上观新闻",
         "人民网",
-        "新华网"
+        "新华网",
+        "新华网客户端"
       ],
       "articles": [
+        {
+          "title": "中俄蒙举行安全事务高级代表会晤 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGY4RHNWN01UV2NmbUd4MmQzSUYzZU9FQWlFZ25iWFN0a3NBYURMeGY3TDJRS211RVlTREZzR0U1WW5jamQ2cGJKbEFWdHo0dzB4U1ptc2lkQUpUMzZMNS1oNkxEbXg2eFFNb3otWTJoRXZUa2xyT014Wjg5VTNWNWlZbjR4VE5NdkE3U3BPRG4zbUpEN0ZhTTRB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-08T15:47:34Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
         {
           "title": "中俄蒙举行安全事务高级代表会晤 - 新华网",
           "t": "",
@@ -979,12 +992,12 @@
       "id": "2026-12-08-95ce6895a40d9084545a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T02:31:26Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-07T15:01:03Z",
-      "latest_published_at": "2026-12-08T15:42:26Z",
-      "total_article_count": 4,
-      "total_source_count": 3,
-      "rank": 15
+      "latest_published_at": "2026-12-08T15:47:34Z",
+      "total_article_count": 5,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-08-45dba6fd5411f3845cb4": {
       "title": "国际油价7日下跌 - 新蓝网",
@@ -1645,12 +1658,12 @@
       "id": "2026-12-08-bc73a75176e5e83171f9",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T05:10:00Z",
       "latest_published_at": "2026-12-08T10:24:00Z",
       "total_article_count": 8,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-08-e16a72439b504178f572": {
       "title": "习近平总书记引领社会主义文艺繁荣发展纪实 - 法治网",
@@ -1792,12 +1805,12 @@
       "id": "2026-12-08-8ae33c77b982700ca025",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T01:10:00Z",
       "latest_published_at": "2026-12-08T08:11:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 10
     },
     "2026-12-08-9bccc9e7127d622e2adb": {
       "title": "尼日利亚宣布本轮埃博拉疫情结束 - 中国新闻网",
@@ -1964,7 +1977,7 @@
       "id": "2026-12-08-048099bfbf465ee3fced",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T08:46:22Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-07T22:17:00Z",
       "latest_published_at": "2026-12-08T13:21:00Z",
       "total_article_count": 5,
@@ -2111,12 +2124,12 @@
       "id": "2026-12-08-55950e7b62789326cddc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T11:46:11Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T09:15:30Z",
       "latest_published_at": "2026-12-08T10:02:58Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 9
     },
     "2026-12-08-ec0098623fc31f24c05a": {
       "title": "习近平会见波兰总理图斯克 - 中华人民共和国司法部",
@@ -2191,12 +2204,12 @@
       "id": "2026-12-08-ec0098623fc31f24c05a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T12:46:07Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T08:31:56Z",
       "latest_published_at": "2026-12-08T11:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 8
     },
     "2026-12-08-e71a3c13b962c447feb0": {
       "title": "Microsoft president warns AI is 'slipping beyond our control' - ABC7 Bay Area",
@@ -2336,7 +2349,7 @@
       "id": "2026-12-08-e71a3c13b962c447feb0",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T12:18:22Z",
       "latest_published_at": "2026-12-08T13:19:36Z",
       "total_article_count": 9,
@@ -2344,25 +2357,37 @@
       "rank": 2
     },
     "2026-12-08-6a57cfc1f11250decb89": {
-      "title": "苏翊鸣获国际奥协2026年最佳男子运动员奖 - 新华网",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEZVaEJ6dlhtTnNseG5jaFBsUWVKNU5rU1NkYW1GM0ZvS3pfb2dtMUxfNUFRSmtxWVBuZW9KemlGby1Fc3p0endMbWlieXVwX3p0M2Y4YkROWWRFUE1oakhaa1JHRzFBQTkwQjlJY09mMHAwLUVURktOUWJONzUxRw?oc=5",
-      "summary": "苏翊鸣获国际奥协2026年最佳男子运动员奖 新华网 22岁生日当天夺冬奥会金牌，苏翊鸣当选国际奥协最佳男运动员 Sohu 新浪网· 新浪网 ANOC颁奖礼｜男花女壁获友谊奖 苏翊鸣膺冬奥最佳男运动员 星島頭條 苏翊鸣：“热爱最重要，希望激励更多追梦人” 京报网",
+      "title": "苏翊鸣获国际奥协最佳男子运动员奖 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tX1pDci1sbUZBODZPV0pWMWVzZFBPc09BY0NJN1Vfd21Fc1Bqby1mS2RhclJPd2NHUHEyRXBUQVVMaWlpMEdJc3I1b0dGSEpXcVJTbDgzTy1Bc2VlU0VOWlJjNWhNM3Fi?oc=5",
+      "summary": "苏翊鸣获国际奥协最佳男子运动员奖 中国新闻网 22岁生日当天夺冬奥会金牌，苏翊鸣当选国际奥协最佳男运动员 Sohu 新浪网· 新浪网 ANOC颁奖礼｜男花女壁获友谊奖 苏翊鸣膺冬奥最佳男运动员 星島頭條 苏翊鸣：“热爱最重要，希望激励更多追梦人” 京报网",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "新华网",
-      "publisher_url": "https://www.news.cn",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
       "country": "CN",
-      "published_at": "2026-12-08T15:14:01Z",
+      "published_at": "2026-12-08T15:56:32Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
-      "article_count": 4,
+      "article_count": 5,
       "sources": [
         "中国新闻网",
         "新华网",
         "新华网客户端"
       ],
       "articles": [
+        {
+          "title": "苏翊鸣获国际奥协最佳男子运动员奖 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tX1pDci1sbUZBODZPV0pWMWVzZFBPc09BY0NJN1Vfd21Fc1Bqby1mS2RhclJPd2NHUHEyRXBUQVVMaWlpMEdJc3I1b0dGSEpXcVJTbDgzTy1Bc2VlU0VOWlJjNWhNM3Fi?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-08T15:56:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
         {
           "title": "苏翊鸣获国际奥协2026年最佳男子运动员奖 - 新华网",
           "t": "",
@@ -2415,12 +2440,12 @@
       "id": "2026-12-08-6a57cfc1f11250decb89",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T11:30:08Z",
-      "latest_published_at": "2026-12-08T15:14:01Z",
-      "total_article_count": 4,
+      "latest_published_at": "2026-12-08T15:56:32Z",
+      "total_article_count": 5,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 13
     },
     "2026-12-08-7a52827312c4c3ae61be": {
       "title": "伊朗称一艘油轮在海塞卜港以北海域爆炸起火 - 新蓝网",
@@ -2743,7 +2768,7 @@
       "id": "2026-12-08-f4ffd5dd525121ab2af7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T13:06:07Z",
       "latest_published_at": "2026-12-08T13:57:05Z",
       "total_article_count": 18,
@@ -2878,7 +2903,7 @@
       "id": "2026-12-08-c2c9419b3d3d4ece404e",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T14:31:29Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T12:00:01Z",
       "latest_published_at": "2026-12-08T14:22:39Z",
       "total_article_count": 3,
@@ -2945,7 +2970,7 @@
       "id": "2026-12-08-36c482fdbe72d7f7f9f2",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T15:31:28Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T12:53:13Z",
       "latest_published_at": "2026-12-08T13:45:00Z",
       "total_article_count": 3,
@@ -3012,7 +3037,7 @@
       "id": "2026-12-08-7f73c05d7ad78ec81d04",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T15:31:28Z",
-      "last_ranked_at": "2026-12-08T17:31:18Z",
+      "last_ranked_at": "2026-12-08T17:46:03Z",
       "first_published_at": "2026-12-08T12:56:56Z",
       "latest_published_at": "2026-12-08T13:26:00Z",
       "total_article_count": 3,
@@ -3020,5 +3045,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-08T17:31:18Z"
+  "updated_at": "2026-12-08T17:46:03Z"
 }
