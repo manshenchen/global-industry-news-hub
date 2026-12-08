@@ -142,12 +142,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-09-6107e8f92593d7160fb8": {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
@@ -235,12 +235,12 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-09-097a6b0424bbf3ae3659": {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
@@ -303,7 +303,7 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T19:31:06Z",
       "total_article_count": 3,
@@ -541,12 +541,12 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 2
+      "rank": 3
     },
     "2026-12-09-37c65d6d1edb2cb9a1e8": {
       "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - AFP.com",
@@ -688,12 +688,12 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-09-3815702ffb5eb319ef46": {
       "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Globe and Mail",
@@ -768,12 +768,12 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-08T19:35:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 9
     },
     "2026-12-09-2663cdb73fe3c6402cd0": {
       "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - kare11.com",
@@ -787,12 +787,13 @@
       "published_at": "2026-12-08T19:09:37Z",
       "lang": "en",
       "t": "\"社会无法跟上\":微软总裁警告AI\"正在逃避人的控制\",并敦促法律限制 - kare11.com",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "13WMAZ",
         "firstcoastnews.com",
         "kare11.com",
+        "KVUE",
         "WNEP"
       ],
       "articles": [
@@ -807,6 +808,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "kare11.com"
+        },
+        {
+          "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - KVUE",
+          "t": "微软总裁警告AI正在\"逃避人类控制\",",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUhuOFlmUFVSVjhtaHVNZUF6R2N3d2U1X2dZTEdrV19PSDEtazBjc1lmaGtycEpIU01YdVd0MWxSdVZ4OUptRlFxaGNOb0plenlsazc4Y1ZRRW4taTRNYXNwQXJoSXVJOWsxbE1jMUtrN2NSZkgtYjVvSThhZUNoOUxJYTU0ZDBxY3E3WnM3Z3NleUdWajA2OG9EVTJVOHk0d19HVGdhek9FUG0yRnZHVllYaWdYZGhDc0NIaE1Tc1c5WlMxQWllZEhycw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kvue.com",
+          "published_at": "2026-12-08T19:05:53Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KVUE"
         },
         {
           "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - firstcoastnews.com",
@@ -848,12 +861,12 @@
       "id": "2026-12-09-2663cdb73fe3c6402cd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T19:05:00Z",
       "latest_published_at": "2026-12-08T19:09:37Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 8
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     "2026-12-09-b2b5a2305e6dc356966c": {
       "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - Yahoo Finance",
@@ -915,7 +928,7 @@
       "id": "2026-12-09-b2b5a2305e6dc356966c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T18:15:01Z",
       "latest_published_at": "2026-12-08T18:35:01Z",
       "total_article_count": 3,
@@ -934,10 +947,11 @@
       "published_at": "2026-12-08T20:05:56Z",
       "lang": "en",
       "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KTXS",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "KTXS",
+        "WACH.com",
         "WEAR-TV",
         "WZTV"
       ],
@@ -953,6 +967,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KTXS"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WACH.com",
+          "t": "求职者应做什么? 雇主将批判性思维置于AI技能之上 - WACH.com",
+          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQYWpiYlZ1YlZWUEhLbFg1azR3aFZjWGtBUWY4Q3ZfSmV4N2JYc3dvZHlsaDUxUXRwOGhYaGdnQVY2UWFlUFNiOThhMy1fM2MyRmtoNll0M2JBemNiM3dqY0lkdnU2cXNBYW5HOHlTVEF4QjVHSDhQakFyd082Rm54cGJtNC1QYjZVVC1VWk9YeEZWcHBxYk1ZNTBUcFd6R2xIVF9lVmhlRDM3Um9iVlZmMHJtVm51LVhvVG56YnJIRmFFX0JydVRLX1huYktZMDIwUlkwVTFVZG15R2txbW94aUNvMjAyNXFva2tldnd0amJ4QnEzeExwdW80cy1ZaF92Qm1SQkVKNGxWR1BoQUVsMk9ieFlhOUExRGwzZ1pZblo0WWNZUlUyQkdleUZzMU4zZzZ2NEFkcGoxSUFOMmZvS19IcW81Sy1xZ1lGNnJxeUMwT0hEb29DT2x5U1hUSS1TazBFTGxQYjFHelpNQXc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wach.com",
+          "published_at": "2026-12-08T20:02:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WACH.com"
         },
         {
           "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WZTV",
@@ -982,13 +1008,13 @@
       "id": "2026-12-09-d9a0fbfe1aa2b28d3fd1",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:16:12Z",
-      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:31:25Z",
       "first_published_at": "2026-12-08T19:59:43Z",
       "latest_published_at": "2026-12-08T20:05:56Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
     }
   },
-  "updated_at": "2026-12-08T20:16:12Z"
+  "updated_at": "2026-12-08T20:31:25Z"
 }
