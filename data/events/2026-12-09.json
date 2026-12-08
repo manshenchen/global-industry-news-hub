@@ -142,7 +142,7 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T19:16:02Z",
+      "last_ranked_at": "2026-12-08T19:31:17Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 4,
@@ -235,7 +235,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T19:16:02Z",
+      "last_ranked_at": "2026-12-08T19:31:17Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -279,12 +279,12 @@
           "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "t": "亚历山大·奥卡西奥-科特斯在2028年竞选参议院议员.",
           "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
+          "source": "BBC World",
           "publisher_url": "",
           "published_at": "2026-12-08T15:59:24Z",
           "lang": "en",
           "country": "UK",
-          "category": "头条",
+          "category": "国际",
           "publisher": "BBC"
         },
         {
@@ -303,12 +303,12 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T19:16:02Z",
+      "last_ranked_at": "2026-12-08T19:31:17Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T16:45:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-09-bf68804ba4d4112c27fc": {
       "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
@@ -370,12 +370,12 @@
       "id": "2026-12-09-bf68804ba4d4112c27fc",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:16:23Z",
-      "last_ranked_at": "2026-12-08T19:16:02Z",
+      "last_ranked_at": "2026-12-08T19:31:17Z",
       "first_published_at": "2026-12-08T15:35:02Z",
       "latest_published_at": "2026-12-08T15:55:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-09-a23ccac5423f57546dd0": {
       "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - The Press Democrat",
@@ -541,7 +541,7 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T19:16:02Z",
+      "last_ranked_at": "2026-12-08T19:31:17Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
@@ -608,12 +608,12 @@
       "id": "2026-12-09-37c65d6d1edb2cb9a1e8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:01:35Z",
-      "last_ranked_at": "2026-12-08T19:16:02Z",
+      "last_ranked_at": "2026-12-08T19:31:17Z",
       "first_published_at": "2026-12-08T07:05:20Z",
       "latest_published_at": "2026-12-08T16:33:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-09-a63223ed090d4d4502b5": {
       "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - ThePaper.cn",
@@ -688,13 +688,80 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T19:16:02Z",
+      "last_ranked_at": "2026-12-08T19:31:17Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 9
+    },
+    "2026-12-09-3815702ffb5eb319ef46": {
+      "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUURVeVlMak1pMVkzYjhFZWNQc0tSOFg4Smt1bXdBcWNmRWt6QmUzcy1xcmVhbTFSY0hEZDJDTEF0MXVjaU9PTFF3Z3V3aElqVS1ZaDdQTHF5cTVpMUdmRzVRSUtiWGlVZDJHZ0ZtSklSWGI0bGlDYUVMTll5M00xY0tn?oc=5",
+      "summary": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO AOL.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "AOL.com",
+      "publisher_url": "https://www.aol.com",
+      "country": "US",
+      "published_at": "2026-12-08T19:06:01Z",
+      "lang": "en",
+      "t": "不是SpaceX,不是Nvidia。这是人工智能(AI)的股票,我将在Anthropic IPO之后购买 - AOL.com",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "AOL.com",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - AOL.com",
+          "t": "不是SpaceX,不是Nvidia。这是人工智能(AI)的股票,我将在Anthropic IPO之后购买 - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUURVeVlMak1pMVkzYjhFZWNQc0tSOFg4Smt1bXdBcWNmRWt6QmUzcy1xcmVhbTFSY0hEZDJDTEF0MXVjaU9PTFF3Z3V3aElqVS1ZaDdQTHF5cTVpMUdmRzVRSUtiWGlVZDJHZ0ZtSklSWGI0bGlDYUVMTll5M00xY0tn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-08T19:06:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
+        },
+        {
+          "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - Yahoo Finance",
+          "t": "不是SpaceX,不是Nvidia,这是人工智能(AI)的股票 我将在Anthropic IPO之后买到——雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzkxVENON3JoZElLZ1RRQndFY1Qwa1JRMHU3VHdnUkg5LTNBazF2Y3Nja05FclM0b2lOVU4xdnhKSEVVNWthYXlPbUlfbzZKVHQwMzlSeEpjSm5Pd3U0OVV0WFc5OGI5N05QT3dROTNOR0VOanpoanFYVWdObWhlWjBaWmk3enVhTVBpeDNOellsTWRSZlBrR0JPbFc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-08T19:06:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Motley Fool",
+          "t": "不是SpaceX,不是Nvidia 这是人工智能(AI)的股票 我会在Anthropic IPO之后买到的 - Motley 傻瓜",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT1ZqR2tCOFNsRzNLbUlyakw0aE5SYlhhaDNQOHRhN3gyM1pzckt2VV9tblZ1TmlucmxIaGVOYXBtSmk0T05YSFZGZE9PZVM3TFFKcC1kN1VRY2hWMHdkeUgzN21SOHRhaVdKcHoxaUpGS1BGaDREMDk3NjNWNmhmcFJYb3UwSTNIZ1ZJQmVhazZHWWs2SUVWVEdsV3dfMDUxbFdtbXFKb1ZkOGdmZGlSSmFIektvUmZJbFk3MzdKUzNNekVIQ1hqaWRDcWpSaHdYZ1ExVkVtbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-08T18:46:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-09-3815702ffb5eb319ef46",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T19:31:17Z",
+      "last_ranked_at": "2026-12-08T19:31:17Z",
+      "first_published_at": "2026-12-08T18:46:01Z",
+      "latest_published_at": "2026-12-08T19:06:01Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-08T19:16:02Z"
+  "updated_at": "2026-12-08T19:31:17Z"
 }
