@@ -142,7 +142,7 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 4,
@@ -235,7 +235,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -303,12 +303,12 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T19:31:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-09-bf68804ba4d4112c27fc": {
       "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
@@ -541,7 +541,7 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
@@ -608,7 +608,7 @@
       "id": "2026-12-09-37c65d6d1edb2cb9a1e8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:01:35Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T07:05:20Z",
       "latest_published_at": "2026-12-08T16:33:34Z",
       "total_article_count": 3,
@@ -688,7 +688,7 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
@@ -768,7 +768,7 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-08T19:35:38Z",
       "total_article_count": 4,
@@ -900,7 +900,7 @@
       "id": "2026-12-09-2663cdb73fe3c6402cd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T19:05:00Z",
       "latest_published_at": "2026-12-08T19:09:37Z",
       "total_article_count": 8,
@@ -967,12 +967,12 @@
       "id": "2026-12-09-b2b5a2305e6dc356966c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T18:15:01Z",
       "latest_published_at": "2026-12-08T18:35:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-09-d9a0fbfe1aa2b28d3fd1": {
       "title": "What job seekers should do as employers prioritize critical thinking over AI skills - Fox 28",
@@ -986,8 +986,8 @@
       "published_at": "2026-12-08T20:07:32Z",
       "lang": "en",
       "t": "求职者应做什么,雇主将批判性思维置于AI技能之上----Fox 28",
-      "source_count": 13,
-      "article_count": 13,
+      "source_count": 14,
+      "article_count": 14,
       "sources": [
         "Fox 28",
         "KGAN",
@@ -1000,6 +1000,7 @@
         "WCYB",
         "WEAR-TV",
         "WJAC",
+        "WJLA",
         "WKRC",
         "WZTV"
       ],
@@ -1041,6 +1042,18 @@
           "publisher": "KTXS"
         },
         {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WACH.com",
+          "t": "求职者应做什么? 雇主将批判性思维置于AI技能之上 - WACH.com",
+          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQYWpiYlZ1YlZWUEhLbFg1azR3aFZjWGtBUWY4Q3ZfSmV4N2JYc3dvZHlsaDUxUXRwOGhYaGdnQVY2UWFlUFNiOThhMy1fM2MyRmtoNll0M2JBemNiM3dqY0lkdnU2cXNBYW5HOHlTVEF4QjVHSDhQakFyd082Rm54cGJtNC1QYjZVVC1VWk9YeEZWcHBxYk1ZNTBUcFd6R2xIVF9lVmhlRDM3Um9iVlZmMHJtVm51LVhvVG56YnJIRmFFX0JydVRLX1huYktZMDIwUlkwVTFVZG15R2txbW94aUNvMjAyNXFva2tldnd0amJ4QnEzeExwdW80cy1ZaF92Qm1SQkVKNGxWR1BoQUVsMk9ieFlhOUExRGwzZ1pZblo0WWNZUlUyQkdleUZzMU4zZzZ2NEFkcGoxSUFOMmZvS19IcW81Sy1xZ1lGNnJxeUMwT0hEb29DT2x5U1hUSS1TazBFTGxQYjFHelpNQXc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wach.com",
+          "published_at": "2026-12-08T20:03:17Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WACH.com"
+        },
+        {
           "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KVII",
           "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KVII",
           "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQM3M2SEZ5QWtwUGxkVFNjSngyTFprY0NtR1lzSkhBcURqZ0otZVAtaDhxRmJZZnd2bDdFZ3I0MjVHS0RDSWJVcTI2YS1aUEdnbV9KMXBjVk9CY0dmcDdqSkZtSmdVLUM3aW1wOXJFN0tEOTBiejNTVlFNY05pNE1vNjZhQWNqTG1SM1hVdUlqaWRwa0M4c1pWNDJpbllTUF96ZVZ4a1NEUGg2OGU2SEh3Y296b3dYLVVqQ2U0MkVBa0NRS0tXb1U1U0RFZVFzLTQtU1dVdlNjdUJoMHRRZkkwc0dkODUzakRFWmxHSmRucUpnc0t6YzBUU3RqcGFCUndqQXJndUlqLU9mWlI1VWdVMkljOXh0UnhYRnFUY1daWUdKRkVkdTJ2WU9mTjkxSlU3TWVORFJTTmp6allEX3JuV1Q0a2xHRUZUVUdMVXdtVmd0OVB2VzQ1RXdBVjF4RDRFcEI4VjlxWnFYN21XRDlWWS1hVDR2LVlr?oc=5",
@@ -1077,18 +1090,6 @@
           "publisher": "KHGI"
         },
         {
-          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WACH.com",
-          "t": "求职者应做什么? 雇主将批判性思维置于AI技能之上 - WACH.com",
-          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQYWpiYlZ1YlZWUEhLbFg1azR3aFZjWGtBUWY4Q3ZfSmV4N2JYc3dvZHlsaDUxUXRwOGhYaGdnQVY2UWFlUFNiOThhMy1fM2MyRmtoNll0M2JBemNiM3dqY0lkdnU2cXNBYW5HOHlTVEF4QjVHSDhQakFyd082Rm54cGJtNC1QYjZVVC1VWk9YeEZWcHBxYk1ZNTBUcFd6R2xIVF9lVmhlRDM3Um9iVlZmMHJtVm51LVhvVG56YnJIRmFFX0JydVRLX1huYktZMDIwUlkwVTFVZG15R2txbW94aUNvMjAyNXFva2tldnd0amJ4QnEzeExwdW80cy1ZaF92Qm1SQkVKNGxWR1BoQUVsMk9ieFlhOUExRGwzZ1pZblo0WWNZUlUyQkdleUZzMU4zZzZ2NEFkcGoxSUFOMmZvS19IcW81Sy1xZ1lGNnJxeUMwT0hEb29DT2x5U1hUSS1TazBFTGxQYjFHelpNQXc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://wach.com",
-          "published_at": "2026-12-08T20:02:20Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WACH.com"
-        },
-        {
           "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WZTV",
           "t": "求职者应做什么,雇主将批判性思维置于AI技能之上----WZTV",
           "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNNGJfaDRBemRNQnNZdU8tRDNHQVBOQVJBMnJEZC1MYTI4cmtERFE0dXkxUTgwd0NvWnloQ1R3ajMxamE3Y1dPWk9FbE02cXN1TEl0dk16cVpCVWw0SlRzb2RGVEl2SlFOOWhDakZxWElUTm1rbC1SLV9jb1hrcWlIMkR5cS1VNnVuczNrVjAxWHlYQkJoVjlUbU12LUpNdWdqaWtCb3JpTjdSek1qbTRPZUpYenk2MEU1RS1oSzMwbWpQZ0VfZksydk9VOGFsTDhNOHVnMm96enkzdENGd2NsQjRRVlJYdExxc250c3c4SHBHWjk5OWw0d3NoQkx0V20tVHFUOEpQQUFIZElNcHEwbks2aG93c1l4ZFRYLUJ3dEx3dmVka19VN1JwdS1mZGQ2OWFCY1QyMmNyQ2ZaOGwxMF9tUkRWLTFud0F5WnZhczVXS3M1NFRqd3BkbVdjaHVhSEFQdU9CbDhpS01VdDlJ?oc=5",
@@ -1111,6 +1112,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WEAR-TV"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WJLA",
+          "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - WJLA",
+          "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPREl5eEt0OXZoenVRY3pvbFl5dXZHdjVoelJHUHJLa29NT21CWGdfSHpNYjRyUzlaNDhGNXBFRE9nUm8zR2lnTEJ4clpnejJFNFlQY3gxNi1pZUJaOG1vREE5Wnc4QkNpQXJWWlVJRGZOSFg2UUx1cFlPNk82WnBZb2hrcURiWUVhS1hQVjlvM2lsUlpLQnZGZWE1SVlpM00yQjdPcHg4TFRPb0p3MFlJUE9URTZGVGd3cUJnMHZyVWNubVZZNXRIS2c3bHM1bW5rNkNkTTdkVEllQmdSZlN5bVp2ZG1sam04dHRkWFVqdkNaMmJySjdIM2EtMFdNZ3dqQWxTM0szTlV4ckJqOUxrMkpnM0QyM1pHLUVjYTEtakZBbXpxYlNzNGh3cER0NVUtNTUwZkhWRW1kYlRwUTYzck9WVlVsTzNfM2J4V3JXVXE1NVFRd3J0dUxIUExGbnJ0M2x4NkFTWHllS0FVVzlxczRjd1JYdGtjM1JLaFQ1ajNJdXFvbVlEZnhmYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wjla.com",
+          "published_at": "2026-12-08T19:59:12Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WJLA"
         },
         {
           "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WJAC",
@@ -1164,13 +1177,13 @@
       "id": "2026-12-09-d9a0fbfe1aa2b28d3fd1",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:16:12Z",
-      "last_ranked_at": "2026-12-08T21:31:20Z",
+      "last_ranked_at": "2026-12-08T21:46:12Z",
       "first_published_at": "2026-12-08T19:57:17Z",
       "latest_published_at": "2026-12-08T20:07:32Z",
-      "total_article_count": 13,
-      "total_source_count": 13,
+      "total_article_count": 14,
+      "total_source_count": 14,
       "rank": 2
     }
   },
-  "updated_at": "2026-12-08T21:31:20Z"
+  "updated_at": "2026-12-08T21:46:12Z"
 }
