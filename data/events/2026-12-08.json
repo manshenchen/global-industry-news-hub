@@ -437,12 +437,12 @@
       "id": "2026-12-08-dfa7b02a39fafd3585d7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T19:46:16Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T12:28:29Z",
       "latest_published_at": "2026-12-07T18:47:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
+      "rank": 3
     },
     "2026-12-08-cc5f3b1ef681606c57f0": {
       "title": "寒潮、暴雪、强对流天气预警齐发 - 紫牛新闻",
@@ -718,23 +718,23 @@
       "id": "2026-12-08-e4dd59c1717cb45e4f3c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T00:46:12Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T21:33:40Z",
       "latest_published_at": "2026-12-07T22:12:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-08-08af8b36703b17a5bafc": {
-      "title": "县里的店越来越好逛（大数据观察·县域消费） - 中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04M1NKWkQyMlR3SG9lRER2VHZxcW1pb2kxZVVqMUQyOWMtVXdOUEU3ZFZCSkZQNTduTm93bnZJMjdrTFF4TENuSnpwaUF0Rlh3dkZQZl9jeGhRRGJBbm0zRTF3amN5Q0RDU1E?oc=5",
-      "summary": "县里的店越来越好逛（大数据观察·县域消费） 中国共产党新闻网 引优秀品牌，促多元消费，县里的店越来越好逛 中国新闻网 每10块钱就有4块花在县乡，中国消费主场，悄悄变了 大河财立方 从“买得到”转向“买得好” 下沉市场火起来 信网 县域消费离不开金融滴灌 中金在线",
+      "title": "县里的店越来越好逛（大数据观察·县域消费） - 央视网",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52QUdQV1JibUtETTBWYmp3RE5PRTFRZzR5S2xMZDRBTER3ZGtiVkp4UjZCbjZMQ2V1d0tLalhqTDRvVkExQ2R4Y2IwX3R1ZnZMek8xWS1CZ2l6UWotb21JTUo0Z1NVZUxaWTV6TWlKZDZlTE02WWFOYg?oc=5",
+      "summary": "县里的店越来越好逛（大数据观察·县域消费） 央视网 引优秀品牌，促多元消费，县里的店越来越好逛 中国新闻网 每10块钱就有4块花在县乡，中国消费主场，悄悄变了 大河财立方 从“买得到”转向“买得好” 下沉市场火起来 信网 县域消费离不开金融滴灌 中金在线",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "中国共产党新闻网",
-      "publisher_url": "http://cpc.people.com.cn",
+      "publisher": "央视网",
+      "publisher_url": "https://news.cctv.com",
       "country": "CN",
-      "published_at": "2026-12-08T00:44:00Z",
+      "published_at": "2026-12-08T07:58:20Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
@@ -746,6 +746,18 @@
       ],
       "articles": [
         {
+          "title": "县里的店越来越好逛（大数据观察·县域消费） - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52QUdQV1JibUtETTBWYmp3RE5PRTFRZzR5S2xMZDRBTER3ZGtiVkp4UjZCbjZMQ2V1d0tLalhqTDRvVkExQ2R4Y2IwX3R1ZnZMek8xWS1CZ2l6UWotb21JTUo0Z1NVZUxaWTV6TWlKZDZlTE02WWFOYg?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-08T07:58:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央视网"
+        },
+        {
           "title": "县里的店越来越好逛（大数据观察·县域消费） - 中国共产党新闻网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04M1NKWkQyMlR3SG9lRER2VHZxcW1pb2kxZVVqMUQyOWMtVXdOUEU3ZFZCSkZQNTduTm93bnZJMjdrTFF4TENuSnpwaUF0Rlh3dkZQZl9jeGhRRGJBbm0zRTF3amN5Q0RDU1E?oc=5",
@@ -756,18 +768,6 @@
           "country": "CN",
           "category": "财经",
           "publisher": "中国共产党新闻网"
-        },
-        {
-          "title": "县里的店越来越好逛（大数据观察·县域消费） - 央视网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpbGVTSTBYY0MwdjRTNTBxVFROVnhqUndjdDBEbnZzR3ZvLWtldk5iQWF1azViRXl3S2d1UGZjMTNpcVU0Y2FNal8tcS1zaFRVVDdhRXdHYWt4N3JQRV85cHBER2N3d3k0bmd0NFlISjBpSnRySHlWUw?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://news.cctv.com",
-          "published_at": "2026-12-07T23:05:45Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "央视网"
         },
         {
           "title": "县里的店越来越好逛（大数据观察·县域消费） --经济·科技 - 人民网财经",
@@ -785,12 +785,12 @@
       "id": "2026-12-08-08af8b36703b17a5bafc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T01:16:12Z",
-      "last_ranked_at": "2026-12-08T07:31:11Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T22:19:00Z",
-      "latest_published_at": "2026-12-08T00:44:00Z",
+      "latest_published_at": "2026-12-08T07:58:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 9
     },
     "2026-12-08-1f7f64b62371692f7d66": {
       "title": "Nachfolger von «Hubble»: Nasa veröffentlicht erste Bilder von neuem Weltraumteleskop - NZZ",
@@ -887,13 +887,13 @@
       ],
       "id": "2026-12-08-1f7f64b62371692f7d66",
       "detail_path": "data/events/2026-12-08.json",
-      "first_seen_at": "2026-12-08T08:31:20Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "first_seen_at": "2026-12-08T08:46:22Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T23:20:15Z",
       "latest_published_at": "2026-12-08T07:36:51Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-08-95ce6895a40d9084545a": {
       "title": "中俄蒙将举行三国安全事务高级代表会晤 - 上观新闻",
@@ -1156,12 +1156,12 @@
       "id": "2026-12-08-53c44b86b4e83f200004",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T04:46:20Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T23:18:00Z",
       "latest_published_at": "2026-12-08T00:58:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-08-9779b04776500ebc7b2d": {
       "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8% - 中国经济网",
@@ -1223,12 +1223,12 @@
       "id": "2026-12-08-9779b04776500ebc7b2d",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:01:29Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-08T02:35:45Z",
       "latest_published_at": "2026-12-08T02:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-08-4cd301339c685e549577": {
       "title": "日本政府拟大幅增加防卫费 “扩军胃口”远超财政承受力 - 中国新闻网",
@@ -1290,12 +1290,12 @@
       "id": "2026-12-08-4cd301339c685e549577",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:01:29Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T22:45:39Z",
       "latest_published_at": "2026-12-08T02:49:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-08-acda080c9ff01ec34e87": {
       "title": "中国航展全面展现我军武器装备现代化发展成就 - 大武夷新闻网",
@@ -1357,12 +1357,12 @@
       "id": "2026-12-08-acda080c9ff01ec34e87",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:31:23Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T10:27:39Z",
       "latest_published_at": "2026-12-08T01:31:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-08-abd79cd769ad3f38ce29": {
       "title": "五部门发文明确到2030年乳业全面提质升级 - 中国科技网",
@@ -1424,7 +1424,7 @@
       "id": "2026-12-08-abd79cd769ad3f38ce29",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T06:31:13Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-08T04:46:24Z",
       "latest_published_at": "2026-12-08T05:38:05Z",
       "total_article_count": 3,
@@ -1491,12 +1491,12 @@
       "id": "2026-12-08-5a2c79172f8a6c4eb88c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T06:46:08Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-08T02:37:31Z",
       "latest_published_at": "2026-12-08T02:59:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     "2026-12-08-bc73a75176e5e83171f9": {
       "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - kare11.com",
@@ -1571,12 +1571,12 @@
       "id": "2026-12-08-bc73a75176e5e83171f9",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-08T05:10:00Z",
       "latest_published_at": "2026-12-08T06:08:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-08-e16a72439b504178f572": {
       "title": "习近平总书记引领社会主义文艺繁荣发展纪实 - 法治网",
@@ -1638,7 +1638,7 @@
       "id": "2026-12-08-e16a72439b504178f572",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T14:05:09Z",
       "latest_published_at": "2026-12-08T06:11:36Z",
       "total_article_count": 3,
@@ -1705,33 +1705,46 @@
       "id": "2026-12-08-8ae33c77b982700ca025",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-08T01:10:00Z",
       "latest_published_at": "2026-12-08T03:16:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-08-9bccc9e7127d622e2adb": {
-      "title": "尼日利亚宣布本轮埃博拉疫情结束 - 紫荆网",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX2tsWnVXa2JFRko1aXB6VURGOTVCX3lwazQxdkxZX3g0NG1odllNRFE0TUZJdGdtVVV3b0xaYXcxamJQR1BZcmFKUGc1QWVJdjN4b1dGb0lzU25NZGdWUk9OaVBZSGlJUndxUkpQb1lfdC12YW5EenE4MUhMdkt3YWg5S2x5TnQyREdrOVZQV3BtVkdK?oc=5",
-      "summary": "尼日利亚宣布本轮埃博拉疫情结束 紫荆网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "尼日利亚宣布本轮埃博拉疫情结束 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWYUQyUjNfSmsxR21nSHBDMC00SkllOGhiMlM0V0dnZjVhd1pmWkJoNnMzandjNFA1NHJSSTNoeXpjT0NZUlFXS3dGcWd6VHJ3VlJHWTRsQy04dGhVN3FJNWJ2NWgyZDBX?oc=5",
+      "summary": "尼日利亚宣布本轮埃博拉疫情结束 中国新闻网 42 天观察期结束，尼日利亚宣布埃博拉疫情正式结束|穆罕默德·阿里·帕特|尼日利亚疾病控制中心|埃博拉_新浪新闻 手机新浪网 42天无新增病例 尼国宣布 伊波拉疫情告终 China Press 尼日利亚宣布该国埃博拉疫情结束 京报网 世卫组织确认尼日利亚在42天监测后结束埃博拉疫情暴发——BBC News UA.NEWS",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "紫荆网",
-      "publisher_url": "https://zijing.com.cn",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
       "country": "CN",
-      "published_at": "2026-12-08T04:02:36Z",
+      "published_at": "2026-12-08T06:21:35Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Premium Times",
+        "中国新闻网",
         "新华网",
         "紫荆网"
       ],
       "articles": [
+        {
+          "title": "尼日利亚宣布本轮埃博拉疫情结束 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWYUQyUjNfSmsxR21nSHBDMC00SkllOGhiMlM0V0dnZjVhd1pmWkJoNnMzandjNFA1NHJSSTNoeXpjT0NZUlFXS3dGcWd6VHJ3VlJHWTRsQy04dGhVN3FJNWJ2NWgyZDBX?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-08T06:21:35Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
         {
           "title": "尼日利亚宣布本轮埃博拉疫情结束 - 紫荆网",
           "t": "",
@@ -1772,13 +1785,80 @@
       "id": "2026-12-08-9bccc9e7127d622e2adb",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T08:16:18Z",
-      "last_ranked_at": "2026-12-08T08:31:20Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
       "first_published_at": "2026-12-07T10:28:15Z",
-      "latest_published_at": "2026-12-08T04:02:36Z",
+      "latest_published_at": "2026-12-08T06:21:35Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
+    },
+    "2026-12-08-048099bfbf465ee3fced": {
+      "title": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） - 中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50V0x1MV80TmpjQ1ljRmtfVlJueXZyaTJjSVpZTUJQczNaTjFPTjU3MWk4STVBYS1QZXg1NFBpQ1laYV9XT0xXMUtNU01BTjVqa2ZxYk1XZkJJcUNTdlFUSy1uYVlHTDYzRlE?oc=5",
+      "summary": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国共产党新闻网",
+      "publisher_url": "http://cpc.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-08T00:34:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国共产党新闻网",
+        "人民日报",
+        "人民网财经"
+      ],
+      "articles": [
+        {
+          "title": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50V0x1MV80TmpjQ1ljRmtfVlJueXZyaTJjSVpZTUJQczNaTjFPTjU3MWk4STVBYS1QZXg1NFBpQ1laYV9XT0xXMUtNU01BTjVqa2ZxYk1XZkJJcUNTdlFUSy1uYVlHTDYzRlE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-08T00:34:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Pd2t6MnEyR1FlWGlmRGlQejhDZml3Z1haNGxYQVFGV1JqQTlXUXVKaFRGX1lSbl91dGZ5V18zeHhHNE05ekFBXzlJU0hFZEoySlFya24yYWt5TEpGLVE0bVB3ZzBxMWtpdmNNbnVzWS1TLVNQMGpfNlZXSXhLTmM?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-07T23:56:15Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民日报"
+        },
+        {
+          "title": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） --经济·科技 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5falNPRTdtMVlTQU0zeFR2dlF6SWtVUGRzSTBicjR1MlNNWDQ2Zlo4MDRRVXA5RGpMS2dsR21iTW5WNkpVSlFSakZLUkZpWFRwV2ppY1VQb1dhMjRMMjRMVmd1VkJDdFlPUmtBWTlR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-07T22:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        }
+      ],
+      "id": "2026-12-08-048099bfbf465ee3fced",
+      "detail_path": "data/events/2026-12-08.json",
+      "first_seen_at": "2026-12-08T08:46:22Z",
+      "last_ranked_at": "2026-12-08T08:46:22Z",
+      "first_published_at": "2026-12-07T22:17:00Z",
+      "latest_published_at": "2026-12-08T00:34:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-08T08:31:20Z"
+  "updated_at": "2026-12-08T08:46:22Z"
 }
