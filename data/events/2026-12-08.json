@@ -1658,7 +1658,7 @@
       "id": "2026-12-08-bc73a75176e5e83171f9",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T23:31:11Z",
+      "last_ranked_at": "2026-12-08T23:46:12Z",
       "first_published_at": "2026-12-08T05:10:00Z",
       "latest_published_at": "2026-12-08T10:24:00Z",
       "total_article_count": 8,
@@ -1805,7 +1805,7 @@
       "id": "2026-12-08-8ae33c77b982700ca025",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T23:31:11Z",
+      "last_ranked_at": "2026-12-08T23:46:12Z",
       "first_published_at": "2026-12-08T01:10:00Z",
       "latest_published_at": "2026-12-08T08:11:56Z",
       "total_article_count": 4,
@@ -1976,12 +1976,12 @@
       "id": "2026-12-08-048099bfbf465ee3fced",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T08:46:22Z",
-      "last_ranked_at": "2026-12-08T23:31:11Z",
+      "last_ranked_at": "2026-12-08T23:46:12Z",
       "first_published_at": "2026-12-07T22:17:00Z",
       "latest_published_at": "2026-12-08T13:21:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-08-58be6448ff5581c5fb85": {
       "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
@@ -2123,7 +2123,7 @@
       "id": "2026-12-08-55950e7b62789326cddc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T11:46:11Z",
-      "last_ranked_at": "2026-12-08T23:31:11Z",
+      "last_ranked_at": "2026-12-08T23:46:12Z",
       "first_published_at": "2026-12-08T09:15:30Z",
       "latest_published_at": "2026-12-08T10:02:58Z",
       "total_article_count": 4,
@@ -2131,26 +2131,39 @@
       "rank": 18
     },
     "2026-12-08-ec0098623fc31f24c05a": {
-      "title": "习近平会见波兰总理图斯克 - 中华人民共和国司法部",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MaVYtQXQwNUZuaGlReDNvUmI2c0VBNC1mczdCZGxXSk1oYkpJRmlHdEQ4QjhMbjQ2VHJnSzlpMmZpdE1aMjYzbFVCU1k0aUpWUjBlbTRCelg2ZzFrX09tLTF3U21ZdHdERzZSeEZyZlZrSjFWcC1sTTh3bw?oc=5",
-      "summary": "习近平会见波兰总理图斯克 中华人民共和国司法部 习近平会见波兰总理图斯克- 中国日报网 China Daily 赵乐际会见波兰总理图斯克 中华人民共和国外交部 欧洲媒体：深化合作是图斯克访华核心议题 光明网 【#波兰总理抵达北京开始访华#】波兰总理图斯克12月7日抵达北京，开 凤凰网",
+      "title": "习近平会见波兰总理图斯克 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yc01XODBVd05RWnktVXZmYWVZWmNxd3Z5cHl3dVVkSnZjZ2swNzVNVnlDOHB3dm54YkFQdG9yMFlTNWhPdGJ1cW1uWGJoWDd0YjlXTXotNmVnVzB1Zy1HcUljNVRDRm9aR3lzRkE5MA?oc=5",
+      "summary": "习近平会见波兰总理图斯克 人民网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中华人民共和国司法部",
-      "publisher_url": "https://www.moj.gov.cn",
+      "publisher": "人民网",
+      "publisher_url": "http://politics.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-08T11:10:00Z",
+      "published_at": "2026-12-08T22:07:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "中华人民共和国司法部",
         "中国共产党新闻网",
         "中国新闻网",
+        "人民网",
         "新华网"
       ],
       "articles": [
+        {
+          "title": "习近平会见波兰总理图斯克 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yc01XODBVd05RWnktVXZmYWVZWmNxd3Z5cHl3dVVkSnZjZ2swNzVNVnlDOHB3dm54YkFQdG9yMFlTNWhPdGJ1cW1uWGJoWDd0YjlXTXotNmVnVzB1Zy1HcUljNVRDRm9aR3lzRkE5MA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-08T22:07:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
         {
           "title": "习近平会见波兰总理图斯克 - 中华人民共和国司法部",
           "t": "",
@@ -2203,25 +2216,25 @@
       "id": "2026-12-08-ec0098623fc31f24c05a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T12:46:07Z",
-      "last_ranked_at": "2026-12-08T23:31:11Z",
+      "last_ranked_at": "2026-12-08T23:46:12Z",
       "first_published_at": "2026-12-08T08:31:56Z",
-      "latest_published_at": "2026-12-08T11:10:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 17
+      "latest_published_at": "2026-12-08T22:07:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     },
     "2026-12-08-e71a3c13b962c447feb0": {
-      "title": "Microsoft president warns AI is 'slipping beyond our control' - ABC7 Los Angeles",
-      "link": "https://news.google.com/rss/articles/CBMixghBVV95cUxPVWlSOVVrSHBWQjFULUd4azlsZTF1NnJadWZDV1BMUE11a2NkZHBUczNrN3JvX2Q2Yk8wS2J2VHVuSGQzUUtOQ0NOajloTVUwMlc3UmlXcEk2M2Z4OF9rQ21KNEtWanpFbUpsMEZ3ZWJWMThMQXREVTdvS0NZck1mNmg0WjI0ZFdzbkdxMWNYR2lkZGlyUlZmaFd2ZzZmVld4cEpRY1N5eTBnbDFRd21fbGJ5WHMtYWFsQ3dkZXF3OUhaMnZfakV2YXBvZ3FDUHd2eVhzOGttSG5nRTU3a25aZXJNbE0tbFdjNzVxRUFJM2VsdGxTQkdKX29UMVoyVWhBQlFJWVpfenhMOHJUMVRQT2N1SW5KSVlZUHJqUDVrRGZYajRaLXZOeXZTMzIwNzQxMDlrdTlRTV93cGtELVMtb2hRbWJqbnNSR2RoSUp3YmRJTk85MmlTTlB3cElGaXA3YXlJeVVDQmZrckIzd1R3clUzNldmY1NkQWtIcnBIaVZKc01TaVZzLWdMRGpNVnJIM1hBSkNLdU5kWDFZMzUyaFNzUnNWYVliaXVLMl82UmxXS29EZUtxS1BMdTZxbFhhZU5FdHRFVVl3eEZiZHpWdVlIaXlKLXVuTFRBeDl6UV9YT0VOSlpYcEtTLUtJSTZGV0pLQ0oxV2NBOU15VUx5ajlNSEcyUER6RURvSXVGNThmNnRzWWdGcG05M0c3b29fVThJZlRaNjB3OVVPUHhTVjJuelVKLWE4bXBpZkdJZEZKanFRMlNvV1dqS1NJNmVMa1NZSmR1RW1XM2RzelR2QzNrdTNJclBkTjhxQ3pMQUlnNnRVTjVVWWgzYVVDRUsyaHNuY0VGdFFMVzdFeS1ZS3NXU0YxNmM0d1lCS3BXNzh1dUlCRzh4a0JNRUlCN3M5QktNbXkzSVNGSU9IMm1lZG50cENycVFTb2lUdTNGUXJkODZWYzJtZi1mUXJrRG5vRUpoaUtpWE5hQmd6elZoV3c3ZWpKS2h1TTlWa3FZRnQxQVdHaGNHeHoyZjNHQmRxenBHRjdsZGFoRGV0a0VfUW9qTVdSckFxbkdyQVFiRFNCLVBiM24tdkY2Z0hveWdZbVpzUXVOOENOeko1NDJjZUJ4QmM4TEZiclVlME1QbHhycmVyQ1JjZkhsRXg4NzI5Vk9fZkljUVdNbTZaeEpGZnVJSnNRNUpmUkRMRGw0b2pOQXRlbTZZU3ZCcGpJaHEwbkV4OUQwMXFNSWRNZlpyS0h4R0lSNnRCdnlxTDEySVJHcFdLM3QwVDdaVTEwOHkxZnhvdU9EMTlwZXFNYkh6QWNMY1FjQ2dBWHN4OVFNZmdtSjl3dHcyNk1idDhFS3k5SEJ0SEFNV2ljdlBqYngyODNPRldsU2IxUGxxSGl4T25ubTgzRHFHMkxSOGR1Nk5FVkp5ckRDcDNWYVNDMDYyazVPemFjdw?oc=5",
-      "summary": "Microsoft president warns AI is 'slipping beyond our control' ABC7 Los Angeles",
+      "title": "Microsoft president warns AI is 'slipping beyond our control' - ABC30 Fresno",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9odnZMdWF6RDlHMXhOUWVuaDd0bloyZVNFZjRMeEliemViRG9UbmgxY1hsYjU5Q2l2R3FSaEl6LTJUOEV2NGxGUFQ0cUJYdw?oc=5",
+      "summary": "Microsoft president warns AI is 'slipping beyond our control' ABC30 Fresno",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "ABC7 Los Angeles",
-      "publisher_url": "https://abc7.com",
+      "publisher": "ABC30 Fresno",
+      "publisher_url": "https://abc30.com",
       "country": "US",
-      "published_at": "2026-12-08T18:28:22Z",
+      "published_at": "2026-12-08T21:46:51Z",
       "lang": "en",
-      "t": "微软总裁警告AI\"吸食超出我们控制范围\" - ABC7洛杉矶",
+      "t": "微软总裁警告AI\"吸食超出我们控制范围\" - ABC30 Fresno",
       "source_count": 11,
       "article_count": 11,
       "sources": [
@@ -2386,7 +2399,7 @@
       "id": "2026-12-08-e71a3c13b962c447feb0",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T23:31:11Z",
+      "last_ranked_at": "2026-12-08T23:46:12Z",
       "first_published_at": "2026-12-08T12:00:01Z",
       "latest_published_at": "2026-12-08T21:46:51Z",
       "total_article_count": 12,
@@ -2490,12 +2503,12 @@
       "id": "2026-12-08-6a57cfc1f11250decb89",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T23:31:11Z",
+      "last_ranked_at": "2026-12-08T23:46:12Z",
       "first_published_at": "2026-12-08T11:30:08Z",
       "latest_published_at": "2026-12-08T15:56:32Z",
       "total_article_count": 6,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-08-7a52827312c4c3ae61be": {
       "title": "伊朗称一艘油轮在海塞卜港以北海域爆炸起火 - 新蓝网",
@@ -2819,7 +2832,7 @@
       "id": "2026-12-08-f4ffd5dd525121ab2af7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-08T23:31:11Z",
+      "last_ranked_at": "2026-12-08T23:46:12Z",
       "first_published_at": "2026-12-08T13:06:07Z",
       "latest_published_at": "2026-12-08T13:57:05Z",
       "total_article_count": 18,
@@ -3096,5 +3109,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-08T23:31:11Z"
+  "updated_at": "2026-12-08T23:46:12Z"
 }
