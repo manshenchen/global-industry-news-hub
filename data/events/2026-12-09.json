@@ -62,12 +62,12 @@
       "id": "2026-12-09-43ced061c5a32cfa62a9",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:01:28Z",
-      "last_ranked_at": "2026-12-08T17:01:22Z",
+      "last_ranked_at": "2026-12-08T17:16:23Z",
       "first_published_at": "2026-12-08T09:40:03Z",
       "latest_published_at": "2026-12-08T12:35:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-09-cd941b651f25c289908a": {
       "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
@@ -129,12 +129,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T17:01:22Z",
+      "last_ranked_at": "2026-12-08T17:16:23Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-09-6107e8f92593d7160fb8": {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Boston Herald",
@@ -196,7 +196,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T17:01:22Z",
+      "last_ranked_at": "2026-12-08T17:16:23Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T16:22:30Z",
       "total_article_count": 3,
@@ -264,13 +264,80 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T17:01:22Z",
+      "last_ranked_at": "2026-12-08T17:16:23Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T16:45:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 11
+    },
+    "2026-12-09-bf68804ba4d4112c27fc": {
+      "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0dhdTM2RDNlMm91ZHI2M1VpcjJfc29LQmNvOEtUUUFOS3RQY19Na3phVnUyNzR6Zmh2VGRsSVFvbVljalZHZ2V5Nk0zalpYWWFTb3F6MXJBSkV1a0Rid3RheXZqTVpubDRqV2liM1Zycmx0aWUyY0R1aS0tLXNqcGkta21vMGRfeGstb2JxTWJCcFVHamlQT29B?oc=5",
+      "summary": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks Yahoo Finance",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Yahoo Finance",
+      "publisher_url": "https://finance.yahoo.com",
+      "country": "US",
+      "published_at": "2026-12-08T15:55:02Z",
+      "lang": "en",
+      "t": "Jensen Huang 拥有Nvidia48亿证券投资组合的近90%。",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Nasdaq",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
+          "t": "Jensen Huang 拥有Nvidia48亿证券投资组合的近90%。",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0dhdTM2RDNlMm91ZHI2M1VpcjJfc29LQmNvOEtUUUFOS3RQY19Na3phVnUyNzR6Zmh2VGRsSVFvbVljalZHZ2V5Nk0zalpYWWFTb3F6MXJBSkV1a0Rid3RheXZqTVpubDRqV2liM1Zycmx0aWUyY0R1aS0tLXNqcGkta21vMGRfeGstb2JxTWJCcFVHamlQT29B?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-08T15:55:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Nasdaq",
+          "t": "Jensen Huang拥有Nvidia48亿证券投资组合的近90%,",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEozakswMGt0dWFoUFFYQXM1QmN2LXVySXZjUHA4OEdGX2hGRGlWU1Y5SjBTVzNjVnZIbkQyaE92QUptVjYydHVLMXdENXJkZG1fV2FHQ3QwQm9CZFVWS3A2WkR2d1lPZ0U1MHJGcC00VDJobjRwdktwTWNXb0N1VnplWlZhejY3Qzdnb204RG45ZmVTZDk5Q3Btc21HSlZhbGdLUFUyMG50dlhPMUtDQ093Q2xPb3BJQlR4cA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-08T15:55:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
+          "t": "Jensen Huang拥有Nvidia48亿证券投资组合的近90%,投资仅3个人工智能(AI)股票——\"莫特利傻瓜\".",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQblg5MXAxYVo3NVBDaFJvLUNZdjdLQVRyamlUbFl5S3YxUkJRODJHd25YMXVLVldsUmxtZllpZlBYMHJFVG1JZU1vdkdTRFVWcVRxcWxzZnJKVS1kVlJTNktjQVplenBidkpSWkRqR1BBay1GOEh5Y012ZFdRa3JxbkhuUnUxQ1ZKTS1FeW9ZbHRkV3haN3E5Sk1ZZEtEUm5xMDR2SVE0LWdIWnI4dWd1WjIwSkRYY1M5MGhyd2hBYWM3U3NGLU53NWhiZnk2RFAwY3l0RVVwaW9hUW8zZmFyRGswdEJLMnhCaTNRa0VjblBaSUNYbS04?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-08T15:35:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-09-bf68804ba4d4112c27fc",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T17:16:23Z",
+      "last_ranked_at": "2026-12-08T17:16:23Z",
+      "first_published_at": "2026-12-08T15:35:02Z",
+      "latest_published_at": "2026-12-08T15:55:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-08T17:01:22Z"
+  "updated_at": "2026-12-08T17:16:23Z"
 }
