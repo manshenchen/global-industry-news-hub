@@ -142,12 +142,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 12
     },
     "2026-12-09-6107e8f92593d7160fb8": {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
@@ -235,7 +235,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -541,7 +541,7 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
@@ -688,12 +688,12 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-09-3815702ffb5eb319ef46": {
       "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Globe and Mail",
@@ -768,12 +768,12 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-08T19:35:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-09-2663cdb73fe3c6402cd0": {
       "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - kare11.com",
@@ -900,7 +900,7 @@
       "id": "2026-12-09-2663cdb73fe3c6402cd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T19:05:00Z",
       "latest_published_at": "2026-12-08T19:09:37Z",
       "total_article_count": 8,
@@ -908,25 +908,38 @@
       "rank": 5
     },
     "2026-12-09-b2b5a2305e6dc356966c": {
-      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlkzQ2VKVEp3bUpjTzJGSExaWEtRdHNtRkF3S3o1QTlVZDAyQWZHTlZ4TERSZDJxdmc3d3NQc2FpbGIybnQxbGZLMHRSTUl2QllodE1mWHJtZmFMUWo1UkdJXzNsTWtaMllYV0NmTE45N3JRc0c3aE04MGNFQS1LOU9VOURxTEg2eDBDYmh5SWw2UE9na2otdg?oc=5",
-      "summary": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade Yahoo Finance",
+      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRllDc1pjSWcwWVlPUDQwODBxal9jV1FXcXRIZDI0ZEN1d2ZNdGJRTWl2NmJyRHRBTEZjdXNlZm1FTmJ4aUhYTzdDQUZtRnRnM1JaS3FvVkNiQ0tJYkx3d1g1cVZrUzNuUXNvSjZpNTRfWTJWQl9rMEpTTkR0MmQzOHMwWDAtR0djZE12SmgtcTBWTng5QXhLRktBbVZwTkx0ajNMdHQ4dUJibU85cERRUmU0c19hQVgySDBZUjdMc1c0cURvTml4eHpsYUFWX0c3bm9hUEdwYnlCRUI5T3N0WVdhamVXUGE1UmRmemR4X2kwSWRNWk1lS2JYRU5YQXdhTXBBTFgyVWp6V0N3TDNDQTVtQnVqbnFJUEE?oc=5",
+      "summary": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Yahoo Finance",
-      "publisher_url": "https://finance.yahoo.com",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-08T18:35:01Z",
+      "published_at": "2026-12-08T18:41:24Z",
       "lang": "en",
-      "t": "不是Nvidia,不是AMD 这是人工智能(AI)半导体股票 我买下并持有一个十年 - 雅虎金融",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "不是Nvidia,不是AMD,这是人工智能(AI)半导体股票,我要买下和持有十年——\"环球邮报\"",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Nasdaq",
+        "The Globe and Mail",
         "The Motley Fool",
         "Yahoo Finance"
       ],
       "articles": [
+        {
+          "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - The Globe and Mail",
+          "t": "不是Nvidia,不是AMD,这是人工智能(AI)半导体股票,我要买下和持有十年——\"环球邮报\"",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRllDc1pjSWcwWVlPUDQwODBxal9jV1FXcXRIZDI0ZEN1d2ZNdGJRTWl2NmJyRHRBTEZjdXNlZm1FTmJ4aUhYTzdDQUZtRnRnM1JaS3FvVkNiQ0tJYkx3d1g1cVZrUzNuUXNvSjZpNTRfWTJWQl9rMEpTTkR0MmQzOHMwWDAtR0djZE12SmgtcTBWTng5QXhLRktBbVZwTkx0ajNMdHQ4dUJibU85cERRUmU0c19hQVgySDBZUjdMc1c0cURvTml4eHpsYUFWX0c3bm9hUEdwYnlCRUI5T3N0WVdhamVXUGE1UmRmemR4X2kwSWRNWk1lS2JYRU5YQXdhTXBBTFgyVWp6V0N3TDNDQTVtQnVqbnFJUEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-08T18:41:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
         {
           "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - Yahoo Finance",
           "t": "不是Nvidia,不是AMD 这是人工智能(AI)半导体股票 我买下并持有一个十年 - 雅虎金融",
@@ -967,12 +980,12 @@
       "id": "2026-12-09-b2b5a2305e6dc356966c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T18:15:01Z",
-      "latest_published_at": "2026-12-08T18:35:01Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "latest_published_at": "2026-12-08T18:41:24Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     },
     "2026-12-09-d9a0fbfe1aa2b28d3fd1": {
       "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KOKH",
@@ -1229,7 +1242,7 @@
       "id": "2026-12-09-d9a0fbfe1aa2b28d3fd1",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:16:12Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T19:57:17Z",
       "latest_published_at": "2026-12-08T20:10:18Z",
       "total_article_count": 18,
@@ -1309,12 +1322,12 @@
       "id": "2026-12-09-3231182ca01a03ac6039",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:01:28Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T20:26:32Z",
       "latest_published_at": "2026-12-08T20:26:32Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-09-9ef9cf0f65a862cf612b": {
       "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 - 中国新闻网",
@@ -1376,13 +1389,160 @@
       "id": "2026-12-09-9ef9cf0f65a862cf612b",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:16:21Z",
-      "last_ranked_at": "2026-12-08T22:31:20Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
       "first_published_at": "2026-12-08T18:12:01Z",
       "latest_published_at": "2026-12-08T21:59:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
+    },
+    "2026-12-09-428845bbdf421e3b71a3": {
+      "title": "多部门部署开展服务业发展促就业行动--经济·科技 - 人民网财经",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oZWs0SURwcE94ZUg1ODhYTnVPM0g1OHNTU0pMR1NXM01aUnFqRVJDQUxrbElXUmlxYUc0ZFd3cVQwclhyTWt5SDlPWHFybWV4MUdKcW54bHU4TXZpMXhfb1RkYllhbmZsaE1XczRn?oc=5",
+      "summary": "多部门部署开展服务业发展促就业行动--经济·科技 人民网财经 我国部署开展服务业发展促就业行动 ThePaper.cn 16部门，最新印发！ 同花顺财经 人力资源社会保障部等16部门：扩大智能编程等领域用工需求 凤凰网科技 界面晚报 | 11月中国出口大涨30.2%；16部门开展服务业发展促就业行动 Jiemian.com",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "人民网财经",
+      "publisher_url": "http://finance.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-08T22:11:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "东方财富网",
+        "人民网财经",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "多部门部署开展服务业发展促就业行动--经济·科技 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oZWs0SURwcE94ZUg1ODhYTnVPM0g1OHNTU0pMR1NXM01aUnFqRVJDQUxrbElXUmlxYUc0ZFd3cVQwclhyTWt5SDlPWHFybWV4MUdKcW54bHU4TXZpMXhfb1RkYllhbmZsaE1XczRn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-08T22:11:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "16部门部署 服务业发展促就业行动 - 东方财富网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aMXltWUJXVUIyZURLT1hGajl3d281ckxDZEFQYXlPWWhSZmV0WlZPRVVBU1RVcFBJZG1CYnExRmVQX3ctaFVXNGNHbkFGdm5CUjFkYldqOXdmdHQzMUlaYw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://wap.eastmoney.com",
+          "published_at": "2026-12-08T16:09:37Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富网"
+        },
+        {
+          "title": "我国部署开展服务业发展促就业行动 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vakViNVJfTFNQUTZPaEoyeXNoa01LX0s1ZDhfeUQ5XzVJTEVnOEYyY2xIWXZRMzl3RnRMWUpZbkxacW9WRUkyYURVUy0yRzlFa1FZZk1VLTZZMVdWRVZJaQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-08T08:13:28Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "我国部署开展服务业发展促就业行动 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWh0QnA0Nmx3SktiR1J2SHBCN1dqMVBvRlFJMmxmYmoyc21OYUljNDFEcDBkRWhoc0xmbHBENlY1enktNTNNRzAxQmYwRzBkN0x6ZEktMk13c3cwZnVZNTllemw2TkpNN3hKdkxEWk04aTh2Q0Q5Y1k2bnZvZ2NTVFhmTQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-08T07:27:58Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-09-428845bbdf421e3b71a3",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "first_published_at": "2026-12-08T07:27:58Z",
+      "latest_published_at": "2026-12-08T22:11:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
+    },
+    "2026-12-09-3adbe37d049ba3e83345": {
+      "title": "美国10月贸易逆差回升至去年3月以来高点--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xMncyek83T3p5aDZUc05IUjdDTFFIcjI0NW1faEVQem5UblZPb0gtUjhleFVaSFhGR0RZUGoycVFtNUtKLVhPOGE1bTlfelBlOUxqQy1pMkFJczV3dW05ZlpTVHNHYTR1em1z?oc=5",
+      "summary": "美国10月贸易逆差回升至去年3月以来高点--国际 人民网 美国贸易逆差扩大 资本品进口持续激增 新浪网 美国10月商品和服务贸易逆差扩大15%至1203亿美元 创年内高位 金融界 Joe Weisenthal：美国贸易逆差接近历史最高水平，AI相关设备推动进口增长 Traders Union 美國對亞洲貿易逆差創新高 川普關稅未能扭轉趨勢 世界新聞網",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "人民网",
+      "publisher_url": "http://world.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-08T20:36:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "人民网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "美国10月贸易逆差回升至去年3月以来高点--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xMncyek83T3p5aDZUc05IUjdDTFFIcjI0NW1faEVQem5UblZPb0gtUjhleFVaSFhGR0RZUGoycVFtNUtKLVhPOGE1bTlfelBlOUxqQy1pMkFJczV3dW05ZlpTVHNHYTR1em1z?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-08T20:36:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网"
+        },
+        {
+          "title": "美国10月贸易逆差回升至去年3月以来高点 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmhkTVR3VkxvNU0yUnVEVFpNcG9tOWwzQS10QzNQZ0t5bEpwU25TZ3hMVXRCMmR4U0tzR21NVmdZVXltU1Y2YlRWM2VoVlNWMWxSWnhuU0RxV3lpM0wwYjZKelR2a2lEemNDRzk4a2FPOEYzWkhkS3Z6XzY4NmRDVU95aENXcXBzYy1NSWhudTd6aHZFOUpQaVJ3?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-08T19:07:30Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "美国10月贸易逆差回升至去年3月以来高点 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xSTEwREtfMDZEd09xZmc5NmdJU3AyU1hkRjAyUldMQWpWZVBIRFQ3MWtNS3dLV3kyQlBHU3RuX0ctVW5PTWxmVndMZFNXME5Ka2tOODRNaUNaZmdGcHNhYVNDUWpRYjAyLUtEVEI1b1FBcGI4Tnhz?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-08T18:56:15Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-09-3adbe37d049ba3e83345",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "first_published_at": "2026-12-08T18:56:15Z",
+      "latest_published_at": "2026-12-08T20:36:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-08T22:31:20Z"
+  "updated_at": "2026-12-08T22:46:21Z"
 }
