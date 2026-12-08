@@ -5,7 +5,7 @@
     "2026-12-09-43ced061c5a32cfa62a9": {
       "title": "南向资金今日净买入98.31亿港元 - Sohu",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd2lmLXd5elh1cWpQUzVoa0pMdXhWb091Zk5HdHRGWlU3V2VfWDlLWTRqNUEzVmNNLXNsMVh4ZFd0S2trWUlMa2dIYWpPcWl2SDdkQk41ZS1mdzhBNm9Ua3o0NjlPT2pxYUM4UmZuTDJUX2VxVFJaRmI1T3gyYm1Hb1V6ZVEwVFps?oc=5",
-      "summary": "南向资金今日净买入98.31亿港元 Sohu 张梦强、王子、张天赐等20人，被安徽一法院公开悬赏 凤凰网安徽 南向资金净今日买入98.31亿港元，盈富基金获净买入40.26亿港元 36Kr 港股通盈富基金净流入40.26亿港元 富途牛牛 MiniMax连续两日受南向资金青睐，上海伙伴日活动强化技术路径信心 BlockBeats",
+      "summary": "南向资金今日净买入98.31亿港元 Sohu 张梦强、王子、张天赐等20人，被安徽一法院公开悬赏 凤凰网安徽 南向资金净今日买入98.31亿港元，盈富基金获净买入40.26亿港元 36Kr 南向資金今日成交活躍股名單（12月8日） Moomoo 港股通盈富基金净流入40.26亿港元 富途牛牛",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "Sohu",
@@ -62,12 +62,12 @@
       "id": "2026-12-09-43ced061c5a32cfa62a9",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:01:28Z",
-      "last_ranked_at": "2026-12-08T16:46:06Z",
+      "last_ranked_at": "2026-12-08T17:01:22Z",
       "first_published_at": "2026-12-08T09:40:03Z",
       "latest_published_at": "2026-12-08T12:35:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 18
     },
     "2026-12-09-cd941b651f25c289908a": {
       "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
@@ -129,12 +129,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T16:46:06Z",
+      "last_ranked_at": "2026-12-08T17:01:22Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 15
     },
     "2026-12-09-6107e8f92593d7160fb8": {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Boston Herald",
@@ -196,13 +196,81 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T16:46:06Z",
+      "last_ranked_at": "2026-12-08T17:01:22Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T16:22:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 12
+    },
+    "2026-12-09-097a6b0424bbf3ae3659": {
+      "title": "Alexandria Ocasio-Cortez announces run for US Senate",
+      "link": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate",
+      "summary": "Alexandria Ocasio-Cortez, the popular, progressive Democrat known as AOC, has announced she will run for the US Senate in 2028, seeking to succeed Senate Democratic leader Chuck Schumer. It will disappoint many left-wing Democrats who had hoped Ocasio-Cortez would launch a presid",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "France 24 English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "FR",
+      "published_at": "2026-12-08T16:45:29Z",
+      "lang": "en",
+      "t": "亚历山德里亚·奥卡西奥-科尔特斯宣布竞选美国参议院",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "BBC",
+        "France 24 English",
+        "The Guardian"
+      ],
+      "articles": [
+        {
+          "title": "Alexandria Ocasio-Cortez announces run for US Senate",
+          "t": "亚历山德里亚·奥卡西奥-科尔特斯宣布竞选美国参议院",
+          "link": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-08T16:45:29Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "t": "亚历山大·奥卡西奥-科特斯在2028年竞选参议院议员.",
+          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "publisher_url": "",
+          "published_at": "2026-12-08T15:59:24Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "头条",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
+          "t": "亚历山德里亚·奥卡西奥-科特斯宣布竞选美国参议院,结束2028年总统投机",
+          "link": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-08T15:43:55Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        }
+      ],
+      "id": "2026-12-09-097a6b0424bbf3ae3659",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T17:01:22Z",
+      "last_ranked_at": "2026-12-08T17:01:22Z",
+      "first_published_at": "2026-12-08T15:43:55Z",
+      "latest_published_at": "2026-12-08T16:45:29Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     }
   },
-  "updated_at": "2026-12-08T16:46:06Z"
+  "updated_at": "2026-12-08T17:01:22Z"
 }
