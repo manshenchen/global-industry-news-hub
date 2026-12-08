@@ -1,8 +1,87 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-08T22:16:21Z",
-  "total": 22386,
+  "updated_at": "2026-12-08T22:31:20Z",
+  "total": 22412,
   "items": [
+    {
+      "title": "Maher targets Olympics after season-ending surgery",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c623j2gmd1xlo?at_medium=RSS&at_campaign=rss",
+      "summary": "USA star Ilona Maher is confident of reaching the Olympic Games in 2028, despite having season-ending hamstring surgery.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "publisher": "BBC Sport",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-08T22:26:25Z",
+      "lang": "en",
+      "t": "马赫的奥运目标 在季节性手术结束后"
+    },
+    {
+      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+      "link": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+      "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-08T22:18:21Z",
+      "lang": "en",
+      "t": "谁是CEO,"
+    },
+    {
+      "title": "Louise Minchin says she had toes removed after Arctic challenge",
+      "link": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-08T22:15:19Z",
+      "lang": "en",
+      "t": "Louise Minchin说在北极挑战后 她的脚趾被切除"
+    },
+    {
+      "title": "Enigma’s lesson for artificial intelligence - Washington Times",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1ldGJzb2V1MnNiazFGcnlUYWNhUTZEUm5OSFY0S0o3SkJYcUxybUZEanF6MkNBai1mTElSWFZJZjNfZlhmNUE4R25nX3cyU2taZkFRd3B5YWtGMi1DdHc0UHVWakY3WnhoQnMtNVM4Y0Jzc1ZvYTI0b2xXcmVnNXJBSkR6ZXc1RFNYbzlGeEo?oc=5",
+      "summary": "Enigma’s lesson for artificial intelligence Washington Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Washington Times",
+      "publisher_url": "https://www.washingtontimes.com",
+      "country": "US",
+      "published_at": "2026-12-08T22:15:13Z",
+      "lang": "en",
+      "t": "Enigma的人工智能课-华盛顿时报"
+    },
+    {
+      "title": "Opinion | The A.I. Emergency Is Here: Break Glass Now - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWdILTdyUnpnTWRjd3pXTEVweWxhbHc5dVF2RTQ1S0dMbTFYMzFLUlNmZHdMQUh2LXBsNzljWXNOZm5HZVBfR1JVTUxsYzhOVWdNMEtBcUdPUlRlcG9lMzl2ME1FaWl4cGFQNEpfR1NYNUEwM2hlendSU1BVYmlKMDdvS0ZjU201eWVDN0NlMVVaWjgzb0l5NGM1ZGx5NFlLazh6Y3VJSQ?oc=5",
+      "summary": "Opinion | The A.I. Emergency Is Here: Break Glass Now The New York Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "country": "US",
+      "published_at": "2026-12-08T22:15:05Z",
+      "lang": "en",
+      "t": "《A. I. Emergency is here:打破玻璃》-纽约时报"
+    },
+    {
+      "title": "White apologised to Obamas for Hokit insults",
+      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/crkgvplj2q73o?at_medium=RSS&at_campaign=rss",
+      "summary": "UFC chief executive Dana White telephoned Barack Obama to apologise for misogynistic comments made by Josh Hokit about the ex-US president's wife.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "publisher": "BBC Sport",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-08T22:14:47Z",
+      "lang": "en",
+      "t": "White为Hokit的侮辱向奥巴马道歉"
+    },
     {
       "title": "Doppeltes Alu-Pech: Leipzig verballert Sieg bei ManUnited - BILD",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEg2czJjbHA2NThUdXlGRmo5ZXNKSDdMYVpSd1RaS2hiVF9FR0M0ZktSanNZOHUwS3J0cEZfajkyME02Y25Rd1JJTlB5MS1SR3ltS0tNOWl4cHVQdXFETkZnRDVvUVk1WVF2VWxOV256azR1Z09WbTlicG4tZFB4QUUyOGRYbnJkcDNNRUszSDhiaVlUSTRoMk1FWFlEV0ZnRUFIVFl6MWd6QUhFckhvLTNyeldYRlE?oc=5",
@@ -28,6 +107,19 @@
       "published_at": "2026-12-08T22:07:10Z",
       "lang": "en",
       "t": "AI Sees在管理网格方面日益重要的作用----ACM的通信"
+    },
+    {
+      "title": "【CL】鈴木彩艶、獲得を見送ったPSGと1-1 地元紙は「PSG行きのジェット機が待っていた」と夏の経緯に触れ採点6点 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sU0NnOEdFNllOandHSHdaV2o5ZFVYX3dPRkJqdEJqTVkweldBbmliNlBzakJVS3pjeUxBeGpxbnh0OTY4bW84V2tzN3JyZnkzdTBxQUVPMWFPRDVMUzI0RWF3Z19rRGE5ZldFS3FVQUR5NVlIVEVzQTQyWGZPc0k?oc=5",
+      "summary": "【CL】鈴木彩艶、獲得を見送ったPSGと1-1 地元紙は「PSG行きのジェット機が待っていた」と夏の経緯に触れ採点6点 Yahoo!ニュース 鈴木彩艶が“因縁”のパリSGを完封目前で失点。アストン・ビラは欧州王者と１－１の痛恨ドロー【CL】（SOCCER DIGEST Web） Yahoo!ニュース 正念場のアストン・ヴィラGK鈴木彩艶がPSGを迎え撃つ。公式戦3戦連発の上田綺世は逆転でのリー... Lemino 2シーズン前はヴィラ本拠地で黒星…N・メンデスはかつての記憶の塗り替えへ「今回は勝ちたい」 サッカーキング CL3連覇へ好スタートも、PSGの",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-08T22:05:27Z",
+      "lang": "ja",
+      "t": "[CL] Ayaku Suzuki, PSG 和 1-1 本地报纸 正在等待喷气机 PSG - Yahoo! News."
     },
     {
       "title": "Massachusetts Teachers Union Calls for Temporary AI Ban - GovTech",
@@ -106,6 +198,19 @@
       "published_at": "2026-12-08T21:58:33Z",
       "lang": "en",
       "t": "Woolworths的客户在本月的第二次网络攻击中退款了网上订单"
+    },
+    {
+      "title": "DHA Annual Report Tallies 400-Plus AI Projects Across Military Health - ExecutiveGov",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNanNDQ2FWa3p5VXpyRzlzVWE5cXl1V0k2dTE0SThCZDIxS3Fnb0ZEQWJsTEZWcDFuNkpXWDJJYUxrTFJVRHJobi1POEtHUVdqMV9ObTg4Mi03eHlYT3NfdXEzNlFUUjdZN1pnS3RYZzJ6c3lHeno4NWx1cGxURjF2cQ?oc=5",
+      "summary": "DHA Annual Report Tallies 400-Plus AI Projects Across Military Health ExecutiveGov",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ExecutiveGov",
+      "publisher_url": "https://www.executivegov.com",
+      "country": "US",
+      "published_at": "2026-12-08T21:52:34Z",
+      "lang": "en",
+      "t": "DHA 年度报告Tallies 400-Plus AI 跨军事卫生项目-执行组"
     },
     {
       "title": "UK FCA unveils agentic AI projects that will shape the future of regulatory supervision - Compliance Week",
@@ -212,6 +317,19 @@
       "t": "奥德赛对亚马逊EC2 P6-B200的实时世界模型推论之路 - 亚马逊网络服务(AWS)"
     },
     {
+      "title": "“最強の19歳”一ノ瀬瑠菜『ヤングチャンピオン』新年1号の表紙＆巻頭グラビアに登場 制服姿や海辺のカット披露（オリコン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00alRCbmEySmR3T2VJYWtLNU14dnFsendMb2RqdTV5ME5fOGJjVXZtLURWcXJlb3FOUkhQV1pSU3lvUjV4VHdscTZ6cjR4S1dVTWpiM3cxTXc3OXlpUDd0TGF6RHR6ejNscEw2UUk4aW9TejhKNm5paWZXOXJfQUU?oc=5",
+      "summary": "“最強の19歳”一ノ瀬瑠菜『ヤングチャンピオン』新年1号の表紙＆巻頭グラビアに登場 制服姿や海辺のカット披露（オリコン） Yahoo!ニュース Google ニュースで見出しと意見をもっと見る",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-08T21:34:27Z",
+      "lang": "ja",
+      "t": "“19岁的恐龙”Ri Ichinose“青年冠军”出现在新年第1期的封面,"
+    },
+    {
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "summary": "",
@@ -289,6 +407,19 @@
       "lang": "zh"
     },
     {
+      "title": "FOX 8: HPU Uses Artificial Intelligence to Help Students Learn About Life Skills - High Point University",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdlN5aTZwS2ItM1hqYWx5bXZ3bkRTLVdOZ21iNGEtRjdWczlWUXI1VjZVNkIzaVpfV05aR1JnSXRnU3Q2Q3poamdOanRSYlNpSUdRZGNueTJBLUlHQzVpaHhFMzlSdUtubEhCeFU4WDdCY0YxZ1plRzFzM192Smo2SDgwR3lsd29URTlHWXVQS2xmZE1XTlp2WjNJczNxTGxvUlF5X3lQWlVoQXZkUFBNR0sySGFRRC0wWVo0?oc=5",
+      "summary": "FOX 8: HPU Uses Artificial Intelligence to Help Students Learn About Life Skills High Point University",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "High Point University",
+      "publisher_url": "https://www.highpoint.edu",
+      "country": "US",
+      "published_at": "2026-12-08T21:28:59Z",
+      "lang": "en",
+      "t": "FOX 8:HPU 使用人工智能帮助学生学习生活技能-高点大学"
+    },
+    {
       "title": "Beijing residents react to NYC Subway killing of Chinese immigrant",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
       "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
@@ -355,6 +486,32 @@
       "t": "尼日利亚政府同意将保健工作人员的工资提高30%"
     },
     {
+      "title": "22:11 Nächstes Mitglied des Trump-Teams verlässt das Weiße Haus - n-tv.de",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHdld1BvRzQ5OHlJZVRTNVpNamFHVS1Wb1paZDJySUhwOGVsVFVmcVJZV0NpSjU0cENaNS1DRXg5Nmg5WTBFaV9SZUNYT0hoU0R0NkozeFJFSldObWtLMm0xZ21yRUNHT0hsWFl5QVZkYTRKWHpqRkhqSThxSjBCSGRlYXZXSDZiQkRJNWlSbkxBQ2ZxRjZxSXRn?oc=5",
+      "summary": "22:11 Nächstes Mitglied des Trump-Teams verlässt das Weiße Haus n-tv.de USA aktuell | Hochkarätiger Abgang: Trump-Vertrauter schmeißt hin T-Online Trumps Kommunikationschef Steven Cheung verlässt das Weiße Haus STERN.de Nach Midterms-Debakel: Trumps Kommunikationschef Cheung hört",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "n-tv.de",
+      "publisher_url": "https://www.n-tv.de",
+      "country": "DE",
+      "published_at": "2026-12-08T21:24:20Z",
+      "lang": "de",
+      "t": "22:11 特朗普队下一位队员离开白宫-n-tv.de"
+    },
+    {
+      "title": "NYダウ、反発し318ドル高 暗号問題でサイバーセキュリティーに買い - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wNTdNajNjVHRDYVhseFZ6TE1pTnF4amZMX2ZrSk9qMVFFcHNpQkRvVUtZU0VtdXZHUTRoY0xfbm11cmdxczF3NlNqd3ltU0llZkxpSVlNcGdPWW9Oa054eV9JVzZ0N3pMQTRXMg?oc=5",
+      "summary": "NYダウ、反発し318ドル高 暗号問題でサイバーセキュリティーに買い 日本経済新聞 NY株、4日ぶり反発 ハイテク株に買い（時事通信） Yahoo!ニュース ＮＹダウ終値、４営業日ぶり値上がり…３１８ドル高の５万７３８ドル 読売新聞 ダウ平均は４日ぶり反発 ナスダックも上昇 エヌビディアは依然上値重い＝米国株概況 - みんかぶ FX/為替 ＮＹ株反発、３１８ドル高 割安感出た銘柄に買い | 全国のニュース 福井新聞社",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "country": "JP",
+      "published_at": "2026-12-08T21:24:01Z",
+      "lang": "ja",
+      "t": "NY Daw, Rebellion 318 High Buy Cybersecurity with Crypto Problems - Nikkei Inc. 互联网档案馆的存檔,存档日期2014-03-02."
+    },
+    {
       "title": "NSF X-Labs Funds Teams Building Next-Gen Science Tools - ExecutiveGov",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3BGYTBhVHNpbENfa1JwS0Vjc1I3Y2xPMjdIOHR0VGh4bm42aWN4a3YzdVJRLW9tdUFYd3JrVXAyNHJWZ050X2hpcEZ0M0NVMXJiWDk2R1ltaUJnX0FJYmpQdGpvRUpwM2lMX0Q1NnFDdW56WE44bWlkR1NieW1BY0ZtTnpIYnRVWGJNVUNuNW1maFBLRGNUZGZ6dEU?oc=5",
       "summary": "NSF X-Labs Funds Teams Building Next-Gen Science Tools ExecutiveGov",
@@ -392,6 +549,32 @@
       "published_at": "2026-12-08T21:17:00Z",
       "lang": "de",
       "t": "FC巴塞罗那对曼彻斯特城的比赛现在在溪流上直播 - sport.de."
+    },
+    {
+      "title": "Archbishops, Catholic leaders sign letter rejecting ‘AI personhood’ - EWTN News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMExiRDd2R3dOcEhpQVBhWU1WTkdfN0paUzQycWNHLW8tTTFaVTFmdFdWRjlIekdKNklOV1R0OU1SMFB3cHg0T2xGbGZpYWFBdzlmc1JtUEsxMjN5bUY5UHlOSXRWZUliWndBZTJaTWt2WGxSdUZCMFV2czI0R1pneXBwOVZ3RU8zRGVtZGR0OFVjTDRqajNncEhuWVdJQUk?oc=5",
+      "summary": "Archbishops, Catholic leaders sign letter rejecting ‘AI personhood’ EWTN News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "EWTN News",
+      "publisher_url": "https://www.ewtnnews.com",
+      "country": "US",
+      "published_at": "2026-12-08T21:17:00Z",
+      "lang": "en",
+      "t": "大主教,天主教领袖们签署反对‘AI人气'的信-EWTN新闻."
+    },
+    {
+      "title": "Strategiespiel „Anno 117“ ist bestes Game des Jahres - FLZ",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS2dPVVZiS3hodUVfNnpzdC16YkZmYmpIRkhwbEYxdlM0RHlFR0NiWHRkdnN5MnRVd0k1bnFzRkFpaWNmN2dqUWx4NXlDRXVPUm9MSWdpb2dYQ1E4VDFkbktlY05GQ0hINFBoSWJIZUEtb0l4UWJkWXptdlBsM2hFRTBZMmFnLWtpQ2NIcWEtWms1ZW1JT3A1c2o2LUN6Zi1rOVFPTHB0V0p6TnBiWFRaMlBBOGhYblU?oc=5",
+      "summary": "Strategiespiel „Anno 117“ ist bestes Game des Jahres FLZ Weitere Schlagzeilen und Meinungen in Google News",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "FLZ",
+      "publisher_url": "https://www.flz.de",
+      "country": "DE",
+      "published_at": "2026-12-08T21:15:00Z",
+      "lang": "de",
+      "t": "战略游戏\"Anno 117\"年度最佳游戏 - FLZ"
     },
     {
       "title": "﻿Kenyan court voids $2.45 billion US health deal okayed by Nigeria, Rwanda, Uganda",
@@ -526,6 +709,19 @@
       "t": "法国政府面对对预算经费的不信任投票"
     },
     {
+      "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeE1Ub2xZVjBiaVFMRlNKZ0tPQ1JLWm9TQ3dQRWs2Q3ZPS1Zwajg2WExsX25ma3NiMFRDNTdLVXNqRmtHbU0xaDBDLU9RelRlQzNsN1Qtbm5OTVloeC13amFRRHViZmZKc3FIeTdtX0hoOGhIS0d3NFpDTFlsS1hLeUZaMDZTdUpk?oc=5",
+      "summary": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt tagesschau.de Newsblog zu Sachsen-Anhalt - Merz gratuliert Siegmund und betont Bedeutung von Bund-Länder-Kooperation Deutschlandfunk Die Wahl von AfD-Mann Siegmund und die Folgen - der Liveblog Spiegel Das is",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "tagesschau.de",
+      "publisher_url": "https://www.tagesschau.de",
+      "country": "DE",
+      "published_at": "2026-12-08T21:03:00Z",
+      "lang": "de",
+      "t": "在萨克森-安哈尔特地区,"
+    },
+    {
       "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API - Amazon Web Services (AWS)",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVHU2WUM5QmszeFpzVlhlZ0xoT2huVHQ1NDdCaWVrZVpuVERKXzdDcl9pUHFlWHN3WkVocGRfdWpVUzFUWEtaLUhqU2hxbHRkNDd3ZTdoY0l0OVhFSTV5Y192STJyVGU4cFJHUWwwcUY5Q0pMYW1OU2lHQVZUcWJ5LXV0cHdQTzN1SGQ3M0xhSlUxbjZpWTVhbW5jMDdudmswbmJxTXVPaUx2blgzSkVXdkJ5dXRFcWVUVlNDdw?oc=5",
       "summary": "Get transcripts in seconds with the new Amazon Transcribe synchronous API Amazon Web Services (AWS)",
@@ -589,6 +785,19 @@
       "published_at": "2026-12-08T20:52:00Z",
       "lang": "en",
       "t": "PBAT Door-to-Door称赞蒂努布,说州警察的标志 真正的联邦主义"
+    },
+    {
+      "title": "日本製EV「優遇対象外」合意 欧州議会、部品は余地（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZW5Nd2ROTmlQdTN4TWNtUm9KbjYxZnlsRW9NZXhKZWVfV2ptZDFDWVBMUXlCOG5ucHBsZVBOcFRCbjg5bzEyWl9SZ3VXUHFHQlhKV1lpZ0VGUUFKbVlDVU9HRDlFZ1ZjZ2IzcDhpUkd3VjRzSzNBREFvdlBDdWs?oc=5",
+      "summary": "日本製EV「優遇対象外」合意 欧州議会、部品は余地（共同通信） Yahoo!ニュース EUのEV優遇法案、欧州議会も日本製除外案 年明け以降に最終協議 日本経済新聞 欧州の「保護政策」が日本や中国の自動車産業を元気にする皮肉（ダイヤモンド・オンライン） Yahoo!ニュース 日本車排除が映し出すEUの二枚舌。フランスが主導する保護主義政策、日欧EPAとは何だったのか Business Insider Japan ブリュッセルの欧州議会の前に掲げられたEUの旗＝2023年11月（ロイター＝共同） - 日本製EV「優遇対象外」合意 欧州議会、部品は余地 - ",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-08T20:51:41Z",
+      "lang": "ja",
+      "t": "日本关于欧洲议会及其部分的“非特权”协议 — — Yahoo!"
     },
     {
       "title": "How Tennessee helped shape OpenAI’s approach to government - StateScoop",
@@ -706,6 +915,19 @@
       "published_at": "2026-12-08T20:40:00Z",
       "lang": "ja",
       "t": "Sagamihara市,第10架\"Mio\"飞机分离支援QQJAXA的注意任务 - CANALOC"
+    },
+    {
+      "title": "橋本環奈、主演ドラマ『あたしゃ川尻こだまだよ』主題歌担当へ “人気振付師”槙田紗子担当ダンスも披露 - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbjhjOWZzS3BwSS1pUy15czRRXzFtZnlkNlNkc2RWZ3hYOHJNUVlreEE3TkpRVU85YnJXaHRUYjlaRWhXaFU5TnpRZXZ1YXpSaGVxTEJldkRMYXBidm14cncxeVBSM3piX2h2R2dTanQwWGdoaGFQUUZtQWpPa0hHaNIBhgFBVV95cUxQOHhKUDNGcmxnRHdqNGxYc0dOVm1IcXVOSkdWNjcyZGtoOEhoY0NPT0FFRERJYlczcXRUREhMeHBQb2FGQlMtUnpMcFBRYVFmNWVKNXJ3blRmTWZjek9BRWFlc1IyV2M0bFg2YnFJZ1FfZFd2cldxYTNEZkEtOEJXZjU5cHl0UQ?oc=5",
+      "summary": "橋本環奈、主演ドラマ『あたしゃ川尻こだまだよ』主題歌担当へ “人気振付師”槙田紗子担当ダンスも披露 ｄメニューニュース 橋本環奈が主題歌担当、ダンスも披露「あたしゃ川尻こだまだよ」メインビジュアルも解禁 朝日新聞 橋本環奈主演『あたしゃ川尻こだまだよ』メインビジュアル解禁 主題歌は自身が歌唱＆12.28配信へ au Webポータル 橋本環奈、新曲「晴れ時々のんびり」が自身主演ドラマ『あたしゃ川尻こだまだよ』主題歌に起用 リアルサウンド 橋本環奈、自身の主演ドラマ「あたしゃ川尻こだまだよ」主題歌を配信リリース（音楽ナタリー） Yahoo!ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "ｄメニューニュース",
+      "publisher_url": "https://topics.smt.docomo.ne.jp",
+      "country": "JP",
+      "published_at": "2026-12-08T20:39:17Z",
+      "lang": "ja",
+      "t": "Kanna Hashimoto),主演剧情片\"KQQ Kawajiri still\",为主题曲\"流行配乐家\" 佐子慎田的舞蹈表演 - d菜单新闻"
     },
     {
       "title": "伊朗称三艘油轮在霍尔木兹海峡触雷起火 - 新华网客户端",
@@ -1629,6 +1851,19 @@
       "t": "求职者在雇主将批判性思维放在AI技能之上时应做些什么 - WCYB"
     },
     {
+      "title": "What job seekers should do as employers prioritize critical thinking over AI skills - 13wham.com",
+      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPSlRJSWw3bW1vaERwLVV0eG00czBsUXNNNnh3VDh0aVZrbkEzRDc3R2hKX3gwendwSzBGdHVrNVpZOHNqNEdrTkxLTWJIQzE5djhsb1lhQ215dlZ1QXJzS1g0WUxNb2xUMTg5ZEwtSnROVVVhMV84ZzZiMlNDLXQ2QXlOVzlWa0xaZWJ2ZDlBc2RzbS1TellIU1MzSlFxYUFWSVpMblBqTk9kZTVrYWVWRHQ0a2U4R3VJd1NsNkpMNXpESlg4RzQxYzkwMFJUWUQybkwySFVGbDdEekxJSnZsYWQyNkd1TEtXZWZ2dDc0ZEZjVG52dy0yeDJONGE2Tnk1ZUVNWFR6VFo1VVBPdVlPcUd6RldRUjJfdEp1d19DSzZpS1FtV0RLNVVvWWc2cXlBVU95aWItcnBhYlg3bXZXQW9aeWsyMUJjVm45UVVEanhqSlJlWjloUTBDZVNvZ3ZVVEh6ZFpoQjJpM2dzVi1kUQ?oc=5",
+      "summary": "What job seekers should do as employers prioritize critical thinking over AI skills 13wham.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "13wham.com",
+      "publisher_url": "https://13wham.com",
+      "country": "US",
+      "published_at": "2026-12-08T19:58:23Z",
+      "lang": "en",
+      "t": "寻找工作的人应该做什么?"
+    },
+    {
       "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WCIV",
       "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOY1J1SlJxbE92cE1fWGNZdm9wTHVwNFNHR0Z3LWpzaGN3aEdINHVhNG55YkdNa3JJVGFoUWpuamJtdjZkMGEwNXo4bmh1N0NlTkVkeTdtc3duQkFBdGcwR1VOTXd1dVNPc3BsMjBkSEp0X05ISENCMzRmRWQ5UTEtdWVnMlFMOG0wVVBJRmt1cnFZNFZQVU1CYjRPWkl1a3o3S3pKbmlLZG95STV0T0lncjRCY2hJQ0pjSTZhbjN5T1JlTmhJdmpxZVNpbks4REZXcE1VS2lpaHdXc2VKRnZxZ0NVY3RrWlRwQmhZQnZMZmUyZ2plbFlHcmJKUUM5THc0SW03aEYzY3lTRmRpX05SWGtySlZSblM2VlJ6Zkl2bm95aFF0X3N5d19sR0VKNUVRaDdzekVsN253bU14azBfMkpFUE4xZE9oVDVZZDdvMFg5UmFqWjJXU2M5RkgxZVdzQUViNWpsalVBcHJGaUQ5LU1WVQ?oc=5",
       "summary": "What job seekers should do as employers prioritize critical thinking over AI skills WCIV",
@@ -2025,6 +2260,19 @@
       "published_at": "2026-12-08T19:29:11Z",
       "lang": "en",
       "t": "提供湿实验室数据,用RushDATA对AI-Design抗体进行规模验证 -- -- 遗传工程和生物技术新闻"
+    },
+    {
+      "title": "Girl says Southport attack bravery medal is 'bittersweet'",
+      "link": "https://www.bbc.co.uk/news/articles/cqrlgpxd1rw8o?at_medium=RSS&at_campaign=rss",
+      "summary": "A girl who helped others to safety during the Southport attack says all the survivors deserve recognition.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-08T19:27:00Z",
+      "lang": "en",
+      "t": "女孩说南港攻击勇敢的奖牌是\"甜美的\""
     },
     {
       "title": "Mike Mohring wird Staatssekretär in Sachsen-Anhalts AfD-Regierung CDU-Führung leitet Parteiausschluss ein - Tagesspiegel",
@@ -2454,6 +2702,18 @@
       "published_at": "2026-12-08T19:02:42Z",
       "lang": "en",
       "t": "消防服务的下一个AI机会:将日常事件数据转化为更好的准备 - FireRescue1"
+    },
+    {
+      "title": "美国纽约警方每日增派100名警员加强地铁安保 - 东方财富网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11Z1pMSzBaMks3Ykt1MVE5Y2Y4YXZ0UGV2YlBtVzRaZnZxeWlOZ1Y4N2hNTWxfNklUTlU5OVJqUXMxZEw1aUFlcjVJaV8yMUFJeHJCamNnOXN1VzZMRkJkbA?oc=5",
+      "summary": "美国纽约警方每日增派100名警员加强地铁安保 东方财富网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "东方财富网",
+      "publisher_url": "https://wap.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-08T19:02:19Z",
+      "lang": "zh"
     },
     {
       "title": "Is Bitcoin dead, for real this time? - The Economist",
@@ -3380,6 +3640,19 @@
       "published_at": "2026-12-08T18:00:00Z",
       "lang": "en",
       "t": "\" GTA 6 \" :Jason和Lucia演员Manni Perez,Dylan Rourke与UTA(EXCLUSIVE) -- -- 多样性"
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2RVS09CajNiSDBSOS1IRGZKVVgyMDQwZ1NwNFE3NDlRcUZOZUhobERlVVhmdk0tZXhJRUtQMjVHOUxVdHZEMnBSTy1WRWo4WXFPYzYtYkZYck5FZU1EQ1IzZkJQUzdCcXZianl2MmFXMnZYbFI5ZGQxTW9BQWlkWlJJOHljMnE3WmFucWpaYVA3VlB2SU9WN0hvbGVhRjhjZHlHN3l3ZUFOUQ?oc=5",
+      "summary": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth TechCrunch Canva unveils design generating AI assistant Cora, to take on frontier rivals The Hindu Canva Unveils New AI Agent in Bid to Defend Business From OpenAI Bloomberg.com Canva is launching a new AI ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "TechCrunch",
+      "publisher_url": "https://techcrunch.com",
+      "country": "IN",
+      "published_at": "2026-12-08T18:00:00Z",
+      "lang": "en",
+      "t": "Canva公司在裁员和减速增长后推出新的AI助手Cora - TechCrunch"
     },
     {
       "title": "TRIBUTE: Osahon Okunbo: From Heir To Architect, By Tayo Olu",
@@ -4973,6 +5246,19 @@
       "t": "AI公司正在激起对灾难的恐惧。 美国政府终于做出了回应-卫报"
     },
     {
+      "title": "Bisherige Krimi-Bilanz 2026: Nur ein \"Tatort\" knackt die 10-Millionen-Marke - n-tv.de",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORTYtT0gxRVRNRThIRWFFOTlyVVRIY18xTGlnYmowd0pRRUt2MDVlNHJvVnlzRFRCX0xiTEdVWEYxYlhPZjAtMmpsSHpoR01EWmtsakF3Ry1zS2lNQTk4cE5JNmtBcVlJSXNKUTBKNlhTWmR3b1gzWUFwQTJvbjRQVVk4RVR0YmxPTHZ0N1F3NA?oc=5",
+      "summary": "Bisherige Krimi-Bilanz 2026: Nur ein \"Tatort\" knackt die 10-Millionen-Marke n-tv.de",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "n-tv.de",
+      "publisher_url": "https://www.n-tv.de",
+      "country": "DE",
+      "published_at": "2026-12-08T16:32:59Z",
+      "lang": "de",
+      "t": "前次犯罪报告2026:只有\"犯罪现场\"破解1000万马克-n-tv.de"
+    },
+    {
       "title": "A celebration of French patisserie in Paris",
       "link": "https://www.france24.com/en/tv-shows/entre-nous/20261208-a-celebration-of-french-patisserie-in-paris",
       "summary": "If you're a regular Entre Nous viewer, you'll know that this segment appreciates all things pastry! Last night, the best of France's patisserie chefs gathered at Paris's Madeleine Theatre to receive honours at the 6th Fou de Pâtisserie Awards. Entre Nous gets the details about th",
@@ -6382,6 +6668,18 @@
       "t": "与维生素D一起活得更久? 研究让惊奇发现 — 汉堡人 Abendblatt"
     },
     {
+      "title": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕 - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PdTBKSTJka25ja2hhdE9GSGRKTE5DNlNqMG5qSkZGTm83THV6TnNobTRlV0JoYzVHeHJxYXZGUU9HV3lsRlNzSw?oc=5",
+      "summary": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕 财联社 我本想评测苹果HomeView，却掉进了智能家居的噩梦 华尔街日报中文网 苹果HomeView家庭中枢设备缺货，线上发货周期延长至8-10周 Sohu Apple 他又一次出人意料地大获成功。你可以等到二月份才能看到他的新国内发行作品。 Letem světem Applem 苹果力争在2027年推出桌面AI机器人 富途牛牛",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "财联社",
+      "publisher_url": "https://www.cls.cn",
+      "country": "CN",
+      "published_at": "2026-12-08T15:47:00Z",
+      "lang": "zh"
+    },
+    {
       "title": "Handball-EM der Frauen heute live: Alle Deutschland-Spiele im Free-TV und Joyn-Stream - Joyn",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVkU5NmdDdlMyemJZTDJiTUxBckUwaFZScENpV2NWaHVTckQzUUgwQTNpclJNd2xtMTZHUlJvNU5tSVk2cy16WFRVSTJHTmtJMHU0ZXBMaEd3ZEw4Uzc2U3lfQ08tWE1oc3BOV01MQW5peXVrLTB1S2E4cWpDTkUzcVpuX3dCalVXYkNfaDJ6MW1hSlYzRm1faDhteHUwX1o4Z2Ruc2w5SGdsblpzb0F4dWpaYWQyY0Q1SUx1S3JqNVVFYW1lZ2ZRNS15NjdkdUt1TEpaQUN1NlJoTWNKbGhSb01OblJFUEZwSU9XaW1MU3Jqdw?oc=5",
       "summary": "Handball-EM der Frauen heute live: Alle Deutschland-Spiele im Free-TV und Joyn-Stream Joyn Handball: Deutschland kocht auch die Slowakei ab sportschau.de Handball-EM: Dritter Sieg im dritten Spiel bringt deutschen Handballerinnen 75.000 Euro WELT Unsere Handball-Frauen feiern 3. ",
@@ -7067,6 +7365,19 @@
       "published_at": "2026-12-08T15:09:41Z",
       "lang": "en",
       "t": "Intel Core Ultra 9 4950K 与28 Cores Spoted at Geekbench Paired 搭载了 MSI Z990 母板 - Wccftech"
+    },
+    {
+      "title": "Neues Super-Labor gegen Killer-Viren: „Biosicherheitsstufe 3“ bei München - TZ",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGVIV2sxMlpvcEN5eDhEZVhEbVlRdUt2S0tXY1ZTSVA0eFNYaW94UHlVb21BdngwWEdOVUR5VU1hcmZLZ3lQWThwb0VFQzNyOTNsRlBRNVR6djRMWFFmQlpHdXFPcDJ6eTBGck9SeGczV3Y4U1FJMUVRRWVTT1NnLTBzNktIcS1ueVA1MWJyR01WN1R1NV9qZFl0MVdjUlFDRUliSXJwOERIOUxLYU5JS3VPWlFpc0RSN2lmV3JWdXJNVzNaNC1v?oc=5",
+      "summary": "Neues Super-Labor gegen Killer-Viren: „Biosicherheitsstufe 3“ bei München TZ Neues Hochsicherheitslabor in Frankfurt: Wie gefährlich ist die Arbeit mit Viren, Frau Ciesek? hessenschau.de Goethe-Universität baut S3-Labor für Virologie HESSEN Landesregierung Frankfurter Uniklinik b",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "TZ",
+      "publisher_url": "https://www.tz.de",
+      "country": "DE",
+      "published_at": "2026-12-08T15:09:26Z",
+      "lang": "de",
+      "t": "新的超级实验室,防治致命病毒:慕尼黑附近的“生物安全三级”-TZ"
     },
     {
       "title": "Gunmen kill dozens in coordinated attacks in Nigeria",
@@ -13723,6 +14034,20 @@
       "t": "美国人跨党派希望新国会能解决可负担性问题 — — 民调"
     },
     {
+      "title": "Pigeon hair, rust and beans: Pinterest predictions suggest no end to cost-of-living crisis in 2027",
+      "link": "https://www.theguardian.com/media/2026/dec/08/pigeon-hair-rust-and-beans-pinterest-predicts-2027-trends",
+      "summary": "Pinterest data also highlights thriving ‘bird subculture’ on social media platform, and that users are seeking ‘interconnectivity’ in offline interactions Household financial pressures may be manifesting in people’s mood boards, based on trends forecast in the social image-sharin",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-08T11:00:48Z",
+      "lang": "en",
+      "t": "Pigeon hair, rust and beas: 兴趣预测显示2027年的生活成本危机没有结束."
+    },
+    {
       "title": "US supreme court to weigh last-minute voter purges of suspected non-citizens",
       "link": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
       "summary": "If court allows Arizona law to go into effect, it would pave way for states to conduct error-prone purges of voters The US supreme court will hear a case on Tuesday that could make it easier for states to kick people it suspects of being non-citizens off of the voter rolls on the",
@@ -17426,6 +17751,18 @@
       "publisher_url": "https://www.chinanews.com.cn",
       "country": "CN",
       "published_at": "2026-12-08T08:48:01Z",
+      "lang": "zh"
+    },
+    {
+      "title": "李子柒、唐家三少、王计兵、赵丽颖、海来阿木“担任体制内职务”，人民日报刊文评论 - 京报网",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uaHNnYzAzT3MxX3lZTlljbGE5RzJETGFhM0JoT1E1OGJWdm42NVFjR1IzTlNoN2NCR05hQ0w3UVduWUJsSGxlLUN0bFRQSnpvMlVYVjFsc0tGcHJiTXc?oc=5",
+      "summary": "李子柒、唐家三少、王计兵、赵丽颖、海来阿木“担任体制内职务”，人民日报刊文评论 京报网 李子柒、唐家三少、王计兵、赵丽颖、海来阿木任职“体制内”，人民日报：自由职业者与体制内身份之间的“有意味的张力” 新浪财经_金融信息服务商 是文艺的故事，也是时代的故事（坚持“两创”·关注新大众文艺） 人民日报 进了文联就是当官？其实只是给自由创作者发了张“行业身份证”|人民日报|赵丽颖|李子柒|文联|作协_新浪新闻 新浪网 人民日报谈赵丽颖等人担任体制内职务 新时代文艺故事的展现 中华网娱乐",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "京报网",
+      "publisher_url": "https://news.bjd.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-08T08:47:51Z",
       "lang": "zh"
     },
     {
