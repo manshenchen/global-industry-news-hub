@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T15:46:15Z",
+  "updated_at": "2026-12-08T16:01:28Z",
   "months": [
     {
       "month": "2026-12",
-      "total": 21565
+      "total": 21604
     },
     {
       "month": "2026-11",
@@ -24,11 +24,7 @@
     {
       "month": "2026-07",
       "total": 5
-    },
-    {
-      "month": "2026-06",
-      "total": 1
     }
   ],
-  "retention_cutoff": "2026-06-07T16:00:00Z"
+  "retention_cutoff": "2026-06-08T16:00:00Z"
 }
