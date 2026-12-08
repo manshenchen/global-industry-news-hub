@@ -142,7 +142,7 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
+      "last_ranked_at": "2026-12-08T21:16:09Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 4,
@@ -235,12 +235,12 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
+      "last_ranked_at": "2026-12-08T21:16:09Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-09-097a6b0424bbf3ae3659": {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
@@ -303,7 +303,7 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
+      "last_ranked_at": "2026-12-08T21:16:09Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T19:31:06Z",
       "total_article_count": 3,
@@ -541,12 +541,12 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
+      "last_ranked_at": "2026-12-08T21:16:09Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-09-37c65d6d1edb2cb9a1e8": {
       "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - AFP.com",
@@ -688,7 +688,7 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
+      "last_ranked_at": "2026-12-08T21:16:09Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
@@ -768,7 +768,7 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
+      "last_ranked_at": "2026-12-08T21:16:09Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-08T19:35:38Z",
       "total_article_count": 4,
@@ -787,14 +787,17 @@
       "published_at": "2026-12-08T19:09:37Z",
       "lang": "en",
       "t": "\"社会无法跟上\":微软总裁警告AI\"正在逃避人的控制\",并敦促法律限制 - kare11.com",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
+        "10tv.com",
         "13WMAZ",
         "firstcoastnews.com",
         "kare11.com",
+        "KGW",
         "KVUE",
-        "WNEP"
+        "WNEP",
+        "WWLTV.com"
       ],
       "articles": [
         {
@@ -808,6 +811,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "kare11.com"
+        },
+        {
+          "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - WWLTV.com",
+          "t": "'社会无法跟上':微软总裁警告AI正在\"逃避人类控制\",并敦促法律限制 - WWLTV.com",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNjBXRFp2TURfeGZGWk1qYmF4ekRueE5yWDNUVzJ4dkZYeEhmSkQxMWpETUtfVjF6d0NJNWJqeFZSQ3puMFp1T2dFOUx5SXN3MVhMaWl3T0lDWl9Qd1FhY3hsNVlmRHVCSkp1WkJncWJqU1RiX1pKU2NWcEhmbFNjRk9jbTlDRW9sV1hEak53WEtEaUlrS1pPZS14T20yZTdKOEx3SWgtWE4tMEhobEVGOW9VMDFWWi1hSnFTbXBfd3g1VmdnUXl2MkF0M2o?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wwltv.com",
+          "published_at": "2026-12-08T19:05:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WWLTV.com"
         },
         {
           "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - KVUE",
@@ -834,6 +849,18 @@
           "publisher": "firstcoastnews.com"
         },
         {
+          "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - KGW",
+          "t": "微软总裁警告AI\"正在逃避人类控制\",",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLW0yUm5sZlBGZ2Y0ODc3d3JmTTdMMzBfMmEwbk9pTVk1T04ta2l1RXFObHFxbXI3cVV2bnZSSmp4bUNrVGRqYWdzQzdqVjFlM1l3WFlDUzZlUXZYMUl2S3EyMEtKcHVtcDY2UER2ZHlya0VUa0lrcmNHWHYtdU1yRnV6eFIyN1dqZEVURUJKczlMUXRITVo4SmpHNEJBakxUUUpQQUUyanlTcjFpQUUxWjdHNG9lZktOTld3VDJKN3dHdnBwMWlsVWhR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kgw.com",
+          "published_at": "2026-12-08T19:05:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KGW"
+        },
+        {
           "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - WNEP",
           "t": "微软总裁警告AI\"正在逃避人类控制\",",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcngzUTU4cC1fN09GS3pmYll3d3JMWmYybU5xN1kzaDBGeUVpZWFGbHY2Y0Q2ellWNFF0UHhIdHN3Qk9rZGdxZlFnWGxwZm45cG5sV2ZrNVlLVzFTLU5qYXUzN2NwcmRoZTN1dWw0ek1WV0pZSVZmR3ZNMEluSnhoeEhMOUxyTGNBVjlNNzJJNllEQUJsRnoxeVNrcUJqMEo3OFQ0YklkbmFOV0FtYU5kU1J6TmtGQW1VSjJNMThjb19sRU5QQkwwTkVwYw?oc=5",
@@ -844,6 +871,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WNEP"
+        },
+        {
+          "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - 10tv.com",
+          "t": "微软总裁警告AI\"正在逃避人类控制\",",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXBsYkw1bndFb19EajZtcFlxeUJxYlA2N3plejJwZ3kwZTBUUFg5Ykc0ajBHWTF1N0FLOWlFcWJtMXd1UjFwWTdZTEVwNUtfb2xMeWpCTzJleEVrSmx2ZF9BLUNLR3FwYUFyUHl0TjNkYkxQR1Y5V2cta3RZTFhPZ0k1YnJpbEFRQWota0E1NkxseUNuWnpmbzdDLW1UMktleGpKbUZKcUhDQkRISmVhSTRTX3hPYjlSeXJadl9Dbng4cTgzWkd3ZXlhSQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.10tv.com",
+          "published_at": "2026-12-08T19:05:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "10tv.com"
         },
         {
           "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - 13WMAZ",
@@ -861,11 +900,11 @@
       "id": "2026-12-09-2663cdb73fe3c6402cd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
+      "last_ranked_at": "2026-12-08T21:16:09Z",
       "first_published_at": "2026-12-08T19:05:00Z",
       "latest_published_at": "2026-12-08T19:09:37Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 5
     },
     "2026-12-09-b2b5a2305e6dc356966c": {
@@ -928,7 +967,7 @@
       "id": "2026-12-09-b2b5a2305e6dc356966c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
+      "last_ranked_at": "2026-12-08T21:16:09Z",
       "first_published_at": "2026-12-08T18:15:01Z",
       "latest_published_at": "2026-12-08T18:35:01Z",
       "total_article_count": 3,
@@ -936,26 +975,58 @@
       "rank": 20
     },
     "2026-12-09-d9a0fbfe1aa2b28d3fd1": {
-      "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KTXS",
-      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNUFdwNUlsXzBybkNRWER4MkhfMFFRdGdHRGo2SVE4ZUtRUE9CNHFmQURTU0lBYUZ2TGlPUUFzdXhNS29Kb3ZFdjFkV0hESU1fZFJxeTRUSE1qd2tsV2wxOTNnbkVKMGtNcWFseFJRQjROVzI1bFotSzNVQmc5NUlPejlpNFVVZExNY29YcENnRmFYVlZMSTVLcXNpakp6azdpMUdSVUl4MWVvYjZpSFgwMDRvem1Wak5ydnlsbzBWRFhGcDNWV2Q1Z2J2MkVzRGw1LWNMWDMwMnFiNVNsZ2x3YVhRNUpPbVJFTVEtdndMRFpSWldKbjhuSnVCTm1aeUFBaGFPRjZ4VEZzdlBleHZILUNjYWVIeFd3TVNTT05ZX19iemgxOXpXcmdTLXp4Z3hMbmtQNl9tWThBYjJ4ZGpRaFlHa3diZ240Qk55N1hTMEk1MndpNHU1Z2Roek0xTFVCeVlaZmNxYUZKeGlna0E?oc=5",
-      "summary": "What job seekers should do as employers prioritize critical thinking over AI skills KTXS",
+      "title": "What job seekers should do as employers prioritize critical thinking over AI skills - Fox 28",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNb3V1WS1VNWxLellISlhkNUQ4VWJvNVBuMDRSS2lFYWFobkRvTU1seFFtM1BZWDlMcXNhNmg1ckxxbHVyR3MzdGhKRDBfNmhUeVdhMFdCc01ya2QyU0h5amM0Zk1kS0ZiS1hsTDZCaHp6WG5CUmJRT0NlSkRWMTVheFdRSHB1d3pmLWlHcUxrTmpPSU85X2laZVltMmZMSUpPa3BsUGZFRlh0cmthcGZiMDNKNjJFS0thdTdHRU8tam55WWRBdWFSbTdwTGRYY0JjMjQ4RDc2NDhCd3N0b0xRWTM3Vlloejc0clZrbHFkSmlBVmhydU9fZzJWbVBBb3ptZl8ySzdGa0RNWHNYSnpfM3hHVERVUEtSYm9TdkxQV1RMcm91ZmduRm9qRTFQN0NuMXBfU1c1enEwbk9Ga2NPT3FESmFDM2xmS3RnWXFCZHFsRW5mMTUxWVZQcGx2SVJaNnJfbEw5ZnMySGdGMUZDNVZ2RzF6czR5Q2NFaGpmTTRoN1I1OGEyaUhFWFh1UUtlYThUV3pFbE1uUQ?oc=5",
+      "summary": "What job seekers should do as employers prioritize critical thinking over AI skills Fox 28",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KTXS",
-      "publisher_url": "https://ktxs.com",
+      "publisher": "Fox 28",
+      "publisher_url": "https://myfox28columbus.com",
       "country": "US",
-      "published_at": "2026-12-08T20:05:56Z",
+      "published_at": "2026-12-08T20:07:32Z",
       "lang": "en",
-      "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KTXS",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "求职者应做什么,雇主将批判性思维置于AI技能之上----Fox 28",
+      "source_count": 12,
+      "article_count": 12,
       "sources": [
+        "Fox 28",
+        "KGAN",
+        "KHGI",
+        "KRCG",
         "KTXS",
+        "KVII",
         "WACH.com",
+        "WCIV",
+        "WCYB",
         "WEAR-TV",
+        "WJAC",
         "WZTV"
       ],
       "articles": [
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - Fox 28",
+          "t": "求职者应做什么,雇主将批判性思维置于AI技能之上----Fox 28",
+          "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNb3V1WS1VNWxLellISlhkNUQ4VWJvNVBuMDRSS2lFYWFobkRvTU1seFFtM1BZWDlMcXNhNmg1ckxxbHVyR3MzdGhKRDBfNmhUeVdhMFdCc01ya2QyU0h5amM0Zk1kS0ZiS1hsTDZCaHp6WG5CUmJRT0NlSkRWMTVheFdRSHB1d3pmLWlHcUxrTmpPSU85X2laZVltMmZMSUpPa3BsUGZFRlh0cmthcGZiMDNKNjJFS0thdTdHRU8tam55WWRBdWFSbTdwTGRYY0JjMjQ4RDc2NDhCd3N0b0xRWTM3Vlloejc0clZrbHFkSmlBVmhydU9fZzJWbVBBb3ptZl8ySzdGa0RNWHNYSnpfM3hHVERVUEtSYm9TdkxQV1RMcm91ZmduRm9qRTFQN0NuMXBfU1c1enEwbk9Ga2NPT3FESmFDM2xmS3RnWXFCZHFsRW5mMTUxWVZQcGx2SVJaNnJfbEw5ZnMySGdGMUZDNVZ2RzF6czR5Q2NFaGpmTTRoN1I1OGEyaUhFWFh1UUtlYThUV3pFbE1uUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://myfox28columbus.com",
+          "published_at": "2026-12-08T20:07:32Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Fox 28"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KGAN",
+          "t": "求职者在雇主将批判性思维放在AI技能之上时应做什么 - KGAN",
+          "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOb0ladjVxT1VVeVpNczNTVG1RSlJUVTJYdlgzblhpZWdoRzlTbG9qZmpfeE41V2VRNy1paVJpOTRTYUp2eUdwSlFHRjdrUjBZWjlrejg2MDhTVTZhTHJrSm9EaDNoUHFQSjB1ZXBwUXUzOFFCeUJlcUNuS0VQRk96Z25oVjN4c0F3ZFNCZl9zazh5aURsYUdoeDFXc0x6ZUJYVUh1RlRwamJWQWlOM0VWeU9oNElQc1VoQ3hDNmxob3pnemlqLU9Cdmh4bDlMVk9zZjVnakNCdmk3TGNnQVZUZnY2cHJKcllRbDA4MFUxeVQ1aFpxNFY0WWljcGliOXVxU0FsZFM5NkFSSTFJbEJrajBCYVVDaE40S0p6andqNEpsbUpxV0dQNlphUDJMMW5QU2MwVEJuRW5abnk1ZGhYb19lY1pGZ3RNdlNKay1BMlktUzFEbEtrSjVDX0JUanN3MmpMWnRIZjhlbXNSUTlfUFphRQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cbs2iowa.com",
+          "published_at": "2026-12-08T20:06:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KGAN"
+        },
         {
           "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KTXS",
           "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KTXS",
@@ -967,6 +1038,42 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KTXS"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KVII",
+          "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KVII",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQM3M2SEZ5QWtwUGxkVFNjSngyTFprY0NtR1lzSkhBcURqZ0otZVAtaDhxRmJZZnd2bDdFZ3I0MjVHS0RDSWJVcTI2YS1aUEdnbV9KMXBjVk9CY0dmcDdqSkZtSmdVLUM3aW1wOXJFN0tEOTBiejNTVlFNY05pNE1vNjZhQWNqTG1SM1hVdUlqaWRwa0M4c1pWNDJpbllTUF96ZVZ4a1NEUGg2OGU2SEh3Y296b3dYLVVqQ2U0MkVBa0NRS0tXb1U1U0RFZVFzLTQtU1dVdlNjdUJoMHRRZkkwc0dkODUzakRFWmxHSmRucUpnc0t6YzBUU3RqcGFCUndqQXJndUlqLU9mWlI1VWdVMkljOXh0UnhYRnFUY1daWUdKRkVkdTJ2WU9mTjkxSlU3TWVORFJTTmp6allEX3JuV1Q0a2xHRUZUVUdMVXdtVmd0OVB2VzQ1RXdBVjF4RDRFcEI4VjlxWnFYN21XRDlWWS1hVDR2LVlr?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7amarillo.com",
+          "published_at": "2026-12-08T20:03:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KVII"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KRCG",
+          "t": "求职者在雇主将批判性思维置于AI技能之上时应做些什么-KRCG",
+          "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQZ1BzYXhRQ09ueWZpZGpoTTB6SXNPRlVtc2h5enV2YVVFX3ItanN1X3NlaExqZDNsazdURDNjdDY3dmJENXY5cXRmbFNtQjRUam1udndraVpvZU9KWEJqckJUN3R5ZzBwdlljODIyUW9vQk9CbWVLekNhRzZOcXQ5aEFFbnR3dXpRbjdkT29WVE53eEtFc21tWTlJRGZYVHlTbU90UmVINm5jSWw0M2xxVjR4QnhrbFNWV2ROYkZZdldINXlrZ0Zydm1RWmlVX3FEeG1PLW4wRTdySWhBUEo3QmRiX1BEajgtWDJKdWJhRFNPMVlORGNvSjh1WVNjcFFnRVJxUzAyWGYtZjJOdTZLZXphZldWS2s0dktENnd0bXM5YkRPbk5nTDVWejJJNk42OTN5c0RhVnR4bXlGOTVlc0N1eVFFVW8zZGxxRFFpbTdDZTNtOHFBdkdYM1o0ZEpfRjZvNlVxSzRtZmxMTzdrX1dUNDhucnRwMkY5b2FEbG9va2paejFUb0JNUEI0dw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://krcgtv.com",
+          "published_at": "2026-12-08T20:02:42Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KRCG"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KHGI",
+          "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KHGI",
+          "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNR2NaV2xOSXFUWl9yaUhBWkZEenl2VURRU1ZxRm5XSzF2U2YtVzNGcFNEMnZ0Uk9nTlhNbjFYMmJPZGtuVUZiclF4RmY3X0JQQktPUVlrNXFYMW9feXdscUFVdjZ4NEs2eERSSFVNdF9PX3ctMmhXWWNNMGJmNGY5UU0wY19ERnZxc0ZQVW1ZR3VSTU9QTGpucW5uOGN4VURod0NUek54UXIyck12UEEtVklJNjBudFVqbW1yWFJOZVlIbjEzMXBvZ0x5cDdGMU5yWlpydmh5c0N6emRNRXRVMmNuYnNXMmkzVzBzTFpLaW5hTEwzQWFNY0ROMkhLc0p6dU5QT09uOElzMXBORnk4MGNPUEpiX185VGdybmtsdXNSUnZneFMzX2dveFl2dTcwR2g1bTNPVjdmMzBxc2RnUm1CMENnRFRvcThQT3ZPU2YyTXVxUTdjN0N6QnNBSWNIX3NueUFOUEFQV0FTMlcyT2twdVF6SmxzX1R4ZnVVM3prM0pLcWVJUXo0R08zR1U?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://nebraska.tv",
+          "published_at": "2026-12-08T20:02:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KHGI"
         },
         {
           "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WACH.com",
@@ -1003,18 +1110,54 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WEAR-TV"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WJAC",
+          "t": "求职者应做什么,雇主将批判性思维置于AI技能之上----妇女司法咨询委员会",
+          "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOZnVvYVZPQ1lLTGxxQWJwUWFCQ2ltQ1lhcmpub0VmNjZaZVF5VW5VQ0s3NnM2ZnFRQ1FpMUhYRlYzYkRLb1hzWlpxT2hQYS1VZzhBeC0wajNaelRLU0VHRzM1QmQ2Tkp2U0xSM0tiZmx6Z2VLU19JX3RXMGhFN3R6X1dQazJ4SE53d25hN1FtYXNiOXJfVUJySmN4YVV4MGRuZE9XeFE3Wi1wZDdaY09sa21LS0pBcmdGQmJZVHRVLURQQUNrNk5SU3cyQW9hSEFpSVdJOG94ZW1kR1UyYW5ka1VsODNZd3JKMUo3LUZkb3FiY3hBTnpXUWpUNTVianN3Yzh4aHlIN3YweTBKVHg3NGt2b285d09IOV9VSUVndFNfdXN5WEFLYkVreHp2dm5tR3MyNkM2RTQ4V2ZaSFlXSFJNWlBkUi1lajZKZzZNOEpFdjF6bXdxbnNFU2JGLWROa1IwcnBYamlLM2lwQzJ1bnhyRVpMdW9TeUJQM0JLTWpfdFhQLVJWM2l1ZWZadw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wjactv.com",
+          "published_at": "2026-12-08T19:59:08Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WJAC"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WCYB",
+          "t": "求职者在雇主将批判性思维放在AI技能之上时应做些什么 - WCYB",
+          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNcEc4am5EYi02dTltdFFTLWUtSk5aRkxqNGlvWjAtRmVZbWdkbmM4aW56dGFETTRZbmU0anN5czhzQXJfQ2NmVVpzR1dpMEdPVV81OEJoYzdjZThPcVJsdjdnamhZY1VvemxlVEViLVltc1lyblJHLXJlcUNEeU1HU2hKNmRmWnZ0TU82TDZuN0xRT3IwWWtHMk9sTXRrOFJNZUIzNmVtQlRLckVJTENJSFJ3ZWtELVRZbDRKMUJHb1FrQ1JEenhMbVhicmdBcUozdGs5V0wyUThJYWF0QmJrbFdaNHpudHJKSE81ZlVKZVl5TUoyQUZ6V3I3YTNoRXlrZEhfeEV1b3c1ak5SVTZ3YXdKUUFpbEFNUC1sWnVybV9zd3pfdkpqWlZ6M2xyV2t1UUJ3ZGNna0QxdFQ1VjlqOHFZTHJkbmhhVmRpdmY1RXhZdUNxZF9KZFd5WWowS0l6Q3d1SU1uX3Jkc0ZIeGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wcyb.com",
+          "published_at": "2026-12-08T19:58:37Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCYB"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WCIV",
+          "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么----世界妇女展望",
+          "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOY1J1SlJxbE92cE1fWGNZdm9wTHVwNFNHR0Z3LWpzaGN3aEdINHVhNG55YkdNa3JJVGFoUWpuamJtdjZkMGEwNXo4bmh1N0NlTkVkeTdtc3duQkFBdGcwR1VOTXd1dVNPc3BsMjBkSEp0X05ISENCMzRmRWQ5UTEtdWVnMlFMOG0wVVBJRmt1cnFZNFZQVU1CYjRPWkl1a3o3S3pKbmlLZG95STV0T0lncjRCY2hJQ0pjSTZhbjN5T1JlTmhJdmpxZVNpbks4REZXcE1VS2lpaHdXc2VKRnZxZ0NVY3RrWlRwQmhZQnZMZmUyZ2plbFlHcmJKUUM5THc0SW03aEYzY3lTRmRpX05SWGtySlZSblM2VlJ6Zkl2bm95aFF0X3N5d19sR0VKNUVRaDdzekVsN253bU14azBfMkpFUE4xZE9oVDVZZDdvMFg5UmFqWjJXU2M5RkgxZVdzQUViNWpsalVBcHJGaUQ5LU1WVQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews4.com",
+          "published_at": "2026-12-08T19:57:17Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCIV"
         }
       ],
       "id": "2026-12-09-d9a0fbfe1aa2b28d3fd1",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:16:12Z",
-      "last_ranked_at": "2026-12-08T21:01:18Z",
-      "first_published_at": "2026-12-08T19:59:43Z",
-      "latest_published_at": "2026-12-08T20:05:56Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 8
+      "last_ranked_at": "2026-12-08T21:16:09Z",
+      "first_published_at": "2026-12-08T19:57:17Z",
+      "latest_published_at": "2026-12-08T20:07:32Z",
+      "total_article_count": 12,
+      "total_source_count": 12,
+      "rank": 2
     }
   },
-  "updated_at": "2026-12-08T21:01:18Z"
+  "updated_at": "2026-12-08T21:16:09Z"
 }
