@@ -142,7 +142,7 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 4,
@@ -235,7 +235,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -303,12 +303,12 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T19:31:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-09-bf68804ba4d4112c27fc": {
       "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
@@ -541,12 +541,12 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 3
+      "rank": 2
     },
     "2026-12-09-37c65d6d1edb2cb9a1e8": {
       "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - AFP.com",
@@ -688,7 +688,7 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
@@ -768,7 +768,7 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-08T19:35:38Z",
       "total_article_count": 4,
@@ -848,7 +848,7 @@
       "id": "2026-12-09-2663cdb73fe3c6402cd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
       "first_published_at": "2026-12-08T19:05:00Z",
       "latest_published_at": "2026-12-08T19:09:37Z",
       "total_article_count": 4,
@@ -915,13 +915,80 @@
       "id": "2026-12-09-b2b5a2305e6dc356966c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T20:01:39Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
       "first_published_at": "2026-12-08T18:15:01Z",
       "latest_published_at": "2026-12-08T18:35:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
+    },
+    "2026-12-09-d9a0fbfe1aa2b28d3fd1": {
+      "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KTXS",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNUFdwNUlsXzBybkNRWER4MkhfMFFRdGdHRGo2SVE4ZUtRUE9CNHFmQURTU0lBYUZ2TGlPUUFzdXhNS29Kb3ZFdjFkV0hESU1fZFJxeTRUSE1qd2tsV2wxOTNnbkVKMGtNcWFseFJRQjROVzI1bFotSzNVQmc5NUlPejlpNFVVZExNY29YcENnRmFYVlZMSTVLcXNpakp6azdpMUdSVUl4MWVvYjZpSFgwMDRvem1Wak5ydnlsbzBWRFhGcDNWV2Q1Z2J2MkVzRGw1LWNMWDMwMnFiNVNsZ2x3YVhRNUpPbVJFTVEtdndMRFpSWldKbjhuSnVCTm1aeUFBaGFPRjZ4VEZzdlBleHZILUNjYWVIeFd3TVNTT05ZX19iemgxOXpXcmdTLXp4Z3hMbmtQNl9tWThBYjJ4ZGpRaFlHa3diZ240Qk55N1hTMEk1MndpNHU1Z2Roek0xTFVCeVlaZmNxYUZKeGlna0E?oc=5",
+      "summary": "What job seekers should do as employers prioritize critical thinking over AI skills KTXS",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KTXS",
+      "publisher_url": "https://ktxs.com",
+      "country": "US",
+      "published_at": "2026-12-08T20:05:56Z",
+      "lang": "en",
+      "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KTXS",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "KTXS",
+        "WEAR-TV",
+        "WZTV"
+      ],
+      "articles": [
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KTXS",
+          "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KTXS",
+          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNUFdwNUlsXzBybkNRWER4MkhfMFFRdGdHRGo2SVE4ZUtRUE9CNHFmQURTU0lBYUZ2TGlPUUFzdXhNS29Kb3ZFdjFkV0hESU1fZFJxeTRUSE1qd2tsV2wxOTNnbkVKMGtNcWFseFJRQjROVzI1bFotSzNVQmc5NUlPejlpNFVVZExNY29YcENnRmFYVlZMSTVLcXNpakp6azdpMUdSVUl4MWVvYjZpSFgwMDRvem1Wak5ydnlsbzBWRFhGcDNWV2Q1Z2J2MkVzRGw1LWNMWDMwMnFiNVNsZ2x3YVhRNUpPbVJFTVEtdndMRFpSWldKbjhuSnVCTm1aeUFBaGFPRjZ4VEZzdlBleHZILUNjYWVIeFd3TVNTT05ZX19iemgxOXpXcmdTLXp4Z3hMbmtQNl9tWThBYjJ4ZGpRaFlHa3diZ240Qk55N1hTMEk1MndpNHU1Z2Roek0xTFVCeVlaZmNxYUZKeGlna0E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://ktxs.com",
+          "published_at": "2026-12-08T20:05:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KTXS"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WZTV",
+          "t": "求职者应做什么,雇主将批判性思维置于AI技能之上----WZTV",
+          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNNGJfaDRBemRNQnNZdU8tRDNHQVBOQVJBMnJEZC1MYTI4cmtERFE0dXkxUTgwd0NvWnloQ1R3ajMxamE3Y1dPWk9FbE02cXN1TEl0dk16cVpCVWw0SlRzb2RGVEl2SlFOOWhDakZxWElUTm1rbC1SLV9jb1hrcWlIMkR5cS1VNnVuczNrVjAxWHlYQkJoVjlUbU12LUpNdWdqaWtCb3JpTjdSek1qbTRPZUpYenk2MEU1RS1oSzMwbWpQZ0VfZksydk9VOGFsTDhNOHVnMm96enkzdENGd2NsQjRRVlJYdExxc250c3c4SHBHWjk5OWw0d3NoQkx0V20tVHFUOEpQQUFIZElNcHEwbks2aG93c1l4ZFRYLUJ3dEx3dmVka19VN1JwdS1mZGQ2OWFCY1QyMmNyQ2ZaOGwxMF9tUkRWLTFud0F5WnZhczVXS3M1NFRqd3BkbVdjaHVhSEFQdU9CbDhpS01VdDlJ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox17.com",
+          "published_at": "2026-12-08T20:01:39Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WZTV"
+        },
+        {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WEAR-TV",
+          "t": "求职者应做什么,雇主将批判性思维置于AI技能之上----WEAR-TV",
+          "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOckdmSTMwMGZwbTRlN1Z6T1U3Y3RZaDJEd3Zna2otb3VxVVNGWk52Z0hfMlRzUlJ4TDR6eXJEb25aVk1pZFM5TmJLZDZUWjRYQW5zMzRxMXNqQ0dPUGh0VUpBWEJuQms0b1QyZ2J0bzdSNHI2Y21nZDJrdDloNGRBLVViLXVmUEtjZ2Zaem9TaklaNVRaQlltN0JFRXRVQm5sZ0wxa3IwZEJ0U09ZU0JjNlV4dTZER2pVU25janhWWW1PUE1hLUwxWHMxNk9lYmtkVS04ZVR0eWl1QV9ad3paZGpwSXJ2NzNCb3ZocGlPVzloYkVPSkxBVlB0eWZldzJvSEhEUElpSmt2YVBFLTA4Q3hvSGE5aWJaWFg3Nlp3U3ZMaW1uR1RzdS1ERm0wbHBXNWNLME5nOTZlbmU5MWRZdk1qNGhaeXpjZHFjNWFDZXF4WWo4YUtFSXFGd2FpOFp6OXlIa1hQVmRKYmJmaVVlUA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://weartv.com",
+          "published_at": "2026-12-08T19:59:43Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WEAR-TV"
+        }
+      ],
+      "id": "2026-12-09-d9a0fbfe1aa2b28d3fd1",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T20:16:12Z",
+      "last_ranked_at": "2026-12-08T20:16:12Z",
+      "first_published_at": "2026-12-08T19:59:43Z",
+      "latest_published_at": "2026-12-08T20:05:56Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-08T20:01:39Z"
+  "updated_at": "2026-12-08T20:16:12Z"
 }
