@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:16:19Z",
+  "updated_at": "2026-12-08T13:25:00Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -126,7 +126,7 @@
       "id": "2026-12-08-bc73a75176e5e83171f9",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T05:10:00Z",
       "latest_published_at": "2026-12-08T10:24:00Z",
       "total_article_count": 8,
@@ -206,7 +206,7 @@
       "id": "2026-12-08-e71a3c13b962c447feb0",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T12:18:22Z",
       "latest_published_at": "2026-12-08T12:51:53Z",
       "total_article_count": 4,
@@ -286,7 +286,7 @@
       "id": "2026-12-08-048099bfbf465ee3fced",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T08:46:22Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-07T22:17:00Z",
       "latest_published_at": "2026-12-08T11:52:06Z",
       "total_article_count": 4,
@@ -366,7 +366,7 @@
       "id": "2026-12-08-55950e7b62789326cddc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T11:46:11Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T09:15:30Z",
       "latest_published_at": "2026-12-08T10:02:58Z",
       "total_article_count": 4,
@@ -446,7 +446,7 @@
       "id": "2026-12-08-8ae33c77b982700ca025",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T01:10:00Z",
       "latest_published_at": "2026-12-08T08:11:56Z",
       "total_article_count": 4,
@@ -526,12 +526,79 @@
       "id": "2026-12-08-e4dd59c1717cb45e4f3c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T00:46:12Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-07T21:33:40Z",
       "latest_published_at": "2026-12-07T22:12:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 6
+    },
+    {
+      "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - KTVN",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYU9JS2RzeWFES3FyemN6a3NFd0xMdU1EODNRZXEwYktLZWJMcENfUTl0aW5feFBPaU91Q1VNR2VNaVFNaXNyMVJwMjJYRUtEUGljRldaclQ0MWpiTkVBazhSUEdyYlVDUzA5ZlZIMWJOb2QzWmgwOVJkZ1d0U0l6eTBZT2JUZ3l3Rm93eDJubXBZX05wZDFTdW41aThxbVlMUXVpWDJTZnVwendxYjRKUlpqSTBod29odWgzSGt4MHlDaGtQaFM0Z2ctY3gwOHBWaW5Xd2lrd2drUkh3MXFEcEFuMzR4TE9FbHk0NWZvbUYzVUhUZkRvTmRvbw?oc=5",
+      "summary": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off KTVN",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KTVN",
+      "publisher_url": "https://www.2news.com",
+      "country": "US",
+      "published_at": "2026-12-08T13:06:07Z",
+      "lang": "en",
+      "t": "华尔街在两日AI倒卖后,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Idaho State Journal",
+        "KTVN",
+        "The Northern Virginia Daily"
+      ],
+      "articles": [
+        {
+          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - KTVN",
+          "t": "华尔街在两日AI倒卖后,",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYU9JS2RzeWFES3FyemN6a3NFd0xMdU1EODNRZXEwYktLZWJMcENfUTl0aW5feFBPaU91Q1VNR2VNaVFNaXNyMVJwMjJYRUtEUGljRldaclQ0MWpiTkVBazhSUEdyYlVDUzA5ZlZIMWJOb2QzWmgwOVJkZ1d0U0l6eTBZT2JUZ3l3Rm93eDJubXBZX05wZDFTdW41aThxbVlMUXVpWDJTZnVwendxYjRKUlpqSTBod29odWgzSGt4MHlDaGtQaFM0Z2ctY3gwOHBWaW5Xd2lrd2drUkh3MXFEcEFuMzR4TE9FbHk0NWZvbUYzVUhUZkRvTmRvbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.2news.com",
+          "published_at": "2026-12-08T13:06:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KTVN"
+        },
+        {
+          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Idaho State Journal",
+          "t": "《爱达荷州日报》,",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTg5ODJLWkRERDFlc2lqMXJ2cm1PN29wX2gtNHZ6NlVZVlBXSzVWeGdIeGFqeUlJMWRhMU9FdUF4M2hmUHVSSFc5SERHN2w5THRDQzgyUmRlOHJXcW4wNTdSWUdwbFo5cnRvMzhIRGk2clRKVkVtbHZKajU2cHBPMnNSN2VwLXFqbXQ1MFJMbUhZRzZCNHN1ejloUXlWWU9OVkhFUFZ4TUJNb2t5Z1hXcUxzQXJBcmVNMllhNGZrcUpTbTVGNnJ6ZHFuOGxHZlFFQkhnVmVKQ3FIVmJsZXFoZHVGbjgxM3hnUjM3RXROZlFweDgteWhKX3ZDYlRvQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "http://www.idahostatejournal.com",
+          "published_at": "2026-12-08T13:06:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Idaho State Journal"
+        },
+        {
+          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Northern Virginia Daily",
+          "t": "华尔街在两日AI卖掉后,",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOR2pzckt2M0xjdjluZnFNZHVaX1Fydm5NR3FuaUJZd3BjV0Fqei1KQ0hZcGJwYlB6ajVsek5RTVM3Rlg1clNEeDJxd2QzUm5yVXdhekNaMkk2N19vVU5JaUNpWHdTaXZhRXdzNWVLWkNlYklERTZYc1ZKanlFbzdMUXRQZVZoZjc0eklqeFhmemQzRDZIc0VjLTVPcDlLQ1RJbjEteHdxUjJjV0pDM1VHRW5iNGZvM0taQXgwSVBfdk03ek1WVW0wMmJzLURHMGJ1SnJ5aGRJalNwUVlGak9fcEhEU1E0MFhaTFA3anpUM0o1VTRKWWhLMjhCR2lzekVQcWJIdkozUXFteFd5d2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nvdaily.com",
+          "published_at": "2026-12-08T13:06:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Northern Virginia Daily"
+        }
+      ],
+      "id": "2026-12-08-f4ffd5dd525121ab2af7",
+      "detail_path": "data/events/2026-12-08.json",
+      "first_seen_at": "2026-12-08T13:25:00Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
+      "first_published_at": "2026-12-08T13:06:07Z",
+      "latest_published_at": "2026-12-08T13:06:07Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 7
     },
     {
       "title": "苏翊鸣荣膺国际奥协最佳男子运动员奖 - 新华网客户端",
@@ -593,12 +660,12 @@
       "id": "2026-12-08-6a57cfc1f11250decb89",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T11:30:08Z",
       "latest_published_at": "2026-12-08T11:38:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
@@ -660,17 +727,17 @@
       "id": "2026-12-08-58be6448ff5581c5fb85",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T11:46:11Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T06:32:20Z",
       "latest_published_at": "2026-12-08T11:35:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "习近平会见波兰总理图斯克 - 中国共产党新闻网",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mblEtMS04QW1JT1dycXlVWHhYS3JsNzVaXzUyaXhZLVVHS0paZzhMaE92TjF0Z1JDY1d1R2ZLU0didjJraXJheHpoQVBEOVZ6U0tfU2hNMHgwaldZanRzdmJpaE9jdElpWEE?oc=5",
-      "summary": "习近平会见波兰总理图斯克 中国共产党新闻网 习近平会见波兰总理图斯克- 中国日报网 China Daily 赵乐际会见波兰总理图斯克 中华人民共和国外交部 欧洲媒体：深化合作是图斯克访华核心议题 光明网 【#波兰总理抵达北京开始访华#】波兰总理图斯克12月7日抵达北京，开 凤凰网",
+      "summary": "习近平会见波兰总理图斯克 中国共产党新闻网 赵乐际会见波兰总理图斯克 中华人民共和国外交部 视频丨习近平会见波兰总理：共同倡导平等有序的世界多极化、普惠包容的经济全球化 ThePaper.cn 全球媒体聚焦| 欧洲媒体：深化合作是图斯克访华核心议题- 中国日报网 China Daily 【#波兰总理抵达北京开始访华#】波兰总理图斯克12月7日抵达北京，开 凤凰网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国共产党新闻网",
@@ -727,12 +794,12 @@
       "id": "2026-12-08-ec0098623fc31f24c05a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T12:46:07Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T08:31:56Z",
       "latest_published_at": "2026-12-08T10:59:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "伊朗称一艘油轮在海塞卜港以北海域爆炸起火 - 新蓝网",
@@ -794,12 +861,12 @@
       "id": "2026-12-08-7a52827312c4c3ae61be",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T09:39:41Z",
       "latest_published_at": "2026-12-08T10:09:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Fantastische Weltraumbilder: Nasa veröffentlicht erste Aufnahmen von neuem Weltraumteleskop - SZ.de",
@@ -896,13 +963,13 @@
       ],
       "id": "2026-12-08-1f7f64b62371692f7d66",
       "detail_path": "data/events/2026-12-08.json",
-      "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "first_seen_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-07T23:20:15Z",
       "latest_published_at": "2026-12-08T07:36:51Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "尼日利亚宣布本轮埃博拉疫情结束 - 中国新闻网",
@@ -976,12 +1043,12 @@
       "id": "2026-12-08-9bccc9e7127d622e2adb",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T08:16:18Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-07T10:28:15Z",
       "latest_published_at": "2026-12-08T06:21:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "习近平总书记引领社会主义文艺繁荣发展纪实 - 法治网",
@@ -1043,12 +1110,12 @@
       "id": "2026-12-08-e16a72439b504178f572",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-07T14:05:09Z",
       "latest_published_at": "2026-12-08T06:11:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "五部门发文明确到2030年乳业全面提质升级 - 中国科技网",
@@ -1110,12 +1177,12 @@
       "id": "2026-12-08-abd79cd769ad3f38ce29",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T06:31:13Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T04:46:24Z",
       "latest_published_at": "2026-12-08T05:38:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "抓获226名犯罪嫌疑人 中老警方取得联合打击电诈新战果 - 新蓝网",
@@ -1177,12 +1244,12 @@
       "id": "2026-12-08-5a2c79172f8a6c4eb88c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T06:46:08Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T02:37:31Z",
       "latest_published_at": "2026-12-08T02:59:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8% - 中国经济网",
@@ -1244,12 +1311,12 @@
       "id": "2026-12-08-9779b04776500ebc7b2d",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:01:29Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-08T02:35:45Z",
       "latest_published_at": "2026-12-08T02:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "日本政府拟大幅增加防卫费 “扩军胃口”远超财政承受力 - 中国新闻网",
@@ -1311,12 +1378,12 @@
       "id": "2026-12-08-4cd301339c685e549577",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:01:29Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-07T22:45:39Z",
       "latest_published_at": "2026-12-08T02:49:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Nachfolger von «Hubble»: Nasa veröffentlicht erste Bilder von neuem Weltraumteleskop - NZZ",
@@ -1377,13 +1444,13 @@
       ],
       "id": "2026-12-08-1f7f64b62371692f7d66",
       "detail_path": "data/events/2026-12-08.json",
-      "first_seen_at": "2026-12-08T13:16:19Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "first_seen_at": "2026-12-08T13:25:00Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-07T23:20:15Z",
       "latest_published_at": "2026-12-08T01:14:15Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "中国代表强调必须保护武装冲突中的医务人员和设施 - 习近平外交思想和新时代中国外交",
@@ -1445,76 +1512,9 @@
       "id": "2026-12-08-53c44b86b4e83f200004",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T04:46:20Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
+      "last_ranked_at": "2026-12-08T13:25:00Z",
       "first_published_at": "2026-12-07T23:18:00Z",
       "latest_published_at": "2026-12-08T00:58:28Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "县里的店越来越好逛（大数据观察·县域消费） - 中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04M1NKWkQyMlR3SG9lRER2VHZxcW1pb2kxZVVqMUQyOWMtVXdOUEU3ZFZCSkZQNTduTm93bnZJMjdrTFF4TENuSnpwaUF0Rlh3dkZQZl9jeGhRRGJBbm0zRTF3amN5Q0RDU1E?oc=5",
-      "summary": "县里的店越来越好逛（大数据观察·县域消费） 中国共产党新闻网 每10块钱就有4块花在县乡，中国消费主场，悄悄变了 大河财立方 从“买得到”转向“买得好”——下沉市场火起来③ 济南新闻 县域消费离不开金融滴灌 中金在线 河北三河：零售新业态下沉县域，营商沃土激活消费潜力 ThePaper.cn",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "中国共产党新闻网",
-      "publisher_url": "http://cpc.people.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-08T00:44:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国共产党新闻网",
-        "人民网财经",
-        "央视网"
-      ],
-      "articles": [
-        {
-          "title": "县里的店越来越好逛（大数据观察·县域消费） - 央视网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52QUdQV1JibUtETTBWYmp3RE5PRTFRZzR5S2xMZDRBTER3ZGtiVkp4UjZCbjZMQ2V1d0tLalhqTDRvVkExQ2R4Y2IwX3R1ZnZMek8xWS1CZ2l6UWotb21JTUo0Z1NVZUxaWTV6TWlKZDZlTE02WWFOYg?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://news.cctv.com",
-          "published_at": "2026-12-08T07:58:20Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "央视网"
-        },
-        {
-          "title": "县里的店越来越好逛（大数据观察·县域消费） - 中国共产党新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04M1NKWkQyMlR3SG9lRER2VHZxcW1pb2kxZVVqMUQyOWMtVXdOUEU3ZFZCSkZQNTduTm93bnZJMjdrTFF4TENuSnpwaUF0Rlh3dkZQZl9jeGhRRGJBbm0zRTF3amN5Q0RDU1E?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://cpc.people.com.cn",
-          "published_at": "2026-12-08T00:44:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "中国共产党新闻网"
-        },
-        {
-          "title": "县里的店越来越好逛（大数据观察·县域消费） --经济·科技 - 人民网财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iXzRpV2NIc1BkcnlWd1FfR28yZDNYQjZoSEJKWWtiVlRfaGszU3FBXzgzb0t5WlZJNmZPYlVUeUpXbHU5QmQ4UVFTMGMxdzJ6Z29mSlMtOF9tM3JfWW5jaUlhaDdLaUQ4MVlFZk1n?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://finance.people.com.cn",
-          "published_at": "2026-12-07T22:19:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "人民网财经"
-        }
-      ],
-      "id": "2026-12-08-08af8b36703b17a5bafc",
-      "detail_path": "data/events/2026-12-08.json",
-      "first_seen_at": "2026-12-08T01:16:12Z",
-      "last_ranked_at": "2026-12-08T13:16:19Z",
-      "first_published_at": "2026-12-07T22:19:00Z",
-      "latest_published_at": "2026-12-08T07:58:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
