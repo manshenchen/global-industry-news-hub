@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:16:17Z",
+  "updated_at": "2026-12-08T18:31:28Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,9 +15,10 @@
       "published_at": "2026-12-08T13:57:05Z",
       "lang": "en",
       "t": "华尔街在两天的AI售出后,",
-      "source_count": 17,
-      "article_count": 17,
+      "source_count": 18,
+      "article_count": 18,
       "sources": [
+        "Boston Herald",
         "Daily Press",
         "Delco Times",
         "Hartford Courant",
@@ -257,7 +258,7 @@
       "id": "2026-12-08-f4ffd5dd525121ab2af7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T13:06:07Z",
       "latest_published_at": "2026-12-08T13:57:05Z",
       "total_article_count": 18,
@@ -428,7 +429,7 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
@@ -436,17 +437,17 @@
       "rank": 2
     },
     {
-      "title": "AI is ‘slipping beyond our control,’ Microsoft president warns, urges US safeguards - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOejhwX0lFazZaRDVMc0d5eVZudEgxd1hibjVkQjFlLTFJMUlvTHc2T09NS0lNNVpEdERJa09NRzZOWnFGTTNnekpJdFdMTGZHbjZYaWdPbElxVXZVb1ozMjQ2YWd2Qi1pbnd2U3RRbFg2Q3EyVVVMeXktek5wQlFJOWRickpBak5FTjhlR1hkazZDMERQRVlSZXBsbEZ5endwWDExOWdzMU4xZTJBNXQ5Z0syN0xLRGRPYTk3V0UyazkyUjl0cF9rbU9lbDNtZ0I4?oc=5",
-      "summary": "AI is ‘slipping beyond our control,’ Microsoft president warns, urges US safeguards Anadolu Ajansı",
+      "title": "Microsoft president warns AI is 'slipping beyond our control' - ABC7 Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeG4wQjlZSmhweS14Z2owU2N6a0ZnNW1aQVZqdnM5MU9NcVduUksxUFBQemFCYzUxSFhwdS1DWTdIYXp3YjlpUDZnN1dFaXVNTEgzamJXelFqdFRYajZsTjRjQS1lOW5vMmJwellfYzBkbTlobzh1R1NYcGFscHdrdG42VlAwOHpkUVR4U3FnOGVTeGpaYzdB?oc=5",
+      "summary": "Microsoft president warns AI is 'slipping beyond our control' ABC7 Bay Area",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Anadolu Ajansı",
-      "publisher_url": "http://www.aa.com.tr",
+      "publisher": "ABC7 Bay Area",
+      "publisher_url": "https://abc7news.com",
       "country": "US",
-      "published_at": "2026-12-08T12:51:53Z",
+      "published_at": "2026-12-08T13:19:36Z",
       "lang": "en",
-      "t": "微软总裁警告说,",
+      "t": "微软总裁警告AI's slipping been our control's - ABC7 Bay Area(英语:ABC7 Bay Area) 互联网档案馆的存檔,存档日期2013-07-02.",
       "source_count": 9,
       "article_count": 9,
       "sources": [
@@ -573,7 +574,7 @@
       "id": "2026-12-08-e71a3c13b962c447feb0",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T12:18:22Z",
       "latest_published_at": "2026-12-08T13:19:36Z",
       "total_article_count": 9,
@@ -703,7 +704,7 @@
       "id": "2026-12-08-bc73a75176e5e83171f9",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T05:10:00Z",
       "latest_published_at": "2026-12-08T10:24:00Z",
       "total_article_count": 8,
@@ -796,7 +797,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -889,7 +890,7 @@
       "id": "2026-12-08-048099bfbf465ee3fced",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T08:46:22Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-07T22:17:00Z",
       "latest_published_at": "2026-12-08T13:21:00Z",
       "total_article_count": 5,
@@ -905,7 +906,7 @@
       "publisher": "新华网客户端",
       "publisher_url": "https://app.xinhuanet.com",
       "country": "CN",
-      "published_at": "2026-12-08T16:07:30Z",
+      "published_at": "2026-12-08T15:47:34Z",
       "lang": "zh",
       "t": "",
       "source_count": 4,
@@ -981,12 +982,92 @@
       "id": "2026-12-08-95ce6895a40d9084545a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T02:31:26Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-07T15:01:03Z",
       "latest_published_at": "2026-12-08T16:07:30Z",
       "total_article_count": 5,
       "total_source_count": 4,
       "rank": 7
+    },
+    {
+      "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IeF8yQWp6LWMzSXZPWURIeXBtY25ibEFJejVpOVNtLVJNdmVNcW9EZk9fZTVOQXFDMHJ6NnhiV1pLMjRFbVNtbEp1WVdtUFFGR1JhTVpuVUF6MEFLUF80NA?oc=5",
+      "summary": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ ThePaper.cn 别让“验货不退”消解国补政策善意 | 新京报社论 新京报 2026消费责任对话活动在福州举办 推动法治、诚信与维权共识 东南网 调查显示品质和性价比成为消费决策核心 正观新闻 超八成消费者认为，以旧换新政策有助于消费品质提升 紫牛新闻",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "ThePaper.cn",
+      "publisher_url": "https://www.thepaper.cn",
+      "country": "CN",
+      "published_at": "2026-12-08T12:00:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "中国科技网",
+        "央广网",
+        "央视网"
+      ],
+      "articles": [
+        {
+          "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IeF8yQWp6LWMzSXZPWURIeXBtY25ibEFJejVpOVNtLVJNdmVNcW9EZk9fZTVOQXFDMHJ6NnhiV1pLMjRFbVNtbEp1WVdtUFFGR1JhTVpuVUF6MEFLUF80NA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-08T12:00:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "国补商品拆封后遇退换难题，政策红利与售后如何兼顾？ - 中国科技网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KcVRqQm03WjNnVVY2eWdxLTJSd3MzVXFudy1RZzhjRW1XVXRWUGdxRlFiUl9VdUVzd2pJMnljNkdISkJKNnp5TWlKbEFoR2xZdzNLTWFYYUFoTDJpWkRfSWdaZlBkbGhaQVlaVU5Ib00?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.stdaily.com",
+          "published_at": "2026-12-08T04:05:59Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国科技网"
+        },
+        {
+          "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lUzlYNkpiYVFxMFctYllaQ2tMVWp6NDlWa0JlSlNpWTVnNnBaQjlFYlZOdDZyVUFKeUVsNTRZSjNhOGFYTmM4VVZoZDl5N2FsNkVrbG9zem5hZGJSTzBwZUZab2oxV3FhdjdIZ0tXSEFjMFRiRXRQaQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-08T01:33:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央视网"
+        },
+        {
+          "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaS3cxdG1iZnVoOElyQnpfN0NYSExUQ2p1VUs4VVoxRGdZYThWUldPUnNnUEwxQzhQQmhvazRIbldmUDY1MkZndDFFazFCd1luUEdXYnd1RnFGUjd0MVFMRS1TSG9uaHJ2ZXFxNkFaQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cnr.cn",
+          "published_at": "2026-12-08T01:16:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广网"
+        }
+      ],
+      "id": "2026-12-09-a63223ed090d4d4502b5",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T18:31:28Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
+      "first_published_at": "2026-12-08T01:16:11Z",
+      "latest_published_at": "2026-12-08T12:00:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
     },
     {
       "title": "习近平会见波兰总理图斯克 - 中华人民共和国司法部",
@@ -1061,12 +1142,12 @@
       "id": "2026-12-08-ec0098623fc31f24c05a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T12:46:07Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T08:31:56Z",
       "latest_published_at": "2026-12-08T11:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch - BusinessLine",
@@ -1141,12 +1222,12 @@
       "id": "2026-12-08-55950e7b62789326cddc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T11:46:11Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T09:15:30Z",
       "latest_published_at": "2026-12-08T10:02:58Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "女足世界杯抽签分档确定 中国队位列第三档 - yunnan.cn",
@@ -1221,12 +1302,12 @@
       "id": "2026-12-08-8ae33c77b982700ca025",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T01:10:00Z",
       "latest_published_at": "2026-12-08T08:11:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - The Globe and Mail",
@@ -1301,12 +1382,12 @@
       "id": "2026-12-08-2d873ab1ea0f206fe973",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T23:46:03Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-07T22:00:02Z",
       "latest_published_at": "2026-12-07T22:24:44Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "胡塞武装称沙特空袭也门多地 致6人死亡 - 中国新闻网",
@@ -1381,12 +1462,12 @@
       "id": "2026-12-08-e4dd59c1717cb45e4f3c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T00:46:12Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-07T21:33:40Z",
       "latest_published_at": "2026-12-07T22:12:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "苏翊鸣获国际奥协最佳男子运动员奖 - 中国新闻网",
@@ -1472,12 +1553,12 @@
       "id": "2026-12-08-6a57cfc1f11250decb89",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T11:30:08Z",
       "latest_published_at": "2026-12-08T15:56:32Z",
       "total_article_count": 5,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Alexandria Ocasio-Cortez announces run for US Senate",
@@ -1540,12 +1621,12 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T16:45:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - AFP.com",
@@ -1607,12 +1688,12 @@
       "id": "2026-12-09-37c65d6d1edb2cb9a1e8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:01:35Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T07:05:20Z",
       "latest_published_at": "2026-12-08T16:33:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
@@ -1674,12 +1755,12 @@
       "id": "2026-12-09-bf68804ba4d4112c27fc",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:16:23Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T15:35:02Z",
       "latest_published_at": "2026-12-08T15:55:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
@@ -1742,12 +1823,12 @@
       "id": "2026-12-08-c2c9419b3d3d4ece404e",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T14:31:29Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T12:00:01Z",
       "latest_published_at": "2026-12-08T14:22:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
@@ -1809,12 +1890,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "韩国拟将刑事责任年龄门槛降至13岁，李在明 - 21财经",
@@ -1876,76 +1957,9 @@
       "id": "2026-12-08-36c482fdbe72d7f7f9f2",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T15:31:28Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T12:53:13Z",
       "latest_published_at": "2026-12-08T13:45:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "从中央政治局会议看2027年经济工作奋进方向 - 中青在线",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sdHBFa2R0WFBBOXR1WnZrSGRUYzVPbUl1UHRzTmQ3d1ptcXJiZ0VlWWtxYnNvS1c3MGl5WjdkLVVjV2lGOHFJRE9XbWtjQ0hTN2IzT3MzNWNnMnNWSmlJUV94YS1jUFRFNjQ3bk9RcDU4VXZlakFrUzFiazE?oc=5",
-      "summary": "从中央政治局会议看2027年经济工作奋进方向 中青在线 中国经济只差这一把火 观察者网 政治局会议定调明年货币政策，适度宽松基调不变 新浪财经 中共中央召开党外人士座谈会 人民日报 信号明确！政治局会议部署稳市机制 东方财富网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中青在线",
-      "publisher_url": "http://news.cyol.com",
-      "country": "CN",
-      "published_at": "2026-12-08T13:26:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "China Daily",
-        "上观新闻",
-        "中青在线"
-      ],
-      "articles": [
-        {
-          "title": "从中央政治局会议看2027年经济工作奋进方向 - 中青在线",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sdHBFa2R0WFBBOXR1WnZrSGRUYzVPbUl1UHRzTmQ3d1ptcXJiZ0VlWWtxYnNvS1c3MGl5WjdkLVVjV2lGOHFJRE9XbWtjQ0hTN2IzT3MzNWNnMnNWSmlJUV94YS1jUFRFNjQ3bk9RcDU4VXZlakFrUzFiazE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://news.cyol.com",
-          "published_at": "2026-12-08T13:26:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中青在线"
-        },
-        {
-          "title": "从中央政治局会议看2027年经济工作奋进方向 - 上观新闻",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qeVU0SVJYTnB5RGc0Q3dxS1l1cHUwSE42Sm53YnExT0MtdzlheVl4Yi1pckRlNXVKZmR3bU8zMHNuSU9fUnNfUmkxQmVhRF9YOHBlOVhZVlBHdw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.jfdaily.com",
-          "published_at": "2026-12-08T13:21:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "上观新闻"
-        },
-        {
-          "title": "从中央政治局会议看2027年经济工作奋进方向- 中国日报网 - China Daily",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JdEpUaTBpNGc5aTYtbGUyeGUtNUNpVW1yQ0djdnpiTlEwYkVvU2UtWFppNmh6WUx5UXRmQXZfdEVDa2V1cEVWV19ja0tfVzBval95bE5XbTFyOXZDUjhnQmtxRS1OUzR3c2RYUk5Ldmt4XzBkb0FKMk5LT0p6T1k?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://china.chinadaily.com.cn",
-          "published_at": "2026-12-08T12:56:56Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "China Daily"
-        }
-      ],
-      "id": "2026-12-08-7f73c05d7ad78ec81d04",
-      "detail_path": "data/events/2026-12-08.json",
-      "first_seen_at": "2026-12-08T15:31:28Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
-      "first_published_at": "2026-12-08T12:56:56Z",
-      "latest_published_at": "2026-12-08T13:26:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20

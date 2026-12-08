@@ -129,12 +129,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-09-6107e8f92593d7160fb8": {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
@@ -222,7 +222,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -290,12 +290,12 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T16:45:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-09-bf68804ba4d4112c27fc": {
       "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
@@ -357,12 +357,12 @@
       "id": "2026-12-09-bf68804ba4d4112c27fc",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:16:23Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T15:35:02Z",
       "latest_published_at": "2026-12-08T15:55:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-09-a23ccac5423f57546dd0": {
       "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - The Press Democrat",
@@ -528,7 +528,7 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
@@ -595,13 +595,93 @@
       "id": "2026-12-09-37c65d6d1edb2cb9a1e8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:01:35Z",
-      "last_ranked_at": "2026-12-08T18:16:17Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
       "first_published_at": "2026-12-08T07:05:20Z",
       "latest_published_at": "2026-12-08T16:33:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
+    },
+    "2026-12-09-a63223ed090d4d4502b5": {
+      "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IeF8yQWp6LWMzSXZPWURIeXBtY25ibEFJejVpOVNtLVJNdmVNcW9EZk9fZTVOQXFDMHJ6NnhiV1pLMjRFbVNtbEp1WVdtUFFGR1JhTVpuVUF6MEFLUF80NA?oc=5",
+      "summary": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ ThePaper.cn 别让“验货不退”消解国补政策善意 | 新京报社论 新京报 2026消费责任对话活动在福州举办 推动法治、诚信与维权共识 东南网 调查显示品质和性价比成为消费决策核心 正观新闻 超八成消费者认为，以旧换新政策有助于消费品质提升 紫牛新闻",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "ThePaper.cn",
+      "publisher_url": "https://www.thepaper.cn",
+      "country": "CN",
+      "published_at": "2026-12-08T12:00:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "中国科技网",
+        "央广网",
+        "央视网"
+      ],
+      "articles": [
+        {
+          "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IeF8yQWp6LWMzSXZPWURIeXBtY25ibEFJejVpOVNtLVJNdmVNcW9EZk9fZTVOQXFDMHJ6NnhiV1pLMjRFbVNtbEp1WVdtUFFGR1JhTVpuVUF6MEFLUF80NA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-08T12:00:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "国补商品拆封后遇退换难题，政策红利与售后如何兼顾？ - 中国科技网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KcVRqQm03WjNnVVY2eWdxLTJSd3MzVXFudy1RZzhjRW1XVXRWUGdxRlFiUl9VdUVzd2pJMnljNkdISkJKNnp5TWlKbEFoR2xZdzNLTWFYYUFoTDJpWkRfSWdaZlBkbGhaQVlaVU5Ib00?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.stdaily.com",
+          "published_at": "2026-12-08T04:05:59Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国科技网"
+        },
+        {
+          "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lUzlYNkpiYVFxMFctYllaQ2tMVWp6NDlWa0JlSlNpWTVnNnBaQjlFYlZOdDZyVUFKeUVsNTRZSjNhOGFYTmM4VVZoZDl5N2FsNkVrbG9zem5hZGJSTzBwZUZab2oxV3FhdjdIZ0tXSEFjMFRiRXRQaQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-08T01:33:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央视网"
+        },
+        {
+          "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaS3cxdG1iZnVoOElyQnpfN0NYSExUQ2p1VUs4VVoxRGdZYThWUldPUnNnUEwxQzhQQmhvazRIbldmUDY1MkZndDFFazFCd1luUEdXYnd1RnFGUjd0MVFMRS1TSG9uaHJ2ZXFxNkFaQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cnr.cn",
+          "published_at": "2026-12-08T01:16:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广网"
+        }
+      ],
+      "id": "2026-12-09-a63223ed090d4d4502b5",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-08T18:31:28Z",
+      "last_ranked_at": "2026-12-08T18:31:28Z",
+      "first_published_at": "2026-12-08T01:16:11Z",
+      "latest_published_at": "2026-12-08T12:00:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
     }
   },
-  "updated_at": "2026-12-08T18:16:17Z"
+  "updated_at": "2026-12-08T18:31:28Z"
 }
