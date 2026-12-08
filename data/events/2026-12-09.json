@@ -142,12 +142,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-09-6107e8f92593d7160fb8": {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
@@ -235,7 +235,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -541,7 +541,7 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
@@ -688,12 +688,12 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 16
     },
     "2026-12-09-3815702ffb5eb319ef46": {
       "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Globe and Mail",
@@ -768,12 +768,12 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-08T19:35:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 12
     },
     "2026-12-09-2663cdb73fe3c6402cd0": {
       "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - kare11.com",
@@ -900,7 +900,7 @@
       "id": "2026-12-09-2663cdb73fe3c6402cd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T19:05:00Z",
       "latest_published_at": "2026-12-08T19:09:37Z",
       "total_article_count": 8,
@@ -980,12 +980,12 @@
       "id": "2026-12-09-b2b5a2305e6dc356966c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T18:15:01Z",
       "latest_published_at": "2026-12-08T18:41:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 13
     },
     "2026-12-09-d9a0fbfe1aa2b28d3fd1": {
       "title": "What job seekers should do as employers prioritize critical thinking over AI skills - KOKH",
@@ -999,8 +999,8 @@
       "published_at": "2026-12-08T20:10:18Z",
       "lang": "en",
       "t": "求职者在雇主将批判性思维置于AI技能之上时应做什么 - KOKH",
-      "source_count": 18,
-      "article_count": 18,
+      "source_count": 19,
+      "article_count": 19,
       "sources": [
         "13wham.com",
         "Fox 28",
@@ -1012,6 +1012,7 @@
         "KVII",
         "WACH.com",
         "WCIV",
+        "WCTI",
         "WCYB",
         "WEAR-TV",
         "WGME",
@@ -1143,6 +1144,18 @@
           "publisher": "WZTV"
         },
         {
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WCTI",
+          "t": "求职者应该做什么,因为雇主将批判性思维置于AI技能之上----WCTI",
+          "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOWWFlYmIyU2pDbE9VMXZ4X2h0bmlYbVdUZnd2UGtCUzEyNllDYW5uQ2F4blN4R0JCRjFjRnlTVExINnhPbENJSVhBeDhzN3N0T3hTMDB1SVRhdjZ1NnRMSU5leFFydUFqTlcwbEc3Q3ZtcFcybnBDSHA4bHNubFc3elpRUkJZNXMwclVTOElwZmg2RkdTRWtxLUQ5TWhLWjd0OWdVLTZLX3pTOHFQUnZJV19IVkZBUE9WUlcyN3ZlX28wejFTNi1ndGM1VDJzU045N19WUlc0OFp1T2Q5dDRCNGtSYU56TkFGSy1CajNYWmZIeWhvNTZKVTFhc3p1eWQ4MmJXUU1xZW9CUmFTaEZ0YUNDdjhYOGpVbWVaa1pYNjdHV3J2Y2NhVGdaaEJiLUdIU01yN0Uway1GX2xPdXFvMEJhTHQ5UnhxbE9qVlFWNDBWT3RUS1JVTW42Z21nN0wwWEFpWTk3LU8wNC1rdFNfNjBwb1dPdlJ6OVdtYy1DVWJWN3pYb09VeTFCSXNCUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wcti12.com",
+          "published_at": "2026-12-08T20:00:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCTI"
+        },
+        {
           "title": "What job seekers should do as employers prioritize critical thinking over AI skills - WGME",
           "t": "求职者在雇主优先考虑对AI技能的批判性思维时应当做些什么----工作组",
           "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNdGdjQUNxWE5acGNLWFlRZlp2Uk5qbzZ6SzVvOEh6eTdPaTdxbVhqX1czYUc0RXhuVENfWmM1YWRFNFJtRnBXbWpxVkRlQnRKYjladWgzTGxvX2luLUREeTlZNGowRVZ1ZXdjWlFtLVhLZEo0UG9pR28tVEpRMmlMdTAyaGhzVFlyTURhcFFYMXFUOGxXSkw2cWFpb05CdmtDVk1NTElKLW5nQ2k0LUp3dnZUX19lb0wxRjItVXhqSFI0NFJ2QWNxeTR2WTdKc1hlSURxYVhubXlMZXBKWmdidGN6NFM3Mjc3alBMeVFzcmFRUkxSZDRWX0F1ZTZ2VVM3WWpBZXlRWjN3eXQ4TXFHWG5jLTNNVkF0UGZRQk9pOUtsbU0zSUhQTmxpdXNDLXQ2V3NfXzFaNHduMWUzVzlqSnBBd2RmQUJlTVFnRUNUZ3BYc19NZUYxUTdMcDFYaTd0ZS0tcG9SOHJXaGM2ZXJ0Y3FHQllpeVV1bTA1OW5JVmlyVXp1Q0JoVTVMMA?oc=5",
@@ -1242,11 +1255,11 @@
       "id": "2026-12-09-d9a0fbfe1aa2b28d3fd1",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:16:12Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T19:57:17Z",
       "latest_published_at": "2026-12-08T20:10:18Z",
-      "total_article_count": 18,
-      "total_source_count": 18,
+      "total_article_count": 19,
+      "total_source_count": 19,
       "rank": 1
     },
     "2026-12-09-3231182ca01a03ac6039": {
@@ -1322,33 +1335,46 @@
       "id": "2026-12-09-3231182ca01a03ac6039",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:01:28Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T20:26:32Z",
       "latest_published_at": "2026-12-08T20:26:32Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 11
     },
     "2026-12-09-9ef9cf0f65a862cf612b": {
-      "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KNDgxVUJsaEw5VXZCNWU3MFNSQW9ydXdXTnhxR053NzJSSGhKSXZHS0ZzTjdhYkFIVm1TQVN1RW1hOHN6ZHZ2ajk5S2FqZW0xTXhXdl9RMDMxYk1UdFR2ZXZNQ1ZzaVRh?oc=5",
-      "summary": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 - 京报网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhVmhOVUdjNzBCYUJSem5LREZjRGZGTWRaWHBXMWtRUXhwV0xXbHJyeG1QQ0plcXBzMDcyOWtiNGs1Z2xUWk9rX3l0NWdxVDRyWVQ0MFFKRzlwUXA1Q0Y1VDNuanlaSGtaUXlZZkhZS1hMQQ?oc=5",
+      "summary": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 京报网 新浪网· 新浪网 沙特主导的多国联军称拦截飞向利雅得的无人机 浙江在线 非必要不外出，尽量不乘飞机旅行，我使馆发布重要提醒 凤凰网 沙特反击！代号“坚决的军事行动”，有哪些新的变化？ 风闻",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国新闻网",
-      "publisher_url": "https://www.chinanews.com.cn",
+      "publisher": "京报网",
+      "publisher_url": "https://xinwen.bjd.com.cn",
       "country": "CN",
-      "published_at": "2026-12-08T21:59:18Z",
+      "published_at": "2026-12-08T22:24:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国新闻网",
+        "京报网",
         "新华网",
         "新华网客户端"
       ],
       "articles": [
+        {
+          "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 - 京报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhVmhOVUdjNzBCYUJSem5LREZjRGZGTWRaWHBXMWtRUXhwV0xXbHJyeG1QQ0plcXBzMDcyOWtiNGs1Z2xUWk9rX3l0NWdxVDRyWVQ0MFFKRzlwUXA1Q0Y1VDNuanlaSGtaUXlZZkhZS1hMQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://xinwen.bjd.com.cn",
+          "published_at": "2026-12-08T22:24:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "京报网"
+        },
         {
           "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 - 中国新闻网",
           "t": "",
@@ -1389,12 +1415,12 @@
       "id": "2026-12-09-9ef9cf0f65a862cf612b",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:16:21Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T18:12:01Z",
-      "latest_published_at": "2026-12-08T21:59:18Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "latest_published_at": "2026-12-08T22:24:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
     },
     "2026-12-09-428845bbdf421e3b71a3": {
       "title": "多部门部署开展服务业发展促就业行动--经济·科技 - 人民网财经",
@@ -1469,12 +1495,12 @@
       "id": "2026-12-09-428845bbdf421e3b71a3",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:46:21Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T07:27:58Z",
       "latest_published_at": "2026-12-08T22:11:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 10
     },
     "2026-12-09-3adbe37d049ba3e83345": {
       "title": "美国10月贸易逆差回升至去年3月以来高点--国际 - 人民网",
@@ -1536,7 +1562,7 @@
       "id": "2026-12-09-3adbe37d049ba3e83345",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:46:21Z",
-      "last_ranked_at": "2026-12-08T22:46:21Z",
+      "last_ranked_at": "2026-12-08T23:01:34Z",
       "first_published_at": "2026-12-08T18:56:15Z",
       "latest_published_at": "2026-12-08T20:36:00Z",
       "total_article_count": 3,
@@ -1544,5 +1570,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-08T22:46:21Z"
+  "updated_at": "2026-12-08T23:01:34Z"
 }
