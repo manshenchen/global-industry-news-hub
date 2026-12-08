@@ -81,10 +81,11 @@
       "published_at": "2026-12-08T14:02:01Z",
       "lang": "en",
       "t": "Jensen Huang's Return Sent Nvidia Sooaring. 这里有3种人工智能股票,没有弹跳,有可能是下一个.",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Nasdaq",
+        "The Motley Fool",
         "WEEX",
         "Yahoo Finance"
       ],
@@ -114,6 +115,18 @@
           "publisher": "Nasdaq"
         },
         {
+          "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - The Motley Fool",
+          "t": "Jensen Huang's Return Sent Nvidia Sooaring. 这是3种人工智能股票,没有弹跳,有可能是下一个。",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSW5VTFNjbVIyVEJ0Qm1mMnN1MnI2X0dDdjd1NW03cU54RTlwV1IwNWlOaVhpNGtPdUtKaGlfNTV2VzFodVZLVDgzM0VRSFdLQlFZelQzaUstQW14QTVfclByLTJUY1BxbWVYalhUNEhILWY2dTdHdGVCWW1OLUxEZWhBYU00YmFTV0JjYU5SSVJBemFOYXpPbjkwR1pjMkMtNVQydFY1bHMwdGE5SGhjYlpsVk5WYldEY3Ftcjk1cFU5ZlJtajF3aW9JU25tc3BqOHpDTW5nRGxtaUZsR3l5NmJHR2lnQS1pWUcyRmJRV2IyWlgxTzhz?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-08T13:42:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        },
+        {
           "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - WEEX",
           "t": "Jensen Huang's Return Sent Nvidia Sooring. 这里有3种人工智能股票,没有弹跳,可能是下一个。",
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbVZfNTY2MTNxQklsT2tRalp1T1lnMGgwRHVFNjYxMmppNXFoSzVmRHhSUDdtMjBGVHRWTklWQkdkeUtPTkpZZGdZZXZ0blowNUlSR3RLSHhSZkVYbTFsLTFEQlo5WThpMTlReFR1R0lTdlZtSWl2S0dnZnRaNWcweTRfR0JFV0FXeTQ0V2NUclFzemw3Qmh2NUFJVzZ3c1l1dHRhMlViRkRnZ1pQWnZoc1VQM0x2UTRMbmRYS3d1VEpURC1XQkVQVFViS2VBbUZCOUxyVlR1bzVWRjkzSG95dWlVUEppMzZtNjNjdzJfTU5teWkxRG1fU1RwU1h2Sk5zbVNuT0V5NTNlNE0?oc=5",
@@ -129,12 +142,12 @@
       "id": "2026-12-09-cd941b651f25c289908a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:31:31Z",
-      "last_ranked_at": "2026-12-08T18:46:09Z",
+      "last_ranked_at": "2026-12-08T19:01:25Z",
       "first_published_at": "2026-12-08T13:42:00Z",
       "latest_published_at": "2026-12-08T14:02:01Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
     },
     "2026-12-09-6107e8f92593d7160fb8": {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
@@ -222,7 +235,7 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-08T18:46:09Z",
+      "last_ranked_at": "2026-12-08T19:01:25Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
@@ -290,12 +303,12 @@
       "id": "2026-12-09-097a6b0424bbf3ae3659",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:01:22Z",
-      "last_ranked_at": "2026-12-08T18:46:09Z",
+      "last_ranked_at": "2026-12-08T19:01:25Z",
       "first_published_at": "2026-12-08T15:43:55Z",
       "latest_published_at": "2026-12-08T16:45:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-09-bf68804ba4d4112c27fc": {
       "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Yahoo Finance",
@@ -357,12 +370,12 @@
       "id": "2026-12-09-bf68804ba4d4112c27fc",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:16:23Z",
-      "last_ranked_at": "2026-12-08T18:46:09Z",
+      "last_ranked_at": "2026-12-08T19:01:25Z",
       "first_published_at": "2026-12-08T15:35:02Z",
       "latest_published_at": "2026-12-08T15:55:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-09-a23ccac5423f57546dd0": {
       "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - The Press Democrat",
@@ -515,7 +528,7 @@
         {
           "title": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits' - Audacy",
           "t": "微软总裁加入业界呼吁AI安全护栏,",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3NONkRGZlU0MHNCVUJRWUluMjR3Y05FdU1yUDJodm1MTFFFdVVreEVNZkZxVldUaXhpYUYzbDZOalE1OXBjaGQycThlbTYzWGRjVm9VV29iYTM1dTNZY2dJWnhtZFpUZFc1UndndTVPZ19qTi14bFYxU21JTS1OWlJBOFJ2MXR3TE1rYlVVdmV5cE1JY3N4QThDdmJzN1F0T0ZnVDBKN19vdUVRZmNTVTdEa21XTE5vM2ZJWXlpNA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTNpc1ZVNUFMQWRSOHdTZWtQNUY3ejZReWpEeGtYa05fQnFNTzRWaFNjQkN6a2NUUk5NdzA5cm9qVm0zTHRUMjVlM0JaOUJsQXF1ZHgyaWZ6aXZRNWd3bHhlS1pzcmxGVnBmM3BibUhHRk5XR3B1elRZbzlfX0xzQzhBWGdMLTRZamFzX1huSzVGeXNFTXFGbl83Qkx3NDhSQnhlNXpGZ2tsVkthYThSVHFnTko1bFQzeXVnaXpWdw?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.audacy.com",
           "published_at": "2026-12-08T16:05:00Z",
@@ -528,7 +541,7 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-08T18:46:09Z",
+      "last_ranked_at": "2026-12-08T19:01:25Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
@@ -595,12 +608,12 @@
       "id": "2026-12-09-37c65d6d1edb2cb9a1e8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:01:35Z",
-      "last_ranked_at": "2026-12-08T18:46:09Z",
+      "last_ranked_at": "2026-12-08T19:01:25Z",
       "first_published_at": "2026-12-08T07:05:20Z",
       "latest_published_at": "2026-12-08T16:33:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-09-a63223ed090d4d4502b5": {
       "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？ - ThePaper.cn",
@@ -675,13 +688,13 @@
       "id": "2026-12-09-a63223ed090d4d4502b5",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T18:31:28Z",
-      "last_ranked_at": "2026-12-08T18:46:09Z",
+      "last_ranked_at": "2026-12-08T19:01:25Z",
       "first_published_at": "2026-12-08T01:16:11Z",
       "latest_published_at": "2026-12-08T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     }
   },
-  "updated_at": "2026-12-08T18:46:09Z"
+  "updated_at": "2026-12-08T19:01:25Z"
 }
