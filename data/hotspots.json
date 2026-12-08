@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:16:20Z",
+  "updated_at": "2026-12-08T09:31:33Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -141,7 +141,7 @@
       "id": "2026-12-07-c5c3c40e6f6b989af399",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T12:46:09Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T10:00:00Z",
       "latest_published_at": "2026-12-07T21:23:07Z",
       "total_article_count": 9,
@@ -234,7 +234,7 @@
       "id": "2026-12-07-5965cd62ca5cdfc85e7d",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T13:16:16Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T10:06:00Z",
       "latest_published_at": "2026-12-08T00:27:00Z",
       "total_article_count": 5,
@@ -327,177 +327,12 @@
       "id": "2026-12-08-dfa7b02a39fafd3585d7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-07T19:46:16Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T12:28:29Z",
       "latest_published_at": "2026-12-07T18:47:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 3
-    },
-    {
-      "title": "Global shares mostly decline as caution sets in over AI-related shares - KTVN",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNUVoNGdDZ0xLbGRJTTJEZGVRU2Vad3ByTUFIU0Q4b192cHA0aTdoS1MzUHVzdko0TlkwSGVPMmhUZlVUUzJxYXBKUjVkcHZEc3QtVjhWLVlfaG1pZGg4em9SNHp4LTFxY1JJQ3pmWTJOSi1RVDVRRG1pYXIzM0hUbmFBVnl5N0ZDTGRKaGRvZW9sQTRFZkwxTEJzZkdibjJ4ZGRhMXN3czVoaUcyaHNubHNNNXJRckVuczFkYUNlNkUxaWl4YWlRNTVXUU9jVnlrX2syd0lfQld5MWxET2tkWTJVWVF1WlUwbUFFbw?oc=5",
-      "summary": "Global shares mostly decline as caution sets in over AI-related shares KTVN",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "KTVN",
-      "publisher_url": "https://www.2news.com",
-      "country": "US",
-      "published_at": "2026-12-07T09:26:25Z",
-      "lang": "en",
-      "t": "全球股票主要随着AI相关股票的谨慎而下降 - KTVN",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "KTVN",
-        "LancasterOnline",
-        "Post Register",
-        "The Herald Journal",
-        "WSOC TV"
-      ],
-      "articles": [
-        {
-          "title": "Global shares mostly decline as caution sets in over AI-related shares - KTVN",
-          "t": "全球股票主要随着AI相关股票的谨慎而下降 - KTVN",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNUVoNGdDZ0xLbGRJTTJEZGVRU2Vad3ByTUFIU0Q4b192cHA0aTdoS1MzUHVzdko0TlkwSGVPMmhUZlVUUzJxYXBKUjVkcHZEc3QtVjhWLVlfaG1pZGg4em9SNHp4LTFxY1JJQ3pmWTJOSi1RVDVRRG1pYXIzM0hUbmFBVnl5N0ZDTGRKaGRvZW9sQTRFZkwxTEJzZkdibjJ4ZGRhMXN3czVoaUcyaHNubHNNNXJRckVuczFkYUNlNkUxaWl4YWlRNTVXUU9jVnlrX2syd0lfQld5MWxET2tkWTJVWVF1WlUwbUFFbw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.2news.com",
-          "published_at": "2026-12-07T09:26:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KTVN"
-        },
-        {
-          "title": "Global shares mostly decline as caution sets in over AI-related shares - The Herald Journal",
-          "t": "全球股票主要随着AI相关股票的谨慎而下降----《先驱杂志》",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOHF4MzRVLU9EY1h5bFN0T3BQV3BiZHBtOUE0eWNLT0tsbUczVF9pVE5WeHVGWllSY0lZZHJQVml5djhWRGhqZ0tOMk54cF8yYm5nOHNJZi0yZWtBbnVQZVpuanVON0hfQVBXR25KZ25JQUNmMGNWV0wwRnFwSDVrT19leFRvR0dtY3Jsa0RseUl2WnBFb0dDajl1bjl5QjUtZHZ3SVpxUHdoMm9XTmJVanB1TXloRGdRSl9BOHVheVBGZFRkajVVbnRUV3NOQ3g1RW10UloyZUg3eG5URGdPN1d2MmxWX2N2VG9iRTdR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.hjnews.com",
-          "published_at": "2026-12-07T09:18:49Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Herald Journal"
-        },
-        {
-          "title": "Global shares mostly decline as caution sets in over AI-related shares - Post Register",
-          "t": "全球股票主要是随着AI相关股票的谨慎而减少的 -- -- 邮政登记",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNkdnR3RzMlhKT28xZ3VBRTVkdFZKUzVuUEwxQlNia3EzeEpEMUtJeno1dzJEdjh0MFpSTHVKN3pVSUFXSFpLdjVEbThiaTZOcTFseGtMMElPaGNrYlMyQnRWUlpxcU1MYTZYNkJEMHVLdWdMRGpjSnlSdTM3YU1nNWREb1RadkU0anVkb2hoNXA0RVFoSGpnTVY4eDExZ0pFY0hGUVIwNWtfU1RkaWduaEY2VWRRbHdidzdKeFFhUVl1Sk5PMmpFRHhUZ2RXeE1UWXNhOGNKblBuVGZfMUs5ZXJrVUM1amR4cGpCUk1ydw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.postregister.com",
-          "published_at": "2026-12-07T09:18:49Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Post Register"
-        },
-        {
-          "title": "Global shares mostly decline as caution sets in over AI-related shares - LancasterOnline",
-          "t": "全球股多半会随着AI相关股权的谨慎而减少,",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNUhnam01VF9WRU5fZUdFS28wVmZzY2lycnZsT0xIZ2ZvaHg0V0FfNnZRREF3WlJiS3BzbTAwdlNOX1BNVFY4VmZwdmZkWURUdklEeW5iWHZ5NWhsSG1vQVMwS19ROTdHRDVKM0swTGJ2YkUxY1VZVUFEQnRkVGxOQl9BZUxvMFU1bzV5YUdBWmZ5TUxZY2xjRmpPZ0F2WU4zbXlLbFR6QVJpSkY1cjdScDhOYmVoay1tRUhwTVJINUtqQU5YZHdVUnBxbU02LTB1d0RSdFYzNHlaV0ZDQVdUWWpkOG5pQlNaalYtQkpMMkI3YVpfVS0zYWItTmFUSEE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://lancasteronline.com",
-          "published_at": "2026-12-07T09:18:49Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "LancasterOnline"
-        },
-        {
-          "title": "Global shares mostly decline as caution sets in over AI-related shares - WSOC TV",
-          "t": "全球份额主要随着AI相关股权的谨慎而下降----WSOC TV",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmM5VlN4WjFfOUc4dWtDOGpxZWdWOXBVYWI3VGFxVzFBQWJTdUYwSjFqcExtdkZIWDFoSmdrREszVlZCQzhUak9oU3M5WmxJVUk3NlJya2dHWmpDanlrYU1fYjNzX3BVZnp4cEE5MEp1REhzampha1BPQTY2NjdDczdrdml5RWVmdjhqVW1PYzYyak5lVEZlSTg0cjJKUEnSAZ8BQVVfeXFMTU5jOVZTeFoxXzlHOHVrQzhqcWVnVjlwVWFiN1RhcVcxQUFiU3VGMEoxanBMbXZGSFgxaEpna0RLM1ZWQkM4VGpPaFNzOVpsSVVJNzZScmtnR1pqQ2p5a2FNX2Izc19wVWZ6eHBBOTBKdURIc2pqYWtQT0E2NjY3Q3M3a3ZpeUVlZnY4alVtT2M2MmpOZVRGZUk4NHIySlBJ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wsoctv.com",
-          "published_at": "2026-12-07T09:18:49Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSOC TV"
-        },
-        {
-          "title": "Asian shares mostly decline as caution sets in over AI-related shares - ABC News - Breaking News, Latest News and Videos",
-          "t": "亚洲股票大多随着AI相关股票的谨慎而下降 - ABC新闻 - Breaking News,最新新闻和视频",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVNteWpxY1l2SDM2aWp0SnFKVWFZY1ZKUXI0ZzFUd000ZjNfNlhJR0pYQTgwQnZnVExRdTNmaWxDYU5tWXBma3JTNkJScDVZWFZXcHBXQU1Ga3c2ZmpFR3doc2dVVS1oWDVKLWJod2pYVDBkU2Rlbjc0YmJ2WVVPN2NlQnFyblFTVWtCUURTWURGenZmRUR2VjBLZlZyOVFMLXfSAacBQVVfeXFMTVJIMlZOT1p3UTdoSkc5SlZOVVNMMEdNb1RBSWFyZjAyX19rdXdOazg5ZmtMaVo0WTU3aHp6Wm1UeE1DZFU5WDV5WFhjOTQxQUFrREE3NFVBU0JvRWNNM01zdnlEVmlMcWxDXzB2WDFlUm9BdEhBb0FER3RiWU94cUViWGZYeGpqRzRKdzJkSTFKWm4xSzZqLVJoZEUyQl9nRnBlUFJLZms?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abcnews.com",
-          "published_at": "2026-12-07T08:37:46Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "Asian shares mostly decline as caution sets in over AI-related shares - Post Register",
-          "t": "亚洲的股份大多会随着AI相关股份的谨慎而下降 - 邮政登记",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaVlxdWt1b1N5Mmc5V25FU01kWWJLQWxtMnFvaXVCSkdGNjRqeEljY2F6bF9SaXJUYU1zenA5aWlteEt0d2Y2NnlxX0hJcjhhUVNKZFFTS21DT0xGMTRKRUZ2S2pkZDlQeEtDdWxBTDhIaVR1cDF5eEdWdGlsRVd4dTJQRjJmSnBWNC1JU2FvUElWb1JNeVJRVHNUd2p4WkdvdnM0LWMzMUUwSzdlNXVrR3F2aFROOUtNd1JtT19HM1RDbkltejd5S0VyY2I1YWhtak5XUWZQd3NUOFBYZ2ZaU05qUnFpaDFxQk9hNGpn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.postregister.com",
-          "published_at": "2026-12-07T07:19:30Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Post Register"
-        },
-        {
-          "title": "Asian shares mostly decline as caution sets in over AI-related shares - Idaho State Journal",
-          "t": "与AI相关的股票的谨慎态度导致亚洲股票大都下跌-爱达荷州报.",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxON2NGMkpOWEVhYktRc3NWSzJUcTZHa3p0dGNrejJoTlE1Vmstc2hlWnAtV1hUeTFiVHFjMDdPc2paTHJCckhDSGI4LXp6bEVsWWdIYzVkd1U0elJjWjkxSnNYT3h2TmhJandrbU5oTGV0bXBaUVgzclNjMVR3bWh1eW80NUlLWGZrdi1BOGhsaHYxSUVCaFQzU1JHb1lGbTdNdnlQQkJaU2ZCNVpKT1BjTHFzbDBxQjQ3VjY4TmY1VjFwT3BId1EyUl83anB0bk1qVWg5aHB0eTU3ZXVhNjNJZlpJNmJKMlg1TDJyanVoWQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.idahostatejournal.com",
-          "published_at": "2026-12-07T07:19:30Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Idaho State Journal"
-        },
-        {
-          "title": "Asian shares mostly decline as caution sets in over AI-related shares - KTVN",
-          "t": "亚洲股票大多随着AI相关股票的谨慎而下降 -- -- KTVN",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObld3XzBGalJNYzlyck1SQlZvWDVncnNJR2VCQTBScjdFRWVMNUk4VXlZbGRSamM4bjFxdkswLXV2Vk9pemk1akprQUdFNkNsb0U5NzFWOVp3bjZiYmFpdFJhcVdDZzNXdFBVM25XZWpLb1hDWEVual9lVDh3ZlhXa3kzWkFfdzhvZ0hjTFFJSkhyclBmYldXdFgzQTBEOVFwVDJFUWZncV8zMjk2T0h5bVVSOXNTRHJZZlNZN3pmaGlmS0ViS05EY0djQ2ZPa3NPUEhfdG1HWUFZUG5MVmtrZjRnclVDdURiYVpz?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.2news.com",
-          "published_at": "2026-12-07T06:40:55Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KTVN"
-        },
-        {
-          "title": "Asian shares mostly decline as caution sets in over AI-related shares - LancasterOnline",
-          "t": "亚洲股票主要随着AI相关股票的谨慎而下降——兰开斯特在线",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOczd5S2pvQnBEaGlTRnZMZWZOYWlmQXdJTW9mNE9QN3RVajVrOHVBTUg2R1FvRWJGaExwb2lWNlYxRndYdnpjdGtiSHFXZ0tzYjdKU0c2NnBPcmV1NGhQd1VrQk93Q0t1VTB3VVlFbXVuLS00ZmhFYlRVTkExUVFTXzZyZjFxX1JjcUxKcEowWEx1RnRTd2d0VzVzSzlOVzdaSWJpcUtLeUhPekJudkJXZ3AwUFpTVjcyTHhPZWFLRFAxZDk1RVlqWE9ZVjd4YTVaRUpIT1ZkUU9jRGd4SE1NS0stMloyblJwYlVHRkRDbnhkTmVyRW5EMld1SmtZdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://lancasteronline.com",
-          "published_at": "2026-12-07T06:40:55Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "LancasterOnline"
-        },
-        {
-          "title": "Asian Shares Mostly Decline as Caution Sets in Over AI-Related Shares - U.S. News & World Report",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdl83UkZGOFJfc3VqcjZUT192OFB6UmE0SnlaeXNLbDJTbVZDOFVxMmF0TUM0bGxBVE1GbzJDa0RuSVFVcGE3SHZCa05KTkZtc3pZcDA0WlVyX0MyZm1MS19fRm9HSWhqeC0zSjdmUmp6azBObmhNOGdDN3lzd3doWXVVMnNBcjZyRlJHSVZlSDRoc0JDb3ZOb0UtejFJTHNLd1dsUjhhRlZIUzFBektkbXo5NlhMV3NNNVFQUkRLSzU?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.usnews.com",
-          "published_at": "2026-12-07T05:02:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "U.S. News & World Report"
-        }
-      ],
-      "id": "2026-12-07-3113ec86e417e4d0305f",
-      "detail_path": "data/events/2026-12-07.json",
-      "first_seen_at": "2026-12-07T07:31:34Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
-      "first_published_at": "2026-12-07T05:02:00Z",
-      "latest_published_at": "2026-12-07T09:26:25Z",
-      "total_article_count": 11,
-      "total_source_count": 8,
-      "rank": 4
     },
     {
       "title": "尼日利亚宣布本轮埃博拉疫情结束 - 中国新闻网",
@@ -572,12 +407,12 @@
       "id": "2026-12-08-9bccc9e7127d622e2adb",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T08:16:18Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T10:28:15Z",
       "latest_published_at": "2026-12-08T06:21:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - kare11.com",
@@ -652,12 +487,12 @@
       "id": "2026-12-08-bc73a75176e5e83171f9",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-08T05:10:00Z",
       "latest_published_at": "2026-12-08T06:08:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "胡塞武装称沙特空袭也门多地 致6人死亡 - 中国新闻网",
@@ -732,12 +567,12 @@
       "id": "2026-12-08-e4dd59c1717cb45e4f3c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T00:46:12Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T21:33:40Z",
       "latest_published_at": "2026-12-07T22:12:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "美媒：美国拒绝日本增产“爱国者”导弹请求 - 中国新闻网",
@@ -812,12 +647,12 @@
       "id": "2026-12-07-20e47bcc045190f22613",
       "detail_path": "data/events/2026-12-07.json",
       "first_seen_at": "2026-12-07T13:01:31Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T10:21:56Z",
       "latest_published_at": "2026-12-07T11:25:17Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "Fantastische Weltraumbilder: Nasa veröffentlicht erste Aufnahmen von neuem Weltraumteleskop - SZ.de",
@@ -914,13 +749,13 @@
       ],
       "id": "2026-12-08-1f7f64b62371692f7d66",
       "detail_path": "data/events/2026-12-08.json",
-      "first_seen_at": "2026-12-08T09:01:36Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "first_seen_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T23:20:15Z",
       "latest_published_at": "2026-12-08T07:36:51Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "习近平总书记引领社会主义文艺繁荣发展纪实 - 法治网",
@@ -982,12 +817,12 @@
       "id": "2026-12-08-e16a72439b504178f572",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T14:05:09Z",
       "latest_published_at": "2026-12-08T06:11:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "五部门发文明确到2030年乳业全面提质升级 - 中国科技网",
@@ -1049,12 +884,12 @@
       "id": "2026-12-08-abd79cd769ad3f38ce29",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T06:31:13Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-08T04:46:24Z",
       "latest_published_at": "2026-12-08T05:38:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "女足世界杯抽签分档确定，中国队位列第三档 - ThePaper.cn",
@@ -1116,12 +951,12 @@
       "id": "2026-12-08-8ae33c77b982700ca025",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-08T01:10:00Z",
       "latest_published_at": "2026-12-08T03:16:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "抓获226名犯罪嫌疑人 中老警方取得联合打击电诈新战果 - 新蓝网",
@@ -1183,12 +1018,12 @@
       "id": "2026-12-08-5a2c79172f8a6c4eb88c",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T06:46:08Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-08T02:37:31Z",
       "latest_published_at": "2026-12-08T02:59:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8% - 中国经济网",
@@ -1250,12 +1085,12 @@
       "id": "2026-12-08-9779b04776500ebc7b2d",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:01:29Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-08T02:35:45Z",
       "latest_published_at": "2026-12-08T02:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "日本政府拟大幅增加防卫费 “扩军胃口”远超财政承受力 - 中国新闻网",
@@ -1317,12 +1152,12 @@
       "id": "2026-12-08-4cd301339c685e549577",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:01:29Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T22:45:39Z",
       "latest_published_at": "2026-12-08T02:49:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "中国航展全面展现我军武器装备现代化发展成就 - 大武夷新闻网",
@@ -1384,12 +1219,12 @@
       "id": "2026-12-08-acda080c9ff01ec34e87",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T05:31:23Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T10:27:39Z",
       "latest_published_at": "2026-12-08T01:31:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "Nachfolger von «Hubble»: Nasa veröffentlicht erste Bilder von neuem Weltraumteleskop - NZZ",
@@ -1450,13 +1285,13 @@
       ],
       "id": "2026-12-08-1f7f64b62371692f7d66",
       "detail_path": "data/events/2026-12-08.json",
-      "first_seen_at": "2026-12-08T09:16:20Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "first_seen_at": "2026-12-08T09:31:33Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T23:20:15Z",
       "latest_published_at": "2026-12-08T01:14:15Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "中国代表强调必须保护武装冲突中的医务人员和设施 - 习近平外交思想和新时代中国外交",
@@ -1518,12 +1353,12 @@
       "id": "2026-12-08-53c44b86b4e83f200004",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T04:46:20Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T23:18:00Z",
       "latest_published_at": "2026-12-08T00:58:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "县里的店越来越好逛（大数据观察·县域消费） - 中国共产党新闻网",
@@ -1585,12 +1420,12 @@
       "id": "2026-12-08-08af8b36703b17a5bafc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T01:16:12Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T22:19:00Z",
       "latest_published_at": "2026-12-08T07:58:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "“六张网”蓝图变为实景图（开局之年看规划落实进度条） - 中国共产党新闻网",
@@ -1652,9 +1487,76 @@
       "id": "2026-12-08-048099bfbf465ee3fced",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T08:46:22Z",
-      "last_ranked_at": "2026-12-08T09:16:20Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
       "first_published_at": "2026-12-07T22:17:00Z",
       "latest_published_at": "2026-12-08T00:34:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "国际油价7日下跌 - 新蓝网",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkMmp3SWVnb0NCQkU5c2I4TGkwa3lDazNndm1vb1N5Z2VSSDNVVFdwS3lvaUJXVmIzdjZsWXdsWjRuNEl4TE5Cd09lNzBuNFE?oc=5",
+      "summary": "国际油价7日下跌 新蓝网 （图表）国际油价12月2日上涨 Sohu 国际油价迎来上涨 机构预计2027年油价有望回落 新浪财经_金融信息服务商 12月6日凌晨国际原油收盘：WTI、布伦特最新价格整理 news.qq.com 国际油价12月4日下跌 凤凰网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "新蓝网",
+      "publisher_url": "https://www.cztv.com",
+      "country": "CN",
+      "published_at": "2026-12-08T00:12:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "央广网",
+        "新华网",
+        "新蓝网"
+      ],
+      "articles": [
+        {
+          "title": "国际油价7日下跌 - 新蓝网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkMmp3SWVnb0NCQkU5c2I4TGkwa3lDazNndm1vb1N5Z2VSSDNVVFdwS3lvaUJXVmIzdjZsWXdsWjRuNEl4TE5Cd09lNzBuNFE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cztv.com",
+          "published_at": "2026-12-08T00:12:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新蓝网"
+        },
+        {
+          "title": "国际油价7日下跌 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EWm1aMFBEazRBN2tOZUVQa3FkOGpncFFmNzZqdlhRTFBMREdjTW5LNTNsX1FzSDBGU1Jrc21kRjNrMENpS184SURtd2JUX1lPcm53OXFKM21GM3ZzZ0hweFdaRV8zOFVJ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cnr.cn",
+          "published_at": "2026-12-07T23:01:21Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广网"
+        },
+        {
+          "title": "国际油价7日下跌 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GNHpRRkhvbjRDOXZUZVVkU3pBRUduNXF6QVJQU2FLbWVWcGVCS2NpdzRxRTNpcHRwV2twR2tCTGxZTEV6a09NNDF1OFVyYVdENkNNLUw5ZGt6Z1BsWXdGMmViaFBELWpCLVVReWNqV3ZGR1N3OThV?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-07T21:09:55Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-08-45dba6fd5411f3845cb4",
+      "detail_path": "data/events/2026-12-08.json",
+      "first_seen_at": "2026-12-08T02:46:16Z",
+      "last_ranked_at": "2026-12-08T09:31:33Z",
+      "first_published_at": "2026-12-07T21:09:55Z",
+      "latest_published_at": "2026-12-08T00:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
