@@ -75,7 +75,7 @@
       "id": "2026-12-10-1b14a8e78f4233ece6b3",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T16:01:38Z",
-      "last_ranked_at": "2026-12-09T18:01:27Z",
+      "last_ranked_at": "2026-12-09T18:16:21Z",
       "first_published_at": "2026-12-08T22:10:17Z",
       "latest_published_at": "2026-12-09T08:10:35Z",
       "total_article_count": 4,
@@ -276,12 +276,12 @@
       "id": "2026-12-10-092c9f70c27d4f4c4817",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T17:16:12Z",
-      "last_ranked_at": "2026-12-09T18:01:27Z",
+      "last_ranked_at": "2026-12-09T18:16:21Z",
       "first_published_at": "2026-12-08T21:42:40Z",
       "latest_published_at": "2026-12-09T17:02:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 18
     },
     "2026-12-10-fda793dad3fef92c3ac1": {
       "title": "Academics, tech leaders explore AI benefits, risks on Notre Dame panel - National Catholic Reporter",
@@ -343,13 +343,80 @@
       "id": "2026-12-10-fda793dad3fef92c3ac1",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T17:16:12Z",
-      "last_ranked_at": "2026-12-09T17:31:25Z",
+      "last_ranked_at": "2026-12-09T18:16:21Z",
       "first_published_at": "2026-12-08T21:46:45Z",
       "latest_published_at": "2026-12-09T16:50:26Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-10-e0bc5650e9eafbf57f2f": {
+      "title": "Delta Air Lines denies using AI to individualize airfares - Bradenton Herald",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wNGQyaURYYzl1bkhwQVNTMXFwNTRKekxLdGpRZEx0c25waVFuMnZWekFYZmlqZERjUGthR3NVc05UX1VpcHJBbFhzcS0tVERjSFkzU19ZaEJpT3NJa0NtczAwcEJOMEl2LURLcVZn?oc=5",
+      "summary": "Delta Air Lines denies using AI to individualize airfares Bradenton Herald",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Bradenton Herald",
+      "publisher_url": "https://www.bradenton.com",
+      "country": "US",
+      "published_at": "2026-12-09T16:19:00Z",
+      "lang": "en",
+      "t": "Delta航空公司否认使用AI将机票个性化-布拉登顿先驱报.",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Bradenton Herald",
+        "Fort Worth Star-Telegram",
+        "Rock Hill Herald"
+      ],
+      "articles": [
+        {
+          "title": "Delta Air Lines denies using AI to individualize airfares - Bradenton Herald",
+          "t": "Delta航空公司否认使用AI将机票个性化-布拉登顿先驱报.",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wNGQyaURYYzl1bkhwQVNTMXFwNTRKekxLdGpRZEx0c25waVFuMnZWekFYZmlqZERjUGthR3NVc05UX1VpcHJBbFhzcS0tVERjSFkzU19ZaEJpT3NJa0NtczAwcEJOMEl2LURLcVZn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bradenton.com",
+          "published_at": "2026-12-09T16:19:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bradenton Herald"
+        },
+        {
+          "title": "Delta Air Lines denies using AI to individualize airfares - Fort Worth Star-Telegram",
+          "t": "Delta航空公司否认使用AI将机票个性化——Worth Star-Telegram堡",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZ0VQRTk5MUtXODJTZHhfNHdpdE9CZnAyVy1VRUMyWU5wTTJZdUk3akw0YWhOZjJpNlB5OGhyVDhoVE9vQjd3c09hcjdEcTBRdTlyMHpacnJMVXdFeXlvODJwRlFMSlp2bXZXSFJuSmE1eE0?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.star-telegram.com",
+          "published_at": "2026-12-09T16:19:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Fort Worth Star-Telegram"
+        },
+        {
+          "title": "Delta Air Lines denies using AI to individualize airfares - Rock Hill Herald",
+          "t": "Delta航空公司否认使用AI实现机票个人化-摇滚山先驱报.",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMFRxMDBfQ3ozLXZWWnNmTFNDcEVEYUxQb044ZjU2Nndzdzg2R2xpWnAxTFhjN2xJM3ZqZVVUZjhEUWRtb3JTQldqWE05cGFDYTB4SmMzOG1yWGpIUTZEc2ZTRC11Sy1OemIydF9VbVNHZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.heraldonline.com",
+          "published_at": "2026-12-09T16:19:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Rock Hill Herald"
+        }
+      ],
+      "id": "2026-12-10-e0bc5650e9eafbf57f2f",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-09T18:16:21Z",
+      "last_ranked_at": "2026-12-09T18:16:21Z",
+      "first_published_at": "2026-12-09T16:19:00Z",
+      "latest_published_at": "2026-12-09T16:19:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
     }
   },
-  "updated_at": "2026-12-09T18:01:27Z"
+  "updated_at": "2026-12-09T18:16:21Z"
 }
