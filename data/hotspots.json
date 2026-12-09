@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:46:18Z",
+  "updated_at": "2026-12-09T14:01:37Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -401,271 +401,12 @@
       "id": "2026-12-09-d9a0fbfe1aa2b28d3fd1",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:16:12Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T19:57:17Z",
       "latest_published_at": "2026-12-09T08:03:45Z",
       "total_article_count": 29,
       "total_source_count": 29,
       "rank": 1
-    },
-    {
-      "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Mendocino Beacon",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aMVk1T3huUzJZbTI5Q3Bud2txSDB4Nm5PeW1lS3N3dHNQb0JzVVQ3dG1KMkt1RHJGQzMxOVlHNTBZLVFnWGM4RmVtQ2V1SnQwTnpzSXZPcnlxaXZxOFM1dkZFTUpOUWVDemdFX25wVzVqSUU?oc=5",
-      "summary": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off The Mendocino Beacon",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "The Mendocino Beacon",
-      "publisher_url": "https://www.mendocinobeacon.com",
-      "country": "US",
-      "published_at": "2026-12-08T13:57:05Z",
-      "lang": "en",
-      "t": "华尔街在两天的AI售出后,",
-      "source_count": 15,
-      "article_count": 15,
-      "sources": [
-        "Boston Herald",
-        "Daily Press",
-        "Delco Times",
-        "Hartford Courant",
-        "Los Angeles Daily News",
-        "News-Herald",
-        "Orlando Sentinel",
-        "Scranton Times-Tribune",
-        "Sun Sentinel",
-        "The Citizens' Voice",
-        "The Mendocino Beacon",
-        "The Morning Call",
-        "The Press Democrat",
-        "The Standard-Speaker",
-        "The Virginian-Pilot"
-      ],
-      "articles": [
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Mendocino Beacon",
-          "t": "华尔街在两天的AI售出后,",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aMVk1T3huUzJZbTI5Q3Bud2txSDB4Nm5PeW1lS3N3dHNQb0JzVVQ3dG1KMkt1RHJGQzMxOVlHNTBZLVFnWGM4RmVtQ2V1SnQwTnpzSXZPcnlxaXZxOFM1dkZFTUpOUWVDemdFX25wVzVqSUU?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.mendocinobeacon.com",
-          "published_at": "2026-12-08T13:57:05Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Mendocino Beacon"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Citizens' Voice",
-          "t": "华尔街在两日AI售出后,",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWQUg1RTdoT1hCTC1KQXAyVlFXVXhCMVZEYlJQMWhfdkQ5M0QtYmxvZGlpcjd1ZkRtcDNDQ243c1FLX3Z6LUpsbWl3Z3E5ZDIyamlZSnYycHYyR1llbV9ZNjVwMGgtREI2VTNSbkw5MHo?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.citizensvoice.com",
-          "published_at": "2026-12-08T13:56:55Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Citizens' Voice"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Scranton Times-Tribune",
-          "t": "华尔街在两天的AI销量后,",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15VFdyNjFXLXM4QzZKSjNkQU52TTB3Z0ZlUEw4aG1JNUNmWGp2Z0hIcE5ZbXQxLWoyd3VfRHA5UHVpcnZ6QTJXTmpBNTRNWkFibjdYT2tzME05NlNhdFB2RzVzczZYa09wMllmbEVuOEJRZ29a?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.thetimes-tribune.com",
-          "published_at": "2026-12-08T13:56:53Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Scranton Times-Tribune"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Boston Herald",
-          "t": "华尔街在两天的AI卖出后,",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY05qdEFQLVdqUTc5dlFGMkxKdm9FTE5EOXg1dWlyTlhRQkJTUkJVeG13ZDdNdVc1Qzh4YmFyd0UyYjdEMU43SVhheE1NbW9MeWpuYnFYcnQ2SU9GcWV0SE9Ga3BWUzU3ZjZ4dEJ6Yw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bostonherald.com",
-          "published_at": "2026-12-08T13:56:47Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Boston Herald"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Press Democrat",
-          "t": "华尔街在两日AI倒卖后,",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LeHBrck1FclNlM0ViWFlwWDB0RThrS3hsMHVuOVY5c2g4cjRreFF3QUEtWHk2UVRZMTlZeWtmTzFVUVZISzRHQ2E1LUI1UEVpZHRlVTRIcXhCWnpuWnVNOGhtY2d4d19LYlJDLVpvekE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.pressdemocrat.com",
-          "published_at": "2026-12-08T13:56:42Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Press Democrat"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Sun Sentinel",
-          "t": "华尔街在两天的AI出售后,",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBidG5ibWlrNW50Q3Fub0xqUWpCRUZ3ZG1xRlhTcmRqM3dfdUxveXg2ajVEenl6NlppR0s1elYyYmxOdE85TUFYamdFZVhSTGJJSmhFOFZuR1VqSXdpMVBsNjNYMm50enlUQ3czcjlmdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.sun-sentinel.com",
-          "published_at": "2026-12-08T13:56:33Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Sun Sentinel"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - News-Herald",
-          "t": "华尔街在两日AI倒卖后,",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yTDZaYWZzM0Q4M1pHT1ZBTG15SWVYTWdnN2VDbXdBLS1kTHI5RzJrcXZnSEpBNWRRWTQ2WlVSLXUtMWk1ZlUyUHI3aUx3OEx6cFB5ZUQxbkI1OEJLVlB3SVAtYzNxNUhEY05YVVlB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.news-herald.com",
-          "published_at": "2026-12-08T13:56:28Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "News-Herald"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Morning Call",
-          "t": "华尔街在两日AI出售后,",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQSF9EZmotbmlLNkF3ZERKdTN3M1NMS0NYYVc1NzZjUWRCeEUzY0FwUWtXYUx6bGpGSXp6TDBLNzlQOGY3dVU5eU50T3EzV0NNSVZPM0wwejNJclJUQ1ZjWGphd0NnQQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.mcall.com",
-          "published_at": "2026-12-08T13:56:17Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Morning Call"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Delco Times",
-          "t": "华尔街在两日AI出售后,",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GRWZnSUZ5dVkya05hVzVNdWVEUk12Qm1FREVnNWxGRVdKRTAzSVU1bzZLMnFyNm5OR2tJbFNZcy1fTEZ6bEZlUEN6VE9Ha0s4MXVhXzlOdlJGYTFDWFRDRGROYnduVDNZbVRqRg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.delcotimes.com",
-          "published_at": "2026-12-08T13:56:13Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Delco Times"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Virginian-Pilot",
-          "t": "华尔街跟随全球市场上升 周二早两天AI卖出后 - 弗吉尼亚-皮洛特号",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY2p6b0w1cTFPUkRmM25rRWo0UElwV2d2ZWszWk8zSnVKdW1EeGFYcVVURnF6dGVKN2FEbUJJb3F3TUVLd3gzdGJRRkQ5XzVLclRyQkszTExWcFVCTWdmMkZ0Z2NaQXJfeXZLb0RR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.pilotonline.com",
-          "published_at": "2026-12-08T13:56:10Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Virginian-Pilot"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Daily Press",
-          "t": "华尔街在两日AI卖出后,",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83akRfRmdMLW1uemxmYnZEd3JkbkpQV01Ealh2WFBfOWZWVHZwSjI2dnhKbWxpNXA5T3lxdGpBRHo3T3ZhOWdDc19KcVZMbUYwTTlsRUI5Tk80WlljSUJKQ0diWW1tOHpHY0t0Vw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.dailypress.com",
-          "published_at": "2026-12-08T13:56:04Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Daily Press"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Hartford Courant",
-          "t": "华尔街在两日AI售出后,",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56QkZ0bi1yX2U1ZVBhb3RSTWh2NWpxTGZRM21vR0dyVUtYZ0FEOGZBWUh5NlZDdjhHV2I4ZkRud001LTZhOGkxUjNkZ1NfTk5BeEtrVlZLRGhlelhrbjhHRE1TbDBsWUZ3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.courant.com",
-          "published_at": "2026-12-08T13:55:43Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Hartford Courant"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Orlando Sentinel",
-          "t": "华尔街在两日AI出售后,",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZbmhMR0dNR3NTa1hkOXM0NGpFeE1vWGpSb3o0M0JCd0R6XzFqVUJyZVBMTFFlUXZYTG1YUXItVUh3T1JqWVBVQ2U5YXFSazR3elEtMnU0N2NRcjZiYzlPMXRPdGtSbDRfMFp0RmpVVDRVS2s?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.orlandosentinel.com",
-          "published_at": "2026-12-08T13:55:31Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Orlando Sentinel"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Standard-Speaker",
-          "t": "华尔街在两日AI售出后,",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5R1o5cHg0eXlNa3JHcXJDQjhFa0ZEZXJ6VmVJQklzNTh4czhsOUthbFVJWk9sTjRTSHFxRWRFZjdZcW52Tl9BM1FGU1JxLTlBLW9wMVQzUHhPMC1pWG9meWpVbHR0N0gzM0syWnc5NDVsb2s?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.standardspeaker.com",
-          "published_at": "2026-12-08T13:55:22Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Standard-Speaker"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Los Angeles Daily News",
-          "t": "华尔街跟随全球市场,",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FY2lGQTF0V3Jpdi1tZjVmWXFZV1VSVVNlUlctbmpvR1hwODJxbUNyWnNTdlNGR0hkV1NHd0hkclB1WXRyUnotdm40Mjl2cjVKX0FuUEpBRVZabXVJd0xMZXNLZktNYkotY2lZ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.dailynews.com",
-          "published_at": "2026-12-08T13:50:59Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Los Angeles Daily News"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - KTVN",
-          "t": "华尔街在两日AI倒卖后,",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYU9JS2RzeWFES3FyemN6a3NFd0xMdU1EODNRZXEwYktLZWJMcENfUTl0aW5feFBPaU91Q1VNR2VNaVFNaXNyMVJwMjJYRUtEUGljRldaclQ0MWpiTkVBazhSUEdyYlVDUzA5ZlZIMWJOb2QzWmgwOVJkZ1d0U0l6eTBZT2JUZ3l3Rm93eDJubXBZX05wZDFTdW41aThxbVlMUXVpWDJTZnVwendxYjRKUlpqSTBod29odWgzSGt4MHlDaGtQaFM0Z2ctY3gwOHBWaW5Xd2lrd2drUkh3MXFEcEFuMzR4TE9FbHk0NWZvbUYzVUhUZkRvTmRvbw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.2news.com",
-          "published_at": "2026-12-08T13:06:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KTVN"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - Idaho State Journal",
-          "t": "《爱达荷州日报》,",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTg5ODJLWkRERDFlc2lqMXJ2cm1PN29wX2gtNHZ6NlVZVlBXSzVWeGdIeGFqeUlJMWRhMU9FdUF4M2hmUHVSSFc5SERHN2w5THRDQzgyUmRlOHJXcW4wNTdSWUdwbFo5cnRvMzhIRGk2clRKVkVtbHZKajU2cHBPMnNSN2VwLXFqbXQ1MFJMbUhZRzZCNHN1ejloUXlWWU9OVkhFUFZ4TUJNb2t5Z1hXcUxzQXJBcmVNMllhNGZrcUpTbTVGNnJ6ZHFuOGxHZlFFQkhnVmVKQ3FIVmJsZXFoZHVGbjgxM3hnUjM3RXROZlFweDgteWhKX3ZDYlRvQQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "http://www.idahostatejournal.com",
-          "published_at": "2026-12-08T13:06:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Idaho State Journal"
-        },
-        {
-          "title": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off - The Northern Virginia Daily",
-          "t": "华尔街在两日AI卖掉后,",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOR2pzckt2M0xjdjluZnFNZHVaX1Fydm5NR3FuaUJZd3BjV0Fqei1KQ0hZcGJwYlB6ajVsek5RTVM3Rlg1clNEeDJxd2QzUm5yVXdhekNaMkk2N19vVU5JaUNpWHdTaXZhRXdzNWVLWkNlYklERTZYc1ZKanlFbzdMUXRQZVZoZjc0eklqeFhmemQzRDZIc0VjLTVPcDlLQ1RJbjEteHdxUjJjV0pDM1VHRW5iNGZvM0taQXgwSVBfdk03ek1WVW0wMmJzLURHMGJ1SnJ5aGRJalNwUVlGak9fcEhEU1E0MFhaTFA3anpUM0o1VTRKWWhLMjhCR2lzekVQcWJIdkozUXFteFd5d2c?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nvdaily.com",
-          "published_at": "2026-12-08T13:06:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Northern Virginia Daily"
-        }
-      ],
-      "id": "2026-12-08-f4ffd5dd525121ab2af7",
-      "detail_path": "data/events/2026-12-08.json",
-      "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
-      "first_published_at": "2026-12-08T13:06:07Z",
-      "latest_published_at": "2026-12-08T13:57:05Z",
-      "total_article_count": 18,
-      "total_source_count": 18,
-      "rank": 2
     },
     {
       "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - The Press Democrat",
@@ -831,12 +572,12 @@
       "id": "2026-12-09-a23ccac5423f57546dd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T16:05:00Z",
       "latest_published_at": "2026-12-08T16:23:58Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits - kare11.com",
@@ -963,12 +704,12 @@
       "id": "2026-12-09-2663cdb73fe3c6402cd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T19:05:00Z",
       "latest_published_at": "2026-12-08T19:09:37Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好 - 中华人民共和国最高人民法院",
@@ -1056,12 +797,12 @@
       "id": "2026-12-09-e516646e783871841555",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T10:31:33Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T22:24:49Z",
       "latest_published_at": "2026-12-09T09:04:55Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "美国白宫通讯主任张振熙宣布将离职- 环球新闻 - 东南网",
@@ -1161,12 +902,12 @@
       "id": "2026-12-09-e640d3506e58ba3352fd",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T06:31:29Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T23:17:55Z",
       "latest_published_at": "2026-12-09T07:58:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Globe and Mail",
@@ -1254,12 +995,12 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-09T02:49:08Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
@@ -1347,12 +1088,12 @@
       "id": "2026-12-09-6107e8f92593d7160fb8",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T16:05:10Z",
       "latest_published_at": "2026-12-08T17:11:49Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, poll finds - The Detroit News",
@@ -1427,12 +1168,12 @@
       "id": "2026-12-09-2bea9b3b6d171f648d79",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:16:22Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-09T11:16:00Z",
       "latest_published_at": "2026-12-09T13:11:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》 - 观察者网",
@@ -1507,12 +1248,12 @@
       "id": "2026-12-09-a7859c447c9d8195a86c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:16:22Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-09T10:00:43Z",
       "latest_published_at": "2026-12-09T10:55:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑 - 中国科技网",
@@ -1587,12 +1328,12 @@
       "id": "2026-12-09-a11522e4d3f4fe8308e9",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:01:38Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-09T09:04:00Z",
       "latest_published_at": "2026-12-09T09:53:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "以科技创新拓展新质生产力发展广阔空间 - 新华网",
@@ -1667,12 +1408,12 @@
       "id": "2026-12-09-d1574e74eb49e635499f",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T02:31:20Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-09T01:06:55Z",
       "latest_published_at": "2026-12-09T07:09:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "16部门部署开展服务业发展促就业行动 - 经济参考报",
@@ -1771,12 +1512,12 @@
       "id": "2026-12-09-428845bbdf421e3b71a3",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:46:21Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T07:27:58Z",
       "latest_published_at": "2026-12-09T01:12:45Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17 - The Globe and Mail",
@@ -1851,12 +1592,12 @@
       "id": "2026-12-09-a6bf8424bb64f89a6744",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T23:16:15Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T22:30:01Z",
       "latest_published_at": "2026-12-08T22:56:54Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 - 京报网",
@@ -1931,12 +1672,12 @@
       "id": "2026-12-09-9ef9cf0f65a862cf612b",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:16:21Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T18:12:01Z",
       "latest_published_at": "2026-12-08T22:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "NSA says it isn't slowing AI after reports it asked labs to pause code-breaking research - KXXV",
@@ -2011,12 +1752,12 @@
       "id": "2026-12-09-3231182ca01a03ac6039",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:01:28Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T20:26:32Z",
       "latest_published_at": "2026-12-08T20:26:32Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - The Globe and Mail",
@@ -2091,12 +1832,12 @@
       "id": "2026-12-09-b2b5a2305e6dc356966c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-08T18:15:01Z",
       "latest_published_at": "2026-12-08T18:41:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "国台办：“中餐”申遗成功，两岸同胞与有荣焉 - 新华网",
@@ -2158,12 +1899,12 @@
       "id": "2026-12-09-fef78a8a1bad633c8d3a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:31:33Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-09T02:45:52Z",
       "latest_published_at": "2026-12-09T12:09:47Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69",
@@ -2226,12 +1967,12 @@
       "id": "2026-12-09-e35383a00d28fe07d675",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T11:16:16Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-09T00:54:28Z",
       "latest_published_at": "2026-12-09T11:01:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Yahoo Finance",
@@ -2293,9 +2034,76 @@
       "id": "2026-12-09-e2d36a281e65b05d279c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T11:31:32Z",
-      "last_ranked_at": "2026-12-09T13:46:18Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
       "first_published_at": "2026-12-09T10:40:02Z",
       "latest_published_at": "2026-12-09T11:00:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iRjFwQzhnVkNDbDAtMVRHNW5lV3NCRHNSbjJiNElHc20wRTV5VEdtMmNOYjY0ZzlkWUJiMnd3bzBhVFJWYnVGSnNpUkdhUm5KSFVMUEo2SjctdXVPenFIZFBmUGZwQlEzSEE?oc=5",
+      "summary": "习近平致电祝贺内韦斯当选连任佛得角总统 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国共产党新闻网",
+      "publisher_url": "http://cpc.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-09T10:39:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国共产党新闻网",
+        "中国新闻网",
+        "人民网"
+      ],
+      "articles": [
+        {
+          "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iRjFwQzhnVkNDbDAtMVRHNW5lV3NCRHNSbjJiNElHc20wRTV5VEdtMmNOYjY0ZzlkWUJiMnd3bzBhVFJWYnVGSnNpUkdhUm5KSFVMUEo2SjctdXVPenFIZFBmUGZwQlEzSEE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-09T10:39:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1cUtXamZKU3lRaElzYjQwZExBRTJhQThJZFRvQXdVVzFiejNDcU4xdXVLakE5bE9KdDVIMjNKX0N0MDJsUnJKSlpOVE9PMkdvYUFxbTNiMzJBNmdFRTJBWmExMVRJQXkt?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-09T10:19:04Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXWksxeW44RFlVbG5OMDNwNDlscjZueEZTeUtDNEpKd3J0TGNsNXV6cVpHQkNHMnNhTUhzbmtoY0lRclJCTklGeUYtSnFlRHZBczVKY2VLd1FrVEhMaXlBSmJZZ2VObGd1dnE0LWJXQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-09T09:58:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        }
+      ],
+      "id": "2026-12-09-997ee6285ca13e09c764",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-09T14:01:37Z",
+      "last_ranked_at": "2026-12-09T14:01:37Z",
+      "first_published_at": "2026-12-09T09:58:00Z",
+      "latest_published_at": "2026-12-09T10:39:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
