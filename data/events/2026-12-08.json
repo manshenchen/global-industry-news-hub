@@ -2132,12 +2132,12 @@
       "id": "2026-12-08-55950e7b62789326cddc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T11:46:11Z",
-      "last_ranked_at": "2026-12-09T06:46:06Z",
+      "last_ranked_at": "2026-12-09T07:01:17Z",
       "first_published_at": "2026-12-08T09:15:30Z",
       "latest_published_at": "2026-12-08T10:02:58Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-08-ec0098623fc31f24c05a": {
       "title": "习近平会见波兰总理图斯克 - 人民网",
@@ -2225,7 +2225,7 @@
       "id": "2026-12-08-ec0098623fc31f24c05a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T12:46:07Z",
-      "last_ranked_at": "2026-12-09T06:46:06Z",
+      "last_ranked_at": "2026-12-09T07:01:17Z",
       "first_published_at": "2026-12-08T08:31:56Z",
       "latest_published_at": "2026-12-08T23:49:00Z",
       "total_article_count": 5,
@@ -2244,15 +2244,14 @@
       "published_at": "2026-12-08T16:43:00Z",
       "lang": "en",
       "t": "微软总裁:AI是\"滑雪超出我们控制范围\"-The Hill.",
-      "source_count": 11,
-      "article_count": 11,
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
         "6abc Philadelphia",
         "ABC News - Breaking News, Latest News and Videos",
         "ABC13 Houston",
         "ABC7 Bay Area",
         "ABC7 Chicago",
-        "ABC7 Los Angeles",
         "ABC7 New York",
         "Anadolu Ajansı",
         "CNBC",
@@ -2408,12 +2407,12 @@
       "id": "2026-12-08-e71a3c13b962c447feb0",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-09T06:46:06Z",
+      "last_ranked_at": "2026-12-09T07:01:17Z",
       "first_published_at": "2026-12-08T12:00:01Z",
       "latest_published_at": "2026-12-08T21:46:51Z",
       "total_article_count": 12,
       "total_source_count": 12,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-08-6a57cfc1f11250decb89": {
       "title": "苏翊鸣获国际奥协最佳男子运动员奖 - 中国新闻网",
@@ -2512,7 +2511,7 @@
       "id": "2026-12-08-6a57cfc1f11250decb89",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-09T06:46:06Z",
+      "last_ranked_at": "2026-12-09T07:01:17Z",
       "first_published_at": "2026-12-08T11:30:08Z",
       "latest_published_at": "2026-12-08T15:56:32Z",
       "total_article_count": 6,
@@ -2841,7 +2840,7 @@
       "id": "2026-12-08-f4ffd5dd525121ab2af7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-09T06:46:06Z",
+      "last_ranked_at": "2026-12-09T07:01:17Z",
       "first_published_at": "2026-12-08T13:06:07Z",
       "latest_published_at": "2026-12-08T13:57:05Z",
       "total_article_count": 18,
@@ -3118,5 +3117,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-09T06:46:06Z"
+  "updated_at": "2026-12-09T07:01:17Z"
 }
