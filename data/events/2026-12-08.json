@@ -2595,15 +2595,13 @@
       "published_at": "2026-12-08T13:57:05Z",
       "lang": "en",
       "t": "华尔街在两天的AI售出后,",
-      "source_count": 18,
-      "article_count": 18,
+      "source_count": 15,
+      "article_count": 15,
       "sources": [
         "Boston Herald",
         "Daily Press",
         "Delco Times",
         "Hartford Courant",
-        "Idaho State Journal",
-        "KTVN",
         "Los Angeles Daily News",
         "News-Herald",
         "Orlando Sentinel",
@@ -2612,7 +2610,6 @@
         "The Citizens' Voice",
         "The Mendocino Beacon",
         "The Morning Call",
-        "The Northern Virginia Daily",
         "The Press Democrat",
         "The Standard-Speaker",
         "The Virginian-Pilot"
@@ -2838,7 +2835,7 @@
       "id": "2026-12-08-f4ffd5dd525121ab2af7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-09T13:01:35Z",
+      "last_ranked_at": "2026-12-09T13:16:06Z",
       "first_published_at": "2026-12-08T13:06:07Z",
       "latest_published_at": "2026-12-08T13:57:05Z",
       "total_article_count": 18,
@@ -3115,5 +3112,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-09T13:01:35Z"
+  "updated_at": "2026-12-09T13:16:06Z"
 }
