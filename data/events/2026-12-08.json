@@ -2132,7 +2132,7 @@
       "id": "2026-12-08-55950e7b62789326cddc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T11:46:11Z",
-      "last_ranked_at": "2026-12-09T08:01:29Z",
+      "last_ranked_at": "2026-12-09T08:16:22Z",
       "first_published_at": "2026-12-08T09:15:30Z",
       "latest_published_at": "2026-12-08T10:02:58Z",
       "total_article_count": 4,
@@ -2225,12 +2225,12 @@
       "id": "2026-12-08-ec0098623fc31f24c05a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T12:46:07Z",
-      "last_ranked_at": "2026-12-09T08:01:29Z",
+      "last_ranked_at": "2026-12-09T08:16:22Z",
       "first_published_at": "2026-12-08T08:31:56Z",
       "latest_published_at": "2026-12-08T23:49:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     "2026-12-08-e71a3c13b962c447feb0": {
       "title": "Microsoft president: AI is ‘slipping beyond our control’ - The Hill",
@@ -2244,13 +2244,12 @@
       "published_at": "2026-12-08T16:43:00Z",
       "lang": "en",
       "t": "微软总裁:AI是\"滑雪超出我们控制范围\"-The Hill.",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "6abc Philadelphia",
         "ABC News - Breaking News, Latest News and Videos",
         "ABC13 Houston",
-        "ABC30 Fresno",
         "ABC7 Bay Area",
         "ABC7 Chicago",
         "ABC7 Los Angeles",
@@ -2409,7 +2408,7 @@
       "id": "2026-12-08-e71a3c13b962c447feb0",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-09T08:01:29Z",
+      "last_ranked_at": "2026-12-09T08:16:22Z",
       "first_published_at": "2026-12-08T12:00:01Z",
       "latest_published_at": "2026-12-08T21:46:51Z",
       "total_article_count": 12,
@@ -2513,12 +2512,12 @@
       "id": "2026-12-08-6a57cfc1f11250decb89",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-09T08:01:29Z",
+      "last_ranked_at": "2026-12-09T08:16:22Z",
       "first_published_at": "2026-12-08T11:30:08Z",
       "latest_published_at": "2026-12-08T15:56:32Z",
       "total_article_count": 6,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-08-7a52827312c4c3ae61be": {
       "title": "伊朗称一艘油轮在海塞卜港以北海域爆炸起火 - 新蓝网",
@@ -2842,7 +2841,7 @@
       "id": "2026-12-08-f4ffd5dd525121ab2af7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-09T08:01:29Z",
+      "last_ranked_at": "2026-12-09T08:16:22Z",
       "first_published_at": "2026-12-08T13:06:07Z",
       "latest_published_at": "2026-12-08T13:57:05Z",
       "total_article_count": 18,
@@ -3119,5 +3118,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-09T08:01:29Z"
+  "updated_at": "2026-12-09T08:16:22Z"
 }
