@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:16:12Z",
+  "updated_at": "2026-12-09T16:31:15Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -401,7 +401,7 @@
       "id": "2026-12-09-d9a0fbfe1aa2b28d3fd1",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:16:12Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T19:57:17Z",
       "latest_published_at": "2026-12-09T08:03:45Z",
       "total_article_count": 29,
@@ -533,178 +533,12 @@
       "id": "2026-12-09-2663cdb73fe3c6402cd0",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T19:05:00Z",
       "latest_published_at": "2026-12-08T19:09:37Z",
       "total_article_count": 8,
       "total_source_count": 8,
       "rank": 2
-    },
-    {
-      "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - The Press Democrat",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc1hRdTNEcFRVem9qaC1OU3NjVk5aSDhDZEJndDBPeFVEN1d2NUJCVnRUNzdtX1BHLWFIX1A0YnNQRlUzNVlENFdzZS1sUzlzUUI0LVpTd3YxY3J1LUxEbnZVVFRUYVRubGVBTGtrazNNVkJMNnZHYk1JZFlOYjUyQlhSeC1JZnBxZWc?oc=5",
-      "summary": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ The Press Democrat",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "The Press Democrat",
-      "publisher_url": "https://www.pressdemocrat.com",
-      "country": "US",
-      "published_at": "2026-12-08T16:23:58Z",
-      "lang": "en",
-      "t": "微软总裁加入业界呼吁AI安全护栏,",
-      "source_count": 6,
-      "article_count": 6,
-      "sources": [
-        "Orange County Register",
-        "Orlando Sentinel",
-        "Reading Eagle",
-        "Sun Sentinel",
-        "The Morning Call",
-        "The Press Democrat"
-      ],
-      "articles": [
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - The Press Democrat",
-          "t": "微软总裁加入业界呼吁AI安全护栏,",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc1hRdTNEcFRVem9qaC1OU3NjVk5aSDhDZEJndDBPeFVEN1d2NUJCVnRUNzdtX1BHLWFIX1A0YnNQRlUzNVlENFdzZS1sUzlzUUI0LVpTd3YxY3J1LUxEbnZVVFRUYVRubGVBTGtrazNNVkJMNnZHYk1JZFlOYjUyQlhSeC1JZnBxZWc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.pressdemocrat.com",
-          "published_at": "2026-12-08T16:23:58Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Press Democrat"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - Orlando Sentinel",
-          "t": "微软总裁加入业界,",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORU8xWnpqYXlGeE1mZDZEcHNVYTlRMlNsS2UwTDRtN1l1V19RaU15V29vZE4xZ1BsMkU0Rkd4VVFSTkVWV1hwWVZsd2VJWHhONjU0VlNIZ1FYRnY3TDJWQndnZnp0Q3B6U1dBSVhWZUhHYl8xb2RtU0VyTjlVVEo5OXpjMDgxQ2w2ZVBIRA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.orlandosentinel.com",
-          "published_at": "2026-12-08T16:23:28Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Orlando Sentinel"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - Sun Sentinel",
-          "t": "微软总裁加入业界呼吁AI安全护卫,",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZjQya2g3Y1B5MnRLdU5mMlJ1M2xIcFFPVGVQU0o2azlzV2l5QXVuZ3M3QWZrb2p5SGZuZjU1Qk82SzdXVVZJUHlhbDRXWUJONEJYVTQyVWdoMXFQN2RwODRrRDVhektDTnVYcVVFWDRSYVR5cFhPeV83UXpfVHAzZmZFbVB3dmxk?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.sun-sentinel.com",
-          "published_at": "2026-12-08T16:23:24Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Sun Sentinel"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - The Morning Call",
-          "t": "微软总裁加入业界呼吁AI安全护卫,",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56OGRYNXVpLVRiaXFXMWdVZFA4UjZwd2RxNFNweEhpb3ZEeUtUbzVyOWtMcVBHeVZZeFFjRkc3RkRfbXpXeDB6SmRNNlBseHRoVnhZUHV2OC1fR3VZVDFrMExsWUw2MmI4OGwxNDRTWFpkRzB6MWRFVGJXZm9jQm8?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.mcall.com",
-          "published_at": "2026-12-08T16:23:14Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Morning Call"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - Orange County Register",
-          "t": "微软总裁加入业界呼吁AI安全护栏,",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmRCbVNnZ3lHV2g1OWE1S1NYejZRTnBmcEJ2M0FCWUJYUi1qOElBRVFYd2ZxeTAtYXpKZjJVWkJLWFVGZEpHNTRxTnp3WklwX3BWWGs3UElRbi1wemxZMXFZRmpYckJWYk92UVU1UjVrYW81VHVBa0l6aGJKTFNpVTVwODVWZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.ocregister.com",
-          "published_at": "2026-12-08T16:17:22Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Orange County Register"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges ‘legal limits’ - Reading Eagle",
-          "t": "微软总裁加入业界呼吁AI安全护栏,",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLU5aVGw1M1NmVmVTcTdwbFIycmlQS0FhZ0ZRUDVXLXRXTzQtVmtBcFNMbzJROHVhQURHTm1MMEVvOVN3TkZmTzFGOFJpamxfYjB3akdqZlVRMzJ2cVVZd3AxMFZyUHFXVy04dE9ORzg2ZkRFWkJVdWctY2lhQWV6cGJtX3hDaW5p?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.readingeagle.com",
-          "published_at": "2026-12-08T16:17:22Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Reading Eagle"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits' - WRAL",
-          "t": "微软总裁加入业界呼吁AI安全护栏,",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHRyTGUwQ0U0dXZldDRoQWJkeGVyVEpCN21uVUx3OENTVXBrdFVfQk5hVzF5NzFXd2ZhSXNfT2N0eXdocUlXNGxXWTljQ1BZQTBtaVZDZ1VyMlQwTHpwZkFnWWlMTUptdm5mMlRUMG9HcV9uRmRHNHFYQXZWcURjLXRsOGFDYktqYzVHaURIWkIwQzFDalFZX3hGaGhDVWxrU3NOWHZOYnduQjZXN1RzYm1jVVhCSnJTdnZUZEpLeDVWdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wral.com",
-          "published_at": "2026-12-08T16:11:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WRAL"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits' - KTVN",
-          "t": "微软总裁加入业界呼吁AI安全护栏,",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZkpUN01BQ3dNSWUzMXFVeVAzcDBuZVNLRTZuZG1ua3hDZ1kyYkppdXNBRUVtM2pnODBjd1dUNGtaU2RSaWF3SEV5RzRjZ2V4MnQtVHU0QkdNR0JvWGFhcWQyZzFaOVJ4OXdLa1dWbkxzVGhqWjFpeUF6dlIyQUxYTkdsT0pPQ0xidlBDanJnU3h4X0RsOG9vb293Y3pXOWVhc2xZX3RSUTVGRXNHd1dmbkNYWkE1RGxlQUpYdGh5M1pHdVZLWmdpZUU1YWRPUXFwb2t4UXNaZEJQZ3JmWUZ3a3dPVmlTSW1USE55ZlNnOGNFcHM0LU9tSnQ1TC1LNkRleXZBNQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.2news.com",
-          "published_at": "2026-12-08T16:05:55Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KTVN"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits' - WSLS",
-          "t": "微软总裁加入业界呼吁AI安全护栏 并敦促\"法律限制\" - WSLS",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGg3bkptWHg1MGphYXoyNlRmNkNUaWE3djBmQ1o5QUF3ejYyT3ZUYmZibFdNaXNKVWJ3bU53U014dHRlakY0a2I3ZTBkcUhYSEJ5XzItQnFlbmowZk9faWJjOGszQ3VYN3JrcUJaSnFTblRnbFZyRXhlOE5heHRYc0NjN1ZncHpsenhJandQVHZ3cHM4cEFrRFVrMlhSb0lSSEdyLXJDTVlzbGc4TjM0S0o1NGdNRW0yNG9TR3pjbDFtVmJUUG0xcFdn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wsls.com",
-          "published_at": "2026-12-08T16:05:54Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSLS"
-        },
-        {
-          "title": "Microsoft President Joins Industry Calls for AI Safety Guardrails and Urges 'Legal Limits' - U.S. News & World Report",
-          "t": "微软总裁加盟产业呼吁AI安全卫士并催促\"法律限制\"-美国新闻与世界报道.",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZF9UVC1BZDRFNHd5OGt5OWpsNi1ObGsybEV5UGFJcXRMcU1nYVJZNXdYazJSMFBjc0dSREZXZkt3WEsxNU1QZnA5UmFhc2R5Zlg4UWo1OGZVVkpWdzRMbDA5eDdtMG9wbzY2MHV1bWF6WWdBZ0NJNTJiQzdrdEJDVjFhWmdNTThqUS1NcE1HR1ZXWkJoYllFN1RGd0pWTDJ5S05rQWhiNUg0cHZid3BQY3pDdHF6b0g4akFvTndiaEQwR0VIS09rODBrMXBleGFsZmdxTkZPNmdMZXI5U0E?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.usnews.com",
-          "published_at": "2026-12-08T16:05:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "U.S. News & World Report"
-        },
-        {
-          "title": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits' - Audacy",
-          "t": "微软总裁加入业界呼吁AI安全护栏,",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZTNpc1ZVNUFMQWRSOHdTZWtQNUY3ejZReWpEeGtYa05fQnFNTzRWaFNjQkN6a2NUUk5NdzA5cm9qVm0zTHRUMjVlM0JaOUJsQXF1ZHgyaWZ6aXZRNWd3bHhlS1pzcmxGVnBmM3BibUhHRk5XR3B1elRZbzlfX0xzQzhBWGdMLTRZamFzX1huSzVGeXNFTXFGbl83Qkx3NDhSQnhlNXpGZ2tsVkthYThSVHFnTko1bFQzeXVnaXpWdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.audacy.com",
-          "published_at": "2026-12-08T16:05:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Audacy"
-        }
-      ],
-      "id": "2026-12-09-a23ccac5423f57546dd0",
-      "detail_path": "data/events/2026-12-09.json",
-      "first_seen_at": "2026-12-08T17:31:18Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
-      "first_published_at": "2026-12-08T16:05:00Z",
-      "latest_published_at": "2026-12-08T16:23:58Z",
-      "total_article_count": 11,
-      "total_source_count": 11,
-      "rank": 3
     },
     {
       "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好 - 中华人民共和国最高人民法院",
@@ -792,12 +626,12 @@
       "id": "2026-12-09-e516646e783871841555",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T10:31:33Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T22:24:49Z",
       "latest_published_at": "2026-12-09T09:04:55Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "美国白宫通讯主任张振熙宣布将离职- 环球新闻 - 东南网",
@@ -897,12 +731,12 @@
       "id": "2026-12-09-e640d3506e58ba3352fd",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T06:31:29Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T23:17:55Z",
       "latest_published_at": "2026-12-09T07:58:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - The Globe and Mail",
@@ -990,12 +824,12 @@
       "id": "2026-12-09-3815702ffb5eb319ef46",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T19:31:17Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T18:46:01Z",
       "latest_published_at": "2026-12-09T02:49:08Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, poll finds - The Detroit News",
@@ -1070,12 +904,12 @@
       "id": "2026-12-09-2bea9b3b6d171f648d79",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:16:22Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-09T11:16:00Z",
       "latest_published_at": "2026-12-09T13:11:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》 - 观察者网",
@@ -1150,12 +984,12 @@
       "id": "2026-12-09-a7859c447c9d8195a86c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:16:22Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-09T10:00:43Z",
       "latest_published_at": "2026-12-09T10:55:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑 - 中国科技网",
@@ -1230,12 +1064,12 @@
       "id": "2026-12-09-a11522e4d3f4fe8308e9",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:01:38Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-09T09:04:00Z",
       "latest_published_at": "2026-12-09T09:53:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "以色列议会拟于10日对新政府进行信任投票 - 新华网客户端",
@@ -1334,12 +1168,12 @@
       "id": "2026-12-09-dbd2e476d917aad7f7e4",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T09:16:20Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-09T07:14:09Z",
       "latest_published_at": "2026-12-09T09:33:14Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "第三届世界闽南语青年歌手大赛总决赛圆满落幕 - 中新网福建",
@@ -1414,12 +1248,12 @@
       "id": "2026-12-10-1b14a8e78f4233ece6b3",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T16:01:38Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T22:10:17Z",
       "latest_published_at": "2026-12-09T08:10:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "以科技创新拓展新质生产力发展广阔空间 - 新华网",
@@ -1494,12 +1328,12 @@
       "id": "2026-12-09-d1574e74eb49e635499f",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T02:31:20Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-09T01:06:55Z",
       "latest_published_at": "2026-12-09T07:09:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17 - The Globe and Mail",
@@ -1574,12 +1408,12 @@
       "id": "2026-12-09-a6bf8424bb64f89a6744",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T23:16:15Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T22:30:01Z",
       "latest_published_at": "2026-12-08T22:56:54Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦 - 京报网",
@@ -1654,12 +1488,12 @@
       "id": "2026-12-09-9ef9cf0f65a862cf612b",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:16:21Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T18:12:01Z",
       "latest_published_at": "2026-12-08T22:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "NSA says it isn't slowing AI after reports it asked labs to pause code-breaking research - KXXV",
@@ -1734,12 +1568,12 @@
       "id": "2026-12-09-3231182ca01a03ac6039",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T22:01:28Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T20:26:32Z",
       "latest_published_at": "2026-12-08T20:26:32Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - The Globe and Mail",
@@ -1814,104 +1648,12 @@
       "id": "2026-12-09-b2b5a2305e6dc356966c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-08T20:01:39Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T18:15:01Z",
       "latest_published_at": "2026-12-08T18:41:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
-    },
-    {
-      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTExeFhHV0VMSnNtazhyd3ZPa0hpNDdfcFNDdWJkbFRuRm1Qc21Rd0l0eEhXWWdQODRoLUpCMERZM0VDdE55OVBTWWxxb0tPZUNHRjNpN3l0bU5wb1ppUFhhRWtPU1B3SDNEYmMzMnBGLWRCN3FwTnliWEZVUEMwcEE3ZDRuN25uanZtTlE5SGREMEh5ZVNqdDFFTVdyMlNxdG00ak1lekFoUjNBWWNTellRdHRhVTY5VHBzbDdNOUJGdWZLQ3N3UENxbEZaT2xn?oc=5",
-      "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges PBS",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "PBS",
-      "publisher_url": "https://www.pbs.org",
-      "country": "US",
-      "published_at": "2026-12-08T17:11:49Z",
-      "lang": "en",
-      "t": "中国CEO代表兆高速将Nvidia AI芯片转移到中国 美国起诉指控 - PBS",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "Boston Herald",
-        "New York Daily News",
-        "PBS",
-        "The Denver Post"
-      ],
-      "articles": [
-        {
-          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - PBS",
-          "t": "中国CEO代表兆高速将Nvidia AI芯片转移到中国 美国起诉指控 - PBS",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTExeFhHV0VMSnNtazhyd3ZPa0hpNDdfcFNDdWJkbFRuRm1Qc21Rd0l0eEhXWWdQODRoLUpCMERZM0VDdE55OVBTWWxxb0tPZUNHRjNpN3l0bU5wb1ppUFhhRWtPU1B3SDNEYmMzMnBGLWRCN3FwTnliWEZVUEMwcEE3ZDRuN25uanZtTlE5SGREMEh5ZVNqdDFFTVdyMlNxdG00ak1lekFoUjNBWWNTellRdHRhVTY5VHBzbDdNOUJGdWZLQ3N3UENxbEZaT2xn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.pbs.org",
-          "published_at": "2026-12-08T17:11:49Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "PBS"
-        },
-        {
-          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - Boston Herald",
-          "t": "中国首席执行官代表兆高速将Nvidia AI芯片转移到中国 美国起诉指控 - 波士顿先驱报",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1weVR4MHladmRqUUNwMHowclhnRHZqQlRSajM1dE5PeXdCYjBKVHAzMGItOGprUi1oTlMwOVRxSnI5UWFQV21zaG9WcHpiclluSjJfdjRJN0N3akNfMENIUzhpcnJnQ3pQT1l3dS05YjA1bnRZT3hzak1RNDg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bostonherald.com",
-          "published_at": "2026-12-08T16:22:30Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Boston Herald"
-        },
-        {
-          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - New York Daily News",
-          "t": "中国CEO代表兆速将Nvidia AI芯片转移到中国 美国起诉指控 - 纽约每日新闻",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DOFN4SUN4bHA3WUd5YnhCbjNTN1R3X1pBM204dW5SR2dyR3BTYjdSZ1BDbkhwUFpXTTlQeGpBVFdCMXlYZHR4c2cxUEFqVU1QZWlnMkI2eGJZdzdNdVVCa2oxRk1RcUsxXzZSa3lPT0ZYbVdjTFJkOUQ0RQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nydailynews.com",
-          "published_at": "2026-12-08T16:17:27Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "New York Daily News"
-        },
-        {
-          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - The Denver Post",
-          "t": "中国首席执行官代表兆高速将Nvidia AI芯片转移到了中国 美国起诉指控 - 丹佛邮报",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hcl9vZ3d4RUhhcjNjWWZHTkoxMFRlcVJHMm5QaHJNcmN1d3Mza0NVb3U0bEJ5cXpVYjByVHZTei05QjBUNmwtREhJb0t0eGl1dThCTkpXcF9jNFhsLWFxOUNCcjNpT0N5bmNfaHc1MnpSWHQ3Q2lqS1hn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.denverpost.com",
-          "published_at": "2026-12-08T16:17:27Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Denver Post"
-        },
-        {
-          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - WSLS",
-          "t": "中国首席执行官代表兆速将Nvidia AI芯片转移到了中国,美国起诉书指称 - WSLS",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFZaSWMyWlJVWkp2YzJ3QVY0MklXanZQbWgwRlo4QnVQUmJWdHF0N1BiMTFTNEx5Rk1tUjNSV2EyZDZhMkRFRHowUVBCaFBxd2p1QkxoREExSmtnanBCajNfakVORlVwNVEteFBSTlEtTHM2WFJLQ0JTSWZzWDViTm5BYTR3S0tkRF83cEw5YmlSVS1MbUM3dFk1NWFJWFJPMjV5NEpLR2QyVGstRFlHVUVCMGJURzBVZ1h1YmU2UWcwTnBLSmpYWDRVUEdjZEl0LVhZTVRoSQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wsls.com",
-          "published_at": "2026-12-08T16:05:10Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSLS"
-        }
-      ],
-      "id": "2026-12-09-6107e8f92593d7160fb8",
-      "detail_path": "data/events/2026-12-09.json",
-      "first_seen_at": "2026-12-08T16:46:06Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
-      "first_published_at": "2026-12-08T16:05:10Z",
-      "latest_published_at": "2026-12-08T17:11:49Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 17
+      "rank": 15
     },
     {
       "title": "俳優の北村総一朗さん死去、91歳 「踊る大捜査線」などに出演 - 朝日新聞",
@@ -1985,10 +1727,144 @@
       "id": "2026-12-09-bb8721eb97e7d339f65d",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T14:16:13Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-09T12:00:01Z",
       "latest_published_at": "2026-12-09T13:14:12Z",
       "total_article_count": 4,
+      "total_source_count": 3,
+      "rank": 16
+    },
+    {
+      "title": "以色列正直党与犹太宗教政党签署联合执政协议 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQajRHRWx3WVI2eGlOZURJZXVwWF9SUGJOMHFCYkhTSjk1RlI5S05NZi1DMUNWZ3lQWGlKbHIwZ19IM2dvTndnbWxRN2ZQdUFLZjlvVDJJajZYZFc4Yk1QdVU5TEVtWTdyUEphaWRpaWIzb2tuWmtDYjdhb0xMTmZsR3pyQ2JIUFlXT0doYXV4dURvd2pMcElpcVlR?oc=5",
+      "summary": "以色列正直党与犹太宗教政党签署联合执政协议 新华网客户端 艾森科特面临上台表决内塔尼亚胡全力阻拦--国际 人民网 内塔尼亚胡或明天离任，以高官爆料特朗普曾要求埃森科特推迟就任 凤凰网 以媒曝特朗普拒接内塔尼亚胡电话 新华网 最后关头 埃森科特宣布成功组建以色列政府 组阁谈判却未停止 Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-09T15:33:33Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "新华网",
+        "新华网客户端",
+        "紫牛新闻"
+      ],
+      "articles": [
+        {
+          "title": "以色列正直党与犹太宗教政党签署联合执政协议 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQajRHRWx3WVI2eGlOZURJZXVwWF9SUGJOMHFCYkhTSjk1RlI5S05NZi1DMUNWZ3lQWGlKbHIwZ19IM2dvTndnbWxRN2ZQdUFLZjlvVDJJajZYZFc4Yk1QdVU5TEVtWTdyUEphaWRpaWIzb2tuWmtDYjdhb0xMTmZsR3pyQ2JIUFlXT0doYXV4dURvd2pMcElpcVlR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-09T15:33:33Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "以色列正直党与犹太宗教政党签署联合执政协议 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JLUZ6aDQ5dUcyMm15dGNHWWlCSXY1ZHZuc2pSdnpLRWk3clNrcmNZODRNWk5tTnhyekdSclNDaEZjMHdaSmVjdlVfOWNVRURPVnpHSDhJa0h1UUQxd2U3VVVPRE9tcGRiNVZ6WGZlbWk4NjhIRVpr?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-09T15:25:49Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "以色列正直党与犹太宗教政党签署联合执政协议 - 紫牛新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wWE5DeTFOWnpseFM1Z0Q1NkpLZTUzX29rNjNTM0liakgwcHBsNkllU1J6UmRIM2t3NlprbDFMaFpqekJqMEtncUcyYjZYYXlKZHltVk9NNG0xRk1WVmF2RVlCRzlDdmtYTXc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.yzwb.net",
+          "published_at": "2026-12-09T13:36:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "紫牛新闻"
+        }
+      ],
+      "id": "2026-12-10-46013d4832d0d133e093",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-09T16:31:15Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
+      "first_published_at": "2026-12-09T13:36:00Z",
+      "latest_published_at": "2026-12-09T15:33:33Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
+    },
+    {
+      "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - TMCnet",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUWxwMGVFZEdEbUJ4OXhmd1VzcHZQUld1QUFmRnd4bHhOdVlaTGNVSk1BQXhRRkd3cjAwNy1mQ3lSbmdXUTQ0RmthRnhFM0VyOEtZQklmeFFIQ3RoUE5fQzRNaTQwVDc0SXdkejI0dUtoZTFzcEY5WVJhSTZmSmhIaXZQamFicGdMdUlVY2dBRlJKUEJIU2JXN2NTeFd1OTZQM1pkeVNwdXNSZHlaNEZKUGJzWEl4eTJk?oc=5",
+      "summary": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA TMCnet",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "TMCnet",
+      "publisher_url": "https://www.tmcnet.com",
+      "country": "US",
+      "published_at": "2026-12-09T15:25:45Z",
+      "lang": "en",
+      "t": "全球清洁能源局弗拉梅利特分局加入NIST人工智能联盟 CRADA-TMCnet",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Morningstar",
+        "PR Newswire",
+        "TMCnet"
+      ],
+      "articles": [
+        {
+          "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - TMCnet",
+          "t": "全球清洁能源局弗拉梅利特分局加入NIST人工智能联盟 CRADA-TMCnet",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUWxwMGVFZEdEbUJ4OXhmd1VzcHZQUld1QUFmRnd4bHhOdVlaTGNVSk1BQXhRRkd3cjAwNy1mQ3lSbmdXUTQ0RmthRnhFM0VyOEtZQklmeFFIQ3RoUE5fQzRNaTQwVDc0SXdkejI0dUtoZTFzcEY5WVJhSTZmSmhIaXZQamFicGdMdUlVY2dBRlJKUEJIU2JXN2NTeFd1OTZQM1pkeVNwdXNSZHlaNEZKUGJzWEl4eTJk?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.tmcnet.com",
+          "published_at": "2026-12-09T15:25:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "TMCnet"
+        },
+        {
+          "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - PR Newswire",
+          "t": "Global Clean Energy's Flamelit Division 加入 NIST 人工智能联盟 CRADA-PR新闻网",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVY4cW9wcFVhWUc3LWNERnBxNk9jb3d0aURadUZZRjRscGloT1hrSGVKd2ltbVV1Wmxoa08zY1hFNEJEYmFsMks5VmdLMU1nVFRqYWVwNmM4c2ZrT3ppMnRQdmkzM2kzVS11SnVscGhqanIxZ3NCRzY1ekhTaWhueW1HTTRZOFQ0YlZ5SHhCMnRoeVY0dXkzSVpoczJkektlU0RnamVzUDhVemZwRldzbG4xNnEyS09JRmVCTWQ2a1NNZ2hmZ0tVeVdSQzhSenh4Skh5elFwYjhySEwtQkRpVWtCcEh3V3M?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.prnewswire.com",
+          "published_at": "2026-12-09T14:30:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PR Newswire"
+        },
+        {
+          "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - Morningstar",
+          "t": "全球清洁能源局弗拉梅利特分局加入NIST人工智能联盟 CRADA-晨星",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSm1zVGJDWjJybF9NV3F5OXRSSXFZQmNHRF8xd1JuR3plOGlWMzBaM21sd1c0WXlZbWdCRGdta3h2cktWZVpWbUthVkVsTlFLczZrSl85TTdSMUVBU09kM3ZJRE9DV2djdDdiYk1kcml0Z2ZENFJSaENOc0VJUHFFZDR0ZktXWUhTdDJBZkNWT1lnLVFJQmlDNnBfYTdfUTNoc3EzRkt0RmpraEZWR2Y4T2JvQjI4UWJfcEhpTzJteHdHaTJwQV9HTGxFY3ZISlplSlRXeWc4UkpBYmpHeDFMaWkxU2FpV294SElhRnJn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.morningstar.com",
+          "published_at": "2026-12-09T14:30:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Morningstar"
+        }
+      ],
+      "id": "2026-12-10-cd2096311057069f2b0e",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-09T16:31:15Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
+      "first_published_at": "2026-12-09T14:30:00Z",
+      "latest_published_at": "2026-12-09T15:25:45Z",
+      "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     },
@@ -2052,7 +1928,7 @@
       "id": "2026-12-09-469dd48496485ad13056",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T15:46:25Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-09T11:24:53Z",
       "latest_published_at": "2026-12-09T14:08:28Z",
       "total_article_count": 3,
@@ -2131,7 +2007,7 @@
       "id": "2026-12-09-020b9cbf4e48c5186d09",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T09:16:20Z",
-      "last_ranked_at": "2026-12-09T16:16:12Z",
+      "last_ranked_at": "2026-12-09T16:31:15Z",
       "first_published_at": "2026-12-08T14:25:21Z",
       "latest_published_at": "2026-12-09T14:05:00Z",
       "total_article_count": 4,
