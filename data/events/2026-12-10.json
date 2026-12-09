@@ -142,12 +142,12 @@
       "id": "2026-12-10-46013d4832d0d133e093",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T16:31:15Z",
-      "last_ranked_at": "2026-12-09T23:31:26Z",
+      "last_ranked_at": "2026-12-09T23:46:11Z",
       "first_published_at": "2026-12-09T13:36:00Z",
       "latest_published_at": "2026-12-09T15:33:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-10-cd2096311057069f2b0e": {
       "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - TMCnet",
@@ -209,12 +209,12 @@
       "id": "2026-12-10-cd2096311057069f2b0e",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T16:31:15Z",
-      "last_ranked_at": "2026-12-09T23:31:26Z",
+      "last_ranked_at": "2026-12-09T23:46:11Z",
       "first_published_at": "2026-12-09T14:30:00Z",
       "latest_published_at": "2026-12-09T15:25:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-10-092c9f70c27d4f4c4817": {
       "title": "Several US bishops protest legal 'personhood' for AI, as tech titans offer human-centered AI principles - National Catholic Reporter",
@@ -410,12 +410,12 @@
       "id": "2026-12-10-e0bc5650e9eafbf57f2f",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T18:16:21Z",
-      "last_ranked_at": "2026-12-09T23:31:26Z",
+      "last_ranked_at": "2026-12-09T23:46:11Z",
       "first_published_at": "2026-12-09T16:19:00Z",
       "latest_published_at": "2026-12-09T16:19:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-10-2a12583d463758f61690": {
       "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
@@ -478,12 +478,12 @@
       "id": "2026-12-10-2a12583d463758f61690",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T20:46:21Z",
-      "last_ranked_at": "2026-12-09T23:31:26Z",
+      "last_ranked_at": "2026-12-09T23:46:11Z",
       "first_published_at": "2026-12-09T09:10:04Z",
       "latest_published_at": "2026-12-09T19:54:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-10-36df18ff7eec6fcd1da0": {
       "title": "相关人士：“允许运进核武器”已被写入日本安保战略草案 - 大河财立方",
@@ -545,12 +545,12 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-09T23:31:26Z",
+      "last_ranked_at": "2026-12-09T23:46:11Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-09T17:00:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     "2026-12-10-dd54d6539e64b1912f70": {
       "title": "Fears over AI's ability to break encryption intensify calls for regulation - WBFF",
@@ -564,10 +564,11 @@
       "published_at": "2026-12-09T22:13:42Z",
       "lang": "en",
       "t": "对AI破解加密能力的担忧强化了监管呼吁-WBFF.",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "KATV",
+        "KTUL",
         "WBFF",
         "WEAR-TV",
         "WPDE",
@@ -597,6 +598,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WSET"
+        },
+        {
+          "title": "Fears over AI's ability to break encryption intensify calls for regulation - KTUL",
+          "t": "对AI破解加密能力的担忧强化了监管呼吁 - KTUL",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOREl2X2hDQ3JqaXFNd01Lc0ZJbXk0dVUxVVhLdlo2WDZhODZrQXBkaklRSzNCV3dyTUZ3STZTMlRma2pzdV9DQlVzUjNCeFNXclhRQVB6OW1adWNGLTVidlZKUGNHUGdheFp3LXNfako4cjIwSlBOLXMyemRxcE1zbnRWNlJHUVl6djh6dWxzOHVSQkppcF9zNHl2RzZoREZQNFFTMGd1YjI4LW53MkVTWUozdS1uNHZFTjlvRGJMTnNIVFJvanl3RlJUUmJ3eXRzM0NfVEhkWlRtOVM1c2NCRlpyc1NvOFVNLWZQbDlMMHlyelFmb2ptdHZJVGQ3TzMwYmhoZmU3QnBFN00xam95SEhNa3ltSWJ0Z2tn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://ktul.com",
+          "published_at": "2026-12-09T22:11:29Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KTUL"
         },
         {
           "title": "Fears over AI's ability to break encryption intensify calls for regulation - KATV",
@@ -638,13 +651,13 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-09T23:31:26Z",
+      "last_ranked_at": "2026-12-09T23:46:11Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-09T22:13:42Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
+      "total_article_count": 6,
+      "total_source_count": 6,
       "rank": 1
     }
   },
-  "updated_at": "2026-12-09T23:31:26Z"
+  "updated_at": "2026-12-09T23:46:11Z"
 }
