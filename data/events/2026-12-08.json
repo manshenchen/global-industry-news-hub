@@ -2407,7 +2407,7 @@
       "id": "2026-12-08-e71a3c13b962c447feb0",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-09T11:16:16Z",
+      "last_ranked_at": "2026-12-09T11:31:32Z",
       "first_published_at": "2026-12-08T12:00:01Z",
       "latest_published_at": "2026-12-08T21:46:51Z",
       "total_article_count": 12,
@@ -2427,7 +2427,7 @@
       "lang": "zh",
       "t": "",
       "source_count": 4,
-      "article_count": 6,
+      "article_count": 4,
       "sources": [
         "Shangbao Indonesia",
         "中国新闻网",
@@ -2511,12 +2511,12 @@
       "id": "2026-12-08-6a57cfc1f11250decb89",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-09T11:16:16Z",
+      "last_ranked_at": "2026-12-09T11:31:32Z",
       "first_published_at": "2026-12-08T11:30:08Z",
       "latest_published_at": "2026-12-08T15:56:32Z",
       "total_article_count": 6,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 16
     },
     "2026-12-08-7a52827312c4c3ae61be": {
       "title": "伊朗称一艘油轮在海塞卜港以北海域爆炸起火 - 新蓝网",
@@ -2840,7 +2840,7 @@
       "id": "2026-12-08-f4ffd5dd525121ab2af7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-09T11:16:16Z",
+      "last_ranked_at": "2026-12-09T11:31:32Z",
       "first_published_at": "2026-12-08T13:06:07Z",
       "latest_published_at": "2026-12-08T13:57:05Z",
       "total_article_count": 18,
@@ -3117,5 +3117,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-09T11:16:16Z"
+  "updated_at": "2026-12-09T11:31:32Z"
 }
