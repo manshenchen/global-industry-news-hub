@@ -1658,7 +1658,7 @@
       "id": "2026-12-08-bc73a75176e5e83171f9",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-09T01:01:22Z",
+      "last_ranked_at": "2026-12-09T01:16:07Z",
       "first_published_at": "2026-12-08T05:10:00Z",
       "latest_published_at": "2026-12-08T10:24:00Z",
       "total_article_count": 8,
@@ -1749,8 +1749,8 @@
       "sources": [
         "ThePaper.cn",
         "yunnan.cn",
-        "新华网",
-        "新华网客户端"
+        "新华网客户端",
+        "新湖南"
       ],
       "articles": [
         {
@@ -1776,6 +1776,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "女足世界杯抽签分档确定，中国队位列第三档 - 新湖南",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43WThsVkhRdWktWjBCUng4UzR1OFFhdXpyZDI2NkEwVFNrWmZUbWQ3dFVwYTBGcW5HcjhYbFFuTE13QzZzbkVPN2FlQnVldXBNeUttdGtKcVowR2JOc1hB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.voc.com.cn",
+          "published_at": "2026-12-08T01:42:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新湖南"
         },
         {
           "title": "女足世界杯抽签分档确定 中国队位列第三档 - 新华网客户端",
@@ -1805,12 +1817,12 @@
       "id": "2026-12-08-8ae33c77b982700ca025",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T07:16:14Z",
-      "last_ranked_at": "2026-12-09T01:01:22Z",
+      "last_ranked_at": "2026-12-09T01:16:07Z",
       "first_published_at": "2026-12-08T01:10:00Z",
       "latest_published_at": "2026-12-08T08:11:56Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 19
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 20
     },
     "2026-12-08-9bccc9e7127d622e2adb": {
       "title": "尼日利亚宣布本轮埃博拉疫情结束 - 中国新闻网",
@@ -2123,23 +2135,23 @@
       "id": "2026-12-08-55950e7b62789326cddc",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T11:46:11Z",
-      "last_ranked_at": "2026-12-09T01:01:22Z",
+      "last_ranked_at": "2026-12-09T01:16:07Z",
       "first_published_at": "2026-12-08T09:15:30Z",
       "latest_published_at": "2026-12-08T10:02:58Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-08-ec0098623fc31f24c05a": {
-      "title": "习近平会见波兰总理图斯克 - 人民网",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yc01XODBVd05RWnktVXZmYWVZWmNxd3Z5cHl3dVVkSnZjZ2swNzVNVnlDOHB3dm54YkFQdG9yMFlTNWhPdGJ1cW1uWGJoWDd0YjlXTXotNmVnVzB1Zy1HcUljNVRDRm9aR3lzRkE5MA?oc=5",
-      "summary": "习近平会见波兰总理图斯克 人民网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "习近平会见波兰总理图斯克 - 中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TamZvN1dxaVEtR1lHZHYtV2R0cTRyX2luMk44X0JkMi05TzRJY1p3Vm5zcEVHZUFzcWFvMlh4NlJ6SzdjdUhzS0pEOVFmMUVSWUplcEdKZ1ZWSDZ0ajZwSThFc0pvOEFJZWc?oc=5",
+      "summary": "习近平会见波兰总理图斯克 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "人民网",
-      "publisher_url": "http://politics.people.com.cn",
+      "publisher": "中国共产党新闻网",
+      "publisher_url": "http://cpc.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-08T22:07:00Z",
+      "published_at": "2026-12-08T23:49:00Z",
       "lang": "zh",
       "t": "",
       "source_count": 5,
@@ -2152,6 +2164,18 @@
         "新华网"
       ],
       "articles": [
+        {
+          "title": "习近平会见波兰总理图斯克 - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TamZvN1dxaVEtR1lHZHYtV2R0cTRyX2luMk44X0JkMi05TzRJY1p3Vm5zcEVHZUFzcWFvMlh4NlJ6SzdjdUhzS0pEOVFmMUVSWUplcEdKZ1ZWSDZ0ajZwSThFc0pvOEFJZWc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-08T23:49:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国共产党新闻网"
+        },
         {
           "title": "习近平会见波兰总理图斯克 - 人民网",
           "t": "",
@@ -2175,18 +2199,6 @@
           "country": "CN",
           "category": "头条",
           "publisher": "中华人民共和国司法部"
-        },
-        {
-          "title": "习近平会见波兰总理图斯克 - 中国共产党新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mblEtMS04QW1JT1dycXlVWHhYS3JsNzVaXzUyaXhZLVVHS0paZzhMaE92TjF0Z1JDY1d1R2ZLU0didjJraXJheHpoQVBEOVZ6U0tfU2hNMHgwaldZanRzdmJpaE9jdElpWEE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://cpc.people.com.cn",
-          "published_at": "2026-12-08T10:59:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国共产党新闻网"
         },
         {
           "title": "习近平会见波兰总理图斯克 - 新华网",
@@ -2216,9 +2228,9 @@
       "id": "2026-12-08-ec0098623fc31f24c05a",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T12:46:07Z",
-      "last_ranked_at": "2026-12-09T01:01:22Z",
+      "last_ranked_at": "2026-12-09T01:16:07Z",
       "first_published_at": "2026-12-08T08:31:56Z",
-      "latest_published_at": "2026-12-08T22:07:00Z",
+      "latest_published_at": "2026-12-08T23:49:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 7
@@ -2399,7 +2411,7 @@
       "id": "2026-12-08-e71a3c13b962c447feb0",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-09T01:01:22Z",
+      "last_ranked_at": "2026-12-09T01:16:07Z",
       "first_published_at": "2026-12-08T12:00:01Z",
       "latest_published_at": "2026-12-08T21:46:51Z",
       "total_article_count": 12,
@@ -2503,7 +2515,7 @@
       "id": "2026-12-08-6a57cfc1f11250decb89",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:01:23Z",
-      "last_ranked_at": "2026-12-09T01:01:22Z",
+      "last_ranked_at": "2026-12-09T01:16:07Z",
       "first_published_at": "2026-12-08T11:30:08Z",
       "latest_published_at": "2026-12-08T15:56:32Z",
       "total_article_count": 6,
@@ -2832,7 +2844,7 @@
       "id": "2026-12-08-f4ffd5dd525121ab2af7",
       "detail_path": "data/events/2026-12-08.json",
       "first_seen_at": "2026-12-08T13:25:00Z",
-      "last_ranked_at": "2026-12-09T01:01:22Z",
+      "last_ranked_at": "2026-12-09T01:16:07Z",
       "first_published_at": "2026-12-08T13:06:07Z",
       "latest_published_at": "2026-12-08T13:57:05Z",
       "total_article_count": 18,
@@ -3109,5 +3121,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-09T01:01:22Z"
+  "updated_at": "2026-12-09T01:16:07Z"
 }
