@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T22:31:22Z",
+  "updated_at": "2026-12-09T22:46:11Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,7 +89,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-09T22:13:42Z",
       "total_article_count": 5,
@@ -194,7 +194,7 @@
       "id": "2026-12-09-020b9cbf4e48c5186d09",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T09:16:20Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-08T14:25:21Z",
       "latest_published_at": "2026-12-09T14:29:58Z",
       "total_article_count": 6,
@@ -299,7 +299,7 @@
       "id": "2026-12-09-e640d3506e58ba3352fd",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T06:31:29Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-08T23:17:55Z",
       "latest_published_at": "2026-12-09T07:58:00Z",
       "total_article_count": 6,
@@ -379,12 +379,92 @@
       "id": "2026-12-09-2bea9b3b6d171f648d79",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:16:22Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T11:16:00Z",
       "latest_published_at": "2026-12-09T13:11:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 4
+    },
+    {
+      "title": "国台办：“中餐”申遗成功，两岸同胞与有荣焉 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13RzFZY0VsOThyeWxId0dnRURRc19JTHM1WXpSUld6b25NUFpMTXlNRHZBQTV2QjNIejhZVzdQNUQ3NVBqaVJqWU1RSkRVWkR5bXVlYXU3SkNkeDlwMlhTOGZpTW50WkFKUW5VZ3hyVEw2ckswaEtXYV9IYw?oc=5",
+      "summary": "国台办：“中餐”申遗成功，两岸同胞与有荣焉 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-09T12:09:47Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "中国侨网",
+        "凤凰网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "国台办：“中餐”申遗成功，两岸同胞与有荣焉 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13RzFZY0VsOThyeWxId0dnRURRc19JTHM1WXpSUld6b25NUFpMTXlNRHZBQTV2QjNIejhZVzdQNUQ3NVBqaVJqWU1RSkRVWkR5bXVlYXU3SkNkeDlwMlhTOGZpTW50WkFKUW5VZ3hyVEw2ckswaEtXYV9IYw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-09T12:09:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "国台办：“中餐”申遗成功是两岸同胞与有荣焉的事 - 凤凰网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LSGFYTGVqMjhpQjhpUWcybDlVVzZldEZQM2RGUUNOd1pVN2FqT2RIQ0RyMTVnWkxuaW8zSkRDUTdmdWZzNHAwM0l0T0g?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.ifeng.com",
+          "published_at": "2026-12-09T08:19:50Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "凤凰网"
+        },
+        {
+          "title": "国台办：中餐申遗成功两岸同胞与有荣焉 - 中国侨网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MSkkwa1ZxMy1rUTZIMG5lclZGV0E0NEdvM1hMWmIwSlZXZFNZRjNNQTZteVN4T25jSDlieWRWTXI0R1dLZzgwV1FHb0xDR2sxV3EtUHdUNUVhMGNvWkhzSHk2S1Y?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinaqw.com",
+          "published_at": "2026-12-09T06:30:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国侨网"
+        },
+        {
+          "title": "国台办：“中餐”申遗成功是两岸同胞与有荣焉的事 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nZHRUajdQYW9YZEg2dTRTd0doS3FWZF9hT1EtOGdkMWFqMmZoZjZLUTFCME95MGpmcmMwNVpJUHdjUUlMLU1SNFRGNUNEQ1F1Rkg3RmpRb0pjd3FxSDJvYw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-09T02:45:52Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-09-fef78a8a1bad633c8d3a",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-09T12:31:33Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
+      "first_published_at": "2026-12-09T02:45:52Z",
+      "latest_published_at": "2026-12-09T12:09:47Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     {
       "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》 - 观察者网",
@@ -459,12 +539,12 @@
       "id": "2026-12-09-a7859c447c9d8195a86c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:16:22Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T10:00:43Z",
       "latest_published_at": "2026-12-09T10:55:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "财政部在香港成功发行2026年第六期90亿元人民币国债 - 粤港澳大湾区门户网",
@@ -539,12 +619,12 @@
       "id": "2026-12-09-76feb1fbb51a3b1c28b6",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T10:46:12Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T08:00:43Z",
       "latest_published_at": "2026-12-09T10:35:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑 - 中国科技网",
@@ -619,12 +699,12 @@
       "id": "2026-12-09-a11522e4d3f4fe8308e9",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:01:38Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T09:04:00Z",
       "latest_published_at": "2026-12-09T09:53:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "以色列议会拟于10日对新政府进行信任投票 - 新华网客户端",
@@ -723,12 +803,12 @@
       "id": "2026-12-09-dbd2e476d917aad7f7e4",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T09:16:20Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T07:14:09Z",
       "latest_published_at": "2026-12-09T09:33:14Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好 - 中华人民共和国最高人民法院",
@@ -815,91 +895,11 @@
       "id": "2026-12-09-e516646e783871841555",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T10:31:33Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-08T22:24:49Z",
       "latest_published_at": "2026-12-09T09:04:55Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
-    },
-    {
-      "title": "国台办：“中餐”申遗成功是两岸同胞与有荣焉的事 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LSGFYTGVqMjhpQjhpUWcybDlVVzZldEZQM2RGUUNOd1pVN2FqT2RIQ0RyMTVnWkxuaW8zSkRDUTdmdWZzNHAwM0l0T0g?oc=5",
-      "summary": "国台办：“中餐”申遗成功是两岸同胞与有荣焉的事 凤凰网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "凤凰网",
-      "publisher_url": "https://news.ifeng.com",
-      "country": "CN",
-      "published_at": "2026-12-09T08:19:50Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "ThePaper.cn",
-        "中国侨网",
-        "凤凰网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "国台办：“中餐”申遗成功，两岸同胞与有荣焉 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13RzFZY0VsOThyeWxId0dnRURRc19JTHM1WXpSUld6b25NUFpMTXlNRHZBQTV2QjNIejhZVzdQNUQ3NVBqaVJqWU1RSkRVWkR5bXVlYXU3SkNkeDlwMlhTOGZpTW50WkFKUW5VZ3hyVEw2ckswaEtXYV9IYw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-09T12:09:47Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "国台办：“中餐”申遗成功是两岸同胞与有荣焉的事 - 凤凰网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LSGFYTGVqMjhpQjhpUWcybDlVVzZldEZQM2RGUUNOd1pVN2FqT2RIQ0RyMTVnWkxuaW8zSkRDUTdmdWZzNHAwM0l0T0g?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.ifeng.com",
-          "published_at": "2026-12-09T08:19:50Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "凤凰网"
-        },
-        {
-          "title": "国台办：中餐申遗成功两岸同胞与有荣焉 - 中国侨网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MSkkwa1ZxMy1rUTZIMG5lclZGV0E0NEdvM1hMWmIwSlZXZFNZRjNNQTZteVN4T25jSDlieWRWTXI0R1dLZzgwV1FHb0xDR2sxV3EtUHdUNUVhMGNvWkhzSHk2S1Y?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.chinaqw.com",
-          "published_at": "2026-12-09T06:30:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国侨网"
-        },
-        {
-          "title": "国台办：“中餐”申遗成功是两岸同胞与有荣焉的事 - ThePaper.cn",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nZHRUajdQYW9YZEg2dTRTd0doS3FWZF9hT1EtOGdkMWFqMmZoZjZLUTFCME95MGpmcmMwNVpJUHdjUUlMLU1SNFRGNUNEQ1F1Rkg3RmpRb0pjd3FxSDJvYw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.thepaper.cn",
-          "published_at": "2026-12-09T02:45:52Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "ThePaper.cn"
-        }
-      ],
-      "id": "2026-12-09-fef78a8a1bad633c8d3a",
-      "detail_path": "data/events/2026-12-09.json",
-      "first_seen_at": "2026-12-09T12:31:33Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
-      "first_published_at": "2026-12-09T02:45:52Z",
-      "latest_published_at": "2026-12-09T12:09:47Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
       "rank": 10
     },
     {
@@ -975,7 +975,7 @@
       "id": "2026-12-09-d1574e74eb49e635499f",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T02:31:20Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T01:06:55Z",
       "latest_published_at": "2026-12-09T07:09:28Z",
       "total_article_count": 4,
@@ -1066,12 +1066,79 @@
       "id": "2026-12-09-bb8721eb97e7d339f65d",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T14:16:13Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T12:00:01Z",
       "latest_published_at": "2026-12-09T20:36:26Z",
       "total_article_count": 5,
       "total_source_count": 3,
       "rank": 12
+    },
+    {
+      "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4anhWXzFiR2VYZXRXbTlpTXBXNDZRdDlkQkRISVpJMlA5UjUwdG51Y1YwVE1KM0xLaGo4dmJrcUQ2TXI3VGEwalc5bUZMUDg4a01ZOUFBWlhtQ3hYUkVYNjNmU1RsRkVhUVJrTVc1bw?oc=5",
+      "summary": "习近平致电祝贺内韦斯当选连任佛得角总统 人民网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网",
+      "publisher_url": "http://politics.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-09T22:10:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国共产党新闻网",
+        "中国新闻网",
+        "人民网"
+      ],
+      "articles": [
+        {
+          "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4anhWXzFiR2VYZXRXbTlpTXBXNDZRdDlkQkRISVpJMlA5UjUwdG51Y1YwVE1KM0xLaGo4dmJrcUQ2TXI3VGEwalc5bUZMUDg4a01ZOUFBWlhtQ3hYUkVYNjNmU1RsRkVhUVJrTVc1bw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-09T22:10:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iRjFwQzhnVkNDbDAtMVRHNW5lV3NCRHNSbjJiNElHc20wRTV5VEdtMmNOYjY0ZzlkWUJiMnd3bzBhVFJWYnVGSnNpUkdhUm5KSFVMUEo2SjctdXVPenFIZFBmUGZwQlEzSEE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-09T10:39:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1cUtXamZKU3lRaElzYjQwZExBRTJhQThJZFRvQXdVVzFiejNDcU4xdXVLakE5bE9KdDVIMjNKX0N0MDJsUnJKSlpOVE9PMkdvYUFxbTNiMzJBNmdFRTJBWmExMVRJQXkt?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-09T10:19:04Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        }
+      ],
+      "id": "2026-12-09-997ee6285ca13e09c764",
+      "detail_path": "data/events/2026-12-09.json",
+      "first_seen_at": "2026-12-09T14:01:37Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
+      "first_published_at": "2026-12-09T10:19:04Z",
+      "latest_published_at": "2026-12-09T22:10:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
     },
     {
       "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
@@ -1134,12 +1201,12 @@
       "id": "2026-12-10-2a12583d463758f61690",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T20:46:21Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T09:10:04Z",
       "latest_published_at": "2026-12-09T19:54:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "相关人士：“允许运进核武器”已被写入日本安保战略草案 - 大河财立方",
@@ -1201,12 +1268,12 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-09T17:00:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Delta Air Lines denies using AI to individualize airfares - Bradenton Herald",
@@ -1268,12 +1335,12 @@
       "id": "2026-12-10-e0bc5650e9eafbf57f2f",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T18:16:21Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T16:19:00Z",
       "latest_published_at": "2026-12-09T16:19:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "以色列正直党与犹太宗教政党签署联合执政协议 - 新华网客户端",
@@ -1335,12 +1402,12 @@
       "id": "2026-12-10-46013d4832d0d133e093",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T16:31:15Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T13:36:00Z",
       "latest_published_at": "2026-12-09T15:33:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - TMCnet",
@@ -1402,12 +1469,12 @@
       "id": "2026-12-10-cd2096311057069f2b0e",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T16:31:15Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T14:30:00Z",
       "latest_published_at": "2026-12-09T15:25:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "上交所召开市场专家座谈会 - 经济参考报",
@@ -1469,12 +1536,12 @@
       "id": "2026-12-09-469dd48496485ad13056",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T15:46:25Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T11:24:53Z",
       "latest_published_at": "2026-12-09T14:08:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69",
@@ -1537,76 +1604,9 @@
       "id": "2026-12-09-e35383a00d28fe07d675",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T11:16:16Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
+      "last_ranked_at": "2026-12-09T22:46:11Z",
       "first_published_at": "2026-12-09T00:54:28Z",
       "latest_published_at": "2026-12-09T11:01:21Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEZSX0xCVlZlckdMTVc3T3NJaEYyN3UyRVVSekRNeUFLWVkxSDdWTWF6UmNBQnRrN0lidklyd2JRSkREYWdEc21tZFYwZUkwYWhheUJGaWd0Z2tCQ2JIelA1emozbjY1MWw4TE9lZnJyUHlwTFprN0VhUk1kUmtKeV90Q3F4WmRjS3BNV1Q3eHBENy1fWDYyV1lTcWgzQzNsRXJZYndzYw?oc=5",
-      "summary": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. Yahoo Finance",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Yahoo Finance",
-      "publisher_url": "https://finance.yahoo.com",
-      "country": "US",
-      "published_at": "2026-12-09T11:00:02Z",
-      "lang": "en",
-      "t": "人工智能(AI)的股票在12月是Rally还是Crash?",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Nasdaq",
-        "The Motley Fool",
-        "Yahoo Finance"
-      ],
-      "articles": [
-        {
-          "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Yahoo Finance",
-          "t": "人工智能(AI)的股票在12月是Rally还是Crash?",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEZSX0xCVlZlckdMTVc3T3NJaEYyN3UyRVVSekRNeUFLWVkxSDdWTWF6UmNBQnRrN0lidklyd2JRSkREYWdEc21tZFYwZUkwYWhheUJGaWd0Z2tCQ2JIelA1emozbjY1MWw4TE9lZnJyUHlwTFprN0VhUk1kUmtKeV90Q3F4WmRjS3BNV1Q3eHBENy1fWDYyV1lTcWgzQzNsRXJZYndzYw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
-          "published_at": "2026-12-09T11:00:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - Nasdaq",
-          "t": "人工智能(AI)的股票在12月是Rally还是Crash?",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUThDM29HV3RpdjZrZEhvUE12eTZNczJBdlZJdDBZbVF1bmlmQURlUjQ1Y1lZQjk0YWJuVHB1MEM0eGR1Rk1jRmhhOUJFUjBmMXRkVHJudmJVNkx0elZFWWoyTFdwek5PYWJXeFVtNW1GQzVzMVdZbzB2Nzh0a1kzVU1INUFXS0VoWDhvSGpDWDh2dDdNbTNPajhIaDlnaXZ2cEJqaEtYZGlCNFozQ3l0bXpn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nasdaq.com",
-          "published_at": "2026-12-09T11:00:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Nasdaq"
-        },
-        {
-          "title": "Will Artificial Intelligence (AI) Stocks Rally or Crash in December? What History Says. - The Motley Fool",
-          "t": "人工智能(AI)的股票在12月是Rally还是Crash?",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdko5cEgtZkFvNTE3RG5PR1owNWxvQ3hYWnZGaGQzaHplbG1DUTNTdFQxQjRhaVQ2R2lUMzdVcEk0c09Ta2NrTjlLa3lYMjdsY2VOazBrRFFwOXZZYXl2SExSUkp6M0NzWXBOZXkyNnVrTmZtMm5VeW83N1p6VEdEY2pqRjFtQUxka2VtMHNFNE9IVnRnemlES0dwZ2VSa0pVdjdQdGhZa1psbmlzbjF1VW5JMjB1MUNQX04ybHBPTTd1UHpG?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.fool.com",
-          "published_at": "2026-12-09T10:40:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Motley Fool"
-        }
-      ],
-      "id": "2026-12-09-e2d36a281e65b05d279c",
-      "detail_path": "data/events/2026-12-09.json",
-      "first_seen_at": "2026-12-09T11:31:32Z",
-      "last_ranked_at": "2026-12-09T22:31:22Z",
-      "first_published_at": "2026-12-09T10:40:02Z",
-      "latest_published_at": "2026-12-09T11:00:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
