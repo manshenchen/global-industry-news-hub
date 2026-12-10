@@ -142,12 +142,12 @@
       "id": "2026-12-10-46013d4832d0d133e093",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T16:31:15Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T13:36:00Z",
       "latest_published_at": "2026-12-09T15:33:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-10-cd2096311057069f2b0e": {
       "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - TMCnet",
@@ -410,12 +410,12 @@
       "id": "2026-12-10-e0bc5650e9eafbf57f2f",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T18:16:21Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T16:19:00Z",
       "latest_published_at": "2026-12-09T16:19:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-10-2a12583d463758f61690": {
       "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
@@ -478,12 +478,12 @@
       "id": "2026-12-10-2a12583d463758f61690",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T20:46:21Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T09:10:04Z",
       "latest_published_at": "2026-12-09T19:54:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-10-36df18ff7eec6fcd1da0": {
       "title": "相关人士：“允许运进核武器”已被写入日本安保战略草案 - 大河财立方",
@@ -545,12 +545,12 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-09T17:00:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-10-dd54d6539e64b1912f70": {
       "title": "Fears over AI's ability to break encryption intensify calls for regulation - KFDM",
@@ -677,7 +677,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -744,12 +744,12 @@
       "id": "2026-12-10-be690d76d432554ac201",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:01:26Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T13:35:00Z",
       "latest_published_at": "2026-12-09T19:22:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-10-a9796c6050b90f6920da": {
       "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Wichita Eagle",
@@ -811,12 +811,12 @@
       "id": "2026-12-10-a9796c6050b90f6920da",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:31:47Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T22:32:08Z",
       "latest_published_at": "2026-12-09T22:46:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-10-fe35e09dcf830f2697c9": {
       "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
@@ -830,9 +830,10 @@
       "published_at": "2026-12-09T23:30:46Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Sohu",
         "东方财富网",
         "中国新闻网",
         "新华网"
@@ -849,6 +850,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "中国新闻网"
+        },
+        {
+          "title": "菲法院下令逮捕多名政客 被指有政治动机 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1hiaTJxeHlzUFduQ2FyT0tDSXRnb2JpbGRQc0RZNkhmUFhvaEdyNm1OT3RJUG9kSGlOczJiaV9HMERGcGZqR3lHbEdzenVaaWxCZFlDU1RXcEJMN0FjSFV1Q00tR3N0M19LenVTc0x3WjVQNVAzQnZRT0M2bi12dkVQTGt6OXVu?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-09T16:59:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
         },
         {
           "title": "菲法院下令逮捕多名政客 被指有政治动机 - 东方财富网",
@@ -878,13 +891,80 @@
       "id": "2026-12-10-fe35e09dcf830f2697c9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:46:20Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T15:03:44Z",
       "latest_published_at": "2026-12-09T23:30:46Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
+    },
+    "2026-12-10-6013bd4f43c84444b9df": {
+      "title": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 - IT之家",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OZmZZbHVMREswQUdEaUt2eFM3T1FSbENYUDYyX3Exdkd3eGV4VEJNUFJuVzhPMkdibjd0ZkFtOWxuSFlGN2d5WldLQ2Q?oc=5",
+      "summary": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 IT之家 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "IT之家",
+      "publisher_url": "https://www.ithome.com",
+      "country": "CN",
+      "published_at": "2026-12-10T00:13:22Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "IT之家",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 - IT之家",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OZmZZbHVMREswQUdEaUt2eFM3T1FSbENYUDYyX3Exdkd3eGV4VEJNUFJuVzhPMkdibjd0ZkFtOWxuSFlGN2d5WldLQ2Q?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.ithome.com",
+          "published_at": "2026-12-10T00:13:22Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "IT之家"
+        },
+        {
+          "title": "我国成功发射遥感五十六号22-27星 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWdWaksxMUhyb0dfRkQxVXRvRDMxYjRWWGNHcGtfWmMzWW1uY2cyWHZMbkRkNXN5SkJWbEd3eWhXRkR2U21QRFNNNlZWYm1oM1ZFRjBiUmVDNzdqSUxwbHVrMFNZYTRJb3ZMRjE0N1pRNzk4WU52YkNtekVPdFpDRzVLUHBXek1TdGdHaHU3VDNBZ0ZnNGhSd2pn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-10T00:12:58Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "我国成功发射遥感五十六号22-27星 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHF4RGZQN29WSGQ1VzZ2ckgtSWZDME5oVy1RaFdaZnEzamFSU0NJVTQtb21LQUxUMmhGeDNLazJuSlNwSTBSNFlZeFF0SjJFS1oteDNqLXpMbHFLQnBtdzVvay1fX0lxclc3eGtWNW1jOS1YcEhyQ3lONVA2bnFOa2xKMA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-10T00:08:43Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-10-6013bd4f43c84444b9df",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "first_published_at": "2026-12-10T00:08:43Z",
+      "latest_published_at": "2026-12-10T00:13:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-10T01:46:20Z"
+  "updated_at": "2026-12-10T01:48:12Z"
 }

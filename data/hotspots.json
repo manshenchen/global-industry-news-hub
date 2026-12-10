@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:46:20Z",
+  "updated_at": "2026-12-10T01:48:12Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -128,7 +128,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -234,7 +234,7 @@
       "id": "2026-12-09-76feb1fbb51a3b1c28b6",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T10:46:12Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T05:34:45Z",
       "latest_published_at": "2026-12-09T10:35:22Z",
       "total_article_count": 6,
@@ -339,12 +339,92 @@
       "id": "2026-12-09-e640d3506e58ba3352fd",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T06:31:29Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-08T23:17:55Z",
       "latest_published_at": "2026-12-09T07:58:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 3
+    },
+    {
+      "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xMnpTcnZYQVBJdTY4Mm8wRk45VGNWSzUtbHRYcUc5LUlkVURNQzBhaWE1M2pBbzJUb2k0V2oyeHY2eWRfcWpMWDVwTHpjcFVRUDlGeUFlZG1QZzN0NkdWajdSN1BIRktw?oc=5",
+      "summary": "菲法院下令逮捕多名政客 被指有政治动机 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-09T23:30:46Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Sohu",
+        "东方财富网",
+        "中国新闻网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xMnpTcnZYQVBJdTY4Mm8wRk45VGNWSzUtbHRYcUc5LUlkVURNQzBhaWE1M2pBbzJUb2k0V2oyeHY2eWRfcWpMWDVwTHpjcFVRUDlGeUFlZG1QZzN0NkdWajdSN1BIRktw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-09T23:30:46Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "菲法院下令逮捕多名政客 被指有政治动机 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1hiaTJxeHlzUFduQ2FyT0tDSXRnb2JpbGRQc0RZNkhmUFhvaEdyNm1OT3RJUG9kSGlOczJiaV9HMERGcGZqR3lHbEdzenVaaWxCZFlDU1RXcEJMN0FjSFV1Q00tR3N0M19LenVTc0x3WjVQNVAzQnZRT0M2bi12dkVQTGt6OXVu?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-09T16:59:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "菲法院下令逮捕多名政客 被指有政治动机 - 东方财富网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44NVZRcFJYUGR1c3dTaXJ2dGtkSWoyV1lOdGc4c1puZTRwa0t1a1pSaGg4d1l1X0I0UDNjMlI1SzJnTTFMeXJQX21KX1RHa3JFZUd5S1M0UXlSdmQ0T2hkWA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://wap.eastmoney.com",
+          "published_at": "2026-12-09T15:14:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富网"
+        },
+        {
+          "title": "菲法院下令逮捕多名政客 被指有政治动机 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hM2RIZzJUQVlZemw1VjlQVmNyVHdmcXVWcjFRYXJIYXlvMHJfZm54SDZNY040cmctNHJLaVdhV25aeWozOG9lcXFmcC1DYldyUndwVXZoTVNpaGotd3F0TUZQejhJb0lGcEZwbExtUktmUkdpQmx0WDdPWEE1UQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-09T15:03:44Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-10-fe35e09dcf830f2697c9",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "first_published_at": "2026-12-09T15:03:44Z",
+      "latest_published_at": "2026-12-09T23:30:46Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     },
     {
       "title": "韧性强活力足——透视前11个月我国外贸成绩单-国内新闻 - 水母网",
@@ -443,12 +523,12 @@
       "id": "2026-12-09-020b9cbf4e48c5186d09",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T09:16:20Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-08T14:25:21Z",
       "latest_published_at": "2026-12-09T14:29:58Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, poll finds - The Detroit News",
@@ -523,12 +603,12 @@
       "id": "2026-12-09-2bea9b3b6d171f648d79",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:16:22Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T11:16:00Z",
       "latest_published_at": "2026-12-09T13:11:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》 - 观察者网",
@@ -603,12 +683,12 @@
       "id": "2026-12-09-a7859c447c9d8195a86c",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:16:22Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T10:00:43Z",
       "latest_published_at": "2026-12-09T10:55:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑 - 中国科技网",
@@ -683,12 +763,12 @@
       "id": "2026-12-09-a11522e4d3f4fe8308e9",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:01:38Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T09:04:00Z",
       "latest_published_at": "2026-12-09T09:53:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "以色列议会拟于10日对新政府进行信任投票 - 新华网客户端",
@@ -787,12 +867,12 @@
       "id": "2026-12-09-dbd2e476d917aad7f7e4",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T09:16:20Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T07:14:09Z",
       "latest_published_at": "2026-12-09T09:33:14Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "国台办：“中餐”申遗成功是两岸同胞与有荣焉的事 - 凤凰网",
@@ -867,12 +947,12 @@
       "id": "2026-12-09-fef78a8a1bad633c8d3a",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T12:31:33Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T02:45:52Z",
       "latest_published_at": "2026-12-09T12:09:47Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "俳優の北村総一朗さん死去、91歳 「踊る大捜査線」などに出演 - 朝日新聞",
@@ -958,19 +1038,19 @@
       "id": "2026-12-09-bb8721eb97e7d339f65d",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T14:16:13Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T12:00:01Z",
       "latest_published_at": "2026-12-09T20:36:26Z",
       "total_article_count": 5,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "以习近平同志为核心的党中央引领“十五五” 开局之年中国经济向新向优向好 - 山东省工业和信息化厅",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1faTVMeVpwSlZNMlFtSEFrWGdkUkhSOEViZUJSUlJRR1JiQ2hYaVB4YXJKOTdtZXJldmFvZGpUZXEtOTZKWE9ZNG5JMFU5OXFYb0c2ZDRGYkstUl8xY2NJWks5OV9UWXdRcXBDeTJmdHVvbmc?oc=5",
-      "summary": "以习近平同志为核心的党中央引领“十五五” 开局之年中国经济向新向优向好 山东省工业和信息化厅 “不断增强我国发展的确定性和可持续性” 人民日报 以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好 凤凰网 【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前 央视网 经济日报金里伦：中国经济在攻坚克难中稳健前行 ThePaper.cn",
-      "source": "Google News 财经",
-      "category": "财经",
+      "summary": "以习近平同志为核心的党中央引领“十五五” 开局之年中国经济向新向优向好 山东省工业和信息化厅 以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好 北京市人民政府门户网站 “不断增强我国发展的确定性和可持续性” 人民日报 经济日报金里伦：中国经济在攻坚克难中稳健前行 ThePaper.cn 【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前 中国青年网",
+      "source": "Google News 中文",
+      "category": "头条",
       "publisher": "山东省工业和信息化厅",
       "publisher_url": "http://gxt.shandong.gov.cn",
       "country": "CN",
@@ -989,12 +1069,12 @@
           "title": "以习近平同志为核心的党中央引领“十五五” 开局之年中国经济向新向优向好 - 山东省工业和信息化厅",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1faTVMeVpwSlZNMlFtSEFrWGdkUkhSOEViZUJSUlJRR1JiQ2hYaVB4YXJKOTdtZXJldmFvZGpUZXEtOTZKWE9ZNG5JMFU5OXFYb0c2ZDRGYkstUl8xY2NJWks5OV9UWXdRcXBDeTJmdHVvbmc?oc=5",
-          "source": "Google News 财经",
+          "source": "Google News 中文",
           "publisher_url": "http://gxt.shandong.gov.cn",
           "published_at": "2026-12-10T00:33:09Z",
           "lang": "zh",
           "country": "CN",
-          "category": "财经",
+          "category": "头条",
           "publisher": "山东省工业和信息化厅"
         },
         {
@@ -1061,79 +1141,79 @@
       "id": "2026-12-09-e516646e783871841555",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T10:31:33Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-08T22:24:49Z",
       "latest_published_at": "2026-12-10T00:33:09Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 11
+      "rank": 12
     },
     {
-      "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xMnpTcnZYQVBJdTY4Mm8wRk45VGNWSzUtbHRYcUc5LUlkVURNQzBhaWE1M2pBbzJUb2k0V2oyeHY2eWRfcWpMWDVwTHpjcFVRUDlGeUFlZG1QZzN0NkdWajdSN1BIRktw?oc=5",
-      "summary": "菲法院下令逮捕多名政客 被指有政治动机 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 - IT之家",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OZmZZbHVMREswQUdEaUt2eFM3T1FSbENYUDYyX3Exdkd3eGV4VEJNUFJuVzhPMkdibjd0ZkFtOWxuSFlGN2d5WldLQ2Q?oc=5",
+      "summary": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 IT之家 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国新闻网",
-      "publisher_url": "https://www.chinanews.com.cn",
+      "publisher": "IT之家",
+      "publisher_url": "https://www.ithome.com",
       "country": "CN",
-      "published_at": "2026-12-09T23:30:46Z",
+      "published_at": "2026-12-10T00:13:22Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
       "article_count": 3,
       "sources": [
-        "东方财富网",
-        "中国新闻网",
-        "新华网"
+        "IT之家",
+        "新华网",
+        "新华网客户端"
       ],
       "articles": [
         {
-          "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
+          "title": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 - IT之家",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xMnpTcnZYQVBJdTY4Mm8wRk45VGNWSzUtbHRYcUc5LUlkVURNQzBhaWE1M2pBbzJUb2k0V2oyeHY2eWRfcWpMWDVwTHpjcFVRUDlGeUFlZG1QZzN0NkdWajdSN1BIRktw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OZmZZbHVMREswQUdEaUt2eFM3T1FSbENYUDYyX3Exdkd3eGV4VEJNUFJuVzhPMkdibjd0ZkFtOWxuSFlGN2d5WldLQ2Q?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "https://www.chinanews.com.cn",
-          "published_at": "2026-12-09T23:30:46Z",
+          "publisher_url": "https://www.ithome.com",
+          "published_at": "2026-12-10T00:13:22Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
-          "publisher": "中国新闻网"
+          "publisher": "IT之家"
         },
         {
-          "title": "菲法院下令逮捕多名政客 被指有政治动机 - 东方财富网",
+          "title": "我国成功发射遥感五十六号22-27星 - 新华网客户端",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44NVZRcFJYUGR1c3dTaXJ2dGtkSWoyV1lOdGc4c1puZTRwa0t1a1pSaGg4d1l1X0I0UDNjMlI1SzJnTTFMeXJQX21KX1RHa3JFZUd5S1M0UXlSdmQ0T2hkWA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWdWaksxMUhyb0dfRkQxVXRvRDMxYjRWWGNHcGtfWmMzWW1uY2cyWHZMbkRkNXN5SkJWbEd3eWhXRkR2U21QRFNNNlZWYm1oM1ZFRjBiUmVDNzdqSUxwbHVrMFNZYTRJb3ZMRjE0N1pRNzk4WU52YkNtekVPdFpDRzVLUHBXek1TdGdHaHU3VDNBZ0ZnNGhSd2pn?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "https://wap.eastmoney.com",
-          "published_at": "2026-12-09T15:14:48Z",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-10T00:12:58Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
-          "publisher": "东方财富网"
+          "publisher": "新华网客户端"
         },
         {
-          "title": "菲法院下令逮捕多名政客 被指有政治动机 - 新华网",
+          "title": "我国成功发射遥感五十六号22-27星 - 新华网",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hM2RIZzJUQVlZemw1VjlQVmNyVHdmcXVWcjFRYXJIYXlvMHJfZm54SDZNY040cmctNHJLaVdhV25aeWozOG9lcXFmcC1DYldyUndwVXZoTVNpaGotd3F0TUZQejhJb0lGcEZwbExtUktmUkdpQmx0WDdPWEE1UQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHF4RGZQN29WSGQ1VzZ2ckgtSWZDME5oVy1RaFdaZnEzamFSU0NJVTQtb21LQUxUMmhGeDNLazJuSlNwSTBSNFlZeFF0SjJFS1oteDNqLXpMbHFLQnBtdzVvay1fX0lxclc3eGtWNW1jOS1YcEhyQ3lONVA2bnFOa2xKMA?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "http://www.xinhuanet.com",
-          "published_at": "2026-12-09T15:03:44Z",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-10T00:08:43Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
           "publisher": "新华网"
         }
       ],
-      "id": "2026-12-10-fe35e09dcf830f2697c9",
+      "id": "2026-12-10-6013bd4f43c84444b9df",
       "detail_path": "data/events/2026-12-10.json",
-      "first_seen_at": "2026-12-10T01:46:20Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
-      "first_published_at": "2026-12-09T15:03:44Z",
-      "latest_published_at": "2026-12-09T23:30:46Z",
+      "first_seen_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "first_published_at": "2026-12-10T00:08:43Z",
+      "latest_published_at": "2026-12-10T00:13:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Wichita Eagle",
@@ -1195,12 +1275,12 @@
       "id": "2026-12-10-a9796c6050b90f6920da",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:31:47Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T22:32:08Z",
       "latest_published_at": "2026-12-09T22:46:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 人民网",
@@ -1262,12 +1342,12 @@
       "id": "2026-12-09-997ee6285ca13e09c764",
       "detail_path": "data/events/2026-12-09.json",
       "first_seen_at": "2026-12-09T14:01:37Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T10:19:04Z",
       "latest_published_at": "2026-12-09T22:10:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
@@ -1330,12 +1410,12 @@
       "id": "2026-12-10-2a12583d463758f61690",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T20:46:21Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T09:10:04Z",
       "latest_published_at": "2026-12-09T19:54:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "2026电影贺岁档票房已超5亿元 超70部影片定档 - 第一财经",
@@ -1397,12 +1477,12 @@
       "id": "2026-12-10-be690d76d432554ac201",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:01:26Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T13:35:00Z",
       "latest_published_at": "2026-12-09T19:22:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "相关人士：“允许运进核武器”已被写入日本安保战略草案 - 大河财立方",
@@ -1464,12 +1544,12 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-09T17:00:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Delta Air Lines denies using AI to individualize airfares - Bradenton Herald",
@@ -1531,12 +1611,12 @@
       "id": "2026-12-10-e0bc5650e9eafbf57f2f",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T18:16:21Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T16:19:00Z",
       "latest_published_at": "2026-12-09T16:19:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "以色列正直党与犹太宗教政党签署联合执政协议 - 新华网客户端",
@@ -1598,76 +1678,9 @@
       "id": "2026-12-10-46013d4832d0d133e093",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T16:31:15Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
+      "last_ranked_at": "2026-12-10T01:48:12Z",
       "first_published_at": "2026-12-09T13:36:00Z",
       "latest_published_at": "2026-12-09T15:33:33Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - TMCnet",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUWxwMGVFZEdEbUJ4OXhmd1VzcHZQUld1QUFmRnd4bHhOdVlaTGNVSk1BQXhRRkd3cjAwNy1mQ3lSbmdXUTQ0RmthRnhFM0VyOEtZQklmeFFIQ3RoUE5fQzRNaTQwVDc0SXdkejI0dUtoZTFzcEY5WVJhSTZmSmhIaXZQamFicGdMdUlVY2dBRlJKUEJIU2JXN2NTeFd1OTZQM1pkeVNwdXNSZHlaNEZKUGJzWEl4eTJk?oc=5",
-      "summary": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA TMCnet",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "TMCnet",
-      "publisher_url": "https://www.tmcnet.com",
-      "country": "US",
-      "published_at": "2026-12-09T15:25:45Z",
-      "lang": "en",
-      "t": "全球清洁能源局弗拉梅利特分局加入NIST人工智能联盟 CRADA-TMCnet",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Morningstar",
-        "PR Newswire",
-        "TMCnet"
-      ],
-      "articles": [
-        {
-          "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - TMCnet",
-          "t": "全球清洁能源局弗拉梅利特分局加入NIST人工智能联盟 CRADA-TMCnet",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUWxwMGVFZEdEbUJ4OXhmd1VzcHZQUld1QUFmRnd4bHhOdVlaTGNVSk1BQXhRRkd3cjAwNy1mQ3lSbmdXUTQ0RmthRnhFM0VyOEtZQklmeFFIQ3RoUE5fQzRNaTQwVDc0SXdkejI0dUtoZTFzcEY5WVJhSTZmSmhIaXZQamFicGdMdUlVY2dBRlJKUEJIU2JXN2NTeFd1OTZQM1pkeVNwdXNSZHlaNEZKUGJzWEl4eTJk?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.tmcnet.com",
-          "published_at": "2026-12-09T15:25:45Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "TMCnet"
-        },
-        {
-          "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - PR Newswire",
-          "t": "Global Clean Energy's Flamelit Division 加入 NIST 人工智能联盟 CRADA-PR新闻网",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVY4cW9wcFVhWUc3LWNERnBxNk9jb3d0aURadUZZRjRscGloT1hrSGVKd2ltbVV1Wmxoa08zY1hFNEJEYmFsMks5VmdLMU1nVFRqYWVwNmM4c2ZrT3ppMnRQdmkzM2kzVS11SnVscGhqanIxZ3NCRzY1ekhTaWhueW1HTTRZOFQ0YlZ5SHhCMnRoeVY0dXkzSVpoczJkektlU0RnamVzUDhVemZwRldzbG4xNnEyS09JRmVCTWQ2a1NNZ2hmZ0tVeVdSQzhSenh4Skh5elFwYjhySEwtQkRpVWtCcEh3V3M?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.prnewswire.com",
-          "published_at": "2026-12-09T14:30:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "PR Newswire"
-        },
-        {
-          "title": "Global Clean Energy's Flamelit Division Joins NIST Artificial Intelligence Consortium Under CRADA - Morningstar",
-          "t": "全球清洁能源局弗拉梅利特分局加入NIST人工智能联盟 CRADA-晨星",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSm1zVGJDWjJybF9NV3F5OXRSSXFZQmNHRF8xd1JuR3plOGlWMzBaM21sd1c0WXlZbWdCRGdta3h2cktWZVpWbUthVkVsTlFLczZrSl85TTdSMUVBU09kM3ZJRE9DV2djdDdiYk1kcml0Z2ZENFJSaENOc0VJUHFFZDR0ZktXWUhTdDJBZkNWT1lnLVFJQmlDNnBfYTdfUTNoc3EzRkt0RmpraEZWR2Y4T2JvQjI4UWJfcEhpTzJteHdHaTJwQV9HTGxFY3ZISlplSlRXeWc4UkpBYmpHeDFMaWkxU2FpV294SElhRnJn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.morningstar.com",
-          "published_at": "2026-12-09T14:30:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Morningstar"
-        }
-      ],
-      "id": "2026-12-10-cd2096311057069f2b0e",
-      "detail_path": "data/events/2026-12-10.json",
-      "first_seen_at": "2026-12-09T16:31:15Z",
-      "last_ranked_at": "2026-12-10T01:46:20Z",
-      "first_published_at": "2026-12-09T14:30:00Z",
-      "latest_published_at": "2026-12-09T15:25:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
