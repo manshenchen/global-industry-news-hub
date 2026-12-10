@@ -584,12 +584,12 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-10T04:34:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-10-dd54d6539e64b1912f70": {
       "title": "Fears over AI's ability to break encryption intensify calls for regulation - KFDM",
@@ -716,7 +716,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -955,12 +955,12 @@
       "id": "2026-12-10-fe35e09dcf830f2697c9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:46:20Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-09T15:03:44Z",
       "latest_published_at": "2026-12-09T23:30:46Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-10-6013bd4f43c84444b9df": {
       "title": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 - IT之家",
@@ -1030,19 +1030,19 @@
       "rank": 19
     },
     "2026-12-10-b61731f57754af8301e9": {
-      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - Boston Herald",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWkRleFVGNGhEMDBScFVmNDVPNEZKaGJEaFZfWlN3VDhCYXIxbURyMHdjSDU5N3oteWF3eWFSakotc3pXSk9EMWZnem1hMVBqYVh5R1FpclpIYU1tdHctNmFQTHZtMXFmT08zZW5ZbERWdFJGeVJkWmJuMHFWVDNNSEU0UUo2NXVLa0x2R1lndkxfZHNJWlVmWm5iV2pNcmtBdFdpSWEyeER5QnRSUFMxdWQ5ZlJzc19uc00ySWpIWXlwV2NkZTNMaGdrdHV3Ml9PX0pn?oc=5",
-      "summary": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says Boston Herald",
+      "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline - WPBN",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkoxUURscnpvTnBEQk5BdU5WM0lSUWdMWEJtYzgydVQ2ZTR0b3p2QmVFQzRTRnVkX0oyRFhvRGg4VnhwOWxCX3RuRGQ2RUlvbUZlS1ZvbDZoTzZ0Sjl6Y2xNd1lDZXl5dUgzbUtJcVh6emwtSHRqRURXZGpBS3kxZm5TMm8wbno3Qm8wY1ExaktJWHk5M2RObFo0WjhQVEZqeXo2T255TWRQMjlUT3doU09ZaEpuZml6OWQ4N3NDQWZjLUJrdVlQMzZCQnBpZlNMaXZTOUZ0d0ZlMExFRV9HSHp2SFhYUWx6WHJUSXpQZGk3TkZLT1A4dEFSeDFGaUJhTXRUYkF3cVB6SmhENjFkdnEyT3NiY2VvcFdlZnplY2cwamEyc0xodVNlN2Q2dWNlZUNKVDlPeVVGbWI3RzFraEJ4N0RWdnc0U1haLUMzSTgwQlRkYmQ3Q3JVbTRPZFNTR05hWHpoNEwxMjBT?oc=5",
+      "summary": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline WPBN",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Boston Herald",
-      "publisher_url": "https://www.bostonherald.com",
+      "publisher": "WPBN",
+      "publisher_url": "https://upnorthlive.com",
       "country": "US",
-      "published_at": "2026-12-10T07:11:05Z",
+      "published_at": "2026-12-10T12:38:35Z",
       "lang": "en",
-      "t": "AP来源说,",
-      "source_count": 23,
-      "article_count": 23,
+      "t": "至少17个州的失业系统遭到AI攻击,",
+      "source_count": 19,
+      "article_count": 19,
       "sources": [
         "ABC11 News",
         "ABC7 Los Angeles",
@@ -1051,24 +1051,32 @@
         "CNN",
         "KCTV",
         "KHOU",
-        "KSNB",
         "KTVN",
-        "KWCH",
         "localmemphis.com",
-        "NBC10 Philadelphia",
         "Orange County Register",
         "Sun Sentinel",
         "The Mercury News",
         "Union-Bulletin",
+        "WBAL-TV",
         "WGRZ",
         "WINK News - Southwest Florida",
-        "WKYT",
-        "WMBF",
-        "WSMV",
+        "WPBN",
         "WUSA9",
         "WWAYTV3"
       ],
       "articles": [
+        {
+          "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline - WPBN",
+          "t": "至少17个州的失业系统遭到AI攻击,",
+          "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkoxUURscnpvTnBEQk5BdU5WM0lSUWdMWEJtYzgydVQ2ZTR0b3p2QmVFQzRTRnVkX0oyRFhvRGg4VnhwOWxCX3RuRGQ2RUlvbUZlS1ZvbDZoTzZ0Sjl6Y2xNd1lDZXl5dUgzbUtJcVh6emwtSHRqRURXZGpBS3kxZm5TMm8wbno3Qm8wY1ExaktJWHk5M2RObFo0WjhQVEZqeXo2T255TWRQMjlUT3doU09ZaEpuZml6OWQ4N3NDQWZjLUJrdVlQMzZCQnBpZlNMaXZTOUZ0d0ZlMExFRV9HSHp2SFhYUWx6WHJUSXpQZGk3TkZLT1A4dEFSeDFGaUJhTXRUYkF3cVB6SmhENjFkdnEyT3NiY2VvcFdlZnplY2cwamEyc0xodVNlN2Q2dWNlZUNKVDlPeVVGbWI3RzFraEJ4N0RWdnc0U1haLUMzSTgwQlRkYmQ3Q3JVbTRPZFNTR05hWHpoNEwxMjBT?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://upnorthlive.com",
+          "published_at": "2026-12-10T12:38:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPBN"
+        },
         {
           "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - Boston Herald",
           "t": "AP来源说,",
@@ -1361,11 +1369,11 @@
       "id": "2026-12-10-b61731f57754af8301e9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T01:00:00Z",
-      "latest_published_at": "2026-12-10T07:11:05Z",
-      "total_article_count": 24,
-      "total_source_count": 24,
+      "latest_published_at": "2026-12-10T12:38:35Z",
+      "total_article_count": 25,
+      "total_source_count": 25,
       "rank": 1
     },
     "2026-12-10-d5142645b41f01a8cd32": {
@@ -1533,12 +1541,12 @@
       "id": "2026-12-10-0dcfb5e6072d3328ff98",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:16:36Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-09T22:52:14Z",
       "latest_published_at": "2026-12-10T00:54:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-10-a7916ab02fd549ad55a4": {
       "title": "日本の水星探査機「みお」が欧州機と分離 来春から本格観測へ [写真特集1/7] - 毎日新聞",
@@ -1838,12 +1846,12 @@
       "id": "2026-12-10-ff80d4617fb1743d168e",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T05:31:27Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T01:34:45Z",
       "latest_published_at": "2026-12-10T03:54:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-10-e0904589d1b074ea5d48": {
       "title": "Wordle today: The answer and hints for December 10, 2026 - Mashable",
@@ -2024,7 +2032,7 @@
       "id": "2026-12-10-4ea9f8e396b9f95fc0de",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T06:01:27Z",
-      "last_ranked_at": "2026-12-10T08:31:11Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T01:00:56Z",
       "latest_published_at": "2026-12-10T06:16:00Z",
       "total_article_count": 7,
@@ -2104,12 +2112,12 @@
       "id": "2026-12-10-59ebf4a56dd3c2a4856c",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T07:46:03Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T06:30:00Z",
       "latest_published_at": "2026-12-10T07:24:37Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-10-eaa3c2eb52656eb04322": {
       "title": "中国经济在攻坚克难中稳健前行 - 中国网",
@@ -2171,12 +2179,12 @@
       "id": "2026-12-10-eaa3c2eb52656eb04322",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T08:31:11Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-09T23:38:00Z",
       "latest_published_at": "2026-12-10T06:26:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 20
     },
     "2026-12-10-c44769d68a0ec1f74b3d": {
       "title": "韧性足亮点多潜力大 解读前11个月我国外贸数据 - 中国一带一路网",
@@ -2238,12 +2246,12 @@
       "id": "2026-12-10-c44769d68a0ec1f74b3d",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T08:47:17Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T00:44:16Z",
       "latest_published_at": "2026-12-10T08:34:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
     },
     "2026-12-10-c6566a554ce718c3e805": {
       "title": "俄罗斯批评日本在北海道部署导弹计划是“蓄意敌对”--国际 - 人民网",
@@ -2397,12 +2405,12 @@
       "id": "2026-12-10-116284421fb9dc729a06",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T09:31:25Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T01:12:00Z",
       "latest_published_at": "2026-12-10T07:06:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-10-18ce5e7891cf3449f1e7": {
       "title": "美国会公布2027财年国防授权法案妥协版本 - 中国新闻网",
@@ -2477,12 +2485,12 @@
       "id": "2026-12-10-18ce5e7891cf3449f1e7",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T10:01:31Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T06:57:12Z",
       "latest_published_at": "2026-12-10T07:59:25Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-10-ada92b3b6c24fd53ed2c": {
       "title": "Prinzessin Dianas „Rachekleid“ für 7,2 Millionen Dollar versteigert - FAZ",
@@ -2611,12 +2619,12 @@
       "id": "2026-12-10-8a4f04b111add9b9c281",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:01:33Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T09:12:32Z",
       "latest_published_at": "2026-12-10T10:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 15
     },
     "2026-12-10-97c624456d4d297d659b": {
       "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen - WRAL",
@@ -2717,12 +2725,12 @@
       "id": "2026-12-10-97c624456d4d297d659b",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T12:05:01Z",
       "latest_published_at": "2026-12-10T12:12:31Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-10-d4ba532f974e14159b76": {
       "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) - Nasdaq",
@@ -2784,12 +2792,12 @@
       "id": "2026-12-10-d4ba532f974e14159b76",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T09:20:00Z",
       "latest_published_at": "2026-12-10T09:40:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 16
     },
     "2026-12-10-c902f3726f99ad79974c": {
       "title": "总书记引领中国经济巨轮行稳致远-国内新闻 - 水母网",
@@ -2931,12 +2939,12 @@
       "id": "2026-12-10-33146caabef279e48954",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T04:42:00Z",
       "latest_published_at": "2026-12-10T06:12:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-10-968a243b83a184e98858": {
       "title": "YouTuber-educator Khan Sir injured in road accident in Bihar - The Indian Express",
@@ -2998,12 +3006,12 @@
       "id": "2026-12-10-968a243b83a184e98858",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T08:04:38Z",
       "latest_published_at": "2026-12-10T11:04:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-10-d3a5b6e03fd12ae5b0e6": {
       "title": "美国众院通过禁止进口中国汽车法案，中国回应指该措施将损害美国消费者利益 - RFI",
@@ -3065,13 +3073,147 @@
       "id": "2026-12-10-d3a5b6e03fd12ae5b0e6",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-10T14:01:44Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
       "first_published_at": "2026-12-10T01:20:03Z",
       "latest_published_at": "2026-12-10T08:53:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
+    },
+    "2026-12-10-73fe075361265bbb7b06": {
+      "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPU01IaHFja3BCTHY5end2VDJacENrM2t1Y0VJd2pBeG5HUzJjTHoxaFpfdHpBYmlXVktEaHpsbGdqbjZpeXV6dVZQaG5udU5kZG9hVXowb3U1bWdsRFAtcGVlOEtmaEVJYkM0NmRqX242X0FpWXRCQ1cyNXRnUl9ra0p6SnVLWEpja2RRN2pHTDA5NWZTdE1seERaVHBWWDl0dlpRUWZJclY2M3FtanctQk5wY2FwdVBnQXFQdjdUNEdmRDNaNG1xYTFIOHVIM1hqSEVwRjQxSzdDM19mcFNmbjhPQlVNazI0M2VSMnI3LXpQZjVjQ05oQXJuamxfQTBoXzQxTEJyZlFsNjlTMnBzUmwwZWhYcU5LcEVJOXl6R2NValdX?oc=5",
+      "summary": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-10T13:23:00Z",
+      "lang": "en",
+      "t": "预言:美联储最新利率的Hike将会是人工智能股票的巨型",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "AOL.com",
+        "The Globe and Mail",
+        "The Motley Fool"
+      ],
+      "articles": [
+        {
+          "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - The Globe and Mail",
+          "t": "预言:美联储最新利率的Hike将会是人工智能股票的巨型",
+          "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPU01IaHFja3BCTHY5end2VDJacENrM2t1Y0VJd2pBeG5HUzJjTHoxaFpfdHpBYmlXVktEaHpsbGdqbjZpeXV6dVZQaG5udU5kZG9hVXowb3U1bWdsRFAtcGVlOEtmaEVJYkM0NmRqX242X0FpWXRCQ1cyNXRnUl9ra0p6SnVLWEpja2RRN2pHTDA5NWZTdE1seERaVHBWWDl0dlpRUWZJclY2M3FtanctQk5wY2FwdVBnQXFQdjdUNEdmRDNaNG1xYTFIOHVIM1hqSEVwRjQxSzdDM19mcFNmbjhPQlVNazI0M2VSMnI3LXpQZjVjQ05oQXJuamxfQTBoXzQxTEJyZlFsNjlTMnBzUmwwZWhYcU5LcEVJOXl6R2NValdX?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-10T13:23:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - AOL.com",
+          "t": "预言:美联储最新利率的Hike 将会是人工智能股票的巨型,这是我要买的。",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQy1RU3ZXaGVGYWxtZHpPQTNEQXRlLWtWaS10bjhiMTI2UHIyME9vS1VtSDBXUG03dFRSQnVCdjV4RkJpQjg3SGRzZ1JFa0N3THJCeElmcGtkRENqR1hPUVNWVS03SUI2NHJjT2VhZ2VGVGRCUUx1MXpfdmdiZnpPeG1R?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-10T13:22:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
+        },
+        {
+          "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - The Motley Fool",
+          "t": "预言:美联储最新利率的Hike将会是人工智能股票的巨型",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY2ktbjRWMDFENWwwai1ORFBIWkZ6MzB0bmY3enh3bVJ3NlFSSUpFTW5naHZJV1R5S1hISkVielg4OHlrUEJZdWVtbGw3LUdVZ01sTnVBc1Q5eEtzWVU0RzBNN3c4SnhkM2JWcXJRcHlKNElpcG0yWHI2ck9vcHBPbXd0bGdKemJMTlR4X2dxRXFQUi1TVVhUTk1qVkNwMk42dkZ5bGRVYlg5TUpDT3NEWFFKenpNMTNjZmN1XzlKcEFiQVNUUXVlQ0M2d2FYUlRDNFJ6RU5mYzVJWEsxVU5LM3hXbTdhSHlKSmc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-10T13:02:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-10-73fe075361265bbb7b06",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T14:16:13Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
+      "first_published_at": "2026-12-10T13:02:01Z",
+      "latest_published_at": "2026-12-10T13:23:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
+    },
+    "2026-12-10-d268829eb174f7f6cf91": {
+      "title": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC Connecticut",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZUN2cnUxNnRfZnZHUFRpcHhUdmVxbXE2TlU5aXUybXVGY1p2dmo1UUEtb2Fmc3h2UG1rQ3k1ZkpKUndHZjBfNlFfRHA1WUFLUm1YNFlnbEF1QmYyd0d6VnBPWllXQV8zd0MzdW1HcXo0S2dSRVhnd3pKcmtCYWtKN1JMUjlmdUx2M0hLOXpHMlY1WTBwZ2k5c3ZWOV9PanBRZDdkblBBSVQ1TmRvZVhKakx6QlpNSHJyaEVtY2ZZNznSAcgBQVVfeXFMUEVMZWcyRGFqQks1YUV5aVNzNlpJc0RuUEstVktFWGpUUDBmRDJTZkVyalpDTTNHRGk2OU9KU19kMnhyZjViTHk1UjhFeVY5cXQtRV9BbzlkT0Z0SmVPdnotUkhKUk16QmVsekJPT3BfcFhZT2txeVVnMHA5WHV0T2pSb3JyYVRsd2hvbnVvVF9nUnRHVkN3d1pZX2dnRHVmRXlUakJOZ3Z2WS02UnpSSGdjN0pESFZLMnZlUUwtRXlSSkI5blZiY2k?oc=5",
+      "summary": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year NBC Connecticut",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "NBC Connecticut",
+      "publisher_url": "https://www.nbcconnecticut.com",
+      "country": "US",
+      "published_at": "2026-12-10T08:23:06Z",
+      "lang": "en",
+      "t": "(原始内容存档于2018-09-26) (英语). Time names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC Connedicut",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "NBC 5 Dallas-Fort Worth",
+        "NBC 6 South Florida",
+        "NBC Connecticut"
+      ],
+      "articles": [
+        {
+          "title": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC Connecticut",
+          "t": "(原始内容存档于2018-09-26) (英语). Time names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC Connedicut",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZUN2cnUxNnRfZnZHUFRpcHhUdmVxbXE2TlU5aXUybXVGY1p2dmo1UUEtb2Fmc3h2UG1rQ3k1ZkpKUndHZjBfNlFfRHA1WUFLUm1YNFlnbEF1QmYyd0d6VnBPWllXQV8zd0MzdW1HcXo0S2dSRVhnd3pKcmtCYWtKN1JMUjlmdUx2M0hLOXpHMlY1WTBwZ2k5c3ZWOV9PanBRZDdkblBBSVQ1TmRvZVhKakx6QlpNSHJyaEVtY2ZZNznSAcgBQVVfeXFMUEVMZWcyRGFqQks1YUV5aVNzNlpJc0RuUEstVktFWGpUUDBmRDJTZkVyalpDTTNHRGk2OU9KU19kMnhyZjViTHk1UjhFeVY5cXQtRV9BbzlkT0Z0SmVPdnotUkhKUk16QmVsekJPT3BfcFhZT2txeVVnMHA5WHV0T2pSb3JyYVRsd2hvbnVvVF9nUnRHVkN3d1pZX2dnRHVmRXlUakJOZ3Z2WS02UnpSSGdjN0pESFZLMnZlUUwtRXlSSkI5blZiY2k?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nbcconnecticut.com",
+          "published_at": "2026-12-10T08:23:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NBC Connecticut"
+        },
+        {
+          "title": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC 6 South Florida",
+          "t": "时间名称 Anthropic CEO 达里奥·阿莫代 2026年度人物 - NBC 6 South Florida",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFVnNWt2YzEtblQ1MHFBZWdYZnFmUzJoN0VOb21KTkEtQlpzeTFnUTYyZVpWeXpCcS1IRkJwelBCMzFCZnRhcmgzUTFWR0pYTXhTQ0JMMTZMUHdZUWZ2MXBLUjFUQ0N6eUdudWtEaWhyY3ZudUxaZFBIZVFsZ2I0UEp4S1pjUW8xbWozUHdIZExIeHc0WkZvcnhKSDAwVTljV3ZqMXpCQzA0QzJfYlZrRkJvNGsyNXlo0gHAAUFVX3lxTE93R3dKLWZMdHhPT2N2X196NXM1S1lQMDhGX1NZZXR3OTVCVHZIM2F2NF9Sa3RDakFEZkNFSk00eVl6U09BRjh2OFhaTUFIWFBSOXladHBZVzlNcUFHT0ExMFp6Y01nQzA4N2IzdVFKTmdPT2xZTFNaNVNYOWVOUUNfWjZaakRWeE4tVzJBTWtjdXEzMHowRW1CdTcxcW9EQmRyME5zUjJpWHJLSm5oSzNDdUFNdXBMbWZiZXpMaUYyMg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nbcmiami.com",
+          "published_at": "2026-12-10T07:59:42Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NBC 6 South Florida"
+        },
+        {
+          "title": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC 5 Dallas-Fort Worth",
+          "t": "时间名称 Anthropic CEO Dario Amodei 2026's Person of the year - NBC 5 Dallas-Fort Worth 互联网档案馆的存檔,存档日期2013-10-02.",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcTVhVWJGeWdCcEh4cXJoSDlhQWRWREFFeUtVYlF1YjNHZE02dUdEQ1ZhTHJ6d0dlZUhkb0JjY19aTnktSlJ1Y2RTc2NRRldRNUpQZlBzUnd2eU9qTGN1WnU5amVfeGp5VEo5SFF0bWRIUU5DVTZYRlJqaFkzMk9pMDhHZC14b0h5elpxa1dPb2p4UGhiU0RjSGpCTHQ3VFNPeFhvcUhURUxRM0Rna2RTeG9Jd3FXZ9IBvgFBVV95cUxQWnBVYTItSnVQbEFaM25vX25XVmdLekxyOFhfaHF3bkg1cHV3S0lwVVdBa0ZBcWc0WHI3ZnFmaXJLZVJoU21GUnI2eVhhOWp4X0FOQzVzX1FKRlhpYUxKYmVNMlcwRklVQUxqY2wtZFFWb1NxRTF3ZVNmeFB3YWNySE1LdjRSaFA5RmdBdU1wbDUxT2U4Wk5qM0dKanFrMk1vR2VzRWhFTjFJbDJrWEltUjJHeGVfMHlMUFBJa3RR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nbcdfw.com",
+          "published_at": "2026-12-10T06:59:42Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NBC 5 Dallas-Fort Worth"
+        }
+      ],
+      "id": "2026-12-10-d268829eb174f7f6cf91",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T14:16:13Z",
+      "last_ranked_at": "2026-12-10T14:16:13Z",
+      "first_published_at": "2026-12-10T06:59:42Z",
+      "latest_published_at": "2026-12-10T08:23:06Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-10T14:01:44Z"
+  "updated_at": "2026-12-10T14:16:13Z"
 }
