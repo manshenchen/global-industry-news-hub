@@ -410,12 +410,12 @@
       "id": "2026-12-10-e0bc5650e9eafbf57f2f",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T18:16:21Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T16:19:00Z",
       "latest_published_at": "2026-12-09T16:19:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-10-2a12583d463758f61690": {
       "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
@@ -478,12 +478,12 @@
       "id": "2026-12-10-2a12583d463758f61690",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T20:46:21Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T09:10:04Z",
       "latest_published_at": "2026-12-09T19:54:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-10-36df18ff7eec6fcd1da0": {
       "title": "相关人士：“允许运进核武器”已被写入日本安保战略草案 - 大河财立方",
@@ -545,12 +545,12 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-09T17:00:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-10-dd54d6539e64b1912f70": {
       "title": "Fears over AI's ability to break encryption intensify calls for regulation - KFDM",
@@ -677,7 +677,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -757,7 +757,7 @@
       "id": "2026-12-10-be690d76d432554ac201",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:01:26Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T13:35:00Z",
       "latest_published_at": "2026-12-10T00:00:00Z",
       "total_article_count": 4,
@@ -824,7 +824,7 @@
       "id": "2026-12-10-a9796c6050b90f6920da",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:31:47Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T22:32:08Z",
       "latest_published_at": "2026-12-09T22:46:06Z",
       "total_article_count": 3,
@@ -904,7 +904,7 @@
       "id": "2026-12-10-fe35e09dcf830f2697c9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:46:20Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T15:03:44Z",
       "latest_published_at": "2026-12-09T23:30:46Z",
       "total_article_count": 4,
@@ -971,7 +971,7 @@
       "id": "2026-12-10-6013bd4f43c84444b9df",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:48:12Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-10T00:08:43Z",
       "latest_published_at": "2026-12-10T00:13:22Z",
       "total_article_count": 3,
@@ -990,13 +990,14 @@
       "published_at": "2026-12-10T01:54:42Z",
       "lang": "en",
       "t": "AI攻击失业系统,7取出门户,AP来源说-NBC10费城",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "KCTV",
         "NBC10 Philadelphia",
         "The Mercury News",
-        "WINK News - Southwest Florida"
+        "WINK News - Southwest Florida",
+        "WUSA9"
       ],
       "articles": [
         {
@@ -1046,17 +1047,29 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Mercury News"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - WUSA9",
+          "t": "至少17个州失业系统遭到AI攻击,",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPRHNfU3ZjamFUeDBMZENFSnEyWUFHY0poVkw1aTlsVFFfOTRsNHJCOHlBZlhpdVpPMm03SWppV3dYQ2RUYjhnNWFLV0p4TFZBVTI0RWVydjhHeTE4N1g0bWVSVW5uUXZiNjlPZ3NLWXliWmJxdUFhSzhrRTViVnZTMlN6M19HdnM5RFg1ZFdmRjZBTXBDY0ZITHpjYWVRX01lamhkMFJnNWMtNXo3RE05ZEt2V3NKRlVBNDZ4SW9ESUpvMDRDdnQtNVVKaWZHMXowd2phSVpRWlZvMTRWWkN1S1g2V0JMalM0OENNOTR0OWo1WHN6Mk9XaU1VUDhWTmpVLTZTeF9GSVNoUXdBLWxmRlFsNU9EbEpjLWlZTWxCM0pVZk1QbTYtUExWckNHeHM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wusa9.com",
+          "published_at": "2026-12-10T01:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WUSA9"
         }
       ],
       "id": "2026-12-10-b61731f57754af8301e9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
-      "first_published_at": "2026-12-10T01:00:55Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
+      "first_published_at": "2026-12-10T01:00:00Z",
       "latest_published_at": "2026-12-10T01:54:42Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 4
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 3
     },
     "2026-12-10-d5142645b41f01a8cd32": {
       "title": "规范电力零售市场秩序《售电公司管理办法》修订印发- 即时新闻 - 东南网",
@@ -1118,7 +1131,7 @@
       "id": "2026-12-10-d5142645b41f01a8cd32",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T10:42:17Z",
       "latest_published_at": "2026-12-10T00:34:00Z",
       "total_article_count": 3,
@@ -1198,7 +1211,7 @@
       "id": "2026-12-10-0dcfb5e6072d3328ff98",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:16:36Z",
-      "last_ranked_at": "2026-12-10T02:46:16Z",
+      "last_ranked_at": "2026-12-10T03:01:29Z",
       "first_published_at": "2026-12-09T22:52:14Z",
       "latest_published_at": "2026-12-09T23:24:00Z",
       "total_article_count": 4,
@@ -1206,5 +1219,5 @@
       "rank": 7
     }
   },
-  "updated_at": "2026-12-10T02:46:16Z"
+  "updated_at": "2026-12-10T03:01:29Z"
 }
