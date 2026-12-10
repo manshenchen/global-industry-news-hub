@@ -1,26 +1,25 @@
 {
-  "updated_at": "2026-12-10T20:01:28Z",
+  "updated_at": "2026-12-10T20:16:19Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
     {
-      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3o1MVJpSXNZdW1kdnZ0NERqN0NGdERhYzZKQmVRUU9PdmF3QVFnMEpORW5zQkkyUlN2VVpDb0x3N0hjVkduU2JVWUd1R3JpRDVXT1ZYeFU0YWRGVkl5bUVnaE9COXpNU0dTMVk1ZWJ2ZjV5TlVMMUMtUnJfcjJNMGdSeGxYOEozclRCTkl4Yzh5ZzE50gGaAUFVX3lxTE5VUnFFR1V4WHViSl9VQ3lsbENPNnVUTGs3a0xwRnZCcmxpTHFBT1Fra001bHdhbjZVdzY3YW9GYWtQRHRIemkyVzBUWFBSTnpOeXNTU014X3E1eFhOejdaTzRFQ3VjOXd4WWZhSTFXOEV3WHNsUW91eHdwdW1jNU9YQnBFRUc0Z1o2UnQxVlBIb2ZFT2twdmFUaEE?oc=5",
-      "summary": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says ABC News - Breaking News, Latest News and Videos",
+      "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline - WPBN",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSkoxUURscnpvTnBEQk5BdU5WM0lSUWdMWEJtYzgydVQ2ZTR0b3p2QmVFQzRTRnVkX0oyRFhvRGg4VnhwOWxCX3RuRGQ2RUlvbUZlS1ZvbDZoTzZ0Sjl6Y2xNd1lDZXl5dUgzbUtJcVh6emwtSHRqRURXZGpBS3kxZm5TMm8wbno3Qm8wY1ExaktJWHk5M2RObFo0WjhQVEZqeXo2T255TWRQMjlUT3doU09ZaEpuZml6OWQ4N3NDQWZjLUJrdVlQMzZCQnBpZlNMaXZTOUZ0d0ZlMExFRV9HSHp2SFhYUWx6WHJUSXpQZGk3TkZLT1A4dEFSeDFGaUJhTXRUYkF3cVB6SmhENjFkdnEyT3NiY2VvcFdlZnplY2cwamEyc0xodVNlN2Q2dWNlZUNKVDlPeVVGbWI3RzFraEJ4N0RWdnc0U1haLUMzSTgwQlRkYmQ3Q3JVbTRPZFNTR05hWHpoNEwxMjBT?oc=5",
+      "summary": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline WPBN",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "publisher_url": "https://abcnews.com",
+      "publisher": "WPBN",
+      "publisher_url": "https://upnorthlive.com",
       "country": "US",
-      "published_at": "2026-12-10T14:17:47Z",
+      "published_at": "2026-12-10T12:38:35Z",
       "lang": "en",
-      "t": "AI攻击至少冲击了17个州的失业系统,",
-      "source_count": 28,
-      "article_count": 28,
+      "t": "至少17个州的失业系统遭到AI攻击,",
+      "source_count": 21,
+      "article_count": 21,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "ABC11 News",
-        "ABC30 Fresno",
         "ABC7 Bay Area",
         "ABC7 Los Angeles",
         "Boston Herald",
@@ -28,11 +27,8 @@
         "CNN",
         "KCTV",
         "KHOU",
-        "KSNB",
         "KTVN",
-        "KWCH",
         "localmemphis.com",
-        "NBC10 Philadelphia",
         "Orange County Register",
         "Sun Sentinel",
         "The Mercury News",
@@ -40,10 +36,7 @@
         "WBAL-TV",
         "WGRZ",
         "WINK News - Southwest Florida",
-        "WKYT",
-        "WMBF",
         "WPBN",
-        "WSMV",
         "WUSA9",
         "WWAYTV3"
       ],
@@ -388,7 +381,7 @@
       "id": "2026-12-10-b61731f57754af8301e9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T01:00:00Z",
       "latest_published_at": "2026-12-10T14:17:47Z",
       "total_article_count": 28,
@@ -407,11 +400,12 @@
       "published_at": "2026-12-10T18:06:15Z",
       "lang": "en",
       "t": "美国劳工部称正在调查AI协助袭击州失业系统事件-洛杉矶时报.",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "ABC11 News",
         "ABC7 Bay Area",
+        "ABC7 Chicago",
         "ABC7 New York",
         "Boston Herald",
         "La Nación",
@@ -471,6 +465,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "ABC7 Bay Area"
+        },
+        {
+          "title": "US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems - ABC7 Chicago",
+          "t": "美国劳工部称正在调查AI协助袭击州失业系统 - ABC7芝加哥",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0d2NXBBLVRKVDd2dFlIU1RFSUxFaUVBQjhHUDZqVUhPVW5kdkpSTVFmVXFjUFhaRmtpbnVvS014Z2ZqQmdQZEQ1b2Z6TzQ0UkNtTjZqYk5uZ1VFSDBvMkxoWVNuTnlIQW1idWlyWXRYQWxnalRYNTYzTm1ZbmJQaW9Ibk1HRVhpSHNZWUlXNWlvblVsd2Q0bU9EdEhrdDFSTjc5eVktVzFmV3kybFJQZXhjOHdMOHFFVHNxMFBDVUl3NVhIWFd3Sg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7chicago.com",
+          "published_at": "2026-12-10T17:42:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Chicago"
         },
         {
           "title": "US Labor Department says it's investigating AI attacks that hit state unemployment systems - La Nación",
@@ -572,12 +578,144 @@
       "id": "2026-12-10-e2ac7d720ac38d2db15a",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:16:10Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T14:31:00Z",
       "latest_published_at": "2026-12-10T18:49:47Z",
-      "total_article_count": 12,
-      "total_source_count": 12,
+      "total_article_count": 13,
+      "total_source_count": 13,
       "rank": 2
+    },
+    {
+      "title": "AI attacks hit at least 17 states' unemployment systems: AP source - ABC30 Fresno",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WTVZUeGR6Q1VQQi1FTG5kWTQ5dHpSLS13M1ppQWRVOUJUdDRtWVBhcE9wMms0WnZJYnlrVWppOXQwbVFPSnRKd3pnb2hLUQ?oc=5",
+      "summary": "AI attacks hit at least 17 states' unemployment systems: AP source ABC30 Fresno",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ABC30 Fresno",
+      "publisher_url": "https://abc30.com",
+      "country": "US",
+      "published_at": "2026-12-10T13:35:25Z",
+      "lang": "en",
+      "t": "ABC30 Fresno)的报导。",
+      "source_count": 8,
+      "article_count": 8,
+      "sources": [
+        "ABC30 Fresno",
+        "KSNB",
+        "KWCH",
+        "The Guardian",
+        "Washington Times",
+        "WKYT",
+        "WMBF",
+        "WSMV"
+      ],
+      "articles": [
+        {
+          "title": "AI attacks hit at least 17 states' unemployment systems: AP source - ABC30 Fresno",
+          "t": "ABC30 Fresno)的报导。",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WTVZUeGR6Q1VQQi1FTG5kWTQ5dHpSLS13M1ppQWRVOUJUdDRtWVBhcE9wMms0WnZJYnlrVWppOXQwbVFPSnRKd3pnb2hLUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc30.com",
+          "published_at": "2026-12-10T13:35:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC30 Fresno"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, source says - KWCH",
+          "t": "消息人士说,",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSEFkUF9YbFEtbi1ydnhpd0NXNGZ0OTVWN2JleWRTa1NLQzhhLURPME1oQWEzYzlZUGZfMjBzTGZfWHVQam1YRjE4UzRya1ZtMVFZNi1xZ3Rmck9MdldwYWZibmNqQlNyQnM5bkJxRTlQUXZMa0RCeFFBeE1Ta2puNE14TWRmM2JfcG5DSXJPNzJFX1hHWDlrWGplUXdXRWtqRjdkampkdEZ2Q3lZc1F1cNIBsAFBVV95cUxNSEFkUF9YbFEtbi1ydnhpd0NXNGZ0OTVWN2JleWRTa1NLQzhhLURPME1oQWEzYzlZUGZfMjBzTGZfWHVQam1YRjE4UzRya1ZtMVFZNi1xZ3Rmck9MdldwYWZibmNqQlNyQnM5bkJxRTlQUXZMa0RCeFFBeE1Ta2puNE14TWRmM2JfcG5DSXJPNzJFX1hHWDlrWGplUXdXRWtqRjdkampkdEZ2Q3lZc1F1cA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kwch.com",
+          "published_at": "2026-12-10T06:16:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KWCH"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, source says - KSNB",
+          "t": "消息人士说,",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR0VZbUNmeEtqOTZRa1NSSm1hc1MxUEFpeXlXUFl2TGRfSlBzTW8ybk1KMmJZRGZid0oySmJMT1I3Vm9jVU1GdkJBTGJ5U0FQdzJlNDY2ak04UWYwMTJiYlNrTWRqVWp5Z1JRcFZicE9NTE8wRUJ6S2tVbzdvS2R2TmtDLU56aGhHR2JNbGpULXBuUWRKX29rVHNCNHpsVEFwTHdjUEk5WXBXVHpHLUY1SXdMWGZOMlVW0gG4AUFVX3lxTE9HRVltQ2Z4S2o5NlFrU1JKbWFzUzFQQWl5eVdQWXZMZF9KUHNNbzJuTUoyYllEZmJ3SjJKYkxPUjdWb2NVTUZ2QkFMYnlTQVB3MmU0NjZqTThRZjAxMmJiU2tNZGpVanlnUlFwVmJwT01MTzBFQnpLa1VvN29LZHZOa0MtTnpoaEdHYk1salQtcG5RZEpfb2tUc0I0emxUQXBMd2NQSTlZcFdUekctRjVJd0xYZk4yVVY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ksnblocal4.com",
+          "published_at": "2026-12-10T02:57:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KSNB"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, source says - WSMV",
+          "t": "WSMV指出,",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRXRuZFg2c2p1VXhKSEVhWFVLcXRQQTZDcW5rNmdJN2gtcGtZTkhGU1BoZzh5NWdvc0YtM3JURm5PS0lmaEpHeVdxcnNDV3VKOUhzSEswR05GNmhNS2V6a2hLOGZacExjNUxNTS1Ua0Jhak5WeVd2Um1fUFU2b0ZkdkhRUTMxUmFDYUZqYWZVcE5POUhYbjE4Z2J1RWVhdDFBMGZSZnI1WVh6YzFCV0s1ZNIBsAFBVV95cUxPRXRuZFg2c2p1VXhKSEVhWFVLcXRQQTZDcW5rNmdJN2gtcGtZTkhGU1BoZzh5NWdvc0YtM3JURm5PS0lmaEpHeVdxcnNDV3VKOUhzSEswR05GNmhNS2V6a2hLOGZacExjNUxNTS1Ua0Jhak5WeVd2Um1fUFU2b0ZkdkhRUTMxUmFDYUZqYWZVcE5POUhYbjE4Z2J1RWVhdDFBMGZSZnI1WVh6YzFCV0s1ZA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wsmv.com",
+          "published_at": "2026-12-10T02:34:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSMV"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, source says - WKYT",
+          "t": "消息人士说,",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcENXUjVTOVpRS0VnLTlOVlQ1bTRsQVNCWDR5MFlJSzBnUW41Y2lKY2x0RGJCQlNXcnIyekF4SWt2ejNQMVFNQUFicVJaQWZYa0ZsbDhRMnE5aHA5N1FUallHY2d0T0YtalhuU2F3NGpkZ0JWMHJyWmtXVzhfdTY0U1YwOU5pSlVXYmtQVmd4R2tHcHV6M0VLMkVKZjTSAbABQVVfeXFMT1ZpX0NVS2FnODZBTEtGOXhuSktUOVFDSkZCSGd3MERGR3JJUkJESFFISHdmZVRQTG5hZDZIbTN4SEFMeWtpbmJYYjZhdXp2NmtFcFQtZ1l5ZEtJazhxeWlWT0RIcVZmNXc4dmI0X0NvZmc2NzZCV0xJRkU1QXBJYXVVZ29jXzQxSFEzMTlQUVgtU0tUU3dKMXZ4U0Z3dGk4TnhDRW9laUluRFhkNnYtUXg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wkyt.com",
+          "published_at": "2026-12-10T02:23:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKYT"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, source says - WMBF",
+          "t": "消息人士说,",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDRjampiMG9mbzdMaVJfcXdYcl9VYVRHNnh0c01SVTU1XzRTZXJ4Y3FaRkhyb2M3dVM2c0ppeXpjVjVMLUhCTzRJVk0yS3NIdDlhcVdWa2dHbkxQNmJxeS1IZkJmdEdDRC1lS0NOMlllc0J3LW5BcVEzajAyRDd4M1dodDc1YU05dGtpRmpnM2E0Q0NQNEc1NGVMbDVHakFYUWfSAbYBQVVfeXFMUFhKa0xqVHYwaFlNYjhiY3luQTVGYWJsVkJJZGpyT0Z6SU5ha1BiaGF4bTdkUnpGa0hKQ3VpbkdHOVNNdVptMkVmcjFIUDBELXBSb0htSFlKR3VJal90bnVTSVI5UF92cEhrVXlLMVRhTzI5dGRlSEVQOGR2aDhsNkVBTFo1TTBmWXYxV255TlRFTHptNndBTEZVSjF4Zk8yUmhYNmlCSDloQUsweHdoWFBTTmFiSWc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wmbfnews.com",
+          "published_at": "2026-12-10T02:23:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WMBF"
+        },
+        {
+          "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+          "t": "AI针对至少17个美国州失业系统的攻击",
+          "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-10T02:11:31Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Artificial intelligence attacks hit unemployment systems in at least 17 states - Washington Times",
+          "t": "人工智能袭击袭击至少17个州失业系统-华盛顿时报.",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODhTZkk1M0U3MDg0b25mYlNtakd3TktUM3R2bURhR0lTcktUN2prU19yVWZKWE1VYmJjYkJSZXlEWmZIcHl0LVoyYWtYWW1uNnVvYzNhbFVNV1BrcF84S3BiLXRMOEprMWN2VXpZY2RBSWNXeE55clU5a0xHUkstamY5Y1BDS044YTlPcnhTeml3U1NsRHlBSU42bW51eVEwQUk2RmwxTGw0b1Nka1J4NDF4TkY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.washingtontimes.com",
+          "published_at": "2026-12-10T01:00:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Washington Times"
+        }
+      ],
+      "id": "2026-12-10-4ea9f8e396b9f95fc0de",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T06:01:27Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
+      "first_published_at": "2026-12-10T01:00:56Z",
+      "latest_published_at": "2026-12-10T13:35:25Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 3
     },
     {
       "title": "Fears over AI's ability to break encryption intensify calls for regulation - KFDM",
@@ -704,12 +842,12 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Anthropic’s Amodei named Time’s Person of the Year for 2026 amid AI uncertainty - Baltimore Sun",
@@ -895,31 +1033,32 @@
       "id": "2026-12-10-d268829eb174f7f6cf91",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T14:16:13Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T06:59:42Z",
       "latest_published_at": "2026-12-10T19:24:27Z",
       "total_article_count": 13,
       "total_source_count": 13,
-      "rank": 4
+      "rank": 5
     },
     {
-      "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen - WRAL",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTm13VkhIOWRyQVc5QWZfdE13Uk92YWJSMGFEd0ZCTkh1Z29ma01odzF2R3pqMi1hNG1IWmJXMlYzYm9pRTBEbmtYSjBtVlZyUXFTQVcyWW5NTWVvbVUyc3ZyMW1SWTNteTNCVFZmNG1rdW5EdFlSaDB1Um5Kb3BfLVdsT3ZvcnBMZ2h4Nkdrb2xPOHp3eFZvNUZLV0thYjVXckNGQ1poUldOQW8yYkJzbW1RYThTZVVia2FRay1zNEtHUQ?oc=5",
-      "summary": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen WRAL",
+      "title": "Nvidia CEO Jensen Huang returning to Capitol Hill as probes into AI chip sales deepen - NBC Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEFvZGx0OXdZcGdDRzFzTEFLMW9FbG1iZlY3S2FZUE0ybUppUThJa0VfR2Y3Mk44RG9HTGN5Wlk0OGlQU0tfU3RvS3FrSGZlckEzbGpiclBVQjVyWFRwa2tUV196VEpHTU5tOE50OVJra01YeHpfN3JUd0FaUTZSRVRBTmZpVHppSGE0ZThPVjg2enJ4X0wwbmpjWFNRczlDQWpnOFlFdzBPT1RUUDFaeTJwTzh3bFHSAb8BQVVfeXFMTmJaVXU2dHZ4emFyMFdCYVBFWTRkejNQWGh3YXF4X2VtVlkwOGhJNnY1RTVxYjNSVy1LSldsRHJKbWFGNTFyaEdFXzVuZ1c1ZTBUWlRxUWJjaEpEenUxaV9EVkFiZzFqRGM1ckFIV29rNEpKeV9jZTd5bTlzOVRXTC01TDJrQnhTLVowbjlTdXgycFZJbUIwOTBCV0k4QXBPMEVtbGRhc0tReWlWQ3FNMl82d0NTczRCZ1dYclV5YTA?oc=5",
+      "summary": "Nvidia CEO Jensen Huang returning to Capitol Hill as probes into AI chip sales deepen NBC Bay Area",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WRAL",
-      "publisher_url": "https://www.wral.com",
+      "publisher": "NBC Bay Area",
+      "publisher_url": "https://www.nbcbayarea.com",
       "country": "US",
-      "published_at": "2026-12-10T12:12:31Z",
+      "published_at": "2026-12-10T17:33:37Z",
       "lang": "en",
-      "t": "Nvidia首席执行官Jensen Huang要回Capitol Hill 随着AI芯片销售的探针加深 - WRAL",
-      "source_count": 6,
-      "article_count": 6,
+      "t": "Nvidia CEO Jensen Huang 回到Capitol Hill 随着AI芯片销售的探针加深 - NBC Bay Area",
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "Bozeman Daily Chronicle",
         "dailyjournal.net",
         "MyNorthwest.com",
+        "NBC Bay Area",
         "WKMG",
         "WRAL",
         "WTOP News"
@@ -936,6 +1075,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "PBS"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang returning to Capitol Hill as probes into AI chip sales deepen - NBC Bay Area",
+          "t": "Nvidia CEO Jensen Huang 回到Capitol Hill 随着AI芯片销售的探针加深 - NBC Bay Area",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEFvZGx0OXdZcGdDRzFzTEFLMW9FbG1iZlY3S2FZUE0ybUppUThJa0VfR2Y3Mk44RG9HTGN5Wlk0OGlQU0tfU3RvS3FrSGZlckEzbGpiclBVQjVyWFRwa2tUV196VEpHTU5tOE50OVJra01YeHpfN3JUd0FaUTZSRVRBTmZpVHppSGE0ZThPVjg2enJ4X0wwbmpjWFNRczlDQWpnOFlFdzBPT1RUUDFaeTJwTzh3bFHSAb8BQVVfeXFMTmJaVXU2dHZ4emFyMFdCYVBFWTRkejNQWGh3YXF4X2VtVlkwOGhJNnY1RTVxYjNSVy1LSldsRHJKbWFGNTFyaEdFXzVuZ1c1ZTBUWlRxUWJjaEpEenUxaV9EVkFiZzFqRGM1ckFIV29rNEpKeV9jZTd5bTlzOVRXTC01TDJrQnhTLVowbjlTdXgycFZJbUIwOTBCV0k4QXBPMEVtbGRhc0tReWlWQ3FNMl82d0NTczRCZ1dYclV5YTA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nbcbayarea.com",
+          "published_at": "2026-12-10T17:33:37Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NBC Bay Area"
         },
         {
           "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen - WRAL",
@@ -1013,12 +1164,12 @@
       "id": "2026-12-10-97c624456d4d297d659b",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T12:05:01Z",
       "latest_published_at": "2026-12-10T17:57:58Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
-      "rank": 5
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 6
     },
     {
       "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) - The Globe and Mail",
@@ -1106,12 +1257,12 @@
       "id": "2026-12-10-d4ba532f974e14159b76",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T09:20:00Z",
       "latest_published_at": "2026-12-10T09:41:09Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "美媒：美联邦调查局局长秘访俄罗斯--国际 - 人民网",
@@ -1199,12 +1350,12 @@
       "id": "2026-12-10-0dcfb5e6072d3328ff98",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:16:36Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-09T22:52:14Z",
       "latest_published_at": "2026-12-10T00:54:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道 - 人民网财经",
@@ -1291,12 +1442,12 @@
       "id": "2026-12-10-116284421fb9dc729a06",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T09:31:25Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T01:12:00Z",
       "latest_published_at": "2026-12-10T07:06:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "「足利事件」で再審無罪・菅家利和さんが死去、８０歳 - 読売新聞",
@@ -1383,12 +1534,12 @@
       "id": "2026-12-10-ff80d4617fb1743d168e",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T05:31:27Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T01:34:45Z",
       "latest_published_at": "2026-12-10T03:54:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - The Globe and Mail",
@@ -1463,12 +1614,12 @@
       "id": "2026-12-10-73fe075361265bbb7b06",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T14:16:13Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T13:02:01Z",
       "latest_published_at": "2026-12-10T13:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "More than a dozen states hit with AI attack on states' unemployment systems, according to AP source - WISN",
@@ -1543,12 +1694,12 @@
       "id": "2026-12-10-4c1e5a40fd9531a8ffdd",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:01:45Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T13:20:00Z",
       "latest_published_at": "2026-12-10T13:22:48Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "日媒曝“允许运进核武器”已被写入日本安保战略草案-欧时大参–欧时网 - 欧洲时报",
@@ -1659,12 +1810,12 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-10T11:42:19Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "YouTuber-educator Khan Sir injured in road accident in Bihar - The Indian Express",
@@ -1739,12 +1890,12 @@
       "id": "2026-12-10-968a243b83a184e98858",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T08:04:38Z",
       "latest_published_at": "2026-12-10T11:04:32Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "美国众议院通过禁止进口中国汽车的法案，外交部回应 - 新浪财经_金融信息服务商",
@@ -1819,12 +1970,12 @@
       "id": "2026-12-10-d3a5b6e03fd12ae5b0e6",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T01:20:03Z",
       "latest_published_at": "2026-12-10T09:14:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC Connecticut",
@@ -1899,12 +2050,12 @@
       "id": "2026-12-11-d268829eb174f7f6cf91",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T19:31:16Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T06:59:42Z",
       "latest_published_at": "2026-12-10T08:23:06Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "美国会公布2027财年国防授权法案妥协版本 - 中国新闻网",
@@ -1979,12 +2130,12 @@
       "id": "2026-12-10-18ce5e7891cf3449f1e7",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T10:01:31Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T06:57:12Z",
       "latest_published_at": "2026-12-10T07:59:25Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Singapore AI researchers release local laboratory for self-modifying artificial intelligence - Detroit Free Press",
@@ -2059,12 +2210,12 @@
       "id": "2026-12-10-59ebf4a56dd3c2a4856c",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T07:46:03Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T06:30:00Z",
       "latest_published_at": "2026-12-10T07:24:37Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "创造斯诺克历史！白雨露逆转世界第一吴宜泽 - 新蓝网",
@@ -2139,12 +2290,12 @@
       "id": "2026-12-10-33146caabef279e48954",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T04:42:00Z",
       "latest_published_at": "2026-12-10T06:12:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "韩国国会通过最高法院院长弹劾动议案 - 中国新闻网",
@@ -2218,77 +2369,10 @@
       "id": "2026-12-10-8a4f04b111add9b9c281",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:01:33Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
+      "last_ranked_at": "2026-12-10T20:16:19Z",
       "first_published_at": "2026-12-10T09:12:32Z",
       "latest_published_at": "2026-12-10T16:26:57Z",
       "total_article_count": 4,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "PROX.SUPPORT SIGNS AGREEMENT TO GO PUBLIC THROUGH MERGER WITH PUBLICLY TRADED COMPANY - IndyStar",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEtIMXRHR25IYmdROC1EZHFCWHhrcjFQS1NweDdVWm94bXVLYUtoVHV6WHl3c21vOXh1ZFZTcm1PbnFHaHdzWFN0eEVjaHNfV2lXU1FodUl6ZTgxUW5SMzFKUXkycnVYSmNxQ1VfR1hXa3pGS2xSOWxVQ2tnRFNVZC05WEIxOUdxLUxXc1lkMjZhVjd3ODBpS0UwTjFTcFFxYmZ6Zm1sZnVUdTVFbWhjbjRvMVB2dmhINzU1eGs3NkNvUUZFT1pQb3Jfc3B3bTI4cmhJNQ?oc=5",
-      "summary": "PROX.SUPPORT SIGNS AGREEMENT TO GO PUBLIC THROUGH MERGER WITH PUBLICLY TRADED COMPANY IndyStar",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "IndyStar",
-      "publisher_url": "https://www.indystar.com",
-      "country": "US",
-      "published_at": "2026-12-10T17:26:54Z",
-      "lang": "en",
-      "t": "方案. 签署协议,与公开贸易公司通过市场进行公开",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Democrat and Chronicle",
-        "IndyStar",
-        "The Detroit News"
-      ],
-      "articles": [
-        {
-          "title": "PROX.SUPPORT SIGNS AGREEMENT TO GO PUBLIC THROUGH MERGER WITH PUBLICLY TRADED COMPANY - IndyStar",
-          "t": "方案. 签署协议,与公开贸易公司通过市场进行公开",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeEtIMXRHR25IYmdROC1EZHFCWHhrcjFQS1NweDdVWm94bXVLYUtoVHV6WHl3c21vOXh1ZFZTcm1PbnFHaHdzWFN0eEVjaHNfV2lXU1FodUl6ZTgxUW5SMzFKUXkycnVYSmNxQ1VfR1hXa3pGS2xSOWxVQ2tnRFNVZC05WEIxOUdxLUxXc1lkMjZhVjd3ODBpS0UwTjFTcFFxYmZ6Zm1sZnVUdTVFbWhjbjRvMVB2dmhINzU1eGs3NkNvUUZFT1pQb3Jfc3B3bTI4cmhJNQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.indystar.com",
-          "published_at": "2026-12-10T17:26:54Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "IndyStar"
-        },
-        {
-          "title": "PROX.SUPPORT SIGNS AGREEMENT TO GO PUBLIC THROUGH MERGER WITH PUBLICLY TRADED COMPANY - Democrat and Chronicle",
-          "t": "方案. 签署协议,与公开贸易公司通过市场进行公开 -- -- 民主与纪事",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdTlCbmkxU010WXNFVUV5LUplSndta3gyd0k3bEJndzFMME9RUXJHVG1LV3ZUYVNITFFzOGZvWlZHME56SjNoLXh3YmNKaFNqT0pxMjRPejNBcDdPTUFrb2NwS21lM3BoSzBOSVZWM0NlU3BVd1VWZmRRUXlBNS1jMFRncWw3VkJZWGg4YmJBNWZ5MUZwWjNnRXVYbzJ6TmoxRHl1MjNhazhrZnZKWmpyRHRuTHEzdkFDQUkzUEJ3QnhKamhFeHo2dzJXbGZ0NTRtUVU4NUJjdFMwa0JEcXJUdnZSbG4?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.democratandchronicle.com",
-          "published_at": "2026-12-10T17:08:21Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Democrat and Chronicle"
-        },
-        {
-          "title": "PROX.SUPPORT SIGNS AGREEMENT TO GO PUBLIC THROUGH MERGER WITH PUBLICLY TRADED COMPANY - The Detroit News",
-          "t": "(原始内容存档于2018-09-21) (中文(简体) ). Prox. Supports Agreement Convention to go public Trade Company - 底特律新闻",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV2Z1QWpzWVNwUDE3NU0xdWkzdFdfV3ZrVV94R1I3X2tXazh5M1pUNDhUZ3Zxemd6aFFEd3BTamhfT1FlSW1DSW9GalpBd21kYUk1NHlrM3h1N1NsMmREb1RxYTNJSW5yckkzLU1UOGJuMXNvOWtRbGtnWURCTGlNUnFhT1diOGpWeUNaQlhILXE4THVNMXRpNmhpa2Q5WTVGampDMlo3Uk5FTXgxTEY5amxRM1FSV1d1d3NZZGJOUG0zTVNKNjdrUU9IeTNFZ1hGV3JpUnJZSnI?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.detroitnews.com",
-          "published_at": "2026-12-10T17:05:57Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Detroit News"
-        }
-      ],
-      "id": "2026-12-11-202c70cf834e3bf8d615",
-      "detail_path": "data/events/2026-12-11.json",
-      "first_seen_at": "2026-12-10T19:31:16Z",
-      "last_ranked_at": "2026-12-10T20:01:28Z",
-      "first_published_at": "2026-12-10T17:05:57Z",
-      "latest_published_at": "2026-12-10T17:26:54Z",
-      "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
     }
