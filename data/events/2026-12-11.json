@@ -430,7 +430,7 @@
       "id": "2026-12-11-9313e6c67f3418ee3666",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T18:16:24Z",
-      "last_ranked_at": "2026-12-10T21:16:09Z",
+      "last_ranked_at": "2026-12-10T21:31:24Z",
       "first_published_at": "2026-12-10T15:21:27Z",
       "latest_published_at": "2026-12-10T19:25:20Z",
       "total_article_count": 11,
@@ -657,13 +657,93 @@
       "id": "2026-12-11-ea5a2d54a190cc55ca41",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T20:31:17Z",
-      "last_ranked_at": "2026-12-10T21:16:09Z",
+      "last_ranked_at": "2026-12-10T21:31:24Z",
       "first_published_at": "2026-12-10T10:43:00Z",
       "latest_published_at": "2026-12-10T10:45:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
+    },
+    "2026-12-11-a6fe4ef25465e5c63897": {
+      "title": "Banks confront growing risks as AI reshapes cybersecurity threats - WCIV",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeTJZOXpVeC1CU3Etalc1blpybUNxYXFyWW9fZnBFWG5MRGZGZlVLcU5vUEZycEJCRGlFVlB6Y1A4LWx4djJXSlFwUmNRUUVkTUpIMzlqME1YSzJhLTFMSW1BTFhiVVg0R0tGT1V5d0NiYTQ3bXJxU1lUUk9yUUI3aHdWOWdkRGQtSUFXeFF1Qkdtb3dWdDJZeGxMSTljeVhrOS1tbnNCYkVSNnRKcjlDR1YtdWE5cFRNdFY5V3lQQnN3SWFtbEZGOTBhMm1oRDF2MDZwMDRwZXRVODFIY2gyUGh0c3ExR0Y0R2QyOWsyTEJzamc1dmttZmp5U3hvZENkX044bnVCZmtGa3ZKZWJpRQ?oc=5",
+      "summary": "Banks confront growing risks as AI reshapes cybersecurity threats WCIV",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WCIV",
+      "publisher_url": "https://abcnews4.com",
+      "country": "US",
+      "published_at": "2026-12-10T18:59:07Z",
+      "lang": "en",
+      "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险-WCIV",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "KOKI FOX 23",
+        "WBFF",
+        "WCIV",
+        "WKEF"
+      ],
+      "articles": [
+        {
+          "title": "Banks confront growing risks as AI reshapes cybersecurity threats - WCIV",
+          "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险-WCIV",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeTJZOXpVeC1CU3Etalc1blpybUNxYXFyWW9fZnBFWG5MRGZGZlVLcU5vUEZycEJCRGlFVlB6Y1A4LWx4djJXSlFwUmNRUUVkTUpIMzlqME1YSzJhLTFMSW1BTFhiVVg0R0tGT1V5d0NiYTQ3bXJxU1lUUk9yUUI3aHdWOWdkRGQtSUFXeFF1Qkdtb3dWdDJZeGxMSTljeVhrOS1tbnNCYkVSNnRKcjlDR1YtdWE5cFRNdFY5V3lQQnN3SWFtbEZGOTBhMm1oRDF2MDZwMDRwZXRVODFIY2gyUGh0c3ExR0Y0R2QyOWsyTEJzamc1dmttZmp5U3hvZENkX044bnVCZmtGa3ZKZWJpRQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews4.com",
+          "published_at": "2026-12-10T18:59:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCIV"
+        },
+        {
+          "title": "Banks confront growing risks as AI reshapes cybersecurity threats - WBFF",
+          "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险。",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNzNCRFl3MnlOUUN0alFyTjFhWlZPWXVTTHA3ZjFvU1YwZVhHSExLbFFTUE56X2JNYThHSFdhVVowV19FNzNjOURWX0Z1ZFotR0hCN1lJQWpJUVd4Y2JBdDdYak9pUTY5a2hRQ1FHSllBcHdURHNVdmpUREw0ekJlTlNKcS02X2ZySHJ5Skl0dnA3WmotaFkteHlfTWRXQVZpbE5pdUp4WGcwUjNQSTVrd3h6Q21JM2RUZWtmc2NQdnlqUlNEYUNsWncwQnFYQjUyRjhkREo0YlRXcENGaDh2dGN2YUhOZWZDSWdqUjJEXzRDSXZBSTI3YQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://foxbaltimore.com",
+          "published_at": "2026-12-10T18:58:29Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBFF"
+        },
+        {
+          "title": "Banks confront growing risks as AI reshapes cybersecurity threats - KOKI FOX 23",
+          "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险-KOKI FOX 23",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYWFlR01UenlvclJ4VU9uWFdRaVRZN0pkdHNfTDVlV1E5YVRmSWVUNmZHdTRtQzd5OHlBRjRoQk5VV3NabHZpZUhKS1dtSlUzaDNKQmZOOEpwTnBCdVROc0w5OHZBcXVLaldoeTdMbF9FWXZhZnlqTW1aTnQ4dmdyNXFPa1hfbDM2UGtaVTg1SnlaMTNGTzJ3MjJMSE1VN2ZrN21qM1pZQXI1dGhvYXhuVEFfb0liWXlCSXMxX2xoalBkSEI0SUlGbDhfb0trczNZdVVIOUZfcVg0MzN4STVuWVZvb3RIRzQydHJnSE1sSQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox23.com",
+          "published_at": "2026-12-10T18:55:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KOKI FOX 23"
+        },
+        {
+          "title": "Banks confront growing risks as AI reshapes cybersecurity threats - WKEF",
+          "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险 - WKEF",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSVRPSU5yNkdneE5GVndwZ2lSZ3lodWNwb0dQVy1KQ1J4MHFJN1NvVlFSdUlNWFRLRGVkTHRkNUhTOGloekhON3R2UXAySTVXUGpyUl9oMXRTaDRMOUNQUkE4aTVUQVdzOXhyc3JDYUhydXViVHRpNXUwYkhxcWt1SnRkb1RuWGZMWGJIZENNMjBnNWhlWDhhUmMwZ2hTd0pBRnhSRHlMMVhBVjZpa1FzY25YanRwa0RnRzVBQ2NIRnBBU1lzSUpXYkV2T0c0WnVvWWt2LXdTTUxGVTNJVGhJR2JRc29ORnRrQ0o2VVRTSFVkRWhHYWNDcEUyUFBmY01ndzBfTi1EWHhGeWI0NXVBYm5OWXljZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://dayton247now.com",
+          "published_at": "2026-12-10T18:54:13Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKEF"
+        }
+      ],
+      "id": "2026-12-11-a6fe4ef25465e5c63897",
+      "detail_path": "data/events/2026-12-11.json",
+      "first_seen_at": "2026-12-10T21:31:24Z",
+      "last_ranked_at": "2026-12-10T21:31:24Z",
+      "first_published_at": "2026-12-10T18:54:13Z",
+      "latest_published_at": "2026-12-10T18:59:07Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-10T21:16:09Z"
+  "updated_at": "2026-12-10T21:31:24Z"
 }
