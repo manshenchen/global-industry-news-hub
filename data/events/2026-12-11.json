@@ -62,13 +62,81 @@
       "id": "2026-12-11-8c7ad6a065d192c706d8",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T16:01:00Z",
-      "last_ranked_at": "2026-12-10T16:01:00Z",
+      "last_ranked_at": "2026-12-10T16:16:03Z",
       "first_published_at": "2026-12-10T14:00:00Z",
       "latest_published_at": "2026-12-10T14:19:54Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
+    },
+    "2026-12-11-2548bd5297035683adf6": {
+      "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+      "link": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+      "summary": "Nobel Peace Prize laureate Navi Pillay said on Thursday that ​seeing the defeat of apartheid and South Africa's transition to democracy had taught her change was possible, offering hope as the world again faces dark times. Pillay, 85, represented South Africa's first democratic l",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "France 24 English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "FR",
+      "published_at": "2026-12-10T16:05:48Z",
+      "lang": "en",
+      "t": "诺贝尔和平奖获得者皮莱说,通过种族隔离生活 教会她改变是可能的",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "France 24 English",
+        "Reuters",
+        "The Hindu"
+      ],
+      "articles": [
+        {
+          "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+          "t": "诺贝尔和平奖获得者皮莱说,通过种族隔离生活 教会她改变是可能的",
+          "link": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-10T16:05:48Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible - Reuters",
+          "t": "诺贝尔和平奖得主皮莱表示,",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPallOcFVfMDFwaEZmSHRpY1lTdmxrTmtwaGszVFQtOU1tSWJ6SHVSaDRoejVfY3J5Sy0yQzFYblZTWTliNU9mNDktSTFPV3R2OUlBZk1lRkp1Xy1tUzFxXzFoclFIMDV6MFFLSm5UX20yTlJQaE1Lb0ZiNXJSejlEYXlxNXdMVFVSY3VxcFBQQWRnTF84YmpaLUMyUEluUGM0dVVDY1NndGFXWGQtX2FFc3hWVzlvTEk?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-10T13:44:45Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Navi Pillay receives Nobel Peace Prize; says living through apartheid taught her change is possible - The Hindu",
+          "t": "Navi Pillay获得诺贝尔和平奖,",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYlp4Q1gtcU1sOXQ4MnhCNWtlZVRBaUZBZzVaMVg2Z2U1N3ltOU1qZmFCRWtzaTVxRkRSUTRkT1diNzhfQU8xWEpaZ2N0cTJrYy1tTzRwUHZSVWl1dkN0aFVHWXNFaHFvUk1mVEtLUkZ4YUFVeTFJTG5QbjJNS2tLVUtrOWp4MmRPR3lfaF9ZTXV4MjZod3dwaU1fa3RrUW1RM2pQUVNmN2pKNGNoNDY1aEEwZ1pOZzBEM2RBUnkxb1VZTEg1Z1NmV1F2UmJJS2YycW1MYUFndEVtRWJtUGV1NnlwQlhmNWhJOVVwZi1uZFJ3MDNaYzgzX3VMaDR4azNLRmfSAYgCQVVfeXFMTmViS19LVTFQSkI1amF6N0F6SDZVWmhiZ3diczgtQ1VEUk83TFNPcGJuT29jbG5WRE9aNUFwVllONG9BT3k5Z2dScTJ1Z2xudE1zbmdYai1BT0wyempfMVU2M0JlMHVJaW42X3RjMTFPZ3EwdnhycXQwaTUxU01vbmZMRl9RMTY1TjJUdnM0RmFLeUFWM3Y5RWZVVndvQWtMMEdla3lKNnB4RDFPUURqU2pjQ1h3Rk9zVGxwcjRKYngtTDE4UkVMN1pmQk5HZU1wTlR1cnRScndybFpHbzZISl9yMVNMNUlUd3FrRFZCVG5HZldzVjhLUEJjM2NValR3VnR6SkF5NEJx?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.thehindu.com",
+          "published_at": "2026-12-10T13:28:29Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "The Hindu"
+        }
+      ],
+      "id": "2026-12-11-2548bd5297035683adf6",
+      "detail_path": "data/events/2026-12-11.json",
+      "first_seen_at": "2026-12-10T16:16:03Z",
+      "last_ranked_at": "2026-12-10T16:16:03Z",
+      "first_published_at": "2026-12-10T13:28:29Z",
+      "latest_published_at": "2026-12-10T16:05:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 17
     }
   },
-  "updated_at": "2026-12-10T16:01:00Z"
+  "updated_at": "2026-12-10T16:16:03Z"
 }
