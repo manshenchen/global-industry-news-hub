@@ -264,13 +264,93 @@
       "id": "2026-12-11-bf231009db189a637269",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T17:46:21Z",
-      "last_ranked_at": "2026-12-10T18:01:22Z",
+      "last_ranked_at": "2026-12-10T18:16:24Z",
       "first_published_at": "2026-12-10T10:04:35Z",
       "latest_published_at": "2026-12-10T17:23:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 20
+    },
+    "2026-12-11-9313e6c67f3418ee3666": {
+      "title": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year - upi",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdC1rNDhnU2FrRExtX2VmRFRnaGpxandxV2hwYm1kMkN5XzBiUk1HYUo4cFJVT0pMRnFWdElLTmVzXzRRV2pLa0M5b1RtYnNYVTBOM09ZVGp6eWFnaXlRS05ONFBoM21TcVJ2MnZvWnlZbFhiZ1JMSFZQV0ZjTFlOVzYtRzl4VW4zN2hjU2ZYS1h3ZUHSAZgBQVVfeXFMUHc2VVluNzlqenJMS29rSGdaMVRqdVRRdWd4ZlAzX1ZjOTY1TG5LYVZuU09kRnEwVDNVLXFOcXpuNFEzWVVBb1BQcDNnTFFhWVhfZ3pjY2ZBMmNia0RtYlA3cDBqRUg2Y1NLbkJLSXgxQzZvNWF4U3UyMndiSzYtT0J0eUxlNEFDZ0QzeE40Mm5udUY1N3BXUDc?oc=5",
+      "summary": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year upi",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "upi",
+      "publisher_url": "https://www.upi.com",
+      "country": "US",
+      "published_at": "2026-12-10T18:04:42Z",
+      "lang": "en",
+      "t": "Anthropic CEO Dario Amodei 命名为 Time's 2026 Person of the Year - upi 互联网档案馆的存檔,存档日期2013-12-21.",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "France 24",
+        "The Guardian",
+        "The Hill",
+        "upi"
+      ],
+      "articles": [
+        {
+          "title": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year - upi",
+          "t": "Anthropic CEO Dario Amodei 命名为 Time's 2026 Person of the Year - upi 互联网档案馆的存檔,存档日期2013-12-21.",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdC1rNDhnU2FrRExtX2VmRFRnaGpxandxV2hwYm1kMkN5XzBiUk1HYUo4cFJVT0pMRnFWdElLTmVzXzRRV2pLa0M5b1RtYnNYVTBOM09ZVGp6eWFnaXlRS05ONFBoM21TcVJ2MnZvWnlZbFhiZ1JMSFZQV0ZjTFlOVzYtRzl4VW4zN2hjU2ZYS1h3ZUHSAZgBQVVfeXFMUHc2VVluNzlqenJMS29rSGdaMVRqdVRRdWd4ZlAzX1ZjOTY1TG5LYVZuU09kRnEwVDNVLXFOcXpuNFEzWVVBb1BQcDNnTFFhWVhfZ3pjY2ZBMmNia0RtYlA3cDBqRUg2Y1NLbkJLSXgxQzZvNWF4U3UyMndiSzYtT0J0eUxlNEFDZ0QzeE40Mm5udUY1N3BXUDc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.upi.com",
+          "published_at": "2026-12-10T18:04:42Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "upi"
+        },
+        {
+          "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ - The Guardian",
+          "t": "\" 时代杂志 \" 名称:Anthropic CEO Dario Amodei \" Person of the Year -- -- 卫报",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theguardian.com",
+          "published_at": "2026-12-10T17:42:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Anthropic CEO named Time person of the year - The Hill",
+          "t": "(原始内容存档于2018-09-21) (英语). Anthropic CEO named Time person of the year - The Hill.",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0RKSzdaMHJ0YmhGNUZGZ2lsUVlUSlFzX285SUZxdUtCMlpkek5NQWRvNWt3cGtKLTNsM2YxY2Zwd1RDc29tN2ROMXdPVW95UUJLaFFfVlRmZnFQNFNqMEtiU0FwSlRSNGxpRk9mSjdmc3BONUVvRVB1T3B5ZmJLVjBtT05qT0NYZHQ3V2xRQdIBlAFBVV95cUxOV1lZUmtwT1RWUTItQktEdk4tRktkcVZFRnRBb3N4ZEFQdnd5Z2o0NXMteWRGV2pLSXhKLUdoZWxnV2hDUEgwUERjRi1ITTZsRTM4aW5mN3BzTzUwUlVTVmNubk8zQUxjS3V2d1d3WWQwQWRmY3A1cGJySWZIdjdSdUlWcDRZcHhZcll4OFBTVUhCVnlS?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://thehill.com",
+          "published_at": "2026-12-10T15:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "Time names Anthropic CEO Dario Amodei as Person of the Year - France 24",
+          "t": "时间名称:Anthropic CEO Dario Amodei作为年度人物-法国 24",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTNsU2pLeUI0Z2I1RzhYUkFpR21mcVlPODhMSmpTMDRfSTNrS1ZBWjdHOE4yVjE5aWZhSk5Yd0wyMklNeEY4a2VYX0U3ZVRwMDhTSHg3SWJUN2p6M2ozaDFIbGlsbDRfb0VueGJfVjFfbUM0V1pDeEhsWVNwejNpcThPQk1nbnZ4N09IaTVCTF9xWjNJazJ1RXBBa1hqN1pWdGk0ZGswR1FUdEpG?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.france24.com",
+          "published_at": "2026-12-10T15:21:27Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "France 24"
+        }
+      ],
+      "id": "2026-12-11-9313e6c67f3418ee3666",
+      "detail_path": "data/events/2026-12-11.json",
+      "first_seen_at": "2026-12-10T18:16:24Z",
+      "last_ranked_at": "2026-12-10T18:16:24Z",
+      "first_published_at": "2026-12-10T15:21:27Z",
+      "latest_published_at": "2026-12-10T18:04:42Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     }
   },
-  "updated_at": "2026-12-10T18:01:22Z"
+  "updated_at": "2026-12-10T18:16:24Z"
 }
