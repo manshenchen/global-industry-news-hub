@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-10T21:46:15Z",
-  "total": 28175,
+  "updated_at": "2026-12-10T22:01:22Z",
+  "total": 28193,
   "items": [
     {
       "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -15,6 +15,60 @@
       "published_at": "2026-12-25T15:36:04Z",
       "lang": "en",
       "t": "第一眼:一个童话喜剧 关于巨怪,鬼和女巫"
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "summary": "",
+      "source": "The Verge",
+      "category": "科技",
+      "publisher": "The Verge",
+      "publisher_url": "",
+      "country": "US",
+      "published_at": "2026-12-10T21:59:56Z",
+      "lang": "en",
+      "t": "HomeView的首个大更新让您和ChatGPT和Claude等AI助手聊天"
+    },
+    {
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time",
+      "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "summary": "",
+      "source": "The Verge",
+      "category": "科技",
+      "publisher": "The Verge",
+      "publisher_url": "",
+      "country": "US",
+      "published_at": "2026-12-10T21:57:50Z",
+      "lang": "en",
+      "t": "PlayStation 5 已重新上市,可能时间很短"
+    },
+    {
+      "title": "Sudan RSF chief says three and a half year war isn't his fault",
+      "link": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
+      "summary": "In tonight's programme, the Nobel Peace Prize winner South-Africa's Navi Pillay slammed both the United States and Russia for their \"disgraceful\" attacks on the International Criminal Court as she accepted her award in Oslo. Also, in a rare interview with AP journalist Sam Mednic",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "France 24 English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "FR",
+      "published_at": "2026-12-10T21:46:58Z",
+      "lang": "en",
+      "t": "苏丹无国界记者队长说三年半的战争不是他的错"
+    },
+    {
+      "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+      "summary": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-10T21:44:43Z",
+      "lang": "en",
+      "t": "加迪·艾森科特宣誓就任以色列下一任总理"
     },
     {
       "title": "Israel's economy poised for post-Netanyahu era",
@@ -44,6 +98,48 @@
       "t": "宾夕法尼亚州失业门户通过AI攻击,暂时下线 - FOX43"
     },
     {
+      "title": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
+      "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+      "summary": "Slowing economy and rising unemployment leave the deficit a combined $13.4bn worse off over four years despite cuts, midyear economic and fiscal outlook says Myefo 2026 live updates Jim Chalmers will delay infrastructure and defence spending into the 2030s, trim home battery subs",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-10T21:39:26Z",
+      "lang": "en",
+      "t": "Jim Chalmers宣布削减基础设施、NDIS和家庭电池计划,"
+    },
+    {
+      "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
+      "link": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
+      "summary": "More than a dozen Islamic centres are on high alert after synchronised threats were logged across multiple states.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-10T21:36:58Z",
+      "lang": "en",
+      "t": "美国穆斯林团体要求通过电子邮件向清真寺发出威胁后进行联邦调查。"
+    },
+    {
+      "title": "Fiji's outgoing ANOC president urges sports leaders to put politics aside",
+      "link": "https://www.rnz.co.nz/news/pacific/3162455/fiji-s-outgoing-anoc-president-urges-sports-leaders-to-put-politics-aside",
+      "summary": "Fiji's Dr Robin Mitchell was farewelled this week after decades of service to the Olympic movement.",
+      "source": "RNZ Pacific",
+      "category": "国际",
+      "publisher": "RNZ Pacific",
+      "coverage": "pacific",
+      "publisher_url": "",
+      "country": "NZ",
+      "published_at": "2026-12-10T21:35:25Z",
+      "lang": "en",
+      "t": "斐济即将卸任的ANOC主席敦促体育领袖把政治放在一边."
+    },
+    {
       "title": "【新闻联播】坚定信心、攻坚克难 推动经济持续向新向优向好发展 - 新浪财经_金融信息服务商",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jQXA3YmxzLTFfbFFXNDQ0c3RVd2UtOEVYNHQ3NjRlWFdnSXNLNkxqMFN5ZGg0dmMxTmpvMUNxVF9DM2hPV0hLU1lfZVpYd2VNTjktck94QllEcnhmTnJUUVNRSmxqT05Db2NRSE5sZXhYUQ?oc=5",
       "summary": "【新闻联播】坚定信心、攻坚克难 推动经济持续向新向优向好发展 新浪财经_金融信息服务商 中央部署明年经济工作，强化就业优先、促进居民增收 新浪新闻_手机新浪网 连提26个“稳”，什么信号？ 凤凰网财经 中央经济工作会议：提高劳动报酬和居民收入“两个比重”，适当提高城乡居民基础养老金和退休人员基本养老金 新浪财经_金融信息服务商 中央经济工作会议深读｜实施扩大内需战略和就业优先战略被“置顶”，意味着什么？ ThePaper.cn",
@@ -68,6 +164,20 @@
       "published_at": "2026-12-10T21:33:10Z",
       "lang": "en",
       "t": "普丁在国内的财政、政治、社会、经济压力越来越大"
+    },
+    {
+      "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+      "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+      "summary": "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrest Don McLean, the singer-songwriter whose quixotic 1971 hit American Pie became one of the most enduring and debated songs in American music, has died at the age of 81. Th",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-10T21:33:07Z",
+      "lang": "en",
+      "t": "唐·麦克莱恩,美国派和文森特歌手-歌唱家,逝世于81岁"
     },
     {
       "title": "HURIWA urges NASS to make election rigging punishable by death",
@@ -215,6 +325,19 @@
       "t": "随着人工智能销售的加剧,通货膨胀问题依然存在——上升"
     },
     {
+      "title": "【全文】電撃退任発表の青学大・原晋監督「新たに世界へ飛び立つ」衝撃のあいさつ（日刊スポーツ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DS2RSSVdtUWVaOURWbjJPdWhpaEhBOU5tVWdkd0FPTFJKUFZuUTM5OUYwdEI0T3NVX0R0eG1yVlYyemFBdnNzUlU4VmZ4YUJuUWpUZTBGZVdLaWU4Nm8zXzVnQ0gyalJQeU9ZaDZSRHNOeFJXeEdYN1dkaGtScjg?oc=5",
+      "summary": "【全文】電撃退任発表の青学大・原晋監督「新たに世界へ飛び立つ」衝撃のあいさつ（日刊スポーツ） Yahoo!ニュース 【箱根駅伝】電撃退任発表の青学大・原晋監督「後任は４人から」候補となるコーチ陣の横顔は？（日刊スポーツ） Yahoo!ニュース 「電撃発表です」…「ＴＨＥ ＴＩＭＥ，」箱根駅伝の衝撃ニュース伝える 杉山真也アナ「指導は未経験。イチからのスタートでした」 読売新聞 【記者の目】「スポーツは社会課題解決のツール」退任発表の青学大・原監督のもう一つの顔 日刊スポーツ 早大・花田監督「大会新で優勝」 下野新聞社",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-10T21:15:34Z",
+      "lang": "ja",
+      "t": "[1] 青少年大学申原宣布\"重整电力\"-雅虎!新闻."
+    },
+    {
       "title": "I’m proud of being bricklayer, conductor before becoming governor – Nwifuru",
       "link": "https://www.premiumtimesng.com/news/top-news/931632-im-proud-of-being-bricklayer-conductor-before-becoming-governor-nwifuru.html",
       "summary": "Mr Nwifuru spoke on Thursday during the All Progressives Congress (APC) campaign rally in Ohaukwu Local Government Area of the state. The post I’m proud of being bricklayer, conductor before becoming governor – Nwifuru appeared first on Premium Times Nigeria .",
@@ -317,6 +440,19 @@
       "published_at": "2026-12-10T21:04:12Z",
       "lang": "en",
       "t": "Fintech中人工智能:美国法律与监管视角 - JD Supra"
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries - Ars Technica",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnRvdnZrN25BclEtTWdBT043NjN5RnUwUEE5WTRVYnJIUllnV0dNanBHTG9UOHJYSVlCRV94ejNwbWhYZnZjT0NjcWZWNS1nT0RJd3oyazZhRnIxRW5CeWpCQjVpaTJUekZZeVZnYjQ3Q2pBcVFOZ3Q0WnJOVXhfVDEwWHhEYWtzYjZ2Qm9HUHdOUS1TTnRlTGhNaWhEbk80aW12T2RxVkJkbS1BMlNzVVo5NTU4cElxSGFBUF9qeFlpUQ?oc=5",
+      "summary": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries Ars Technica Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET Huntress NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk SECURITY.COM Detect",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Ars Technica",
+      "publisher_url": "https://arstechnica.com",
+      "country": "US",
+      "published_at": "2026-12-10T21:02:53Z",
+      "lang": "en",
+      "t": "关键Windows脆弱性正受到数十名对手的大规模利用 - Ars Technica"
     },
     {
       "title": "日本正式在北海道部署远程导弹 - 新华网",
@@ -620,6 +756,19 @@
       "published_at": "2026-12-10T20:34:54Z",
       "lang": "en",
       "t": "阿黄说Nvidia在走私时 会检修芯片销售模式"
+    },
+    {
+      "title": "川栄李奈がテレ朝ドラマ初主演 風間俊介共演で中山七里原作『騒がしい楽園』ドラマ化 水田伸生がテレ朝作品初演出【コメントあり】（TV LIFE web） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FallxT25jQmtSVGNKTzFnZXRYOFpXU1RlUG5NcmRuQ2RUaDdFWDM0STliYUdqaERiSHhFTFV6XzVldUdMUXUwbXZsOTluaWtrLTVnSHFkZGpWLU02TWVJeE51ZGVyN1piRl9WUHNHVi04VUYycHZKNE1OWHRPQ1U?oc=5",
+      "summary": "川栄李奈がテレ朝ドラマ初主演 風間俊介共演で中山七里原作『騒がしい楽園』ドラマ化 水田伸生がテレ朝作品初演出【コメントあり】（TV LIFE web） Yahoo!ニュース 川栄李奈 テレ朝連ドラ初主演 Yahoo!ニュース サタデードラマ10『騒がしい楽園』 テレビ朝日 川栄李奈が初の幼稚園教諭役「子供大好き。撮影するのが楽しみ」テレ朝系ドラマで風間俊介と共演 日刊スポーツ 主演は川栄李奈、幼稚園が舞台のサスペンスドラマ「騒がしい楽園」放送 共演に風間俊介 ナタリー",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-10T20:32:34Z",
+      "lang": "ja",
+      "t": "QQ主演了中山志千里在Kazema俊介的演出中主演的首部电视剧\"噪音天堂\",水田信雄是TVLIFE网首部导演-雅虎!新闻."
     },
     {
       "title": "Healey says AI development has gone far enough - Greenfield Recorder",
@@ -3105,6 +3254,19 @@
       "t": "特朗普要求白宫律师审查总统赦免行业"
     },
     {
+      "title": "トランプ氏、来年1月期限の米中貿易休戦「延長する」 延長幅は触れず - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jMWxPeDBjN2kyaTlCbGdQdUo5bTN2UDVheDEzUEUxVW9kVTNWV1NObjI4UnloVzRkZ0JVaHNfLXAxUG5PZWZhdTlMRVZRVFYxQlE5bkNlblI5ODV5d2FDSFRNZzNadzh3N2J5Nw?oc=5",
+      "summary": "トランプ氏、来年1月期限の米中貿易休戦「延長する」 延長幅は触れず 日本経済新聞 米中貿易休戦 トランプ氏「延長」 Yahoo!ニュース 米中貿易休戦「延長する」 カナロコ トランプ大統領 中国との貿易摩擦「休戦」延長の意向 NHKニュース トランプ大統領 米中貿易休戦「延長する」 フロリダ州で習近平主席と協議か TBS NEWS DIG",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "country": "JP",
+      "published_at": "2026-12-10T17:18:48Z",
+      "lang": "ja",
+      "t": "特朗普延长美中贸易闭关期限明年1月到期 - Nikkei Inc."
+    },
+    {
       "title": "Global Watchdogs Make Fresh Bid to Scrutinize AI Insurance Risks - Claims Journal",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2MVBtNW5QYnJoUkpJVkR4Rl9RVGxBdzk2Z20tTzRvMXRGU19OeTBKVFl1VDJEbkdOdVhaOHRqVkh4NG1aS0l4bF9jaEk4S1djeVI4d05jbkgxT2w1QjlzZzVYRVFhbUlYdkdMeFp2RHYteGM?oc=5",
       "summary": "Global Watchdogs Make Fresh Bid to Scrutinize AI Insurance Risks Claims Journal",
@@ -4054,6 +4216,19 @@
       "country": "CN",
       "published_at": "2026-12-10T16:26:57Z",
       "lang": "zh"
+    },
+    {
+      "title": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time - Polygon.com",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydGI1ak43TzNPVU5OQUpBTzlhYmV6cUFvU204VjhzLXhpaUo3WDJmZHhOM1draGpiM0Z6LV9hLUVyalJyOTlnNXExZ2hWdmRDSmNMeU4yRnJGcnU5aVBYNUhLMUhKdGc2c1VTSTFzMWJfRS1KQmxEVTk5NFdYSlU?oc=5",
+      "summary": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time Polygon.com The Epic Games Holiday Sale buyer’s guide: grab great deals, free games, and Epic Extras! Epic Games Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sa",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Polygon.com",
+      "publisher_url": "https://www.polygon.com",
+      "country": "US",
+      "published_at": "2026-12-10T16:26:21Z",
+      "lang": "en",
+      "t": "Ubisoft官方让\"AAAA\"海盗游戏在Epic自由使用有限时间 - Polygon.com"
     },
     {
       "title": "Wales wing Adams in Six Nations fitness race",
@@ -6326,6 +6501,18 @@
       "lang": "zh"
     },
     {
+      "title": "IBM画出“量子计算大饼”：10年内潜在年收入达300亿美元 - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zRDIySl9BZENnX2x4UEc4dnFQSDFzZ05wb0lZU1phU3ZucTBrTmJTWEJ3ajVYOG1Lc1FRYVNHSDBVZjQ0SXpIZQ?oc=5",
+      "summary": "IBM画出“量子计算大饼”：10年内潜在年收入达300亿美元 财联社 量子阴影下的密码大迁徙 新浪财经 国标尚在评议 银行已给交易系统换锁芯 同花顺财经 科技巨头罕见联手、央行紧急开会：AI引爆的密码安全风波｜907编辑部 ThePaper.cn AI攻击激增，安全巨头CEO警告：又一场“千年虫”式大考将至 凤凰网科技",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "财联社",
+      "publisher_url": "https://www.cls.cn",
+      "country": "CN",
+      "published_at": "2026-12-10T14:44:00Z",
+      "lang": "zh"
+    },
+    {
       "title": "渡辺明九段、順位戦でA級昇級決定 前期はひざのけがで休場し、降級（朝日新聞） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DSXU5YkNZV19VUUpQZGRQazkyN2VvNm1waVo2Z1dscDg5TVYtdUJfeE45SG9uM2tEM3diVG1kUWg3X2FoRG1pb2dxc0k3ejBlMU5fMG9ocUFiVzlIQXFPbm5LM0tGd2RaTHRpdGVwcEZRd0N6Z2RVTk42TExlUzg?oc=5",
       "summary": "渡辺明九段、順位戦でA級昇級決定 前期はひざのけがで休場し、降級（朝日新聞） Yahoo!ニュース 渡辺明九段、2期ぶりA級に復帰 名人戦順位戦（毎日新聞） Yahoo!ニュース 渡辺明九段、順位戦でA級昇級決定 前期はひざのけがで休場し、降級 朝日新聞 Ｂ級１組独走中の渡辺明九段 山崎隆之九段に勝てば無条件でＡ級復帰決定 12月10日、Ｂ級１組10回戦 Yahoo!ニュース 【第85期順位戦B級1組～C級2組】渡辺九段がA級復帰に王手、藤本七段や新四段の快進撃にも注目（遠山雄亮） - エキスパート Yahoo!ニュース",
@@ -6672,6 +6859,18 @@
       "published_at": "2026-12-10T14:25:53Z",
       "lang": "en",
       "t": "Tory MP指责改革「令人不快」的攻击,"
+    },
+    {
+      "title": "我眼中的习主席｜富有远见的领导人 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJVFV0LW5sLWowRWxWSE50RlY5a0pRSkNJMTBCaVNjaHFxSU83UHRIN0U3V0ktNk1LYm04Z2VrUWszS2QxOFhkUk43U0JISFBWOUVRVDhSNGtBbE5vMlI3blNINXRHTllE?oc=5",
+      "summary": "我眼中的习主席｜富有远见的领导人 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-10T14:25:16Z",
+      "lang": "zh"
     },
     {
       "title": "Lebanon postpones cabinet meeting after Hezbollah protests block access - Al Jazeera",
@@ -9165,6 +9364,18 @@
       "t": "Setagaya理事会副主席Yoshimatsu女士,“捐赠委员会”——Yomiuri报"
     },
     {
+      "title": "联播+｜中国“智”造新局-新闻中心 - 东营日报",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oY2VKenYzaUdqSXdNYWJOOXQ3SFN5QlZCc24zSENuYU1ISXFqZjBxd0p2SUZFSnhsdlUzQWkwX0cwU2U5by1vY2hlVXE5VG5qWi01NV9rbFg4eXJYTWxHT1FhX1ZLako3aklYR2tXMA?oc=5",
+      "summary": "联播+｜中国“智”造新局-新闻中心 东营日报 以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好 北京市人民政府门户网站 从两张报表到两张名片 人民日报 人民日报社论：坚定信心、奋发进取，不断续写“两大奇迹”新篇章 ThePaper.cn 联播+｜中国“智”造新局 新浪新闻_手机新浪网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "东营日报",
+      "publisher_url": "https://news.dongyingnews.cn",
+      "country": "CN",
+      "published_at": "2026-12-10T13:14:00Z",
+      "lang": "zh"
+    },
+    {
       "title": "Holders Coleraine to face Ards in Irish Cup sixth round",
       "link": "https://www.bbc.co.uk/sport/articles/cw33gy15v4exo?at_medium=RSS&at_campaign=rss",
       "summary": "Holders Coleraine are drawn to face Championship side Ards in the sixth round of the Irish Cup.",
@@ -11408,6 +11619,19 @@
       "published_at": "2026-12-10T11:55:00Z",
       "lang": "en",
       "t": "苹果公司可以在 2027 年出售 Curved 和 Flat iPhone Pro 模型 - MacRumors"
+    },
+    {
+      "title": "次回はゴチ最終戦4.5時間SP！クビは生放送で発表！｜ぐるぐるナインティナイン｜日本テレビ - 日本テレビ",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iaExHeHpBaE1CNVB3SjdSRmhZUUQzbGdRWGdaQ3pKdFlHZVhCME1VTjBmZ21BRXJQajQtdUlod0F2U0YyYXdnSnlTWVYxVkZWMDR6c3pYYXBCMktnRzhzY0xwUzcxX0FUQTdNMTB6Z00?oc=5",
+      "summary": "次回はゴチ最終戦4.5時間SP！クビは生放送で発表！｜ぐるぐるナインティナイン｜日本テレビ 日本テレビ 永作博美、“子どもに負けないように”と始めたことを告白 現在は2児の母「これはやらなきゃだめだと思って」（オリコン） Yahoo!ニュース 「ぐるナイ・ゴチ」クビレース最下位の倉科カナ、支払い回避で「１位になるしか道がない」…２４日、生放送で最大３人クビの最終決戦へ 読売新聞 (2ページ目)永作博美が語るアイドル時代「あの集団で私の出番はない」 “端っこ志願”の私を変えた前向きな気持ち〈「ぐるナイ ゴチになります」きょう初参戦〉 AERA DIGITA",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "日本テレビ",
+      "publisher_url": "https://www.ntv.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-10T11:54:00Z",
+      "lang": "ja",
+      "t": "下一次Gochi决赛4.5小时SP! Kubi将在直播中宣布! Gurugu Nitinine NTV - NTV"
     },
     {
       "title": "Disney Game Leak Appears to Confirm Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, and More at The Game Awards 2026 - IGN",
@@ -18799,6 +19023,18 @@
       "published_at": "2026-12-10T07:21:14Z",
       "lang": "en",
       "t": "前旁遮普邦部长拉尔吉特·布哈拉尔去世;邦政府宣布半天的哀悼——印度教"
+    },
+    {
+      "title": "美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WTXJqdnFMVVQ3TFJzM3Q3R3hKUWwzR0d2UEx3N2htcnlrR09kZGt2c1hTQ3pSZ0V2SGFRTmxBb09SU3IxNXVuTWVXVEhvQnV1MDZreHZ1bktSOHFmcjNUWA?oc=5",
+      "summary": "美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益 ThePaper.cn 众议院通过法案禁止中国汽车进入美国市场：中国汽车进军美国市场或至少还需15年 美国之音 认知工作室| 漫评：“不开门”--国际 人民网 美国众议院通过禁止进口中国汽车的法案，外交部回应 凤凰网 美国众议院禁止进口中国汽车，中方表态 新浪财经",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "ThePaper.cn",
+      "publisher_url": "https://www.thepaper.cn",
+      "country": "CN",
+      "published_at": "2026-12-10T07:20:26Z",
+      "lang": "zh"
     },
     {
       "title": "映画『VIVANT』公開イベントに堺雅人らが集結! 「初日興収歴代1位」大ヒットにキャストも終始ハイテンション（SmartFLASH） - Yahoo!ニュース",
