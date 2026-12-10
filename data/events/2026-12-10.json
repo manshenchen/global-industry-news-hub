@@ -478,12 +478,12 @@
       "id": "2026-12-10-2a12583d463758f61690",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T20:46:21Z",
-      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
       "first_published_at": "2026-12-09T09:10:04Z",
       "latest_published_at": "2026-12-09T19:54:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-10-36df18ff7eec6fcd1da0": {
       "title": "相关人士：“允许运进核武器”已被写入日本安保战略草案 - 大河财立方",
@@ -677,7 +677,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -757,12 +757,12 @@
       "id": "2026-12-10-be690d76d432554ac201",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:01:26Z",
-      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
       "first_published_at": "2026-12-09T13:35:00Z",
       "latest_published_at": "2026-12-10T00:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-10-a9796c6050b90f6920da": {
       "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Wichita Eagle",
@@ -824,12 +824,12 @@
       "id": "2026-12-10-a9796c6050b90f6920da",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:31:47Z",
-      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
       "first_published_at": "2026-12-09T22:32:08Z",
       "latest_published_at": "2026-12-09T22:46:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-10-fe35e09dcf830f2697c9": {
       "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
@@ -904,12 +904,12 @@
       "id": "2026-12-10-fe35e09dcf830f2697c9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:46:20Z",
-      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
       "first_published_at": "2026-12-09T15:03:44Z",
       "latest_published_at": "2026-12-09T23:30:46Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-10-6013bd4f43c84444b9df": {
       "title": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 - IT之家",
@@ -971,7 +971,7 @@
       "id": "2026-12-10-6013bd4f43c84444b9df",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:48:12Z",
-      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
       "first_published_at": "2026-12-10T00:08:43Z",
       "latest_published_at": "2026-12-10T00:13:22Z",
       "total_article_count": 3,
@@ -990,9 +990,10 @@
       "published_at": "2026-12-10T01:54:42Z",
       "lang": "en",
       "t": "AI攻击失业系统,7取出门户,AP来源说-NBC10费城",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "KCTV",
         "NBC10 Philadelphia",
         "The Mercury News",
         "WINK News - Southwest Florida"
@@ -1009,6 +1010,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "NBC10 Philadelphia"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - KCTV",
+          "t": "至少17个州的失业系统遭到AI攻击,",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeExOZUYtajRjc2VXbXdESzhmRkZ4S3FUT09OaTgwQXN2RjlJMUtQZHhjLTdmWlAtTHV0ajM0VXhNb1B6ZEVyVmh2UGU4ZzB3RHpLMV8xYnp5MWxOM1NEVDJHdVpUVVF2aWFZeUtrVXNVMUpSMWZpUURhc0ZLa0FYaGxwSTB0Zy1qSHN1S0NmNkVWYXB0azhla1dpVEh2d2NUdGlWWUZJLWtKQTZJSHZjcFJhYWF6MWZ5WWp5MUJkZl_SAdQBQVVfeXFMTUVGbjA1OGx3NmJ1bkMwcHROY3hHN0JxdXhTd2UyUmhSc0cxeGRjcHhacGFrTnNaYUJBUGZDNGdkYWZJa1Y5MXdpVWstajh1RGtFTFNHWUVTdUtUSzFINEx0amlHbEQ0MktkR1pUMVZFZjgyOEFvQW5wdkpHQlYwU1hGYjFCTjVqVEo4amdXZzROWFhCczVTTGlRQ2JvMGJiSDFEMk9DaWMyNmRMRlExaC11d2xleTR6VVNWWXczbDM5RFdfck16cXpwUjE2dE9aU1lMM2Y?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kctv5.com",
+          "published_at": "2026-12-10T01:50:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KCTV"
         },
         {
           "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - WINK News - Southwest Florida",
@@ -1038,12 +1051,12 @@
       "id": "2026-12-10-b61731f57754af8301e9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
       "first_published_at": "2026-12-10T01:00:55Z",
       "latest_published_at": "2026-12-10T01:54:42Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 13
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     "2026-12-10-d5142645b41f01a8cd32": {
       "title": "规范电力零售市场秩序《售电公司管理办法》修订印发- 即时新闻 - 东南网",
@@ -1105,13 +1118,80 @@
       "id": "2026-12-10-d5142645b41f01a8cd32",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
       "first_published_at": "2026-12-09T10:42:17Z",
       "latest_published_at": "2026-12-10T00:34:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 14
+    },
+    "2026-12-10-0dcfb5e6072d3328ff98": {
+      "title": "美联邦调查局局长被曝秘访俄罗斯 - 紫牛新闻",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jbXNYSnJVaEJUM2xiVHZUaF9YZTA0NGI1RlQ0VEpRdEZiTmJHSklfalNWTXpFUzBPUmtFdVBKa253MTlUM19rdl8wLXVpUGE5QVp0cEtQZWs2WjFqQk9zbDl1YkhvQkFUcXc?oc=5",
+      "summary": "美联邦调查局局长被曝秘访俄罗斯 紫牛新闻 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "紫牛新闻",
+      "publisher_url": "https://www.yzwb.net",
+      "country": "CN",
+      "published_at": "2026-12-09T23:24:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国青年网",
+        "央广网",
+        "紫牛新闻"
+      ],
+      "articles": [
+        {
+          "title": "美联邦调查局局长被曝秘访俄罗斯 - 紫牛新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jbXNYSnJVaEJUM2xiVHZUaF9YZTA0NGI1RlQ0VEpRdEZiTmJHSklfalNWTXpFUzBPUmtFdVBKa253MTlUM19rdl8wLXVpUGE5QVp0cEtQZWs2WjFqQk9zbDl1YkhvQkFUcXc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.yzwb.net",
+          "published_at": "2026-12-09T23:24:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "紫牛新闻"
+        },
+        {
+          "title": "美联邦调查局局长被曝秘访俄罗斯 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Zc01SaFRWUm9XSDlJcF9acXhhT09PM1RmSGFNSGx6SFNfYXJKWkZvVVp0RXF5Z1d6OHBJUlFBVElFNzM2Rkt6elFVNlU2VTNqYlpVcmtwWDJucmp2Y2NKSFIzbGFtV2l0WEZzbnl3Y2Z4cll2MFE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cnr.cn",
+          "published_at": "2026-12-09T23:22:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央广网"
+        },
+        {
+          "title": "美媒：美联邦调查局局长秘访俄罗斯 - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LNG9PNlVHSEpqQV8tQVMtOC1PTXVHUTRKRnFwMVBib3dLRkExUnRTdVNZdzN4RUdQN010WXVNak0zckw1dWtSbE96cVlkLWs1QkxvUllmMS1UZGhFMFh5bVh5a2k?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-09T22:58:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国青年网"
+        }
+      ],
+      "id": "2026-12-10-0dcfb5e6072d3328ff98",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T02:16:36Z",
+      "last_ranked_at": "2026-12-10T02:16:36Z",
+      "first_published_at": "2026-12-09T22:58:00Z",
+      "latest_published_at": "2026-12-09T23:24:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-10T02:01:34Z"
+  "updated_at": "2026-12-10T02:16:36Z"
 }
