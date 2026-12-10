@@ -478,12 +478,12 @@
       "id": "2026-12-10-2a12583d463758f61690",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T20:46:21Z",
-      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
       "first_published_at": "2026-12-09T09:10:04Z",
       "latest_published_at": "2026-12-09T19:54:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 19
     },
     "2026-12-10-36df18ff7eec6fcd1da0": {
       "title": "相关人士：“允许运进核武器”已被写入日本安保战略草案 - 大河财立方",
@@ -545,12 +545,12 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-09T17:00:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-10-dd54d6539e64b1912f70": {
       "title": "Fears over AI's ability to break encryption intensify calls for regulation - KFDM",
@@ -588,6 +588,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KFDM"
+        },
+        {
+          "title": "Fears over AI's ability to break encryption intensify calls for regulation - WEAR-TV",
+          "t": "对AI破解加密的能力的恐惧强化了监管呼吁-WEAR-TV.",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSUlSTk5pNml4bExRSk81X2V1eEV3RnozRjhnZUNZWTd4Wi1fbHhLaGxMVXRUNy1CekJlUDNfS2N2a2V6RjJvVzZqRXpLek5TVG5XRzN1RUtQUVBaZm9nYlhRUEhTZF96aGQ1V0dKaDJDMExYX1Buazc0dU5XNjhSRDJ5QkF2QnlNbkxpMXRpTGc4ZXNiektvZWM1TG5rVjluQUdPUndER2l6RlZLRDUzTGk4MkZzSExmOHJsRGY0eWZmQTF0Wm9PaDJHLXRjX1dSNlBQejhVNkRVWnFlVlVuRXZkemtLa0xzelo0cWFmYU9zZE5zVnFEYkVvNUl3T1pGRVItaC1NMGRLUVJRRWhYMHRHbmJjajlISTBBV2dR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://weartv.com",
+          "published_at": "2026-12-09T23:35:26Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WEAR-TV"
         },
         {
           "title": "Fears over AI's ability to break encryption intensify calls for regulation - WCIV",
@@ -650,18 +662,6 @@
           "publisher": "KATV"
         },
         {
-          "title": "Fears over AI's ability to break encryption intensify calls for regulation - WEAR-TV",
-          "t": "对AI破解加密的能力的恐惧强化了监管呼吁-WEAR-TV.",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSUlSTk5pNml4bExRSk81X2V1eEV3RnozRjhnZUNZWTd4Wi1fbHhLaGxMVXRUNy1CekJlUDNfS2N2a2V6RjJvVzZqRXpLek5TVG5XRzN1RUtQUVBaZm9nYlhRUEhTZF96aGQ1V0dKaDJDMExYX1Buazc0dU5XNjhSRDJ5QkF2QnlNbkxpMXRpTGc4ZXNiektvZWM1TG5rVjluQUdPUndER2l6RlZLRDUzTGk4MkZzSExmOHJsRGY0eWZmQTF0Wm9PaDJHLXRjX1dSNlBQejhVNkRVWnFlVlVuRXZkemtLa0xzelo0cWFmYU9zZE5zVnFEYkVvNUl3T1pGRVItaC1NMGRLUVJRRWhYMHRHbmJjajlISTBBV2dR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://weartv.com",
-          "published_at": "2026-12-09T22:07:51Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WEAR-TV"
-        },
-        {
           "title": "Fears over AI's ability to break encryption intensify calls for regulation - WPDE",
           "t": "担心AI破坏加密的能力,",
           "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQai1uTTAwX0JXaXRTd2p1cldTZ0Z1UmVRN3lfUndZQzB2N1p1SzljTDdrek1SY2JDb0lGUmdEMUdzdlFTdUNKa1JwOXEtelJEb2djcnZlMWhLckwzMWExdnpqR0JWSWloaXkwLUtUUHhsQmdzLWZYeXVRbHRCbGFMdkJ1MGtQX3lEdlBRV1JXbFFhcVNSdHR5WjVpVk9mY3ZIRzlOTk9xZkZPcHlyOVNTb1dRZVNLelljZi0yajNJNXZXdFBVM2s5Z1kyQzMtY2dZQ3ZRN0VHSzdTQ3VwRXlfMmQwMm41WlVfV0x0UWtJTTVlQWhNaXp0UDJhX1RXakR2V0cwRHpMa1NTU05uN3Z0RF93?oc=5",
@@ -677,7 +677,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -685,25 +685,38 @@
       "rank": 1
     },
     "2026-12-10-be690d76d432554ac201": {
-      "title": "2026电影贺岁档票房已超5亿元 超70部影片定档 - 第一财经",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91VEw5STVfR05CT2J5TFJ6bDZnSjFFc3ZjcHJreXAwU3ZiUlZUUVd6SDVOTW11LUFaMlVuVEgxTWVsMDZsdEVzc3pJdnpHOGVM?oc=5",
-      "summary": "2026电影贺岁档票房已超5亿元 超70部影片定档 第一财经 在Google 新闻上查看更多头条新闻和观点",
+      "title": "2026电影贺岁档票房已超5亿元 超70部影片定档 - 中国网新闻中心",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tc2lJU29veGlBTTRUd3l0OU9LdmM1OUJYRDd3aE45Z0ZQdDR2SGhKeEpQVVZDWS0wcUdhN3Q3Rmk4NW9kN0EtcXJJSXJsRmNhNHJyZzY2eE5HQUpZRHRndWl6MkRyWnNSLU5z?oc=5",
+      "summary": "2026电影贺岁档票房已超5亿元 超70部影片定档 中国网新闻中心 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "第一财经",
-      "publisher_url": "https://m.yicai.com",
+      "publisher": "中国网新闻中心",
+      "publisher_url": "http://news.china.com.cn",
       "country": "CN",
-      "published_at": "2026-12-09T19:22:42Z",
+      "published_at": "2026-12-10T00:00:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "中国网新闻中心",
         "川观新闻",
         "珠海网",
         "第一财经"
       ],
       "articles": [
+        {
+          "title": "2026电影贺岁档票房已超5亿元 超70部影片定档 - 中国网新闻中心",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tc2lJU29veGlBTTRUd3l0OU9LdmM1OUJYRDd3aE45Z0ZQdDR2SGhKeEpQVVZDWS0wcUdhN3Q3Rmk4NW9kN0EtcXJJSXJsRmNhNHJyZzY2eE5HQUpZRHRndWl6MkRyWnNSLU5z?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://news.china.com.cn",
+          "published_at": "2026-12-10T00:00:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国网新闻中心"
+        },
         {
           "title": "2026电影贺岁档票房已超5亿元 超70部影片定档 - 第一财经",
           "t": "",
@@ -744,12 +757,12 @@
       "id": "2026-12-10-be690d76d432554ac201",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:01:26Z",
-      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
       "first_published_at": "2026-12-09T13:35:00Z",
-      "latest_published_at": "2026-12-09T19:22:42Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 17
+      "latest_published_at": "2026-12-10T00:00:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     "2026-12-10-a9796c6050b90f6920da": {
       "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Wichita Eagle",
@@ -811,12 +824,12 @@
       "id": "2026-12-10-a9796c6050b90f6920da",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:31:47Z",
-      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
       "first_published_at": "2026-12-09T22:32:08Z",
       "latest_published_at": "2026-12-09T22:46:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 17
     },
     "2026-12-10-fe35e09dcf830f2697c9": {
       "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
@@ -891,12 +904,12 @@
       "id": "2026-12-10-fe35e09dcf830f2697c9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:46:20Z",
-      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
       "first_published_at": "2026-12-09T15:03:44Z",
       "latest_published_at": "2026-12-09T23:30:46Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 6
     },
     "2026-12-10-6013bd4f43c84444b9df": {
       "title": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 - IT之家",
@@ -958,13 +971,147 @@
       "id": "2026-12-10-6013bd4f43c84444b9df",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:48:12Z",
-      "last_ranked_at": "2026-12-10T01:48:12Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
       "first_published_at": "2026-12-10T00:08:43Z",
       "latest_published_at": "2026-12-10T00:13:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
+      "rank": 16
+    },
+    "2026-12-10-b61731f57754af8301e9": {
+      "title": "AI attacks unemployment systems, 7 take portals offline, AP source says - NBC10 Philadelphia",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFIzQWxmYlhlMnA4QUxJdXVPdEhnaGlPZ2Z6T0Q1N0J6SmI5NGU5QkltWUh0bF9CYkpwdjFpN3NSU1BEekE3blozTi02VDFiTFFyYi1ZTnNhZERBS2p0OU5Db3g4QVlyUm90MTlEaVdKZmpmS3c3b09UbFdKWHV4NFhJTkhPbUozRXlpak1oMHpxWEhJelFTQk9jd1ZhWXo50gGoAUFVX3lxTE1xUFFHaWRVWVNJdUt3aFRMOHJYV2ZyWWNHbUh2RG9YbmZSVWJHRGVnRUNzbks5NjFYcE0yV1hnNEFJQWg2V1pIOHpXczhMcGRxOGE3V0pQU2kwSmxfZzN3OW14Rl9IdjhIcXBDekgxYk9QcExyZ3dIS0dsSjF6ZjdaNHdNa1FvbTh6YjJYZWhOV3AxaXhBNHRuT09Da294T1lwWFJ4OUZIVQ?oc=5",
+      "summary": "AI attacks unemployment systems, 7 take portals offline, AP source says NBC10 Philadelphia",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "NBC10 Philadelphia",
+      "publisher_url": "https://www.nbcphiladelphia.com",
+      "country": "US",
+      "published_at": "2026-12-10T01:54:42Z",
+      "lang": "en",
+      "t": "AI攻击失业系统,7取出门户,AP来源说-NBC10费城",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "NBC10 Philadelphia",
+        "The Mercury News",
+        "WINK News - Southwest Florida"
+      ],
+      "articles": [
+        {
+          "title": "AI attacks unemployment systems, 7 take portals offline, AP source says - NBC10 Philadelphia",
+          "t": "AI攻击失业系统,7取出门户,AP来源说-NBC10费城",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaFIzQWxmYlhlMnA4QUxJdXVPdEhnaGlPZ2Z6T0Q1N0J6SmI5NGU5QkltWUh0bF9CYkpwdjFpN3NSU1BEekE3blozTi02VDFiTFFyYi1ZTnNhZERBS2p0OU5Db3g4QVlyUm90MTlEaVdKZmpmS3c3b09UbFdKWHV4NFhJTkhPbUozRXlpak1oMHpxWEhJelFTQk9jd1ZhWXo50gGoAUFVX3lxTE1xUFFHaWRVWVNJdUt3aFRMOHJYV2ZyWWNHbUh2RG9YbmZSVWJHRGVnRUNzbks5NjFYcE0yV1hnNEFJQWg2V1pIOHpXczhMcGRxOGE3V0pQU2kwSmxfZzN3OW14Rl9IdjhIcXBDekgxYk9QcExyZ3dIS0dsSjF6ZjdaNHdNa1FvbTh6YjJYZWhOV3AxaXhBNHRuT09Da294T1lwWFJ4OUZIVQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nbcphiladelphia.com",
+          "published_at": "2026-12-10T01:54:42Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NBC10 Philadelphia"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - WINK News - Southwest Florida",
+          "t": "AI攻击至少打击了17个州的失业系统,",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNlZGbGFrbWU0d2ZmZHNjbXdLWVd3cF9WZTJ2aGRid0tUeVc4NGVVSi1OOERSUnBmMG5hY0RSRkxRWDVENjc0em12WjJ5MjRqdlZzLU53OUVUU1dKYTU0Y3E3Z1hGNW04WDNwSDI3Q1JVTkJhRUxKUkh5VFNWdjg4LTUzNjJOQ001aExyQUMwd0FLSVo1WVV5cjY4YklTRjNJZUlGdjdEMVpGY0ZYTVplc2ZkUnVWa1BTNldsNHgtRUVINW5XaTh2eGU1ZXNfX2tEWDQ3Wm44OXl2LXcyUWlmUktqRWMwS3d6TlZweW9yQmY4MlNXY1VVRnN5aw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.winknews.com",
+          "published_at": "2026-12-10T01:33:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WINK News - Southwest Florida"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - The Mercury News",
+          "t": "AI攻击至少打击了17个州的失业系统,",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGhSMGl6dlE4RGxsRkFzQlBjblhwNW1mX01QWkNLS0xYRzFYdkhfV29KOHVCVl9mWjNORFNNR0FBS1VuSXRycmU1S2pFUFFlMnZDVXRuWlVveGlVQXdzcXIxUDdCYzh1MnlBa0t6ZnFPY0pPbjJGV3dyTUpXZjBvTVlEdHlaWUVSVGRrb2FSTlBDX2Y5SnBPZHdVa05NbElZa2t2Wk8yQkMtVFlwUE94dk94d2lZX2RWNnJxVkJ1dS16NFFUWnpudHlJSUM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mercurynews.com",
+          "published_at": "2026-12-10T01:00:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Mercury News"
+        }
+      ],
+      "id": "2026-12-10-b61731f57754af8301e9",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "first_published_at": "2026-12-10T01:00:55Z",
+      "latest_published_at": "2026-12-10T01:54:42Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
       "rank": 13
+    },
+    "2026-12-10-d5142645b41f01a8cd32": {
+      "title": "规范电力零售市场秩序《售电公司管理办法》修订印发- 即时新闻 - 东南网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRT1Z0djlxQnFpaEpvVDdOaW5RTTF0MnlScGx5NndvcG5ZYWVqd21oUjdFakRCVkFqM0twbVk0TGlIeEctN3J4U2NxWVQwSEo1aXpLQ0otLVJ3X195b0R0VkZKUQ?oc=5",
+      "summary": "规范电力零售市场秩序《售电公司管理办法》修订印发- 即时新闻 东南网 告别“拼价差”！售电公司迎新规，投机企业将出局 同花顺 新修订版售电公司管理办法正式发布，万亿级电力零售市场迎来“拼能力”时代 36Kr 售电公司管理出台新规 电力零售市场监管趋严 财新 国家发展改革委、国家能源局、市场监管总局联合印发《售电公司管理办法》 Sohu",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东南网",
+      "publisher_url": "http://news.fjsen.com",
+      "country": "CN",
+      "published_at": "2026-12-10T00:34:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东南网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "规范电力零售市场秩序《售电公司管理办法》修订印发- 即时新闻 - 东南网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRT1Z0djlxQnFpaEpvVDdOaW5RTTF0MnlScGx5NndvcG5ZYWVqd21oUjdFakRCVkFqM0twbVk0TGlIeEctN3J4U2NxWVQwSEo1aXpLQ0otLVJ3X195b0R0VkZKUQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://news.fjsen.com",
+          "published_at": "2026-12-10T00:34:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东南网"
+        },
+        {
+          "title": "规范电力零售市场秩序 《售电公司管理办法》修订印发 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamxPem0xTXNBRjNDWW4yZFgzQl84VGQyMERJbTUwdGhTWTktNlJiUzRtelk1NEQ5QWMybHAwUkhrTUV0RUZFNTltV1NtU2NiZzFBOEE4VG94UTYzVnVRNS05MnQ1QWJwdVhqMkNZak1RSXYyMTJHSTJUOTdZUzh1UkJjQmFmSGhsS0JoN0g1TnRYR1BxM3M3SjVn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-09T11:03:24Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "规范电力零售市场秩序 《售电公司管理办法》修订印发 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRlZuVUwtX0FkRFdkQ1oyRDhUUEltSVVxaXVMYVl6eFM4VDFQYWxrNk5uUHRGOEdRTWNzTl9VLVJNX0Fyb3U1ak1GRV9EWVdSY2xxYmt6bkdyOEZRQUdPRXlRb3d6cG5JS2Z4Y2xsSjZkcnhLaXQ3WWR0U1NxcGtjb0xqSHVTenRx?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-09T10:42:17Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-10-d5142645b41f01a8cd32",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T02:01:34Z",
+      "last_ranked_at": "2026-12-10T02:01:34Z",
+      "first_published_at": "2026-12-09T10:42:17Z",
+      "latest_published_at": "2026-12-10T00:34:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
     }
   },
-  "updated_at": "2026-12-10T01:48:12Z"
+  "updated_at": "2026-12-10T02:01:34Z"
 }
