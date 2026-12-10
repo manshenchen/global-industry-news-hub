@@ -594,7 +594,7 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-10T11:42:19Z",
       "total_article_count": 7,
@@ -726,7 +726,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -1051,9 +1051,10 @@
       "published_at": "2026-12-10T12:38:35Z",
       "lang": "en",
       "t": "至少17个州的失业系统遭到AI攻击,",
-      "source_count": 19,
-      "article_count": 19,
+      "source_count": 20,
+      "article_count": 20,
       "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
         "ABC11 News",
         "ABC7 Los Angeles",
         "Boston Herald",
@@ -1086,6 +1087,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WPBN"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - ABC News - Breaking News, Latest News and Videos",
+          "t": "AI攻击至少冲击了17个州的失业系统,",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3o1MVJpSXNZdW1kdnZ0NERqN0NGdERhYzZKQmVRUU9PdmF3QVFnMEpORW5zQkkyUlN2VVpDb0x3N0hjVkduU2JVWUd1R3JpRDVXT1ZYeFU0YWRGVkl5bUVnaE9COXpNU0dTMVk1ZWJ2ZjV5TlVMMUMtUnJfcjJNMGdSeGxYOEozclRCTkl4Yzh5ZzE50gGaAUFVX3lxTE5VUnFFR1V4WHViSl9VQ3lsbENPNnVUTGs3a0xwRnZCcmxpTHFBT1Fra001bHdhbjZVdzY3YW9GYWtQRHRIemkyVzBUWFBSTnpOeXNTU014X3E1eFhOejdaTzRFQ3VjOXd4WWZhSTFXOEV3WHNsUW91eHdwdW1jNU9YQnBFRUc0Z1o2UnQxVlBIb2ZFT2twdmFUaEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-10T07:31:40Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
         },
         {
           "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - Boston Herald",
@@ -1379,11 +1392,11 @@
       "id": "2026-12-10-b61731f57754af8301e9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T01:00:00Z",
       "latest_published_at": "2026-12-10T12:38:35Z",
-      "total_article_count": 25,
-      "total_source_count": 25,
+      "total_article_count": 26,
+      "total_source_count": 26,
       "rank": 1
     },
     "2026-12-10-d5142645b41f01a8cd32": {
@@ -1551,7 +1564,7 @@
       "id": "2026-12-10-0dcfb5e6072d3328ff98",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:16:36Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-09T22:52:14Z",
       "latest_published_at": "2026-12-10T00:54:00Z",
       "total_article_count": 5,
@@ -1856,7 +1869,7 @@
       "id": "2026-12-10-ff80d4617fb1743d168e",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T05:31:27Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T01:34:45Z",
       "latest_published_at": "2026-12-10T03:54:00Z",
       "total_article_count": 5,
@@ -1932,7 +1945,7 @@
     },
     "2026-12-10-4ea9f8e396b9f95fc0de": {
       "title": "AI attacks hit at least 17 states' unemployment systems: AP source - ABC30 Fresno",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWdaZGllSG9GdXBNMTE3RzlURzJFQzNXOHlzVlBMQW1ERXFSeFZUeWtSQ2hhdV9jTnB5ZkxNdkRhTG51Z2dKaHZGdEpTQXA3NWdwSWJTNi1ORFF2TzAyVWNxUm82eVFPLWlDZzRmaW9LY1E2dHJkclprTS1aNVpDWG4zRUE5NWxqRi1VTXYzbjFCeHltYVdR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WTVZUeGR6Q1VQQi1FTG5kWTQ5dHpSLS13M1ppQWRVOUJUdDRtWVBhcE9wMms0WnZJYnlrVWppOXQwbVFPSnRKd3pnb2hLUQ?oc=5",
       "summary": "AI attacks hit at least 17 states' unemployment systems: AP source ABC30 Fresno",
       "source": "Google News AI",
       "category": "人工智能",
@@ -2055,7 +2068,7 @@
       "id": "2026-12-10-4ea9f8e396b9f95fc0de",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T06:01:27Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T01:00:56Z",
       "latest_published_at": "2026-12-10T13:35:25Z",
       "total_article_count": 8,
@@ -2135,7 +2148,7 @@
       "id": "2026-12-10-59ebf4a56dd3c2a4856c",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T07:46:03Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T06:30:00Z",
       "latest_published_at": "2026-12-10T07:24:37Z",
       "total_article_count": 4,
@@ -2428,7 +2441,7 @@
       "id": "2026-12-10-116284421fb9dc729a06",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T09:31:25Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T01:12:00Z",
       "latest_published_at": "2026-12-10T07:06:00Z",
       "total_article_count": 5,
@@ -2508,7 +2521,7 @@
       "id": "2026-12-10-18ce5e7891cf3449f1e7",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T10:01:31Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T06:57:12Z",
       "latest_published_at": "2026-12-10T07:59:25Z",
       "total_article_count": 4,
@@ -2654,7 +2667,7 @@
       "id": "2026-12-10-8a4f04b111add9b9c281",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:01:33Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T09:12:32Z",
       "latest_published_at": "2026-12-10T16:26:57Z",
       "total_article_count": 4,
@@ -2760,12 +2773,12 @@
       "id": "2026-12-10-97c624456d4d297d659b",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T12:05:01Z",
       "latest_published_at": "2026-12-10T12:12:31Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-10-d4ba532f974e14159b76": {
       "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) - The Globe and Mail",
@@ -2853,7 +2866,7 @@
       "id": "2026-12-10-d4ba532f974e14159b76",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T09:20:00Z",
       "latest_published_at": "2026-12-10T09:41:09Z",
       "total_article_count": 5,
@@ -3000,7 +3013,7 @@
       "id": "2026-12-10-33146caabef279e48954",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T04:42:00Z",
       "latest_published_at": "2026-12-10T06:12:00Z",
       "total_article_count": 4,
@@ -3080,7 +3093,7 @@
       "id": "2026-12-10-968a243b83a184e98858",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T08:04:38Z",
       "latest_published_at": "2026-12-10T11:04:32Z",
       "total_article_count": 4,
@@ -3227,7 +3240,7 @@
       "id": "2026-12-10-73fe075361265bbb7b06",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T14:16:13Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T13:02:01Z",
       "latest_published_at": "2026-12-10T13:23:00Z",
       "total_article_count": 4,
@@ -3246,14 +3259,15 @@
       "published_at": "2026-12-10T15:21:27Z",
       "lang": "en",
       "t": "时间名称:Anthropic CEO Dario Amodei作为年度人物-法国 24",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "France 24",
         "NBC 5 Dallas-Fort Worth",
         "NBC 6 South Florida",
         "NBC Boston",
-        "NBC Connecticut"
+        "NBC Connecticut",
+        "TRT World"
       ],
       "articles": [
         {
@@ -3267,6 +3281,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "France 24"
+        },
+        {
+          "title": "Anthropic CEO Dario Amodei named Person of the Year by Time magazine - TRT World",
+          "t": "Anthropic CEO Dario Amodei 由时代杂志命名为年度人物 - TRT世界",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1cG9BaUlyQXF2YUNLcVkzdVlpWmdWV05xSEJsMVVSckFhRTJpd0Q1ckl2R044SHdnN0h4cllDSU5sRVJwdTNBdXBsTFZmMG1ldVQ5Zk9abm4?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.trtworld.com",
+          "published_at": "2026-12-10T14:59:34Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "TRT World"
         },
         {
           "title": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC Connecticut",
@@ -3320,12 +3346,12 @@
       "id": "2026-12-10-d268829eb174f7f6cf91",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T14:16:13Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T06:59:42Z",
       "latest_published_at": "2026-12-10T15:21:27Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     "2026-12-10-4c1e5a40fd9531a8ffdd": {
       "title": "More than a dozen states hit with AI attack on states' unemployment systems, according to AP - WLWT",
@@ -3506,7 +3532,7 @@
       "id": "2026-12-10-e2ac7d720ac38d2db15a",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:16:10Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T14:31:00Z",
       "latest_published_at": "2026-12-10T15:44:00Z",
       "total_article_count": 7,
@@ -3581,5 +3607,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-10T17:01:33Z"
+  "updated_at": "2026-12-10T17:16:12Z"
 }

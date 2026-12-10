@@ -62,12 +62,12 @@
       "id": "2026-12-11-8c7ad6a065d192c706d8",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T16:01:00Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T14:00:00Z",
       "latest_published_at": "2026-12-10T14:19:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-11-2548bd5297035683adf6": {
       "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
@@ -130,13 +130,80 @@
       "id": "2026-12-11-2548bd5297035683adf6",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T16:16:03Z",
-      "last_ranked_at": "2026-12-10T17:01:33Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
       "first_published_at": "2026-12-10T13:28:29Z",
       "latest_published_at": "2026-12-10T16:05:48Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-11-735d02ffc228ddac4ef8": {
+      "title": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron - Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CWjVfeFZ1N29LSlpMUTNQTkk0Y1VqbUpSUnp4UC14UVZwMm9LZkRxWU9vNF80WDRFMVZULVJWRlNGR3pOamhFY3pFTEZnUXFxWjQtbjREYlluRm5LV0Z6MVY0aENlZ9IBXEFVX3lxTE5Vd3l0V0ZIalViWHlaV2dTWFZwOW8tTXpoR2lId2dydHhZcGVYRjR4TERQaVNKeG5SWXdvQTZkNm5SeWw1cEtHYU56LUllaHRialpNcEpiUGc4d0JB?oc=5",
+      "summary": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron Modern Ghana",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Modern Ghana",
+      "publisher_url": "https://www.modernghana.com",
+      "country": "US",
+      "published_at": "2026-12-10T16:20:00Z",
+      "lang": "en",
+      "t": "人工智能:进入战争新时代的世界,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "France 24",
+        "France 24 English",
+        "Modern Ghana"
+      ],
+      "articles": [
+        {
+          "title": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron - Modern Ghana",
+          "t": "人工智能:进入战争新时代的世界,",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CWjVfeFZ1N29LSlpMUTNQTkk0Y1VqbUpSUnp4UC14UVZwMm9LZkRxWU9vNF80WDRFMVZULVJWRlNGR3pOamhFY3pFTEZnUXFxWjQtbjREYlluRm5LV0Z6MVY0aENlZ9IBXEFVX3lxTE5Vd3l0V0ZIalViWHlaV2dTWFZwOW8tTXpoR2lId2dydHhZcGVYRjR4TERQaVNKeG5SWXdvQTZkNm5SeWw1cEtHYU56LUllaHRialpNcEpiUGc4d0JB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.modernghana.com",
+          "published_at": "2026-12-10T16:20:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Modern Ghana"
+        },
+        {
+          "title": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
+          "t": "人工智能:进入战争新时代的世界,",
+          "link": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-10T16:12:20Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron - France 24",
+          "t": "人工智能:进入战争新时代的世界,",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNXJtYXJuU2NEQThOTmUwUVhLaU1RS191MzhUVkU3dG1YT0NnSXY3anFQRjZMODdHLUlza1NHc3NfcG1LbHVBOFZELWU1WUVrbVVhS1VzaXE5S1M1QWpHWUgzYVFmVXQzMVN1NlUxdmJNTUlNdjJaa2NsRW9mTlJvZkNSWjFoajJuZWxHMVVZdjVVWTFTRmN5aHMxSTJxVm1DUnQ0aUMzTm5uNUtzeTBlRFN3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.france24.com",
+          "published_at": "2026-12-10T16:05:12Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "France 24"
+        }
+      ],
+      "id": "2026-12-11-735d02ffc228ddac4ef8",
+      "detail_path": "data/events/2026-12-11.json",
+      "first_seen_at": "2026-12-10T17:16:12Z",
+      "last_ranked_at": "2026-12-10T17:16:12Z",
+      "first_published_at": "2026-12-10T16:05:12Z",
+      "latest_published_at": "2026-12-10T16:20:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     }
   },
-  "updated_at": "2026-12-10T17:01:33Z"
+  "updated_at": "2026-12-10T17:16:12Z"
 }
