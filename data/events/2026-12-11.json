@@ -430,7 +430,7 @@
       "id": "2026-12-11-9313e6c67f3418ee3666",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T18:16:24Z",
-      "last_ranked_at": "2026-12-10T22:16:05Z",
+      "last_ranked_at": "2026-12-10T22:31:25Z",
       "first_published_at": "2026-12-10T15:21:27Z",
       "latest_published_at": "2026-12-10T19:25:20Z",
       "total_article_count": 11,
@@ -657,12 +657,12 @@
       "id": "2026-12-11-ea5a2d54a190cc55ca41",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T20:31:17Z",
-      "last_ranked_at": "2026-12-10T22:16:05Z",
+      "last_ranked_at": "2026-12-10T22:31:25Z",
       "first_published_at": "2026-12-10T10:43:00Z",
       "latest_published_at": "2026-12-10T10:45:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-11-a6fe4ef25465e5c63897": {
       "title": "Banks confront growing risks as AI reshapes cybersecurity threats - WCIV",
@@ -737,13 +737,93 @@
       "id": "2026-12-11-a6fe4ef25465e5c63897",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T21:31:24Z",
-      "last_ranked_at": "2026-12-10T22:16:05Z",
+      "last_ranked_at": "2026-12-10T22:31:25Z",
       "first_published_at": "2026-12-10T18:54:13Z",
       "latest_published_at": "2026-12-10T18:59:07Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
+    },
+    "2026-12-11-3ff3bb71e48236b23b49": {
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+      "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-10T21:37:53Z",
+      "lang": "en",
+      "t": "校对:Soup",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "BBC",
+        "Premium Times",
+        "Rappler",
+        "Tech Xplore"
+      ],
+      "articles": [
+        {
+          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+          "t": "校对:Soup",
+          "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "publisher_url": "",
+          "published_at": "2026-12-10T21:37:53Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "头条",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Q&A: The AI systems we deploy are overconfident—training them to provide answers people prefer is part of the problem - Tech Xplore",
+          "t": "校对:Soup",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80NUI2cXhITC1jT0F3WjJzaDkyclhpeFFxRjRldTZQSE9vMklOX0ZrYmwxYlFiaEFSMVVERE54YUoyNUl1a0FBUzBJcjJyR01QZ1p3ZnlKRFJrMDR0clNrcVhvTW9PX1JYRXZSVjBvNXNiM3V0SjF2M0swNUVTY3M?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://techxplore.com",
+          "published_at": "2026-12-10T21:20:10Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Tech Xplore"
+        },
+        {
+          "title": "‘My govt spent N33bn on projects in Birnin Magaji LGA,’ Lawal reveals during APC campaign",
+          "t": "校对:Soup",
+          "link": "https://www.premiumtimesng.com/promoted/931581-my-govt-spent-n33bn-on-projects-in-birnin-magaji-lga-lawal-reveals-during-apc-campaign.html",
+          "source": "Premium Times",
+          "publisher_url": "",
+          "published_at": "2026-12-10T18:51:41Z",
+          "lang": "en",
+          "country": "NG",
+          "category": "国际",
+          "publisher": "Premium Times"
+        },
+        {
+          "title": "‘Inhumane’: Basti Roque’s father reacts to son’s initial autopsy results",
+          "t": "校对:Soup",
+          "link": "https://www.rappler.com/people/crimes/video-nico-sebastian-roque-father-reaction-initial-autopsy-results/",
+          "source": "Rappler",
+          "publisher_url": "",
+          "published_at": "2026-12-10T13:55:48Z",
+          "lang": "en",
+          "country": "PH",
+          "category": "国际",
+          "publisher": "Rappler"
+        }
+      ],
+      "id": "2026-12-11-3ff3bb71e48236b23b49",
+      "detail_path": "data/events/2026-12-11.json",
+      "first_seen_at": "2026-12-10T22:31:25Z",
+      "last_ranked_at": "2026-12-10T22:31:25Z",
+      "first_published_at": "2026-12-10T13:55:48Z",
+      "latest_published_at": "2026-12-10T21:37:53Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 12
     }
   },
-  "updated_at": "2026-12-10T22:16:05Z"
+  "updated_at": "2026-12-10T22:31:25Z"
 }
