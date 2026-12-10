@@ -478,7 +478,7 @@
       "id": "2026-12-10-2a12583d463758f61690",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T20:46:21Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T09:10:04Z",
       "latest_published_at": "2026-12-09T19:54:07Z",
       "total_article_count": 3,
@@ -584,7 +584,7 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-10T04:34:00Z",
       "total_article_count": 6,
@@ -716,7 +716,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -796,7 +796,7 @@
       "id": "2026-12-10-be690d76d432554ac201",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:01:26Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T13:35:00Z",
       "latest_published_at": "2026-12-10T00:00:00Z",
       "total_article_count": 4,
@@ -863,12 +863,12 @@
       "id": "2026-12-10-a9796c6050b90f6920da",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:31:47Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T22:32:08Z",
       "latest_published_at": "2026-12-09T22:46:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-10-fe35e09dcf830f2697c9": {
       "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
@@ -943,7 +943,7 @@
       "id": "2026-12-10-fe35e09dcf830f2697c9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:46:20Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T15:03:44Z",
       "latest_published_at": "2026-12-09T23:30:46Z",
       "total_article_count": 4,
@@ -1010,12 +1010,12 @@
       "id": "2026-12-10-6013bd4f43c84444b9df",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:48:12Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-10T00:08:43Z",
       "latest_published_at": "2026-12-10T00:13:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-10-b61731f57754af8301e9": {
       "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - CNN",
@@ -1029,11 +1029,12 @@
       "published_at": "2026-12-10T03:33:00Z",
       "lang": "en",
       "t": "至少17个州的失业系统遭到AI攻击,",
-      "source_count": 14,
-      "article_count": 14,
+      "source_count": 16,
+      "article_count": 16,
       "sources": [
         "CNN",
         "KCTV",
+        "KHOU",
         "KSNB",
         "KTVN",
         "localmemphis.com",
@@ -1041,6 +1042,7 @@
         "Sun Sentinel",
         "The Mercury News",
         "Union-Bulletin",
+        "WGRZ",
         "WINK News - Southwest Florida",
         "WKYT",
         "WSMV",
@@ -1121,6 +1123,18 @@
           "publisher": "WWAYTV3"
         },
         {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - KHOU",
+          "t": "至少17个州的失业系统遭到AI攻击,",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSk1QSGxKSTVVTFlVd243X3RRVEJldE5IMThXQWxySEhpeHFuR2ZQa2llbk0tVEFDSUdrUE9GaVN0a0dQcGpRWFl6bVJrakg1RUNwWko4Vk4zcnR0MHBRRHFEeHJiN0NpVzZsTGVmbndIR1VTUHkwNVl1RHB6UFM0VjcyRU1uazBvR1hrR0FfY2pNWEI0M0VFSnNmZ2VneDF1U0szdE8yc0xOZXhGdUlaenRvVS1FNjRpS0VQMkpYSndDYzROU2JUTw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.khou.com",
+          "published_at": "2026-12-10T02:43:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KHOU"
+        },
+        {
           "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - localmemphis.com",
           "t": "AI攻击至少打击了17个州的失业系统,",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLXpMNXdCa1pjbVVyMnd5QXhyS3M0Qkt6UHFHdlc4MkE0MlhrS2RjalQ1dDA4WHVQb2lzSHhFb2FMWFc1LXZQOFZ0bk1pZTl6WHpPMTd1WkxVQkpTTkdtTEV0MmdldUxRdXNOM1dub01NQWpldHFyS09ueTBPdUFXcFVwZ2RKVG1RbTZycnpqaW9ZdW16ZDE3VmxiVndLdS1RZUNidjZqVmZqclVhLXdQRTlSZzdxaXVxcVRQLXNNTmJhNmxySzN0WG5BZ1Q1ZnRkcy1Z?oc=5",
@@ -1131,6 +1145,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "localmemphis.com"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - WGRZ",
+          "t": "AI攻击至少打击了17个州的失业系统,",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSnEzYVNjX1p4YmdNUTJXZUtNcE5HZ1BuZHM0SXlqb285QmpHaFRnclZyVkhrNG5OQlpIX0tYMG5PVGFPT01ZUUVUSTBrWUpMNjNKNlg2d0dtNjRPSE4xQ3pDRHJWdTBUVk0xeWpVMlZrZnZwN01pQTVkQzhVTm9hOFF4bXd0UlhNRXdDS0Q2UWRTMl9JMUN1S2RWSktCNlk1dGZfR2d1UkwxS2xDWDROb3BNOW0xWWdpamVEQ2NwUmtrUGNsMmlRMQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wgrz.com",
+          "published_at": "2026-12-10T02:39:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WGRZ"
         },
         {
           "title": "AI attacks hit at least 17 states’ unemployment systems, source says - WSMV",
@@ -1220,11 +1246,11 @@
       "id": "2026-12-10-b61731f57754af8301e9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-10T01:00:00Z",
       "latest_published_at": "2026-12-10T03:33:00Z",
-      "total_article_count": 14,
-      "total_source_count": 14,
+      "total_article_count": 16,
+      "total_source_count": 16,
       "rank": 1
     },
     "2026-12-10-d5142645b41f01a8cd32": {
@@ -1300,7 +1326,7 @@
       "id": "2026-12-10-d5142645b41f01a8cd32",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T10:42:17Z",
       "latest_published_at": "2026-12-10T02:24:34Z",
       "total_article_count": 4,
@@ -1393,7 +1419,7 @@
       "id": "2026-12-10-0dcfb5e6072d3328ff98",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:16:36Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T22:52:14Z",
       "latest_published_at": "2026-12-10T00:54:00Z",
       "total_article_count": 5,
@@ -1539,12 +1565,12 @@
       "id": "2026-12-10-8c5024f69f87aa7e2f3e",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T03:31:24Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-10T00:53:34Z",
       "latest_published_at": "2026-12-10T01:18:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-10-73968737130744b6d7a0": {
       "title": "伊朗称两艘油轮在霍尔木兹海峡爆炸起火 - 中国经济网",
@@ -1606,13 +1632,13 @@
       "id": "2026-12-10-73968737130744b6d7a0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T04:31:25Z",
-      "last_ranked_at": "2026-12-10T05:01:36Z",
+      "last_ranked_at": "2026-12-10T05:16:12Z",
       "first_published_at": "2026-12-09T17:58:42Z",
       "latest_published_at": "2026-12-09T23:35:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-10T05:01:36Z"
+  "updated_at": "2026-12-10T05:16:12Z"
 }
