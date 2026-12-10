@@ -571,7 +571,7 @@
       "id": "2026-12-10-36df18ff7eec6fcd1da0",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T21:01:37Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-09T15:23:33Z",
       "latest_published_at": "2026-12-10T03:47:16Z",
       "total_article_count": 5,
@@ -703,7 +703,7 @@
       "id": "2026-12-10-dd54d6539e64b1912f70",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-09T22:16:14Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-09T22:07:45Z",
       "latest_published_at": "2026-12-10T00:39:00Z",
       "total_article_count": 8,
@@ -783,12 +783,12 @@
       "id": "2026-12-10-be690d76d432554ac201",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:01:26Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-09T13:35:00Z",
       "latest_published_at": "2026-12-10T00:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-10-a9796c6050b90f6920da": {
       "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Wichita Eagle",
@@ -850,12 +850,12 @@
       "id": "2026-12-10-a9796c6050b90f6920da",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T00:31:47Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-09T22:32:08Z",
       "latest_published_at": "2026-12-09T22:46:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-10-fe35e09dcf830f2697c9": {
       "title": "菲法院下令逮捕多名政客 被指有政治动机 - 中国新闻网",
@@ -930,12 +930,12 @@
       "id": "2026-12-10-fe35e09dcf830f2697c9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:46:20Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-09T15:03:44Z",
       "latest_published_at": "2026-12-09T23:30:46Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-10-6013bd4f43c84444b9df": {
       "title": "我国成功发射遥感五十六号 22-27 星，用于农产品估产、防灾减灾等 - IT之家",
@@ -997,7 +997,7 @@
       "id": "2026-12-10-6013bd4f43c84444b9df",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T01:48:12Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-10T00:08:43Z",
       "latest_published_at": "2026-12-10T00:13:22Z",
       "total_article_count": 3,
@@ -1016,14 +1016,16 @@
       "published_at": "2026-12-10T03:33:00Z",
       "lang": "en",
       "t": "至少17个州的失业系统遭到AI攻击,",
-      "source_count": 9,
-      "article_count": 9,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "CNN",
         "KCTV",
         "KSNB",
         "KTVN",
+        "localmemphis.com",
         "NBC10 Philadelphia",
+        "Sun Sentinel",
         "The Mercury News",
         "Union-Bulletin",
         "WINK News - Southwest Florida",
@@ -1041,6 +1043,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "CNN"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - Sun Sentinel",
+          "t": "AI攻击至少打击了17个州的失业系统,",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcy1yNkNId0FZTjBrR2hQRmtCb2hOeFVPem5sNDlla1Y5cHl5RU9ZNm41Vk9xZ21aOG43SUdiaDBRWGg0TW43WmE4Q3M1MmhSbEh4UHJwYzNhcEN5dlJjNVhZREpfOExDRUpSeF9Bc09peFRmOEtPVW5WSzRmLUhWWmpxOUtLRVR1OElQSnpwWlBUeG5tTzczbnVsajhGOW1qcTZmeFRvUVZhaGJ6V09qa001UnpJSHV2NlR5RWdJa3BlRERCYUktdzZpN3BEQ2x2a3dj?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.sun-sentinel.com",
+          "published_at": "2026-12-10T03:23:17Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Sun Sentinel"
         },
         {
           "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says - KTVN",
@@ -1077,6 +1091,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KSNB"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says - localmemphis.com",
+          "t": "AI攻击至少打击了17个州的失业系统,",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLXpMNXdCa1pjbVVyMnd5QXhyS3M0Qkt6UHFHdlc4MkE0MlhrS2RjalQ1dDA4WHVQb2lzSHhFb2FMWFc1LXZQOFZ0bk1pZTl6WHpPMTd1WkxVQkpTTkdtTEV0MmdldUxRdXNOM1dub01NQWpldHFyS09ueTBPdUFXcFVwZ2RKVG1RbTZycnpqaW9ZdW16ZDE3VmxiVndLdS1RZUNidjZqVmZqclVhLXdQRTlSZzdxaXVxcVRQLXNNTmJhNmxySzN0WG5BZ1Q1ZnRkcy1Z?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.localmemphis.com",
+          "published_at": "2026-12-10T02:39:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "localmemphis.com"
         },
         {
           "title": "AI attacks unemployment systems, 7 take portals offline, AP source says - NBC10 Philadelphia",
@@ -1142,11 +1168,11 @@
       "id": "2026-12-10-b61731f57754af8301e9",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-10T01:00:00Z",
       "latest_published_at": "2026-12-10T03:33:00Z",
-      "total_article_count": 9,
-      "total_source_count": 9,
+      "total_article_count": 11,
+      "total_source_count": 11,
       "rank": 1
     },
     "2026-12-10-d5142645b41f01a8cd32": {
@@ -1222,34 +1248,47 @@
       "id": "2026-12-10-d5142645b41f01a8cd32",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:01:34Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-09T10:42:17Z",
       "latest_published_at": "2026-12-10T02:24:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-10-0dcfb5e6072d3328ff98": {
-      "title": "美联邦调查局局长被曝秘访俄罗斯 - 紫牛新闻",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jbXNYSnJVaEJUM2xiVHZUaF9YZTA0NGI1RlQ0VEpRdEZiTmJHSklfalNWTXpFUzBPUmtFdVBKa253MTlUM19rdl8wLXVpUGE5QVp0cEtQZWs2WjFqQk9zbDl1YkhvQkFUcXc?oc=5",
-      "summary": "美联邦调查局局长被曝秘访俄罗斯 紫牛新闻 在Google 新闻上查看更多头条新闻和观点",
+      "title": "美媒：美联邦调查局局长秘访俄罗斯--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sX3RzeUU5SS1HUVJQd2FQNVFhaEpERFZDYWp4dVZVOFIyZlRocmh0VDRHVmViQ0lGTVV0RmVHVnRlNG5heDNQT3pncURuMk4tTm1wMzhwN1FjbFJqbV9iMXVXclVGVXZ6Qm80UQ?oc=5",
+      "summary": "美媒：美联邦调查局局长秘访俄罗斯--国际 人民网 美司法部长证实FBI局长秘访俄罗斯 凤凰网 时隔13年，为何又有负责防止俄间谍活动的FBI局长秘密访俄？ ThePaper.cn 美联邦调查局局长被曝秘访俄罗斯 央视网 美FBI局长秘密访俄 九年首次会晤俄官员 中华网",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "紫牛新闻",
-      "publisher_url": "https://www.yzwb.net",
+      "publisher": "人民网",
+      "publisher_url": "https://world.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-09T23:24:00Z",
+      "published_at": "2026-12-10T00:54:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "中国青年网",
+        "人民网",
         "央广网",
         "央视网",
         "紫牛新闻"
       ],
       "articles": [
+        {
+          "title": "美媒：美联邦调查局局长秘访俄罗斯--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sX3RzeUU5SS1HUVJQd2FQNVFhaEpERFZDYWp4dVZVOFIyZlRocmh0VDRHVmViQ0lGTVV0RmVHVnRlNG5heDNQT3pncURuMk4tTm1wMzhwN1FjbFJqbV9iMXVXclVGVXZ6Qm80UQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://world.people.com.cn",
+          "published_at": "2026-12-10T00:54:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
         {
           "title": "美联邦调查局局长被曝秘访俄罗斯 - 紫牛新闻",
           "t": "",
@@ -1302,12 +1341,12 @@
       "id": "2026-12-10-0dcfb5e6072d3328ff98",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T02:16:36Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-09T22:52:14Z",
-      "latest_published_at": "2026-12-09T23:24:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 9
+      "latest_published_at": "2026-12-10T00:54:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     "2026-12-10-a7916ab02fd549ad55a4": {
       "title": "日本の水星探査機「みお」が欧州機と分離 来春から本格観測へ [写真特集1/7] - 毎日新聞",
@@ -1381,7 +1420,7 @@
       "id": "2026-12-10-a7916ab02fd549ad55a4",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T03:31:24Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-09T23:38:32Z",
       "latest_published_at": "2026-12-10T01:11:19Z",
       "total_article_count": 4,
@@ -1448,13 +1487,80 @@
       "id": "2026-12-10-8c5024f69f87aa7e2f3e",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T03:31:24Z",
-      "last_ranked_at": "2026-12-10T04:16:21Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
       "first_published_at": "2026-12-10T00:53:34Z",
       "latest_published_at": "2026-12-10T01:18:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 16
+    },
+    "2026-12-10-73968737130744b6d7a0": {
+      "title": "伊朗称两艘油轮在霍尔木兹海峡爆炸起火 - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wUHNBLUIxS3J5SHNIdVNhRHp0QnBfVkNIT1R5SHh3R20tcjFJcUdaam90Y09NaUNUaXdaR2ktUGc1dTV3NjNNZWFnc3ZheTFySFZjVXRhcGFrbjJqVkZ6ag?oc=5",
+      "summary": "伊朗称两艘油轮在霍尔木兹海峡爆炸起火 中国经济网 华泰期货：伊朗袭击过境油轮，海峡流量不稳定 新浪财经_金融信息服务商 霍尔木兹海峡大消息，国际油价突变 凤凰网 期货早报：伊朗称三艘油轮霍尔木兹海峡触雷起火 央行连续25个月增持黄金 同花顺财经 伊朗称一油轮在霍尔木兹海峡以东海域起火 Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国经济网",
+      "publisher_url": "http://m.ce.cn",
+      "country": "CN",
+      "published_at": "2026-12-09T23:35:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "中国经济网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "伊朗称两艘油轮在霍尔木兹海峡爆炸起火 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wUHNBLUIxS3J5SHNIdVNhRHp0QnBfVkNIT1R5SHh3R20tcjFJcUdaam90Y09NaUNUaXdaR2ktUGc1dTV3NjNNZWFnc3ZheTFySFZjVXRhcGFrbjJqVkZ6ag?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://m.ce.cn",
+          "published_at": "2026-12-09T23:35:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国经济网"
+        },
+        {
+          "title": "伊朗称两艘油轮在霍尔木兹海峡爆炸起火 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUYtLWNOT0JaNDBucl9xdzFZYkdCSzkyY0RyVjM5aWF6alBBWlZTRmFOTzhVeHNMYl8wb3FfZDN3cl93Sms2SkRMY2YyUGxLWC1HcS1XaDQ5OFY2MXEyUnhWanhIZjNVVDF0VzJXUUQtbFFDa0R4Q25PcWRyTDE2YlQ3WXNxRkJU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-09T22:57:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "伊朗称两艘油轮在霍尔木兹海峡爆炸起火 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOckZPMVV3U0JGSm5UVEs2OWNpMndQUkdoVVJzU2V6TlFwYjNWQ0ZYT0lOTW9zY05KaFBTY2VmaW1BWFNvc0t6WFJlQVF0bGxLTW56YnpIeTNVWXd0UlVXSnM2ZW5OM0RVT0d4WHJBdVBnUHpNOENiaXFxRTJZTGtTRndJVU8yRWtXYUJDTHVHSF9LUk9CZUpWZ2Rn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-09T17:58:42Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-10-73968737130744b6d7a0",
+      "detail_path": "data/events/2026-12-10.json",
+      "first_seen_at": "2026-12-10T04:31:25Z",
+      "last_ranked_at": "2026-12-10T04:31:25Z",
+      "first_published_at": "2026-12-09T17:58:42Z",
+      "latest_published_at": "2026-12-09T23:35:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-10T04:16:21Z"
+  "updated_at": "2026-12-10T04:31:25Z"
 }
