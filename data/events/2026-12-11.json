@@ -130,12 +130,12 @@
       "id": "2026-12-11-2548bd5297035683adf6",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T16:16:03Z",
-      "last_ranked_at": "2026-12-10T17:31:28Z",
+      "last_ranked_at": "2026-12-10T17:46:21Z",
       "first_published_at": "2026-12-10T13:28:29Z",
       "latest_published_at": "2026-12-10T16:05:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-11-735d02ffc228ddac4ef8": {
       "title": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron - Modern Ghana",
@@ -197,13 +197,80 @@
       "id": "2026-12-11-735d02ffc228ddac4ef8",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T17:16:12Z",
-      "last_ranked_at": "2026-12-10T17:31:28Z",
+      "last_ranked_at": "2026-12-10T17:46:21Z",
       "first_published_at": "2026-12-10T16:05:12Z",
       "latest_published_at": "2026-12-10T16:20:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-11-bf231009db189a637269": {
+      "title": "Democrats Propose Bill Putting Congress on Record Against an AI Bailout - GV Wire",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzN1T1JFVVo1Q2ZrOWRaT3RvRmxXcnN5T05zSlpWQ0ZULUhpcHFPcW40RU5DMS03NjM3ay1Kam52LWJGM2ZjMDVwZ0kwQXgwUzkxcWVadWJFNHFyUzhvQzhXY3AzTVk3eGRWd2w1NDJlM1ZFVkpWUUc1SGZtNHVDNV80TExCMThaYUxHVmZWWmdYOFRPYnUzdE16VlNOQzhjVk9MUQ?oc=5",
+      "summary": "Democrats Propose Bill Putting Congress on Record Against an AI Bailout GV Wire",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "GV Wire",
+      "publisher_url": "https://gvwire.com",
+      "country": "US",
+      "published_at": "2026-12-10T17:23:33Z",
+      "lang": "en",
+      "t": "民主党人提议法案 国会记录 反对AI保释 - GV电讯",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "GV Wire",
+        "The New York Times",
+        "The Seattle Times"
+      ],
+      "articles": [
+        {
+          "title": "Democrats Propose Bill Putting Congress on Record Against an AI Bailout - GV Wire",
+          "t": "民主党人提议法案 国会记录 反对AI保释 - GV电讯",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzN1T1JFVVo1Q2ZrOWRaT3RvRmxXcnN5T05zSlpWQ0ZULUhpcHFPcW40RU5DMS03NjM3ay1Kam52LWJGM2ZjMDVwZ0kwQXgwUzkxcWVadWJFNHFyUzhvQzhXY3AzTVk3eGRWd2w1NDJlM1ZFVkpWUUc1SGZtNHVDNV80TExCMThaYUxHVmZWWmdYOFRPYnUzdE16VlNOQzhjVk9MUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://gvwire.com",
+          "published_at": "2026-12-10T17:23:33Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "GV Wire"
+        },
+        {
+          "title": "Democrats propose bill putting Congress on record against an AI bailout - The Seattle Times",
+          "t": "民主党提出法案 国会正式反对AI救市 - 西雅图时报",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDlYbm52Ymt3ckNRczNyS1RWVjFmc0piWi00bWJ5NmdYYXlFR0xsMG5ZNkExbkR0RUJqeUJTZjFaZ0JOSWoydFdmdUwwdWtBR2JnQVpjUTE2MWJKREZoZGdOcjExalhlbmlaN1hkbEt3NWdObDBreG5MblloenBVNUdEYnhsRnlySFZVdkF1VTVBdVJ6Wlc0LTFmbDE2UnNOUE9Na3paV2xSVnRwSHN6M3ZZbEdyYkNBNmN0YTJpM29TVVk3VVkxaG93?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.seattletimes.com",
+          "published_at": "2026-12-10T13:53:40Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Seattle Times"
+        },
+        {
+          "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout - The New York Times",
+          "t": "民主党人提议法案 国会正式反对A. I. Bailout - 纽约时报",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXEtbkR3bFJ6SHNkUEg3cTc3djU0UDJRc1ZvZlNZb29YQzFNM3hlREpYcWtRT1lrVjJtRHpoUGlHVFNrMmhUbVZJWkg2TzVpOHltUlYwM0RKVXZOQnVrbUJYR1JNa3cydnlLZjdYdTRLenlxUE45MGk0Q21pSENtYnVVTFpvVDF2ZmZaTHRoT00waU5SakYxMQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nytimes.com",
+          "published_at": "2026-12-10T10:04:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The New York Times"
+        }
+      ],
+      "id": "2026-12-11-bf231009db189a637269",
+      "detail_path": "data/events/2026-12-11.json",
+      "first_seen_at": "2026-12-10T17:46:21Z",
+      "last_ranked_at": "2026-12-10T17:46:21Z",
+      "first_published_at": "2026-12-10T10:04:35Z",
+      "latest_published_at": "2026-12-10T17:23:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     }
   },
-  "updated_at": "2026-12-10T17:31:28Z"
+  "updated_at": "2026-12-10T17:46:21Z"
 }
