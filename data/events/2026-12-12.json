@@ -142,7 +142,7 @@
       "id": "2026-12-12-3900971428b4d9636af5",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T17:01:43Z",
-      "last_ranked_at": "2026-12-11T20:01:28Z",
+      "last_ranked_at": "2026-12-11T20:18:56Z",
       "first_published_at": "2026-12-10T22:30:00Z",
       "latest_published_at": "2026-12-11T13:22:52Z",
       "total_article_count": 4,
@@ -209,12 +209,12 @@
       "id": "2026-12-12-bf69920312552dcf850c",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T17:16:19Z",
-      "last_ranked_at": "2026-12-11T20:01:28Z",
+      "last_ranked_at": "2026-12-11T20:18:56Z",
       "first_published_at": "2026-12-11T13:22:32Z",
       "latest_published_at": "2026-12-11T15:16:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-12-e398335e204f11e12d49": {
       "title": "习近平主席赴美国出席二十国集团领导人峰会前瞻 - 新华网",
@@ -276,12 +276,12 @@
       "id": "2026-12-12-e398335e204f11e12d49",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T18:01:26Z",
-      "last_ranked_at": "2026-12-11T20:01:28Z",
+      "last_ranked_at": "2026-12-11T20:18:56Z",
       "first_published_at": "2026-12-11T07:07:00Z",
       "latest_published_at": "2026-12-11T15:08:41Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-12-ae7a54af87670a2ac2ab": {
       "title": "高市早苗：日本未来五年防卫费总额预计将超66万亿日元 - 东方财富网",
@@ -343,13 +343,80 @@
       "id": "2026-12-12-ae7a54af87670a2ac2ab",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T19:01:45Z",
-      "last_ranked_at": "2026-12-11T20:01:28Z",
+      "last_ranked_at": "2026-12-11T20:18:56Z",
       "first_published_at": "2026-12-11T13:25:24Z",
       "latest_published_at": "2026-12-11T17:37:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
+    },
+    "2026-12-12-6ca934f7265a0a3b4f99": {
+      "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVg4VG94TDAwWF93XzBySlp3VTZuRi01MDBFaEY2V1VYS2tsUExEY1NBbjJreVBOOXM5S2szWnNYZkxSTlpCVnR1dC12VmtmQ3MxS3hqSGdJYVAwcHg3NUFiRzZZNk5DNVprYU5OTWFfNVlGMEhxanN2VnBfSTRRQ2gxSnl1Vng4?oc=5",
+      "summary": "王毅会见英国首相国家安全事务顾问鲍威尔 Sohu 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-11T15:37:47Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "人民网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVg4VG94TDAwWF93XzBySlp3VTZuRi01MDBFaEY2V1VYS2tsUExEY1NBbjJreVBOOXM5S2szWnNYZkxSTlpCVnR1dC12VmtmQ3MxS3hqSGdJYVAwcHg3NUFiRzZZNk5DNVprYU5OTWFfNVlGMEhxanN2VnBfSTRRQ2gxSnl1Vng4?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-11T15:37:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkc05WUmc4cDdIcXRrZ2VEc1pNMmZjMlU1SHJyNXJFYXVGYnVKTllNMmZJQmkyMTdaM3VNRm5vNXZlNnlEWW9vWU9kdTgyamRDREdZMlI1TkREdGxadF9yenNIYURMaFdjcjRaS1Rxdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-11T13:55:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kZ3ViX0VhcGlJRzNSaVMwZElGYlVHSUdFaVZwNnZNcjJma3QwampaUXZHWllNYWhwZmhZQnVqcTBGS09UanNVRkJOdWtSUkJlSFdWYWE2U3Nyd2NWUE43dXpRWFhNUFRTVERzZjdCaHN3a2RaZWVj?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-11T13:47:39Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-12-6ca934f7265a0a3b4f99",
+      "detail_path": "data/events/2026-12-12.json",
+      "first_seen_at": "2026-12-11T20:18:56Z",
+      "last_ranked_at": "2026-12-11T20:18:56Z",
+      "first_published_at": "2026-12-11T13:47:39Z",
+      "latest_published_at": "2026-12-11T15:37:47Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-11T20:01:28Z"
+  "updated_at": "2026-12-11T20:18:56Z"
 }
