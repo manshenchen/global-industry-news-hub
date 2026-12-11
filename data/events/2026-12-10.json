@@ -2735,7 +2735,7 @@
       "id": "2026-12-10-8a4f04b111add9b9c281",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:01:33Z",
-      "last_ranked_at": "2026-12-11T07:46:12Z",
+      "last_ranked_at": "2026-12-11T08:00:41Z",
       "first_published_at": "2026-12-10T09:12:32Z",
       "latest_published_at": "2026-12-10T16:26:57Z",
       "total_article_count": 4,
@@ -2878,7 +2878,7 @@
       "id": "2026-12-10-97c624456d4d297d659b",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-11T07:46:12Z",
+      "last_ranked_at": "2026-12-11T08:00:41Z",
       "first_published_at": "2026-12-10T12:05:01Z",
       "latest_published_at": "2026-12-10T20:28:55Z",
       "total_article_count": 9,
@@ -2971,12 +2971,12 @@
       "id": "2026-12-10-d4ba532f974e14159b76",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-11T07:46:12Z",
+      "last_ranked_at": "2026-12-11T08:00:41Z",
       "first_published_at": "2026-12-10T09:20:00Z",
       "latest_published_at": "2026-12-10T09:41:09Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-10-c902f3726f99ad79974c": {
       "title": "总书记引领中国经济巨轮行稳致远-国内新闻 - 水母网",
@@ -3198,7 +3198,7 @@
       "id": "2026-12-10-968a243b83a184e98858",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-11T07:46:12Z",
+      "last_ranked_at": "2026-12-11T08:00:41Z",
       "first_published_at": "2026-12-10T08:04:38Z",
       "latest_published_at": "2026-12-10T11:04:32Z",
       "total_article_count": 4,
@@ -3358,7 +3358,7 @@
       "id": "2026-12-10-73fe075361265bbb7b06",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T14:16:13Z",
-      "last_ranked_at": "2026-12-11T07:46:12Z",
+      "last_ranked_at": "2026-12-11T08:00:41Z",
       "first_published_at": "2026-12-10T13:02:01Z",
       "latest_published_at": "2026-12-10T13:23:00Z",
       "total_article_count": 4,
@@ -3377,12 +3377,10 @@
       "published_at": "2026-12-10T19:20:08Z",
       "lang": "en",
       "t": "时间名称 Anthropic CEO 达里奥·阿莫代作为年度人物 - Tech Xplore",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "France 24",
-        "NBC 6 South Florida",
-        "NBC Boston",
         "NBC Connecticut",
         "Tech Xplore",
         "The Guardian"
@@ -3584,12 +3582,12 @@
       "id": "2026-12-10-d268829eb174f7f6cf91",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T14:16:13Z",
-      "last_ranked_at": "2026-12-11T07:46:12Z",
+      "last_ranked_at": "2026-12-11T08:00:41Z",
       "first_published_at": "2026-12-10T06:59:42Z",
       "latest_published_at": "2026-12-10T19:25:20Z",
       "total_article_count": 16,
       "total_source_count": 16,
-      "rank": 6
+      "rank": 13
     },
     "2026-12-10-4c1e5a40fd9531a8ffdd": {
       "title": "More than a dozen states hit with AI attack on states' unemployment systems, according to AP source - WISN",
@@ -3664,7 +3662,7 @@
       "id": "2026-12-10-4c1e5a40fd9531a8ffdd",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:01:45Z",
-      "last_ranked_at": "2026-12-11T07:46:12Z",
+      "last_ranked_at": "2026-12-11T08:00:41Z",
       "first_published_at": "2026-12-10T13:20:00Z",
       "latest_published_at": "2026-12-10T13:22:48Z",
       "total_article_count": 4,
@@ -3874,7 +3872,7 @@
       "id": "2026-12-10-e2ac7d720ac38d2db15a",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:16:10Z",
-      "last_ranked_at": "2026-12-11T07:46:12Z",
+      "last_ranked_at": "2026-12-11T08:00:41Z",
       "first_published_at": "2026-12-10T14:31:00Z",
       "latest_published_at": "2026-12-10T18:49:47Z",
       "total_article_count": 14,
@@ -3949,5 +3947,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-11T07:46:12Z"
+  "updated_at": "2026-12-11T08:00:41Z"
 }
