@@ -3681,8 +3681,8 @@
       "published_at": "2026-12-10T18:06:15Z",
       "lang": "en",
       "t": "美国劳工部称正在调查AI协助袭击州失业系统事件-洛杉矶时报.",
-      "source_count": 14,
-      "article_count": 14,
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "ABC11 News",
         "ABC13 Houston",
@@ -3696,8 +3696,7 @@
         "Orlando Sentinel",
         "Reading Eagle",
         "Sun Sentinel",
-        "The Mercury News",
-        "U.S. News & World Report"
+        "The Mercury News"
       ],
       "articles": [
         {
@@ -3872,7 +3871,7 @@
       "id": "2026-12-10-e2ac7d720ac38d2db15a",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:16:10Z",
-      "last_ranked_at": "2026-12-11T14:16:16Z",
+      "last_ranked_at": "2026-12-11T14:31:50Z",
       "first_published_at": "2026-12-10T14:31:00Z",
       "latest_published_at": "2026-12-10T18:49:47Z",
       "total_article_count": 14,
@@ -3947,5 +3946,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-11T14:16:16Z"
+  "updated_at": "2026-12-11T14:31:50Z"
 }
