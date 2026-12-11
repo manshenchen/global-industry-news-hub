@@ -2735,12 +2735,12 @@
       "id": "2026-12-10-8a4f04b111add9b9c281",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:01:33Z",
-      "last_ranked_at": "2026-12-11T07:01:21Z",
+      "last_ranked_at": "2026-12-11T07:16:10Z",
       "first_published_at": "2026-12-10T09:12:32Z",
       "latest_published_at": "2026-12-10T16:26:57Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-10-97c624456d4d297d659b": {
       "title": "Nvidia CEO Jensen Huang returning to Capitol Hill as probes into AI chip sales deepen - NBC Bay Area",
@@ -2878,7 +2878,7 @@
       "id": "2026-12-10-97c624456d4d297d659b",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-11T07:01:21Z",
+      "last_ranked_at": "2026-12-11T07:16:10Z",
       "first_published_at": "2026-12-10T12:05:01Z",
       "latest_published_at": "2026-12-10T20:28:55Z",
       "total_article_count": 9,
@@ -2971,7 +2971,7 @@
       "id": "2026-12-10-d4ba532f974e14159b76",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T12:31:24Z",
-      "last_ranked_at": "2026-12-11T07:01:21Z",
+      "last_ranked_at": "2026-12-11T07:16:10Z",
       "first_published_at": "2026-12-10T09:20:00Z",
       "latest_published_at": "2026-12-10T09:41:09Z",
       "total_article_count": 5,
@@ -3198,12 +3198,12 @@
       "id": "2026-12-10-968a243b83a184e98858",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T13:46:20Z",
-      "last_ranked_at": "2026-12-11T07:01:21Z",
+      "last_ranked_at": "2026-12-11T07:16:10Z",
       "first_published_at": "2026-12-10T08:04:38Z",
       "latest_published_at": "2026-12-10T11:04:32Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-10-d3a5b6e03fd12ae5b0e6": {
       "title": "美国众议院通过禁止进口中国汽车的法案，外交部回应 - 新浪财经_金融信息服务商",
@@ -3358,37 +3358,34 @@
       "id": "2026-12-10-73fe075361265bbb7b06",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T14:16:13Z",
-      "last_ranked_at": "2026-12-11T07:01:21Z",
+      "last_ranked_at": "2026-12-11T07:16:10Z",
       "first_published_at": "2026-12-10T13:02:01Z",
       "latest_published_at": "2026-12-10T13:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-10-d268829eb174f7f6cf91": {
-      "title": "Anthropic’s Dario Amodei named Time’s Person of the Year for 2026 amid AI uncertainty - Chicago Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzb2xEQ0ZGSEthMVpNVDl3ODUzZHZvU3NEbWpNWkRsSk5NVEE5djVPVEduaExQM2EwcjE0cEdodHAtckJoWGd0bEhWejZFb2xGdXR5TEZHcmlqOFExYjZvSXlOZjRCZw?oc=5",
-      "summary": "Anthropic’s Dario Amodei named Time’s Person of the Year for 2026 amid AI uncertainty Chicago Tribune",
+      "title": "Time names Anthropic CEO Dario Amodei as Person of the Year - Tech Xplore",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JRU16eWlGMnJNUzRUYkNrZFdUd1RxUG9GNTd6cW1zOU9nSkNKRGRpWmZJUnFGV2lwRlo1c2p2ZDB0R2xnMWJsVWtNRXVTR0RnZTVmNHR4N3IzcFpld1ZRRjlkX2tRVjMxdUlhendwZzJCUmJKSFE2WnFmN2JPNVU?oc=5",
+      "summary": "Time names Anthropic CEO Dario Amodei as Person of the Year Tech Xplore",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Chicago Tribune",
-      "publisher_url": "https://www.chicagotribune.com",
+      "publisher": "Tech Xplore",
+      "publisher_url": "https://techxplore.com",
       "country": "US",
-      "published_at": "2026-12-10T19:25:20Z",
+      "published_at": "2026-12-10T19:20:08Z",
       "lang": "en",
-      "t": "Anthropic的Dario Amodei在AI不确定的情况下,",
-      "source_count": 9,
-      "article_count": 9,
+      "t": "时间名称 Anthropic CEO 达里奥·阿莫代作为年度人物 - Tech Xplore",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
-        "Baltimore Sun",
-        "Chicago Tribune",
-        "KATV",
-        "KOKI FOX 23",
+        "France 24",
         "NBC 6 South Florida",
+        "NBC Boston",
         "NBC Connecticut",
-        "TRT World",
-        "WBFF",
-        "WCTI"
+        "Tech Xplore",
+        "The Guardian"
       ],
       "articles": [
         {
@@ -3587,12 +3584,12 @@
       "id": "2026-12-10-d268829eb174f7f6cf91",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T14:16:13Z",
-      "last_ranked_at": "2026-12-11T07:01:21Z",
+      "last_ranked_at": "2026-12-11T07:16:10Z",
       "first_published_at": "2026-12-10T06:59:42Z",
       "latest_published_at": "2026-12-10T19:25:20Z",
       "total_article_count": 16,
       "total_source_count": 16,
-      "rank": 2
+      "rank": 5
     },
     "2026-12-10-4c1e5a40fd9531a8ffdd": {
       "title": "More than a dozen states hit with AI attack on states' unemployment systems, according to AP source - WISN",
@@ -3667,12 +3664,12 @@
       "id": "2026-12-10-4c1e5a40fd9531a8ffdd",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:01:45Z",
-      "last_ranked_at": "2026-12-11T07:01:21Z",
+      "last_ranked_at": "2026-12-11T07:16:10Z",
       "first_published_at": "2026-12-10T13:20:00Z",
       "latest_published_at": "2026-12-10T13:22:48Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-10-e2ac7d720ac38d2db15a": {
       "title": "U.S. Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems - Los Angeles Times",
@@ -3877,7 +3874,7 @@
       "id": "2026-12-10-e2ac7d720ac38d2db15a",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:16:10Z",
-      "last_ranked_at": "2026-12-11T07:01:21Z",
+      "last_ranked_at": "2026-12-11T07:16:10Z",
       "first_published_at": "2026-12-10T14:31:00Z",
       "latest_published_at": "2026-12-10T18:49:47Z",
       "total_article_count": 14,
@@ -3952,5 +3949,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-11T07:01:21Z"
+  "updated_at": "2026-12-11T07:16:10Z"
 }
