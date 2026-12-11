@@ -430,7 +430,7 @@
       "id": "2026-12-11-9313e6c67f3418ee3666",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T18:16:24Z",
-      "last_ranked_at": "2026-12-11T01:31:34Z",
+      "last_ranked_at": "2026-12-11T01:46:11Z",
       "first_published_at": "2026-12-10T15:21:27Z",
       "latest_published_at": "2026-12-10T19:29:53Z",
       "total_article_count": 11,
@@ -657,7 +657,7 @@
       "id": "2026-12-11-ea5a2d54a190cc55ca41",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T20:31:17Z",
-      "last_ranked_at": "2026-12-11T01:31:34Z",
+      "last_ranked_at": "2026-12-11T01:46:11Z",
       "first_published_at": "2026-12-10T10:43:00Z",
       "latest_published_at": "2026-12-10T10:45:00Z",
       "total_article_count": 4,
@@ -737,7 +737,7 @@
       "id": "2026-12-11-a6fe4ef25465e5c63897",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T21:31:24Z",
-      "last_ranked_at": "2026-12-11T01:31:34Z",
+      "last_ranked_at": "2026-12-11T01:46:11Z",
       "first_published_at": "2026-12-10T18:54:13Z",
       "latest_published_at": "2026-12-10T18:59:07Z",
       "total_article_count": 4,
@@ -817,7 +817,7 @@
       "id": "2026-12-11-3ff3bb71e48236b23b49",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T22:31:25Z",
-      "last_ranked_at": "2026-12-11T01:31:34Z",
+      "last_ranked_at": "2026-12-11T01:46:11Z",
       "first_published_at": "2026-12-10T13:55:48Z",
       "latest_published_at": "2026-12-10T21:37:53Z",
       "total_article_count": 4,
@@ -825,15 +825,15 @@
       "rank": 13
     },
     "2026-12-11-1bc3971fdfbf8cfe2be4": {
-      "title": "日本正式在北海道部署远程导弹 - 中国青年网",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvOF9zdXZVb3NvZEl1NzlFeDZZSDF6eHpEekxEcjcwR1YweGdaQUR1dEFJSEkxSzU2TUV4ZmhEdlNNY3JSSFdCY1RpanA2QkEzRVNMdFlhWkp5ckF4U0xJcFJoa08?oc=5",
-      "summary": "日本正式在北海道部署远程导弹 中国青年网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "日本正式在北海道部署远程导弹 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBveWJxZ2w4NEhUUjdtNUZRQ0pZVk9Bdmt1LUM1cXFrSURyaE5xYzFMQmV1dDRMSG5jQlpkVkdiTHhCbkVQM2tXSER2amZKTGE0VUtERnBleTh3SkNGN1VLc3o5QVlqV0RsR3dZV200bXpBU0w2NkZtOS02S0NKWDA?oc=5",
+      "summary": "日本正式在北海道部署远程导弹 新华网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国青年网",
-      "publisher_url": "https://news.youth.cn",
+      "publisher": "新华网",
+      "publisher_url": "http://www.news.cn",
       "country": "CN",
-      "published_at": "2026-12-10T22:40:00Z",
+      "published_at": "2026-12-11T01:00:07Z",
       "lang": "zh",
       "t": "",
       "source_count": 5,
@@ -857,6 +857,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "新华网客户端"
+        },
+        {
+          "title": "日本正式在北海道部署远程导弹 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBveWJxZ2w4NEhUUjdtNUZRQ0pZVk9Bdmt1LUM1cXFrSURyaE5xYzFMQmV1dDRMSG5jQlpkVkdiTHhCbkVQM2tXSER2amZKTGE0VUtERnBleTh3SkNGN1VLc3o5QVlqV0RsR3dZV200bXpBU0w2NkZtOS02S0NKWDA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2026-12-11T01:00:07Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
         },
         {
           "title": "日本正式在北海道部署远程导弹 - 中国青年网",
@@ -893,29 +905,17 @@
           "country": "CN",
           "category": "头条",
           "publisher": "人民网"
-        },
-        {
-          "title": "日本正式在北海道部署远程导弹 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abjFhZVl2NXF1MTZ6S3BCSVg4V3lxUW9YWlc1Wm5KYnp0U3o5Mi1UZmlfekcyY3VtNG1ZWF9xbEVjbWk5UFFnbHJ2bTZxSmdTcXE3NTdMVlJkanJycFFKLUtyZ090VVBCTUxZaHFXZER0VXFLTnJPdWlwemdlNlk?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-10T21:02:29Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
         }
       ],
       "id": "2026-12-11-1bc3971fdfbf8cfe2be4",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T00:16:25Z",
-      "last_ranked_at": "2026-12-11T01:31:34Z",
-      "first_published_at": "2026-12-10T21:02:29Z",
+      "last_ranked_at": "2026-12-11T01:46:11Z",
+      "first_published_at": "2026-12-10T21:47:00Z",
       "latest_published_at": "2026-12-11T01:04:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-11-8b57ae7a07866275c157": {
       "title": "欧盟第22轮对俄制裁谈判陷入僵局 - Jiemian.com",
@@ -990,7 +990,7 @@
       "id": "2026-12-11-8b57ae7a07866275c157",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T01:16:14Z",
-      "last_ranked_at": "2026-12-11T01:31:34Z",
+      "last_ranked_at": "2026-12-11T01:46:11Z",
       "first_published_at": "2026-12-10T17:37:19Z",
       "latest_published_at": "2026-12-10T23:05:40Z",
       "total_article_count": 4,
@@ -1000,9 +1000,9 @@
     "2026-12-11-99922a6c3a396e29a22c": {
       "title": "中央经济工作会议在北京举行 习近平发表重要讲话 - 湖北省经济和信息化厅",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ19ic19JMnZJWmZ6Y2w2NzI1OUM5cGpVN0pua0pVVml0bUY1bmtTQm5pcTNnVmtzdzFycl9VOXR1cE9hOUY5OWNiVXJmempPWkQ3UjQ5VmR5UE80QWtFWXR6ZTdMYTZ0d2FRUGVScDNKdw?oc=5",
-      "summary": "中央经济工作会议在北京举行 习近平发表重要讲话 湖北省经济和信息化厅 1210头条摘要 北京市人民政府门户网站 以实干实绩推动经济持续向新向优向好发展——陕西各界认真学习领会中央经济工作会议精神 新浪财经_金融信息服务商 最新 | 中央决定明年继续提高养老金 ThePaper.cn 马光远：中央经济工作会议，释放了一个可能改变老百姓钱包的重要信号 凤凰网",
-      "source": "Google News 财经",
-      "category": "财经",
+      "summary": "中央经济工作会议在北京举行 习近平发表重要讲话 湖北省经济和信息化厅 1210头条摘要 北京市人民政府门户网站 以实干实绩推动经济持续向新向优向好发展——陕西各界认真学习领会中央经济工作会议精神 新浪财经_金融信息服务商 从中央经济工作会议看2027年经济工作如何发力 光明网 中央经济工作会议深读｜明年养老金将继续提高，持续发力托举“养老底” ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
       "publisher": "湖北省经济和信息化厅",
       "publisher_url": "http://jxt.hubei.gov.cn",
       "country": "CN",
@@ -1023,12 +1023,12 @@
           "title": "中央经济工作会议在北京举行 习近平发表重要讲话 - 湖北省经济和信息化厅",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ19ic19JMnZJWmZ6Y2w2NzI1OUM5cGpVN0pua0pVVml0bUY1bmtTQm5pcTNnVmtzdzFycl9VOXR1cE9hOUY5OWNiVXJmempPWkQ3UjQ5VmR5UE80QWtFWXR6ZTdMYTZ0d2FRUGVScDNKdw?oc=5",
-          "source": "Google News 财经",
+          "source": "Google News 中文",
           "publisher_url": "http://jxt.hubei.gov.cn",
           "published_at": "2026-12-11T01:02:00Z",
           "lang": "zh",
           "country": "CN",
-          "category": "财经",
+          "category": "头条",
           "publisher": "湖北省经济和信息化厅"
         },
         {
@@ -1083,13 +1083,13 @@
       "id": "2026-12-11-99922a6c3a396e29a22c",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T01:31:34Z",
-      "last_ranked_at": "2026-12-11T01:31:34Z",
+      "last_ranked_at": "2026-12-11T01:46:11Z",
       "first_published_at": "2026-12-10T10:07:13Z",
       "latest_published_at": "2026-12-11T01:02:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     }
   },
-  "updated_at": "2026-12-11T01:31:34Z"
+  "updated_at": "2026-12-11T01:46:11Z"
 }
