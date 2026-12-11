@@ -142,7 +142,7 @@
       "id": "2026-12-12-3900971428b4d9636af5",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T17:01:43Z",
-      "last_ranked_at": "2026-12-11T22:01:50Z",
+      "last_ranked_at": "2026-12-11T22:16:09Z",
       "first_published_at": "2026-12-10T22:30:00Z",
       "latest_published_at": "2026-12-11T13:22:52Z",
       "total_article_count": 4,
@@ -209,7 +209,7 @@
       "id": "2026-12-12-bf69920312552dcf850c",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T17:16:19Z",
-      "last_ranked_at": "2026-12-11T22:01:50Z",
+      "last_ranked_at": "2026-12-11T22:16:09Z",
       "first_published_at": "2026-12-11T13:22:32Z",
       "latest_published_at": "2026-12-11T15:16:07Z",
       "total_article_count": 3,
@@ -217,25 +217,38 @@
       "rank": 17
     },
     "2026-12-12-e398335e204f11e12d49": {
-      "title": "习近平主席赴美国出席二十国集团领导人峰会前瞻 - 新华网",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU25tREpWWDdFN2k3dF9XbXkzRWE1UGIzaUhsQ2dBTmx0U1hHUFhDbFJRUGkxMFBYbTV5OV84cVluZ1Y2enBVaUdDczZ5RGNwRXRPbDlMQjhicUF2QjJVYklLNElpd3l1XzVpWHQwWjFqMmlILVU3SzZocjZSTnBXUFlxbHN3eXNhTU9CazJB?oc=5",
-      "summary": "习近平主席赴美国出席二十国集团领导人峰会前瞻 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "习近平将赴美国出席二十国集团领导人峰会 - 人民日报",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtQ2s2eHc5Z1FweDJYZ3dmbHZ4U2Jvb0xKUG9ONksyQl9zeWM2RnUxb2dCSkN6MUVqUUg2eXFjVWVHT053Z0pNQzV6NG5OWnpTM1VkVWhXZ3dmZ3FqS1ZZQUR0VXBfUEhteVpnQnNlcU9BSWpQRmVMbHgzWm5iM1U?oc=5",
+      "summary": "习近平将赴美国出席二十国集团领导人峰会 人民日报 同舟共济 共赴新程 人民日报 2026年12月11日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 中华人民共和国外交部 卢比奥国务卿将出席在迈阿密举行的二十国集团领导人峰会- 美国驻华大使馆和领事馆 U.S. Embassy & Consulates in China （近观中国）从习近平引述的谚语，读懂G20合作之道 中国网新闻中心",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "新华网",
-      "publisher_url": "https://www.news.cn",
+      "publisher": "人民日报",
+      "publisher_url": "http://paper.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-11T15:08:41Z",
+      "published_at": "2026-12-11T22:02:09Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国共产党新闻网",
+        "人民日报",
         "新华网",
         "财新"
       ],
       "articles": [
+        {
+          "title": "习近平将赴美国出席二十国集团领导人峰会 - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtQ2s2eHc5Z1FweDJYZ3dmbHZ4U2Jvb0xKUG9ONksyQl9zeWM2RnUxb2dCSkN6MUVqUUg2eXFjVWVHT053Z0pNQzV6NG5OWnpTM1VkVWhXZ3dmZ3FqS1ZZQUR0VXBfUEhteVpnQnNlcU9BSWpQRmVMbHgzWm5iM1U?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-11T22:02:09Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民日报"
+        },
         {
           "title": "习近平主席赴美国出席二十国集团领导人峰会前瞻 - 新华网",
           "t": "",
@@ -276,12 +289,12 @@
       "id": "2026-12-12-e398335e204f11e12d49",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T18:01:26Z",
-      "last_ranked_at": "2026-12-11T22:01:50Z",
+      "last_ranked_at": "2026-12-11T22:16:09Z",
       "first_published_at": "2026-12-11T07:07:00Z",
-      "latest_published_at": "2026-12-11T15:08:41Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "latest_published_at": "2026-12-11T22:02:09Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     "2026-12-12-ae7a54af87670a2ac2ab": {
       "title": "高市早苗：日本未来五年防卫费总额预计将超66万亿日元 - 东方财富网",
@@ -343,12 +356,12 @@
       "id": "2026-12-12-ae7a54af87670a2ac2ab",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T19:01:45Z",
-      "last_ranked_at": "2026-12-11T22:01:50Z",
+      "last_ranked_at": "2026-12-11T22:16:09Z",
       "first_published_at": "2026-12-11T13:25:24Z",
       "latest_published_at": "2026-12-11T17:37:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-12-6ca934f7265a0a3b4f99": {
       "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - Sohu",
@@ -410,7 +423,7 @@
       "id": "2026-12-12-6ca934f7265a0a3b4f99",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T20:18:56Z",
-      "last_ranked_at": "2026-12-11T22:01:50Z",
+      "last_ranked_at": "2026-12-11T22:16:09Z",
       "first_published_at": "2026-12-11T13:47:39Z",
       "latest_published_at": "2026-12-11T15:37:47Z",
       "total_article_count": 3,
@@ -477,7 +490,7 @@
       "id": "2026-12-12-1862ec7f0f20b445b01f",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T21:16:19Z",
-      "last_ranked_at": "2026-12-11T22:01:50Z",
+      "last_ranked_at": "2026-12-11T22:16:09Z",
       "first_published_at": "2026-12-11T18:00:01Z",
       "latest_published_at": "2026-12-11T18:24:10Z",
       "total_article_count": 3,
@@ -485,5 +498,5 @@
       "rank": 15
     }
   },
-  "updated_at": "2026-12-11T22:01:50Z"
+  "updated_at": "2026-12-11T22:16:09Z"
 }
