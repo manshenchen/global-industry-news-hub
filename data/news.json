@@ -1,7 +1,86 @@
 {
-  "updated_at": "2026-12-11T22:46:12Z",
+  "updated_at": "2026-12-11T23:01:29Z",
   "total": 300,
   "items": [
+    {
+      "title": "I watched my son suffocate in a hospital bed as a tumour blocked his airway - the NHS needs to change",
+      "link": "https://www.bbc.co.uk/news/articles/c6m2ljdnyde8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Michael died aged 26 after a scan showing the tumour blocking his airway was not analysed quickly enough.",
+      "source": "BBC Health",
+      "category": "健康",
+      "publisher": "BBC Health",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-11T23:00:08Z",
+      "lang": "en",
+      "t": "我看着我儿子在病床上窒息 因为肿瘤挡住了他的呼吸道 - NHS需要改变"
+    },
+    {
+      "title": "Littler sweeps past Kist to start Worlds title defence",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-11T22:52:14Z",
+      "lang": "en",
+      "t": "小点声扫过Kist开始世界头衔防御"
+    },
+    {
+      "title": "After selling his 3-year-old startup, Derek Chase is starting an AI consulting firm - The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0FHVUhMeWxvOGo0dDJXaF9Xc1VTcUswWHNYSHB4RGNDa3FPNzdjNUV0cUxfNWJaTWVHYS1RbS14SmJZZmdOZXZJdWRVRDFqVnBROHA5Z1E4cVVyZHp2a3NSMWc1aGRlRG9ZR0hPZ1BFS192MkxpcFFVWEUySXFCYWwtY250NjgxVVBucGV2WWpYOEZDN19ZVFdCZWk0eC11?oc=5",
+      "summary": "After selling his 3-year-old startup, Derek Chase is starting an AI consulting firm The Business Journals",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Business Journals",
+      "publisher_url": "https://www.bizjournals.com",
+      "country": "US",
+      "published_at": "2026-12-11T22:49:00Z",
+      "lang": "en",
+      "t": "德里克·蔡斯在卖掉他3年的创业计划后 正在创办一家AI咨询公司 - 商报"
+    },
+    {
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites i",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-11T22:48:21Z",
+      "lang": "en",
+      "t": "马里兰州宣布进入紧急状态,"
+    },
+    {
+      "title": "Milwaukee Islamic center shooting latest updates: one person killed and shooter also dead after ‘targeted attack on the Muslim community’, police chief says",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+      "summary": "Security guard reportedly stopped suspect from entering mosque during Friday prayers Police respond to shooting at the Milwaukee Islamic Da’wa Center The Council on American-Islamic Relations (CAIR), the nation’s largest Muslim civil rights and advocacy organization, had on Wedne",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-11T22:46:48Z",
+      "lang": "en",
+      "t": "Milwaukee伊斯兰中心拍摄最新消息:在「针对穆斯林社群的攻击」之后,"
+    },
+    {
+      "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1MXl3LUpIWTVwQTdOSy1kdDA1Nkl3dGRpYWpkaTJ4WHhsLXNpWVc2TVp6eG5QamRJTG5EbXYweUlFcy1zTm5VWVZtNHlRcy1KOXNaRjFxSjRGNXdqUXF4Z2tnUGpuQVds?oc=5",
+      "summary": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-11T22:42:52Z",
+      "lang": "zh"
+    },
     {
       "title": "All you need to know about World Darts Championship",
       "link": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss",
@@ -29,18 +108,28 @@
       "t": "韩国,澳大利亚和日本扩大印太合作-上."
     },
     {
-      "title": "Milwaukee Islamic center shooting latest updates: reports say one person killed and suspect also shot",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
-      "summary": "Security guard reportedly stopped suspect from entering mosque during Friday prayers Police respond to shooting at the Milwaukee Islamic Da’wa Center The Council on American-Islamic Relations (CAIR), the nation’s largest Muslim civil rights and advocacy organization, had on Wedne",
-      "source": "The Guardian World",
-      "category": "国际",
-      "publisher": "The Guardian World",
-      "coverage": "world",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-11T22:34:56Z",
-      "lang": "en",
-      "t": "密尔沃基伊斯兰中心拍摄最新消息:有报道称有一人被杀,嫌疑人也被枪杀."
+      "title": "刘圣书/谭宁在年终总决赛小组赛击败了哪些对手？ - Sina Sports",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iZlhEbWRiZ21NSE5fZGZpZ1BMR3JmWFFQcXJfSGw4WVMwS1o1N3FXWkNQRFdEdE1FZExCZklMdHVpdjBFc0piYTVrUlhKRHdiZGxmd1B5TXFnanBPdmtoc3JhOFBvd1UwcUN4SkM0c2pQRkhhZGZv?oc=5",
+      "summary": "刘圣书/谭宁在年终总决赛小组赛击败了哪些对手？ Sina Sports 羽毛球——世巡赛总决赛：第三日赛况 新华网 世界羽联总决赛：“梁王”首日赢队友 王祉怡迎关键一战 中国青年网 世界羽联巡回赛总决赛：国羽多人两连胜小组出线 新华网 陈雨菲0-2山口茜 小组第二晋级羽联总决赛女单4强 Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sina Sports",
+      "publisher_url": "https://sports.sina.cn",
+      "country": "CN",
+      "published_at": "2026-12-11T22:38:38Z",
+      "lang": "zh"
+    },
+    {
+      "title": "全国发展和改革工作会议召开研究部署2027年9项重点任务培育激发内需潜力持续深化重点领域改革 - 东方财富网",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03MkJsc2MzcXZiZmxiaHpZUlFxcVQ2M2NwZ2tZNzl3cFViLVRvLXJaVTJaVkZaYVJCMDA1aHplV2RVMXpLa2FUZU9BUkZFM3NsMmprWTVTMjBBek5TWGlDQlFqVC1sQQ?oc=5",
+      "summary": "全国发展和改革工作会议召开研究部署2027年9项重点任务培育激发内需潜力持续深化重点领域改革 东方财富网 在时代之变中赢得发展主动 新浪新闻_手机新浪网 稳预期信号增强，科创板企业加码研发投入与产业链协同 ThePaper.cn 强化原始创新和关键技术攻关！中央经济工作会议部署现代化产业体系建设 Jiemian.com 科技部：努力抢占科技和产业发展制高点 证券日报",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东方财富网",
+      "publisher_url": "https://finance.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-11T22:37:48Z",
+      "lang": "zh"
     },
     {
       "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
@@ -55,19 +144,6 @@
       "published_at": "2026-12-11T22:26:02Z",
       "lang": "en",
       "t": "参议院推进短期融资法案以避免停产;特朗普和普京讨论乌克兰停火 – 美国政治直播"
-    },
-    {
-      "title": "Littler sweeps past Kist to start Worlds title defence",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
-      "source": "BBC News",
-      "category": "头条",
-      "publisher": "BBC News",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-11T22:25:42Z",
-      "lang": "en",
-      "t": "小点声扫过Kist开始世界头衔防御"
     },
     {
       "title": "产业落地提速、太空经济潮起 民营商业航天的“中场战事” - 东方财富网",
@@ -95,9 +171,21 @@
       "t": "Zelensky谴责俄罗斯在公共汽车上发动\"疯狂\"罢工,"
     },
     {
+      "title": "强行通过国家预算案 法国政府再次面临不信任动议 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnNJNkRuVlZRS04zbW9IbXJOZHRjcl9KZFhHNHNXMEp6RDdwY1gwb0h0T09BdmJNV2FuQy1LZmlHdlpQNWQ4d3QxZXczb0dwNlRSZ1I5dWl5XzlHYm9oV2Y4UjVCREZJWGNienlrVzEzTHdvZDd2LW8yTWdvR1hTNUoxM3RfM3hhV1hqWEFoOGNuaC1Uc2ZxUFpR?oc=5",
+      "summary": "强行通过国家预算案 法国政府再次面临不信任动议 新华网客户端 法国政府，过关 凤凰网 法国国民议会否决针对政府的不信任动议 中国日报网 议会不信任投票未通过，法国现政府继续执政 新浪网 免税额度、年龄限制……Lecornu拟放宽家庭赠与规定 欧洲头条",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-11T22:19:25Z",
+      "lang": "zh"
+    },
+    {
       "title": "なでしこJ W杯の組み合わせ決定 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83UnpMLXZtY1BDNDBuWWZRSVI1SzFKOVZRY0QzS280ZWJOM0YtaWFXeGh1YXhITmpwWUppZDBhQ09IdmxSMW5qZHV6and2OW1G?oc=5",
-      "summary": "なでしこJ W杯の組み合わせ決定 Yahoo!ニュース サッカー女子日本代表＝11月 - なでしこ、W杯オランダと同組 来夏ブラジルで開催へ抽選会 - 写真・画像(1/1) 西日本新聞me なでしこ、Ｗ杯オランダと同組 来夏ブラジルで開催へ抽選会 朝日新聞 なでしこジャパン出場「FIFA女子ワールドカップ2027」 WOWOW＆Leminoで全64試合ライブ配信決定 産経ニュース 女子W杯の組み合わせが決定！ なでしこジャパンはオランダ、メキシコ、アルジェリアと対戦へ（フットボールチャンネル） Yahoo!ニュース",
+      "summary": "なでしこJ W杯の組み合わせ決定 Yahoo!ニュース サッカー女子日本代表＝11月 - なでしこ、W杯オランダと同組 来夏ブラジルで開催へ抽選会 - 写真・画像(1/1) 西日本新聞me なでしこ、Ｗ杯オランダと同組 来夏ブラジルで開催へ抽選会 朝日新聞 FIFA女子ワールドカップ2027 組み合わせ｜グループリーグ表・ 出場国ポット別一覧 フットボールチャンネル 【女子Ｗ杯抽選】なでしこジャパンも厳しい決勝Ｔ初戦 Ｇ組突破後は絶対女王の米国、前回敗戦のスウェーデン戦か ブラジル対戦の森保Ｊに続く不運 ｄメニューニュース",
       "source": "Google News 日本",
       "category": "头条",
       "publisher": "Yahoo!ニュース",
@@ -122,13 +210,13 @@
     {
       "title": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag - sportschau.de",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdkdJaHBhOFVTNXJBdUpIOWtYbTVVazhJLXBtNkhfdjJobUNHNURFbGllVU9PQWEzWWRpaElIeXQ4TG1xWE5VYVdyUVpUTVFaZWJTSURKV0tHU3dsSkp1LUJsdk1ubGViVUIwdWVWYjJnb3NrMXhPS1E0V0Z2LURXWFFLb1ZWTDRrQ2NmSTNDb3g3dTFROFdNb0NyYWxrTHF6bDJJOTBaSWxfLVlNRW5lTGpBQWJkaE1xaktzZU1RMWNrNldqQlRVZUtB?oc=5",
-      "summary": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag sportschau.de Schon zur Pause auf Kurs: Schalke feiert in Hamburg den zweiten Saisonsieg Kicker Sie können ja doch Tore schießen: Schalke zeigt es allen! BILD Die Trainerstimmen zum 13. Spieltag Bundesliga | official website H",
+      "summary": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag sportschau.de Sie können ja doch Tore schießen: Schalke zeigt es allen! BILD Schalke und das \"zweite Fußballwunder\": Muslic will Elgert nicht enttäuschen Kicker Die Trainerstimmen zum 13. Spieltag Bundesliga | official website",
       "source": "Google News 德国",
       "category": "头条",
       "publisher": "sportschau.de",
       "publisher_url": "https://www.sportschau.de",
       "country": "DE",
-      "published_at": "2026-12-11T22:15:00Z",
+      "published_at": "2026-12-11T22:12:00Z",
       "lang": "de",
       "t": "压倒性HSV:Schalke 04庆祝解放罢工-体育chau.de."
     },
@@ -252,7 +340,7 @@
     {
       "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
       "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-      "summary": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates Police were responding to a shooting at the Milwaukee Islamic Da’wa Center on Friday afternoon, with the local mayor sayi",
+      "summary": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person is dead and another is injured following a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin. The s",
       "source": "The Guardian World",
       "category": "国际",
       "publisher": "The Guardian World",
@@ -262,6 +350,19 @@
       "published_at": "2026-12-11T22:01:02Z",
       "lang": "en",
       "t": "在密尔沃基伊斯兰达瓦中心开枪打死一人,打伤另一人"
+    },
+    {
+      "title": "The Internet Reacts To The Game Awards 2026 - Kotaku",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Zek1QVnpiN3ROYm5KcnJjUDdGenZaUGlTWFVCWlE2Q3h5cFMyQnpjQTlXVXJBREcyS05mYmtNRE84STY1NHl4ZG1qQzhQdl9qazl4UjctMDBIOXIxZHV1MDQyeHQ5Z3J1Yi1zSFNrNXJPOHRwVzVKQU0wTzFDZw?oc=5",
+      "summary": "The Internet Reacts To The Game Awards 2026 Kotaku The Game Awards showcased an industry taking no risks | Opinion GamesIndustry.biz Poll: What Was the Best PS5 Announcement at The Game Awards 2026? Push Square The Game Awards Reinforce Music’s Crucial Role in Video Gaming Digita",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Kotaku",
+      "publisher_url": "https://kotaku.com",
+      "country": "US",
+      "published_at": "2026-12-11T22:00:54Z",
+      "lang": "en",
+      "t": "2026年网络回击游戏大奖 - Kotaku"
     },
     {
       "title": "Driving tests facing disruption from strike action next week",
@@ -279,7 +380,7 @@
     {
       "title": "来春放送「BABA抜き最弱王決定戦」堂本光一・杉咲花ら23人登場 SEVENTEENメンバー2人が初参加【挑戦者一覧】 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9waWFnQUE3VHl4ekNPc3c2NnNqVmRGYVFjUllRN1BCNVhqZWE2NF9VcExZMkt4U1lpWTRuMlZJRHB0U240cERwRFhFTWRMenhPT2ZXQlZUbjRGaXFGaFpLaWZZSlFVR3ZXbVdOT0EwdU12YjQtQ0dibEhmNzhoaTA?oc=5",
-      "summary": "来春放送「BABA抜き最弱王決定戦」堂本光一・杉咲花ら23人登場 SEVENTEENメンバー2人が初参加【挑戦者一覧】 Yahoo!ニュース ババ抜き挑戦者一挙解禁！伊野尾慧、さまぁ～ず、堂本光一、HIKAKINらが真剣勝負！SEVENTEENからJEONGHAN＆JOSHUAも！現最弱王・高橋克実がまさかの不在！ピンチヒッターは安藤優子！ フジテレビ 伊野尾慧、ジェシー、寺西拓人、宮近海斗、SEVENTEENジョンハン＆ジョシュアが「BABA抜き最弱王決定戦」初挑戦 Yahoo!ニュース 『BABA抜き最弱王決定戦』現最弱王・高橋克実、どうしても収録に",
+      "summary": "来春放送「BABA抜き最弱王決定戦」堂本光一・杉咲花ら23人登場 SEVENTEENメンバー2人が初参加【挑戦者一覧】 Yahoo!ニュース ババ抜き挑戦者一挙解禁！伊野尾慧、さまぁ～ず、堂本光一、HIKAKINらが真剣勝負！SEVENTEENからJEONGHAN＆JOSHUAも！現最弱王・高橋克実がまさかの不在！ピンチヒッターは安藤優子！ フジテレビ 伊野尾慧、ジェシー、寺西拓人、宮近海斗、SEVENTEENジョンハン＆ジョシュアが「BABA抜き最弱王決定戦」初挑戦 ナタリー 堂本光一、SEVENTEEN・JEONGHAN＆JOSHUAらが参戦！総勢2",
       "source": "Google News 日本",
       "category": "头条",
       "publisher": "Yahoo!ニュース",
@@ -357,6 +458,19 @@
       "t": "S&T 学生建造机器人让采矿更安全 - 密苏里 S&T"
     },
     {
+      "title": "MP Sultana quits Your Party she founded with Corbyn",
+      "link": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
+      "summary": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-11T21:53:55Z",
+      "lang": "en",
+      "t": "Sultana议员退出了她和Corbyn创立的党"
+    },
+    {
       "title": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
       "link": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
       "summary": "Ukrainian President Volodymyr Zelensky on Friday said that he backed a pair of holiday ceasefires announced by the Kremlin and US President Donald Trump, marking a modest step forward in Trump’s attempts to wind down fighting in Ukraine. Zelensky added that the truce was \"a good ",
@@ -410,11 +524,24 @@
       "t": "飞镖世界杯 2027年:德国政变 – 马克斯·霍普战胜犯罪 - SPORT1"
     },
     {
+      "title": "【卓球】8強は日本と中国のみ 早田ひなはフルゲームの死闘で世界1位を撃破 張本美和と橋本帆乃香の3選手が勝ち上がる＜WTTファイナルズ香港＞（日テレNEWS NNN） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tRTRrQ2dkT1ljMlJESHZBelFXYjZlZktmeE1yMm5GdGFkMGcxOERyRW9sNmhRNWo2ZURtVUFMenJ0MS1wRGFCaFd1ZHZ4THBvbHJkcUZnSzJhUTlWNUltajd3bXhVZ3NwLXFVUUVPSlhVS1lNMFA1X1EtX0EzbE0?oc=5",
+      "summary": "【卓球】8強は日本と中国のみ 早田ひなはフルゲームの死闘で世界1位を撃破 張本美和と橋本帆乃香の3選手が勝ち上がる＜WTTファイナルズ香港＞（日テレNEWS NNN） Yahoo!ニュース 【卓球】中国勢が苦戦した1回戦ベスト8出そろう 張本智和は元世界1位を倒し勢いに乗る戸上隼輔と次戦対戦 松島輝空は世界1位の意地見せる＜WTTファイナルズ香港＞（日テレNEWS NNN） Yahoo!ニュース 【卓球】8強は日本と中国のみ 早田ひなはフルゲームの死闘で世界1位を撃破 張本美和と橋本帆乃香の3選手が勝ち上がる＜WTTファイナルズ香港＞（2026年12月1",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-11T21:48:24Z",
+      "lang": "ja",
+      "t": "[表网球]8强是日本,中国只有Hina Hayada在全胜战中打进世界第1位 WTT决赛香港(NTV NNN)-雅虎! 新闻."
+    },
+    {
       "title": "纽约股市三大股指11日涨跌不一 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOcUFVbzBRUVVtSUtmeV82MUZqMTh1UVRkY2cwOXFyaUlVQkF4YmFJbEZrTjhSRnpkRWpqemVaNjN4UXl5NG9CYWNVTzRDdDZXblFmUXNWNFNSZnpPM3UyeGhTRkFDeTVVS04xelNPeC1GUmxmX1hF?oc=5",
       "summary": "纽约股市三大股指11日涨跌不一 新华网 一则消息突然引爆，美股、黄金、白银，发生了什么？ 凤凰网 刚刚，集体拉升！两则大消息袭来！ 同花顺财经 油价回落提供支撑 美股科技股抛压有所缓和 纳指期货转涨 | 今夜看点 Sohu 英特尔、闪迪、AMD盘前涨超2%，纳指期货直线转涨，布油跌破85美元，航空股拉升 腾讯新闻",
-      "source": "Google News 中文",
-      "category": "头条",
+      "source": "Google News 财经",
+      "category": "财经",
       "publisher": "新华网",
       "publisher_url": "https://www.news.cn",
       "country": "CN",
@@ -423,20 +550,20 @@
     },
     {
       "title": "国际油价11日大幅下跌 - 新华网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDZmdjZnWDMxZkNfdDE3NWNQQ2NRNmJVbGJzZEpiOFotbTU5SGRkSTE2NjNvbHJWZ29aMzA1aGxTY01vdWlqZ2J6emI4YlN2VWVmSDluM3dBcFhocV9XTVBtaUJGR0RRZkc4NWhmbDBqajRJaURrdHhDLXdzQWFwcm12UE1JMFpo?oc=5",
-      "summary": "国际油价11日大幅下跌 新华网 深夜，国际油价大跌 凤凰网 多个利空刺激国际油价11日早盘大幅下跌 ThePaper.cn EBC环球焦点丨油价风险溢价下滑，中东冲突有望缓和 新浪财经_金融信息服务商 油价跌约5%：这次过剩与2020年哪里不同 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fdklpM3lieDY2azBfamNQR2V4bEFHNkdnZ2NVaUNqdXIzcEd1UUVlbFFReWExRTBTaXotTmNyM182SmY2dmlzT3NPRmQyWkNneVNEZTVUZEVBQXVIZVdXNHRJbnZxODlqenU3RDNobEQyc0x2OXN4dXJoOURMQQ?oc=5",
+      "summary": "国际油价11日大幅下跌 新华网 深夜，国际油价大跌 凤凰网 多个利空刺激国际油价11日早盘大幅下跌 ThePaper.cn 新浪网· 新浪网 油价跌约5%：这次过剩与2020年哪里不同 同花顺财经",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新华网",
       "publisher_url": "http://www.xinhuanet.com",
       "country": "CN",
-      "published_at": "2026-12-11T21:46:06Z",
+      "published_at": "2026-12-11T21:46:07Z",
       "lang": "zh"
     },
     {
       "title": "日本史上初の“表彰台独占”なるか 1～3位に並ぶ島田麻央、中井亜美、千葉百音に現地も熱視線「表現力が際立った」「完成度と芸術性には説得力がある」（CoCoKARAnext） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhLVRudUpoV3hJVmhKV3Frc2xYT3JMcV80RksyTm5vRWxMT3RTdC1hS21HSE1CN2JfeXcyOXdhdHp0bm80NFczNm91djNHOWJBUkdPWDlOX3ZpN0Z3NjhCTFdHVEpPWHBJUTVWVVJlMG5rZVp3bHRqSmVfZmlCRjg?oc=5",
-      "summary": "日本史上初の“表彰台独占”なるか 1～3位に並ぶ島田麻央、中井亜美、千葉百音に現地も熱視線「表現力が際立った」「完成度と芸術性には説得力がある」（CoCoKARAnext） Yahoo!ニュース 坂本花織が見たGPファイナル 島田麻央、中井亜美、千葉百音…女子ショート上位独占 テレ朝NEWS スカート衣装の“秘密”も話題、フィギュア千葉百音が「完全に入り込んでいた」 米解説も魅了した世界観（THE ANSWER） Yahoo!ニュース フィギュアスケートのグランプリ（Ｇ…：フィギュアスケート 中井亜美 写真特集：時事ドットコム 時事ドットコム 島田衝撃、",
+      "summary": "日本史上初の“表彰台独占”なるか 1～3位に並ぶ島田麻央、中井亜美、千葉百音に現地も熱視線「表現力が際立った」「完成度と芸術性には説得力がある」（CoCoKARAnext） Yahoo!ニュース 坂本花織が見たGPファイナル 島田麻央、中井亜美、千葉百音…女子ショート上位独占 テレ朝NEWS 「お客さんが減っている」日本男子フィギュアに迫る“冬の時代” 羽生・宇野時代との比較と、「18歳新星」への期待 Yahoo!ニュース フィギュアスケートのグランプリ（Ｇ…：フィギュアスケート 中井亜美 写真特集：時事ドットコム 時事ドットコム 島田衝撃、８５．１１点",
       "source": "Google News 日本",
       "category": "头条",
       "publisher": "Yahoo!ニュース",
@@ -461,22 +588,9 @@
       "t": "在Gadi Eisenkot作为总理的第一天,"
     },
     {
-      "title": "Young people will discuss artificial intelligence, stereotypes and human rights at the House of Solidarity - Cyprus Today - Bugün Kıbrıs",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmdPLXp3M3VMTV85dDFrbWItbTRrbUxJVXh5UnV4aWpON1BUMUZFY3k2emE3ZEM4cDZsS2V3ZVpIek95U3dKckF1blRiRjh2SnVtR1QtVGpKdkJ1bFFJR0d1V3hBU1JISVlaemNQMDZ4NjdjR3AwbS1NaG9pT2pmYkNicElrdVViNlpaS1NFM2JLVzZjTC1wZjVTNXE4eldIZm9HblBhSS1XeEpR?oc=5",
-      "summary": "Young people will discuss artificial intelligence, stereotypes and human rights at the House of Solidarity - Cyprus Today Bugün Kıbrıs",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Bugün Kıbrıs",
-      "publisher_url": "https://bugunkibris.com",
-      "country": "US",
-      "published_at": "2026-12-11T21:34:08Z",
-      "lang": "en",
-      "t": "年轻人将在今天的塞浦路斯团结之家讨论人工智能、定型观念和人权"
-    },
-    {
       "title": "滝川クリステル事故救助の男性にSNSで賞賛の声が殺到…“別班”に通ずる「能力を誇示しない」姿勢に注目が集まるワケ - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82YVM0RXJZMm1kUnctUDhqbU5oYThPQnVMOVRiemxyX05DQm13eWwtX0Y1SlB5aEJ6SFVNbmxuX0hSMzJicHYwTVRtaVBZRFhZTDFXa2pYZF9LeUdGZkdVVkpvaFJ3MkxvbWI2eU52M093TGJ5SmFURS1YZ3B6bE0?oc=5",
-      "summary": "滝川クリステル事故救助の男性にSNSで賞賛の声が殺到…“別班”に通ずる「能力を誇示しない」姿勢に注目が集まるワケ Yahoo!ニュース 滝川クリステル事故救助の男性にSNSで賞賛の声が殺到…\"別班\"に通ずる｢能力を誇示しない｣姿勢に注目が集まるワケ 東洋経済オンライン 滝川クリステルに「上級国民」の声も… 小泉防衛相の妻が起こした事故、逮捕や刑事処分はどうなるのか ｄメニューニュース 駐車場での事故は4割近くに 『車の死角・焦り・ブレーキとアクセルの踏み間違い』駐車場内に潜む落とし穴 「“今まで事故はしたことがない”成功体験が危険」と専門家 ktv.jp",
+      "summary": "滝川クリステル事故救助の男性にSNSで賞賛の声が殺到…“別班”に通ずる「能力を誇示しない」姿勢に注目が集まるワケ Yahoo!ニュース 滝川クリステル事故救助の男性にSNSで賞賛の声が殺到…\"別班\"に通ずる｢能力を誇示しない｣姿勢に注目が集まるワケ 東洋経済オンライン 滝川クリステルに「上級国民」の声も… 小泉防衛相の妻が起こした事故、逮捕や刑事処分はどうなるのか ｄメニューニュース 滝川クリステル交通事故で「免許返納しろよ」と叩く人に知ってほしいこと ダイヤモンド・オンライン 駐車場での事故は4割近くに 『車の死角・焦り・ブレーキとアクセルの踏み間違い",
       "source": "Google News 日本",
       "category": "头条",
       "publisher": "Yahoo!ニュース",
@@ -524,6 +638,19 @@
       "published_at": "2026-12-11T21:30:00Z",
       "lang": "en",
       "t": "Switch 2最便宜的微SD快取卡"
+    },
+    {
+      "title": "Austin-area counselor shares insight on using AI for therapy - Community Impact",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdxUVpWbWtOa00wUUJ5M3hRRWt5TXVPbmxrWlpYci1vc1pPZWJVQTBsT0o4Ynh6aVU0X2wySHJZb1pnYWZKSHpra2Z1Zk51YzRCQllMMDlBNEtKUjlmQU5GeWFyaHZOQTFaVUllMEtNUWdkRnZtaWIxVkRZYXJCaVE3QTZZNlNPNVU3OC1VZ2pGMzZScGNEMUlJMExRdHFMcmZlZmx2dlR1QnhwM0RnanlMbm54Wm1C?oc=5",
+      "summary": "Austin-area counselor shares insight on using AI for therapy Community Impact",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Community Impact",
+      "publisher_url": "https://communityimpact.com",
+      "country": "US",
+      "published_at": "2026-12-11T21:29:13Z",
+      "lang": "en",
+      "t": "奥斯汀地区顾问分享关于使用AI治疗的见解----社区影响"
     },
     {
       "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
@@ -606,20 +733,6 @@
       "t": "引入 PII 扫描器: 在成本分数中检测更有用的标识器 - Cisco Blogs"
     },
     {
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites i",
-      "source": "The Guardian World",
-      "category": "国际",
-      "publisher": "The Guardian World",
-      "coverage": "world",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-11T21:17:05Z",
-      "lang": "en",
-      "t": "马里兰州宣布进入紧急状态,"
-    },
-    {
       "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
       "summary": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
@@ -662,6 +775,18 @@
       "t": "Mamdani欢迎内塔尼亚胡退出,"
     },
     {
+      "title": "布恰恩蒂尼：米兰冬窗只该买主力；卡马尔达今天值得记住 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11akpBTHBJVDB2dGlLUC1MRzhLejlTd3JxVUxHQmVKd20tNFptX1Q4NTkxTUlaUnlyQi1HcS1xY1daQ3psTFljVDQ0N2UzRE05bzdGNlNfcw?oc=5",
+      "summary": "布恰恩蒂尼：米兰冬窗只该买主力；卡马尔达今天值得记住 懂球帝 欧联：米兰3-0桑德兰，拉莫斯闪击破门，卡马尔达建功 虎扑体育网 18 岁 275 天，他在跪地仰望时，完成了米兰欧战第三年轻进球|弗朗切斯科·卡马尔达|米兰|欧联杯_新浪新闻 新浪网 贝尔戈米：卡马尔达1月该去哪踢？在保级队能给他主力吗 懂球帝 改任10号位游刃有余，贡萨洛·拉莫斯：很开心能向所有人证明，我不仅能踢中锋 Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "懂球帝",
+      "publisher_url": "https://m.dongqiudi.com",
+      "country": "CN",
+      "published_at": "2026-12-11T21:09:00Z",
+      "lang": "zh"
+    },
+    {
       "title": "What Can You Do with an Artificial Intelligence Degree? Career Opportunities Beyond the Hype - Keiser University",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXdGdGFGdHRLd3JLWGFGYm1DNHNMT2JZMi1VVkRnbXdQNXJydUpSSlc0NEdnRWlNUnpDeXlvSEdkekZFY0s2bGR2NDlrN1MzUHU1SkJBS1JVTmx0Y3VzamhRQTh6alJ6REE5eFc4M0wxOTNjWGU0N0lJVDlFNUx4TVk4blg0TGNCRng5RVkwbTZwSy0zUjRPa2p2R1JTdw?oc=5",
       "summary": "What Can You Do with an Artificial Intelligence Degree? Career Opportunities Beyond the Hype Keiser University",
@@ -675,30 +800,17 @@
       "t": "人工智能学位能做什么?"
     },
     {
-      "title": "Porch Pirates and AI Pushback: Week in Review | U.S. News Decision Points | U.S. News - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHFUaHBYVjZHek5NRTdCVzloOXdxRlpRTEN1cGxuclcyRkN4dERTcmZvOXlvZ1JqM2FhQTRYTFpNMkpNQlhGOGJzdGFqTVJBWElIeXBadHp1bFZvMlZEcmgtWEpYbWN4VG5LRlozUVU3V1VZY3hNRTFPMVdjYW9HTWcxeFI5b0E5WEJ0VVdza25hYWhIRENzUWYwclhKRjJ0NGJvZjdfczZCQ24xeWRiSHEySTNFYUhr?oc=5",
-      "summary": "Porch Pirates and AI Pushback: Week in Review | U.S. News Decision Points | U.S. News U.S. News & World Report",
+      "title": "Batch Zero to Sixty: ERCOT Offers AI Load Applicants New Paths to Interconnection - POWER Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVhJUlQ5Y2dEM2FsZl9oVnZwY25wSDRhZWJOVlhuTkJiTFhnbG5PQjMxdjJjOWc2cnBwVUxmbXJZNmFYS21fazA4Tlp6ZkxlaTFoNW5ZbkNxX0Y5SnV6WHp1UlRFcnAtbmJkQkRlYXctN1pDUk5UMnZBdndKMVJabzFNYm13TmhwS1Byd2t3OEkxQ1p5TDB1MFhVSW1jLXB2aktHZHl6eU95Zw?oc=5",
+      "summary": "Batch Zero to Sixty: ERCOT Offers AI Load Applicants New Paths to Interconnection POWER Magazine",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "U.S. News & World Report",
-      "publisher_url": "https://www.usnews.com",
+      "publisher": "POWER Magazine",
+      "publisher_url": "https://www.powermag.com",
       "country": "US",
-      "published_at": "2026-12-11T21:04:37Z",
+      "published_at": "2026-12-11T21:01:53Z",
       "lang": "en",
-      "t": "Porch Pirates and AI Pushback:评论中的\"美国新闻决策点\"周刊-\"美国新闻与世界报道\"."
-    },
-    {
-      "title": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here - WCYB",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTjI1a3BDZ0dSUTl0UVdlblRwOF9MNkRMUHVIV1d5eHRFaGx2bnJpMW55U1hsSTJyalZZRGN0TXZqbjRaR0RndDFOZGQzZkYwS1otODdZaWN1TVNfcWFJb0dWS1pVQWs1SWpGZzNaZUoyVzZaWDFDTGFxX2pqZndLSDVBQklyZENJby1ZMGl3U19SOVFfQzNNZ1l0b21yMjRXSE9vcGZaR1NZRnc4ck96TUhvdjJoeFliMWh1dXNQSGhOWklNeFJ6UVk1SHNHSU5kNW1nNHdBaE5fYkxzNk9uUmwyUm5rVHNLMVhlRg?oc=5",
-      "summary": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here WCYB",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "WCYB",
-      "publisher_url": "https://wcyb.com",
-      "country": "US",
-      "published_at": "2026-12-11T21:02:27Z",
-      "lang": "en",
-      "t": "Anthropic的Amodei说, 网络启示录是否在这里很难说,"
+      "t": "批次 0至60: ERCOT 提供 AI 加载申请者新途径互联 - POWER Magazine"
     },
     {
       "title": "Dollars & Sense: Housefishing – when seeing isn’t believing - WKMG",
@@ -753,6 +865,19 @@
       "t": "版权所有 ITmedia PC 使用所有权利保留。"
     },
     {
+      "title": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here - WSBT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTXB4WEl6cnB3U1R1cVhDRXZURk5IVGZncVRwQ1AxbWpFQmRQTW5fNzJCcE52dTZnZnRlSk5BaS1faGV2V08wUG5EblEyYnRQeVY0RUxvTG1zVmZmMUtpX3lSOWtBNm9MREY4LUE2bi0yZ2drY0RLU0NZY3RabnlYMkVhbzI4dVpIQUJwQ3BuOGVNcWFHNmRySmVtbVI0RmNyX2xoMFE0NzRwVjBOWnJYY3htYm55Zk9KWkNTdUNJSk9NUmozQ1RjSTZTMk9id3c?oc=5",
+      "summary": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here WSBT",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WSBT",
+      "publisher_url": "https://wsbt.com",
+      "country": "US",
+      "published_at": "2026-12-11T20:59:48Z",
+      "lang": "en",
+      "t": "Anthropic 的 Amodei 说 : “ 网络启示录是否在这里,"
+    },
+    {
       "title": "Police arraign Lagos hairstylist, woman for assault of 22-year-old",
       "link": "https://www.premiumtimesng.com/news/top-news/931868-police-arraign-lagos-hairstylist-woman-for-assault-of-22-year-old.html",
       "summary": "The judge granted them bail of N2 million each, subject to conditions, and adjourned the case until 19 January 2027. The post Police arraign Lagos hairstylist, woman for assault of 22-year-old appeared first on Premium Times Nigeria .",
@@ -764,19 +889,6 @@
       "published_at": "2026-12-11T20:59:09Z",
       "lang": "en",
       "t": "警方拉各斯发型师,因殴打22岁女子"
-    },
-    {
-      "title": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here - KTUL",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdTluZUU5NldTbFM3Y3NhOTRQNTNEYm93MklmRnlTLU1Jc3pKYTNDTTRsYmhRUVFEVDllRW9yZHU4MTlRTkcxNE1vcFlyYnFnRkgxOFU1UHdxdFpDMG1BSko2VGY3eUJza01lWWFpOFdTbzQ2bGtCOTd4VjRxdDZtSVZ2aVZqdUFYOE5vMXh6MDVIRjBUTC1XVXZQV3p5TExqT3FjSkRFT044MEFaM3h0RkJ6NzNNbjVqMkVHcHMyaXpISy0tRHJvRFQ0WEdwd1E?oc=5",
-      "summary": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here KTUL",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "KTUL",
-      "publisher_url": "https://ktul.com",
-      "country": "US",
-      "published_at": "2026-12-11T20:59:02Z",
-      "lang": "en",
-      "t": "Anthropic 的 Amodei 说 : “ 网络启示录是否在这里很难说 — KTUL"
     },
     {
       "title": "Why India’s Modi visit to Canada is dividing the diaspora",
@@ -805,19 +917,6 @@
       "published_at": "2026-12-11T20:58:21Z",
       "lang": "en",
       "t": "安迪·伯纳姆和曼彻斯特市官员举行了54次会议 记录显示"
-    },
-    {
-      "title": "Your Dentist Is Using AI to Look Inside Your Mouth - McGill University",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcFktMjJMUC1JVHROei1ueFF6OWZScDhoRDV3LUxqWTdZcE43SEd2eFY3ZFRwZ1dPM1JnNjMyck14SlZTY1NjaDI2STFjS1JwSk5xeFJtdWFZMWsyTGkxT3pwdkIzZTdfWDFPOGNlTm9EMU1tb2VQeEZoanlqNGpvSkQtWlpodEZnX1EySnFnUDZUTzVaYzliekgteUQxUQ?oc=5",
-      "summary": "Your Dentist Is Using AI to Look Inside Your Mouth McGill University",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "McGill University",
-      "publisher_url": "https://www.mcgill.ca",
-      "country": "US",
-      "published_at": "2026-12-11T20:57:02Z",
-      "lang": "en",
-      "t": "你的牙医正在利用人工智能 寻找你的嘴 - 麦吉尔大学"
     },
     {
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
@@ -912,6 +1011,19 @@
       "t": "Abiodun指控奥贡大会党在2027年选举前进行团结和基层动员"
     },
     {
+      "title": "Why Legal Teams Are Moving AI Upstream to Cut eDiscovery Hosting Costs - JD Supra",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDlkaTJiai1hY0RBdTEtS3FHM2F6S2lod213TFMxT19lTlRtX29rdlBGeEh4NnFubW9ZX0RqYlpvYjh5dnNvNmthRmhxWFpwZmVFWG5ocUxaOGVoUnZ5MTNzUnI3S29zc015RjJFNEE4ckQxY0QzaWR6RWpCelA4QWRCZk1jUmJz?oc=5",
+      "summary": "Why Legal Teams Are Moving AI Upstream to Cut eDiscovery Hosting Costs JD Supra",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "JD Supra",
+      "publisher_url": "https://www.jdsupra.com",
+      "country": "US",
+      "published_at": "2026-12-11T20:48:45Z",
+      "lang": "en",
+      "t": "为何法律团队正在向上游移动AI以削减ED发现的主办费用 - JD Supra"
+    },
+    {
       "title": "More High Schools Offer AI and Computer Science Courses, But Few Students Enroll - Education Week",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHZ5OFdpTzFxaWVjY3l6MEx2OFBNYVNNc2dTUzdEdGk3R0lSZDJYM0NQbldmMmRyckJoay1kYUZUaDUyU1VwdVU5YmtzZW5fLUpGSmlMVWtPTTZrTGFoOEdOOV94NURvaGczYjRrSjVaSFl2clBLcDVHNjlLR1BwWlVtOHE2clBad0FFYzhrb3lLb0pzZXdiV1dmNy1QbVNTY1I1SWVCVkU4NnZJUExCQUdrYzFfV1AxMEoxekNn?oc=5",
       "summary": "More High Schools Offer AI and Computer Science Courses, But Few Students Enroll Education Week",
@@ -964,17 +1076,17 @@
       "t": "Matic正在制造一个有手臂的机器人"
     },
     {
-      "title": "Bipartisan AI safeguards jammed by Congress - Axios",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdPeERNcTdlOXU2eGdhWVZUMmdhZWVwaGF0SlBJaEN5U3VTQm1MY0pmTTQzak50Y0VOUm9NYjVLaTBTbEpLbF9uQ2UySXFNaGtBMXNnZ0FINV8tRzBycWI0dmhXa2M2QXU5WHoxQlphYm9wTy1MMmpIbDBTbFVKRktR?oc=5",
-      "summary": "Bipartisan AI safeguards jammed by Congress Axios",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Axios",
-      "publisher_url": "https://www.axios.com",
-      "country": "US",
-      "published_at": "2026-12-11T20:41:27Z",
-      "lang": "en",
-      "t": "国会对两党大赦国际的保障受阻——Axios"
+      "title": "市川市動植物園のサル「パンチくん」死ぬ 「亡骸のそばには、そっとお母さん代わりのぬいぐるみが」 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOak0zbGpkRDJRVGtOZjl2TjVKZWJlMEhmSGxINWo5dUVTbzlJMm5zS1BPOEJKOUNrMks0YWl5QVE3bjdoWFExQklnVWxZSTVvemJLSUhvZw?oc=5",
+      "summary": "市川市動植物園のサル「パンチくん」死ぬ 「亡骸のそばには、そっとお母さん代わりのぬいぐるみが」 TBS NEWS DIG パンチくん天国へ「最後までがんばったね」市川市動植物園がコメント 献花台を設置へ 母親代わりのぬいぐるみと遊ぶ姿が話題のニホンザル TBS NEWS DIG 平原綾香、「地上の天使だったのだと心から思います」パンチくんの死に「心が、止まったまま」（日刊スポーツ） Yahoo!ニュース ぬいぐるみが母親代わり ニホンザルのパンチくん死ぬ 市川市動植物園 テレ朝NEWS パンチくん死ぬ 著名人も悲しみ 糸井重里、ダレノガレ明美「えーーーー",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "TBS NEWS DIG",
+      "publisher_url": "https://newsdig.tbs.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-11T20:41:21Z",
+      "lang": "ja",
+      "t": "版权所有 TBS NEWS DIG 所有权利保留。"
     },
     {
       "title": "From data centers to baseball fields, AI spots construction from orbit and predicts when it will finish - Tech Xplore",
@@ -1001,19 +1113,6 @@
       "published_at": "2026-12-11T20:39:00Z",
       "lang": "en",
       "t": "米诺特公立学校起草关于正确使用AI的政策-KFYR-TV"
-    },
-    {
-      "title": "Why Legal Teams Are Moving AI Upstream to Cut eDiscovery Hosting Costs - JD Supra",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDlkaTJiai1hY0RBdTEtS3FHM2F6S2lod213TFMxT19lTlRtX29rdlBGeEh4NnFubW9ZX0RqYlpvYjh5dnNvNmthRmhxWFpwZmVFWG5ocUxaOGVoUnZ5MTNzUnI3S29zc015RjJFNEE4ckQxY0QzaWR6RWpCelA4QWRCZk1jUmJz?oc=5",
-      "summary": "Why Legal Teams Are Moving AI Upstream to Cut eDiscovery Hosting Costs JD Supra",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "JD Supra",
-      "publisher_url": "https://www.jdsupra.com",
-      "country": "US",
-      "published_at": "2026-12-11T20:37:49Z",
-      "lang": "en",
-      "t": "为何法律团队正在向上游移动AI以削减ED发现的主办费用 - JD Supra"
     },
     {
       "title": "Guyana to Establish Safeguards For the Use of Artificial Intelligence - Caribbean Today",
@@ -1083,6 +1182,19 @@
       "published_at": "2026-12-11T20:31:19Z",
       "lang": "en",
       "t": "加迪·艾森科特能否在以色列实现政治变革?"
+    },
+    {
+      "title": "歯科院長射殺、不満3カ月増幅か 容疑者「治療気に食わない」（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Hb0NaNkV0V3pQcG5aQ2Z0ZERfZHFCbmlUVGpYQXJFWlMtNl9NOXRCRm1ZY19xVFlfeXllWDNYcFBvYUNEbUdFVTBHbm1SdGtMSW1IUnVvS3FIeVd2c1RwLXljbVBnOTRLTVFBRHVtR3JBNnpOdGNZUnVDazRRUFk?oc=5",
+      "summary": "歯科院長射殺、不満3カ月増幅か 容疑者「治療気に食わない」（共同通信） Yahoo!ニュース 「話をさせてくれ」突然の来院 衣服に拳銃隠し持っていたか 院長と2人きりの診察室で発砲 声を荒げる様子も 明らかになってきた事件当日の状況 広島歯科医院発砲事件（RCC中国放送） Yahoo!ニュース 容疑者が事件前に別の歯科受診「治療気に食わない」 前歯のざらつき取れず不満か、広島 産経ニュース 谷口雅昭さん - 歯科院長射殺、不満3カ月増幅か 容疑者「治療気に食わない」 - 写真・画像(1/1) 西日本新聞me 服に拳銃のようなもの隠し来院 広島歯科医院院長",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-11T20:27:53Z",
+      "lang": "ja",
+      "t": "牙医开枪,不满 3个月A化 或可疑人物\"不用担心治疗\"(传播) - 雅虎!"
     },
     {
       "title": "World's oldest person dies aged 117",
@@ -1190,18 +1302,6 @@
       "published_at": "2026-12-11T20:12:33Z",
       "lang": "ja",
       "t": "FRB 沃勒导演,特朗普\"读取\"请求邮件-雅虎!"
-    },
-    {
-      "title": "申遗加持 3900亿美元中餐市场迎来新风口 - 东方财富网",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNzNHVlZnTTl0UlpoWFdTS212akdwVFRaVVVRZ2lockljRnpYUnVNb29oLVh0MTl3VzFTNUR3cDdtVUp6OFVmblcwdWw0R3RDY3NERHBxNTM4OXdoU0NCVEhsdTVPUQ?oc=5",
-      "summary": "申遗加持 3900亿美元中餐市场迎来新风口 东方财富网 “世界遗产·中国味道”中餐申遗成功庆典晚宴在巴黎举行--国际 人民网 悉尼举办“中国味道”美食推介会 中国日报网 兰州牛肉面：“一碗面”到“一条链”的跃迁 Sohu 中餐申遗成功！来济南高新区，品味舌尖上的文化韵味 ThePaper.cn",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "东方财富网",
-      "publisher_url": "https://finance.eastmoney.com",
-      "country": "CN",
-      "published_at": "2026-12-11T20:11:53Z",
-      "lang": "zh"
     },
     {
       "title": "Cyberangriff auf Ryanair: Hacker stehlen Daten von 500.000 Ryanair-Passagieren - DIE ZEIT",
@@ -1389,6 +1489,19 @@
       "t": "参议院更接近避免美国政府关闭"
     },
     {
+      "title": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEYyRVR5MlEtbzdMSW9YUVJySGRpYmxvaEhjNVAyRms2N2k0YzdlZzRfTkhsZW0tWUJvaFphTGZlYWNISktXU1g1aDRPNWFBaTUweVFXOWp2SlZ2UFF0M25mUEhTNFRCX0hRMUc3NVA2RjRlX3p1U21rMnJfTDAwUVNTQ3kyak42OWxaVktscmdsUGphQlMtZjJuTms3M0U?oc=5",
+      "summary": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index LinkedIn",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "LinkedIn",
+      "publisher_url": "https://www.linkedin.com",
+      "country": "US",
+      "published_at": "2026-12-11T19:42:34Z",
+      "lang": "en",
+      "t": "OpenAI的GPT-6.3 Astra是人工分析智能指数中的#2模型 - LinkedIn"
+    },
+    {
       "title": "Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden - WRAL",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbk50TEpBczNLdnNfME9GazI1VF9XSXNzRHVhT1RJVWU3UmVLWDVRbTRON1doLWRhV19TTUVmanhhX0tfQS1nSjFVTTlxWDFXLW42UnVoQzhkQTN0RzJoMWtlV1h3cG5CZV9nYmlnb3ROTGxGX2ZwRDBGcV8ya2ZPMHdwNnBfb3o1eC0xTDJwczdCdw?oc=5",
       "summary": "Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden WRAL",
@@ -1456,7 +1569,7 @@
     {
       "title": "Zur Galerie Princess of Wales: Kates klare Kante beim Weihnachtskonzert - GALA.de",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGtzRlJ0U3pFb3FRS3NxbUVtX25ydGticHdCWkR2ZGtfMVIyV3Q5T2JQdktpc005RFJDd1pIODdSYV9zVlhJZHdDRWhPQ29VaWRJd0tfbzVrUHkwSVJxYUR0SU1wbkVhWl9RTUNWbzBkUFBtenIzb1NSclh0OVZRMmtSTmdUa25aN2x6bmxMbVBnYjlrMlcwbEdXUzhKYU5BaFFWZWs5Wnh3T1pEblpraVZkQTEtQTNmTmxWVldERWh2azlo?oc=5",
-      "summary": "Zur Galerie Princess of Wales: Kates klare Kante beim Weihnachtskonzert GALA.de Prinz George fehlt erstmals bei Kate: Prüfungen statt Weihnachtsfest BILD Beatrice + Eugenie: Erster Auftritt seit Monaten! So werden sie von den Royals beim Weihnachtskonzert beschützt GALA.de Für ih",
+      "summary": "Zur Galerie Princess of Wales: Kates klare Kante beim Weihnachtskonzert GALA.de Prinz George fehlt erstmals bei Kate: Prüfungen statt Weihnachtsfest BILD Der Tag: Zahlreiche prominente Gäste bei Kates Weihnachtskonzert n-tv.de Prinzessin Kate lädt zu weihnachtlichem Gottesdienst ",
       "source": "Google News 德国",
       "category": "头条",
       "publisher": "GALA.de",
@@ -1465,6 +1578,18 @@
       "published_at": "2026-12-11T19:29:17Z",
       "lang": "de",
       "t": "威尔士公主画廊:凯特在圣诞节音乐会中的清晰边缘 - GALA.de"
+    },
+    {
+      "title": "G20峰会前瞻：谁是座上宾？谁被拒门外？ - 美国之音",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVJsc3JPTVZkRm9Eb1pzajNLODhtT3pBcXpLaGpHSzVFZS1QaUJXWmxMTDZuQXF0LWJTaTlMU201WUNZVkx2VGY0LVNNWTVCck9hMTIwLWVhWlhQSzdwV1I3cE9Uc2tRU0NUMl91WG1nRk13RmZNMGdJd2t0ME5Ra0VpR1VuSEhWcEp3eXFTUk5BRU9SdF9Pa3BUVG1TLU5ha1huUE1qeUY5TC1leHRoVVZtUdIBtgFBVV95cUxQWkU5YzdITHJNXzJfcDFyWllheWtJVzZBalVrb2lEek9NcGc0bk5CYWQzcmp4Y3A5Z2tMbkR2RW5WYnMwTkFncGx5OTBFcDlpUkNTSVJnN1BDUE1tX1YtcVpEX1VURm82bVVlRUNHRDRndjVNRkZCRVZrNWVWWXVVdTl5R2swU1JKRFNJbTNwTnNUVUNIR25LbmxHdnZkTUpyVFNTZndFcXBYYno1aVJVMzBjblRIZw?oc=5",
+      "summary": "G20峰会前瞻：谁是座上宾？谁被拒门外？ 美国之音 习近平将赴美国出席二十国集团领导人峰会 人民日报 2026年12月11日外交部发言人毛宁主持例行记者会_中华人民共和国外交部 中华人民共和国外交部 同舟共济 共赴新程 人民日报 （近观中国）从习近平引述的谚语，读懂G20合作之道 中国网新闻中心",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "美国之音",
+      "publisher_url": "https://www.voachinese.com",
+      "country": "CN",
+      "published_at": "2026-12-11T19:28:44Z",
+      "lang": "zh"
     },
     {
       "title": "十大券商首席解读中央经济工作会议：政策协同发力 服务消费与新质生产力成主线 - 东方财富网",
@@ -1493,14 +1618,14 @@
     },
     {
       "title": "Zur Galerie Prinzessin Victoria + Prinz Daniel: Beim Königsdinner legen sie Power-Auftritt hin - GALA.de",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM3Z4VEVlc1RzQ2pKcmlhNFF2UGdacEVlZ0w4NHgzWEJQblEtS291NmxSeDdkN1FmV0Q0STRnYVRiNlNtLURjaXp5UmdHMVgyb05jX21Fa1VISjFkMzRTSEcxZHgxRnBMRnRTMWNZVzdVVVRKaTFoUU5JSTEyWG5IZW9qNTZqUmRFalpJWG5wNG5VOXdnaHJWQTV5eExJN2hfSWpYWFkxU1ZCTThxRE1CcWhIRkIzdXdGNmttandWbnNibC1DMExfVzZtVHV1UTlfU3hBTVlCVWs1VkhDUjVr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTV80RjFMMlpzaDk4WGsybWM1WWh5SElHX2RUX1NzSmsxcmNQZl9jMkhBVlR2bG1oSDNmY2h6THpFZUx5YnBmYjVwaDdLMFB3OHREU0Z2UWFiYXNQdldKQUhtb2tCeVFidjFOUUVfb01tOE1XOGQxYmlQNjlyUTNBWmktSVlvbXV1M29nRDdFUG1BTjl3WlY3aVhpZl9yX0JGblZtNGFjaVVhbTlDTU9teDJtX3JYV3pJS3lRT1FqNFNYeHVTRlExMGVBT3dkbDhVdUREdk5POFo3MEptZ1k4?oc=5",
       "summary": "Zur Galerie Prinzessin Victoria + Prinz Daniel: Beim Königsdinner legen sie Power-Auftritt hin GALA.de",
       "source": "Google News 德国",
       "category": "头条",
       "publisher": "GALA.de",
       "publisher_url": "https://www.gala.de",
       "country": "DE",
-      "published_at": "2026-12-11T19:25:19Z",
+      "published_at": "2026-12-11T19:25:18Z",
       "lang": "de",
       "t": "画廊 维多利亚公主+丹尼尔王子:在国王的晚餐上,他们表演Power - GALA.de."
     },
@@ -1557,6 +1682,19 @@
       "t": "Newsom 行政命令让加州准备更严格的AI安全规则 - StateScoop"
     },
     {
+      "title": "AI is about to bestow income inequality we’ve never seen before - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkxkVmFSU0VfamFtYnRBZjB6Vm9ncUJIamUyeHdMbDVTd1dLS21XOGtISjBrVUtoRUxxYU5qT3dUX1lrN2tqdXk3QVVrVnUzS2dlOUhjQ3BIUTFiTGVSY1JuV2RRTHVOcVFqRmRmeWdmTFo3bzBIbUdmTUs5SU5TS0V3Z0FNZw?oc=5",
+      "summary": "AI is about to bestow income inequality we’ve never seen before The Guardian",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "country": "US",
+      "published_at": "2026-12-11T19:11:00Z",
+      "lang": "en",
+      "t": "AI即将给予收入不平等,"
+    },
+    {
       "title": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted - Engadget",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX0llRVB6ZE52ajVnM2ZqamVSd1I2LTdzVlNsNEk5UmE5V2FIWFRSVzllY1kzWHJxc0VNZnotYUtLYkJ3VUJQYUE2RGJVRWktMUx6ZVBmSnJhMWRkeWNTRDEzbUZjeEF2M3ZDZm5qYnZRbl9NUWtmVA?oc=5",
       "summary": "The AirPods Custom EQ Is Simple. Apple Says That's Exactly What Users Wanted Engadget How to Make AirPods Louder: 5 Settings to Check on iPhone Digital Boom AirPods Custom EQ Explained: Why Apple Chose Three Sliders Gadget Hacks Apple explains why the new Custom EQ feature on Air",
@@ -1583,45 +1721,6 @@
       "t": "亚马逊最新的Kindles刚刚拿到第一个大折扣"
     },
     {
-      "title": "Handball: Deutsches Frauen-Team gewinnt Auftakt in EM-Hauptrunde gegen Polen - Spiegel",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOUgyU0ZENVlwdDc5RGdVY2phQm5CY2RPR1p2VWRIRXlrcUJFc0M0YW56akNXR1RfeTREUGRXbUZWYzRLc2lrbXVtTVptWkJZTEtleGlXZUgtYTJpS3ZiaUlwX0F3aFhFNDlabjNFYjlXSnJDeHJXU1RoLUtFYlMxekc2Q1R0ZW9qTnUyYkVVbU9iTldxMnJzQTM0WDZkSnFtTm9FV01XN3VlTlZaZFJWMjJ0RUlQZnk2UFhPdS1ZcEI0U1dEbTNZRncxeTZncU5aamdETUJldnN0MjhDQVJMVnFYQ1JGUlk?oc=5",
-      "summary": "Handball: Deutsches Frauen-Team gewinnt Auftakt in EM-Hauptrunde gegen Polen Spiegel Deutsche Handballerinnen lassen auch Polen keine Chance sportschau.de Krankheitswelle getrotzt: Starke DHB-Frauen fegen EM-Gastgeberinnen vom Platz n-tv.de Handball-EM: Deutschland siegt ohne kra",
-      "source": "Google News 德国",
-      "category": "头条",
-      "publisher": "Spiegel",
-      "publisher_url": "https://www.spiegel.de",
-      "country": "DE",
-      "published_at": "2026-12-11T19:05:00Z",
-      "lang": "de",
-      "t": "手球:德国女子队在欧洲冠军联赛主场对阵波兰的比赛中首胜 - 斯皮格尔"
-    },
-    {
-      "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende - tagesschau.de",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlJfYkR0bjR3V0tnX0pHS05iOThTWGhoZmVNZWs5V2VhX2hMa3F5WUM0NDdRUlZ4OU0tc3d1cTFHOFd2bFlWUFp6TGk5bEJ5eHI2eUNUb3BHRjFqZ0pXU01hNFFuUmtQbzhVOHZDNmo0a3NfQVlRMTZtOG9yOEcyY3BtTEh1UWlobVBZ?oc=5",
-      "summary": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende tagesschau.de Eine unheilvolle Allianz: So heftig pushen sich El Nino und die Klimakrise SWR Super-El-Niño bedroht Tierwelt im Pazifik Ludwigsburger Kreiszeitung Meerestemperaturen: Rekordwarme Pazifikregion – ",
-      "source": "Google News 德国",
-      "category": "头条",
-      "publisher": "tagesschau.de",
-      "publisher_url": "https://www.tagesschau.de",
-      "country": "DE",
-      "published_at": "2026-12-11T19:02:00Z",
-      "lang": "de",
-      "t": "厄尔尼诺事件已经具有毁灭性,但还没有结束。"
-    },
-    {
-      "title": "If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked - Lifehacker",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaU5ZMjlsam5YRlg4RVYzNGY5akxPLXpHOFRQTWR2VVhUNXFmb0xoNlRHNUlTSnNmUHlYQ3ZYUUpwRUF2ZGZ4X3ZKUXQ4VFYzSFZqdnFRQ0dDcmZvYmxTbDJHZ3Z4UzA0dHJ1d0JlRnlSZElUOVhQZEhJclJxX1Z1cFFVWEdRSjQ?oc=5",
-      "summary": "If You Visited Any of These Popular Websites Last Month, Your iPhone Might've Been Hacked Lifehacker",
-      "source": "Google News 科技",
-      "category": "科技",
-      "publisher": "Lifehacker",
-      "publisher_url": "https://lifehacker.com",
-      "country": "US",
-      "published_at": "2026-12-11T19:00:00Z",
-      "lang": "en",
-      "t": "如果你上个月访问过这些受欢迎的网站,你的iPhone可能已经被黑了 - LifeHacker"
-    },
-    {
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "summary": "",
@@ -1633,71 +1732,6 @@
       "published_at": "2026-12-11T19:00:00Z",
       "lang": "en",
       "t": "OpenAI说,GPT-6.3 Astra现在从本地了解视频和音频"
-    },
-    {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "source": "BBC News",
-      "category": "头条",
-      "publisher": "BBC News",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-11T18:56:18Z",
-      "lang": "en",
-      "t": "厄立特里亚人逃到山上,因为军事召唤加紧了"
-    },
-    {
-      "title": "„Die häufigste Frage: Wann endet der Krieg in der Ukraine?“ Wie Putin sein Volk beim Bürgerdialog auf einen Endloskrieg einschwört - Tagesspiegel",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQeTdDWFNIRmJTUXhOOUQ0NEJya1NfSGJyVzY3OW5vaHpFUTVXZ0JhVGozUkhyd1NQdDM0SVc1UDBxcXdFMEt5RUhrLU1tY2lGTUo5clBWbnRPbVZIejlQVE1nbk5hc2J3SGszZEZ4eWkzbFhKMzVYbTNKQjh2OEF6SkNpMlZSck96VzFmdjdoRzJRSDAyUnRBSnRHRFVPVndOWnFXNTRFME0xYXI4YUhCRXpfTl9sU1ZLSmtCVmNmUmhKbGRtRkx0ZjRnRTB4TkVYUUJoMldZNzIzNUREQzF3c2FXWnhoODZGZE81OEhsdGZtTG5TZWdGTl9nQkRudEJxN0k1LTZ6NGNqRnExTzhpRzF3?oc=5",
-      "summary": "„Die häufigste Frage: Wann endet der Krieg in der Ukraine?“ Wie Putin sein Volk beim Bürgerdialog auf einen Endloskrieg einschwört Tagesspiegel Ukraine-Krieg: Nach Putins TV-Marathon zündet Russland die nächste Eskalationsstufe WELT Jahrespressekonferenz: Putin gibt sich siegessi",
-      "source": "Google News 德国",
-      "category": "头条",
-      "publisher": "Tagesspiegel",
-      "publisher_url": "https://www.tagesspiegel.de",
-      "country": "DE",
-      "published_at": "2026-12-11T18:52:00Z",
-      "lang": "de",
-      "t": "“最常见的问题:乌克兰战争何时结束? ”普京如何在一场无休止的内战中向人民宣誓?"
-    },
-    {
-      "title": "Klingbeil kandidiert nicht wieder als SPD-Chef - tagesschau.de",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wcHd4SW1UcEdPUE9pZnN0cmNYM2N5eHlzZzZoVVRrSE9UQzh0YUgzSWtCa21QZ1BHdVZUblR1dXpkaTVvSlNSZ1RzaUFxSERHTTNGNzRCTVpwTnQ0WWdxQVFBWUEzdk5RZlZrY0ZxYUE?oc=5",
-      "summary": "Klingbeil kandidiert nicht wieder als SPD-Chef tagesschau.de SPD-Parteichef: Lars Klingbeil kandidiert nicht wieder als SPD-Vorsitzender DIE ZEIT Moin und Tschüss: Klingbeil tritt nicht mehr als SPD-Chef an - Politik - SZ.de SZ.de Wer wird SPD-Chef neben Schwesig?: Klingbeil raus",
-      "source": "Google News 德国",
-      "category": "头条",
-      "publisher": "tagesschau.de",
-      "publisher_url": "https://www.tagesschau.de",
-      "country": "DE",
-      "published_at": "2026-12-11T18:45:00Z",
-      "lang": "de",
-      "t": "Klingbeil不再担任SPD主管-tagesschau.de"
-    },
-    {
-      "title": "Zum ersten Mal zeigt Pippa Matthews Sohn Arthur - BUNTE.de",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3RJVGhzX0EwRVY0ekM2eGpZQmwtbkwwWWlHeGgwZ3c3Q0I5VGl2SFc4cnI1aU9vWk4yc19iUEFDM3VpV0hRYnlpazk1U2NHU0dGYTh0VlBJcWwxRkhBRW94aEIwb0ZRekd1cU9DY0YwcEZWOFZxbUFMejlQUkJyT2liU2pIT3V2UTFFbl9tUXU0VDJFdFp4MGppMlVWTXp2akc5SW9QRTE5X3BXbVdyQS1odTRIa1g4NDVITmI3ZUlkd0Y3bmhTSnZJalh4bnk5eThRbEpQdw?oc=5",
-      "summary": "Zum ersten Mal zeigt Pippa Matthews Sohn Arthur BUNTE.de",
-      "source": "Google News 德国",
-      "category": "头条",
-      "publisher": "BUNTE.de",
-      "publisher_url": "https://www.bunte.de",
-      "country": "DE",
-      "published_at": "2026-12-11T18:39:00Z",
-      "lang": "de",
-      "t": "皮帕首次亮相马修的儿子亚瑟 - BUNTE.de."
-    },
-    {
-      "title": "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist.",
-      "source": "BBC News",
-      "category": "头条",
-      "publisher": "BBC News",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-11T18:34:27Z",
-      "lang": "en",
-      "t": "斯考特在泰国因\"失窃电话\"被定罪 希望回家过圣诞节"
     },
     {
       "title": "House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech - Game Informer",
@@ -1780,7 +1814,7 @@
     {
       "title": "Akhilesh Yadav-Rahul Gandhi's 'Hare Ram, Hare Krishna' Chants Target Core BJP Voters In UP - NDTV",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjVnY1lBSTYtWFRzREw5NG83em1icUVmWEI1YzF5bEcwUkRjRVZpN0o5TEt4UTJIYzFmY3pEY0VqeFp6bVJzajRqWkQxMDNZOU1WbDhwbl9rd0tVNUhJUHNCOHRKRTM2dWo2N3cxOFI3MWZWR3ljb1Y0ejliRzVEbGI0QlJfYl9Oa2lvUXhZMmFhald6cTdvT2ktQWlCbnFJSDdwc0xwWXl4MXlkM3pKTGJxLVludHFKSGNKTF9TWGZWX0pqU1dxQV91NElORlM0QlVHYmRyc0VObUNYVHQxamxMSm10LW5IQ1lEVzFB?oc=5",
-      "summary": "Akhilesh Yadav-Rahul Gandhi's 'Hare Ram, Hare Krishna' Chants Target Core BJP Voters In UP NDTV Modi government ruined future of India’s youth, says Rahul in poll-bound U.P. The Hindu 'Made PM by foreign forces, industrialists': Rahul Gandhi slams Modi during his Mathura rally Te",
+      "summary": "Akhilesh Yadav-Rahul Gandhi's 'Hare Ram, Hare Krishna' Chants Target Core BJP Voters In UP NDTV Modi government ruined future of India’s youth, says Rahul in poll-bound U.P. The Hindu 'Battle of ideologies': Rahul Gandhi sounds poll bugle in Mathura with an attack on BJP and a di",
       "source": "Google News 印度",
       "category": "头条",
       "publisher": "NDTV",
@@ -1989,18 +2023,6 @@
       "t": "Coventry 要在 Man Utd 延迟时存档报告"
     },
     {
-      "title": "国家发展改革委部署深入实施扩大内需战略等明年工作 - 新华网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkdnQkN0dHcyTVVnbjlScl90aFc4Z1dpcTNCRGx2MEJtbWV5RDUtQkJINjNfaWx4M2NmM0g1VDBOODRORi03MHVoZjJaXy10UGJmYVlTRGd6NHllMjRwS1c2QzVkd01tQmdiSm45OG9FOTdWX011aHNYWWlGc084eVlRVHprMkQz?oc=5",
-      "summary": "国家发展改革委部署深入实施扩大内需战略等明年工作 新华网 在时代之变中赢得发展主动 新浪新闻_手机新浪网 稳预期信号增强，科创板企业加码研发投入与产业链协同 ThePaper.cn 强化原始创新和关键技术攻关！中央经济工作会议部署现代化产业体系建设 Jiemian.com 科技部：努力抢占科技和产业发展制高点 证券日报",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "新华网",
-      "publisher_url": "http://www.xinhuanet.com",
-      "country": "CN",
-      "published_at": "2026-12-11T15:58:46Z",
-      "lang": "zh"
-    },
-    {
       "title": "2027年贺岁纪念币和纪念钞即将发行，先睹为快 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT3V6dFdJWW5NWlBDVENjcGtqVHh5c3hrSnJQX2F3eXVVdFBLU1g2QzhwWlB6c3NJYk0zOWJmc2JPWHdxRFhLd1VhTTRmNnJ1UEdzUUhOUUtWNGphRlU4NHBTeG9Kem0yMmtDUTlQQWx0MDA4THBCSG1aT3RyUnBIX0QtVVNueS1N?oc=5",
       "summary": "2027年贺岁纪念币和纪念钞即将发行，先睹为快 新华网 在Google 新闻上查看更多头条新闻和观点",
@@ -2077,6 +2099,18 @@
       "t": "(原始内容存档于2017-10-21). How to access Sea of Sorrow DLC in Hollow Knight: Silksong - 任天堂的一切"
     },
     {
+      "title": "报告显示在欧中企经营保持较强韧性 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRnZRV1BDTnZVdHBsT3pkRGQ5dzBMeDRsVGFOWE9hYmQxTHJYNlhsNUVMWkJBZEU4M2REaUpxckk1ZURFenFIU1RkWDl0aDVPQ0FxWXlIWDU2ZUFld2ROcGVpSms3RG52dTg4TWFxb1ZZbGQyM0Jid2JGZ0JWWTRNeDc2XzlWdw?oc=5",
+      "summary": "报告显示在欧中企经营保持较强韧性 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "新华网",
+      "publisher_url": "http://www.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-11T15:12:42Z",
+      "lang": "zh"
+    },
+    {
       "title": "Hibs can 'write history' in final against Rangers, says Reedijk",
       "link": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o?at_medium=RSS&at_campaign=rss",
       "summary": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
@@ -2102,19 +2136,6 @@
       "lang": "zh"
     },
     {
-      "title": "Android Auto’s big redesign is starting to roll out - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1USV92SGdjX01IeV9fWVJTRzVES21oY0xvdTdUeGhyRDdkcnlEVUpoVnBrSm9paVhNMWlUSi1scjhuN1hYcXBSWllSTV9hUFl1amZUSEtqdzRoY3llMWNyWU85QUd1bEd0Q0JYZzRIQjJtUQ?oc=5",
-      "summary": "Android Auto’s big redesign is starting to roll out The Verge Google says you need these updates to use Android Auto redesign, no widgets yet 9to5Google Android Auto's New Widgets Won't Work On Some Cars - Here's Why BGR Android Auto’s big redesign reaches some drivers, 9to5Googl",
-      "source": "Google News 科技",
-      "category": "科技",
-      "publisher": "The Verge",
-      "publisher_url": "https://www.theverge.com",
-      "country": "US",
-      "published_at": "2026-12-11T14:52:05Z",
-      "lang": "en",
-      "t": "Android Auto的大规模重新设计正在开始展开 - The Verge"
-    },
-    {
       "title": "[1.0] Cyclon's Definitiv Guide to Cyclone - Mobalytics",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aSmtLZTBCQWI0S0I1a1F5MzRKZUswTmNBS0pqU0VKSjE5Nm13dVNsc1ZjUVhfOUpQTEZUTDdvUElMN3JvUkJySEZ4RlUtbm1mZlJDVnBURkdodVlNbGVGcFRkUDhMb2p6QnVvczFNOEUxR2ljMFZTeQ?oc=5",
       "summary": "[1.0] Cyclon's Definitiv Guide to Cyclone Mobalytics See more headlines & perspectives on Google News",
@@ -2130,7 +2151,7 @@
     {
       "title": "证监会严肃查处晶华微财务造假案件 涉嫌欺诈发行触及重大违法强制退市 - 中国经营网",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FeWF3RkhudEp1Ny1GVktuemh1bEdPVkhENTBrWGs1VFlUMnN5VmxvU1FJUTFGZTdlSVdVMUxncFA5Y0UzTE80d3IyeUZtcFVJdXdjY0Z2eU9uNGlxbW05MUxn?oc=5",
-      "summary": "证监会严肃查处晶华微财务造假案件 涉嫌欺诈发行触及重大违法强制退市 中国经营网 中国证监会出重拳，开出1.1亿元罚单 新浪新闻_手机新浪网 下周一停牌！688130，将被实施退市风险警示 同花顺 害群之马，顶格查处，拟罚 1.1 亿！晶华微涉嫌欺诈发行+财报连续造假，或触发重大退市，三家中介拟先行赔付！科创板高性能芯片光环下，医疗测温枪是核心产品 Sohu 晶华微拟被罚1.1亿元、或面临强制退市：外资股东阵容豪华，4只基金三季度末重仓持有 每日经济新闻",
+      "summary": "证监会严肃查处晶华微财务造假案件 涉嫌欺诈发行触及重大违法强制退市 中国经营网 中国证监会出重拳，开出1.1亿元罚单 新浪新闻_手机新浪网 下周一停牌！688130，将被实施退市风险警示 同花顺 晶华微拟被罚1.1亿元、或面临强制退市：外资股东阵容豪华，4只基金三季度末重仓持有 每日经济新闻 害群之马，顶格查处，拟罚 1.1 亿！晶华微涉嫌欺诈发行+财报连续造假，或触发重大退市，三家中介拟先行赔付！科创板高性能芯片光环下，医疗测温枪是核心产品 Sohu",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "中国经营网",
@@ -2179,7 +2200,7 @@
     {
       "title": "深市大消费公司集中发声 中央经济工作会议增强市场信心 - 央广网",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PRmxQMy1nWGhZWld4NjJ1dzlScWU1QlhLRjdMdkNSMUgxdVlHWXVSYklLc0FKZWtESERRWmhSempUakdUaXl4elRUamNTb0E2QnZVb05qMjFBdUctUkg3alI1ZWdBWEwzVm1LWFA4QklqYTA?oc=5",
-      "summary": "深市大消费公司集中发声 中央经济工作会议增强市场信心 央广网 中央经济工作会议深读｜优化消费品以旧换新政策，业界有哪些期待 ThePaper.cn 网传“家电国补告急”不实（2026·12·10） 凤凰网 确定！2027年国补继续：手机还是500元 买10万新能源车可能少拿8000元 驱动之家 空气净化器换新补贴怎么领？湖南2026年15%立减政策3个维度说透+FAQ 新浪网",
+      "summary": "深市大消费公司集中发声 中央经济工作会议增强市场信心 央广网 中央经济工作会议深读｜优化消费品以旧换新政策，业界有哪些期待 ThePaper.cn 国补或延续形式将调整 家电增长终要回归产品本身？ 新浪网 确定！2027年国补继续：手机还是500元 买10万新能源车可能少拿8000元 驱动之家 小螺号｜2027年“国补”继续，但逻辑变了 新京报",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "央广网",
@@ -2191,7 +2212,7 @@
     {
       "title": "三大交易所：住宅开发商可发新债还旧债 - 央广财经",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vZ1hWelhhemdBbk1Za3NpVWlDWmdmUVlfVHQ2SHV3Z3podkx0eDZXeEpHN0JiYnh0Q0Y2UFQ1clJIVjc3eE5uUGdmTDNybmloQXhyaXk5RU1yVFJwcTYxaWM2SUtvazR5RU5DZ1hGVQ?oc=5",
-      "summary": "三大交易所：住宅开发商可发新债还旧债 央广财经 沪深北交易所：住宅房地产开发企业可以发行公司债券募集资金用于偿还存量债券 凤凰网财经 【立方债市通】11月城投债发行缩水30％/房企发债新规落地/河南AAA主体发债9.7亿 Sohu 房地产的利好来了 同花顺 新浪网· 新浪网",
+      "summary": "三大交易所：住宅开发商可发新债还旧债 央广财经 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "央广财经",
@@ -2199,6 +2220,19 @@
       "country": "CN",
       "published_at": "2026-12-11T14:15:17Z",
       "lang": "zh"
+    },
+    {
+      "title": "Google starts rolling out major Android Auto redesign [Gallery] - 9to5Google",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV0lDSE0yNEctOENNLUNKTElWLUxBVzRjSm10T3hXVDdWV3p0am1wd0FHNzU5QXVLdVdpY3h5WkdHVUNZTzVmXzRkRml5Q1MwbFdXOXI5UlNWd25ST21QdTJ6Z19oU0JnOU55RDVaNGktVU5lV2RpbG5zNWVnZWxyMURMMXVqTjBqTVNYcndKUjNkbEpCcE5TdmpsYTE?oc=5",
+      "summary": "Google starts rolling out major Android Auto redesign [Gallery] 9to5Google Exclusive: Android Auto's long-awaited widgets are almost ready, and here's how they work Android Authority Android Auto's big redesign is finally here, and these are all the new changes Android Police And",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "9to5Google",
+      "publisher_url": "https://9to5google.com",
+      "country": "US",
+      "published_at": "2026-12-11T14:03:00Z",
+      "lang": "en",
+      "t": "Google开始推出主要 Android 自动重新设计 [Gallery] - 9to5 Google"
     },
     {
       "title": "工业和信息化部：持续做大做强先进制造业 加快发展新质生产力 - Sohu",
@@ -2366,18 +2400,6 @@
       "t": "复活的维尔茨命名为月级联盟球员"
     },
     {
-      "title": "光伏登顶“第一大电源”首年：周期尚未见底 多项支持政策正在系统推进 - 东方财富网",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoMXFzQnJNWUNNamNWTlk5NVpiY2IyWEl6Ym9ZRGo1SnAwamttZFNrQ01kYllHd3RhZmFRbjBoWUIwWDU0bWtMVGZVaUVUdERMMGxJQnpWQ2xBUXV5MGtZazhaX003dw?oc=5",
-      "summary": "光伏登顶“第一大电源”首年：周期尚未见底 多项支持政策正在系统推进 东方财富网 隆基李振国：光储协同是建设新型能源体系的必然选择 新华网 天合、阿特斯、阳光电源等集体发声！光伏接下来怎么走？ 新浪财经_金融信息服务商 光伏装机超越煤电，光储融合重构新型电力下半场 凤凰网财经 光伏组件跌破现金成本后 头部减产尾部停产 同花顺财经",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "东方财富网",
-      "publisher_url": "https://finance.eastmoney.com",
-      "country": "CN",
-      "published_at": "2026-12-11T12:43:16Z",
-      "lang": "zh"
-    },
-    {
       "title": "南向资金追踪｜净买入近51亿港元 加仓腾讯及MINIMAX流出智谱 - 财联社",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WVlV0a0ZHVWMwWUFwWVF3NWU1SndxY1FZRllPcERyVC1ZRWJEVmpoWTNWVEpFR1BiRGliQklmSzJ5SHBTQ1dHVw?oc=5",
       "summary": "南向资金追踪｜净买入近51亿港元 加仓腾讯及MINIMAX流出智谱 财联社 在Google 新闻上查看更多头条新闻和观点",
@@ -2417,7 +2439,7 @@
     {
       "title": "黄仁勋再受国会质询 宣布英伟达推出计划 防范芯片流向中国 - DW.com",
       "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNUzdUZXVwcHNjRGtqY0xYYUFTVWtnUzVFZmZZRG5CbTA2WDRoTWJlOGhxVFZTMVFjQW56SHRfZ1ZDSS15T0NRdmVsRjl4WVBUSUlON2U3T2FaZ1I2MTFtbE9hV19JR1BiTDVqdWpyNDhWcnduYmszbnlxY1dDZTNuYjN3b2tqbmtRSWxhTUNob2R1NENsYmlJZ0c4czRSMHR6VlE4cmFJWGxwdU9rUkp2SUx0Zm0yQVN6dTZidlB6MGwzMUgyS2NQMnNpemFCX1IySU5sNDVERXFrZW1DWXBwU1BKaEdVdDVEQ3Blemt3d0IybG1zcWVvQndqR1UtYUh1NnBpSE1nYkpCY011VW5FNlVBdXRFQ2pDMlg4RU1vcFFYeTFMSHdKRDZwV3hhYWowczNZMkJSUlNDS2pfOFpRSGxvdTRmN3pBbC1pRUoxTVFkQdIB0gJBVV95cUxQdmNzTmtUY2R6MjRfbEQwTjNVZkZ6SmNDTXB2N0NLcC04Tlk4QUlZVDdkTjNOZlZlT25fXy1FaHFDUFUtbVBxcGJhYzBlWjRzV0EtdmUyNVZ2OTdKM2ZoeGN0U2YzWl8xNjQ2cjJqUG5NblhMYmk3V01MY0V5RjZxLWFHTVVrWDZoakFZczkwYjdyYWJlRlN0RjlDVFFkYm9wY1hFZS1Td0xEWjFNeERuYXhXZzNZeW9JeXhFYmp2ekN1VHN5d1Z2OGgzTU9iSzEwZGMzRGRiZGVXUU9BTG0xeG5IZnNoV1FnVDRpV1RMU2VhUW9KTlhybERsZkJjS2tNTXplVGtaYmI2SXkyaC0wT0QtSHM2Q0plZVcwNEdrM21mT1RHWWtYeHF3YkwzeWlVVkxvR2lFVFBVZC1TaEFITHRNQ2NhRXJCcnhGMkoxLUVpUQ?oc=5",
-      "summary": "黄仁勋再受国会质询 宣布英伟达推出计划 防范芯片流向中国 DW.com 英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能芯片违规流向中国 美国之音 黄仁勋承诺将加强监管，防止芯片流入中国，外交部回应 凤凰网 从卖铲子变收租金！英伟达AI服务器只租不卖：还要定期查岗 驱动之家 黄仁勋调整英伟达经营方式 芯片追踪新规落地Vera Rubin 新浪网",
+      "summary": "黄仁勋再受国会质询 宣布英伟达推出计划 防范芯片流向中国 DW.com 黄仁勋承诺将加强监管，防止芯片流入中国，外交部回应 凤凰网 英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能芯片违规流向中国 美国之音 从卖铲子变收租金！英伟达AI服务器只租不卖：还要定期查岗 驱动之家 黄仁勋调整英伟达经营方式 芯片追踪新规落地Vera Rubin 新浪网",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "DW.com",
@@ -2468,15 +2490,15 @@
       "t": "影响ASP.NET和.NET框架的关键脆弱性需要立即补丁-CISA(.gov)"
     },
     {
-      "title": "商业组织称中国企业对欧盟的信心下降 - 华尔街日报中文网",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWJkc0ozR3AyWHFzMTNJRS1Vb1V2TFJxcVEyeThmNUxvdWVoSjJsZERKUDFuQXpMY3R3UGZZY0s0bWEtWE1wYmFEUDBCV1RPbTVuSEhzTmpCdHpKcDdDUzFTcDRGeXVXdzNUVzRZYkxOMWlkRmZXZm4zdkVkaE5sRDNXcElvTXE1VXo5ei1kUVZJWjg4VmxfSXlFMDJueDB6b1E?oc=5",
-      "summary": "商业组织称中国企业对欧盟的信心下降 华尔街日报中文网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "光伏登顶“第一大电源”首年：周期尚未见底 多项支持政策正在系统推进 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWhGQ2YtV1hwc1R2VHIzTF85RGFhVWxQTDZ3MUVFLW12VGZTajA2ZkhEWkluckdkVi1ST1dfTmt3YzBLV1NaYVI1SlVLa1dhYzIwV2xLZUlnMEp3SE9DUlhHSktqRWwtOHBsaWJuU3lzTC1SZHhIRXFlS0FGOEt4NEtOQXptRF9V?oc=5",
+      "summary": "光伏登顶“第一大电源”首年：周期尚未见底 多项支持政策正在系统推进 Sohu 隆基李振国：光储协同是建设新型能源体系的必然选择 新华网 光伏装机登顶第一大电源 前10月新增却降51% 同花顺 光伏行业深度调整延续 各环节成本亏损仍未修复 财新 天合、阿特斯、阳光电源等集体发声！光伏接下来怎么走？ 新浪财经_金融信息服务商",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "华尔街日报中文网",
-      "publisher_url": "https://cn.wsj.com",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
       "country": "CN",
-      "published_at": "2026-12-11T11:45:00Z",
+      "published_at": "2026-12-11T11:56:00Z",
       "lang": "zh"
     },
     {
@@ -2720,18 +2742,6 @@
       "t": "河岸英雄发现 拔出入侵的植物 \"非常满意\""
     },
     {
-      "title": "“六张网”打开投资新空间 - 人民网财经",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xcUZ0NDVKWHU4MDdnbU5za2JlbVRveEMxaVE5ZlF3MWpIRzRUNkozTERNaVE1Q29ES3V1cU5pdzdadGxnUU9ld0U3bW5qOU1VOGtKSUxsWnBtQ084dGhKenRYN0NrRFI5UVZ0cVhBNA?oc=5",
-      "summary": "“六张网”打开投资新空间 人民网财经 中央经济工作会议两次提到“六张网”，释放了哪些信号？ 央视网 海南推出要素保障“组合拳” 打通“六张网”落地快车道 Sohu 多地亮出2027年重大项目储备，投资主线正在换挡 “六张网”引领新方向 中华网 “六张网”背后的资金密码丨资源如何配置才能1+1＞2？ 光明网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "人民网财经",
-      "publisher_url": "http://finance.people.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-11T09:21:00Z",
-      "lang": "zh"
-    },
-    {
       "title": "33.98万元，智己升级版增程大六座LS9预售 - 上观新闻",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zY1U2dEFpbXpaTGhGcFg4ckJsZ0EwQ2lWSmhBR045MVhhTHMydzJaX0IyV2N6Q2N6ZVJ6RF9CYTE4Q0hnbFJBaGlPalBuUU9qM1luOVU5MGJVZw?oc=5",
       "summary": "33.98万元，智己升级版增程大六座LS9预售 上观新闻 新车｜全新智己LS9 2.0预售开启大六座玩转发线控新玩法 凤凰网 5.3米大车4.95米掉头，智己LS9试完真敢荐 汽车之家 续航破1500km、全系标配三激光雷达！新款智己LS9预售：33.98万元 驱动之家 全新智己LS9正式开启预售 预售价33.98万 新浪汽车",
@@ -2744,15 +2754,15 @@
       "lang": "zh"
     },
     {
-      "title": "现货黄金涨幅扩大至1% - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXRjcHdUWVB1U3VvUmdaUXhtUTYwZ0ZIU3Q0RUU3YWJ4YjJUbGJVcnR4RWhFTlZMQTdjSllHelVBZUM1NkhmcE9peDhuLThHQ296OXVHd053Sk5qTUk0SmhIam5OcDVDdlJ0M0VQbDFmSzNpUmp0SlNyQ2w4TDBCdnh1cjhjdi1a?oc=5",
-      "summary": "现货黄金涨幅扩大至1% Sohu 出行必看！抚州城际公交12月最新班次时刻表 凤凰网江西 美联储加息落地 国际金价上演“过山车”行情 新浪网 突发 | 油价、金价、银价，大跌！ ThePaper.cn 黄金，“抄家”来了？！ Sohu",
+      "title": "现货黄金价格涨1.02% 现货白银价格涨1% - 每日经济新闻",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Y01jYmJacTF2X1I0SFMyV0YzM29zc21ucDZUc3I1RHlRQTJiN01JOS00WlVDWGFmZHhFV2g1RER3Qm9TQUl4bjlaaGYtZEllamtIdmxQcS1vMTQ0WUNrV05UeHh0Zw?oc=5",
+      "summary": "现货黄金价格涨1.02% 现货白银价格涨1% 每日经济新闻 出行必看！抚州城际公交12月最新班次时刻表 凤凰网江西 美联储加息落地 国际金价上演“过山车”行情 新浪网 突发 | 油价、金价、银价，大跌！ ThePaper.cn 黄金，“抄家”来了？！ Sohu",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "Sohu",
-      "publisher_url": "https://m.sohu.com",
+      "publisher": "每日经济新闻",
+      "publisher_url": "https://www.nbd.com.cn",
       "country": "CN",
-      "published_at": "2026-12-11T09:08:12Z",
+      "published_at": "2026-12-11T09:08:00Z",
       "lang": "zh"
     },
     {
@@ -2781,21 +2791,9 @@
       "t": "当卡迪夫第一次不列颠之战 世界停止了"
     },
     {
-      "title": "政策举措落地显效 消费扩容提质激发内需潜力 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUUHVTUkJMcktoYV9NMmtubmFiT3RRdmJ5VnNCMXZpQ3I0ZjZnLW9URlZsR2lKYUJYVW1yTElWMXcxZWxhTXNUckZLNHA3Zng4UXVFaEpON0dlZm9FYVRCOWpfSmZZV05J?oc=5",
-      "summary": "政策举措落地显效 消费扩容提质激发内需潜力 中国新闻网 培育和激发内需潜力 人民日报 扩内需促消费释放潜力 中国经济网 从商品与服务市场新变化看内需潜力 凤凰网 数览中国脉动｜烟火暖流里的消费底气 新华网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "中国新闻网",
-      "publisher_url": "https://www.chinanews.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-11T08:31:57Z",
-      "lang": "zh"
-    },
-    {
       "title": "美拟收紧AI密码学研究管控 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2Y4d1Z1Ulk2Z1JiekVCa0l6RzV4aUEzSDFaQ2xlLXEzY3VzTlNjQVpERzVUUWZTLWI1aXhvZGNyN1lKbE1peWdoUExpYUlHaEdSVjhVc0k4b3p1eGJsVXAyY3RiSVVPb2RlTnBveEMteDQzaEFScHptTGVkVnMwYWNn?oc=5",
-      "summary": "美拟收紧AI密码学研究管控 新华网 抗量子密码迁移时间表已定 算法标准却要等到2027年 同花顺财经 密码学不存在了？AI破解银行卡密码？浙大教授说不会，我们有后发优势 Sohu 全球加速转向后量子密码：将推动网络通信和存储器升级 超能网 量子阴影下的密码大迁徙 新浪财经",
+      "summary": "美拟收紧AI密码学研究管控 新华网 抗量子密码迁移时间表已定 算法标准却要等到2027年 同花顺财经 美国考虑广泛限制AI涉密码学工作 监管逻辑转变引发关注 中华网 密码学不存在了？AI破解银行卡密码？浙大教授说不会，我们有后发优势 Sohu 全球加速转向后量子密码：将推动网络通信和存储器升级 超能网",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "新华网",
@@ -2807,7 +2805,7 @@
     {
       "title": "特朗普称美联储导致美股大跌 加息政策遭批评 - 中华军事",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZzBLMzRoZE9ZTXYyc1B6cng5WnBMOGxZWGVXSVFlT0dZVkdTNlhiWEhzSmMzc2d3eXFtRTBZWWtTSE1HNXF2UHZQWnljWkRwVF80WVJyRjRKcTctek9aS2NXV0wzQlRBejlaVXlIakM?oc=5",
-      "summary": "特朗普称美联储导致美股大跌 加息政策遭批评 中华军事 美联储理事沃勒：已阅读并删除特朗普致美联储理事会的邮件 新浪网 利率之争凸显美国经济两难处境 中国经济网 特朗普：美联储让美股跌了1500点 凤凰网财经 特朗普喊话降息 美联储为何仍加息25个基点 同花顺财经",
+      "summary": "特朗普称美联储导致美股大跌 加息政策遭批评 中华军事 美联储理事沃勒：已阅读并删除特朗普致美联储理事会的邮件 新浪网 利率之争凸显美国经济两难处境 中国经济网 特朗普喊话降息 美联储为何仍加息25个基点 同花顺财经 特朗普：美联储让美股跌了1500点 凤凰网财经",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "中华军事",
@@ -2840,6 +2838,18 @@
       "published_at": "2026-12-11T08:01:12Z",
       "lang": "en",
       "t": "以英国人为荣 在城市里开始这一切"
+    },
+    {
+      "title": "冰雪产业规模破万亿，旅游行情火爆，西安饮食、桂林旅游涨停 - ZAKER新闻",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50VGotVUJxaktoQkdWMDJ6U1lEUEZCUDVOMUNvMFVjTVBPWEpTZTVqajlaMy1sa0R5VzFMNkx4Q3I3M09FOTNuaS1XXzg3RUVfQ1pMMHJUSWpTTkRUNDdYT2JGZ3Focnc1d2RDMFJUd0ZEWUd1RGtr?oc=5",
+      "summary": "冰雪产业规模破万亿，旅游行情火爆，西安饮食、桂林旅游涨停 ZAKER新闻 两大人气股，“一”字涨停 凤凰网 西安饮食6.62亿封单买的是什么 同花顺财经 旅游酒店股批量拉升，西安饮食狂揽8天6板，关注三个方向机会 新浪财经_金融信息服务商 多重利好叠加 旅游板块连续三日走强 ThePaper.cn",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "ZAKER新闻",
+      "publisher_url": "https://app.myzaker.com",
+      "country": "CN",
+      "published_at": "2026-12-11T07:47:15Z",
+      "lang": "zh"
     },
     {
       "title": "Have Newcastle made a mistake letting Woltemade go?",
@@ -3001,7 +3011,7 @@
     {
       "title": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview - StarWars.com",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTXhtQWZtc1JQMEtvOUZXUEdxRGRfazNfTkpmdHhhakxsbXRXdDNNbkpHNW8wQmZnZkpmSlFEeEVYRWRxeTNaYl9Fb1JZMV9PeG1SQWhGMmZVTk9hQnJ3N04zei05TzdoUUVYUUMzak5QLTVTcUNIam5CTHlxaFlrNmlMV1prNTBsWlE?oc=5",
-      "summary": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview StarWars.com Star Wars: Knights of the Old Republic Remake Dev Clears Up Xbox Game Pass Confusion IGN Star Wars’ Biggest Reboot Officially Reveals First Footage Collider KOTOR Remake’s",
+      "summary": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview StarWars.com Star Wars’ Biggest Reboot Officially Reveals First Footage Collider KOTOR Remake’s TGA Trailer Didn’t Reveal The One Change It Needs GameSpot Star Wars: Knights of the Old",
       "source": "Google News 科技",
       "category": "科技",
       "publisher": "StarWars.com",
@@ -3027,7 +3037,7 @@
     {
       "title": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March - Nintendo Life",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY05ULXRNV19GR19zZnBobVRUQ2ZkdzFtLUZONDUyVUYwUWxfa2I2YmwzNHVWTFhuVXhuZzdLbjRtR2dON041dWlPdTRlSDZVZ09PbkZPMGdJN0xRWVZnakJrMzJPUTJjeUd1eUUybkJrNnBseGw3S2NxUEd0YjFVNEczRjBObE9UX09MTlBWeEZ4cUV1Y2NxZ2NlTXI2NUZ2T1d2MUhneTFhYnV0X3NabkcyS1Fjdm9OeEZxSWtzTDFYZlRx?oc=5",
-      "summary": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March Nintendo Life Resident Evil Veronica, Capcom's Next RE Remake, Launches Fall 2027 Game Informer Resident Evil Veronica Remake Game Reveals 2nd Trailer Anime News Network Resident Evil Veronica",
+      "summary": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March Nintendo Life Resident Evil Veronica, Capcom's Next RE Remake, Launches Fall 2027 Game Informer Resident Evil Veronica Remake Game Reveals 2nd Trailer Anime News Network Resident Evil: Veronic",
       "source": "Google News 科技",
       "category": "科技",
       "publisher": "Nintendo Life",
@@ -3144,7 +3154,7 @@
     {
       "title": "‘BioShock 4’ First Look, Title Revealed as 2K Sets Full Remake of Original Game for 2028 - Variety",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGpRRE91cVkxNF9PcGlFVGxxQVBfakRjRWRfNWNldlRURzgzSzgxTnA1YllOT3V2ZDJpYi1RTUdpMXhsNFVNOG45eVRKODlWbldpWEdMN0tVN2VERDRaZ2w0UW00NUU3ZURONGVkX2dBZER0YzhCNl85U1dqX0ZTYjRHaGEwLWt6SDRWdHRrdDh5bmE3SF9iRW1xTzl6UW8?oc=5",
-      "summary": "‘BioShock 4’ First Look, Title Revealed as 2K Sets Full Remake of Original Game for 2028 Variety ‘BioShock’ Boss on ‘Memento Mori’ Reveal and Why ‘The Hunger Games’ Director Is the Perfect Choice for the Live-Action Movie Variety BioShock Remake Will Include Dual-Wielding, Thank ",
+      "summary": "‘BioShock 4’ First Look, Title Revealed as 2K Sets Full Remake of Original Game for 2028 Variety ‘BioShock’ Boss on ‘Memento Mori’ Reveal and Why ‘The Hunger Games’ Director Is the Perfect Choice for the Live-Action Movie Variety The Game Awards reveals | BioShock 2K Games BioSho",
       "source": "Google News 科技",
       "category": "科技",
       "publisher": "Variety",
@@ -3868,19 +3878,6 @@
       "published_at": "2026-12-08T15:38:14Z",
       "lang": "en",
       "t": "作为新能源战略的一部分,威尔士降低绿色发电目标"
-    },
-    {
-      "title": "'Serious concerns' over drone factory expansion plans",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
-      "source": "BBC Science",
-      "category": "科学",
-      "publisher": "BBC Science",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-08T11:07:32Z",
-      "lang": "en",
-      "t": "无人机工厂扩建计划引发严重忧虑"
     },
     {
       "title": "The Panama Canal Announces Draft Adjustment as Part of Its Operational Water Strategy",
