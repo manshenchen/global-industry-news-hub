@@ -430,7 +430,7 @@
       "id": "2026-12-11-9313e6c67f3418ee3666",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T18:16:24Z",
-      "last_ranked_at": "2026-12-11T00:01:37Z",
+      "last_ranked_at": "2026-12-11T00:16:25Z",
       "first_published_at": "2026-12-10T15:21:27Z",
       "latest_published_at": "2026-12-10T19:29:53Z",
       "total_article_count": 11,
@@ -657,12 +657,12 @@
       "id": "2026-12-11-ea5a2d54a190cc55ca41",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T20:31:17Z",
-      "last_ranked_at": "2026-12-11T00:01:37Z",
+      "last_ranked_at": "2026-12-11T00:16:25Z",
       "first_published_at": "2026-12-10T10:43:00Z",
       "latest_published_at": "2026-12-10T10:45:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-11-a6fe4ef25465e5c63897": {
       "title": "Banks confront growing risks as AI reshapes cybersecurity threats - WCIV",
@@ -737,12 +737,12 @@
       "id": "2026-12-11-a6fe4ef25465e5c63897",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T21:31:24Z",
-      "last_ranked_at": "2026-12-11T00:01:37Z",
+      "last_ranked_at": "2026-12-11T00:16:25Z",
       "first_published_at": "2026-12-10T18:54:13Z",
       "latest_published_at": "2026-12-10T18:59:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-11-3ff3bb71e48236b23b49": {
       "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
@@ -817,13 +817,93 @@
       "id": "2026-12-11-3ff3bb71e48236b23b49",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T22:31:25Z",
-      "last_ranked_at": "2026-12-11T00:01:37Z",
+      "last_ranked_at": "2026-12-11T00:16:25Z",
       "first_published_at": "2026-12-10T13:55:48Z",
       "latest_published_at": "2026-12-10T21:37:53Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
+    },
+    "2026-12-11-1bc3971fdfbf8cfe2be4": {
+      "title": "日本正式在北海道部署远程导弹 - 上观新闻",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DenFZd3JEc1dXOHZqdWZTOFJoV2stSVdFQUVZc0R3bjRhYUx2dDdOQ09ubUxjbVBheGFYSW5CZ2xWZm5fOENqX0MzYnduZ1lzNXIxVk9RWXVNZw?oc=5",
+      "summary": "日本正式在北海道部署远程导弹 上观新闻 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "上观新闻",
+      "publisher_url": "https://www.jfdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-10T22:23:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "上观新闻",
+        "人民网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "日本正式在北海道部署远程导弹 - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DenFZd3JEc1dXOHZqdWZTOFJoV2stSVdFQUVZc0R3bjRhYUx2dDdOQ09ubUxjbVBheGFYSW5CZ2xWZm5fOENqX0MzYnduZ1lzNXIxVk9RWXVNZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-10T22:23:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观新闻"
+        },
+        {
+          "title": "日本正式在北海道部署远程导弹--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdjgyTHA4aU5QV2FRb3oyd05yb1V0cHYyWUdKMG8zTDZweld0eUhsa010d1Q0M0Y5Y3FBd0liaEpkQnBWQ2x2dWs3V0FobkV1cE1EVUxmc3pUdFNvWmc2eVViYm9Fcno3TmUzRQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://world.people.com.cn",
+          "published_at": "2026-12-10T21:47:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "日本正式在北海道部署远程导弹 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNzAtLWhqQVZpZHhZbVZVTmx0SFM2SlNVNWUwNVFTSGpsU0NPN3RvU3BRM2RuaEc4NEM3QjdaRzduY0w2R2MtV3NNWE94aDhiRy1BTzBiM3owMTRnbzNvTk41bmwwQXU5a0cyQkVrU3BHY1ZGNndKbWxtazYzRzgxX2t0YnVEZEdjdFZZY0lQSnlyS1A4TGo4eUd3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-10T21:04:18Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "日本正式在北海道部署远程导弹 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abjFhZVl2NXF1MTZ6S3BCSVg4V3lxUW9YWlc1Wm5KYnp0U3o5Mi1UZmlfekcyY3VtNG1ZWF9xbEVjbWk5UFFnbHJ2bTZxSmdTcXE3NTdMVlJkanJycFFKLUtyZ090VVBCTUxZaHFXZER0VXFLTnJPdWlwemdlNlk?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-10T21:02:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-11-1bc3971fdfbf8cfe2be4",
+      "detail_path": "data/events/2026-12-11.json",
+      "first_seen_at": "2026-12-11T00:16:25Z",
+      "last_ranked_at": "2026-12-11T00:16:25Z",
+      "first_published_at": "2026-12-10T21:02:29Z",
+      "latest_published_at": "2026-12-10T22:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 11
     }
   },
-  "updated_at": "2026-12-11T00:01:37Z"
+  "updated_at": "2026-12-11T00:16:25Z"
 }
