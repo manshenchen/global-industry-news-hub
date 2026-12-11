@@ -430,7 +430,7 @@
       "id": "2026-12-11-9313e6c67f3418ee3666",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T18:16:24Z",
-      "last_ranked_at": "2026-12-11T00:46:10Z",
+      "last_ranked_at": "2026-12-11T01:01:31Z",
       "first_published_at": "2026-12-10T15:21:27Z",
       "latest_published_at": "2026-12-10T19:29:53Z",
       "total_article_count": 11,
@@ -657,7 +657,7 @@
       "id": "2026-12-11-ea5a2d54a190cc55ca41",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T20:31:17Z",
-      "last_ranked_at": "2026-12-11T00:46:10Z",
+      "last_ranked_at": "2026-12-11T01:01:31Z",
       "first_published_at": "2026-12-10T10:43:00Z",
       "latest_published_at": "2026-12-10T10:45:00Z",
       "total_article_count": 4,
@@ -737,7 +737,7 @@
       "id": "2026-12-11-a6fe4ef25465e5c63897",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T21:31:24Z",
-      "last_ranked_at": "2026-12-11T00:46:10Z",
+      "last_ranked_at": "2026-12-11T01:01:31Z",
       "first_published_at": "2026-12-10T18:54:13Z",
       "latest_published_at": "2026-12-10T18:59:07Z",
       "total_article_count": 4,
@@ -817,7 +817,7 @@
       "id": "2026-12-11-3ff3bb71e48236b23b49",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T22:31:25Z",
-      "last_ranked_at": "2026-12-11T00:46:10Z",
+      "last_ranked_at": "2026-12-11T01:01:31Z",
       "first_published_at": "2026-12-10T13:55:48Z",
       "latest_published_at": "2026-12-10T21:37:53Z",
       "total_article_count": 4,
@@ -825,26 +825,39 @@
       "rank": 12
     },
     "2026-12-11-1bc3971fdfbf8cfe2be4": {
-      "title": "日本正式在北海道部署远程导弹 - 上观新闻",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DenFZd3JEc1dXOHZqdWZTOFJoV2stSVdFQUVZc0R3bjRhYUx2dDdOQ09ubUxjbVBheGFYSW5CZ2xWZm5fOENqX0MzYnduZ1lzNXIxVk9RWXVNZw?oc=5",
-      "summary": "日本正式在北海道部署远程导弹 上观新闻 在Google 新闻上查看更多头条新闻和观点",
+      "title": "日本正式在北海道部署远程导弹 - 中国青年网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvOF9zdXZVb3NvZEl1NzlFeDZZSDF6eHpEekxEcjcwR1YweGdaQUR1dEFJSEkxSzU2TUV4ZmhEdlNNY3JSSFdCY1RpanA2QkEzRVNMdFlhWkp5ckF4U0xJcFJoa08?oc=5",
+      "summary": "日本正式在北海道部署远程导弹 中国青年网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "上观新闻",
-      "publisher_url": "https://www.jfdaily.com",
+      "publisher": "中国青年网",
+      "publisher_url": "https://news.youth.cn",
       "country": "CN",
-      "published_at": "2026-12-10T22:23:00Z",
+      "published_at": "2026-12-10T22:40:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "上观新闻",
+        "中国青年网",
         "人民网",
         "新华网",
         "新华网客户端"
       ],
       "articles": [
+        {
+          "title": "日本正式在北海道部署远程导弹 - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvOF9zdXZVb3NvZEl1NzlFeDZZSDF6eHpEekxEcjcwR1YweGdaQUR1dEFJSEkxSzU2TUV4ZmhEdlNNY3JSSFdCY1RpanA2QkEzRVNMdFlhWkp5ckF4U0xJcFJoa08?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-10T22:40:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国青年网"
+        },
         {
           "title": "日本正式在北海道部署远程导弹 - 上观新闻",
           "t": "",
@@ -897,13 +910,13 @@
       "id": "2026-12-11-1bc3971fdfbf8cfe2be4",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T00:16:25Z",
-      "last_ranked_at": "2026-12-11T00:46:10Z",
+      "last_ranked_at": "2026-12-11T01:01:31Z",
       "first_published_at": "2026-12-10T21:02:29Z",
-      "latest_published_at": "2026-12-10T22:23:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
+      "latest_published_at": "2026-12-10T22:40:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 8
     }
   },
-  "updated_at": "2026-12-11T00:46:10Z"
+  "updated_at": "2026-12-11T01:01:31Z"
 }
