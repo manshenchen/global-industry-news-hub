@@ -3681,15 +3681,14 @@
       "published_at": "2026-12-10T18:06:15Z",
       "lang": "en",
       "t": "美国劳工部称正在调查AI协助袭击州失业系统事件-洛杉矶时报.",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "ABC11 News",
         "ABC13 Houston",
         "ABC7 Bay Area",
         "ABC7 Chicago",
         "ABC7 New York",
-        "La Nación",
         "Los Angeles Times"
       ],
       "articles": [
@@ -3865,12 +3864,12 @@
       "id": "2026-12-10-e2ac7d720ac38d2db15a",
       "detail_path": "data/events/2026-12-10.json",
       "first_seen_at": "2026-12-10T15:16:10Z",
-      "last_ranked_at": "2026-12-11T15:31:17Z",
+      "last_ranked_at": "2026-12-11T15:46:23Z",
       "first_published_at": "2026-12-10T14:31:00Z",
       "latest_published_at": "2026-12-10T18:49:47Z",
       "total_article_count": 14,
       "total_source_count": 14,
-      "rank": 2
+      "rank": 3
     },
     "2026-12-10-528abfc3c20f70ce8cc1": {
       "title": "俄法院延长涉间谍案日本记者羁押期至明年3月-欧时大参–欧时网 - 欧洲时报",
@@ -3940,5 +3939,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-11T15:31:17Z"
+  "updated_at": "2026-12-11T15:46:23Z"
 }
