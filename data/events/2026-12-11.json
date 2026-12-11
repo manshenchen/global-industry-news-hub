@@ -430,12 +430,12 @@
       "id": "2026-12-11-9313e6c67f3418ee3666",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T18:16:24Z",
-      "last_ranked_at": "2026-12-11T02:16:19Z",
+      "last_ranked_at": "2026-12-11T02:31:21Z",
       "first_published_at": "2026-12-10T15:21:27Z",
       "latest_published_at": "2026-12-10T19:29:53Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-11-d268829eb174f7f6cf91": {
       "title": "TIME names Anthropic CEO Dario Amodei 2026's Person of the Year - NBC Connecticut",
@@ -657,7 +657,7 @@
       "id": "2026-12-11-ea5a2d54a190cc55ca41",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T20:31:17Z",
-      "last_ranked_at": "2026-12-11T02:16:19Z",
+      "last_ranked_at": "2026-12-11T02:31:21Z",
       "first_published_at": "2026-12-10T10:43:00Z",
       "latest_published_at": "2026-12-10T10:45:00Z",
       "total_article_count": 4,
@@ -665,26 +665,39 @@
       "rank": 18
     },
     "2026-12-11-a6fe4ef25465e5c63897": {
-      "title": "Banks confront growing risks as AI reshapes cybersecurity threats - WCIV",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeTJZOXpVeC1CU3Etalc1blpybUNxYXFyWW9fZnBFWG5MRGZGZlVLcU5vUEZycEJCRGlFVlB6Y1A4LWx4djJXSlFwUmNRUUVkTUpIMzlqME1YSzJhLTFMSW1BTFhiVVg0R0tGT1V5d0NiYTQ3bXJxU1lUUk9yUUI3aHdWOWdkRGQtSUFXeFF1Qkdtb3dWdDJZeGxMSTljeVhrOS1tbnNCYkVSNnRKcjlDR1YtdWE5cFRNdFY5V3lQQnN3SWFtbEZGOTBhMm1oRDF2MDZwMDRwZXRVODFIY2gyUGh0c3ExR0Y0R2QyOWsyTEJzamc1dmttZmp5U3hvZENkX044bnVCZmtGa3ZKZWJpRQ?oc=5",
-      "summary": "Banks confront growing risks as AI reshapes cybersecurity threats WCIV",
+      "title": "Banks confront growing risks as AI reshapes cybersecurity threats - KEYE",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTWNkZmJLX2dVT1I2dWhXdkZmc1psZjRtVERmSmFzd19pYTZRRnBhd3otMVlfMDc3V1p1cWo5NGhQaGtRMk5wQ1I2dVV1R2ZuaWR4MWhJc28zbnNwNEprT0MwaWJCQm1xaHRzd1YyRzlQN01sVnlwemhpNTVIcWNPc0NYcDZZUklMWkp6Z0VWUkZFSmJFTzFWdTRJcDRrdmdYd3hheEhrT3Q3OXYybWg2bHFKOHhUTlkxWEhuRGJlbFJKUWFjM2FZRFlFYjFTaEFySlRoY1VBazRYc0pOeWFPZWJqUGFHek9xUVdSaFJvLVE3T2g1UzlDdEpsYWwtVWFHZmYxdjZ6QUlxazBNektOTERR?oc=5",
+      "summary": "Banks confront growing risks as AI reshapes cybersecurity threats KEYE",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WCIV",
-      "publisher_url": "https://abcnews4.com",
+      "publisher": "KEYE",
+      "publisher_url": "https://cbsaustin.com",
       "country": "US",
-      "published_at": "2026-12-10T18:59:07Z",
+      "published_at": "2026-12-10T19:06:53Z",
       "lang": "en",
-      "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险-WCIV",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险 - 关键E",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "KEYE",
         "KOKI FOX 23",
         "WBFF",
         "WCIV",
         "WKEF"
       ],
       "articles": [
+        {
+          "title": "Banks confront growing risks as AI reshapes cybersecurity threats - KEYE",
+          "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险 - 关键E",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTWNkZmJLX2dVT1I2dWhXdkZmc1psZjRtVERmSmFzd19pYTZRRnBhd3otMVlfMDc3V1p1cWo5NGhQaGtRMk5wQ1I2dVV1R2ZuaWR4MWhJc28zbnNwNEprT0MwaWJCQm1xaHRzd1YyRzlQN01sVnlwemhpNTVIcWNPc0NYcDZZUklMWkp6Z0VWUkZFSmJFTzFWdTRJcDRrdmdYd3hheEhrT3Q3OXYybWg2bHFKOHhUTlkxWEhuRGJlbFJKUWFjM2FZRFlFYjFTaEFySlRoY1VBazRYc0pOeWFPZWJqUGFHek9xUVdSaFJvLVE3T2g1UzlDdEpsYWwtVWFHZmYxdjZ6QUlxazBNektOTERR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cbsaustin.com",
+          "published_at": "2026-12-10T19:06:53Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KEYE"
+        },
         {
           "title": "Banks confront growing risks as AI reshapes cybersecurity threats - WCIV",
           "t": "随着AI重塑网络安全威胁,银行面临越来越大的风险-WCIV",
@@ -737,12 +750,12 @@
       "id": "2026-12-11-a6fe4ef25465e5c63897",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T21:31:24Z",
-      "last_ranked_at": "2026-12-11T02:16:19Z",
+      "last_ranked_at": "2026-12-11T02:31:21Z",
       "first_published_at": "2026-12-10T18:54:13Z",
-      "latest_published_at": "2026-12-10T18:59:07Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 14
+      "latest_published_at": "2026-12-10T19:06:53Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 8
     },
     "2026-12-11-3ff3bb71e48236b23b49": {
       "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
@@ -817,7 +830,7 @@
       "id": "2026-12-11-3ff3bb71e48236b23b49",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-10T22:31:25Z",
-      "last_ranked_at": "2026-12-11T02:16:19Z",
+      "last_ranked_at": "2026-12-11T02:31:21Z",
       "first_published_at": "2026-12-10T13:55:48Z",
       "latest_published_at": "2026-12-10T21:37:53Z",
       "total_article_count": 4,
@@ -825,15 +838,15 @@
       "rank": 13
     },
     "2026-12-11-1bc3971fdfbf8cfe2be4": {
-      "title": "日本正式在北海道部署远程导弹 - 新华网",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBveWJxZ2w4NEhUUjdtNUZRQ0pZVk9Bdmt1LUM1cXFrSURyaE5xYzFMQmV1dDRMSG5jQlpkVkdiTHhCbkVQM2tXSER2amZKTGE0VUtERnBleTh3SkNGN1VLc3o5QVlqV0RsR3dZV200bXpBU0w2NkZtOS02S0NKWDA?oc=5",
-      "summary": "日本正式在北海道部署远程导弹 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "日本正式在北海道部署远程导弹 - 中国青年网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvOF9zdXZVb3NvZEl1NzlFeDZZSDF6eHpEekxEcjcwR1YweGdaQUR1dEFJSEkxSzU2TUV4ZmhEdlNNY3JSSFdCY1RpanA2QkEzRVNMdFlhWkp5ckF4U0xJcFJoa08?oc=5",
+      "summary": "日本正式在北海道部署远程导弹 中国青年网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "新华网",
-      "publisher_url": "http://www.news.cn",
+      "publisher": "中国青年网",
+      "publisher_url": "https://news.youth.cn",
       "country": "CN",
-      "published_at": "2026-12-11T01:00:07Z",
+      "published_at": "2026-12-10T22:40:00Z",
       "lang": "zh",
       "t": "",
       "source_count": 5,
@@ -910,12 +923,12 @@
       "id": "2026-12-11-1bc3971fdfbf8cfe2be4",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T00:16:25Z",
-      "last_ranked_at": "2026-12-11T02:16:19Z",
+      "last_ranked_at": "2026-12-11T02:31:21Z",
       "first_published_at": "2026-12-10T21:47:00Z",
       "latest_published_at": "2026-12-11T01:04:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     "2026-12-11-8b57ae7a07866275c157": {
       "title": "欧盟第22轮对俄制裁谈判陷入僵局 - Jiemian.com",
@@ -990,7 +1003,7 @@
       "id": "2026-12-11-8b57ae7a07866275c157",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T01:16:14Z",
-      "last_ranked_at": "2026-12-11T02:16:19Z",
+      "last_ranked_at": "2026-12-11T02:31:21Z",
       "first_published_at": "2026-12-10T17:37:19Z",
       "latest_published_at": "2026-12-10T23:05:40Z",
       "total_article_count": 4,
@@ -998,37 +1011,50 @@
       "rank": 12
     },
     "2026-12-11-99922a6c3a396e29a22c": {
-      "title": "中央经济工作会议在北京举行 习近平发表重要讲话 - 湖北省经济和信息化厅",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ19ic19JMnZJWmZ6Y2w2NzI1OUM5cGpVN0pua0pVVml0bUY1bmtTQm5pcTNnVmtzdzFycl9VOXR1cE9hOUY5OWNiVXJmempPWkQ3UjQ5VmR5UE80QWtFWXR6ZTdMYTZ0d2FRUGVScDNKdw?oc=5",
-      "summary": "中央经济工作会议在北京举行 习近平发表重要讲话 湖北省经济和信息化厅 1210头条摘要 北京市人民政府门户网站 以实干实绩推动经济持续向新向优向好发展——陕西各界认真学习领会中央经济工作会议精神 新浪财经_金融信息服务商 从中央经济工作会议看2027年经济工作如何发力 光明网 你的工作，也是宏观经济的大事 凤凰网",
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话 - 政协网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44Ykl5S19WTGhaOVUzNXhRM0d2SkdUdS0xZklob3lRbTFRbHJXZWxneUg0RXZ2Qk0tVVExb1pQLWtzbHRrd085U0JvSXFWSnBfbHBVdGVZcHZGY2ZId3NwSk5pdjFZMHFYdVdBbXZFaVJEb2c?oc=5",
+      "summary": "中央经济工作会议在北京举行 习近平发表重要讲话 政协网 1210头条摘要 北京市人民政府门户网站 从中央经济工作会议看2027年经济工作如何发力 光明网 明年钱怎么花？中央定调：财政政策要“有效”，货币政策继续“适度宽松” 新浪财经_金融信息服务商 你的工作，也是宏观经济的大事 凤凰网",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "湖北省经济和信息化厅",
-      "publisher_url": "http://jxt.hubei.gov.cn",
+      "publisher": "政协网",
+      "publisher_url": "http://www.cppcc.gov.cn",
       "country": "CN",
-      "published_at": "2026-12-11T01:02:00Z",
+      "published_at": "2026-12-11T01:43:33Z",
       "lang": "zh",
       "t": "",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "中国共产党员网",
         "人民日报",
         "人民网",
+        "政协网",
         "新华网",
         "湖北省经济和信息化厅"
       ],
       "articles": [
         {
+          "title": "中央经济工作会议在北京举行 习近平发表重要讲话 - 政协网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44Ykl5S19WTGhaOVUzNXhRM0d2SkdUdS0xZklob3lRbTFRbHJXZWxneUg0RXZ2Qk0tVVExb1pQLWtzbHRrd085U0JvSXFWSnBfbHBVdGVZcHZGY2ZId3NwSk5pdjFZMHFYdVdBbXZFaVJEb2c?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.cppcc.gov.cn",
+          "published_at": "2026-12-11T01:43:33Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "政协网"
+        },
+        {
           "title": "中央经济工作会议在北京举行 习近平发表重要讲话 - 湖北省经济和信息化厅",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ19ic19JMnZJWmZ6Y2w2NzI1OUM5cGpVN0pua0pVVml0bUY1bmtTQm5pcTNnVmtzdzFycl9VOXR1cE9hOUY5OWNiVXJmempPWkQ3UjQ5VmR5UE80QWtFWXR6ZTdMYTZ0d2FRUGVScDNKdw?oc=5",
-          "source": "Google News 中文",
+          "source": "Google News 财经",
           "publisher_url": "http://jxt.hubei.gov.cn",
           "published_at": "2026-12-11T01:02:00Z",
           "lang": "zh",
           "country": "CN",
-          "category": "头条",
+          "category": "财经",
           "publisher": "湖北省经济和信息化厅"
         },
         {
@@ -1083,12 +1109,12 @@
       "id": "2026-12-11-99922a6c3a396e29a22c",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T01:31:34Z",
-      "last_ranked_at": "2026-12-11T02:16:19Z",
+      "last_ranked_at": "2026-12-11T02:31:21Z",
       "first_published_at": "2026-12-10T10:07:13Z",
-      "latest_published_at": "2026-12-11T01:02:00Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 7
+      "latest_published_at": "2026-12-11T01:43:33Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     "2026-12-11-d759be1312b82bb8cb9e": {
       "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问 - 习近平外交思想和新时代中国外交",
@@ -1163,7 +1189,7 @@
       "id": "2026-12-11-d759be1312b82bb8cb9e",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T02:01:22Z",
-      "last_ranked_at": "2026-12-11T02:16:19Z",
+      "last_ranked_at": "2026-12-11T02:31:21Z",
       "first_published_at": "2026-12-10T12:40:35Z",
       "latest_published_at": "2026-12-11T01:29:04Z",
       "total_article_count": 4,
@@ -1171,5 +1197,5 @@
       "rank": 11
     }
   },
-  "updated_at": "2026-12-11T02:16:19Z"
+  "updated_at": "2026-12-11T02:31:21Z"
 }
