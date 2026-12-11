@@ -209,7 +209,7 @@
       "id": "2026-12-12-bf69920312552dcf850c",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T17:16:19Z",
-      "last_ranked_at": "2026-12-11T22:31:23Z",
+      "last_ranked_at": "2026-12-11T22:46:12Z",
       "first_published_at": "2026-12-11T13:22:32Z",
       "latest_published_at": "2026-12-11T15:16:07Z",
       "total_article_count": 3,
@@ -289,12 +289,12 @@
       "id": "2026-12-12-e398335e204f11e12d49",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T18:01:26Z",
-      "last_ranked_at": "2026-12-11T22:31:23Z",
+      "last_ranked_at": "2026-12-11T22:46:12Z",
       "first_published_at": "2026-12-11T07:07:00Z",
       "latest_published_at": "2026-12-11T22:02:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-12-ae7a54af87670a2ac2ab": {
       "title": "高市早苗：日本未来五年防卫费总额预计将超66万亿日元 - 东方财富网",
@@ -356,7 +356,7 @@
       "id": "2026-12-12-ae7a54af87670a2ac2ab",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T19:01:45Z",
-      "last_ranked_at": "2026-12-11T22:31:23Z",
+      "last_ranked_at": "2026-12-11T22:46:12Z",
       "first_published_at": "2026-12-11T13:25:24Z",
       "latest_published_at": "2026-12-11T17:37:30Z",
       "total_article_count": 3,
@@ -423,7 +423,7 @@
       "id": "2026-12-12-6ca934f7265a0a3b4f99",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T20:18:56Z",
-      "last_ranked_at": "2026-12-11T22:31:23Z",
+      "last_ranked_at": "2026-12-11T22:46:12Z",
       "first_published_at": "2026-12-11T13:47:39Z",
       "latest_published_at": "2026-12-11T15:37:47Z",
       "total_article_count": 3,
@@ -490,7 +490,7 @@
       "id": "2026-12-12-1862ec7f0f20b445b01f",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T21:16:19Z",
-      "last_ranked_at": "2026-12-11T22:31:23Z",
+      "last_ranked_at": "2026-12-11T22:46:12Z",
       "first_published_at": "2026-12-11T18:00:01Z",
       "latest_published_at": "2026-12-11T18:24:23Z",
       "total_article_count": 3,
@@ -509,12 +509,13 @@
       "published_at": "2026-12-11T21:04:15Z",
       "lang": "en",
       "t": "Anthropic 的 Amodei 说 : “ 网络启示录是否在这里,",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "13wham.com",
         "KATU",
         "KTUL",
+        "WCYB",
         "WSBT",
         "WSTM"
       ],
@@ -530,6 +531,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KATU"
+        },
+        {
+          "title": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here - WCYB",
+          "t": "Anthropic的Amodei说, 网络启示录是否在这里很难说,",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTjI1a3BDZ0dSUTl0UVdlblRwOF9MNkRMUHVIV1d5eHRFaGx2bnJpMW55U1hsSTJyalZZRGN0TXZqbjRaR0RndDFOZGQzZkYwS1otODdZaWN1TVNfcWFJb0dWS1pVQWs1SWpGZzNaZUoyVzZaWDFDTGFxX2pqZndLSDVBQklyZENJby1ZMGl3U19SOVFfQzNNZ1l0b21yMjRXSE9vcGZaR1NZRnc4ck96TUhvdjJoeFliMWh1dXNQSGhOWklNeFJ6UVk1SHNHSU5kNW1nNHdBaE5fYkxzNk9uUmwyUm5rVHNLMVhlRg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wcyb.com",
+          "published_at": "2026-12-11T21:02:27Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCYB"
         },
         {
           "title": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here - WSTM",
@@ -583,13 +596,13 @@
       "id": "2026-12-12-894b0ac9d6cda7bbd28a",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T22:31:23Z",
-      "last_ranked_at": "2026-12-11T22:31:23Z",
+      "last_ranked_at": "2026-12-11T22:46:12Z",
       "first_published_at": "2026-12-11T20:59:02Z",
       "latest_published_at": "2026-12-11T21:04:15Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 2
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 1
     }
   },
-  "updated_at": "2026-12-11T22:31:23Z"
+  "updated_at": "2026-12-11T22:46:12Z"
 }
