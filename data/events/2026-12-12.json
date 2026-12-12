@@ -209,7 +209,7 @@
       "id": "2026-12-12-bf69920312552dcf850c",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T17:16:19Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T13:22:32Z",
       "latest_published_at": "2026-12-11T15:16:07Z",
       "total_article_count": 3,
@@ -289,12 +289,12 @@
       "id": "2026-12-12-e398335e204f11e12d49",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T18:01:26Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T07:07:00Z",
       "latest_published_at": "2026-12-11T22:02:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-12-ae7a54af87670a2ac2ab": {
       "title": "高市早苗：日本未来五年防卫费总额预计将超66万亿日元 - 东方财富网",
@@ -356,7 +356,7 @@
       "id": "2026-12-12-ae7a54af87670a2ac2ab",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T19:01:45Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T13:25:24Z",
       "latest_published_at": "2026-12-11T17:37:30Z",
       "total_article_count": 3,
@@ -364,25 +364,38 @@
       "rank": 17
     },
     "2026-12-12-6ca934f7265a0a3b4f99": {
-      "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVg4VG94TDAwWF93XzBySlp3VTZuRi01MDBFaEY2V1VYS2tsUExEY1NBbjJreVBOOXM5S2szWnNYZkxSTlpCVnR1dC12VmtmQ3MxS3hqSGdJYVAwcHg3NUFiRzZZNk5DNVprYU5OTWFfNVlGMEhxanN2VnBfSTRRQ2gxSnl1Vng4?oc=5",
-      "summary": "王毅会见英国首相国家安全事务顾问鲍威尔 Sohu 在Google 新闻上查看更多头条新闻和观点",
+      "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - 习近平外交思想和新时代中国外交",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5WGp5ZU0wOTZlcVlBLUJjelk4eVd3ZWh5S1U0Q1Fzak13Qnh3NlB2QXd2MC1xNEJkdmpwdW50MWtta1djck1tYlNRUzNNeUJtd29fRUl3SzA4dmdTeWY4eGxnTV9hZ3VRbGVYRmIwVkxwczFKTUE?oc=5",
+      "summary": "王毅会见英国首相国家安全事务顾问鲍威尔 习近平外交思想和新时代中国外交 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "Sohu",
-      "publisher_url": "https://m.sohu.com",
+      "publisher": "习近平外交思想和新时代中国外交",
+      "publisher_url": "https://cn.chinadiplomacy.org.cn",
       "country": "CN",
-      "published_at": "2026-12-11T15:37:47Z",
+      "published_at": "2026-12-12T01:36:57Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Sohu",
+        "习近平外交思想和新时代中国外交",
         "人民网",
         "新华网"
       ],
       "articles": [
+        {
+          "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - 习近平外交思想和新时代中国外交",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5WGp5ZU0wOTZlcVlBLUJjelk4eVd3ZWh5S1U0Q1Fzak13Qnh3NlB2QXd2MC1xNEJkdmpwdW50MWtta1djck1tYlNRUzNNeUJtd29fRUl3SzA4dmdTeWY4eGxnTV9hZ3VRbGVYRmIwVkxwczFKTUE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://cn.chinadiplomacy.org.cn",
+          "published_at": "2026-12-12T01:36:57Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "习近平外交思想和新时代中国外交"
+        },
         {
           "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - Sohu",
           "t": "",
@@ -423,12 +436,12 @@
       "id": "2026-12-12-6ca934f7265a0a3b4f99",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T20:18:56Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T13:47:39Z",
-      "latest_published_at": "2026-12-11T15:37:47Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 15
+      "latest_published_at": "2026-12-12T01:36:57Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     "2026-12-12-1862ec7f0f20b445b01f": {
       "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One - The Globe and Mail",
@@ -503,12 +516,12 @@
       "id": "2026-12-12-1862ec7f0f20b445b01f",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T21:16:19Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T18:00:01Z",
       "latest_published_at": "2026-12-11T18:24:23Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-12-894b0ac9d6cda7bbd28a": {
       "title": "Anthropic’s Amodei says 'it’s very hard to tell’ if cyber apocalypse is here - KATU",
@@ -635,7 +648,7 @@
       "id": "2026-12-12-894b0ac9d6cda7bbd28a",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T22:31:23Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T20:59:02Z",
       "latest_published_at": "2026-12-11T21:29:14Z",
       "total_article_count": 8,
@@ -702,7 +715,7 @@
       "id": "2026-12-12-c36fd1e5c35e98e9150e",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T00:01:46Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T11:09:07Z",
       "latest_published_at": "2026-12-11T12:29:00Z",
       "total_article_count": 3,
@@ -769,7 +782,7 @@
       "id": "2026-12-12-c65aa67bd226522d9e65",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T00:16:10Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T05:53:44Z",
       "latest_published_at": "2026-12-11T12:09:27Z",
       "total_article_count": 3,
@@ -849,12 +862,12 @@
       "id": "2026-12-12-6d36c0957122574fc591",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T00:46:11Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T15:58:45Z",
       "latest_published_at": "2026-12-12T01:06:31Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-12-67a990fc46fbf0adb2c6": {
       "title": "强行通过国家预算案 法国政府再次面临不信任动议 - 紫牛新闻",
@@ -929,12 +942,12 @@
       "id": "2026-12-12-67a990fc46fbf0adb2c6",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T01:24:57Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T22:12:21Z",
       "latest_published_at": "2026-12-11T23:52:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-12-96bf93f18ce253686d43": {
       "title": "国际油价11日大幅下跌--国际 - 人民网",
@@ -996,13 +1009,13 @@
       "id": "2026-12-12-96bf93f18ce253686d43",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T01:46:08Z",
-      "last_ranked_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T02:01:31Z",
       "first_published_at": "2026-12-11T20:31:00Z",
       "latest_published_at": "2026-12-11T23:26:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-12T01:46:08Z"
+  "updated_at": "2026-12-12T02:01:31Z"
 }
