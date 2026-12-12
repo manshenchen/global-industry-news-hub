@@ -11,7 +11,7 @@
       "publisher": "Tampa Bay Times",
       "publisher_url": "https://www.tampabay.com",
       "country": "US",
-      "published_at": "2026-12-12T15:02:34Z",
+      "published_at": "2026-12-12T17:58:41Z",
       "lang": "en",
       "t": "佛罗里达州最高法院援引需要新法官的人工智能-坦帕湾时报",
       "source_count": 3,
@@ -28,7 +28,7 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcE5WMG9PdlZGUXl0b0RaeGkyaEZNUllIbEk0Qy1BWG1zNjNiSFZrYVRfc2I4clROSml5YVRoX1RvTU9Xcy12VWk4cUoyWkE0bllxSDliMWgxOVdNSUI5aFk1OFpxNVQ1MlhsTVFKZS1VcS1fYkl5UmRVeVBVZmszSUthN09reWg4UEhhOFB2SW0zZzBELTdKZUZZNjg4SDhNT2lJ?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.tampabay.com",
-          "published_at": "2026-12-12T15:29:57Z",
+          "published_at": "2026-12-12T17:58:41Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
@@ -74,9 +74,9 @@
       "id": "2026-12-13-7f42d2e0880c6fa6f0bb",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:01:32Z",
-      "last_ranked_at": "2026-12-12T19:16:09Z",
+      "last_ranked_at": "2026-12-12T19:31:28Z",
       "first_published_at": "2026-12-11T16:21:00Z",
-      "latest_published_at": "2026-12-12T15:29:57Z",
+      "latest_published_at": "2026-12-12T17:58:41Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 11
@@ -154,13 +154,68 @@
       "id": "2026-12-13-faf1da1e16b379e90eda",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:31:16Z",
-      "last_ranked_at": "2026-12-12T19:16:09Z",
+      "last_ranked_at": "2026-12-12T19:31:28Z",
       "first_published_at": "2026-12-12T02:19:32Z",
       "latest_published_at": "2026-12-12T14:00:18Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 6
+    },
+    "2026-12-13-0451137a643004de0060": {
+      "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+      "link": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
+      "summary": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace. The move follows weeks of disagreements within the five-party coalition, particularly over the national budget, amid a prolonged",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "France 24 English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "FR",
+      "published_at": "2026-12-12T17:38:00Z",
+      "lang": "en",
+      "t": "比利时政府倒台:预算谈判失败后,国王接受首相辞职.",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "France 24 English",
+        "© Remo Casilli, Reuters"
+      ],
+      "articles": [
+        {
+          "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+          "t": "比利时政府倒台:预算谈判失败后,国王接受首相辞职.",
+          "link": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-12T17:38:00Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "Belgium government collapses, PM resigns after budget talks fail",
+          "t": "比利时政府倒台,首相在预算谈判失败后辞职.",
+          "link": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
+          "source": "France 24 English",
+          "publisher_url": "https://s.france24.com/media/display/0736adec-f639-11f1-af64-af8654021c81/w:1024/p:16x9/2026-12-12T112010Z-95139585-RC2HENAV4LLH-RTRMADP-3-BELGIUM-GOVERNMENT-DE-WEVER.jpg",
+          "published_at": "2026-12-12T15:04:37Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "© Remo Casilli, Reuters"
+        }
+      ],
+      "id": "2026-12-13-0451137a643004de0060",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-12T19:31:28Z",
+      "last_ranked_at": "2026-12-12T19:31:28Z",
+      "first_published_at": "2026-12-12T15:04:37Z",
+      "latest_published_at": "2026-12-12T17:38:00Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-12T19:16:09Z"
+  "updated_at": "2026-12-12T19:31:28Z"
 }
