@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:46:04Z",
+  "updated_at": "2026-12-12T19:01:35Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -154,7 +154,7 @@
       "id": "2026-12-12-894b0ac9d6cda7bbd28a",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T22:31:23Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T20:59:02Z",
       "latest_published_at": "2026-12-12T04:01:13Z",
       "total_article_count": 10,
@@ -260,7 +260,7 @@
       "id": "2026-12-12-67a990fc46fbf0adb2c6",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T01:24:57Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T22:12:23Z",
       "latest_published_at": "2026-12-12T00:30:31Z",
       "total_article_count": 6,
@@ -353,7 +353,7 @@
       "id": "2026-12-12-6609e09f8165d46fe158",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T07:16:22Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T03:17:18Z",
       "latest_published_at": "2026-12-12T05:43:46Z",
       "total_article_count": 5,
@@ -446,12 +446,92 @@
       "id": "2026-12-12-f9a5c80fe477db77434e",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T06:01:35Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T17:42:50Z",
       "latest_published_at": "2026-12-12T18:35:31Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 4
+    },
+    {
+      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5",
+      "summary": "Trump orders federal cybersecurity review as AI-fueled attacks hit states PBS",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "PBS",
+      "publisher_url": "https://www.pbs.org",
+      "country": "US",
+      "published_at": "2026-12-12T16:10:30Z",
+      "lang": "en",
+      "t": "特朗普下令联邦网络安全审查,",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "KXXV",
+        "PBS",
+        "WCPO 9 News",
+        "WRAL"
+      ],
+      "articles": [
+        {
+          "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
+          "t": "特朗普下令联邦网络安全审查,",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pbs.org",
+          "published_at": "2026-12-12T16:10:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PBS"
+        },
+        {
+          "title": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide - WCPO 9 News",
+          "t": "特朗普下令联邦审查网络安全态势,",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjVmQTJSWFlET3lxVmhLa2VwVWNJcXZqR3RYMlJXc3pOaVVLWmI5ZFY2bk80REc4dkVpZjd4WnFuVDlwb1hjSThLQmE5TXEtaGZMX0lFR3pDTGZqajdRcjI5cVNHa09RZGlJQ1E2VWN1UzJDSkRTdVdhYXNwNmVEdFZCWHlBN0Y3SFBqVEhwckx1OGZfbWhiYi11M1RnOVJPOUhjaTl6Z3M2U256TXI0SFJ3Mm01QS1GOElkWFVMU2E0dldRU0t4RTd3a2p0TGQtUUtYcWVNaW80M29XeThxRG9Ra0dTS2pMOWd2cXR6NU4?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wcpo.com",
+          "published_at": "2026-12-12T00:59:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCPO 9 News"
+        },
+        {
+          "title": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide - KXXV",
+          "t": "特朗普下令联邦审查网络安全态势,",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTFJNHJVMm1LcjJ5QlZjc191UDU2WEJYWGlPRGpuSXByM203bEQwblJlbmxpVFdFM3ExR1FINDhDbHJRNHFVTTZ0cjZVZ28zNG8zUFpFQXgwaW5feTVpaFJzZGNTYlZiT2hQOGtyWFB0bnczb3JSUUtORHZkYlJJR0ZBaEZqRW5iRUI5S3M1TjRUWDAwODJURl9BUTVSV0szQ05tbjVpSVh2VE1hUXlyMEowdThOQW9telMyMnJWaVlqNGZZc21OVGF3TXJQZ2Y5bGZwTWR2RGFqazRfWlpsYjFQMldYY3puaVFoVTdLN20?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kxxv.com",
+          "published_at": "2026-12-12T00:59:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KXXV"
+        },
+        {
+          "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - WRAL",
+          "t": "特朗普下令联邦网络安全审查,",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc1Uta0txOURiajduUzR3aHhvcUtsMEcxQk81blhGaWdsSkNLVzRKX0NycjhJT0ZrVHVDemlPU2pZLXhucFpRbXdMbnBhNVcyT3dOb0x5RTJ0WTBiTEotN1NBRFV3SDhPMjEtQ1hPTDhtRklLU0I0RFk0UVZnS1hVZ2s3dkU3eURmLUp1Ull2VVJQbWVtVENkZXU1eXRQQlpOaGt0NGwwSVBnWVY0UWc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wral.com",
+          "published_at": "2026-12-11T22:03:08Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WRAL"
+        }
+      ],
+      "id": "2026-12-12-4c8c0d9af8f2af0b67bb",
+      "detail_path": "data/events/2026-12-12.json",
+      "first_seen_at": "2026-12-12T03:01:25Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
+      "first_published_at": "2026-12-11T22:03:08Z",
+      "latest_published_at": "2026-12-12T16:10:30Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     {
       "title": "Today's Wordle Hints & Answer - December 12, 2026 (Puzzle #2002) - ScreenRant",
@@ -526,12 +606,12 @@
       "id": "2026-12-13-faf1da1e16b379e90eda",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:31:16Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T02:19:32Z",
       "latest_published_at": "2026-12-12T14:00:18Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "国家发展改革委部署深入实施扩大内需战略等明年工作 - 21财经",
@@ -618,12 +698,12 @@
       "id": "2026-12-12-6d36c0957122574fc591",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T00:46:11Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T15:58:45Z",
       "latest_published_at": "2026-12-12T03:32:44Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "国际油价11日大幅下跌 - 中证网",
@@ -698,12 +778,12 @@
       "id": "2026-12-12-96bf93f18ce253686d43",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T01:46:08Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T20:31:00Z",
       "latest_published_at": "2026-12-12T02:39:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "胡塞武装称沙特主导联军空袭也门萨达 已致55人死亡 - 东方财富网",
@@ -777,12 +857,12 @@
       "id": "2026-12-12-8bcaa9290729aa36a05c",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T11:46:18Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T19:53:08Z",
       "latest_published_at": "2026-12-12T10:54:30Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "宮川花子さん死去 72歳 夫婦漫才「宮川大助・花子」で人気、多発性骨髄腫で闘病 - 産経ニュース",
@@ -856,12 +936,12 @@
       "id": "2026-12-12-f3dbb57b20cc356bbc4d",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T09:46:35Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T00:00:03Z",
       "latest_published_at": "2026-12-12T01:14:56Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Tampa Bay Times",
@@ -935,12 +1015,12 @@
       "id": "2026-12-13-7f42d2e0880c6fa6f0bb",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:01:32Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T16:21:00Z",
       "latest_published_at": "2026-12-12T15:29:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Globe and Mail",
@@ -1002,12 +1082,12 @@
       "id": "2026-12-12-141dddf6361864cb7fdd",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T15:16:18Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T14:06:01Z",
       "latest_published_at": "2026-12-12T14:44:46Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应 - 新华网",
@@ -1069,12 +1149,12 @@
       "id": "2026-12-12-95a4f66a7c544c6025c1",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T14:46:16Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T10:54:29Z",
       "latest_published_at": "2026-12-12T11:02:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Stephen Hawking Quote: \"God not only plays dice, but sometimes...\" - FlipItMoney",
@@ -1136,12 +1216,12 @@
       "id": "2026-12-12-79d683e43b6f9da81fff",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T10:01:20Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T05:16:00Z",
       "latest_published_at": "2026-12-12T07:56:43Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment - WCYB",
@@ -1203,12 +1283,12 @@
       "id": "2026-12-12-a94a91d4eaa1408f1879",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T09:31:23Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T04:58:45Z",
       "latest_published_at": "2026-12-12T07:22:56Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "专家解读中央经济工作会议，这些提法值得关注 - 自贡网",
@@ -1270,12 +1350,12 @@
       "id": "2026-12-12-029d7b1c96034424929e",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T05:46:14Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T00:38:08Z",
       "latest_published_at": "2026-12-12T03:20:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "しかけ絵本のような宇宙でハートを探す『ハートレジャー ステラージャーニー』12月17日(木)に配信決定！本日よりNintendo Switch / Nintendo Switch 2版の予約受付開始！ - PR TIMES",
@@ -1361,12 +1441,12 @@
       "id": "2026-12-12-b07ded2c67caf0dd0c6f",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T06:01:35Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T08:35:40Z",
       "latest_published_at": "2026-12-12T03:00:01Z",
       "total_article_count": 5,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案 - 华声在线",
@@ -1428,76 +1508,9 @@
       "id": "2026-12-12-08858d2c1535c8c55c81",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T06:01:35Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T22:42:52Z",
       "latest_published_at": "2026-12-12T02:03:36Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 17
-    },
-    {
-      "title": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide - WCPO 9 News",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjVmQTJSWFlET3lxVmhLa2VwVWNJcXZqR3RYMlJXc3pOaVVLWmI5ZFY2bk80REc4dkVpZjd4WnFuVDlwb1hjSThLQmE5TXEtaGZMX0lFR3pDTGZqajdRcjI5cVNHa09RZGlJQ1E2VWN1UzJDSkRTdVdhYXNwNmVEdFZCWHlBN0Y3SFBqVEhwckx1OGZfbWhiYi11M1RnOVJPOUhjaTl6Z3M2U256TXI0SFJ3Mm01QS1GOElkWFVMU2E0dldRU0t4RTd3a2p0TGQtUUtYcWVNaW80M29XeThxRG9Ra0dTS2pMOWd2cXR6NU4?oc=5",
-      "summary": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide WCPO 9 News",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "WCPO 9 News",
-      "publisher_url": "https://www.wcpo.com",
-      "country": "US",
-      "published_at": "2026-12-12T00:59:41Z",
-      "lang": "en",
-      "t": "特朗普下令联邦审查网络安全态势,",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "KXXV",
-        "WCPO 9 News",
-        "WRAL"
-      ],
-      "articles": [
-        {
-          "title": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide - WCPO 9 News",
-          "t": "特朗普下令联邦审查网络安全态势,",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjVmQTJSWFlET3lxVmhLa2VwVWNJcXZqR3RYMlJXc3pOaVVLWmI5ZFY2bk80REc4dkVpZjd4WnFuVDlwb1hjSThLQmE5TXEtaGZMX0lFR3pDTGZqajdRcjI5cVNHa09RZGlJQ1E2VWN1UzJDSkRTdVdhYXNwNmVEdFZCWHlBN0Y3SFBqVEhwckx1OGZfbWhiYi11M1RnOVJPOUhjaTl6Z3M2U256TXI0SFJ3Mm01QS1GOElkWFVMU2E0dldRU0t4RTd3a2p0TGQtUUtYcWVNaW80M29XeThxRG9Ra0dTS2pMOWd2cXR6NU4?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wcpo.com",
-          "published_at": "2026-12-12T00:59:41Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WCPO 9 News"
-        },
-        {
-          "title": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide - KXXV",
-          "t": "特朗普下令联邦审查网络安全态势,",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTFJNHJVMm1LcjJ5QlZjc191UDU2WEJYWGlPRGpuSXByM203bEQwblJlbmxpVFdFM3ExR1FINDhDbHJRNHFVTTZ0cjZVZ28zNG8zUFpFQXgwaW5feTVpaFJzZGNTYlZiT2hQOGtyWFB0bnczb3JSUUtORHZkYlJJR0ZBaEZqRW5iRUI5S3M1TjRUWDAwODJURl9BUTVSV0szQ05tbjVpSVh2VE1hUXlyMEowdThOQW9telMyMnJWaVlqNGZZc21OVGF3TXJQZ2Y5bGZwTWR2RGFqazRfWlpsYjFQMldYY3puaVFoVTdLN20?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kxxv.com",
-          "published_at": "2026-12-12T00:59:41Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KXXV"
-        },
-        {
-          "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - WRAL",
-          "t": "特朗普下令联邦网络安全审查,",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc1Uta0txOURiajduUzR3aHhvcUtsMEcxQk81blhGaWdsSkNLVzRKX0NycjhJT0ZrVHVDemlPU2pZLXhucFpRbXdMbnBhNVcyT3dOb0x5RTJ0WTBiTEotN1NBRFV3SDhPMjEtQ1hPTDhtRklLU0I0RFk0UVZnS1hVZ2s3dkU3eURmLUp1Ull2VVJQbWVtVENkZXU1eXRQQlpOaGt0NGwwSVBnWVY0UWc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wral.com",
-          "published_at": "2026-12-11T22:03:08Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WRAL"
-        }
-      ],
-      "id": "2026-12-12-4c8c0d9af8f2af0b67bb",
-      "detail_path": "data/events/2026-12-12.json",
-      "first_seen_at": "2026-12-12T03:01:25Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
-      "first_published_at": "2026-12-11T22:03:08Z",
-      "latest_published_at": "2026-12-12T00:59:41Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
@@ -1562,7 +1575,7 @@
       "id": "2026-12-12-f67d7e8ff93ae7b7480e",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T03:01:25Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-11T19:26:00Z",
       "latest_published_at": "2026-12-11T23:39:00Z",
       "total_article_count": 3,
@@ -1652,7 +1665,7 @@
       "id": "2026-12-12-f5a5f8125f1450f51108",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T14:01:28Z",
-      "last_ranked_at": "2026-12-12T18:46:04Z",
+      "last_ranked_at": "2026-12-12T19:01:35Z",
       "first_published_at": "2026-12-12T02:03:45Z",
       "latest_published_at": "2026-12-12T07:58:57Z",
       "total_article_count": 5,
