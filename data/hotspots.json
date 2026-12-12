@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:01:35Z",
+  "updated_at": "2026-12-12T06:16:13Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -141,7 +141,7 @@
       "id": "2026-12-12-894b0ac9d6cda7bbd28a",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T22:31:23Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T20:59:02Z",
       "latest_published_at": "2026-12-12T02:39:34Z",
       "total_article_count": 9,
@@ -247,7 +247,7 @@
       "id": "2026-12-11-e02ab3a69e64c02f7dbe",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T14:01:24Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T07:37:00Z",
       "latest_published_at": "2026-12-12T02:09:03Z",
       "total_article_count": 6,
@@ -353,7 +353,7 @@
       "id": "2026-12-12-67a990fc46fbf0adb2c6",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T01:24:57Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T22:12:23Z",
       "latest_published_at": "2026-12-12T00:30:31Z",
       "total_article_count": 6,
@@ -445,12 +445,92 @@
       "id": "2026-12-11-3be13c79dc0a16e6ac60",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T15:01:35Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T07:45:00Z",
       "latest_published_at": "2026-12-11T13:17:30Z",
       "total_article_count": 5,
       "total_source_count": 4,
       "rank": 4
+    },
+    {
+      "title": "国际油价11日大幅下跌 - 中证网",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WRlRGQ29ULVg2NXVqQ09yeElZaE0zMEtJRFQ2WXlPLUpYcmVGODA1X0RUSEV1WV9ZSklEbGxTbFZrOUszRmhDcllDMG9rOExSR0JPUGc1Y3VlYTJBN25uZnhZQUNCSllBNkRHbFhyRmpXeEo1N0ZDQVBn?oc=5",
+      "summary": "国际油价11日大幅下跌 中证网 深夜，国际油价大跌 凤凰网 霍尔木兹运量未复 油价先跌5% 同花顺 多个利空刺激国际油价11日早盘大幅下跌 ThePaper.cn EBC环球焦点丨油价风险溢价下滑，中东冲突有望缓和 新浪财经",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中证网",
+      "publisher_url": "https://www.cs.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-12T02:39:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "中证网",
+        "人民网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "国际油价11日大幅下跌 - 中证网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WRlRGQ29ULVg2NXVqQ09yeElZaE0zMEtJRFQ2WXlPLUpYcmVGODA1X0RUSEV1WV9ZSklEbGxTbFZrOUszRmhDcllDMG9rOExSR0JPUGc1Y3VlYTJBN25uZnhZQUNCSllBNkRHbFhyRmpXeEo1N0ZDQVBn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cs.com.cn",
+          "published_at": "2026-12-12T02:39:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中证网"
+        },
+        {
+          "title": "国际油价11日大幅下跌--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CNDA0WDNnSWxIWkpNWG00SGNOemVLSHBkWWQ0NVRRNUlKeEphdnZWWlhDcmx4M1FQem9JaVp5T1I4V3ZoZ1hqaV9va1A4UTJKZWxpcG1LRkRtWnIwNVhIcml2bmI1dUF5d1BB?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-11T23:26:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网"
+        },
+        {
+          "title": "国际油价11日大幅下跌 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDZmdjZnWDMxZkNfdDE3NWNQQ2NRNmJVbGJzZEpiOFotbTU5SGRkSTE2NjNvbHJWZ29aMzA1aGxTY01vdWlqZ2J6emI4YlN2VWVmSDluM3dBcFhocV9XTVBtaUJGR0RRZkc4NWhmbDBqajRJaURrdHhDLXdzQWFwcm12UE1JMFpo?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-11T21:46:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        },
+        {
+          "title": "国际油价11日大幅下跌 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvOFJLeWllZ2cxdFBtRmI5MmlpWF9sV0E2d19mREJWZThvQ3NqYjV4SXJ5cUF3eVZSdmpia3RoME9RWU95X1lxSVZ6RFN5cjNFQUdmN0didGxHQ2xLT0FRRw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-11T20:31:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-12-96bf93f18ce253686d43",
+      "detail_path": "data/events/2026-12-12.json",
+      "first_seen_at": "2026-12-12T01:46:08Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
+      "first_published_at": "2026-12-11T20:31:00Z",
+      "latest_published_at": "2026-12-12T02:39:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     {
       "title": "王毅会见英国首相国家安全事务顾问鲍威尔 - 习近平外交思想和新时代中国外交",
@@ -525,12 +605,12 @@
       "id": "2026-12-12-6ca934f7265a0a3b4f99",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T20:18:56Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T13:47:39Z",
       "latest_published_at": "2026-12-12T01:36:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "国家发展改革委部署深入实施扩大内需战略等明年工作 - 中国科技网",
@@ -605,12 +685,12 @@
       "id": "2026-12-12-6d36c0957122574fc591",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T00:46:11Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T15:58:45Z",
       "latest_published_at": "2026-12-12T01:06:31Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "习近平将赴美国出席二十国集团领导人峰会 - 人民日报",
@@ -685,12 +765,12 @@
       "id": "2026-12-12-e398335e204f11e12d49",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T18:01:26Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T07:07:00Z",
       "latest_published_at": "2026-12-11T22:02:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One - The Globe and Mail",
@@ -765,12 +845,12 @@
       "id": "2026-12-12-1862ec7f0f20b445b01f",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-11T21:16:19Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T18:00:01Z",
       "latest_published_at": "2026-12-11T18:24:23Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "2027 WAIC HONG KONG Global AI Conference Explores Industry Trends, Fosters Cross-Boundary Collaboration - The National Law Review",
@@ -845,12 +925,12 @@
       "id": "2026-12-11-8b660393ab1772f5b423",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T13:01:17Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T11:00:02Z",
       "latest_published_at": "2026-12-11T11:40:10Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "中美举行第20次国防部工作会晤 - 新华网",
@@ -925,12 +1005,12 @@
       "id": "2026-12-11-1ff0e3beac9c170a76c9",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T11:46:14Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T07:42:49Z",
       "latest_published_at": "2026-12-11T09:55:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "国际油价跌至今年8月以来最低水平 - 央广网",
@@ -1005,12 +1085,12 @@
       "id": "2026-12-11-2bd1a56db9773908a6a9",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T11:01:40Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T09:04:10Z",
       "latest_published_at": "2026-12-11T09:42:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Lady Gaga übernimmt Rolle in Videospiel „The Witcher 4“ - FAZ",
@@ -1085,12 +1165,12 @@
       "id": "2026-12-11-c79be5a990f95252f907",
       "detail_path": "data/events/2026-12-11.json",
       "first_seen_at": "2026-12-11T10:16:19Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T08:16:00Z",
       "latest_published_at": "2026-12-11T08:17:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "しかけ絵本のような宇宙でハートを探す『ハートレジャー ステラージャーニー』12月17日(木)に配信決定！本日よりNintendo Switch / Nintendo Switch 2版の予約受付開始！ - PR TIMES",
@@ -1176,12 +1256,12 @@
       "id": "2026-12-12-b07ded2c67caf0dd0c6f",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T06:01:35Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T08:35:40Z",
       "latest_published_at": "2026-12-12T03:00:01Z",
       "total_article_count": 5,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -1244,12 +1324,12 @@
       "id": "2026-12-12-f9a5c80fe477db77434e",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T06:01:35Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T17:42:50Z",
       "latest_published_at": "2026-12-12T03:54:14Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "专家解读中央经济工作会议，这些提法值得关注 - 自贡网",
@@ -1311,12 +1391,12 @@
       "id": "2026-12-12-029d7b1c96034424929e",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T05:46:14Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-12T00:38:08Z",
       "latest_published_at": "2026-12-12T03:20:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "外交部介绍习近平主席出席二十国集团领导人峰会安排 - 求是",
@@ -1378,12 +1458,12 @@
       "id": "2026-12-12-f34b0de3b46cff72cd76",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T04:16:18Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T07:54:30Z",
       "latest_published_at": "2026-12-12T02:27:14Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案 - 华声在线",
@@ -1445,12 +1525,12 @@
       "id": "2026-12-12-08858d2c1535c8c55c81",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T06:01:35Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T22:42:52Z",
       "latest_published_at": "2026-12-12T02:03:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "培育和激发内需潜力——论学习贯彻中央经济工作会议精神 - 大武夷新闻网",
@@ -1512,12 +1592,12 @@
       "id": "2026-12-12-89a393a106d8a9b013a3",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T03:31:18Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T12:41:00Z",
       "latest_published_at": "2026-12-12T01:24:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "中国汽车工业协会：敦促美方停止推进《网联汽车安全法案》的立法进程 - 中宏网",
@@ -1579,76 +1659,9 @@
       "id": "2026-12-12-96f5e2cd2aa9f5d1ff57",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T04:16:18Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
+      "last_ranked_at": "2026-12-12T06:16:13Z",
       "first_published_at": "2026-12-11T14:04:32Z",
       "latest_published_at": "2026-12-12T01:18:05Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide - WCPO 9 News",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjVmQTJSWFlET3lxVmhLa2VwVWNJcXZqR3RYMlJXc3pOaVVLWmI5ZFY2bk80REc4dkVpZjd4WnFuVDlwb1hjSThLQmE5TXEtaGZMX0lFR3pDTGZqajdRcjI5cVNHa09RZGlJQ1E2VWN1UzJDSkRTdVdhYXNwNmVEdFZCWHlBN0Y3SFBqVEhwckx1OGZfbWhiYi11M1RnOVJPOUhjaTl6Z3M2U256TXI0SFJ3Mm01QS1GOElkWFVMU2E0dldRU0t4RTd3a2p0TGQtUUtYcWVNaW80M29XeThxRG9Ra0dTS2pMOWd2cXR6NU4?oc=5",
-      "summary": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide WCPO 9 News",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "WCPO 9 News",
-      "publisher_url": "https://www.wcpo.com",
-      "country": "US",
-      "published_at": "2026-12-12T00:59:41Z",
-      "lang": "en",
-      "t": "特朗普下令联邦审查网络安全态势,",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "KXXV",
-        "WCPO 9 News",
-        "WRAL"
-      ],
-      "articles": [
-        {
-          "title": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide - WCPO 9 News",
-          "t": "特朗普下令联邦审查网络安全态势,",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjVmQTJSWFlET3lxVmhLa2VwVWNJcXZqR3RYMlJXc3pOaVVLWmI5ZFY2bk80REc4dkVpZjd4WnFuVDlwb1hjSThLQmE5TXEtaGZMX0lFR3pDTGZqajdRcjI5cVNHa09RZGlJQ1E2VWN1UzJDSkRTdVdhYXNwNmVEdFZCWHlBN0Y3SFBqVEhwckx1OGZfbWhiYi11M1RnOVJPOUhjaTl6Z3M2U256TXI0SFJ3Mm01QS1GOElkWFVMU2E0dldRU0t4RTd3a2p0TGQtUUtYcWVNaW80M29XeThxRG9Ra0dTS2pMOWd2cXR6NU4?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wcpo.com",
-          "published_at": "2026-12-12T00:59:41Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WCPO 9 News"
-        },
-        {
-          "title": "Trump orders federal review of cybersecurity posture as AI attacks test systems nationwide - KXXV",
-          "t": "特朗普下令联邦审查网络安全态势,",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONTFJNHJVMm1LcjJ5QlZjc191UDU2WEJYWGlPRGpuSXByM203bEQwblJlbmxpVFdFM3ExR1FINDhDbHJRNHFVTTZ0cjZVZ28zNG8zUFpFQXgwaW5feTVpaFJzZGNTYlZiT2hQOGtyWFB0bnczb3JSUUtORHZkYlJJR0ZBaEZqRW5iRUI5S3M1TjRUWDAwODJURl9BUTVSV0szQ05tbjVpSVh2VE1hUXlyMEowdThOQW9telMyMnJWaVlqNGZZc21OVGF3TXJQZ2Y5bGZwTWR2RGFqazRfWlpsYjFQMldYY3puaVFoVTdLN20?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kxxv.com",
-          "published_at": "2026-12-12T00:59:41Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KXXV"
-        },
-        {
-          "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - WRAL",
-          "t": "特朗普下令联邦网络安全审查,",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc1Uta0txOURiajduUzR3aHhvcUtsMEcxQk81blhGaWdsSkNLVzRKX0NycjhJT0ZrVHVDemlPU2pZLXhucFpRbXdMbnBhNVcyT3dOb0x5RTJ0WTBiTEotN1NBRFV3SDhPMjEtQ1hPTDhtRklLU0I0RFk0UVZnS1hVZ2s3dkU3eURmLUp1Ull2VVJQbWVtVENkZXU1eXRQQlpOaGt0NGwwSVBnWVY0UWc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wral.com",
-          "published_at": "2026-12-11T22:03:08Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WRAL"
-        }
-      ],
-      "id": "2026-12-12-4c8c0d9af8f2af0b67bb",
-      "detail_path": "data/events/2026-12-12.json",
-      "first_seen_at": "2026-12-12T03:01:25Z",
-      "last_ranked_at": "2026-12-12T06:01:35Z",
-      "first_published_at": "2026-12-11T22:03:08Z",
-      "latest_published_at": "2026-12-12T00:59:41Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
