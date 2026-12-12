@@ -74,12 +74,12 @@
       "id": "2026-12-13-7f42d2e0880c6fa6f0bb",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:01:32Z",
-      "last_ranked_at": "2026-12-12T17:01:30Z",
+      "last_ranked_at": "2026-12-12T17:16:17Z",
       "first_published_at": "2026-12-11T16:21:00Z",
       "latest_published_at": "2026-12-12T15:29:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-13-faf1da1e16b379e90eda": {
       "title": "Today's Wordle Hints & Answer - December 12, 2026 (Puzzle #2002) - ScreenRant",
@@ -93,12 +93,13 @@
       "published_at": "2026-12-12T14:00:18Z",
       "lang": "en",
       "t": "今天的Wordle Hints & Answer - 2026年12月12日 (拼图#2002) - ScreenRant",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Forbes",
         "Mashable",
-        "ScreenRant"
+        "ScreenRant",
+        "Yahoo Tech"
       ],
       "articles": [
         {
@@ -126,6 +127,18 @@
           "publisher": "Mashable"
         },
         {
+          "title": "Wordle today: Answer, hints for December 12, 2026 - Yahoo Tech",
+          "t": "今天的Wordle: 回答,提示 2026年12月12日 - Yahoo Tech",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRl9jYkFNYWV3dW01bndwVUdzcl9objVUYnNRQmxLSnlIZGpzWW9HdDU4dWdxanFjaXNfVGdPX0RlcHA4QVlRMGxqQ2VGd085UlVrUGRPdGtwLWg2aWtQTkZnWTA1djVrckxjNzNOaGN2b2NhNnQ4bjctOXBFZXp5NFJTRV9idVg0djlPelk5NUhnUVJjbHcyVk5vUVY?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://tech.yahoo.com",
+          "published_at": "2026-12-12T03:00:00Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Yahoo Tech"
+        },
+        {
           "title": "Today’s Wordle #2002 Hints, Clues And Answer For Saturday, December 12 - Forbes",
           "t": "今天的文字#2002 提示,克吕斯和回答 周六,12月12日——福布斯",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQUpvbnRIZHlUanQ2QWtyRW96Z0MzWU5nT3F3S1dzRmtUM1RjYXF3QnJlSGFnREJoc04yQzgzdnBUQ0RmVHFkSENCQUhNQXE2a1pfeFgwcUhKRC1NZThJN21yNDV4YmFKUWp1MkVnemNGRWRSaEN4WVVjVlp5Nm5sNlF5Mkxad243cElvTlV3bEFwcVpYQ0R0UFd4LW4?oc=5",
@@ -141,13 +154,13 @@
       "id": "2026-12-13-faf1da1e16b379e90eda",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:31:16Z",
-      "last_ranked_at": "2026-12-12T17:01:30Z",
+      "last_ranked_at": "2026-12-12T17:16:17Z",
       "first_published_at": "2026-12-12T02:19:32Z",
       "latest_published_at": "2026-12-12T14:00:18Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 10
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     }
   },
-  "updated_at": "2026-12-12T17:01:30Z"
+  "updated_at": "2026-12-12T17:16:17Z"
 }
