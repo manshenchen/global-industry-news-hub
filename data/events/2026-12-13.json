@@ -11,7 +11,7 @@
       "publisher": "Tampa Bay Times",
       "publisher_url": "https://www.tampabay.com",
       "country": "US",
-      "published_at": "2026-12-12T17:58:41Z",
+      "published_at": "2026-12-12T15:02:34Z",
       "lang": "en",
       "t": "佛罗里达州最高法院援引需要新法官的人工智能-坦帕湾时报",
       "source_count": 3,
@@ -74,7 +74,7 @@
       "id": "2026-12-13-7f42d2e0880c6fa6f0bb",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:01:32Z",
-      "last_ranked_at": "2026-12-12T19:31:28Z",
+      "last_ranked_at": "2026-12-12T19:46:04Z",
       "first_published_at": "2026-12-11T16:21:00Z",
       "latest_published_at": "2026-12-12T17:58:41Z",
       "total_article_count": 4,
@@ -154,7 +154,7 @@
       "id": "2026-12-13-faf1da1e16b379e90eda",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:31:16Z",
-      "last_ranked_at": "2026-12-12T19:31:28Z",
+      "last_ranked_at": "2026-12-12T19:46:04Z",
       "first_published_at": "2026-12-12T02:19:32Z",
       "latest_published_at": "2026-12-12T14:00:18Z",
       "total_article_count": 4,
@@ -215,7 +215,61 @@
       "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
+    },
+    "2026-12-13-b7a345020dbf22c97b4f": {
+      "title": "Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZm1SVUZvSk1mc2pEeEl6enhXOGMweUhReXhzU3QzZWFFdGJUNTNTb0k5VW55OElpYmZ5RHB0Z2ZpLWtJbi1WbVVFUnlENnVXMExTYkZDQkVEZkpmX3BNajlldnl6Ym1uandFb3RoVjdpZmZEeWh6TzhZYVpjR0pHcGRWb24xRnhMYUlWUXlTR3dWR1NwZVpkOEdLX1lGeG9hU0FEYjV4OVhucTA3eXFPVlk3NNIBuAFBVV95cUxQblJ0VEozc0hQRS10NGtoMjRvem5ieU8xSHhPMWl5YmgyN3JWX2wxQ1lWcEN3SmFNaUN3MGZ0RGM2ZHdDUlBZcXliYWNJalVJRGhlSThrWnhqaWk1UlJzaE1od2lPZ0VYZDNyZUU5ZkhTQU5YbU42SFZ5RTAtMzdNbFNOa1VfQmZXNEdwaFF1OUFUaDFVdm5qN2FOa2JHOUw0VFdwQnB6UnpXT3JKOVI2SWcyVkN3REph?oc=5",
+      "summary": "Pregnant woman and husband among six killed in Israeli attacks on Gaza Al Jazeera Gaza doctors save baby delivered from mother killed in Israeli air strike BBC Israeli strikes kill nine in Gaza, say emergency workers The Hindu Strikes in Gaza said to kill 15, including girl; IDF ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Al Jazeera",
+      "publisher_url": "https://www.aljazeera.com",
+      "country": "IN",
+      "published_at": "2026-12-12T19:30:00Z",
+      "lang": "en",
+      "t": "在以色列对加沙的袭击中死亡的6名孕妇和丈夫 -- -- 半岛电视台",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Al Jazeera English"
+      ],
+      "articles": [
+        {
+          "title": "Pregnant woman and husband among six killed in Israeli attacks on Gaza - Al Jazeera",
+          "t": "在以色列对加沙的袭击中死亡的6名孕妇和丈夫 -- -- 半岛电视台",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZm1SVUZvSk1mc2pEeEl6enhXOGMweUhReXhzU3QzZWFFdGJUNTNTb0k5VW55OElpYmZ5RHB0Z2ZpLWtJbi1WbVVFUnlENnVXMExTYkZDQkVEZkpmX3BNajlldnl6Ym1uandFb3RoVjdpZmZEeWh6TzhZYVpjR0pHcGRWb24xRnhMYUlWUXlTR3dWR1NwZVpkOEdLX1lGeG9hU0FEYjV4OVhucTA3eXFPVlk3NNIBuAFBVV95cUxQblJ0VEozc0hQRS10NGtoMjRvem5ieU8xSHhPMWl5YmgyN3JWX2wxQ1lWcEN3SmFNaUN3MGZ0RGM2ZHdDUlBZcXliYWNJalVJRGhlSThrWnhqaWk1UlJzaE1od2lPZ0VYZDNyZUU5ZkhTQU5YbU42SFZ5RTAtMzdNbFNOa1VfQmZXNEdwaFF1OUFUaDFVdm5qN2FOa2JHOUw0VFdwQnB6UnpXT3JKOVI2SWcyVkN3REph?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.aljazeera.com",
+          "published_at": "2026-12-12T19:30:00Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+          "t": "在以色列对加沙的袭击中死亡的5名孕妇和丈夫",
+          "link": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-12T10:02:37Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        }
+      ],
+      "id": "2026-12-13-b7a345020dbf22c97b4f",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-12T19:46:04Z",
+      "last_ranked_at": "2026-12-12T19:46:04Z",
+      "first_published_at": "2026-12-12T10:02:37Z",
+      "latest_published_at": "2026-12-12T19:30:00Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-12T19:31:28Z"
+  "updated_at": "2026-12-12T19:46:04Z"
 }
