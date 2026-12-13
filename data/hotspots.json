@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:46:18Z",
+  "updated_at": "2026-12-13T15:01:18Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,12 +89,92 @@
       "id": "2026-12-13-ec26a394c908b1525881",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T08:46:07Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T05:48:27Z",
       "latest_published_at": "2026-12-13T06:35:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 1
+    },
+    {
+      "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KCRA",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUmtlWDZzeDQ2OHgtZGx4TWdqRFdMWm9WUXRwc1RzclpIdlVSSzd4YTRLZVZTU09TOERtaU0zU3gzVTVxellQNk5ZSHdtdDFQeW1FMG5kZHhKMDktTHNXb2E4dG8wQ3FPY2JoRzk3akM0cDNnTW8wUkMtNmJSVXFkMXF4SQ?oc=5",
+      "summary": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight KCRA",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KCRA",
+      "publisher_url": "https://www.kcra.com",
+      "country": "US",
+      "published_at": "2026-12-13T14:04:00Z",
+      "lang": "en",
+      "t": "特朗普主办20国集团峰会,",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "KCRA",
+        "KMBC",
+        "KOCO",
+        "WVTM Channel 13"
+      ],
+      "articles": [
+        {
+          "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KCRA",
+          "t": "特朗普主办20国集团峰会,",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUmtlWDZzeDQ2OHgtZGx4TWdqRFdMWm9WUXRwc1RzclpIdlVSSzd4YTRLZVZTU09TOERtaU0zU3gzVTVxellQNk5ZSHdtdDFQeW1FMG5kZHhKMDktTHNXb2E4dG8wQ3FPY2JoRzk3akM0cDNnTW8wUkMtNmJSVXFkMXF4SQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kcra.com",
+          "published_at": "2026-12-13T14:04:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KCRA"
+        },
+        {
+          "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KMBC",
+          "t": "特朗普主办与美中贸易和AI竞争的G20峰会-KMBC",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnRELXdncHBLMzBPVURVelM5MllsSlpkMWJwZTNkRDFLRVZVV1l2dHhmQndzb3FSSXRpUWdOQ1hYMVhkRGlRUzlUblh5V3lPVjZ6bV9oTXlCSUtQQTBlZE9vNTRZZ3dIbjh1dllWQWxyMzJNam5GR1JjT0xtNHlHaU1nUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kmbc.com",
+          "published_at": "2026-12-13T14:04:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KMBC"
+        },
+        {
+          "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KOCO",
+          "t": "特朗普将主办20国集团峰会,",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLWZ4UDJBTDEzYmVGbktSb2dGOFVmcVhSaFJwWUQ4WGFMVllTaERpR01iN0VacmtJdkgzdHEtTFRBNnB6elBsVTVsQUU0czBTMklLQ0tBOGRYeVliYkZIcFZHWmw5Z1I5SDI2YXBoNVdxamZDNnp1ZGpDaFJ0Ukptdk9VZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.koco.com",
+          "published_at": "2026-12-13T14:04:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KOCO"
+        },
+        {
+          "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - WVTM Channel 13",
+          "t": "特朗普主办G20峰会 美中贸易与AI对峙聚焦-WVTM频道13",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNzh5aEc0ZTJpenotWGF1LTRyZXNpUVVoRnU3ZE8zNHNPdXFUd0h5V3hhV0pjYXBqY1VzT0NsN0RhRF9jV2ZXUE8zNkQybXFBcHhoUUJYVnJvdG9XZm01c2h1MU5fWElhQ1BNWjhJQ0d2WVo3STJUcVpGa0xyOW9CWmxmOWJNdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wvtm13.com",
+          "published_at": "2026-12-13T14:04:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WVTM Channel 13"
+        }
+      ],
+      "id": "2026-12-13-3da1dee0bdf70c8d3924",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
+      "first_published_at": "2026-12-13T14:04:00Z",
+      "latest_published_at": "2026-12-13T14:04:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 2
     },
     {
       "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
@@ -170,12 +250,12 @@
       "id": "2026-12-13-9c53fa00d9cb82a89539",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T13:01:21Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T01:39:28Z",
       "latest_published_at": "2026-12-13T12:44:41Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "New AI method finds people by focusing on key details - Milwaukee Journal Sentinel",
@@ -250,12 +330,12 @@
       "id": "2026-12-13-c7c8badb4eab2aba7aa4",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:01:29Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T08:25:00Z",
       "latest_published_at": "2026-12-13T09:14:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力 - 新蓝网",
@@ -330,12 +410,12 @@
       "id": "2026-12-13-ceb7eff15b73f88ae5e2",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T07:16:10Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T03:07:31Z",
       "latest_published_at": "2026-12-13T04:33:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "25,000 Kaiser nurses plan short strike over AI - The Spokesman-Review",
@@ -410,12 +490,12 @@
       "id": "2026-12-13-a2640ce18cf86afa6898",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T23:01:22Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-12T19:02:08Z",
       "latest_published_at": "2026-12-13T04:07:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -490,12 +570,12 @@
       "id": "2026-12-13-886c3764e44d902c734e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T21:46:10Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-12T21:15:46Z",
       "latest_published_at": "2026-12-12T21:53:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "【米男子ゴルフ】石川遼は５９位で最終日へ…米ツアー切符まで８打差 金谷拓実１７位、香妻陣一朗４０位 最終予選会 - Yahoo!ニュース",
@@ -581,77 +661,10 @@
       "id": "2026-12-13-99e0144943075cd2b0e8",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:31:13Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-12T22:25:03Z",
       "latest_published_at": "2026-12-13T00:52:02Z",
       "total_article_count": 5,
-      "total_source_count": 3,
-      "rank": 7
-    },
-    {
-      "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KMBC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnRELXdncHBLMzBPVURVelM5MllsSlpkMWJwZTNkRDFLRVZVV1l2dHhmQndzb3FSSXRpUWdOQ1hYMVhkRGlRUzlUblh5V3lPVjZ6bV9oTXlCSUtQQTBlZE9vNTRZZ3dIbjh1dllWQWxyMzJNam5GR1JjT0xtNHlHaU1nUQ?oc=5",
-      "summary": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight KMBC",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "KMBC",
-      "publisher_url": "https://www.kmbc.com",
-      "country": "US",
-      "published_at": "2026-12-13T14:04:00Z",
-      "lang": "en",
-      "t": "特朗普主办与美中贸易和AI竞争的G20峰会-KMBC",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "KMBC",
-        "KOCO",
-        "WVTM Channel 13"
-      ],
-      "articles": [
-        {
-          "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KMBC",
-          "t": "特朗普主办与美中贸易和AI竞争的G20峰会-KMBC",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnRELXdncHBLMzBPVURVelM5MllsSlpkMWJwZTNkRDFLRVZVV1l2dHhmQndzb3FSSXRpUWdOQ1hYMVhkRGlRUzlUblh5V3lPVjZ6bV9oTXlCSUtQQTBlZE9vNTRZZ3dIbjh1dllWQWxyMzJNam5GR1JjT0xtNHlHaU1nUQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kmbc.com",
-          "published_at": "2026-12-13T14:04:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KMBC"
-        },
-        {
-          "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KOCO",
-          "t": "特朗普将主办20国集团峰会,",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLWZ4UDJBTDEzYmVGbktSb2dGOFVmcVhSaFJwWUQ4WGFMVllTaERpR01iN0VacmtJdkgzdHEtTFRBNnB6elBsVTVsQUU0czBTMklLQ0tBOGRYeVliYkZIcFZHWmw5Z1I5SDI2YXBoNVdxamZDNnp1ZGpDaFJ0Ukptdk9VZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.koco.com",
-          "published_at": "2026-12-13T14:04:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KOCO"
-        },
-        {
-          "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - WVTM Channel 13",
-          "t": "特朗普主办G20峰会 美中贸易与AI对峙聚焦-WVTM频道13",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNzh5aEc0ZTJpenotWGF1LTRyZXNpUVVoRnU3ZE8zNHNPdXFUd0h5V3hhV0pjYXBqY1VzT0NsN0RhRF9jV2ZXUE8zNkQybXFBcHhoUUJYVnJvdG9XZm01c2h1MU5fWElhQ1BNWjhJQ0d2WVo3STJUcVpGa0xyOW9CWmxmOWJNdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wvtm13.com",
-          "published_at": "2026-12-13T14:04:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WVTM Channel 13"
-        }
-      ],
-      "id": "2026-12-13-3da1dee0bdf70c8d3924",
-      "detail_path": "data/events/2026-12-13.json",
-      "first_seen_at": "2026-12-13T14:46:18Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
-      "first_published_at": "2026-12-13T14:04:00Z",
-      "latest_published_at": "2026-12-13T14:04:00Z",
-      "total_article_count": 3,
       "total_source_count": 3,
       "rank": 8
     },
@@ -715,7 +728,7 @@
       "id": "2026-12-13-b41e519462eeac9a4572",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T12:46:11Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T08:38:57Z",
       "latest_published_at": "2026-12-13T11:29:29Z",
       "total_article_count": 3,
@@ -782,7 +795,7 @@
       "id": "2026-12-13-068f4e69f1684d8f842e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:01:29Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T09:45:26Z",
       "latest_published_at": "2026-12-13T11:07:04Z",
       "total_article_count": 3,
@@ -849,7 +862,7 @@
       "id": "2026-12-13-42f190be0a217b3ddaa7",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:16:07Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T07:37:56Z",
       "latest_published_at": "2026-12-13T09:59:20Z",
       "total_article_count": 3,
@@ -916,7 +929,7 @@
       "id": "2026-12-13-e00fbb479533e369c29e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T08:46:07Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T07:06:01Z",
       "latest_published_at": "2026-12-13T07:21:59Z",
       "total_article_count": 3,
@@ -983,7 +996,7 @@
       "id": "2026-12-13-855f4e17f43762775ce8",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:46:15Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T07:14:19Z",
       "latest_published_at": "2026-12-13T07:20:20Z",
       "total_article_count": 3,
@@ -1062,12 +1075,80 @@
       "id": "2026-12-13-d4b07b8fd3c210d270ef",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T07:01:22Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-13T01:44:20Z",
       "latest_published_at": "2026-12-13T07:18:13Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 14
+    },
+    {
+      "title": "Israelis hold rival rallies for and against Eisenkot",
+      "link": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+      "summary": "Supporters of new Israeli Prime Minister Gadi Eisenkot celebrated his victory at a rally on Tel Aviv's Hostage Square Saturday night while Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanted \"theft\" and \"Death to Arabs\". Anti-Eisenkot protesters clashed wi",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "France 24 English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "FR",
+      "published_at": "2026-12-13T06:43:19Z",
+      "lang": "en",
+      "t": "以色列人为Eisenkot举行对立的集会",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "Al Jazeera English",
+        "France 24 English"
+      ],
+      "articles": [
+        {
+          "title": "Israelis hold rival rallies for and against Eisenkot",
+          "t": "以色列人为Eisenkot举行对立的集会",
+          "link": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-13T06:43:19Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "Israelis hold rival rallies for and against Eisenkot’s new government - Al Jazeera",
+          "t": "以色列为艾森科特的新政府举行对立的集会-半岛电视台",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWVCcTVaVXdyNlhaazYydnh1M1lIZXFINUhROHFOVDRGX3Y1clFScHBwYUdFUW1GVWkydXFDSEd2YkRSVTE2Zy1GYlhwS2tCUXV0dWQzYVdGeFFkVE9JYVFJUHVtOTZOOHhlbHpLZHNlcHoxZGQ3Vi1TUG1TeXJxQWstWUtqbHlKT3JoS1VwbVdrdUZCQjZBb1pwWkRvWWVpX2djWHNCbVdjSXF2VEI00gG0AUFVX3lxTE5VZWZnY1ZFYTBFcXl5cEhGMm9DdUlzNExNNkpWd3c0Z3pFcHc5dEZxT3pwY2ZpVk9xR0FxZ09USTVuRnF3emRGTnBXOVdseVBqVEtrQkNJSS1iamNySndxUUpTWjlXUG5kbTVRMm1TNUtnNUhmNnFGajJhV2x2dEhQS0hmVktUSldVN1F5a0lNazN4bHNsRVRmWU5FeW91dzhYNWZla0dwV1VpWGJrU3o1YU5WMA?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.aljazeera.com",
+          "published_at": "2026-12-13T00:41:40Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+          "t": "以色列人为Eisenkot的新政府举行对立的集会,",
+          "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-13T00:28:53Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        }
+      ],
+      "id": "2026-12-13-684ba63ffdfdd28545cb",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-13T07:31:19Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
+      "first_published_at": "2026-12-13T00:28:53Z",
+      "latest_published_at": "2026-12-13T06:43:19Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
     },
     {
       "title": "世界羽联巡回赛总决赛：国羽进四项决赛 女单锁定金银牌 - 新华网浙江",
@@ -1129,12 +1210,12 @@
       "id": "2026-12-13-fdec3fb424916a2fd239",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:01:27Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-12T23:34:46Z",
       "latest_published_at": "2026-12-13T01:43:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "严守耕地红线 保障粮食安全（总书记的关切·落地的回响） - 中国共产党新闻网",
@@ -1196,12 +1277,12 @@
       "id": "2026-12-13-bb7dc1dec63808450147",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:31:13Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-12T21:40:42Z",
       "latest_published_at": "2026-12-13T00:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "以色列特拉维夫同时举行支持新政府集会和反新政府示威 - 第一财经",
@@ -1263,12 +1344,12 @@
       "id": "2026-12-13-b6e558d2ca47f51c739b",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T00:16:16Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-12T23:08:47Z",
       "latest_published_at": "2026-12-13T00:15:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "以色列总理任命新任驻美大使 - 紫牛新闻",
@@ -1330,12 +1411,12 @@
       "id": "2026-12-13-47dcdbccd427069d18df",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T23:46:12Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-12T21:54:21Z",
       "latest_published_at": "2026-12-12T22:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "特朗普签署短期拨款法案 避免美国政府停摆 - 央视网",
@@ -1397,90 +1478,11 @@
       "id": "2026-12-13-22fbebec47837887cf76",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T22:46:00Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
+      "last_ranked_at": "2026-12-13T15:01:18Z",
       "first_published_at": "2026-12-12T22:07:03Z",
       "latest_published_at": "2026-12-12T22:33:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Tampa Bay Times",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcE5WMG9PdlZGUXl0b0RaeGkyaEZNUllIbEk0Qy1BWG1zNjNiSFZrYVRfc2I4clROSml5YVRoX1RvTU9Xcy12VWk4cUoyWkE0bllxSDliMWgxOVdNSUI5aFk1OFpxNVQ1MlhsTVFKZS1VcS1fYkl5UmRVeVBVZmszSUthN09reWg4UEhhOFB2SW0zZzBELTdKZUZZNjg4SDhNT2lJ?oc=5",
-      "summary": "Florida Supreme Court cites artificial intelligence in need for new judges Tampa Bay Times",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Tampa Bay Times",
-      "publisher_url": "https://www.tampabay.com",
-      "country": "US",
-      "published_at": "2026-12-12T15:02:34Z",
-      "lang": "en",
-      "t": "佛罗里达州最高法院援引需要新法官的人工智能-坦帕湾时报",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "AOL.com",
-        "Tampa Bay Times",
-        "Yahoo"
-      ],
-      "articles": [
-        {
-          "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Tampa Bay Times",
-          "t": "佛罗里达州最高法院援引需要新法官的人工智能-坦帕湾时报",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcE5WMG9PdlZGUXl0b0RaeGkyaEZNUllIbEk0Qy1BWG1zNjNiSFZrYVRfc2I4clROSml5YVRoX1RvTU9Xcy12VWk4cUoyWkE0bllxSDliMWgxOVdNSUI5aFk1OFpxNVQ1MlhsTVFKZS1VcS1fYkl5UmRVeVBVZmszSUthN09reWg4UEhhOFB2SW0zZzBELTdKZUZZNjg4SDhNT2lJ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.tampabay.com",
-          "published_at": "2026-12-12T17:58:41Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Tampa Bay Times"
-        },
-        {
-          "title": "Florida Supreme Court cites artificial intelligence in need for new judges - AOL.com",
-          "t": "佛罗里达州最高法院援引需要新法官的人工智能-AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUk9XS1lweFloVng2LXA1TGFyTHM1WXlLVFJ0X2xyaV83a1JXdU8tLVIxckpZZ1RvMzBGZUtyckRtVmJERWZteDlTSWYtQklocUlSQkdqNkJqVzVtNGhpeXdBWTJtQndrOHRGYndjcHVxdTlVTGoxX3plWFMzSExmajZtbEI3QzZQZmc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.aol.com",
-          "published_at": "2026-12-12T15:01:31Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "AOL.com"
-        },
-        {
-          "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Yahoo",
-          "t": "佛罗里达州最高法院援引人工智能 需要新法官 - 雅虎",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZnhEaEtwZDctOGV4ZzlXeHdUbV9fOFc4Q0xmTGlOSnduS1dRbUlEQ2R6VmR4WjdQOG9rZk13LXA3bF9GMDRSNThRaWVCY1htVDd5N0RpUnU0VF90RFJHcng2TXpyLTY2WVhwTGNWVnB2d01lbFR2aG5wa3BRR2IyS3NRdDlfQm5ieTFLZGRjclBSdnlhb1BkSnFkSThKa1k?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.yahoo.com",
-          "published_at": "2026-12-12T15:00:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Florida Supreme Court cites artificial intelligence in need for new judges - WLRN",
-          "t": "佛罗里达州最高法院援引需要新法官的人工智能-WLRN",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzhmSmpOM0xNVGFuZ190QkJtNkpiN1ozR25GMW5zT1BVNFozelpnTEhuNVQ4V2xEU0RtcUpQZDZfR2hTSDhiMFJucXdDWUZ2Wkk2b1ZBYXViM2R0OVhPRlVkdEo1RmhCcllYOGdWVXJPblk1R2E2d1AtS3BOS09LOUJ0TWV2MUZmVVVCdXJMNFJCRDZEcldHR3JwM054ZWZoNkE5dWZYYXdPX1ROQWZwbnZNbkNqRzlDZnc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wlrn.org",
-          "published_at": "2026-12-11T16:21:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WLRN"
-        }
-      ],
-      "id": "2026-12-13-7f42d2e0880c6fa6f0bb",
-      "detail_path": "data/events/2026-12-13.json",
-      "first_seen_at": "2026-12-12T16:01:32Z",
-      "last_ranked_at": "2026-12-13T14:46:18Z",
-      "first_published_at": "2026-12-11T16:21:00Z",
-      "latest_published_at": "2026-12-12T17:58:41Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
       "rank": 20
     }
   ]
