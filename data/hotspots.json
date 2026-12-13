@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:31:13Z",
+  "updated_at": "2026-12-13T01:46:17Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,7 +89,7 @@
       "id": "2026-12-12-6609e09f8165d46fe158",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T07:16:22Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T03:17:18Z",
       "latest_published_at": "2026-12-12T05:43:46Z",
       "total_article_count": 5,
@@ -169,7 +169,7 @@
       "id": "2026-12-13-886c3764e44d902c734e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T21:46:10Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T21:15:46Z",
       "latest_published_at": "2026-12-12T21:53:28Z",
       "total_article_count": 4,
@@ -262,7 +262,7 @@
       "id": "2026-12-12-f9a5c80fe477db77434e",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T06:01:35Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-11T17:42:50Z",
       "latest_published_at": "2026-12-12T18:35:31Z",
       "total_article_count": 5,
@@ -342,7 +342,7 @@
       "id": "2026-12-13-faf1da1e16b379e90eda",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:31:16Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T02:19:32Z",
       "latest_published_at": "2026-12-12T14:00:18Z",
       "total_article_count": 4,
@@ -409,7 +409,7 @@
       "id": "2026-12-13-a85b307e281bfd4ebda6",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:16:08Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T10:27:47Z",
       "latest_published_at": "2026-12-13T00:37:00Z",
       "total_article_count": 3,
@@ -476,12 +476,79 @@
       "id": "2026-12-13-bb7dc1dec63808450147",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:31:13Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T21:40:42Z",
       "latest_published_at": "2026-12-13T00:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 6
+    },
+    {
+      "title": "以色列特拉维夫同时举行支持新政府集会和反新政府示威 - 第一财经",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aSEROaUo1SmotQ0JmX1FkU0FRM2JGdlBKV25YN2E5NTVrNWdoNzM3dzd6ZGtNUlRWRktIM2w4RGxIVm1WQ3JRd3F1X1NVdHNK?oc=5",
+      "summary": "以色列特拉维夫同时举行支持新政府集会和反新政府示威 第一财经 以色列新总理，去了儿子墓地 凤凰网 58票拼出史上最撕裂内阁：内塔尼亚胡谢幕后，未来的以色列会怎样？｜907编辑部 ThePaper.cn 累计执政19年，第三次下台，内塔尼亚胡还能翻盘吗？ 观察者网 以特拉维夫同时举行支持新政府集会和反新政府示威 手机新浪网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "第一财经",
+      "publisher_url": "https://m.yicai.com",
+      "country": "CN",
+      "published_at": "2026-12-13T00:15:06Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "同花顺",
+        "新华网",
+        "第一财经"
+      ],
+      "articles": [
+        {
+          "title": "以色列特拉维夫同时举行支持新政府集会和反新政府示威 - 第一财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aSEROaUo1SmotQ0JmX1FkU0FRM2JGdlBKV25YN2E5NTVrNWdoNzM3dzd6ZGtNUlRWRktIM2w4RGxIVm1WQ3JRd3F1X1NVdHNK?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.yicai.com",
+          "published_at": "2026-12-13T00:15:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "第一财经"
+        },
+        {
+          "title": "以色列特拉维夫同时举行支持新政府集会和反新政府示威 - 同花顺",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pb1czTkdpeUthWXY0REtpVFdHaTBqV3NrY1FJa1M4anIxdlNoenY0NzM1SWt2WUtWdl9Zd0ZXQjNSbmxfdURqeVk0VU9hazdKV0Q3anAySWZTRG5pOXc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.10jqka.com.cn",
+          "published_at": "2026-12-12T23:59:13Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "同花顺"
+        },
+        {
+          "title": "以特拉维夫同时举行支持新政府集会和反新政府示威 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uZWNVZjFaVTFEV2prQzYwbTkwWXFSbkQ2UmFUWGM3WXJMakRnZVh1Z1pEVmx1c1Q4UUk0azJoTTZ6cm8tRjdqZUJkV3dRTzEtbnJyRGpNQlRfRE1rckdRSXRKc09PUndVRTJ1MGhNNU0zNF9vN1BvQlZCNHphZnM?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-12T23:08:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-13-b6e558d2ca47f51c739b",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
+      "first_published_at": "2026-12-12T23:08:47Z",
+      "latest_published_at": "2026-12-13T00:15:06Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 7
     },
     {
       "title": "多项神经重症脑机接口科研成果在津发布- 中国日报网 - China Daily",
@@ -543,12 +610,12 @@
       "id": "2026-12-13-d7ae690cf0c6ef27d47f",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:01:27Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T13:02:47Z",
       "latest_published_at": "2026-12-12T22:52:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "以色列总理任命新任驻美大使 - 紫牛新闻",
@@ -610,12 +677,12 @@
       "id": "2026-12-13-47dcdbccd427069d18df",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T23:46:12Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T21:54:21Z",
       "latest_published_at": "2026-12-12T22:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "特朗普签署短期拨款法案 避免美国政府停摆 - 央视网",
@@ -677,12 +744,12 @@
       "id": "2026-12-13-22fbebec47837887cf76",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T22:46:00Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T22:07:03Z",
       "latest_published_at": "2026-12-12T22:33:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Tampa Bay Times",
@@ -693,7 +760,7 @@
       "publisher": "Tampa Bay Times",
       "publisher_url": "https://www.tampabay.com",
       "country": "US",
-      "published_at": "2026-12-12T17:58:41Z",
+      "published_at": "2026-12-12T15:02:34Z",
       "lang": "en",
       "t": "佛罗里达州最高法院援引需要新法官的人工智能-坦帕湾时报",
       "source_count": 3,
@@ -756,12 +823,12 @@
       "id": "2026-12-13-7f42d2e0880c6fa6f0bb",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:01:32Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-11T16:21:00Z",
       "latest_published_at": "2026-12-12T17:58:41Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Globe and Mail",
@@ -823,12 +890,12 @@
       "id": "2026-12-12-141dddf6361864cb7fdd",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T15:16:18Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T14:06:01Z",
       "latest_published_at": "2026-12-12T14:44:46Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应 - 新华网",
@@ -890,12 +957,12 @@
       "id": "2026-12-12-95a4f66a7c544c6025c1",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T14:46:16Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T10:54:29Z",
       "latest_published_at": "2026-12-12T11:02:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "胡塞武装称沙特主导联军空袭也门萨达 已致55人死亡 - 东方财富网",
@@ -981,12 +1048,12 @@
       "id": "2026-12-12-8bcaa9290729aa36a05c",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T11:46:18Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-11T19:53:08Z",
       "latest_published_at": "2026-12-12T10:54:30Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Stephen Hawking Quote: \"God not only plays dice, but sometimes...\" - FlipItMoney",
@@ -1048,12 +1115,12 @@
       "id": "2026-12-12-79d683e43b6f9da81fff",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T10:01:20Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T05:16:00Z",
       "latest_published_at": "2026-12-12T07:56:43Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "ディズニー顧客情報流出か 外部委託先に不正アクセス - au Webポータル",
@@ -1115,12 +1182,12 @@
       "id": "2026-12-13-3911ecca1adc6c853295",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T20:46:15Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T07:50:00Z",
       "latest_published_at": "2026-12-12T07:50:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment - WCYB",
@@ -1182,12 +1249,12 @@
       "id": "2026-12-12-a94a91d4eaa1408f1879",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T09:31:23Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T04:58:45Z",
       "latest_published_at": "2026-12-12T07:22:56Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "2026贺岁档总票房突破6亿元 - 东方财富网",
@@ -1272,12 +1339,12 @@
       "id": "2026-12-12-f5a5f8125f1450f51108",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T14:01:28Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T02:03:45Z",
       "latest_published_at": "2026-12-12T07:58:57Z",
       "total_article_count": 5,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "石川遼は59位で最終日へ 金谷拓実17位、香妻陣一朗40位/米男子ツアー最終予選会（ゴルフ総合サイト ALBA Net） - Yahoo!ニュース",
@@ -1338,12 +1405,12 @@
       "id": "2026-12-13-99e0144943075cd2b0e8",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:31:13Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T22:25:03Z",
       "latest_published_at": "2026-12-12T23:51:15Z",
       "total_article_count": 3,
       "total_source_count": 2,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "＜明日のブラッサム＞染谷将太“一路”は置き手紙を残し姿を消し…石橋静河“珠”は万年筆だけが持ち出されたことに気付く - Yahoo!ニュース",
@@ -1404,75 +1471,9 @@
       "id": "2026-12-13-df2b0d23456ceaf2015d",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:31:13Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
+      "last_ranked_at": "2026-12-13T01:46:17Z",
       "first_published_at": "2026-12-12T12:00:00Z",
       "latest_published_at": "2026-12-12T23:25:41Z",
-      "total_article_count": 3,
-      "total_source_count": 2,
-      "rank": 19
-    },
-    {
-      "title": "Katalanischer Separatistenführer Puigdemont wieder auf spanischem Boden - n-tv.de",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWjVWY2dsSTZZT2FrYm9nWkVZSVMxTFpIc05kRHJ1UF80S3p5aGh0UVpJSVBNX3lteGNVZ2gxWHVmYzlFaFNpbDNQTGZ6S0R3cnhlNFlBS1ZjRUxma0tIM3F5WFpWaTUtaWUxQTEwUTNWQWc5QURoNmlqZDI5Y21RZEV0VGxCOGJUZjB1RWRRUnUzNVdld2RQQ0ZJUFh6aU1yc2pHSHduM2RaRHNreFRPX2RWLVV4Qjg?oc=5",
-      "summary": "Katalanischer Separatistenführer Puigdemont wieder auf spanischem Boden n-tv.de Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen tagesschau.de Separatistenführer Carles Puigdemont ist zurück in Spanien Spiegel „Staatsfeind Nr. eins“ zurück in Spanien: Jubel und Sorge",
-      "source": "Google News 德国",
-      "category": "头条",
-      "publisher": "n-tv.de",
-      "publisher_url": "https://www.n-tv.de",
-      "country": "DE",
-      "published_at": "2026-12-12T10:57:38Z",
-      "lang": "de",
-      "t": "加泰罗尼亚分离主义领袖普伊格德蒙回到西班牙本土-n-tv.de",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "n-tv.de",
-        "tagesschau.de"
-      ],
-      "articles": [
-        {
-          "title": "Katalanischer Separatistenführer Puigdemont wieder auf spanischem Boden - n-tv.de",
-          "t": "加泰罗尼亚分离主义领袖普伊格德蒙回到西班牙本土-n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWjVWY2dsSTZZT2FrYm9nWkVZSVMxTFpIc05kRHJ1UF80S3p5aGh0UVpJSVBNX3lteGNVZ2gxWHVmYzlFaFNpbDNQTGZ6S0R3cnhlNFlBS1ZjRUxma0tIM3F5WFpWaTUtaWUxQTEwUTNWQWc5QURoNmlqZDI5Y21RZEV0VGxCOGJUZjB1RWRRUnUzNVdld2RQQ0ZJUFh6aU1yc2pHSHduM2RaRHNreFRPX2RWLVV4Qjg?oc=5",
-          "source": "Google News 德国",
-          "publisher_url": "https://www.n-tv.de",
-          "published_at": "2026-12-12T10:57:38Z",
-          "lang": "de",
-          "country": "DE",
-          "category": "头条",
-          "publisher": "n-tv.de"
-        },
-        {
-          "title": "Katalanischer Seperatistenführer Puigdemont wieder auf spanischem Boden - n-tv.de",
-          "t": "加泰罗尼亚-塞佩拉特主义领袖普伊格德蒙回到了西班牙本土-n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZTgxb3Fra2V5cUZnUVVNNG9lN1lydTFJMHNVUDJ3Tjh5QWRlMy10SDdnRGtIUDFHanp0aUQyU0czTEVBaGZ3OUlBd1ZNT3FEQmxFVW0wRTM1Y1hBaEFpVHNBc1FJMUxmblFmdnF0bHRqblpjWm44ek5FbUotY25TWGtpTnZlZGdHRGlmamZnQmxSSy1nNE9lSUNrc3pGXzVuSWRzWmRfeUNLOGdfU2JaQV9kUU1yUWM?oc=5",
-          "source": "Google News 德国",
-          "publisher_url": "https://www.n-tv.de",
-          "published_at": "2026-12-12T10:57:38Z",
-          "lang": "de",
-          "country": "DE",
-          "category": "头条",
-          "publisher": "n-tv.de"
-        },
-        {
-          "title": "Katalanischer Separatistenführer Puigdemont zurück in Spanien - tagesschau.de",
-          "t": "加泰罗尼亚分裂主义领袖普伊格德蒙回到西班牙-tagesschau.de.",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdERiU3JnbFctR1IxUW11SzdlQVV5Q3ltTG0zc1pVNTJSOWd1ZEpwSEtDemhjQXcxeWpSNjgzTDV4VDBPNHJBamlUT2NlSlBTMnVJNWJ2OFNnMTcxUkVjXzNwbzQ3ZDJtTVlPUEktZTJ6UVBJa1V5WnZnV19sR043d2R1ZWxUekE?oc=5",
-          "source": "Google News 德国",
-          "publisher_url": "https://www.tagesschau.de",
-          "published_at": "2026-12-12T09:38:11Z",
-          "lang": "de",
-          "country": "DE",
-          "category": "头条",
-          "publisher": "tagesschau.de"
-        }
-      ],
-      "id": "2026-12-13-190d629ac9154a1563bd",
-      "detail_path": "data/events/2026-12-13.json",
-      "first_seen_at": "2026-12-12T23:01:22Z",
-      "last_ranked_at": "2026-12-13T01:31:13Z",
-      "first_published_at": "2026-12-12T09:38:11Z",
-      "latest_published_at": "2026-12-12T10:57:38Z",
       "total_article_count": 3,
       "total_source_count": 2,
       "rank": 20
