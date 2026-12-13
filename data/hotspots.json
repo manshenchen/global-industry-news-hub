@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:01:36Z",
+  "updated_at": "2026-12-13T19:16:21Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,7 +89,7 @@
       "id": "2026-12-13-c7c8badb4eab2aba7aa4",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:01:29Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T08:25:00Z",
       "latest_published_at": "2026-12-13T09:17:02Z",
       "total_article_count": 5,
@@ -182,93 +182,12 @@
       "id": "2026-12-13-ec26a394c908b1525881",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T08:46:07Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T05:48:27Z",
       "latest_published_at": "2026-12-13T06:35:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 2
-    },
-    {
-      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-      "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade kil",
-      "source": "The Guardian World",
-      "category": "国际",
-      "publisher": "The Guardian World",
-      "coverage": "world",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-13T17:15:15Z",
-      "lang": "en",
-      "t": "塞尔维亚在爆炸工厂发生致命爆炸后开始三天哀悼。",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "Euronews.com",
-        "France 24 English",
-        "The Guardian",
-        "© Djordje Kostic, AFP"
-      ],
-      "articles": [
-        {
-          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-          "t": "塞尔维亚在爆炸工厂发生致命爆炸后开始三天哀悼。",
-          "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-          "source": "The Guardian World",
-          "publisher_url": "",
-          "published_at": "2026-12-13T17:15:15Z",
-          "lang": "en",
-          "country": "UK",
-          "category": "国际",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Serbia begins national mourning after deadly factory blast - Euronews.com",
-          "t": "塞尔维亚在致命工厂爆炸后开始全国哀悼-Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE4tMEdkYTROc0E3MjFRcHRWck9jVElWQnE5Z085Um5TV3BCM0UtQWVhSERVbTYxcHRvcy1iTktMQjZrZVRQWE1DYXBQUmh1alZhaEVYTC1pSjBkNFVpMjhJYjdramZCcFVoYi1GcElDNlNUTDJmNEZ5YWo4U2JDcjB0ZHdFV242QXBkaG50S2xTMXNEbE9Lakln?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.euronews.com",
-          "published_at": "2026-12-13T06:52:37Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "Euronews.com"
-        },
-        {
-          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
-          "t": "塞尔维亚在致命炸药爆炸后开始三天的全国哀悼",
-          "link": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
-          "source": "France 24 English",
-          "publisher_url": "",
-          "published_at": "2026-12-13T06:36:24Z",
-          "lang": "en",
-          "country": "FR",
-          "category": "国际",
-          "publisher": "France 24 English"
-        },
-        {
-          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
-          "t": "塞尔维亚在致命炸药爆炸后开始三天的全国哀悼",
-          "link": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
-          "source": "France 24 English",
-          "publisher_url": "https://s.france24.com/media/display/7b5d76c0-f610-11f1-b346-efe0e62d6892/w:1024/p:16x9/fef9edde9f7dcdd287751e042823c410969e498f.jpg",
-          "published_at": "2026-12-13T01:39:28Z",
-          "lang": "en",
-          "country": "FR",
-          "category": "国际",
-          "publisher": "© Djordje Kostic, AFP"
-        }
-      ],
-      "id": "2026-12-13-9c53fa00d9cb82a89539",
-      "detail_path": "data/events/2026-12-13.json",
-      "first_seen_at": "2026-12-13T13:01:21Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
-      "first_published_at": "2026-12-13T01:39:28Z",
-      "latest_published_at": "2026-12-13T17:15:15Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 3
     },
     {
       "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KCRA",
@@ -343,12 +262,12 @@
       "id": "2026-12-13-3da1dee0bdf70c8d3924",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T14:46:18Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T14:04:00Z",
       "latest_published_at": "2026-12-13T14:04:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力 - 新蓝网",
@@ -423,92 +342,12 @@
       "id": "2026-12-13-ceb7eff15b73f88ae5e2",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T07:16:10Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T03:07:31Z",
       "latest_published_at": "2026-12-13T04:33:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
-    },
-    {
-      "title": "25,000 Kaiser nurses plan short strike over AI - The Spokesman-Review",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXNTSDVaNE1Gc1I0STI5LU9FNlVWemloRGtncm0zTjV0SEFmM0J3MzBUREh1TlpZS1VGdDBCakw1dy1GU2VEcFpNQnVlUjFIUkNrQ1NFeEpibkxLZ2dIajZDZU9HQVEyUUd5cnJ6cmYza05GRmxYUXlQWG9WMmx5a243cXRubE9QVGVzaDU3ZGtPZUhpb19V?oc=5",
-      "summary": "25,000 Kaiser nurses plan short strike over AI The Spokesman-Review",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "The Spokesman-Review",
-      "publisher_url": "https://www.spokesman.com",
-      "country": "US",
-      "published_at": "2026-12-13T04:07:22Z",
-      "lang": "en",
-      "t": "25 000名Kaiser护士计划对大赦国际进行短时间罢工----发言人评论",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "Hanford Sentinel",
-        "The Mercury News",
-        "The Press Democrat",
-        "The Spokesman-Review"
-      ],
-      "articles": [
-        {
-          "title": "25,000 Kaiser nurses plan short strike over AI - The Spokesman-Review",
-          "t": "25 000名Kaiser护士计划对大赦国际进行短时间罢工----发言人评论",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXNTSDVaNE1Gc1I0STI5LU9FNlVWemloRGtncm0zTjV0SEFmM0J3MzBUREh1TlpZS1VGdDBCakw1dy1GU2VEcFpNQnVlUjFIUkNrQ1NFeEpibkxLZ2dIajZDZU9HQVEyUUd5cnJ6cmYza05GRmxYUXlQWG9WMmx5a243cXRubE9QVGVzaDU3ZGtPZUhpb19V?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.spokesman.com",
-          "published_at": "2026-12-13T04:07:22Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Spokesman-Review"
-        },
-        {
-          "title": "25,000 Kaiser nurses plan short strike over AI - Hanford Sentinel",
-          "t": "25 000名Kaiser护士计划对AI进行短期罢工 - 汉福德哨兵",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVJxTnVMMWhGdVlhYURMYVRvemxHQ19JZXBZMno1OTNNU3U5X19KMnhSejByRDZsalk1MjZJd1Q5c1k1Nkt6YktsYlBRSjYzMVpISm1YakZfa01qXzZlTTNZN19McVhwS05NMnlfWHBHX01ZZlRhS1RHQ0xlZlpvYUdTQWN2S0NJOGlFcDlhZG9qRXdSdm5QM2JlYzh6azB2S0V5RzJJNHB5bzZGNkZ6cDZOc3JTSlZnVUVlWjBPZU5yelpUcE51cEExaUtmdTRkSnRLU9IB2gFBVV95cUxPVTl4QVJLenpmRVk3anJfSENkSzJOdnpIZWZfZlNCYWJNV0lMaEx0RDZ1OEt4MEF5TVBmd25lNndMWmVpNlJPV1RlbzBWSnZLWkFjZ0ZNYjkxRUlscGQzYm1jSXgydlVfY0VfQ3dhY3JOc2tYUU1DNW0wRGNMcUItUVBGcFpVRG1oNEx5dGw5S3h1ajJJS3M4Tzg3b3ZNZlRMbkMyYUhvc19QMVpVYXVYRHBSXzVCVTA2YVQ5amM4TVMwcUdNQmg2TmhtV3ZoUXZrLU4xUDJmWUdKZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://hanfordsentinel.com",
-          "published_at": "2026-12-13T00:07:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Hanford Sentinel"
-        },
-        {
-          "title": "25,000 Kaiser nurses plan short strike over AI - The Press Democrat",
-          "t": "25 000名Kaiser护士计划对AI进行短期罢工-新闻民主党人",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzYwWS1JYTRiM1hlRDFmbjc3Xzd2RHFjaldVQ1k4SVgyenNDUG5LTzRKNnhlNVEzTEMzQVdaTjc2bVBoclVILUYyZnFtVzFGMEhhcThXTjU0eHBWTnNuYWFMUXQyMC1tSk9idDd4NzNJVTlKVHN4NVdIWlZKSHVHdWU0b0dSWVFPbENSeXVoVGM?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.pressdemocrat.com",
-          "published_at": "2026-12-12T22:03:12Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Press Democrat"
-        },
-        {
-          "title": "25,000 Kaiser nurses plan short strike over AI - The Mercury News",
-          "t": "25 000名Kaiser护士计划对AI进行短时间罢工-水星新闻",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFZGeUotaWZqbUFYTFFGZHRrbFJqSEcyazRudlBWdjlGS3l1VjlRQTZqejRYSnMtNHhXTTYwVnVlN3RaVDFJUkN0bm4ySUpuM3ZyVWMtV0xoSUVKa0l6SzU1dnJORlVPS0hoamtQLUtCMDJvZUE2WFM1TnJBRGJILW1vTWJzcEhjWW1WTzB3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.mercurynews.com",
-          "published_at": "2026-12-12T19:02:08Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Mercury News"
-        }
-      ],
-      "id": "2026-12-13-a2640ce18cf86afa6898",
-      "detail_path": "data/events/2026-12-13.json",
-      "first_seen_at": "2026-12-12T23:01:22Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
-      "first_published_at": "2026-12-12T19:02:08Z",
-      "latest_published_at": "2026-12-13T04:07:22Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 6
+      "rank": 4
     },
     {
       "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -583,12 +422,12 @@
       "id": "2026-12-13-886c3764e44d902c734e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T21:46:10Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-12T21:15:46Z",
       "latest_published_at": "2026-12-12T21:53:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 5
     },
     {
       "title": "【米男子ゴルフ】石川遼は５９位で最終日へ…米ツアー切符まで８打差 金谷拓実１７位、香妻陣一朗４０位 最終予選会 - Yahoo!ニュース",
@@ -674,11 +513,170 @@
       "id": "2026-12-13-99e0144943075cd2b0e8",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:31:13Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-12T22:25:03Z",
       "latest_published_at": "2026-12-13T00:52:02Z",
       "total_article_count": 5,
       "total_source_count": 3,
+      "rank": 6
+    },
+    {
+      "title": "塞尔维亚军工厂爆炸事故遇难人数升至14人 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2t5TXhLUFNRZFlEY3BzRnZ4ejNxNnN6bGxwRDlBVHRBMWMtOFBoTUg0T1BZVkpxUEZzbm1UME9wYjY2Ml9kOHl4NG1UdW9SaHhzRzhKZmhleUU0UDdtSUlEWThzVnF2RW1qVWFHSjV4U2xtS3BkR1RiMkJwUkNZcXdoN21tTVAwZTVUWjd0c0Myc3lzXzhoQTFn?oc=5",
+      "summary": "塞尔维亚军工厂爆炸事故遇难人数升至14人 新华网客户端 塞尔维亚大爆炸死亡人数上升至13人，20多中国公民受伤，当局不排除蓄意破坏 美国之音 塞尔维亚军工厂爆炸事故现场正趋于稳定_7x24快讯_新浪财经 手机新浪网 记者手记丨灯亮着，救助的脚步没有停下 新华网 突发 | 塞尔维亚军工厂爆炸，14名中国公民受波！武契奇发声！ ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-13T18:37:58Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 4,
+      "sources": [
+        "央广网",
+        "新华网客户端",
+        "紫牛新闻"
+      ],
+      "articles": [
+        {
+          "title": "塞尔维亚军工厂爆炸事故遇难人数升至14人 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2t5TXhLUFNRZFlEY3BzRnZ4ejNxNnN6bGxwRDlBVHRBMWMtOFBoTUg0T1BZVkpxUEZzbm1UME9wYjY2Ml9kOHl4NG1UdW9SaHhzRzhKZmhleUU0UDdtSUlEWThzVnF2RW1qVWFHSjV4U2xtS3BkR1RiMkJwUkNZcXdoN21tTVAwZTVUWjd0c0Myc3lzXzhoQTFn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-13T18:37:58Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "塞尔维亚军工厂爆炸事故死亡人数升至13人 - 紫牛新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mS2VKYnVZajZKLVdLZ0VUa3RuTUlCaE10bUNZSUZaVnR6SGJOdVdHd0x6SlZhMTEyaFZQNjFoLXpNcEpFU05GUHhSNGxnTkRFeGExemJRWHVKWm9aalk1ZTduSjdOWjB5QVE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.yzwb.net",
+          "published_at": "2026-12-13T13:27:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "紫牛新闻"
+        },
+        {
+          "title": "塞尔维亚军工厂爆炸事故死亡人数升至13人 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uTTJPM29CZTBBVXFKYUJFYllnbjhtem5GcWpYc0xhOHFLOXRDdHZHRnVzQkJVNkhiUFpSdTBYeW5FbG00V3o5bkN5bGYwLUYzOGE2ZUVvcUtkanFYUHJPSFR2MVJfQXY1?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cnr.cn",
+          "published_at": "2026-12-13T10:36:38Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央广网"
+        },
+        {
+          "title": "塞尔维亚军工厂爆炸事故死亡人数升至13人 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXFQVkd4VDBNQWFlR1k5VmVCMkxtejlMdTBVQ1VrQ2pfSWxjZVpNOUZNaWJTMzEwWEU2QjBONnN6a0RIS2pPUjFNTDgtTGMxZDZodFJnT1BKUFZCQlVGTk9HbTZwSi1jSDNody10dUVxanY3QkNjV2hyVi02aVBaYVZ6enJaemxQODFCV1FkeDVzY0haVkJ6VGlR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-13T10:31:53Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-14-fbe46a00ce8fb152f110",
+      "detail_path": "data/events/2026-12-14.json",
+      "first_seen_at": "2026-12-13T17:31:21Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
+      "first_published_at": "2026-12-13T10:31:53Z",
+      "latest_published_at": "2026-12-13T18:37:58Z",
+      "total_article_count": 4,
+      "total_source_count": 3,
+      "rank": 7
+    },
+    {
+      "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+      "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+      "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade kil",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-13T17:15:15Z",
+      "lang": "en",
+      "t": "塞尔维亚在爆炸工厂发生致命爆炸后开始三天哀悼。",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Euronews.com",
+        "The Guardian",
+        "© Djordje Kostic, AFP"
+      ],
+      "articles": [
+        {
+          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+          "t": "塞尔维亚在爆炸工厂发生致命爆炸后开始三天哀悼。",
+          "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-13T17:15:15Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Serbia begins national mourning after deadly factory blast - Euronews.com",
+          "t": "塞尔维亚在致命工厂爆炸后开始全国哀悼-Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRE4tMEdkYTROc0E3MjFRcHRWck9jVElWQnE5Z085Um5TV3BCM0UtQWVhSERVbTYxcHRvcy1iTktMQjZrZVRQWE1DYXBQUmh1alZhaEVYTC1pSjBkNFVpMjhJYjdramZCcFVoYi1GcElDNlNUTDJmNEZ5YWo4U2JDcjB0ZHdFV242QXBkaG50S2xTMXNEbE9Lakln?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.euronews.com",
+          "published_at": "2026-12-13T06:52:37Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Euronews.com"
+        },
+        {
+          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+          "t": "塞尔维亚在致命炸药爆炸后开始三天的全国哀悼",
+          "link": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-13T06:36:24Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+          "t": "塞尔维亚在致命炸药爆炸后开始三天的全国哀悼",
+          "link": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+          "source": "France 24 English",
+          "publisher_url": "https://s.france24.com/media/display/7b5d76c0-f610-11f1-b346-efe0e62d6892/w:1024/p:16x9/fef9edde9f7dcdd287751e042823c410969e498f.jpg",
+          "published_at": "2026-12-13T01:39:28Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "© Djordje Kostic, AFP"
+        }
+      ],
+      "id": "2026-12-13-9c53fa00d9cb82a89539",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-13T13:01:21Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
+      "first_published_at": "2026-12-13T01:39:28Z",
+      "latest_published_at": "2026-12-13T17:15:15Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
       "rank": 8
     },
     {
@@ -741,7 +739,7 @@
       "id": "2026-12-14-5108cf931c2137493162",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T17:46:03Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T15:48:00Z",
       "latest_published_at": "2026-12-13T16:08:42Z",
       "total_article_count": 3,
@@ -751,7 +749,7 @@
     {
       "title": "\"Ein Colt für alle Fälle\"-Star Lee Majors ist tot - tagesschau.de",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzQWc2LUhvOTczY1ZiOUZNcF9LQUUxNno5UGx6Y0Jtb0Fic01YSjhnMkdJaWdzMDV2Z2JVY3RJaHZTV0tvekhXUjkyZWlTZWJIRUQ5Q09kMnBLTU1wcFF2QWU1MG45RmpULUdvbzVBYw?oc=5",
-      "summary": "\"Ein Colt für alle Fälle\"-Star Lee Majors ist tot tagesschau.de Lee Majors ist tot: Die Karriere des »Sechs-Millionen-Dollar-Mann« in Bildern Spiegel „Colt Seavers“-Star Lee Majors ist tot BILD US-Schauspieler und Action-Star Lee Majors ist tot n-tv.de \"Ein Colt für alle Fälle\": ",
+      "summary": "\"Ein Colt für alle Fälle\"-Star Lee Majors ist tot tagesschau.de Lee Majors: US-Schauspieler Lee Majors ist tot DIE ZEIT Lee Majors: Er war der Colt für alle Fälle – US-Schauspieler mit 87 Jahren gestorben Spiegel US-Schauspieler und Action-Star Lee Majors ist tot n-tv.de \"Ein Col",
       "source": "Google News 德国",
       "category": "头条",
       "publisher": "tagesschau.de",
@@ -808,7 +806,7 @@
       "id": "2026-12-14-09eab2626190e121ce4d",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T16:46:03Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T14:26:25Z",
       "latest_published_at": "2026-12-13T15:50:00Z",
       "total_article_count": 3,
@@ -875,79 +873,12 @@
       "id": "2026-12-14-1490f712d2fd03efa83f",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T13:28:00Z",
       "latest_published_at": "2026-12-13T13:40:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 11
-    },
-    {
-      "title": "塞尔维亚军工厂爆炸事故死亡人数升至13人 - 紫牛新闻",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mS2VKYnVZajZKLVdLZ0VUa3RuTUlCaE10bUNZSUZaVnR6SGJOdVdHd0x6SlZhMTEyaFZQNjFoLXpNcEpFU05GUHhSNGxnTkRFeGExemJRWHVKWm9aalk1ZTduSjdOWjB5QVE?oc=5",
-      "summary": "塞尔维亚军工厂爆炸事故死亡人数升至13人 紫牛新闻 中方亲历者还原塞尔维亚军工厂爆炸 凤凰网 记者手记丨灯亮着，救助的脚步没有停下 新华网 河南一越野车碾过玉料摊摊主未索赔：与人为善就是与自己为善 新浪财经_金融信息服务商 塞尔维亚军工厂爆炸已致11人死亡，总统竞选活动宣布暂停 ThePaper.cn",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "紫牛新闻",
-      "publisher_url": "https://www.yzwb.net",
-      "country": "CN",
-      "published_at": "2026-12-13T13:27:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "央广网",
-        "新华网客户端",
-        "紫牛新闻"
-      ],
-      "articles": [
-        {
-          "title": "塞尔维亚军工厂爆炸事故死亡人数升至13人 - 紫牛新闻",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mS2VKYnVZajZKLVdLZ0VUa3RuTUlCaE10bUNZSUZaVnR6SGJOdVdHd0x6SlZhMTEyaFZQNjFoLXpNcEpFU05GUHhSNGxnTkRFeGExemJRWHVKWm9aalk1ZTduSjdOWjB5QVE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.yzwb.net",
-          "published_at": "2026-12-13T13:27:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "紫牛新闻"
-        },
-        {
-          "title": "塞尔维亚军工厂爆炸事故死亡人数升至13人 - 央广网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uTTJPM29CZTBBVXFKYUJFYllnbjhtem5GcWpYc0xhOHFLOXRDdHZHRnVzQkJVNkhiUFpSdTBYeW5FbG00V3o5bkN5bGYwLUYzOGE2ZUVvcUtkanFYUHJPSFR2MVJfQXY1?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.cnr.cn",
-          "published_at": "2026-12-13T10:36:38Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "央广网"
-        },
-        {
-          "title": "塞尔维亚军工厂爆炸事故死亡人数升至13人 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXFQVkd4VDBNQWFlR1k5VmVCMkxtejlMdTBVQ1VrQ2pfSWxjZVpNOUZNaWJTMzEwWEU2QjBONnN6a0RIS2pPUjFNTDgtTGMxZDZodFJnT1BKUFZCQlVGTk9HbTZwSi1jSDNody10dUVxanY3QkNjV2hyVi02aVBaYVZ6enJaemxQODFCV1FkeDVzY0haVkJ6VGlR?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-13T10:31:53Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        }
-      ],
-      "id": "2026-12-14-fbe46a00ce8fb152f110",
-      "detail_path": "data/events/2026-12-14.json",
-      "first_seen_at": "2026-12-13T17:31:21Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
-      "first_published_at": "2026-12-13T10:31:53Z",
-      "latest_published_at": "2026-12-13T13:27:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 12
     },
     {
       "title": "普京称“萨尔马特”导弹系统已投入战斗值班 - 大河财立方",
@@ -1009,12 +940,12 @@
       "id": "2026-12-13-b41e519462eeac9a4572",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T12:46:11Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T08:38:57Z",
       "latest_published_at": "2026-12-13T11:29:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "刘圣书/谭宁夺得世界羽联巡回赛总决赛女双冠军 - 新华网客户端",
@@ -1076,12 +1007,12 @@
       "id": "2026-12-13-068f4e69f1684d8f842e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:01:29Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T09:45:26Z",
       "latest_published_at": "2026-12-13T11:07:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "雨雪冰冻来袭，交通运输部调度重点地区强化主动防御 - 中国科技网",
@@ -1143,12 +1074,12 @@
       "id": "2026-12-13-42f190be0a217b3ddaa7",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:16:07Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T07:37:56Z",
       "latest_published_at": "2026-12-13T09:59:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
@@ -1210,12 +1141,12 @@
       "id": "2026-12-14-1cdf827244e52ed62b48",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T07:27:01Z",
       "latest_published_at": "2026-12-13T07:47:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军 - 新华网客户端",
@@ -1277,12 +1208,12 @@
       "id": "2026-12-13-e00fbb479533e369c29e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T08:46:07Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T07:06:01Z",
       "latest_published_at": "2026-12-13T07:21:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "也门胡塞武装称袭击沙特多个目标并造成军方人员伤亡 - 新华网",
@@ -1344,12 +1275,12 @@
       "id": "2026-12-13-855f4e17f43762775ce8",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:46:15Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T07:14:19Z",
       "latest_published_at": "2026-12-13T07:20:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "特朗普称普京将以视频方式出席G20峰会 - 中国评论",
@@ -1423,12 +1354,12 @@
       "id": "2026-12-13-d4b07b8fd3c210d270ef",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T07:01:22Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T01:44:20Z",
       "latest_published_at": "2026-12-13T07:18:13Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "Israelis hold rival rallies for and against Eisenkot",
@@ -1491,11 +1422,90 @@
       "id": "2026-12-13-684ba63ffdfdd28545cb",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T07:31:19Z",
-      "last_ranked_at": "2026-12-13T19:01:36Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
       "first_published_at": "2026-12-13T00:28:53Z",
       "latest_published_at": "2026-12-13T06:43:19Z",
       "total_article_count": 3,
       "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "25,000 Kaiser nurses plan short strike over AI - The Spokesman-Review",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXNTSDVaNE1Gc1I0STI5LU9FNlVWemloRGtncm0zTjV0SEFmM0J3MzBUREh1TlpZS1VGdDBCakw1dy1GU2VEcFpNQnVlUjFIUkNrQ1NFeEpibkxLZ2dIajZDZU9HQVEyUUd5cnJ6cmYza05GRmxYUXlQWG9WMmx5a243cXRubE9QVGVzaDU3ZGtPZUhpb19V?oc=5",
+      "summary": "25,000 Kaiser nurses plan short strike over AI The Spokesman-Review",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Spokesman-Review",
+      "publisher_url": "https://www.spokesman.com",
+      "country": "US",
+      "published_at": "2026-12-13T04:07:22Z",
+      "lang": "en",
+      "t": "25 000名Kaiser护士计划对大赦国际进行短时间罢工----发言人评论",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Hanford Sentinel",
+        "The Press Democrat",
+        "The Spokesman-Review"
+      ],
+      "articles": [
+        {
+          "title": "25,000 Kaiser nurses plan short strike over AI - The Spokesman-Review",
+          "t": "25 000名Kaiser护士计划对大赦国际进行短时间罢工----发言人评论",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXNTSDVaNE1Gc1I0STI5LU9FNlVWemloRGtncm0zTjV0SEFmM0J3MzBUREh1TlpZS1VGdDBCakw1dy1GU2VEcFpNQnVlUjFIUkNrQ1NFeEpibkxLZ2dIajZDZU9HQVEyUUd5cnJ6cmYza05GRmxYUXlQWG9WMmx5a243cXRubE9QVGVzaDU3ZGtPZUhpb19V?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.spokesman.com",
+          "published_at": "2026-12-13T04:07:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Spokesman-Review"
+        },
+        {
+          "title": "25,000 Kaiser nurses plan short strike over AI - Hanford Sentinel",
+          "t": "25 000名Kaiser护士计划对AI进行短期罢工 - 汉福德哨兵",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVJxTnVMMWhGdVlhYURMYVRvemxHQ19JZXBZMno1OTNNU3U5X19KMnhSejByRDZsalk1MjZJd1Q5c1k1Nkt6YktsYlBRSjYzMVpISm1YakZfa01qXzZlTTNZN19McVhwS05NMnlfWHBHX01ZZlRhS1RHQ0xlZlpvYUdTQWN2S0NJOGlFcDlhZG9qRXdSdm5QM2JlYzh6azB2S0V5RzJJNHB5bzZGNkZ6cDZOc3JTSlZnVUVlWjBPZU5yelpUcE51cEExaUtmdTRkSnRLU9IB2gFBVV95cUxPVTl4QVJLenpmRVk3anJfSENkSzJOdnpIZWZfZlNCYWJNV0lMaEx0RDZ1OEt4MEF5TVBmd25lNndMWmVpNlJPV1RlbzBWSnZLWkFjZ0ZNYjkxRUlscGQzYm1jSXgydlVfY0VfQ3dhY3JOc2tYUU1DNW0wRGNMcUItUVBGcFpVRG1oNEx5dGw5S3h1ajJJS3M4Tzg3b3ZNZlRMbkMyYUhvc19QMVpVYXVYRHBSXzVCVTA2YVQ5amM4TVMwcUdNQmg2TmhtV3ZoUXZrLU4xUDJmWUdKZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://hanfordsentinel.com",
+          "published_at": "2026-12-13T00:07:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Hanford Sentinel"
+        },
+        {
+          "title": "25,000 Kaiser nurses plan short strike over AI - The Press Democrat",
+          "t": "25 000名Kaiser护士计划对AI进行短期罢工-新闻民主党人",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzYwWS1JYTRiM1hlRDFmbjc3Xzd2RHFjaldVQ1k4SVgyenNDUG5LTzRKNnhlNVEzTEMzQVdaTjc2bVBoclVILUYyZnFtVzFGMEhhcThXTjU0eHBWTnNuYWFMUXQyMC1tSk9idDd4NzNJVTlKVHN4NVdIWlZKSHVHdWU0b0dSWVFPbENSeXVoVGM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pressdemocrat.com",
+          "published_at": "2026-12-12T22:03:12Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Press Democrat"
+        },
+        {
+          "title": "25,000 Kaiser nurses plan short strike over AI - The Mercury News",
+          "t": "25 000名Kaiser护士计划对AI进行短时间罢工-水星新闻",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFZGeUotaWZqbUFYTFFGZHRrbFJqSEcyazRudlBWdjlGS3l1VjlRQTZqejRYSnMtNHhXTTYwVnVlN3RaVDFJUkN0bm4ySUpuM3ZyVWMtV0xoSUVKa0l6SzU1dnJORlVPS0hoamtQLUtCMDJvZUE2WFM1TnJBRGJILW1vTWJzcEhjWW1WTzB3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mercurynews.com",
+          "published_at": "2026-12-12T19:02:08Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Mercury News"
+        }
+      ],
+      "id": "2026-12-13-a2640ce18cf86afa6898",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-12T23:01:22Z",
+      "last_ranked_at": "2026-12-13T19:16:21Z",
+      "first_published_at": "2026-12-12T19:02:08Z",
+      "latest_published_at": "2026-12-13T04:07:22Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
       "rank": 20
     }
   ]
