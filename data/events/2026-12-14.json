@@ -62,7 +62,7 @@
       "id": "2026-12-14-09eab2626190e121ce4d",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T16:46:03Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T14:26:25Z",
       "latest_published_at": "2026-12-13T15:50:00Z",
       "total_article_count": 3,
@@ -141,7 +141,7 @@
       "id": "2026-12-14-fbe46a00ce8fb152f110",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T17:31:21Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T10:31:53Z",
       "latest_published_at": "2026-12-13T18:37:58Z",
       "total_article_count": 4,
@@ -208,7 +208,7 @@
       "id": "2026-12-14-5108cf931c2137493162",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T17:46:03Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T15:48:00Z",
       "latest_published_at": "2026-12-13T16:08:42Z",
       "total_article_count": 3,
@@ -275,7 +275,7 @@
       "id": "2026-12-14-1490f712d2fd03efa83f",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T13:28:00Z",
       "latest_published_at": "2026-12-13T13:40:22Z",
       "total_article_count": 3,
@@ -294,9 +294,10 @@
       "published_at": "2026-12-13T07:47:56Z",
       "lang": "en",
       "t": "SpaceX, Anthropic, 或 Nvidia: 2027年度最佳人工智能股票(AI)? - 环球邮报",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "AOL.com",
         "Nasdaq",
         "The Globe and Mail",
         "The Motley Fool",
@@ -314,6 +315,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - AOL.com",
+          "t": "SpaceX, Anthropic, or Nvidia: 2027年度最佳人工智能(AI)股票是哪些? - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM25ZWFZSS29IeTJyQXA4SFhqcHpNZTRSMGRJRWs5NUlVMmEtd1JNUFc1WjlIREhnM3RDN2ZwbUdOci04aGpfLUJFenJUWTNibEdxX1F3MEptcDd6NGUzcW9NVy0wNk9zRUJnVXhzV3hKbzdrMno5R0h5N2o5RVRrSm5BWUpBcnRtMS1j?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-13T07:47:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
         },
         {
           "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
@@ -355,12 +368,12 @@
       "id": "2026-12-14-1cdf827244e52ed62b48",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T07:27:01Z",
       "latest_published_at": "2026-12-13T07:47:56Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 6
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 2
     },
     "2026-12-14-c1ee93183ab5b227727c": {
       "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks. - Yahoo Finance",
@@ -422,7 +435,7 @@
       "id": "2026-12-14-c1ee93183ab5b227727c",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T18:30:02Z",
       "latest_published_at": "2026-12-13T18:50:02Z",
       "total_article_count": 3,
@@ -502,12 +515,12 @@
       "id": "2026-12-14-d967956b856fb1b43425",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T18:31:03Z",
       "latest_published_at": "2026-12-13T18:34:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-14-2d72c99e838aa43c5bf9": {
       "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -569,7 +582,7 @@
       "id": "2026-12-14-2d72c99e838aa43c5bf9",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T16:13:41Z",
       "latest_published_at": "2026-12-13T16:35:51Z",
       "total_article_count": 3,
@@ -661,13 +674,13 @@
       "id": "2026-12-14-f45023d0daea3f5611b8",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:46:19Z",
-      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "last_ranked_at": "2026-12-13T20:46:08Z",
       "first_published_at": "2026-12-13T02:31:22Z",
       "latest_published_at": "2026-12-13T19:12:34Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     }
   },
-  "updated_at": "2026-12-13T20:31:18Z"
+  "updated_at": "2026-12-13T20:46:08Z"
 }
