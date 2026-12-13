@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:16:12Z",
+  "updated_at": "2026-12-13T20:31:18Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,7 +89,7 @@
       "id": "2026-12-13-c7c8badb4eab2aba7aa4",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:01:29Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T08:25:00Z",
       "latest_published_at": "2026-12-13T09:17:02Z",
       "total_article_count": 5,
@@ -182,7 +182,7 @@
       "id": "2026-12-13-ec26a394c908b1525881",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T08:46:07Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T05:48:27Z",
       "latest_published_at": "2026-12-13T06:35:54Z",
       "total_article_count": 5,
@@ -202,7 +202,7 @@
       "lang": "zh",
       "t": "",
       "source_count": 4,
-      "article_count": 4,
+      "article_count": 5,
       "sources": [
         "中华人民共和国国防部",
         "新华报业网",
@@ -221,6 +221,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "新华网客户端"
+        },
+        {
+          "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFhyaVVqSzhDdlRTR2FkWElBYjlraEJTLUlOS2t1azhyWFFLSTZycVpTdHpRMU82c3NQd280Tnc3NTBDTUxRRzg5dFNQYlBBY2ZQX2tuQ2N1OGhaYk1ZM0dERThxaTVIdkVBVVJoZGZwMUM0SVdJaGZnbHFhSVhTS2ZGakpORWpxZmtrRUVR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-13T19:08:39Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
         },
         {
           "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会 - 新华报业网",
@@ -262,10 +274,10 @@
       "id": "2026-12-14-f45023d0daea3f5611b8",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:46:19Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T02:31:22Z",
       "latest_published_at": "2026-12-13T19:12:34Z",
-      "total_article_count": 4,
+      "total_article_count": 5,
       "total_source_count": 4,
       "rank": 3
     },
@@ -342,7 +354,7 @@
       "id": "2026-12-14-d967956b856fb1b43425",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T18:31:03Z",
       "latest_published_at": "2026-12-13T18:34:02Z",
       "total_article_count": 4,
@@ -422,12 +434,92 @@
       "id": "2026-12-13-3da1dee0bdf70c8d3924",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T14:46:18Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T14:04:00Z",
       "latest_published_at": "2026-12-13T14:04:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 5
+    },
+    {
+      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNd2J5bl8wX0ZyLXVsNFU1U3hZTnpxd2U4STlxVXd0emdFUjA4YldNcVVodGV0enkzbEVkQ3VfaWZzdE5IZUg4Nm5kY1FPVmNDQjd3NkVhMnRUX3hhMVBybEcwamhYMWZ1RkdZQThsamJXVGpfYkg2aXNHVW9rV2I4TExIMGNSMlZ6eXl4Nnh1bVdudTNFWXgzN2ZYWXczZjZjdEx3dnE1cjhJN3VkQm94WERodi05MFl0U3Y0MnNZb2VVak94cHBqYS03dVJtazdFYUdwUVA1V1RidS1zd0pLUko5SWZ2VFQzYW1UTnNGNXFCOHA0bHZIang0Qk9pd3pxeHJSY3RDZmNVWDA?oc=5",
+      "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-13T07:47:56Z",
+      "lang": "en",
+      "t": "SpaceX, Anthropic, 或 Nvidia: 2027年度最佳人工智能股票(AI)? - 环球邮报",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Nasdaq",
+        "The Globe and Mail",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Globe and Mail",
+          "t": "SpaceX, Anthropic, 或 Nvidia: 2027年度最佳人工智能股票(AI)? - 环球邮报",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNd2J5bl8wX0ZyLXVsNFU1U3hZTnpxd2U4STlxVXd0emdFUjA4YldNcVVodGV0enkzbEVkQ3VfaWZzdE5IZUg4Nm5kY1FPVmNDQjd3NkVhMnRUX3hhMVBybEcwamhYMWZ1RkdZQThsamJXVGpfYkg2aXNHVW9rV2I4TExIMGNSMlZ6eXl4Nnh1bVdudTNFWXgzN2ZYWXczZjZjdEx3dnE1cjhJN3VkQm94WERodi05MFl0U3Y0MnNZb2VVak94cHBqYS03dVJtazdFYUdwUVA1V1RidS1zd0pLUko5SWZ2VFQzYW1UTnNGNXFCOHA0bHZIang0Qk9pd3pxeHJSY3RDZmNVWDA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-13T07:47:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
+          "t": "SpaceX, Anthropic, or Nvidia: 2027年度最佳人工智能股票是什么? - 雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-13T07:47:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Nasdaq",
+          "t": "SpaceX、Anthropic或Nvidia:2027年最佳人工智能股票是什么?",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDJVVWJOemtRc1BCRTlIRXhDQXNtSTkzdDUzdVV1TVhyazNYanhEa3dsNUJkSEo5eVMxUWZoeDdLdjZ5aUJ4T0lLUFZfWjlsMUdPVTdncUhQbmtkYkE5U3N3b1N3bEJCdjVaR2hiM2xtVElpMFFuUFZHRE9BeWR3enlnQ0lIcU44cGJGRllNQWladTBsVlZfMm1uQ2h4NVNlbkRDYVpDWGZrT0otQXcyeQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-13T07:47:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
+          "t": "SpaceX, Anthropic, or Nvidia: 2027年最佳人工智能股票是哪一种? - Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-13T07:27:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-14-1cdf827244e52ed62b48",
+      "detail_path": "data/events/2026-12-14.json",
+      "first_seen_at": "2026-12-13T18:31:26Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
+      "first_published_at": "2026-12-13T07:27:01Z",
+      "latest_published_at": "2026-12-13T07:47:56Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 6
     },
     {
       "title": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力 - 新蓝网",
@@ -502,12 +594,12 @@
       "id": "2026-12-13-ceb7eff15b73f88ae5e2",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T07:16:10Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T03:07:31Z",
       "latest_published_at": "2026-12-13T04:33:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -582,12 +674,12 @@
       "id": "2026-12-13-886c3764e44d902c734e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T21:46:10Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-12T21:15:46Z",
       "latest_published_at": "2026-12-12T21:53:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "【米男子ゴルフ】石川遼は５９位で最終日へ…米ツアー切符まで８打差 金谷拓実１７位、香妻陣一朗４０位 最終予選会 - Yahoo!ニュース",
@@ -673,12 +765,12 @@
       "id": "2026-12-13-99e0144943075cd2b0e8",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:31:13Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-12T22:25:03Z",
       "latest_published_at": "2026-12-13T00:52:02Z",
       "total_article_count": 5,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "塞尔维亚军工厂爆炸事故遇难人数升至14人 - 新华网客户端",
@@ -752,12 +844,12 @@
       "id": "2026-12-14-fbe46a00ce8fb152f110",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T17:31:21Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T10:31:53Z",
       "latest_published_at": "2026-12-13T18:37:58Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks. - Yahoo Finance",
@@ -819,17 +911,17 @@
       "id": "2026-12-14-c1ee93183ab5b227727c",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T18:30:02Z",
       "latest_published_at": "2026-12-13T18:50:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Serbia mourns as factory explosions death toll rises to 13 - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkxGdXQzYWRwenF3d3pCNEVESDE3d25ZSFhUczZyOGJtYzlGc0RPWE9VZElFNTR0SDViWDcwaVprNjlGcDNyM0Q4U1U4VVkwbGN1OHlVRGwyV3VaeDgtZ3Z3TlQ0SURDS202WWZhYUtMQ0xaZkpvdm0zeUdibnVGd3BRYl83cVNJdjB4LU95RVIzTlNpaDhYc0ZwVEFMSktTcnfSAacBQVVfeXFMT1lBMXNXWm9wYnZpQThBQWtMZmcwNFo4cGphSUtsTDl0ZDZfTGJUNUVMaW5RaXF4SDEtTEVQUDJxUmlmRUg4blg4ZWNNZWN0VDREMXgwcGJ5OE1XVDYwVlJZWnplZWlwc0VScWtzcExPNkxGQTJudzZBdVBEaDVxNWRkSlBaSzd1T1lEczQ2OHBOT3BVeEtwUExrZzlxT1dfWkp3dUIwZHc?oc=5",
-      "summary": "Serbia mourns as factory explosions death toll rises to 13 Al Jazeera Serbia explosion: Factory blast site 'gradually' stabilising but cause not confirmed, says interim president BBC Serbia begins three days of mourning after deadly blast at explosives factory The Guardian Prva I",
+      "summary": "Serbia mourns as factory explosions death toll rises to 13 Al Jazeera Serbia explosion: Factory blast site 'gradually' stabilising but cause not confirmed, says interim president BBC ‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror Al Jazeera Serbia beg",
       "source": "Google News 印度",
       "category": "头条",
       "publisher": "Al Jazeera",
@@ -898,12 +990,12 @@
       "id": "2026-12-13-0c373ae06614a20aa5fd",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T14:01:32Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T12:25:50Z",
       "latest_published_at": "2026-12-13T17:48:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
@@ -978,12 +1070,12 @@
       "id": "2026-12-13-9c53fa00d9cb82a89539",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T13:01:21Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T01:39:28Z",
       "latest_published_at": "2026-12-13T17:15:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -1045,12 +1137,12 @@
       "id": "2026-12-14-2d72c99e838aa43c5bf9",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T16:13:41Z",
       "latest_published_at": "2026-12-13T16:35:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Goldman Sachs May Hire 10% Fewer Junior Bankers. Its President Says AI Agents ‘Will Be Our Robots’ - The Globe and Mail",
@@ -1112,12 +1204,12 @@
       "id": "2026-12-14-5108cf931c2137493162",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T17:46:03Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T15:48:00Z",
       "latest_published_at": "2026-12-13T16:08:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "\"Ein Colt für alle Fälle\"-Star Lee Majors ist tot - tagesschau.de",
@@ -1179,12 +1271,12 @@
       "id": "2026-12-14-09eab2626190e121ce4d",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T16:46:03Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T14:26:25Z",
       "latest_published_at": "2026-12-13T15:50:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "孙颖莎夺得WTT总决赛女单冠军，王艺迪获亚军 - ThePaper.cn",
@@ -1246,12 +1338,12 @@
       "id": "2026-12-14-1490f712d2fd03efa83f",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T13:28:00Z",
       "latest_published_at": "2026-12-13T13:40:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "普京称“萨尔马特”导弹系统已投入战斗值班 - 大河财立方",
@@ -1313,12 +1405,12 @@
       "id": "2026-12-13-b41e519462eeac9a4572",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T12:46:11Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T08:38:57Z",
       "latest_published_at": "2026-12-13T11:29:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "刘圣书/谭宁夺得世界羽联巡回赛总决赛女双冠军 - 新华网客户端",
@@ -1380,12 +1472,12 @@
       "id": "2026-12-13-068f4e69f1684d8f842e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:01:29Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T09:45:26Z",
       "latest_published_at": "2026-12-13T11:07:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "雨雪冰冻来袭，交通运输部调度重点地区强化主动防御 - 中国科技网",
@@ -1447,76 +1539,9 @@
       "id": "2026-12-13-42f190be0a217b3ddaa7",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:16:07Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
+      "last_ranked_at": "2026-12-13T20:31:18Z",
       "first_published_at": "2026-12-13T07:37:56Z",
       "latest_published_at": "2026-12-13T09:59:20Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
-      "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? Yahoo Finance",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Yahoo Finance",
-      "publisher_url": "https://finance.yahoo.com",
-      "country": "US",
-      "published_at": "2026-12-13T07:47:00Z",
-      "lang": "en",
-      "t": "SpaceX, Anthropic, or Nvidia: 2027年度最佳人工智能股票是什么? - 雅虎金融",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Nasdaq",
-        "The Motley Fool",
-        "Yahoo Finance"
-      ],
-      "articles": [
-        {
-          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
-          "t": "SpaceX, Anthropic, or Nvidia: 2027年度最佳人工智能股票是什么? - 雅虎金融",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
-          "published_at": "2026-12-13T07:47:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Nasdaq",
-          "t": "SpaceX、Anthropic或Nvidia:2027年最佳人工智能股票是什么?",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDJVVWJOemtRc1BCRTlIRXhDQXNtSTkzdDUzdVV1TVhyazNYanhEa3dsNUJkSEo5eVMxUWZoeDdLdjZ5aUJ4T0lLUFZfWjlsMUdPVTdncUhQbmtkYkE5U3N3b1N3bEJCdjVaR2hiM2xtVElpMFFuUFZHRE9BeWR3enlnQ0lIcU44cGJGRllNQWladTBsVlZfMm1uQ2h4NVNlbkRDYVpDWGZrT0otQXcyeQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nasdaq.com",
-          "published_at": "2026-12-13T07:47:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Nasdaq"
-        },
-        {
-          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
-          "t": "SpaceX, Anthropic, or Nvidia: 2027年最佳人工智能股票是哪一种? - Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.fool.com",
-          "published_at": "2026-12-13T07:27:01Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Motley Fool"
-        }
-      ],
-      "id": "2026-12-14-1cdf827244e52ed62b48",
-      "detail_path": "data/events/2026-12-14.json",
-      "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-13T20:16:12Z",
-      "first_published_at": "2026-12-13T07:27:01Z",
-      "latest_published_at": "2026-12-13T07:47:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
