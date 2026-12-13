@@ -74,12 +74,12 @@
       "id": "2026-12-13-7f42d2e0880c6fa6f0bb",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:01:32Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-11T16:21:00Z",
       "latest_published_at": "2026-12-12T17:58:41Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-13-faf1da1e16b379e90eda": {
       "title": "Today's Wordle Hints & Answer - December 12, 2026 (Puzzle #2002) - ScreenRant",
@@ -154,12 +154,12 @@
       "id": "2026-12-13-faf1da1e16b379e90eda",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:31:16Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T02:19:32Z",
       "latest_published_at": "2026-12-12T14:00:18Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-13-0451137a643004de0060": {
       "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
@@ -330,7 +330,7 @@
       "id": "2026-12-13-3911ecca1adc6c853295",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T20:46:15Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T07:50:00Z",
       "latest_published_at": "2026-12-12T07:50:33Z",
       "total_article_count": 3,
@@ -393,22 +393,23 @@
     },
     "2026-12-13-886c3764e44d902c734e": {
       "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQ2g0dnd0ZFhuaWY3U3ZhVlFiOHFOMnVkQkJjR1o3bDFRT2FRS2R0R01CXzEyRzg4ZDQwa3gwNFJPYUlkWGFTUmhYeW56MGhObWRyd0otcWtNOWdUYWNGMElWaE8tV08tR1g5T01aUms5QTd0X3FFWGZHMnRDdlEtN0JDclA4ZHlKcDBSdThjN2JodHgyNXF4QWdKM2J2MXMzVFp3ekRSQjlHVWN6MDVFMjRDVmhmek1abkR6c0F4NFc1TVFTcERiVTd2Y0NRNkx6WkQ3LV81X0c4NVk2ZUl1X1NTUzlZT2V4eWNIeURJZktkb3EwaUFZaGNDNWg4SjZvZ1c2aWQzQUVYNFZ3dFJ2bjBHdTExR1VfN2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbnhhcGEtOXpqM09MZEJBQXZfZHhPeExQV0IxLTNTek04QjRpYjFDelVzMzNRb3lELTc5bmNlaElDaHhvS1JrcGsxeGtydTlpakVoWmNqTjRleUcwUlFYNFNuVmNfQnVlamlocF96VlhBNnBpdk1FcmlUY3BqUXFVZGlucFNDLUp5ekpCb3VSdzU4a3cyOURJQnZ4RjM5ZTdBVU1jTmozWlBVczQtWHduaXUteWl1SVRrSWJ5M2lmdllOQUJXMEdLSlJHWmRfbTdTWlBNaF9rbFh1TG82R2o2QVpnNlN4ZkhOemVScnpNZExsUDJKbndrYVFBeDltaFJiRGVqdW84WjdIQWJLTi1vcVhpS3FRd1FUVExZ?oc=5",
       "summary": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
       "publisher": "The Globe and Mail",
       "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-12T21:39:37Z",
+      "published_at": "2026-12-12T21:35:52Z",
       "lang": "en",
       "t": "NVIDIA vs. 台湾半导体制造:2027年哪个人工智能股票更好买? - 环球邮报.",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Nasdaq",
         "The Globe and Mail",
-        "The Motley Fool"
+        "The Motley Fool",
+        "Yahoo Finance"
       ],
       "articles": [
         {
@@ -422,6 +423,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Yahoo Finance",
+          "t": "NVIDIA vs. 台湾半导体制造:2027年哪家人工智能股票更好买? - 雅虎金融.",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWxjVmJsWFFFTUQyQnVaYlBTZzdLQlg3RHVYV0dvbXk1RlhIOE1lNEQ5VFQ5LXZWNlMyOWRUNUdZNWVIRWktSWY2UmdiQ1hYNlBKZXVicGE4X0JqUEJsSUItaTh1SmtKNkJJRVEwc19jcU9GWGRRU01rei01WmRqSy1KeXRBdTZBa2o3c0tOT1k3WUFtbXdrOUJEM1V6T3F2bWtOMm9DcWRNbHEwZ3c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-12T21:35:46Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
         },
         {
           "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Nasdaq",
@@ -451,12 +464,12 @@
       "id": "2026-12-13-886c3764e44d902c734e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T21:46:10Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T21:15:46Z",
       "latest_published_at": "2026-12-12T21:53:28Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 8
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 3
     },
     "2026-12-13-22fbebec47837887cf76": {
       "title": "特朗普签署短期拨款法案 避免美国政府停摆 - 央视网",
@@ -518,7 +531,7 @@
       "id": "2026-12-13-22fbebec47837887cf76",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T22:46:00Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T22:07:03Z",
       "latest_published_at": "2026-12-12T22:33:08Z",
       "total_article_count": 3,
@@ -692,7 +705,7 @@
       "id": "2026-12-13-190d629ac9154a1563bd",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T23:01:22Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T09:38:11Z",
       "latest_published_at": "2026-12-12T10:57:38Z",
       "total_article_count": 3,
@@ -813,7 +826,7 @@
       "id": "2026-12-13-47dcdbccd427069d18df",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T23:46:12Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T21:54:21Z",
       "latest_published_at": "2026-12-12T22:45:00Z",
       "total_article_count": 3,
@@ -867,7 +880,7 @@
       "id": "2026-12-13-ccf9bc75b6129fdc118a",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T00:01:26Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T10:03:32Z",
       "latest_published_at": "2026-12-12T23:25:30Z",
       "total_article_count": 2,
@@ -921,7 +934,7 @@
       "id": "2026-12-13-b6e558d2ca47f51c739b",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T00:16:16Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T23:08:47Z",
       "latest_published_at": "2026-12-12T23:59:13Z",
       "total_article_count": 2,
@@ -975,7 +988,7 @@
       "id": "2026-12-13-2484436a9145fdf1ecbc",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T00:16:16Z",
-      "last_ranked_at": "2026-12-13T00:16:16Z",
+      "last_ranked_at": "2026-12-13T00:31:27Z",
       "first_published_at": "2026-12-12T23:54:00Z",
       "latest_published_at": "2026-12-12T23:54:20Z",
       "total_article_count": 2,
@@ -983,5 +996,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-13T00:16:16Z"
+  "updated_at": "2026-12-13T00:31:27Z"
 }
