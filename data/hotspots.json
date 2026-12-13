@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:31:33Z",
+  "updated_at": "2026-12-13T02:46:11Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,7 +89,7 @@
       "id": "2026-12-12-6609e09f8165d46fe158",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T07:16:22Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T03:17:18Z",
       "latest_published_at": "2026-12-12T05:43:46Z",
       "total_article_count": 5,
@@ -97,15 +97,95 @@
       "rank": 1
     },
     {
+      "title": "多项神经重症脑机接口科研成果在津发布 - 中国科技网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vZkE2OTJfUE1zcEZDcFlrMFJkNUhsak1JN3VhY3gzbDBBZWJpd2c4NTNadnc2aUdhck9QWWxDS2pCWHd5bHkzeksxNUFBbUJTZVBWZWNlNWVJWDk5Qmw0QjlrekhmVG5TZzd0b003VnQ?oc=5",
+      "summary": "多项神经重症脑机接口科研成果在津发布 中国科技网 神经重症脑机接口大会在津举行 新华网 WBCI2026｜松果脑机亮相全栈自研成果，探索脑机行业器件到临床落地新路径 中华网 破译大脑“密码锁” 长沙晚报 中国脑机接口技术进入神经重症领域 多款产品在天津发布 Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国科技网",
+      "publisher_url": "https://www.stdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-13T00:41:12Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "China Daily",
+        "中国科技网",
+        "京报网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "多项神经重症脑机接口科研成果在津发布 - 中国科技网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vZkE2OTJfUE1zcEZDcFlrMFJkNUhsak1JN3VhY3gzbDBBZWJpd2c4NTNadnc2aUdhck9QWWxDS2pCWHd5bHkzeksxNUFBbUJTZVBWZWNlNWVJWDk5Qmw0QjlrekhmVG5TZzd0b003VnQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.stdaily.com",
+          "published_at": "2026-12-13T00:41:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国科技网"
+        },
+        {
+          "title": "多项神经重症脑机接口科研成果在津发布- 中国日报网 - China Daily",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0RDdVhUNWxQN0dwMlFEdUtaQnM5Zm9OeGFrRUVCdW91ZXRtZEQyRUtDX3FWY29vVVkzTjZIZ1JvWUx0Rlo4OXF5Q2N6WF83NkdBajJoWTFzR0F0dEFrc3NkSXFFOGhaMXg3RTQzQVBKRDNiNWFVMlBnOHVEeFJRcg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://china.chinadaily.com.cn",
+          "published_at": "2026-12-12T22:52:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "China Daily"
+        },
+        {
+          "title": "多项神经重症脑机接口科研成果在津发布 - 京报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KWFN1djg1eXByQVNhd3ZqLXc0ajZEOHVEMmM5d0NPN3hxM3FVclJRN1FveTNQbGl6dzF1LTRfMTk3MGxrdXBpd01rMGtkT0xGdGxoT3N3cDFxTk53azZCczRNLVdqVUVCa2l5cWw5WlFwdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://xinwen.bjd.com.cn",
+          "published_at": "2026-12-12T13:05:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "京报网"
+        },
+        {
+          "title": "多项神经重症脑机接口科研成果在津发布 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90bndtMmRyRTkyblR5Q1JlX3B3ZzhQWTcwaVRmbTJDSUNfSFdVSE5xNFppRkozOUEzYU1ldXBXSXhHUEJBQ3E3TXVkZTZXc3h1Z0dhRm02aTNxUTVCTHJyb3FWMlNEampYdnU2NkN4c05SaWdMUFl6dm8xVUdiZw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-12T13:02:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-13-d7ae690cf0c6ef27d47f",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-13T01:01:27Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
+      "first_published_at": "2026-12-12T13:02:47Z",
+      "latest_published_at": "2026-12-13T00:41:12Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 2
+    },
+    {
       "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbnhhcGEtOXpqM09MZEJBQXZfZHhPeExQV0IxLTNTek04QjRpYjFDelVzMzNRb3lELTc5bmNlaElDaHhvS1JrcGsxeGtydTlpakVoWmNqTjRleUcwUlFYNFNuVmNfQnVlamlocF96VlhBNnBpdk1FcmlUY3BqUXFVZGlucFNDLUp5ekpCb3VSdzU4a3cyOURJQnZ4RjM5ZTdBVU1jTmozWlBVczQtWHduaXUteWl1SVRrSWJ5M2lmdllOQUJXMEdLSlJHWmRfbTdTWlBNaF9rbFh1TG82R2o2QVpnNlN4ZkhOemVScnpNZExsUDJKbndrYVFBeDltaFJiRGVqdW84WjdIQWJLTi1vcVhpS3FRd1FUVExZ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQ2g0dnd0ZFhuaWY3U3ZhVlFiOHFOMnVkQkJjR1o3bDFRT2FRS2R0R01CXzEyRzg4ZDQwa3gwNFJPYUlkWGFTUmhYeW56MGhObWRyd0otcWtNOWdUYWNGMElWaE8tV08tR1g5T01aUms5QTd0X3FFWGZHMnRDdlEtN0JDclA4ZHlKcDBSdThjN2JodHgyNXF4QWdKM2J2MXMzVFp3ekRSQjlHVWN6MDVFMjRDVmhmek1abkR6c0F4NFc1TVFTcERiVTd2Y0NRNkx6WkQ3LV81X0c4NVk2ZUl1X1NTUzlZT2V4eWNIeURJZktkb3EwaUFZaGNDNWg4SjZvZ1c2aWQzQUVYNFZ3dFJ2bjBHdTExR1VfN2c?oc=5",
       "summary": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
       "publisher": "The Globe and Mail",
       "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-12T21:35:52Z",
+      "published_at": "2026-12-12T21:39:37Z",
       "lang": "en",
       "t": "NVIDIA vs. 台湾半导体制造:2027年哪个人工智能股票更好买? - 环球邮报.",
       "source_count": 4,
@@ -169,12 +249,12 @@
       "id": "2026-12-13-886c3764e44d902c734e",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T21:46:10Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T21:15:46Z",
       "latest_published_at": "2026-12-12T21:53:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "世界羽联巡回赛总决赛：国羽进四项决赛 女单锁定金银牌 - 新华网浙江",
@@ -236,12 +316,79 @@
       "id": "2026-12-13-fdec3fb424916a2fd239",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:01:27Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T23:34:46Z",
       "latest_published_at": "2026-12-13T01:43:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "title": "网络攻击致欧洲多家廉航乘客信息泄露 - 央广网",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJYVpNQWctV2h5NnVQLTk3eThQR0kzYkQ0S0w3SnJuUHl2X1o4M2ttb1pCcmk2bnRLeDZzZS02ZmVjWmhneVMzUjNDemk4N2V5ZEJxQ1NKZjQtOUEwa0hUVjM0cW40SVZ2aEpQOHRpZU1VSUd3eUE?oc=5",
+      "summary": "网络攻击致欧洲多家廉航乘客信息泄露 央广网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "央广网",
+      "publisher_url": "https://www.cnr.cn",
+      "country": "CN",
+      "published_at": "2026-12-13T01:21:10Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "央广网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "网络攻击致欧洲多家廉航乘客信息泄露 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJYVpNQWctV2h5NnVQLTk3eThQR0kzYkQ0S0w3SnJuUHl2X1o4M2ttb1pCcmk2bnRLeDZzZS02ZmVjWmhneVMzUjNDemk4N2V5ZEJxQ1NKZjQtOUEwa0hUVjM0cW40SVZ2aEpQOHRpZU1VSUd3eUE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cnr.cn",
+          "published_at": "2026-12-13T01:21:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广网"
+        },
+        {
+          "title": "网络攻击致欧洲两家廉航超50万乘客信息泄露 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQalhkWXEyZFBUaGdyMkY0MXJHV1Y2WHVjbTRUSVp4OWREdUZxcVZWWUN4dzJPOTFHN05ObnV2TVp0Q1BZZ2FKUDRaQjBUX3RZVG1xV3lDbHZIYjBVbENBNG16UzVmakhqZDFLZzNla0Zqc1ItYnVxQ2h0WVNkZ2tDNjRmM3pkeGZlcmNXY0d4NndzNEIyY0Fxd3V3?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-12T13:06:08Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "网络攻击致欧洲两家廉航超50万乘客信息泄露 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TOVBMckMzRmpOOG11NFpfZXF2cHZFMDJlZFRGNURWQmsxdVhYc3VES2wwdHdPM01kUF94QVNpTVg3cmVlbWNZSlExc25UNXNxQk85ZUpfQm1qZzVuVTZNd3hNRzA0OUh6SGFUUkc3OEE3VHpjNmFWcFNBaUVRMjA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-12T13:02:26Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-13-f282474db5c94e49561e",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-13T02:46:11Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
+      "first_published_at": "2026-12-12T13:02:26Z",
+      "latest_published_at": "2026-12-13T01:21:10Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 5
     },
     {
       "title": "梅德韦杰夫：日本已明显走上军国主义道路--国际 - 人民网",
@@ -303,12 +450,12 @@
       "id": "2026-12-13-07bc2e2de9afcdb3bd94",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T02:16:21Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T05:49:00Z",
       "latest_published_at": "2026-12-13T01:18:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "湖北启动低温雨雪冰冻灾害四级应急响应 - 湖北省人民政府",
@@ -370,12 +517,12 @@
       "id": "2026-12-13-a85b307e281bfd4ebda6",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:16:08Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T10:27:47Z",
       "latest_published_at": "2026-12-13T00:37:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "严守耕地红线 保障粮食安全（总书记的关切·落地的回响） - 中国共产党新闻网",
@@ -437,12 +584,12 @@
       "id": "2026-12-13-bb7dc1dec63808450147",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T01:31:13Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T21:40:42Z",
       "latest_published_at": "2026-12-13T00:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "以色列特拉维夫同时举行支持新政府集会和反新政府示威 - 第一财经",
@@ -504,12 +651,12 @@
       "id": "2026-12-13-b6e558d2ca47f51c739b",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T00:16:16Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T23:08:47Z",
       "latest_published_at": "2026-12-13T00:15:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 9
     },
     {
       "title": "徐直军：明后年华为终端可能遇到暂时困难 - IT之家",
@@ -571,79 +718,12 @@
       "id": "2026-12-13-d61a212c5fb3f76be2ec",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T02:01:28Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T07:10:00Z",
       "latest_published_at": "2026-12-12T23:19:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
-    },
-    {
-      "title": "多项神经重症脑机接口科研成果在津发布- 中国日报网 - China Daily",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0RDdVhUNWxQN0dwMlFEdUtaQnM5Zm9OeGFrRUVCdW91ZXRtZEQyRUtDX3FWY29vVVkzTjZIZ1JvWUx0Rlo4OXF5Q2N6WF83NkdBajJoWTFzR0F0dEFrc3NkSXFFOGhaMXg3RTQzQVBKRDNiNWFVMlBnOHVEeFJRcg?oc=5",
-      "summary": "多项神经重症脑机接口科研成果在津发布- 中国日报网 China Daily 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "China Daily",
-      "publisher_url": "https://china.chinadaily.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-12T22:52:36Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "China Daily",
-        "京报网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "多项神经重症脑机接口科研成果在津发布- 中国日报网 - China Daily",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0RDdVhUNWxQN0dwMlFEdUtaQnM5Zm9OeGFrRUVCdW91ZXRtZEQyRUtDX3FWY29vVVkzTjZIZ1JvWUx0Rlo4OXF5Q2N6WF83NkdBajJoWTFzR0F0dEFrc3NkSXFFOGhaMXg3RTQzQVBKRDNiNWFVMlBnOHVEeFJRcg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://china.chinadaily.com.cn",
-          "published_at": "2026-12-12T22:52:36Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "China Daily"
-        },
-        {
-          "title": "多项神经重症脑机接口科研成果在津发布 - 京报网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KWFN1djg1eXByQVNhd3ZqLXc0ajZEOHVEMmM5d0NPN3hxM3FVclJRN1FveTNQbGl6dzF1LTRfMTk3MGxrdXBpd01rMGtkT0xGdGxoT3N3cDFxTk53azZCczRNLVdqVUVCa2l5cWw5WlFwdw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://xinwen.bjd.com.cn",
-          "published_at": "2026-12-12T13:05:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "京报网"
-        },
-        {
-          "title": "多项神经重症脑机接口科研成果在津发布 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90bndtMmRyRTkyblR5Q1JlX3B3ZzhQWTcwaVRmbTJDSUNfSFdVSE5xNFppRkozOUEzYU1ldXBXSXhHUEJBQ3E3TXVkZTZXc3h1Z0dhRm02aTNxUTVCTHJyb3FWMlNEampYdnU2NkN4c05SaWdMUFl6dm8xVUdiZw?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-12T13:02:47Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-13-d7ae690cf0c6ef27d47f",
-      "detail_path": "data/events/2026-12-13.json",
-      "first_seen_at": "2026-12-13T01:01:27Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
-      "first_published_at": "2026-12-12T13:02:47Z",
-      "latest_published_at": "2026-12-12T22:52:36Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "以色列总理任命新任驻美大使 - 紫牛新闻",
@@ -705,12 +785,12 @@
       "id": "2026-12-13-47dcdbccd427069d18df",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T23:46:12Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T21:54:21Z",
       "latest_published_at": "2026-12-12T22:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "特朗普签署短期拨款法案 避免美国政府停摆 - 央视网",
@@ -772,12 +852,12 @@
       "id": "2026-12-13-22fbebec47837887cf76",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T22:46:00Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T22:07:03Z",
       "latest_published_at": "2026-12-12T22:33:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -864,12 +944,12 @@
       "id": "2026-12-12-f9a5c80fe477db77434e",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T06:01:35Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-11T17:42:50Z",
       "latest_published_at": "2026-12-12T18:35:31Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Tampa Bay Times",
@@ -943,12 +1023,12 @@
       "id": "2026-12-13-7f42d2e0880c6fa6f0bb",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:01:32Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-11T16:21:00Z",
       "latest_published_at": "2026-12-12T17:58:41Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Globe and Mail",
@@ -1010,12 +1090,12 @@
       "id": "2026-12-12-141dddf6361864cb7fdd",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T15:16:18Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T14:06:01Z",
       "latest_published_at": "2026-12-12T14:44:46Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Today's Wordle Hints & Answer - December 12, 2026 (Puzzle #2002) - ScreenRant",
@@ -1089,12 +1169,12 @@
       "id": "2026-12-13-faf1da1e16b379e90eda",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T16:31:16Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T02:19:32Z",
       "latest_published_at": "2026-12-12T14:00:18Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应 - 新华网",
@@ -1156,12 +1236,12 @@
       "id": "2026-12-12-95a4f66a7c544c6025c1",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T14:46:16Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T10:54:29Z",
       "latest_published_at": "2026-12-12T11:02:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "胡塞武装称沙特主导联军空袭也门萨达 已致55人死亡 - 东方财富网",
@@ -1247,12 +1327,12 @@
       "id": "2026-12-12-8bcaa9290729aa36a05c",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T11:46:18Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-11T19:53:08Z",
       "latest_published_at": "2026-12-12T10:54:30Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Stephen Hawking Quote: \"God not only plays dice, but sometimes...\" - FlipItMoney",
@@ -1314,12 +1394,12 @@
       "id": "2026-12-12-79d683e43b6f9da81fff",
       "detail_path": "data/events/2026-12-12.json",
       "first_seen_at": "2026-12-12T10:01:20Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T05:16:00Z",
       "latest_published_at": "2026-12-12T07:56:43Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "ディズニー顧客情報流出か 外部委託先に不正アクセス - au Webポータル",
@@ -1381,76 +1461,9 @@
       "id": "2026-12-13-3911ecca1adc6c853295",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-12T20:46:15Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
+      "last_ranked_at": "2026-12-13T02:46:11Z",
       "first_published_at": "2026-12-12T07:50:00Z",
       "latest_published_at": "2026-12-12T07:50:33Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment - WCYB",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRkp5SmJqbUNCaHVPNngtYldNcU1td3BuZzBZdGdoV1NsbWw1bjNoMU95TG9LazBQZ0RNN29udnJxNm5EenVBSTdsemFNaVhqeWlTcEtUY0o3elJrVy1ncThIUVI3WTJWZ2NGTU12SWhVVGthMllNOTMtTlZBRTVBQVUxRmtBbHBJVDZ6V2hCYXJScFhrZmxrWGR3S0dfWVZPUlpjcGlVUDNqM0JrUEFVRFcxZzJ0VEFnOGZ6dmZqcXY2dHNISUdLWkwtbVI3QTlycnRfZ2JTNGQyaklDdU5MZg?oc=5",
-      "summary": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment WCYB",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "WCYB",
-      "publisher_url": "https://wcyb.com",
-      "country": "US",
-      "published_at": "2026-12-12T05:01:15Z",
-      "lang": "en",
-      "t": "事实调查组:当AI成为同伴时,关于情感依恋的日益激烈的辩论-WCYB",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "WCYB",
-        "WSMH",
-        "WSYX"
-      ],
-      "articles": [
-        {
-          "title": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment - WSMH",
-          "t": "事实调查组:当AI成为同伴时,关于情感依恋的日益激烈的争论-WSMH",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSlloR3FmZTRZV0ZjWWtzSUVNNjR2dkdiRndpV0NqM21IUHVwbkJ1UkUwZXVidi1PX2JPMVRZckVmRGVZWWdnUnotcUpEUlFzdTFGN3F6RUctYkJHbEJCdUpkUnhjY3RiWW9ZaVFqbUxhRWh5cFY0bWpWTXhnZ18xWDhtdjJpMXBEWWsybnpEZ2F6UENkdkFwWS04UlA0ZGVzYk5iaHhSNVY1RWg0QlNsTE5MNUhHcnVlMHljM2pEdEUyZ2o4X1FId2p6c0tNYS1QZHY1cWVxOHgtbWplYnVNRFVaSVVtYnlIbldRa1d2UWpHbW5hZEF6U0RFaW4xNVlmeW05ekYwUkVVUVk?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://midmichigannow.com",
-          "published_at": "2026-12-12T07:22:56Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSMH"
-        },
-        {
-          "title": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment - WCYB",
-          "t": "事实调查组:当AI成为同伴时,关于情感依恋的日益激烈的辩论-WCYB",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRkp5SmJqbUNCaHVPNngtYldNcU1td3BuZzBZdGdoV1NsbWw1bjNoMU95TG9LazBQZ0RNN29udnJxNm5EenVBSTdsemFNaVhqeWlTcEtUY0o3elJrVy1ncThIUVI3WTJWZ2NGTU12SWhVVGthMllNOTMtTlZBRTVBQVUxRmtBbHBJVDZ6V2hCYXJScFhrZmxrWGR3S0dfWVZPUlpjcGlVUDNqM0JrUEFVRFcxZzJ0VEFnOGZ6dmZqcXY2dHNISUdLWkwtbVI3QTlycnRfZ2JTNGQyaklDdU5MZg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://wcyb.com",
-          "published_at": "2026-12-12T05:01:15Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WCYB"
-        },
-        {
-          "title": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment - WSYX",
-          "t": "事实检查团队:AI成为同伴后,关于情感依恋的日益激烈的辩论-WSYX",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX1MzR3p6V2xya1R0QlRnMnhIVm1IYTFGMkoxSDhvQlpZcG5mVnlxRUZOQWp4WEZnZDJHcHRZdzhrbDFxaGpPd1NiWHpOeFJjYW9zNnhySktDemMxUDdJekZ0MjBDa1Q1SFpBWmoyOGpoeHY1eGtFZ0dwcWZXWXdqZENYUW5XREI2VlVkbF9rX2lENEIzREhVcW84dUJxci16Y201ZWM3VnZidV9KQlhnU05lUnBVNkhZYlM2WmQ0NDRCNGVxMGRIekNBOUtuckx5cnFvNm1tamtKU0o5OFpjZUZranZJX3JRNTNpcUxB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc6onyourside.com",
-          "published_at": "2026-12-12T04:58:45Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSYX"
-        }
-      ],
-      "id": "2026-12-12-a94a91d4eaa1408f1879",
-      "detail_path": "data/events/2026-12-12.json",
-      "first_seen_at": "2026-12-12T09:31:23Z",
-      "last_ranked_at": "2026-12-13T02:31:33Z",
-      "first_published_at": "2026-12-12T04:58:45Z",
-      "latest_published_at": "2026-12-12T07:22:56Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
