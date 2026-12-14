@@ -168,12 +168,12 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T17:01:31Z",
+      "last_ranked_at": "2026-12-14T17:16:27Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-15-c21fa1eceea63136a974": {
       "title": "Microsoft president calls for regulation regarding artificial intelligence - KDBC",
@@ -187,10 +187,11 @@
       "published_at": "2026-12-14T16:06:02Z",
       "lang": "en",
       "t": "微软总裁呼吁对人工智能进行监管 - KDBC",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "13WHAM-TV",
+        "fox23.com",
         "KDBC",
         "The National News Desk",
         "WJAR",
@@ -246,6 +247,18 @@
           "publisher": "WJAR"
         },
         {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - fox23.com",
+          "t": "微软总裁呼吁人工智能监管-fox23.com",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOXhmTUptcy1mQXJjWGN6OWpKZ2VmUVd4ZU5pU1JrQkNhYTlUdVJvbTRHSnFublJmVk1MS1NkLU5OQXVfSUNyT2liTWJDR09pa0pqUW5jbGdLODBPLTNYbVUyVkJ4X01weThpZXZiSzJxVTB6SlU2RWpDZWFZR3ZUeEdzY0RrU054MEF4OXJlb3NSb1BKbUI1djktN0VmNUlsOC1hcmdUbFR0RHdWTmlaVWhvbVUydFphb1lXbm5HeHVjS21tMmJJaXJjVWQtU0QxZ0FQQW1nQl9Qd05mZWlJbXNITGg3aTZxNnlacGtFTU9VcUY1Y0E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox23.com",
+          "published_at": "2026-12-14T15:57:49Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "fox23.com"
+        },
+        {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - The National News Desk",
           "t": "微软总裁呼吁人工智能监管 - 国家新闻台.",
           "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRmZhWFRyZF9aSWNxVDUyenU0MzZ2M2ZPeW9ITXFBcFYtNzZFNWpWZFJLSkI4dmZsUmlKZTl1SlZ3ZWtfM1REMGFZQmlYZVZJMnFrTE03eXJ6bkczUFZEa1U2OUNQYU80ZTVWeU9TaUJNYzdyY2dxQ01EdGNPUWRZc0VBaXpRY3RaM1dhN2FLcGpUV1U5azhDa1plZ0V3VU1SSmgwb2VwSmpnSk94ZURyY0gzNEFrSDhDVWtfSWhWVHBjaG9tVDY0Z3gyNHFNUnhHQmZabkNaMXlsVXZLRWR4R3kwclFadFd2UEpRNl93bDRKcGEtOGpRb1VGUXZ2Nk4wb3RzOVBUbmNxUQ?oc=5",
@@ -261,34 +274,47 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T17:01:31Z",
+      "last_ranked_at": "2026-12-14T17:16:27Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-14T16:06:02Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 8
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 6
     },
     "2026-12-15-1ca5be001386cdae00e7": {
-      "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KCRG",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0QtN3RVV3M5SzJpYlV5TWJqUFF1Zy1zQkp4MlRfd1MxVEFETTJlSVU0NFJXWkljcEhSYnpQMWRYWDVZY2NaWU1WTWJXazdWR2IyTzlOQnZSMndkVW1lTVo1TUVIRWwweWc1WlRfcEV4TE9HV181N1ZTT0lKdkNHOTE0aVNGUFRzWU9Ea0UzYnA4Q0NONl90WdIBrAFBVV95cUxQRHQ1SXpqdGJmZ3NIdFZXbTNkdjNaY0R3cXdJN1lCOGZSSU1mdVp5eEE3VDc4VU5QWEd6bmlkaE1yb19LLWkzckE5azdBeUZnOHV3ZXpUck9OZ20xcXE1N0k0SzZ6WUxMR2VzMFFCYXVGQi1yNlpHODhMNmNnNTdWdk9NT1FrVU1UbVY3dnRuTlRjUlQtcjd1QTVYb1BlZ0FNaUhOTWo5OGI3eEdz?oc=5",
-      "summary": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida KCRG",
+      "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WVLT",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmNjcUcwNnMyTjBGLXJGYXktT3pmTVZ2S3ZWeUE1LVU3akw0c0hLMmxDcmM1d21EQTJ2QUt5ZTJYRi1acmlhQUZWaXN2X3JFdk9UeVVyQUtRczh3SFZ5dUFSM081bWxiM0lHbllWVy02dzdJNFVKQld5RGtNTXNUNGJaUVlkaS0yRmVkVEtQWnd5MUlfZHFZ0gGrAUFVX3lxTE5YM0MtTDRQRUNQdWVXejgwc1VJX2cxc1lUb1RFNE1GUmFwS1BjWkNhT1MwU0Z2S05xTjV4V21iRlZSVW4yc0VIR211WDVVU2FGOTRRaXBuM3JxSHpzcEllUmVSdm12czhvTFlWanJCNVlURWJkQnZlOEFQX1lnV05kaVAwZHNsNlgtRnRrd1lLS3VzeHV2RUk1TWFVZVNEamlTb2FEMnhTbFZ3VQ?oc=5",
+      "summary": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida WVLT",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KCRG",
-      "publisher_url": "https://www.kcrg.com",
+      "publisher": "WVLT",
+      "publisher_url": "https://www.wvlt.tv",
       "country": "US",
       "published_at": "2026-12-14T15:28:00Z",
       "lang": "en",
-      "t": "贸易、AI和乌克兰:当特朗普在佛罗里达州主办G20领导人时,",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "KCRG",
         "KFYR-TV",
         "KTVF Fairbanks",
-        "WCAX"
+        "WCAX",
+        "WVLT"
       ],
       "articles": [
+        {
+          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WVLT",
+          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmNjcUcwNnMyTjBGLXJGYXktT3pmTVZ2S3ZWeUE1LVU3akw0c0hLMmxDcmM1d21EQTJ2QUt5ZTJYRi1acmlhQUZWaXN2X3JFdk9UeVVyQUtRczh3SFZ5dUFSM081bWxiM0lHbllWVy02dzdJNFVKQld5RGtNTXNUNGJaUVlkaS0yRmVkVEtQWnd5MUlfZHFZ0gGrAUFVX3lxTE5YM0MtTDRQRUNQdWVXejgwc1VJX2cxc1lUb1RFNE1GUmFwS1BjWkNhT1MwU0Z2S05xTjV4V21iRlZSVW4yc0VIR211WDVVU2FGOTRRaXBuM3JxSHpzcEllUmVSdm12czhvTFlWanJCNVlURWJkQnZlOEFQX1lnV05kaVAwZHNsNlgtRnRrd1lLS3VzeHV2RUk1TWFVZVNEamlTb2FEMnhTbFZ3VQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wvlt.tv",
+          "published_at": "2026-12-14T15:28:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WVLT"
+        },
         {
           "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KCRG",
           "t": "贸易、AI和乌克兰:当特朗普在佛罗里达州主办G20领导人时,",
@@ -341,13 +367,13 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T17:01:31Z",
+      "last_ranked_at": "2026-12-14T17:16:27Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 13
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 9
     }
   },
-  "updated_at": "2026-12-14T17:01:31Z"
+  "updated_at": "2026-12-14T17:16:27Z"
 }
