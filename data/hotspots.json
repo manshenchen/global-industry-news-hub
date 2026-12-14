@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:16:06Z",
+  "updated_at": "2026-12-14T20:31:26Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -154,7 +154,7 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-14T16:57:01Z",
       "total_article_count": 10,
@@ -312,7 +312,7 @@
       "id": "2026-12-14-e13952a08375ffc55ec7",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T00:16:20Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-13T23:29:00Z",
       "latest_published_at": "2026-12-14T03:41:43Z",
       "total_article_count": 10,
@@ -444,12 +444,143 @@
       "id": "2026-12-14-4460b751edd3facaaaa4",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T03:16:10Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T02:11:00Z",
       "latest_published_at": "2026-12-14T09:43:01Z",
       "total_article_count": 8,
       "total_source_count": 8,
       "rank": 3
+    },
+    {
+      "title": "Merriam-Webster declares ‘agency’ its word of the year - Taipei Times",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55bFlVeUFDbVl5eWZsRUFUaFp0WlotLXdZZ3pEdzNQNU5aa2FDRkROWHRJaXFxZ0oxTkJfaTg0bThuU2FQNVo4UmVNclhDNkhTQldRTVE5YW52dEpsTWpYTmtRSmZaTmdHT05PdTRzcm9jekx6d2xIdA?oc=5",
+      "summary": "Merriam-Webster declares ‘agency’ its word of the year Taipei Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Taipei Times",
+      "publisher_url": "https://www.taipeitimes.com",
+      "country": "US",
+      "published_at": "2026-12-14T16:00:00Z",
+      "lang": "en",
+      "t": "Meriam-Webster宣布「机构」为年度之词,",
+      "source_count": 7,
+      "article_count": 8,
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "Bozeman Daily Chronicle",
+        "PBS",
+        "Taipei Times",
+        "The Guardian",
+        "WPLG Local 10",
+        "WTOP News"
+      ],
+      "articles": [
+        {
+          "title": "Merriam-Webster declares ‘agency’ its word of the year - Taipei Times",
+          "t": "Meriam-Webster宣布「机构」为年度之词,",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55bFlVeUFDbVl5eWZsRUFUaFp0WlotLXdZZ3pEdzNQNU5aa2FDRkROWHRJaXFxZ0oxTkJfaTg0bThuU2FQNVo4UmVNclhDNkhTQldRTVE5YW52dEpsTWpYTmtRSmZaTmdHT05PdTRzcm9jekx6d2xIdA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.taipeitimes.com",
+          "published_at": "2026-12-14T16:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Taipei Times"
+        },
+        {
+          "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
+          "t": "\" 机构 \" 被称为Merriam-Webster,",
+          "link": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-14T14:41:21Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "‘Agency’ named as Merriam-Webster’s word of the year amid AI ‘unease’ - The Guardian",
+          "t": "\" 机构 \" 被命名为Merriam-Webster,",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFlwT1ZhcWtTNG82Zk5VREtCNWFINzFESDV4VVgxdGNZYzktcW9XLVd6bFJSMVZsTm5qN2gtWFhJRVRtQmtlUDJvVmM5V21lZXdEUzBCRjE4Ti1tQjREdzFaX2pFalFaQ3hhMjJtMjJMeU80R2JFbkFXdDJWZlZWc3NsYXdtUEUtZFlWbjBSWENMQjlPX3c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theguardian.com",
+          "published_at": "2026-12-14T14:41:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "In an era of ascending AI, 'agency' is Merriam-Webster's word of the year - PBS",
+          "t": "在上升的AI时代,\"Institute\"是Merriam-Webster这一年的话 - PBS",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMTZuSUxNQnVyRkdQOHN3SjY5N1lqY2xYV1ZKd2RpRUdqc2dUeHZnV3loR2o3WGRGRGxHMWpxY1N2aEVMaDZ5dElsUE53VVdjbEk1VWZud0czdlhtVW50dE5SLVRpMktycXNXRGZ6UklGRTlPYkV6XzJlMG4zM003ZXI0NGRCQlFMeU1tNDlES1N6RG1ocnV1OGVlR3hSUnhQdTNlamlTb08?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pbs.org",
+          "published_at": "2026-12-14T14:09:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PBS"
+        },
+        {
+          "title": "Merriam-Webster declares 'agency' its word of the year - ABC News - Breaking News, Latest News and Videos",
+          "t": "梅里亚姆-韦伯斯特宣布\"机构\"为当年的言行-ABC新闻-突破新闻,最新新闻和视频",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHpLUThRMTJrN3MxVExvamJkM3hNNEN2ejRWX3ZBcUh4dzc5Vk5od1BKZkdWM0F4SW1FU1BEX1FCSUhmODVHa1ktZVY1R0VUdFUtLUtiaVdqRzBEZk1RYVJhcUN5dmdrem1QcTBqSmE1Uzg3Sld0M2tnX0tMQTN4TUpCcEFSQXdQYkEtMtIBkgFBVV95cUxNTXVmd0xhTWktM2RJVTRFNDBieDJQUHRfbzhrUUl4ZVRpUUczU0lUa0FCNVhSWHBaQTU3OWl2aHFvSFVvc1QwSHRaZ1FvY0Q3cXBEdEd2SVJRaUdHVzM2MFhDM1p3UE5rV1UtOC1udGtNYkt5WDg3MVhFUkplMzZ5X3ZNcGo0SVZSN3ZTSURjMmdtUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-14T06:07:47Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Merriam-Webster declares ‘agency’ its word of the year - WTOP News",
+          "t": "Meriam-Webster宣布「机构」为今年的言论,",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNakpqRmFsYVZtQ3JIOHhUSHE1OXBEMW9DQzctRFBxOTAxaWJFeEtHY0ZVaXpPTFUwaGFjb0ZQV2FSaW5jMUxNUVFkVi1KQjlRQy1qRFdMelA3Q3ZuTElwWHNqNXJWY0JzdlFzcWhhZkxFemJrSGkxenlXeXpzUktlcjI4RW1zV2dVeTRQWDE0Q24?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wtop.com",
+          "published_at": "2026-12-14T05:27:33Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTOP News"
+        },
+        {
+          "title": "Merriam-Webster declares 'agency' its word of the year - Bozeman Daily Chronicle",
+          "t": "Merriam-Webster宣布“机构”为年度之词-博泽曼每日纪事",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNHMtZjNMaGE5ZUhsOFhyaEh2d2ZVX3RjRUdmbVFjUEdLdkxGWEJYeTVFdklQdjZsOWx3TzZacV9zeFlGeVdyYmR4TjBFTlpmQy1LRGtkNmQ3dVk0OTcxYWxLeURsaUFkQUx2U1gwZkdzR2llWmc3dkNVU18zZ0Zpc1MyS0E4T2R1WTNOTkdOU01oSmJtVW9RVVJQRWotSGdnR0V5VGkzdENtcTJzT3ZXdUNPYldLWGZOVmhsTmthS0FCSERvU2ZidVRYRkFJNHdiSWxMR3NRSXV5VWFzQjBUdzhvVmI4YkNEM3c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bozemandailychronicle.com",
+          "published_at": "2026-12-14T05:26:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bozeman Daily Chronicle"
+        },
+        {
+          "title": "Merriam-Webster declares 'agency' its word of the year - WPLG Local 10",
+          "t": "Merriam-Webster 宣布“ 机构” 是当年的词—— WPLG Local 10",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOFhXd0I3UU40ekg0bmFOVjIyaldhNEZSVm5pWUhIOWU2LXd1NDNaSzRkTWE5OW9vbkE4MnMwWm5JRWttRXJQU2tvTzl6UWpwMThLekNNZXRjaVByWmRVNlg4RXQ2MWppNHdUclNOcUJNRzRKV1p6QXNoMktIUDlSbkJQUmZzMDhIZTJrWmduV054SS1adWlOZmVZb09oVUhpM1oweA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.local10.com",
+          "published_at": "2026-12-14T05:26:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPLG Local 10"
+        }
+      ],
+      "id": "2026-12-14-ac726185c902656685c8",
+      "detail_path": "data/events/2026-12-14.json",
+      "first_seen_at": "2026-12-14T06:01:29Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
+      "first_published_at": "2026-12-14T05:26:15Z",
+      "latest_published_at": "2026-12-14T16:00:00Z",
+      "total_article_count": 8,
+      "total_source_count": 7,
+      "rank": 4
     },
     {
       "title": "Merriam-Webster chooses “agency” as its 2026 word of the year in the face of AI - Inspenet",
@@ -587,12 +718,12 @@
       "id": "2026-12-14-29207a85e9379bed38c9",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T09:46:20Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T07:48:00Z",
       "latest_published_at": "2026-12-14T15:27:30Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 新华网",
@@ -729,12 +860,12 @@
       "id": "2026-12-14-b61203f3da3e212675bc",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T03:16:10Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T01:59:00Z",
       "latest_published_at": "2026-12-14T04:01:01Z",
       "total_article_count": 9,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩 - 中国共产党新闻网",
@@ -847,12 +978,12 @@
       "id": "2026-12-14-f917aaf1af8b29810cc1",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T02:16:09Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-13T23:07:00Z",
       "latest_published_at": "2026-12-14T02:34:00Z",
       "total_article_count": 7,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WVLT",
@@ -953,12 +1084,12 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Merriam-Webster's 2026 word of the year reflects the growing influence of AI - KMVT",
@@ -1059,12 +1190,12 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals - Newswav",
@@ -1165,12 +1296,12 @@
       "id": "2026-12-14-9f9dc8f990a15571a4e6",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T07:01:38Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T05:14:26Z",
       "latest_published_at": "2026-12-14T07:20:08Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
@@ -1185,7 +1316,7 @@
       "lang": "en",
       "t": "Meta在Instagram、Facebook和WhatsApp下架后解决断电问题",
       "source_count": 5,
-      "article_count": 6,
+      "article_count": 5,
       "sources": [
         "BBC",
         "Business Standard",
@@ -1270,12 +1401,12 @@
       "id": "2026-12-14-ae9b1c35398611cc0628",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T09:57:37Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T04:23:00Z",
       "latest_published_at": "2026-12-14T12:53:07Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "习近平会见德国总理默茨 - 中央政府驻澳门联络办公室",
@@ -1363,12 +1494,12 @@
       "id": "2026-12-14-758bc3a616f9c17eadac",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T02:46:07Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T00:12:46Z",
       "latest_published_at": "2026-12-14T03:12:07Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "我国成功发射卫星互联网低轨31组卫星 - 央广网",
@@ -1443,12 +1574,12 @@
       "id": "2026-12-14-c70b8f5240fcf462b947",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T11:31:23Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T09:05:28Z",
       "latest_published_at": "2026-12-14T09:38:09Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "哈马斯：以色列新外长涉加沙言论意在洗白罪行 - 中国评论",
@@ -1523,12 +1654,12 @@
       "id": "2026-12-14-4cea53d8b323a3b918e3",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T09:01:34Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T03:39:57Z",
       "latest_published_at": "2026-12-14T07:38:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "塞尔维亚一军工厂爆炸事故造成严重人员伤亡，外交部回应 - 上观新闻",
@@ -1603,12 +1734,12 @@
       "id": "2026-12-14-c0dff06ec4ffdc525dca",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T10:31:20Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T07:21:48Z",
       "latest_published_at": "2026-12-14T07:27:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Ecuador ruft wegen El Niño Notstand aus - tagesschau.de",
@@ -1683,12 +1814,12 @@
       "id": "2026-12-14-5f9e2107f33e40993acf",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T14:16:14Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T04:22:33Z",
       "latest_published_at": "2026-12-14T07:01:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "Tomorrow, Today Releases Interview With Mirror Particle Co-Founder Will Song on AI Built to Predict Human Behavior - azcentral.com and The Arizona Republic",
@@ -1763,12 +1894,12 @@
       "id": "2026-12-14-4511a14073afe0b547dd",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T08:31:23Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T06:44:08Z",
       "latest_published_at": "2026-12-14T06:57:10Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Top-Ranked Economist and Futurist Jason Schenker’s The Future of Energy After AI Becomes a #1 Bestseller on Amazon - The Des Moines Register",
@@ -1855,12 +1986,12 @@
       "id": "2026-12-14-d90505d0a80045e891cc",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T07:46:12Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-13T19:38:02Z",
       "latest_published_at": "2026-12-14T06:56:03Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Nithya Raman sworn in as Los Angeles mayor",
@@ -1936,89 +2067,9 @@
       "id": "2026-12-14-47b56ce5e55ae6f41d11",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T07:16:02Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T00:34:13Z",
       "latest_published_at": "2026-12-14T06:50:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 18
-    },
-    {
-      "title": "Merriam-Webster declares 'agency' its word of the year - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHpLUThRMTJrN3MxVExvamJkM3hNNEN2ejRWX3ZBcUh4dzc5Vk5od1BKZkdWM0F4SW1FU1BEX1FCSUhmODVHa1ktZVY1R0VUdFUtLUtiaVdqRzBEZk1RYVJhcUN5dmdrem1QcTBqSmE1Uzg3Sld0M2tnX0tMQTN4TUpCcEFSQXdQYkEtMtIBkgFBVV95cUxNTXVmd0xhTWktM2RJVTRFNDBieDJQUHRfbzhrUUl4ZVRpUUczU0lUa0FCNVhSWHBaQTU3OWl2aHFvSFVvc1QwSHRaZ1FvY0Q3cXBEdEd2SVJRaUdHVzM2MFhDM1p3UE5rV1UtOC1udGtNYkt5WDg3MVhFUkplMzZ5X3ZNcGo0SVZSN3ZTSURjMmdtUQ?oc=5",
-      "summary": "Merriam-Webster declares 'agency' its word of the year ABC News - Breaking News, Latest News and Videos",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "publisher_url": "https://abcnews.com",
-      "country": "US",
-      "published_at": "2026-12-14T06:07:47Z",
-      "lang": "en",
-      "t": "梅里亚姆-韦伯斯特宣布\"机构\"为当年的言行-ABC新闻-突破新闻,最新新闻和视频",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "Bozeman Daily Chronicle",
-        "WPLG Local 10",
-        "WTOP News"
-      ],
-      "articles": [
-        {
-          "title": "Merriam-Webster declares 'agency' its word of the year - ABC News - Breaking News, Latest News and Videos",
-          "t": "梅里亚姆-韦伯斯特宣布\"机构\"为当年的言行-ABC新闻-突破新闻,最新新闻和视频",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHpLUThRMTJrN3MxVExvamJkM3hNNEN2ejRWX3ZBcUh4dzc5Vk5od1BKZkdWM0F4SW1FU1BEX1FCSUhmODVHa1ktZVY1R0VUdFUtLUtiaVdqRzBEZk1RYVJhcUN5dmdrem1QcTBqSmE1Uzg3Sld0M2tnX0tMQTN4TUpCcEFSQXdQYkEtMtIBkgFBVV95cUxNTXVmd0xhTWktM2RJVTRFNDBieDJQUHRfbzhrUUl4ZVRpUUczU0lUa0FCNVhSWHBaQTU3OWl2aHFvSFVvc1QwSHRaZ1FvY0Q3cXBEdEd2SVJRaUdHVzM2MFhDM1p3UE5rV1UtOC1udGtNYkt5WDg3MVhFUkplMzZ5X3ZNcGo0SVZSN3ZTSURjMmdtUQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abcnews.com",
-          "published_at": "2026-12-14T06:07:47Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "Merriam-Webster declares ‘agency’ its word of the year - WTOP News",
-          "t": "Meriam-Webster宣布「机构」为今年的言论,",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNakpqRmFsYVZtQ3JIOHhUSHE1OXBEMW9DQzctRFBxOTAxaWJFeEtHY0ZVaXpPTFUwaGFjb0ZQV2FSaW5jMUxNUVFkVi1KQjlRQy1qRFdMelA3Q3ZuTElwWHNqNXJWY0JzdlFzcWhhZkxFemJrSGkxenlXeXpzUktlcjI4RW1zV2dVeTRQWDE0Q24?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://wtop.com",
-          "published_at": "2026-12-14T05:27:33Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WTOP News"
-        },
-        {
-          "title": "Merriam-Webster declares 'agency' its word of the year - Bozeman Daily Chronicle",
-          "t": "Merriam-Webster宣布“机构”为年度之词-博泽曼每日纪事",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNHMtZjNMaGE5ZUhsOFhyaEh2d2ZVX3RjRUdmbVFjUEdLdkxGWEJYeTVFdklQdjZsOWx3TzZacV9zeFlGeVdyYmR4TjBFTlpmQy1LRGtkNmQ3dVk0OTcxYWxLeURsaUFkQUx2U1gwZkdzR2llWmc3dkNVU18zZ0Zpc1MyS0E4T2R1WTNOTkdOU01oSmJtVW9RVVJQRWotSGdnR0V5VGkzdENtcTJzT3ZXdUNPYldLWGZOVmhsTmthS0FCSERvU2ZidVRYRkFJNHdiSWxMR3NRSXV5VWFzQjBUdzhvVmI4YkNEM3c?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bozemandailychronicle.com",
-          "published_at": "2026-12-14T05:26:16Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bozeman Daily Chronicle"
-        },
-        {
-          "title": "Merriam-Webster declares 'agency' its word of the year - WPLG Local 10",
-          "t": "Merriam-Webster 宣布“ 机构” 是当年的词—— WPLG Local 10",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOFhXd0I3UU40ekg0bmFOVjIyaldhNEZSVm5pWUhIOWU2LXd1NDNaSzRkTWE5OW9vbkE4MnMwWm5JRWttRXJQU2tvTzl6UWpwMThLekNNZXRjaVByWmRVNlg4RXQ2MWppNHdUclNOcUJNRzRKV1p6QXNoMktIUDlSbkJQUmZzMDhIZTJrWmduV054SS1adWlOZmVZb09oVUhpM1oweA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.local10.com",
-          "published_at": "2026-12-14T05:26:15Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WPLG Local 10"
-        }
-      ],
-      "id": "2026-12-14-ac726185c902656685c8",
-      "detail_path": "data/events/2026-12-14.json",
-      "first_seen_at": "2026-12-14T06:01:29Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
-      "first_published_at": "2026-12-14T05:26:15Z",
-      "latest_published_at": "2026-12-14T06:07:47Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 19
@@ -2083,7 +2134,7 @@
       "id": "2026-12-15-8ebcf9d34bd6a3ea0bed",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T19:01:32Z",
-      "last_ranked_at": "2026-12-14T20:16:06Z",
+      "last_ranked_at": "2026-12-14T20:31:26Z",
       "first_published_at": "2026-12-14T11:01:31Z",
       "latest_published_at": "2026-12-14T18:51:32Z",
       "total_article_count": 3,
