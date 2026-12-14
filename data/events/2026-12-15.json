@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T18:16:18Z",
+      "last_ranked_at": "2026-12-14T18:31:25Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -187,8 +187,8 @@
       "published_at": "2026-12-14T16:57:01Z",
       "lang": "en",
       "t": "微软总裁呼吁对人工智能进行监管 - WLUK",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "13WHAM-TV",
         "fox23.com",
@@ -197,7 +197,8 @@
         "The National News Desk",
         "WJAR",
         "WKRC",
-        "WLUK"
+        "WLUK",
+        "WOAI"
       ],
       "articles": [
         {
@@ -247,6 +248,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "13WHAM-TV"
+        },
+        {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - WOAI",
+          "t": "微软总裁呼吁对人工智能进行监管 - WOAI",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTnhoZm1aMzY4LWF2bzlHOG1RSkh6djJtX2U2MVBtN19WYVhnb2V5NU5hNzJJd01NbnJwWWgxZnFTNWpMS1VRNG81Rk1NeHpaZVc2Z2l4ZXFYOFFPSldzTnRMMFFxU2s0SFVGZWZwMTF6Yy1xVEVKM2toZ1ZoNmhneHNsa1BHRjAzVGhXcVRUSFMxUW02cjE1UllkbGhiVzdpdjRKUUhKYVJPaXMwVFdnOEJhTUw1Rk1wRUNMQ3AxMzhxUlFhamY3WWQtM09kWk10LVoyRDBvNWdQa1lFSmJTUEJzeDBpdkJEWXlXajZadWVvX2dRVGo0RHNpZ2pvcVFTUGZR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://news4sanantonio.com",
+          "published_at": "2026-12-14T15:59:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WOAI"
         },
         {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - WKRC",
@@ -300,11 +313,11 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T18:16:18Z",
+      "last_ranked_at": "2026-12-14T18:31:25Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-14T16:57:01Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
+      "total_article_count": 9,
+      "total_source_count": 9,
       "rank": 2
     },
     "2026-12-15-1ca5be001386cdae00e7": {
@@ -406,7 +419,7 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T18:16:18Z",
+      "last_ranked_at": "2026-12-14T18:31:25Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
@@ -414,5 +427,5 @@
       "rank": 7
     }
   },
-  "updated_at": "2026-12-14T18:16:18Z"
+  "updated_at": "2026-12-14T18:31:25Z"
 }
