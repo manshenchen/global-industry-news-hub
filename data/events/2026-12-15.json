@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T20:31:26Z",
+      "last_ranked_at": "2026-12-14T20:46:02Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -326,7 +326,7 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T20:31:26Z",
+      "last_ranked_at": "2026-12-14T20:46:02Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-14T16:57:01Z",
       "total_article_count": 10,
@@ -432,7 +432,7 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T20:31:26Z",
+      "last_ranked_at": "2026-12-14T20:46:02Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
@@ -505,7 +505,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-15-f2e31ff716e16803e714": {
+      "title": "New York City Artificial Intelligence - crossville-chronicle.com",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkJ1aTA5T2pVaWpXT05ueldYSm1aSUpULVh4WHktUGhIMlVJTFROcGd4UVZtNG8wcGxCbDZxTXdwVVlXV0FjX3ZWYlg0ZW84YVBabHFhZU5rUnEzTnhIX05GOEZyVklVekJqVmZQZEtuTmlWVlFuS3lMcjJIdGt0SldOMFZQdHBhN0ZUOGFHVVVvU3BDMUFQaWtMZmM2Z1NBaHNLdVRNelNxLVNMSFN0azBEcXd4NTE4TWZiczVOdk1OT0JPZWRQaGotSXpQS3ZF?oc=5",
+      "summary": "New York City Artificial Intelligence crossville-chronicle.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "crossville-chronicle.com",
+      "publisher_url": "https://www.crossville-chronicle.com",
+      "country": "US",
+      "published_at": "2026-12-14T19:11:59Z",
+      "lang": "en",
+      "t": "纽约市人工智能-crossville-chronicle.com",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "chronicleonline.com",
+        "crossville-chronicle.com",
+        "Rutland Herald"
+      ],
+      "articles": [
+        {
+          "title": "New York City Artificial Intelligence - crossville-chronicle.com",
+          "t": "纽约市人工智能-crossville-chronicle.com",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkJ1aTA5T2pVaWpXT05ueldYSm1aSUpULVh4WHktUGhIMlVJTFROcGd4UVZtNG8wcGxCbDZxTXdwVVlXV0FjX3ZWYlg0ZW84YVBabHFhZU5rUnEzTnhIX05GOEZyVklVekJqVmZQZEtuTmlWVlFuS3lMcjJIdGt0SldOMFZQdHBhN0ZUOGFHVVVvU3BDMUFQaWtMZmM2Z1NBaHNLdVRNelNxLVNMSFN0azBEcXd4NTE4TWZiczVOdk1OT0JPZWRQaGotSXpQS3ZF?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.crossville-chronicle.com",
+          "published_at": "2026-12-14T19:11:59Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "crossville-chronicle.com"
+        },
+        {
+          "title": "New York City Artificial Intelligence - chronicleonline.com",
+          "t": "纽约市人工智能-编年史. com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlIwSlpfS0ZiRkpkdGVuQmZQcm5vS05VZTVPN3VCOFRjdTN6VElMbWxzRzFDZEpsWm9La1pFQ19DZUFsYlU4cjBwakk2TXp5dXJIUHpDZ254QnFyNHVTTVVYTlpVVzN2V3VqYkNucE5qQjN0dWRJMVhRamVDU0lmYTVqaDJSVlNUTU5kaGRuNTRVRzQ2LWZMNzdvRVhWUS0tV2VTMXVUNnh0MVRsZjJjVEU4bVFoZXhPQ0tuWGlkRTRGUkhkVEpKcUZPaw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.chronicleonline.com",
+          "published_at": "2026-12-14T19:11:59Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "chronicleonline.com"
+        },
+        {
+          "title": "APTOPIX New York City Artificial Intelligence - Rutland Herald",
+          "t": "APTOPIX 纽约市人工智能-拉特兰先驱报.",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2NLQ21qV01DdUNQeURXR3BaQS1BeUlWSjA1Y2pSVEN5MHNQOFZQTTR2RFZMNUF5OHFlbWk2NExxU0l6QVU0SnhFOEVMajhxdWRtR21xZlA0dkw4eFNVWlpick0xMFV5ejdSbHVUeU1YNm44UmxjSVRyNkVZRjN6WVdmOEpSamI5dHgzMHY3MXlndVEybGdWZUJxcUloOXBtTFFnNlhkZGdHMUVMaE11TlpHbTExejBfSm1YUVEwQl8xM2VydThWWEtWVk8tcFlq?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.rutlandherald.com",
+          "published_at": "2026-12-14T19:09:57Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Rutland Herald"
+        }
+      ],
+      "id": "2026-12-15-f2e31ff716e16803e714",
+      "detail_path": "data/events/2026-12-15.json",
+      "first_seen_at": "2026-12-14T20:46:02Z",
+      "last_ranked_at": "2026-12-14T20:46:02Z",
+      "first_published_at": "2026-12-14T19:09:57Z",
+      "latest_published_at": "2026-12-14T19:11:59Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-14T20:31:26Z"
+  "updated_at": "2026-12-14T20:46:02Z"
 }
