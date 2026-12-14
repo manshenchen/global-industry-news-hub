@@ -75,12 +75,12 @@
       "id": "2026-12-14-09eab2626190e121ce4d",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T16:46:03Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T14:26:25Z",
       "latest_published_at": "2026-12-13T15:50:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-14-fbe46a00ce8fb152f110": {
       "title": "塞尔维亚军工厂爆炸事故遇难人数升至14人 - 新华网客户端",
@@ -167,7 +167,7 @@
       "id": "2026-12-14-fbe46a00ce8fb152f110",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T17:31:21Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T10:31:53Z",
       "latest_published_at": "2026-12-13T18:37:58Z",
       "total_article_count": 5,
@@ -326,7 +326,7 @@
       "id": "2026-12-14-1490f712d2fd03efa83f",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T13:28:00Z",
       "latest_published_at": "2026-12-13T23:20:00Z",
       "total_article_count": 5,
@@ -419,7 +419,7 @@
       "id": "2026-12-14-1cdf827244e52ed62b48",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T07:27:01Z",
       "latest_published_at": "2026-12-13T07:47:56Z",
       "total_article_count": 5,
@@ -566,12 +566,12 @@
       "id": "2026-12-14-d967956b856fb1b43425",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T18:31:03Z",
       "latest_published_at": "2026-12-13T18:34:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-14-2d72c99e838aa43c5bf9": {
       "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -737,7 +737,7 @@
       "id": "2026-12-14-f45023d0daea3f5611b8",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:46:19Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T02:31:22Z",
       "latest_published_at": "2026-12-13T19:12:34Z",
       "total_article_count": 6,
@@ -884,12 +884,12 @@
       "id": "2026-12-14-42d4cfcd63076ceabb07",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T23:01:26Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T11:50:05Z",
       "latest_published_at": "2026-12-13T12:46:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-14-e13952a08375ffc55ec7": {
       "title": "Australian prime minister urges human control of AI amid wave of cyberattacks - Reuters",
@@ -1016,7 +1016,7 @@
       "id": "2026-12-14-e13952a08375ffc55ec7",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T00:16:20Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T23:29:00Z",
       "latest_published_at": "2026-12-14T03:41:43Z",
       "total_article_count": 8,
@@ -1169,12 +1169,13 @@
       "published_at": "2026-12-14T02:34:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 5,
-      "article_count": 6,
+      "source_count": 6,
+      "article_count": 7,
       "sources": [
         "七一网",
         "中国共产党新闻网",
         "中证网",
+        "央视网",
         "新华网",
         "财联社"
       ],
@@ -1250,16 +1251,28 @@
           "country": "CN",
           "category": "头条",
           "publisher": "财联社"
+        },
+        {
+          "title": "大国外交进行时丨习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rejVraXJ3S3BRTWJualRkR0NkWUxPWkxacVBIY0dGRHJoQkdNZmdZZi03bE83MzlSV2xVY0tSamxISlZReFI5cEFWWTk3bFRqamFfNjdfWTJQQnBSbDRFZXlDVzRyeVpRdVdVN2FjdnNUTVVHOHlxTw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-13T23:07:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
         }
       ],
       "id": "2026-12-14-f917aaf1af8b29810cc1",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T02:16:09Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
-      "first_published_at": "2026-12-13T23:09:34Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
+      "first_published_at": "2026-12-13T23:07:00Z",
       "latest_published_at": "2026-12-14T02:34:00Z",
-      "total_article_count": 6,
-      "total_source_count": 5,
+      "total_article_count": 7,
+      "total_source_count": 6,
       "rank": 2
     },
     "2026-12-14-37f1e374cac48e768254": {
@@ -1415,7 +1428,7 @@
       "id": "2026-12-14-758bc3a616f9c17eadac",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T02:46:07Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-14T00:12:46Z",
       "latest_published_at": "2026-12-14T03:12:07Z",
       "total_article_count": 5,
@@ -1423,23 +1436,22 @@
       "rank": 3
     },
     "2026-12-14-4460b751edd3facaaaa4": {
-      "title": "Anthropic CEO warns ‘we don’t know how’ AI models work - The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVdkN0YzMDYwWVNnMFF6cUVmbmhra2ZScU1ITlNfZTN3UkdJV0w4cmtPSkh1cDBCV1JOdDB0OU9WMWZXY21yV0dqUEVWcWlYeUZZRy1GT1BoVGJZNk1GaVJKaUFBdld2akp0VDlFRmNOZTR0bVkxMERCQjh6WXh3MV9zY1VMWExSWGhCOXVTTWYtak9CQjlkTmRhQnBPdy1oN0E?oc=5",
-      "summary": "Anthropic CEO warns ‘we don’t know how’ AI models work The Straits Times",
+      "title": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVUV6eVFycmU0cENNWHdBcmVJM3RKa1VVN1kzckRubE1jQU92UmVHVldrOTZqWXBkUlFKT3paaFRwRXdVWXp3RERzN1pvTVp6Sm9WZEFRLUNIQldFOFFONXVaTEl6LW9ORFNxVUctTExhLURiUzF5QndNMERkcWx6WDk4QUJjbVNEQ3k5UGI3djlhSnR0c2RoblNBWHc0OWJTWU9QcUVQQ2ZaRS1IWm9xSXhqcjc1a1JVRTlWRFVLRzM4eHhmb195cDNleWFvVUY1aklYMkJfSXN5MHBkTU5kb9IB5gFBVV95cUxOQ3RqSW5RY0c4bWJiUkRMWUIyZkE4eDZmOU10aHhDMUEyZ1ZSemlTMHo1ZVpmWk5teGd4QXhPRlo2elhjdm5WUGRCLUpnejJRdTFNZTNGajdORm9Yb2lUU2oyczBDQ0RNQzFKLWpNQ3h2bVVUSVk0NUZKWXlUNjB6aUdVNlNEUEFyakxWS1pnaFJVTHNRM1JHVGxfak5EU2tiazVGZnJRSjZianVCTmx6eG5MeFRCRUFnWnlwaWdzSGJSTzNMQ3JINUtPN1FQM1VJR0Q1UUxSQnBMNnUyb0Q0WV9VZWhQQQ?oc=5",
+      "summary": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work The Economic Times",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Straits Times",
-      "publisher_url": "https://www.straitstimes.com",
+      "publisher": "The Economic Times",
+      "publisher_url": "https://m.economictimes.com",
       "country": "US",
-      "published_at": "2026-12-14T03:14:00Z",
+      "published_at": "2026-12-14T02:57:35Z",
       "lang": "en",
-      "t": "Anthropic CEO警告:「我们不知道AI模式如何运作,",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "Anthropic CEO Dario Amodei警告\"我们不知道\"AI模型如何工作-经济时报",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "Barron's",
-        "Firstpost",
-        "The Straits Times",
+        "The Economic Times",
         "Yahoo News Singapore"
       ],
       "articles": [
@@ -1454,6 +1466,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Straits Times"
+        },
+        {
+          "title": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work - The Economic Times",
+          "t": "Anthropic CEO Dario Amodei警告\"我们不知道\"AI模型如何工作-经济时报",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVUV6eVFycmU0cENNWHdBcmVJM3RKa1VVN1kzckRubE1jQU92UmVHVldrOTZqWXBkUlFKT3paaFRwRXdVWXp3RERzN1pvTVp6Sm9WZEFRLUNIQldFOFFONXVaTEl6LW9ORFNxVUctTExhLURiUzF5QndNMERkcWx6WDk4QUJjbVNEQ3k5UGI3djlhSnR0c2RoblNBWHc0OWJTWU9QcUVQQ2ZaRS1IWm9xSXhqcjc1a1JVRTlWRFVLRzM4eHhmb195cDNleWFvVUY1aklYMkJfSXN5MHBkTU5kb9IB5gFBVV95cUxOQ3RqSW5RY0c4bWJiUkRMWUIyZkE4eDZmOU10aHhDMUEyZ1ZSemlTMHo1ZVpmWk5teGd4QXhPRlo2elhjdm5WUGRCLUpnejJRdTFNZTNGajdORm9Yb2lUU2oyczBDQ0RNQzFKLWpNQ3h2bVVUSVk0NUZKWXlUNjB6aUdVNlNEUEFyakxWS1pnaFJVTHNRM1JHVGxfak5EU2tiazVGZnJRSjZianVCTmx6eG5MeFRCRUFnWnlwaWdzSGJSTzNMQ3JINUtPN1FQM1VJR0Q1UUxSQnBMNnUyb0Q0WV9VZWhQQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://m.economictimes.com",
+          "published_at": "2026-12-14T02:57:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Economic Times"
         },
         {
           "title": "‘We make AI models but we don’t know how they work’: Anthropic CEO Dario Amodei - Firstpost",
@@ -1495,12 +1519,12 @@
       "id": "2026-12-14-4460b751edd3facaaaa4",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T03:16:10Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-14T02:11:00Z",
       "latest_published_at": "2026-12-14T03:14:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 16
     },
     "2026-12-14-b61203f3da3e212675bc": {
       "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单 - 新华网客户端",
@@ -1588,7 +1612,7 @@
       "id": "2026-12-14-b61203f3da3e212675bc",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T03:16:10Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-14T01:59:00Z",
       "latest_published_at": "2026-12-14T02:22:56Z",
       "total_article_count": 5,
@@ -1655,7 +1679,7 @@
       "id": "2026-12-14-70afbd710436459e4b9d",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T03:46:16Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T14:21:33Z",
       "latest_published_at": "2026-12-14T02:47:34Z",
       "total_article_count": 3,
@@ -1722,7 +1746,7 @@
       "id": "2026-12-14-df9477aa9f5ae2188056",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T03:46:16Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-14T00:11:30Z",
       "latest_published_at": "2026-12-14T02:08:31Z",
       "total_article_count": 3,
@@ -1789,7 +1813,7 @@
       "id": "2026-12-14-55aadd94f46f957254be",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T04:01:32Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T21:07:18Z",
       "latest_published_at": "2026-12-14T02:22:06Z",
       "total_article_count": 3,
@@ -1856,7 +1880,7 @@
       "id": "2026-12-14-750a74e6c17541f75bab",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T04:31:22Z",
-      "last_ranked_at": "2026-12-14T04:31:22Z",
+      "last_ranked_at": "2026-12-14T04:46:17Z",
       "first_published_at": "2026-12-13T21:41:26Z",
       "latest_published_at": "2026-12-14T00:46:00Z",
       "total_article_count": 3,
@@ -1864,5 +1888,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-14T04:31:22Z"
+  "updated_at": "2026-12-14T04:46:17Z"
 }
