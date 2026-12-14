@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T23:31:25Z",
+      "last_ranked_at": "2026-12-14T23:46:19Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -184,7 +184,7 @@
       "publisher": "WCHS",
       "publisher_url": "https://wchstv.com",
       "country": "US",
-      "published_at": "2026-12-14T20:25:46Z",
+      "published_at": "2026-12-14T21:56:15Z",
       "lang": "en",
       "t": "微软总裁呼吁对人工智能进行监管 - WCHS",
       "source_count": 13,
@@ -211,7 +211,7 @@
           "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTEVoS2ZTdzdsWW82MUppU2xNdFpNbmNmNWJFQmxqdUtlMlB3LUlaOFIxenJKOElYVHhMdzFFV2w3aHNzZkl3cmRJMXVoTVprSGVZT1owdXM5NHh0QTQxVlBZM18wVkFjR1BJc0MwdWFfdWU2b3ZvcXZEQ0FKZ3RjUHlHNUQ3cndoLTZsUFA4RVVLN0VqZlotTXo3c3N0R3lhandULXFjTlpCTXFEMzdLTEFUaVlZbklkdHh2NmQ3aGNYbm0zRk5feGlFSnplOHdLWW1QMTNrclV2SEFOWDQzcWpmVmlhR1RIZk93MDdsUnR2cVp4WUY4?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://wchstv.com",
-          "published_at": "2026-12-14T20:25:46Z",
+          "published_at": "2026-12-14T21:56:15Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
@@ -365,9 +365,9 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T23:31:25Z",
+      "last_ranked_at": "2026-12-14T23:46:19Z",
       "first_published_at": "2026-12-14T15:54:30Z",
-      "latest_published_at": "2026-12-14T20:25:46Z",
+      "latest_published_at": "2026-12-14T21:56:15Z",
       "total_article_count": 13,
       "total_source_count": 13,
       "rank": 1
@@ -471,7 +471,7 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T23:31:25Z",
+      "last_ranked_at": "2026-12-14T23:46:19Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
@@ -618,12 +618,12 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-14T23:31:25Z",
+      "last_ranked_at": "2026-12-14T23:46:19Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-15-2363d21e7ecf606a3741": {
       "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit - MPR News",
@@ -698,12 +698,12 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-14T23:31:25Z",
+      "last_ranked_at": "2026-12-14T23:46:19Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-15-fb8f8f76d46353ff7df0": {
       "title": "Suneet Chandvani’s 'The Great Disruption' Examines the Impact of Artificial Intelligence on Economies and Societies - The Post-Crescent",
@@ -778,13 +778,13 @@
       "id": "2026-12-15-fb8f8f76d46353ff7df0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-14T23:31:25Z",
+      "last_ranked_at": "2026-12-14T23:46:19Z",
       "first_published_at": "2026-12-14T14:47:53Z",
       "latest_published_at": "2026-12-14T14:53:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     }
   },
-  "updated_at": "2026-12-14T23:31:25Z"
+  "updated_at": "2026-12-14T23:46:19Z"
 }
