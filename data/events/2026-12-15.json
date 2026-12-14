@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T16:46:17Z",
+      "last_ranked_at": "2026-12-14T17:01:31Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -261,13 +261,93 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T16:46:17Z",
+      "last_ranked_at": "2026-12-14T17:01:31Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-14T16:06:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 8
+    },
+    "2026-12-15-1ca5be001386cdae00e7": {
+      "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KCRG",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0QtN3RVV3M5SzJpYlV5TWJqUFF1Zy1zQkp4MlRfd1MxVEFETTJlSVU0NFJXWkljcEhSYnpQMWRYWDVZY2NaWU1WTWJXazdWR2IyTzlOQnZSMndkVW1lTVo1TUVIRWwweWc1WlRfcEV4TE9HV181N1ZTT0lKdkNHOTE0aVNGUFRzWU9Ea0UzYnA4Q0NONl90WdIBrAFBVV95cUxQRHQ1SXpqdGJmZ3NIdFZXbTNkdjNaY0R3cXdJN1lCOGZSSU1mdVp5eEE3VDc4VU5QWEd6bmlkaE1yb19LLWkzckE5azdBeUZnOHV3ZXpUck9OZ20xcXE1N0k0SzZ6WUxMR2VzMFFCYXVGQi1yNlpHODhMNmNnNTdWdk9NT1FrVU1UbVY3dnRuTlRjUlQtcjd1QTVYb1BlZ0FNaUhOTWo5OGI3eEdz?oc=5",
+      "summary": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida KCRG",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KCRG",
+      "publisher_url": "https://www.kcrg.com",
+      "country": "US",
+      "published_at": "2026-12-14T15:28:00Z",
+      "lang": "en",
+      "t": "贸易、AI和乌克兰:当特朗普在佛罗里达州主办G20领导人时,",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "KCRG",
+        "KFYR-TV",
+        "KTVF Fairbanks",
+        "WCAX"
+      ],
+      "articles": [
+        {
+          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KCRG",
+          "t": "贸易、AI和乌克兰:当特朗普在佛罗里达州主办G20领导人时,",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0QtN3RVV3M5SzJpYlV5TWJqUFF1Zy1zQkp4MlRfd1MxVEFETTJlSVU0NFJXWkljcEhSYnpQMWRYWDVZY2NaWU1WTWJXazdWR2IyTzlOQnZSMndkVW1lTVo1TUVIRWwweWc1WlRfcEV4TE9HV181N1ZTT0lKdkNHOTE0aVNGUFRzWU9Ea0UzYnA4Q0NONl90WdIBrAFBVV95cUxQRHQ1SXpqdGJmZ3NIdFZXbTNkdjNaY0R3cXdJN1lCOGZSSU1mdVp5eEE3VDc4VU5QWEd6bmlkaE1yb19LLWkzckE5azdBeUZnOHV3ZXpUck9OZ20xcXE1N0k0SzZ6WUxMR2VzMFFCYXVGQi1yNlpHODhMNmNnNTdWdk9NT1FrVU1UbVY3dnRuTlRjUlQtcjd1QTVYb1BlZ0FNaUhOTWo5OGI3eEdz?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kcrg.com",
+          "published_at": "2026-12-14T15:28:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KCRG"
+        },
+        {
+          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WCAX",
+          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3NmQ0VXRTNUTU1POHRsZmRobnhWQXRDeldZc2M1UWVIOHZoMTFJZUNiTjJlRDhhZlV2SDgybEUxWE96a2kwSjVUTEFIYXItcFA0a2hKT0Q0dGtLQ0lvOXNydEZiYVZDUlJuZEh4R0hqX25IU0QxTzFrYm8xTFBQTHdDUnRsLWFWY1c4QmlyTXJPM2U3ckszStIBrAFBVV95cUxNY3NTUjM3anRSbHgtYmJSVG1NRV9wZzBncEQ5M0lIMGFuWEQwM214VVRNT1BHbmdZR19OWmYyQVM5RXlfbU1TWm1VcU83LXpVQ2tjZmlvNXVjdWc5RkpxVFppOWdJdW5WQ1MzbkdXb0lncmZxTXpoSXJCU3Nzekp6cUtRYTdjQnBiLWVxV0JCRVktb0J0OG9lTXVxNzVfV3ZOaDZvT2ZFaHZQWTR0?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wcax.com",
+          "published_at": "2026-12-14T15:28:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCAX"
+        },
+        {
+          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KFYR-TV",
+          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUs4ZUxXNTBoWTZldnFkUXlIRS11UjhuMWdoUlpZY0d2SzV2YzlqT1U4dmFPRXpEVVdFTW52YWU2TURkazBlaF8wLUZLXzZKdmdGWktnMDRUS3NHWlhQODlwaC1HbDBQLWVkS3pGRjJnSnh2MmI4MkVTdm40ZzdqSklPeXlvWGlFbzgyRXozVlhBSlRsMk1qWjFjONIBrwFBVV95cUxNUzlwVzhjbzJXVEsxQkJHcGRwY0Ztb0VGTFlxc3VzZm42ZEZrTEJ2eTU3Z1NxR1BrSUp3cmZMX0VFZTk5WWU4bmtUaUFEcUxiZUNvT3hyRWFDbE9CTHZsNXNPUjNHWFhreTFWbjdUOHl6WmdIcHV0eUpTWW9RVjJqa1ZiMVFKeVltNFh5TlVvS29KMFRPVjV5UXNJZXlDeUl6cTA0QWpyM01ScTZveTRr?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kfyrtv.com",
+          "published_at": "2026-12-14T15:28:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KFYR-TV"
+        },
+        {
+          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KTVF Fairbanks",
+          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办G20领导人,",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYXJxWlkwS0JhTHFIdXppRGxaQjd6bGMzcVdYbXp0Skg3M0lZQUpYVS1OYklhblN0OWhuZGZocEd4MF84bjg4dC1aSDRpLWhmeUhxdjdLMm9qUFpRLUhHYzBJbm9GWGc3VTVVVy1lRjZNZFF6enFiRWpQc3RBcVEwbEVnb2V6NHNhbnRLMjV4R0RsdXhTQ00tajdLTDdIaFJmY0dxTmF1QTBRb3fSAb8BQVVfeXFMTjBoOG94VUdOZHVXTHFiM2wtZldPN25JYloyQ09iR2hwRVJ4MW1LUmlXbzVMX2pSYnVWYllBZTNuRWoxeXlYTWtWN0RieFhzWjhhMmtrNXVnR09HSXJHVldxWjJ5RVBQaVg1N25RSTNVY1dXUi1XTTZrY3dFVjRnSHBDSFA1ajhwZEl1TVRCVkNQdUI3QlBHQUIzdlF3VFh4RmlEaTJCbmhPa1U0aGZWN2k5X1p4ZkQ3QjlONWxibmM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.webcenterfairbanks.com",
+          "published_at": "2026-12-14T15:28:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KTVF Fairbanks"
+        }
+      ],
+      "id": "2026-12-15-1ca5be001386cdae00e7",
+      "detail_path": "data/events/2026-12-15.json",
+      "first_seen_at": "2026-12-14T17:01:31Z",
+      "last_ranked_at": "2026-12-14T17:01:31Z",
+      "first_published_at": "2026-12-14T15:28:00Z",
+      "latest_published_at": "2026-12-14T15:28:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-14T16:46:17Z"
+  "updated_at": "2026-12-14T17:01:31Z"
 }
