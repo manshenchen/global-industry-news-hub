@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:15:57Z",
+  "updated_at": "2026-12-14T01:31:23Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,7 +89,7 @@
       "id": "2026-12-14-e13952a08375ffc55ec7",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T00:16:20Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T23:29:00Z",
       "latest_published_at": "2026-12-13T23:41:01Z",
       "total_article_count": 5,
@@ -182,7 +182,7 @@
       "id": "2026-12-13-c7c8badb4eab2aba7aa4",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T11:01:29Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T08:25:00Z",
       "latest_published_at": "2026-12-13T09:17:02Z",
       "total_article_count": 5,
@@ -275,7 +275,7 @@
       "id": "2026-12-14-1cdf827244e52ed62b48",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T07:27:01Z",
       "latest_published_at": "2026-12-13T07:47:56Z",
       "total_article_count": 5,
@@ -368,7 +368,7 @@
       "id": "2026-12-13-ec26a394c908b1525881",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T08:46:07Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T05:48:27Z",
       "latest_published_at": "2026-12-13T06:35:54Z",
       "total_article_count": 5,
@@ -472,7 +472,7 @@
       "id": "2026-12-14-f45023d0daea3f5611b8",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:46:19Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T02:31:22Z",
       "latest_published_at": "2026-12-13T19:12:34Z",
       "total_article_count": 6,
@@ -564,12 +564,92 @@
       "id": "2026-12-14-fbe46a00ce8fb152f110",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T17:31:21Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T10:31:53Z",
       "latest_published_at": "2026-12-13T18:37:58Z",
       "total_article_count": 5,
       "total_source_count": 4,
       "rank": 6
+    },
+    {
+      "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军 - 广州日报新花城",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEp3WkYxVkxvR25EZ0x4R1F5ZE5VRW1PVGlQZVhUSlFmdXRqbzcyR1NXUXRVdnJqZ2N3Q1lyX2RvcklPRTl5cUExZGpGcF94OVpjQy1iamtBRzdJYVJjOWxqMkh2RlJwMnpmR01VWFNaNG0xM2VZX2RaLWtFclQ4Qm41V05kYWFpNmc?oc=5",
+      "summary": "王祉怡夺得世界羽联巡回赛总决赛女单冠军 广州日报新花城 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "广州日报新花城",
+      "publisher_url": "https://huacheng.gz-cmc.com",
+      "country": "CN",
+      "published_at": "2026-12-13T23:16:52Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "中国新闻网",
+        "广州日报新花城",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军 - 广州日报新花城",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEp3WkYxVkxvR25EZ0x4R1F5ZE5VRW1PVGlQZVhUSlFmdXRqbzcyR1NXUXRVdnJqZ2N3Q1lyX2RvcklPRTl5cUExZGpGcF94OVpjQy1iamtBRzdJYVJjOWxqMkh2RlJwMnpmR01VWFNaNG0xM2VZX2RaLWtFclQ4Qm41V05kYWFpNmc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://huacheng.gz-cmc.com",
+          "published_at": "2026-12-13T23:16:52Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "广州日报新花城"
+        },
+        {
+          "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzg1azhNRjVfMmFlS3haT2doQjR3cDRaQmFNVzF4YTJ5dzZ6eWp6aXkxd24xbVYyM0RhdjB2RmFYT0hJTmFXaUFLblJJM0hnMmJoa29DZ1g2VENvX2dHenBUbkVGTUFUOTRTcEJZR1NELTZ0dXc3VlBsVVp2bnNPcHhESHg5ZjNyWEV0bjV2VDVkazYtVEhldFF3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-13T07:21:59Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsUEZkelAxbXF0SFNHbjg4SVFDajBPWnRSaVNnMUd5U0hTOU5iOGZVdWQ1Y2cwSWZyMnV2X1V5ZHVKcE12Wkc3SHM2TzNrZVdSOUdvXzBFODd5NkpabV9qTXoxekNxRjY0?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-13T07:06:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUQ1Q001c0N0NVpoOTY0N3VLbmswSHBuSlJYTTdhSFF0THhnQ1VVZ0xlQlE0ZUdvWUd2RmU4a0g1RHpIa0JaOTBjcTRhWldpN3hQVkhYRUEtUUNnZFVWZU9MXzV5bUxRdHdMMnpOQ2xUWVVMTXl5VjN1TldlSTlGYg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-13T07:06:01Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-13-e00fbb479533e369c29e",
+      "detail_path": "data/events/2026-12-13.json",
+      "first_seen_at": "2026-12-13T08:46:07Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
+      "first_published_at": "2026-12-13T07:06:01Z",
+      "latest_published_at": "2026-12-13T23:16:52Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     {
       "title": "孙颖莎4-3击败王艺迪，夺得WTT总决赛女单冠军 - 观察者网",
@@ -644,12 +724,12 @@
       "id": "2026-12-14-1490f712d2fd03efa83f",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T18:31:26Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T13:28:00Z",
       "latest_published_at": "2026-12-13T22:57:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Emanuel Rose Joins Media Contributors Network to Share AI Marketing Insights - Milwaukee Journal Sentinel",
@@ -724,12 +804,12 @@
       "id": "2026-12-14-d967956b856fb1b43425",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T18:31:03Z",
       "latest_published_at": "2026-12-13T18:34:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "\"Ein Colt für alle Fälle\"-Star Lee Majors ist tot - tagesschau.de",
@@ -804,12 +884,12 @@
       "id": "2026-12-14-09eab2626190e121ce4d",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T16:46:03Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T14:26:25Z",
       "latest_published_at": "2026-12-13T15:50:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Trump to host G20 summit with US-China trade and AI rivalry in the spotlight - KCRA",
@@ -884,12 +964,92 @@
       "id": "2026-12-13-3da1dee0bdf70c8d3924",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T14:46:18Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T14:04:00Z",
       "latest_published_at": "2026-12-13T14:04:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
+    },
+    {
+      "title": "2026贺岁档票房破7亿元 - 创业邦",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pZ1hHbFJ4TV96ekN3TVMxMUNoWU1hdTVoazczRm10YkxnbEpVYVdxa1dYWk9RRUNQaF9CNmktdV9hYmZVc2pvX2pBdXlITUdr?oc=5",
+      "summary": "2026贺岁档票房破7亿元 创业邦 2026贺岁档总票房突破6亿元 新浪财经 今年贺岁档题材丰富多元 年末电影消费势能持续释放 中国青年网 曹岩说说丨电影贺岁档票房超5亿 岁末大银幕等着你！ 昆明信息港 2026电影贺岁档票房已超5亿元 超70部影片定档 国际在线",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "创业邦",
+      "publisher_url": "https://m.cyzone.cn",
+      "country": "CN",
+      "published_at": "2026-12-13T12:46:02Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Sohu",
+        "凤凰网财经",
+        "创业邦",
+        "手机新浪网"
+      ],
+      "articles": [
+        {
+          "title": "2026贺岁档票房破7亿元 - 创业邦",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pZ1hHbFJ4TV96ekN3TVMxMUNoWU1hdTVoazczRm10YkxnbEpVYVdxa1dYWk9RRUNQaF9CNmktdV9hYmZVc2pvX2pBdXlITUdr?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.cyzone.cn",
+          "published_at": "2026-12-13T12:46:02Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "创业邦"
+        },
+        {
+          "title": "2026贺岁档票房破7亿元 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUJTZWJyXzBhY0tLUjEwTHJIOXJHbk1jSWpXSzE4VFRxQ0Z3VEZ6cHIwV3F6LVh0VTRwN3ZwaFVfVDhrNXI0MkZ4Q0k1dzR5Mno3a3lXLWpSRGZGNWwwTUlYVE9XODZ5SUg4c0NSOWxERlRDQUI1bFozaUN5NVJaXzRnaWdvTlpCSERRcA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-13T12:44:22Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "2026贺岁档票房破7亿元_7x24快讯_新浪财经 - 手机新浪网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxa2JtNW1iRk16SC1VVHYyaFlCcng0d2FmRmdOQ1BlZUJhWEtvR0d1QUxDTnl6V2tZOUFxYTU3dVBvdlVhS2M5RmlpNA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://wap.cj.sina.cn",
+          "published_at": "2026-12-13T11:54:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "手机新浪网"
+        },
+        {
+          "title": "2026贺岁档票房破7亿元 - 凤凰网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kbUNBTUVYMXp1VFdNZXZJUkE1emE4cjAzcnpiaFZYV19TaUVITlM3Z1h4a0IzZ2x5ZGxVNnl2c0RwdGk3cHZPaXdjeXk3MTE2?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.ifeng.com",
+          "published_at": "2026-12-13T11:50:05Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "凤凰网财经"
+        }
+      ],
+      "id": "2026-12-14-42d4cfcd63076ceabb07",
+      "detail_path": "data/events/2026-12-14.json",
+      "first_seen_at": "2026-12-13T23:01:26Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
+      "first_published_at": "2026-12-13T11:50:05Z",
+      "latest_published_at": "2026-12-13T12:46:02Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
     },
     {
       "title": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力 - 新蓝网",
@@ -964,12 +1124,12 @@
       "id": "2026-12-13-ceb7eff15b73f88ae5e2",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T07:16:10Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T03:07:31Z",
       "latest_published_at": "2026-12-13T04:33:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 13
     },
     {
       "title": "伊朗军队宣布击落一架美军MQ-9无人机 - 中国新闻网",
@@ -1031,12 +1191,12 @@
       "id": "2026-12-14-f6055f1a32fb5b0c99c6",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-14T01:15:57Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T21:32:17Z",
       "latest_published_at": "2026-12-13T23:16:15Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks. - Yahoo Finance",
@@ -1098,17 +1258,17 @@
       "id": "2026-12-14-c1ee93183ab5b227727c",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T18:30:02Z",
       "latest_published_at": "2026-12-13T18:50:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "Serbia mourns as factory explosions death toll rises to 13 - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkxGdXQzYWRwenF3d3pCNEVESDE3d25ZSFhUczZyOGJtYzlGc0RPWE9VZElFNTR0SDViWDcwaVprNjlGcDNyM0Q4U1U4VVkwbGN1OHlVRGwyV3VaeDgtZ3Z3TlQ0SURDS202WWZhYUtMQ0xaZkpvdm0zeUdibnVGd3BRYl83cVNJdjB4LU95RVIzTlNpaDhYc0ZwVEFMSktTcnfSAacBQVVfeXFMT1lBMXNXWm9wYnZpQThBQWtMZmcwNFo4cGphSUtsTDl0ZDZfTGJUNUVMaW5RaXF4SDEtTEVQUDJxUmlmRUg4blg4ZWNNZWN0VDREMXgwcGJ5OE1XVDYwVlJZWnplZWlwc0VScWtzcExPNkxGQTJudzZBdVBEaDVxNWRkSlBaSzd1T1lEczQ2OHBOT3BVeEtwUExrZzlxT1dfWkp3dUIwZHc?oc=5",
-      "summary": "Serbia mourns as factory explosions death toll rises to 13 Al Jazeera Serbia explosion: Factory blast site 'gradually' stabilising but cause not confirmed, says interim president BBC ‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror Al Jazeera Serbia beg",
+      "summary": "Serbia mourns as factory explosions death toll rises to 13 Al Jazeera Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770 AP News The World in Brief: death toll ",
       "source": "Google News 印度",
       "category": "头条",
       "publisher": "Al Jazeera",
@@ -1177,12 +1337,12 @@
       "id": "2026-12-13-0c373ae06614a20aa5fd",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T14:01:32Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T12:25:50Z",
       "latest_published_at": "2026-12-13T17:48:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 16
     },
     {
       "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
@@ -1257,12 +1417,12 @@
       "id": "2026-12-13-9c53fa00d9cb82a89539",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T13:01:21Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T01:39:28Z",
       "latest_published_at": "2026-12-13T17:15:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 17
     },
     {
       "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -1324,12 +1484,12 @@
       "id": "2026-12-14-2d72c99e838aa43c5bf9",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T19:31:17Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T16:13:41Z",
       "latest_published_at": "2026-12-13T16:35:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
     },
     {
       "title": "Goldman Sachs May Hire 10% Fewer Junior Bankers. Its President Says AI Agents ‘Will Be Our Robots’ - The Globe and Mail",
@@ -1391,79 +1551,12 @@
       "id": "2026-12-14-5108cf931c2137493162",
       "detail_path": "data/events/2026-12-14.json",
       "first_seen_at": "2026-12-13T17:46:03Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T15:48:00Z",
       "latest_published_at": "2026-12-13T16:08:42Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
-    },
-    {
-      "title": "2026贺岁档票房破7亿元 - 创业邦",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pZ1hHbFJ4TV96ekN3TVMxMUNoWU1hdTVoazczRm10YkxnbEpVYVdxa1dYWk9RRUNQaF9CNmktdV9hYmZVc2pvX2pBdXlITUdr?oc=5",
-      "summary": "2026贺岁档票房破7亿元 创业邦 2026电影贺岁档票房已超5亿元 超70部影片定档 四川在线 2026贺岁档总票房突破6亿元 新浪财经 上映题材多元、影院配套升级 多角度满足观影需求 Sohu 近70部影片接力上映，贺岁档票房已突破5.5亿元 盐城要闻",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "创业邦",
-      "publisher_url": "https://m.cyzone.cn",
-      "country": "CN",
-      "published_at": "2026-12-13T12:46:02Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Sohu",
-        "凤凰网财经",
-        "创业邦"
-      ],
-      "articles": [
-        {
-          "title": "2026贺岁档票房破7亿元 - 创业邦",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pZ1hHbFJ4TV96ekN3TVMxMUNoWU1hdTVoazczRm10YkxnbEpVYVdxa1dYWk9RRUNQaF9CNmktdV9hYmZVc2pvX2pBdXlITUdr?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.cyzone.cn",
-          "published_at": "2026-12-13T12:46:02Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "创业邦"
-        },
-        {
-          "title": "2026贺岁档票房破7亿元 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUJTZWJyXzBhY0tLUjEwTHJIOXJHbk1jSWpXSzE4VFRxQ0Z3VEZ6cHIwV3F6LVh0VTRwN3ZwaFVfVDhrNXI0MkZ4Q0k1dzR5Mno3a3lXLWpSRGZGNWwwTUlYVE9XODZ5SUg4c0NSOWxERlRDQUI1bFozaUN5NVJaXzRnaWdvTlpCSERRcA?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-13T12:44:22Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        },
-        {
-          "title": "2026贺岁档票房破7亿元 - 凤凰网财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kbUNBTUVYMXp1VFdNZXZJUkE1emE4cjAzcnpiaFZYV19TaUVITlM3Z1h4a0IzZ2x5ZGxVNnl2c0RwdGk3cHZPaXdjeXk3MTE2?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://finance.ifeng.com",
-          "published_at": "2026-12-13T11:50:05Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "凤凰网财经"
-        }
-      ],
-      "id": "2026-12-14-42d4cfcd63076ceabb07",
-      "detail_path": "data/events/2026-12-14.json",
-      "first_seen_at": "2026-12-13T23:01:26Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
-      "first_published_at": "2026-12-13T11:50:05Z",
-      "latest_published_at": "2026-12-13T12:46:02Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "普京称“萨尔马特”导弹系统已投入战斗值班 - 大河财立方",
@@ -1525,76 +1618,9 @@
       "id": "2026-12-13-b41e519462eeac9a4572",
       "detail_path": "data/events/2026-12-13.json",
       "first_seen_at": "2026-12-13T12:46:11Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
+      "last_ranked_at": "2026-12-14T01:31:23Z",
       "first_published_at": "2026-12-13T08:38:57Z",
       "latest_published_at": "2026-12-13T11:29:29Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "刘圣书/谭宁夺得世界羽联巡回赛总决赛女双冠军 - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNFhiYUdNSy1oOE5PQXRqUXo1T3BQUERIeHNTUm9NaVI2bkxueTA0b0MwNEVpX2prUEszVnlXR1hyZHhURHZPcEVXLThTeTBwUmdzWDBGZ1hjNk9XV1hLRDZMallldWpXY2hUdnNxZThtc3otZEtDSjBBT2JwcHItN21iRHRycTB5N3NkTnEzWTg3TXM2dkkySXJ3?oc=5",
-      "summary": "刘圣书/谭宁夺得世界羽联巡回赛总决赛女双冠军 新华网客户端 （体育）羽毛球——世巡赛总决赛女双决赛：刘圣书/谭宁夺得冠军 Sohu 圣坛组合展望女双决赛 冲击年终金牌 中华网 羽联年终总决赛｜福松105分钟胜出 李白3连冠梦碎 China Press 世界巡回赛总决赛 | 3局挫福松组合 圣坛主场夺首冠 - 体育 - 即时体育 Sin Chew Daily",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新华网客户端",
-      "publisher_url": "https://app.xinhuanet.com",
-      "country": "CN",
-      "published_at": "2026-12-13T10:42:16Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "新华报业网",
-        "新华网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "刘圣书/谭宁夺得世界羽联巡回赛总决赛女双冠军 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNFhiYUdNSy1oOE5PQXRqUXo1T3BQUERIeHNTUm9NaVI2bkxueTA0b0MwNEVpX2prUEszVnlXR1hyZHhURHZPcEVXLThTeTBwUmdzWDBGZ1hjNk9XV1hLRDZMallldWpXY2hUdnNxZThtc3otZEtDSjBBT2JwcHItN21iRHRycTB5N3NkTnEzWTg3TXM2dkkySXJ3?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-13T11:07:04Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "刘圣书/谭宁夺得世界羽联巡回赛总决赛女双冠军 - 新华报业网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SZjdGUk90STFTT0loTjBTa1dXT2JHUEtuMHlWY1Fvd3lBMF8wMEQ3dlBuLVJRMFFIN09LbjBYVmFOYm1TZDlENkZtZk9JS2ozRUd0dHNWMmR0dWtYQkZRUUgzTWx5RWhfaHI0?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.xhby.net",
-          "published_at": "2026-12-13T09:47:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华报业网"
-        },
-        {
-          "title": "刘圣书/谭宁夺得世界羽联巡回赛总决赛女双冠军 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CMURMNEVlUnlsMVM4NlkxYUFydUdNUEdzUzNvTHFwMmdXeTlOYWVveWVZZjJTbUFjSUNjRkF3NnBZWHRRclpKNzhpUUUzb1dkQk9PamxNRjN1a2tfVWExaEdmSG1uZkZZNDlQTXA2ek1UU3BzM0tocHhhTmpJZ2M?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.xinhuanet.com",
-          "published_at": "2026-12-13T09:45:26Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-13-068f4e69f1684d8f842e",
-      "detail_path": "data/events/2026-12-13.json",
-      "first_seen_at": "2026-12-13T11:01:29Z",
-      "last_ranked_at": "2026-12-14T01:15:57Z",
-      "first_published_at": "2026-12-13T09:45:26Z",
-      "latest_published_at": "2026-12-13T11:07:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
