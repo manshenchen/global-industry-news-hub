@@ -168,27 +168,27 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T18:01:34Z",
+      "last_ranked_at": "2026-12-14T18:16:18Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-15-c21fa1eceea63136a974": {
-      "title": "Microsoft president calls for regulation regarding artificial intelligence - KDBC",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPM3NZeGxHeklzQnZ4QldwRVhkQmNjMzl4RVJzWl9vVFVFTTVRSEFkNk1yUFRqcTJHSWs2azZWUTYzQ3RyUE1YSk1KR0w3ZFFBc2ZQNE1CcWwtejFJM2gyclQwQVE4QWQ5Y3dZQjh5cnlnZ3FLVU1oZk9wczVOR1JTS3ZxUFlmNmdxYXR1ZXplcUJjdUtidGdmeHdsOTRPS1pvaGoySWtkTGJJMHN2X0JHYW9sWFI3dHg5aDBwUHVmdGp4UlZ2V1hyVWtMeWc3NU1NT2hUOWExX3ZyRmdTMktZQWxCcmhCaFNvTVp4LUpaQllWM0k5X0kzYnlybU1vaEJkZWRUdnBn?oc=5",
-      "summary": "Microsoft president calls for regulation regarding artificial intelligence KDBC",
+      "title": "Microsoft president calls for regulation regarding artificial intelligence - WLUK",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTUdObjZJd2VLX0VhMUQ0cWh4LXh5WVU2ZEpJa1JlOFZHeUtVWW5JdXRBNU43M1ZNRXAxVmxTeWhMdExQZjJ4WEtwRkNKeVZwVVdodnVpbzJyUGZZb1pjZnBTdWtPUk5oVXhHcHRlVFZsU2VLSFJJMEhNVU40WXpUUlhIY0s5UTdqdmhDMnBmNkJ0b0ZfamJQd1hhNEV4WnhzczNlZVFVTXczYUgzWFNrTy1lVXczZ3FlWlBURW4wWGlZTmlMM2drQTZDcFotTnVvVHF2WGRDTUczdkFMVDhucjFLUXIwNUc3Tmt2Y2VQNjQyM3U4SnNOQjBOOHNRZw?oc=5",
+      "summary": "Microsoft president calls for regulation regarding artificial intelligence WLUK",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KDBC",
-      "publisher_url": "https://cbs4local.com",
+      "publisher": "WLUK",
+      "publisher_url": "https://fox11online.com",
       "country": "US",
-      "published_at": "2026-12-14T16:06:02Z",
+      "published_at": "2026-12-14T16:57:01Z",
       "lang": "en",
-      "t": "微软总裁呼吁对人工智能进行监管 - KDBC",
-      "source_count": 7,
-      "article_count": 7,
+      "t": "微软总裁呼吁对人工智能进行监管 - WLUK",
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "13WHAM-TV",
         "fox23.com",
@@ -196,9 +196,22 @@
         "KRCG",
         "The National News Desk",
         "WJAR",
-        "WKRC"
+        "WKRC",
+        "WLUK"
       ],
       "articles": [
+        {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - WLUK",
+          "t": "微软总裁呼吁对人工智能进行监管 - WLUK",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTUdObjZJd2VLX0VhMUQ0cWh4LXh5WVU2ZEpJa1JlOFZHeUtVWW5JdXRBNU43M1ZNRXAxVmxTeWhMdExQZjJ4WEtwRkNKeVZwVVdodnVpbzJyUGZZb1pjZnBTdWtPUk5oVXhHcHRlVFZsU2VLSFJJMEhNVU40WXpUUlhIY0s5UTdqdmhDMnBmNkJ0b0ZfamJQd1hhNEV4WnhzczNlZVFVTXczYUgzWFNrTy1lVXczZ3FlWlBURW4wWGlZTmlMM2drQTZDcFotTnVvVHF2WGRDTUczdkFMVDhucjFLUXIwNUc3Tmt2Y2VQNjQyM3U4SnNOQjBOOHNRZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox11online.com",
+          "published_at": "2026-12-14T16:57:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WLUK"
+        },
         {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - KDBC",
           "t": "微软总裁呼吁对人工智能进行监管 - KDBC",
@@ -287,12 +300,12 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T18:01:34Z",
+      "last_ranked_at": "2026-12-14T18:16:18Z",
       "first_published_at": "2026-12-14T15:54:30Z",
-      "latest_published_at": "2026-12-14T16:06:02Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
-      "rank": 4
+      "latest_published_at": "2026-12-14T16:57:01Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 2
     },
     "2026-12-15-1ca5be001386cdae00e7": {
       "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WVLT",
@@ -306,12 +319,13 @@
       "published_at": "2026-12-14T15:28:00Z",
       "lang": "en",
       "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "KCRG",
         "KFYR-TV",
         "KTVF Fairbanks",
+        "KXII",
         "WCAX",
         "WVLT"
       ],
@@ -339,6 +353,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KCRG"
+        },
+        {
+          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KXII",
+          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办G20领导人,",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGpjTjMydUs4WnptbVRaZ0x0NjVWc1RaV2ViWjQwZ2hIWVpmNGptMVVZQjZmQU10ZDYzU0sxb0pvNEZ1Q2hLdmVFSkxUOW5vQTFXNW13bkZUZ0gwV3pEZjlzemp3bmFRV1NFT1dTUDNZd3ZBcGFzOGVlb29tNHloMmRMNjBuY2RDUWwwRzR4OEZTZVE2aHRmSdIBrAFBVV95cUxObEZ6OVFXM3pUbDI2b09UN1NGNVliNDF3cC13Y3F6ZWtmY0M0SnRLVWtTUEpGSUpnVHBTdW92OFBnV2VOY3JPX1JURkxqa2hyMmpDYWI2NEVWcXdNZFQyZkt6djRtOG9KQnN5YnpIWVcxY0QzZlZMODlwNkxkZ1FlWEhLNVBxNUFNaWNNdk0wUmg3bnNEWmhxMmhtWWFqQk1YR0ZhR2wzd21UQnFl?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kxii.com",
+          "published_at": "2026-12-14T15:28:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KXII"
         },
         {
           "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WCAX",
@@ -380,13 +406,13 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T18:01:34Z",
+      "last_ranked_at": "2026-12-14T18:16:18Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 10
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 7
     }
   },
-  "updated_at": "2026-12-14T18:01:34Z"
+  "updated_at": "2026-12-14T18:16:18Z"
 }
