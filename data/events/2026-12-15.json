@@ -168,27 +168,27 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T23:01:19Z",
+      "last_ranked_at": "2026-12-14T23:16:13Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-15-c21fa1eceea63136a974": {
-      "title": "Microsoft president calls for regulation regarding artificial intelligence - KGAN",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3VySS04dmNOTGxhM3Vib3lRa0JuWG5PbENhMEl0YVFjcGJKWWp1V3BmQjh4SUh2cm52U21JQUlTMGVCc3ZNNE0weWdpZklYS2RhalNhQUZhMzByVUpsaEV2UDZUMzdjazBmRDlxVy1Kc1MtUlBPS0dsN1NIamtpODU3aloxeERYVU9wWjNQOW1tTGNLczZzTW1BWDFqNHZmelYxLTZBVnRhQktKRUJkRlhNdGpvLTJRUmNyQ2t0VXk3TVZ5V19PbWVJSWQ2Yl94emkyMHVLdVFMUnA1ODNFRlpTR0pnQzBOTjNBaVFrTDQ5cldGQXU1VWZB?oc=5",
-      "summary": "Microsoft president calls for regulation regarding artificial intelligence KGAN",
+      "title": "Microsoft president calls for regulation regarding artificial intelligence - WCHS",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTEVoS2ZTdzdsWW82MUppU2xNdFpNbmNmNWJFQmxqdUtlMlB3LUlaOFIxenJKOElYVHhMdzFFV2w3aHNzZkl3cmRJMXVoTVprSGVZT1owdXM5NHh0QTQxVlBZM18wVkFjR1BJc0MwdWFfdWU2b3ZvcXZEQ0FKZ3RjUHlHNUQ3cndoLTZsUFA4RVVLN0VqZlotTXo3c3N0R3lhandULXFjTlpCTXFEMzdLTEFUaVlZbklkdHh2NmQ3aGNYbm0zRk5feGlFSnplOHdLWW1QMTNrclV2SEFOWDQzcWpmVmlhR1RIZk93MDdsUnR2cVp4WUY4?oc=5",
+      "summary": "Microsoft president calls for regulation regarding artificial intelligence WCHS",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KGAN",
-      "publisher_url": "https://cbs2iowa.com",
+      "publisher": "WCHS",
+      "publisher_url": "https://wchstv.com",
       "country": "US",
-      "published_at": "2026-12-14T20:04:43Z",
+      "published_at": "2026-12-14T20:25:46Z",
       "lang": "en",
-      "t": "微软总裁呼吁人工智能监管 - KGAN",
-      "source_count": 12,
-      "article_count": 12,
+      "t": "微软总裁呼吁对人工智能进行监管 - WCHS",
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "13WHAM-TV",
         "fox23.com",
@@ -196,6 +196,7 @@
         "KGAN",
         "KRCG",
         "The National News Desk",
+        "WCHS",
         "WJAR",
         "WKRC",
         "WLNE-TV (ABC6)",
@@ -204,6 +205,18 @@
         "WPBN"
       ],
       "articles": [
+        {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - WCHS",
+          "t": "微软总裁呼吁对人工智能进行监管 - WCHS",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTEVoS2ZTdzdsWW82MUppU2xNdFpNbmNmNWJFQmxqdUtlMlB3LUlaOFIxenJKOElYVHhMdzFFV2w3aHNzZkl3cmRJMXVoTVprSGVZT1owdXM5NHh0QTQxVlBZM18wVkFjR1BJc0MwdWFfdWU2b3ZvcXZEQ0FKZ3RjUHlHNUQ3cndoLTZsUFA4RVVLN0VqZlotTXo3c3N0R3lhandULXFjTlpCTXFEMzdLTEFUaVlZbklkdHh2NmQ3aGNYbm0zRk5feGlFSnplOHdLWW1QMTNrclV2SEFOWDQzcWpmVmlhR1RIZk93MDdsUnR2cVp4WUY4?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wchstv.com",
+          "published_at": "2026-12-14T20:25:46Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCHS"
+        },
         {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - KGAN",
           "t": "微软总裁呼吁人工智能监管 - KGAN",
@@ -352,11 +365,11 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T23:01:19Z",
+      "last_ranked_at": "2026-12-14T23:16:13Z",
       "first_published_at": "2026-12-14T15:54:30Z",
-      "latest_published_at": "2026-12-14T20:04:43Z",
-      "total_article_count": 12,
-      "total_source_count": 12,
+      "latest_published_at": "2026-12-14T20:25:46Z",
+      "total_article_count": 13,
+      "total_source_count": 13,
       "rank": 1
     },
     "2026-12-15-1ca5be001386cdae00e7": {
@@ -458,12 +471,12 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T23:01:19Z",
+      "last_ranked_at": "2026-12-14T23:16:13Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 8
+      "rank": 7
     },
     "2026-12-15-8ebcf9d34bd6a3ea0bed": {
       "title": "Merriam-Webster names ‘agency’ its 2026 Word of the Year as artificial intelligence advances - WRNJ Radio",
@@ -605,7 +618,7 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-14T23:01:19Z",
+      "last_ranked_at": "2026-12-14T23:16:13Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
@@ -685,7 +698,7 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-14T23:01:19Z",
+      "last_ranked_at": "2026-12-14T23:16:13Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
@@ -765,7 +778,7 @@
       "id": "2026-12-15-fb8f8f76d46353ff7df0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-14T23:01:19Z",
+      "last_ranked_at": "2026-12-14T23:16:13Z",
       "first_published_at": "2026-12-14T14:47:53Z",
       "latest_published_at": "2026-12-14T14:53:24Z",
       "total_article_count": 4,
@@ -773,5 +786,5 @@
       "rank": 15
     }
   },
-  "updated_at": "2026-12-14T23:01:19Z"
+  "updated_at": "2026-12-14T23:16:13Z"
 }
