@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T22:31:16Z",
+      "last_ranked_at": "2026-12-14T22:46:14Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -187,8 +187,8 @@
       "published_at": "2026-12-14T20:04:43Z",
       "lang": "en",
       "t": "微软总裁呼吁人工智能监管 - KGAN",
-      "source_count": 11,
-      "article_count": 11,
+      "source_count": 12,
+      "article_count": 12,
       "sources": [
         "13WHAM-TV",
         "fox23.com",
@@ -200,7 +200,8 @@
         "WKRC",
         "WLNE-TV (ABC6)",
         "WLUK",
-        "WOAI"
+        "WOAI",
+        "WPBN"
       ],
       "articles": [
         {
@@ -312,6 +313,18 @@
           "publisher": "fox23.com"
         },
         {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - WPBN",
+          "t": "微软总裁呼吁人工智能监管-WPBN",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQy1jaXdoYm1UU1dnS2pqbTBuZXgwcTk0cUJCUXNPbEtveUFYbXo1R01qWWdqRWdJVVRNRjVqcVV6bHlVdFk0SnlkTVF3WjRZaV9CNEpVUVhISTVTem1NdXVQZXZQNVJLTzFnakhmN0pOR2JMZlJYOFYyejFkb280UFdteVMxbF9WMkl0SDJ4aWtlMWotNkYwRHBtdDVwQlppS0daQVdZRDdNVlVNRm5CVmlfYUdvTkQ2MWNQRUhEeldwTDNhVnlxaEU4X1NTeWhPNkFDTkRhSG9kOHAtVDlERUhNZXFYUG5CQUVvbzJYRnNlQ29pRlQza1JNM0RjdXgyVDFWNXQ1UTBjamwtWVFRbmI2anpHVVpTUlZj?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://upnorthlive.com",
+          "published_at": "2026-12-14T15:57:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPBN"
+        },
+        {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - WLNE-TV (ABC6)",
           "t": "微软总裁呼吁对人工智能进行监管-WLNE-TV(ABC6)",
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUWNNb2k3WG5qcFVhWE5lNktyV3Q1VGdCVUo1dU9Db3hIN3liTVRvOXVBLWx6YWN5aWx1d29CZnNEWWo4dTFJNVpIY2VXZmUxRV9vamhaQlVDaDJMY1ZFWnNZRHlOWUQ1WUNuX3ZaMWVPVTVJZXdicGg1clRudld0ejcyMXIyTDIwMzBHdDh5eldOQ3BIMjdDVHoxNkZtbmgtSm5JOTZHZUpadWJ3U0Iwb2RjdVZHeWx4ZEdpcnBXeVdNRkwwYUVkdnFUYWJkcFA4TDN5dmxHSW9DVmlvdUlQV3dQdlg1a3RObXlZQThDZXBNMkp2ZGd6ZThXd0E?oc=5",
@@ -339,11 +352,11 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T22:31:16Z",
+      "last_ranked_at": "2026-12-14T22:46:14Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-14T20:04:43Z",
-      "total_article_count": 11,
-      "total_source_count": 11,
+      "total_article_count": 12,
+      "total_source_count": 12,
       "rank": 1
     },
     "2026-12-15-1ca5be001386cdae00e7": {
@@ -445,7 +458,7 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T22:31:16Z",
+      "last_ranked_at": "2026-12-14T22:46:14Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
@@ -592,7 +605,7 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-14T22:31:16Z",
+      "last_ranked_at": "2026-12-14T22:46:14Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
@@ -672,7 +685,7 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-14T22:31:16Z",
+      "last_ranked_at": "2026-12-14T22:46:14Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
@@ -752,7 +765,7 @@
       "id": "2026-12-15-fb8f8f76d46353ff7df0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-14T22:31:16Z",
+      "last_ranked_at": "2026-12-14T22:46:14Z",
       "first_published_at": "2026-12-14T14:47:53Z",
       "latest_published_at": "2026-12-14T14:53:24Z",
       "total_article_count": 4,
@@ -760,5 +773,5 @@
       "rank": 15
     }
   },
-  "updated_at": "2026-12-14T22:31:16Z"
+  "updated_at": "2026-12-14T22:46:14Z"
 }
