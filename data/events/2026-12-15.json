@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T17:31:26Z",
+      "last_ranked_at": "2026-12-14T17:46:14Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -187,12 +187,13 @@
       "published_at": "2026-12-14T16:06:02Z",
       "lang": "en",
       "t": "微软总裁呼吁对人工智能进行监管 - KDBC",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "13WHAM-TV",
         "fox23.com",
         "KDBC",
+        "KRCG",
         "The National News Desk",
         "WJAR",
         "WKRC"
@@ -209,6 +210,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KDBC"
+        },
+        {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - KRCG",
+          "t": "微软总裁呼吁人工智能监管-KRCG.",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUF9vWUo3ZHlRSHJqY1FCOThIOGF3TWN2dnQ0dHpEQ2hLdzJSR2JuSWxqbzhtVjZNX0M5a051TFlpWG5XM0g0djh0MVp0RGtkNWpnRDk1SGF0V2V0Umk0NHBiVHlYdzNaUXJwcVJXZXZBUGxmckRHNFV3VHp0MlpLT0RYQ3FCa19OU0QyZHA0M2xTYWFEWklNYUMxcmtZY1pzMDhaajN4NmkwZlI4MVRWY0tPLTlkV1RCWkxiZzFra0xjZWtPX3k1MFVhOTdUenkzWmNQTklMbzZhYjBxVkxrMVZ3M0o4X2JTcGtKRDNPdlRXbXZENndSaDBiRUVkVzJqdUE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://krcgtv.com",
+          "published_at": "2026-12-14T16:04:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KRCG"
         },
         {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - 13WHAM-TV",
@@ -274,12 +287,12 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-14T17:31:26Z",
+      "last_ranked_at": "2026-12-14T17:46:14Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-14T16:06:02Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 6
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 4
     },
     "2026-12-15-1ca5be001386cdae00e7": {
       "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WVLT",
@@ -367,7 +380,7 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-14T17:31:26Z",
+      "last_ranked_at": "2026-12-14T17:46:14Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 5,
@@ -375,5 +388,5 @@
       "rank": 9
     }
   },
-  "updated_at": "2026-12-14T17:31:26Z"
+  "updated_at": "2026-12-14T17:46:14Z"
 }
