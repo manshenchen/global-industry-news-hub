@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:16:08Z",
+  "updated_at": "2026-12-15T18:31:28Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -180,7 +180,7 @@
       "id": "2026-12-15-2f128560898c0ee9dbf6",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:01:27Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T12:36:05Z",
       "latest_published_at": "2026-12-15T14:48:45Z",
       "total_article_count": 12,
@@ -324,7 +324,7 @@
       "id": "2026-12-15-6f56304a597e2e9b04a9",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T03:46:07Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-14T22:14:35Z",
       "latest_published_at": "2026-12-15T02:01:43Z",
       "total_article_count": 9,
@@ -430,7 +430,7 @@
       "id": "2026-12-15-63ea5273b11ca7f1d483",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:46:21Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T07:01:12Z",
       "latest_published_at": "2026-12-15T08:26:45Z",
       "total_article_count": 6,
@@ -752,12 +752,105 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-15T03:56:15Z",
       "total_article_count": 24,
       "total_source_count": 24,
       "rank": 4
+    },
+    {
+      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - The Morning Call",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlV0Mk50SkxIYjR0N1pFbk9yX2lfbHA0Q1lGcVZXVUhKalRTUFJHbUF2alBxMFY4amtnTWZCNVk4bnJrei1OMGtjTVNRZDlhS0xXTWZxVlh5ZGZrczBNbFpGT1ZpZ2w3dUMzV2RiXzNtaVBZeG9HY25ZbFg2WFFDRlRfS2dHRml0akVv?oc=5",
+      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech The Morning Call",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Morning Call",
+      "publisher_url": "https://www.mcall.com",
+      "country": "US",
+      "published_at": "2026-12-15T17:38:40Z",
+      "lang": "en",
+      "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术-晨间呼声",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "Daily Herald",
+        "Sun Sentinel",
+        "The Morning Call",
+        "U.S. News & World Report",
+        "WTOP News"
+      ],
+      "articles": [
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - The Morning Call",
+          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术-晨间呼声",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlV0Mk50SkxIYjR0N1pFbk9yX2lfbHA0Q1lGcVZXVUhKalRTUFJHbUF2alBxMFY4amtnTWZCNVk4bnJrei1OMGtjTVNRZDlhS0xXTWZxVlh5ZGZrczBNbFpGT1ZpZ2w3dUMzV2RiXzNtaVBZeG9HY25ZbFg2WFFDRlRfS2dHRml0akVv?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mcall.com",
+          "published_at": "2026-12-15T17:38:40Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Morning Call"
+        },
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Sun Sentinel",
+          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - Sun Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYy1XaGxIZmhxUTlmOTFQalAyRzU0cHN2cEVLbkZrWjFkcW9aV0VCN3ZPUUtrZUFrM1d0a3ZXb2RqS0NwVko4VkJUcDFTUkhJWFVCZ1NSOE9VcmZ0dTAwcnU1SXlmVHh2UWM4WWNjaTc1aVl1UG1kWDdINzMtZ3phekJ4cXkwYmJjMG9TR2JHQkNmWFhy?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.sun-sentinel.com",
+          "published_at": "2026-12-15T17:38:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Sun Sentinel"
+        },
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Daily Herald",
+          "t": "OpenAI的领导人要求一个新的联邦机构来监管AI技术-每日先驱报",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFZaelFKaFlWZFg2NGxzOXdoYkliUzV2bkdUNC1nYTI0UjV4eXlyMzRPMmlfUjcwa2RSUnNEM29ETGN0ODdCYWJIanVQOC1JcmJ0RHVBdWN5RFh3b3hQUW9iVlhCUEh4eGpBZVg1MG1XcmxlRDJSUDNZdml4RFNyRENrTTRSX0MzSy1IZEx2TDRZNWc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dailyherald.com",
+          "published_at": "2026-12-15T17:38:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Daily Herald"
+        },
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - WTOP News",
+          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - WTOP新闻",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3JIRmpyRVZ3MHd5UEtJZGFHd1d1VkZBYzN0djN6U05VU3hjSzdQSVlpS0R3OXJ5aWlDanBfWXcxeHBMLVpWZ2xHQjFQYjdnTEVCUnVhQWlZbkZwQ25CWDk1azJacUZxZno3YWFwNUJHUV9jeFFKcS1lQ0ZnLXlfU3NYNGtOQ3dkMFVYUjBCRUlOZUxyaEQ5VzRydnFwcVg2cnBqWnJxNFlveHc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wtop.com",
+          "published_at": "2026-12-15T15:30:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTOP News"
+        },
+        {
+          "title": "OpenAI's Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - U.S. News & World Report",
+          "t": "OpenAI的领导人正在推动一个新的联邦机构来监管AI Tech - 美国新闻和世界报道",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazlyT0I2ejJGcWhtd2hlcWtsLUlhTVB2S0VRaVVWY05WLUNYN3hhdU1OdFV3clg0cWo1X0RaWTFYV0ZLZWhmMmc2eXJrcFJ0ak1xMnpieFRCdFI2M2JsVXBkMUhpSU1UaWhHaEZOcjNrUTU5Z3pJQ0VTM1JCUjJjVGY2NElSYThCamVOWjFVcmZkS1VGdDdXb0V1UUZYc1o1ZFY2cHlCenRkUFBEb3JEbzlPUEZweEVxUnRCZzlSRnJ3THhyeEI2Rg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.usnews.com",
+          "published_at": "2026-12-15T15:25:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "U.S. News & World Report"
+        }
+      ],
+      "id": "2026-12-16-a5ce41afe02d38261865",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
+      "first_published_at": "2026-12-15T15:25:00Z",
+      "latest_published_at": "2026-12-15T17:38:40Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     {
       "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交 - 华尔街日报中文网",
@@ -845,12 +938,12 @@
       "id": "2026-12-15-15ef6bb2a692cc297c81",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T05:46:20Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T03:00:02Z",
       "latest_published_at": "2026-12-15T06:56:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "The Lattice Cycle, a Trilogy About Life With AI, Concludes December 15 - Florida Today",
@@ -925,12 +1018,12 @@
       "id": "2026-12-15-56977ec05178f2fff72e",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T15:16:23Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T12:45:12Z",
       "latest_published_at": "2026-12-15T13:25:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - Scripps News",
@@ -1005,12 +1098,12 @@
       "id": "2026-12-15-55977a984f0a5a7b6f1e",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:46:15Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T12:36:05Z",
       "latest_published_at": "2026-12-15T12:39:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Government races to shore up cyber defenses as AI exposes vulnerabilities - KVII",
@@ -1085,12 +1178,12 @@
       "id": "2026-12-15-61ab61b2491e95e70879",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T13:46:08Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-14T21:30:29Z",
       "latest_published_at": "2026-12-15T11:57:19Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Retired Air Force Intelligence Officer and AI Educator Rick Samara Welcomes a National Push to Make AI Accessible - El Paso Times",
@@ -1165,12 +1258,12 @@
       "id": "2026-12-15-febd6e7eec7f3065d488",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:01:27Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T11:22:06Z",
       "latest_published_at": "2026-12-15T11:38:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "特朗普：已于13日同普京通话，愿看到俄乌永久停火 - Sohu",
@@ -1245,12 +1338,12 @@
       "id": "2026-12-15-0934dd3b9fbbae21455f",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T15:01:22Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-14T22:49:00Z",
       "latest_published_at": "2026-12-15T11:24:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks - The Globe and Mail",
@@ -1325,12 +1418,12 @@
       "id": "2026-12-15-90092d2c395aec21235a",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T12:01:32Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T10:19:02Z",
       "latest_published_at": "2026-12-15T10:57:12Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Globe and Mail",
@@ -1405,12 +1498,12 @@
       "id": "2026-12-15-c07938e637d98145de49",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T04:46:10Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T04:00:00Z",
       "latest_published_at": "2026-12-15T04:46:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "11月份我国工业机器人产量同比增长17.2% - China Daily",
@@ -1485,12 +1578,12 @@
       "id": "2026-12-15-ddc5458fade8e3f7c4c6",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T06:16:26Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T02:09:00Z",
       "latest_published_at": "2026-12-15T03:12:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "从重大工程中读懂有效投资 - 新华网客户端",
@@ -1565,12 +1658,12 @@
       "id": "2026-12-15-b3a6ba3e39ce36cd54e4",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:46:12Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-14T22:17:00Z",
       "latest_published_at": "2026-12-15T02:34:53Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030. - The Globe and Mail",
@@ -1645,12 +1738,12 @@
       "id": "2026-12-15-28e1c1efb7179eb8a943",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:32:42Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-14T23:41:02Z",
       "latest_published_at": "2026-12-15T00:01:54Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit - MPR News",
@@ -1725,12 +1818,12 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "New York City Artificial Intelligence - crossville-chronicle.com",
@@ -1805,79 +1898,79 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
-      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Daily Herald",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFZaelFKaFlWZFg2NGxzOXdoYkliUzV2bkdUNC1nYTI0UjV4eXlyMzRPMmlfUjcwa2RSUnNEM29ETGN0ODdCYWJIanVQOC1JcmJ0RHVBdWN5RFh3b3hQUW9iVlhCUEh4eGpBZVg1MG1XcmxlRDJSUDNZdml4RFNyRENrTTRSX0MzSy1IZEx2TDRZNWc?oc=5",
-      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech Daily Herald",
+      "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWJYbm9vMnByVk9rUlRSRU1OcjFmaXg3MnRLcjBaVW90UDU4QUk0dEh0RUdOQ2ZGLXc1UkhNa1ZKVGlEMWQxa09rSkVQT2s3XzB6R0RmYlpCbGVFMWg1a05XXzl5QWMwTnNkbzA4T2k4dzNGUFpKMFFaeExmTkl3bTdvRWZ0T0RLclZxZ0tONFl2MHUxdnBFUTlWNDI1MHlVdlB3YnBiSTlIUGhIS3JKYWZBaXo1NURf?oc=5",
+      "summary": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns ABC11 News",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Daily Herald",
-      "publisher_url": "https://www.dailyherald.com",
+      "publisher": "ABC11 News",
+      "publisher_url": "https://abc11.com",
       "country": "US",
-      "published_at": "2026-12-15T17:38:14Z",
+      "published_at": "2026-12-15T17:28:38Z",
       "lang": "en",
-      "t": "OpenAI的领导人要求一个新的联邦机构来监管AI技术-每日先驱报",
+      "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,",
       "source_count": 3,
       "article_count": 3,
       "sources": [
-        "Daily Herald",
-        "U.S. News & World Report",
-        "WTOP News"
+        "ABC11 News",
+        "ABC7 Bay Area",
+        "ABC7 New York"
       ],
       "articles": [
         {
-          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Daily Herald",
-          "t": "OpenAI的领导人要求一个新的联邦机构来监管AI技术-每日先驱报",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFZaelFKaFlWZFg2NGxzOXdoYkliUzV2bkdUNC1nYTI0UjV4eXlyMzRPMmlfUjcwa2RSUnNEM29ETGN0ODdCYWJIanVQOC1JcmJ0RHVBdWN5RFh3b3hQUW9iVlhCUEh4eGpBZVg1MG1XcmxlRDJSUDNZdml4RFNyRENrTTRSX0MzSy1IZEx2TDRZNWc?oc=5",
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
+          "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWJYbm9vMnByVk9rUlRSRU1OcjFmaXg3MnRLcjBaVW90UDU4QUk0dEh0RUdOQ2ZGLXc1UkhNa1ZKVGlEMWQxa09rSkVQT2s3XzB6R0RmYlpCbGVFMWg1a05XXzl5QWMwTnNkbzA4T2k4dzNGUFpKMFFaeExmTkl3bTdvRWZ0T0RLclZxZ0tONFl2MHUxdnBFUTlWNDI1MHlVdlB3YnBiSTlIUGhIS3JKYWZBaXo1NURf?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.dailyherald.com",
-          "published_at": "2026-12-15T17:38:14Z",
+          "publisher_url": "https://abc11.com",
+          "published_at": "2026-12-15T17:28:38Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "Daily Herald"
+          "publisher": "ABC11 News"
         },
         {
-          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - WTOP News",
-          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - WTOP新闻",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3JIRmpyRVZ3MHd5UEtJZGFHd1d1VkZBYzN0djN6U05VU3hjSzdQSVlpS0R3OXJ5aWlDanBfWXcxeHBMLVpWZ2xHQjFQYjdnTEVCUnVhQWlZbkZwQ25CWDk1azJacUZxZno3YWFwNUJHUV9jeFFKcS1lQ0ZnLXlfU3NYNGtOQ3dkMFVYUjBCRUlOZUxyaEQ5VzRydnFwcVg2cnBqWnJxNFlveHc?oc=5",
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC7 New York",
+          "t": "活动分子在旧金山Anthropic总部外进行绝食,抗议AI的安全顾虑-ABC7 纽约",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1R6ZmF0S1FCSmZERTNiMmRZZjRLQXA3LW1yYVdhV2loY2RiR0RXMldVSjJaRVhYVjBScE16REtTUWMwcVRZdjQ3WG92T1pFYlJ3XzFKdWhhOHM1NlZRczVIV2V2WVFLSGNRX3J0QnZnTEJrSDdiZkVHamRPeTVWaHZ4emJsbnJxc2QwMW5fd2hDR0ZjdzkxS1lJNzRYcldmWkxEUC1pc0RXRnREV25KbDQ2ZDJienlxdEE?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://wtop.com",
-          "published_at": "2026-12-15T15:30:56Z",
+          "publisher_url": "https://abc7ny.com",
+          "published_at": "2026-12-15T17:28:00Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "WTOP News"
+          "publisher": "ABC7 New York"
         },
         {
-          "title": "OpenAI's Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - U.S. News & World Report",
-          "t": "OpenAI的领导人正在推动一个新的联邦机构来监管AI Tech - 美国新闻和世界报道",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazlyT0I2ejJGcWhtd2hlcWtsLUlhTVB2S0VRaVVWY05WLUNYN3hhdU1OdFV3clg0cWo1X0RaWTFYV0ZLZWhmMmc2eXJrcFJ0ak1xMnpieFRCdFI2M2JsVXBkMUhpSU1UaWhHaEZOcjNrUTU5Z3pJQ0VTM1JCUjJjVGY2NElSYThCamVOWjFVcmZkS1VGdDdXb0V1UUZYc1o1ZFY2cHlCenRkUFBEb3JEbzlPUEZweEVxUnRCZzlSRnJ3THhyeEI2Rg?oc=5",
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC7 Bay Area",
+          "t": "活动者在旧金山Anthropic总部外进行绝食,抗议AI的安全顾虑——ABC7 Bay Area",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk03NFljcTROMmZaN0hqbVhPbEN5UGhSM1hpNFU3aVBOeW50V3dKQ1Q2RzhHWWtJaHBkRmxqVDd5YzdDQXNZZWNVRDItN3FWRUstVW5qM3pleFFsTklieUVWdVpLeVhiMnMwZXp0RkYxVUt4ekRYZGtaQTIxYmVaTHNIU3BWUE5rajZ6QW9xbVZOdmg4a3dtX3J1SUgxY1lic3dVWF9wQ1VaNXpkelZ3TWk4QlFFS2ttT2dGNQ?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.usnews.com",
-          "published_at": "2026-12-15T15:25:00Z",
+          "publisher_url": "https://abc7news.com",
+          "published_at": "2026-12-15T17:26:15Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "U.S. News & World Report"
+          "publisher": "ABC7 Bay Area"
         }
       ],
-      "id": "2026-12-16-a5ce41afe02d38261865",
+      "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
-      "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
-      "first_published_at": "2026-12-15T15:25:00Z",
-      "latest_published_at": "2026-12-15T17:38:14Z",
+      "first_seen_at": "2026-12-15T18:31:28Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
+      "first_published_at": "2026-12-15T17:26:15Z",
+      "latest_published_at": "2026-12-15T17:28:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "泰国政府将向外国游客收取旅游入境费 - 新浪财经",
@@ -1939,76 +2032,9 @@
       "id": "2026-12-16-ab9e9d1a303ff864cb06",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T16:16:21Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T12:11:17Z",
       "latest_published_at": "2026-12-15T14:37:30Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZHJUVDVITEI2aWlnU2hjRnhnWnJSRlhiLU9ueDh2bGd5X0RnMURmbk5tMC1abHNoUGdHRmg4NEMybkN6QWJsbnFSc0M2WGRwTnp6a3JvU1UtUUVwU3dYeXRBSVU4NWdIT1NXeGVuSWhPWVNXMXlJUXZBaVAtdkFxQ1l2SUVsVldRa1pqOS1GQlpYWXlDa1h3cHZZd05LSFFXZGREMjFGRDItTWlieXJmbmljRnJGVlRSOTJPazVsNHF4TldQRVJLTUNyYV9WV2NJZUlybmpBQjVXVVdjdGlZQnN3SXBoMDhwaTZRRg?oc=5",
-      "summary": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 The Globe and Mail",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "The Globe and Mail",
-      "publisher_url": "https://www.theglobeandmail.com",
-      "country": "US",
-      "published_at": "2026-12-15T14:06:39Z",
-      "lang": "en",
-      "t": "4 人工智能(AI) 股票亿万富翁买入2027年-环球邮报.",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "AOL.com",
-        "The Globe and Mail",
-        "The Motley Fool"
-      ],
-      "articles": [
-        {
-          "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 - The Globe and Mail",
-          "t": "4 人工智能(AI) 股票亿万富翁买入2027年-环球邮报.",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZHJUVDVITEI2aWlnU2hjRnhnWnJSRlhiLU9ueDh2bGd5X0RnMURmbk5tMC1abHNoUGdHRmg4NEMybkN6QWJsbnFSc0M2WGRwTnp6a3JvU1UtUUVwU3dYeXRBSVU4NWdIT1NXeGVuSWhPWVNXMXlJUXZBaVAtdkFxQ1l2SUVsVldRa1pqOS1GQlpYWXlDa1h3cHZZd05LSFFXZGREMjFGRDItTWlieXJmbmljRnJGVlRSOTJPazVsNHF4TldQRVJLTUNyYV9WV2NJZUlybmpBQjVXVVdjdGlZQnN3SXBoMDhwaTZRRg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.theglobeandmail.com",
-          "published_at": "2026-12-15T14:06:39Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Globe and Mail"
-        },
-        {
-          "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 - AOL.com",
-          "t": "4 人工智能(AI) 股票亿万富翁正在买入2027-AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV09EV09ua0F0SHZnbmxybi1LSFh4eDlvM0VDa1hubFFwbXgtS05mVlFkc2NjWlNPcHdJVnJxUU9aMkF1UjdURVZOUmpaU21BNjhEWUZjdE0zVkZuT3ZweDFCcmI4UUFsTEk1LXF5Qi1sNWxZUV9aWmNleWRvd2Y4MWViakVCdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.aol.com",
-          "published_at": "2026-12-15T13:50:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "AOL.com"
-        },
-        {
-          "title": "4 Artificial Intelligence (AI) Stocks Billionaires Are Buying Heading Into 2027 - The Motley Fool",
-          "t": "4 人工智能(AI) 股票亿万富翁正在买入 2027年 - Motley 傻瓜",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnU5TkNmdmlMQWtMeTlaY29sYjBhM0RtRDhzMnd1UWhYNDlrSXJWZlB0cnRCc1otWnIzejljR2F1cDZsR25wV1UzT0V2cFNpTUhPdFpzd3Q0SGYxMU4yRWFZenAtbzMwaFhWX21pZUs0eVA2NmRXY0ZReUdJc3d6MTVUV09Qa3M3WElaWEYybFBaT0s4aDZqM0tYaWRJVXFSMnhZ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.fool.com",
-          "published_at": "2026-12-15T13:30:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Motley Fool"
-        }
-      ],
-      "id": "2026-12-16-c38ee35a848f46c84745",
-      "detail_path": "data/events/2026-12-16.json",
-      "first_seen_at": "2026-12-15T17:01:27Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
-      "first_published_at": "2026-12-15T13:30:03Z",
-      "latest_published_at": "2026-12-15T14:06:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20

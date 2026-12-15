@@ -129,12 +129,12 @@
       "id": "2026-12-16-ab9e9d1a303ff864cb06",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T16:16:21Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T12:11:17Z",
       "latest_published_at": "2026-12-15T14:37:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-16-c9a947973a884c7ba550": {
       "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙-中国吉林网 - 第一新闻",
@@ -271,25 +271,51 @@
       "rank": 20
     },
     "2026-12-16-a5ce41afe02d38261865": {
-      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Daily Herald",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFZaelFKaFlWZFg2NGxzOXdoYkliUzV2bkdUNC1nYTI0UjV4eXlyMzRPMmlfUjcwa2RSUnNEM29ETGN0ODdCYWJIanVQOC1JcmJ0RHVBdWN5RFh3b3hQUW9iVlhCUEh4eGpBZVg1MG1XcmxlRDJSUDNZdml4RFNyRENrTTRSX0MzSy1IZEx2TDRZNWc?oc=5",
-      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech Daily Herald",
+      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - The Morning Call",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlV0Mk50SkxIYjR0N1pFbk9yX2lfbHA0Q1lGcVZXVUhKalRTUFJHbUF2alBxMFY4amtnTWZCNVk4bnJrei1OMGtjTVNRZDlhS0xXTWZxVlh5ZGZrczBNbFpGT1ZpZ2w3dUMzV2RiXzNtaVBZeG9HY25ZbFg2WFFDRlRfS2dHRml0akVv?oc=5",
+      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech The Morning Call",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Daily Herald",
-      "publisher_url": "https://www.dailyherald.com",
+      "publisher": "The Morning Call",
+      "publisher_url": "https://www.mcall.com",
       "country": "US",
-      "published_at": "2026-12-15T17:38:14Z",
+      "published_at": "2026-12-15T17:38:40Z",
       "lang": "en",
-      "t": "OpenAI的领导人要求一个新的联邦机构来监管AI技术-每日先驱报",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术-晨间呼声",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Daily Herald",
+        "Sun Sentinel",
+        "The Morning Call",
         "U.S. News & World Report",
         "WTOP News"
       ],
       "articles": [
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - The Morning Call",
+          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术-晨间呼声",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlV0Mk50SkxIYjR0N1pFbk9yX2lfbHA0Q1lGcVZXVUhKalRTUFJHbUF2alBxMFY4amtnTWZCNVk4bnJrei1OMGtjTVNRZDlhS0xXTWZxVlh5ZGZrczBNbFpGT1ZpZ2w3dUMzV2RiXzNtaVBZeG9HY25ZbFg2WFFDRlRfS2dHRml0akVv?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mcall.com",
+          "published_at": "2026-12-15T17:38:40Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Morning Call"
+        },
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Sun Sentinel",
+          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - Sun Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYy1XaGxIZmhxUTlmOTFQalAyRzU0cHN2cEVLbkZrWjFkcW9aV0VCN3ZPUUtrZUFrM1d0a3ZXb2RqS0NwVko4VkJUcDFTUkhJWFVCZ1NSOE9VcmZ0dTAwcnU1SXlmVHh2UWM4WWNjaTc1aVl1UG1kWDdINzMtZ3phekJ4cXkwYmJjMG9TR2JHQkNmWFhy?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.sun-sentinel.com",
+          "published_at": "2026-12-15T17:38:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Sun Sentinel"
+        },
         {
           "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Daily Herald",
           "t": "OpenAI的领导人要求一个新的联邦机构来监管AI技术-每日先驱报",
@@ -330,13 +356,80 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
       "first_published_at": "2026-12-15T15:25:00Z",
-      "latest_published_at": "2026-12-15T17:38:14Z",
+      "latest_published_at": "2026-12-15T17:38:40Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
+    },
+    "2026-12-16-a4b4041bd0d4e7d6be54": {
+      "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWJYbm9vMnByVk9rUlRSRU1OcjFmaXg3MnRLcjBaVW90UDU4QUk0dEh0RUdOQ2ZGLXc1UkhNa1ZKVGlEMWQxa09rSkVQT2s3XzB6R0RmYlpCbGVFMWg1a05XXzl5QWMwTnNkbzA4T2k4dzNGUFpKMFFaeExmTkl3bTdvRWZ0T0RLclZxZ0tONFl2MHUxdnBFUTlWNDI1MHlVdlB3YnBiSTlIUGhIS3JKYWZBaXo1NURf?oc=5",
+      "summary": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns ABC11 News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ABC11 News",
+      "publisher_url": "https://abc11.com",
+      "country": "US",
+      "published_at": "2026-12-15T17:28:38Z",
+      "lang": "en",
+      "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "ABC11 News",
+        "ABC7 Bay Area",
+        "ABC7 New York"
+      ],
+      "articles": [
+        {
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
+          "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWJYbm9vMnByVk9rUlRSRU1OcjFmaXg3MnRLcjBaVW90UDU4QUk0dEh0RUdOQ2ZGLXc1UkhNa1ZKVGlEMWQxa09rSkVQT2s3XzB6R0RmYlpCbGVFMWg1a05XXzl5QWMwTnNkbzA4T2k4dzNGUFpKMFFaeExmTkl3bTdvRWZ0T0RLclZxZ0tONFl2MHUxdnBFUTlWNDI1MHlVdlB3YnBiSTlIUGhIS3JKYWZBaXo1NURf?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc11.com",
+          "published_at": "2026-12-15T17:28:38Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC11 News"
+        },
+        {
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC7 New York",
+          "t": "活动分子在旧金山Anthropic总部外进行绝食,抗议AI的安全顾虑-ABC7 纽约",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1R6ZmF0S1FCSmZERTNiMmRZZjRLQXA3LW1yYVdhV2loY2RiR0RXMldVSjJaRVhYVjBScE16REtTUWMwcVRZdjQ3WG92T1pFYlJ3XzFKdWhhOHM1NlZRczVIV2V2WVFLSGNRX3J0QnZnTEJrSDdiZkVHamRPeTVWaHZ4emJsbnJxc2QwMW5fd2hDR0ZjdzkxS1lJNzRYcldmWkxEUC1pc0RXRnREV25KbDQ2ZDJienlxdEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7ny.com",
+          "published_at": "2026-12-15T17:28:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 New York"
+        },
+        {
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC7 Bay Area",
+          "t": "活动者在旧金山Anthropic总部外进行绝食,抗议AI的安全顾虑——ABC7 Bay Area",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk03NFljcTROMmZaN0hqbVhPbEN5UGhSM1hpNFU3aVBOeW50V3dKQ1Q2RzhHWWtJaHBkRmxqVDd5YzdDQXNZZWNVRDItN3FWRUstVW5qM3pleFFsTklieUVWdVpLeVhiMnMwZXp0RkYxVUt4ekRYZGtaQTIxYmVaTHNIU3BWUE5rajZ6QW9xbVZOdmg4a3dtX3J1SUgxY1lic3dVWF9wQ1VaNXpkelZ3TWk4QlFFS2ttT2dGNQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7news.com",
+          "published_at": "2026-12-15T17:26:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Bay Area"
+        }
+      ],
+      "id": "2026-12-16-a4b4041bd0d4e7d6be54",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-15T18:31:28Z",
+      "last_ranked_at": "2026-12-15T18:31:28Z",
+      "first_published_at": "2026-12-15T17:26:15Z",
+      "latest_published_at": "2026-12-15T17:28:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-15T18:16:08Z"
+  "updated_at": "2026-12-15T18:31:28Z"
 }
