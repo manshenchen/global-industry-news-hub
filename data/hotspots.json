@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:16:23Z",
+  "updated_at": "2026-12-15T15:31:23Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -336,7 +336,7 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-15T03:56:15Z",
       "total_article_count": 24,
@@ -480,7 +480,7 @@
       "id": "2026-12-15-6f56304a597e2e9b04a9",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T03:46:07Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-14T22:14:35Z",
       "latest_published_at": "2026-12-15T02:01:43Z",
       "total_article_count": 9,
@@ -599,7 +599,7 @@
       "id": "2026-12-15-2f128560898c0ee9dbf6",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:01:27Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T12:36:05Z",
       "latest_published_at": "2026-12-15T13:59:15Z",
       "total_article_count": 7,
@@ -705,118 +705,12 @@
       "id": "2026-12-15-63ea5273b11ca7f1d483",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:46:21Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T07:01:12Z",
       "latest_published_at": "2026-12-15T08:26:45Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 4
-    },
-    {
-      "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WVLT",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmNjcUcwNnMyTjBGLXJGYXktT3pmTVZ2S3ZWeUE1LVU3akw0c0hLMmxDcmM1d21EQTJ2QUt5ZTJYRi1acmlhQUZWaXN2X3JFdk9UeVVyQUtRczh3SFZ5dUFSM081bWxiM0lHbllWVy02dzdJNFVKQld5RGtNTXNUNGJaUVlkaS0yRmVkVEtQWnd5MUlfZHFZ0gGrAUFVX3lxTE5YM0MtTDRQRUNQdWVXejgwc1VJX2cxc1lUb1RFNE1GUmFwS1BjWkNhT1MwU0Z2S05xTjV4V21iRlZSVW4yc0VIR211WDVVU2FGOTRRaXBuM3JxSHpzcEllUmVSdm12czhvTFlWanJCNVlURWJkQnZlOEFQX1lnV05kaVAwZHNsNlgtRnRrd1lLS3VzeHV2RUk1TWFVZVNEamlTb2FEMnhTbFZ3VQ?oc=5",
-      "summary": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida WVLT",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "WVLT",
-      "publisher_url": "https://www.wvlt.tv",
-      "country": "US",
-      "published_at": "2026-12-14T15:28:00Z",
-      "lang": "en",
-      "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
-      "source_count": 6,
-      "article_count": 6,
-      "sources": [
-        "KCRG",
-        "KFYR-TV",
-        "KTVF Fairbanks",
-        "KXII",
-        "WCAX",
-        "WVLT"
-      ],
-      "articles": [
-        {
-          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WVLT",
-          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmNjcUcwNnMyTjBGLXJGYXktT3pmTVZ2S3ZWeUE1LVU3akw0c0hLMmxDcmM1d21EQTJ2QUt5ZTJYRi1acmlhQUZWaXN2X3JFdk9UeVVyQUtRczh3SFZ5dUFSM081bWxiM0lHbllWVy02dzdJNFVKQld5RGtNTXNUNGJaUVlkaS0yRmVkVEtQWnd5MUlfZHFZ0gGrAUFVX3lxTE5YM0MtTDRQRUNQdWVXejgwc1VJX2cxc1lUb1RFNE1GUmFwS1BjWkNhT1MwU0Z2S05xTjV4V21iRlZSVW4yc0VIR211WDVVU2FGOTRRaXBuM3JxSHpzcEllUmVSdm12czhvTFlWanJCNVlURWJkQnZlOEFQX1lnV05kaVAwZHNsNlgtRnRrd1lLS3VzeHV2RUk1TWFVZVNEamlTb2FEMnhTbFZ3VQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wvlt.tv",
-          "published_at": "2026-12-14T15:28:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WVLT"
-        },
-        {
-          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KCRG",
-          "t": "贸易、AI和乌克兰:当特朗普在佛罗里达州主办G20领导人时,",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0QtN3RVV3M5SzJpYlV5TWJqUFF1Zy1zQkp4MlRfd1MxVEFETTJlSVU0NFJXWkljcEhSYnpQMWRYWDVZY2NaWU1WTWJXazdWR2IyTzlOQnZSMndkVW1lTVo1TUVIRWwweWc1WlRfcEV4TE9HV181N1ZTT0lKdkNHOTE0aVNGUFRzWU9Ea0UzYnA4Q0NONl90WdIBrAFBVV95cUxQRHQ1SXpqdGJmZ3NIdFZXbTNkdjNaY0R3cXdJN1lCOGZSSU1mdVp5eEE3VDc4VU5QWEd6bmlkaE1yb19LLWkzckE5azdBeUZnOHV3ZXpUck9OZ20xcXE1N0k0SzZ6WUxMR2VzMFFCYXVGQi1yNlpHODhMNmNnNTdWdk9NT1FrVU1UbVY3dnRuTlRjUlQtcjd1QTVYb1BlZ0FNaUhOTWo5OGI3eEdz?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kcrg.com",
-          "published_at": "2026-12-14T15:28:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KCRG"
-        },
-        {
-          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KXII",
-          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办G20领导人,",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGpjTjMydUs4WnptbVRaZ0x0NjVWc1RaV2ViWjQwZ2hIWVpmNGptMVVZQjZmQU10ZDYzU0sxb0pvNEZ1Q2hLdmVFSkxUOW5vQTFXNW13bkZUZ0gwV3pEZjlzemp3bmFRV1NFT1dTUDNZd3ZBcGFzOGVlb29tNHloMmRMNjBuY2RDUWwwRzR4OEZTZVE2aHRmSdIBrAFBVV95cUxObEZ6OVFXM3pUbDI2b09UN1NGNVliNDF3cC13Y3F6ZWtmY0M0SnRLVWtTUEpGSUpnVHBTdW92OFBnV2VOY3JPX1JURkxqa2hyMmpDYWI2NEVWcXdNZFQyZkt6djRtOG9KQnN5YnpIWVcxY0QzZlZMODlwNkxkZ1FlWEhLNVBxNUFNaWNNdk0wUmg3bnNEWmhxMmhtWWFqQk1YR0ZhR2wzd21UQnFl?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kxii.com",
-          "published_at": "2026-12-14T15:28:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KXII"
-        },
-        {
-          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WCAX",
-          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3NmQ0VXRTNUTU1POHRsZmRobnhWQXRDeldZc2M1UWVIOHZoMTFJZUNiTjJlRDhhZlV2SDgybEUxWE96a2kwSjVUTEFIYXItcFA0a2hKT0Q0dGtLQ0lvOXNydEZiYVZDUlJuZEh4R0hqX25IU0QxTzFrYm8xTFBQTHdDUnRsLWFWY1c4QmlyTXJPM2U3ckszStIBrAFBVV95cUxNY3NTUjM3anRSbHgtYmJSVG1NRV9wZzBncEQ5M0lIMGFuWEQwM214VVRNT1BHbmdZR19OWmYyQVM5RXlfbU1TWm1VcU83LXpVQ2tjZmlvNXVjdWc5RkpxVFppOWdJdW5WQ1MzbkdXb0lncmZxTXpoSXJCU3Nzekp6cUtRYTdjQnBiLWVxV0JCRVktb0J0OG9lTXVxNzVfV3ZOaDZvT2ZFaHZQWTR0?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wcax.com",
-          "published_at": "2026-12-14T15:28:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WCAX"
-        },
-        {
-          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KFYR-TV",
-          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办20国集团领导人,",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUs4ZUxXNTBoWTZldnFkUXlIRS11UjhuMWdoUlpZY0d2SzV2YzlqT1U4dmFPRXpEVVdFTW52YWU2TURkazBlaF8wLUZLXzZKdmdGWktnMDRUS3NHWlhQODlwaC1HbDBQLWVkS3pGRjJnSnh2MmI4MkVTdm40ZzdqSklPeXlvWGlFbzgyRXozVlhBSlRsMk1qWjFjONIBrwFBVV95cUxNUzlwVzhjbzJXVEsxQkJHcGRwY0Ztb0VGTFlxc3VzZm42ZEZrTEJ2eTU3Z1NxR1BrSUp3cmZMX0VFZTk5WWU4bmtUaUFEcUxiZUNvT3hyRWFDbE9CTHZsNXNPUjNHWFhreTFWbjdUOHl6WmdIcHV0eUpTWW9RVjJqa1ZiMVFKeVltNFh5TlVvS29KMFRPVjV5UXNJZXlDeUl6cTA0QWpyM01ScTZveTRr?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kfyrtv.com",
-          "published_at": "2026-12-14T15:28:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KFYR-TV"
-        },
-        {
-          "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - KTVF Fairbanks",
-          "t": "贸易、AI和乌克兰:特朗普在佛罗里达州主办G20领导人,",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYXJxWlkwS0JhTHFIdXppRGxaQjd6bGMzcVdYbXp0Skg3M0lZQUpYVS1OYklhblN0OWhuZGZocEd4MF84bjg4dC1aSDRpLWhmeUhxdjdLMm9qUFpRLUhHYzBJbm9GWGc3VTVVVy1lRjZNZFF6enFiRWpQc3RBcVEwbEVnb2V6NHNhbnRLMjV4R0RsdXhTQ00tajdLTDdIaFJmY0dxTmF1QTBRb3fSAb8BQVVfeXFMTjBoOG94VUdOZHVXTHFiM2wtZldPN25JYloyQ09iR2hwRVJ4MW1LUmlXbzVMX2pSYnVWYllBZTNuRWoxeXlYTWtWN0RieFhzWjhhMmtrNXVnR09HSXJHVldxWjJ5RVBQaVg1N25RSTNVY1dXUi1XTTZrY3dFVjRnSHBDSFA1ajhwZEl1TVRCVkNQdUI3QlBHQUIzdlF3VFh4RmlEaTJCbmhPa1U0aGZWN2k5X1p4ZkQ3QjlONWxibmM?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.webcenterfairbanks.com",
-          "published_at": "2026-12-14T15:28:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KTVF Fairbanks"
-        }
-      ],
-      "id": "2026-12-15-1ca5be001386cdae00e7",
-      "detail_path": "data/events/2026-12-15.json",
-      "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
-      "first_published_at": "2026-12-14T15:28:00Z",
-      "latest_published_at": "2026-12-14T15:28:00Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 5
     },
     {
       "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交 - 华尔街日报中文网",
@@ -904,12 +798,12 @@
       "id": "2026-12-15-15ef6bb2a692cc297c81",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T05:46:20Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T03:00:02Z",
       "latest_published_at": "2026-12-15T06:56:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - Scripps News",
@@ -984,12 +878,12 @@
       "id": "2026-12-15-55977a984f0a5a7b6f1e",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:46:15Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T12:36:05Z",
       "latest_published_at": "2026-12-15T12:39:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "Government races to shore up cyber defenses as AI exposes vulnerabilities - KVII",
@@ -1064,12 +958,12 @@
       "id": "2026-12-15-61ab61b2491e95e70879",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T13:46:08Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-14T21:30:29Z",
       "latest_published_at": "2026-12-15T11:57:19Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "Retired Air Force Intelligence Officer and AI Educator Rick Samara Welcomes a National Push to Make AI Accessible - El Paso Times",
@@ -1144,12 +1038,12 @@
       "id": "2026-12-15-febd6e7eec7f3065d488",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:01:27Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T11:22:06Z",
       "latest_published_at": "2026-12-15T11:38:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "特朗普：已于13日同普京通话，愿看到俄乌永久停火 - Sohu",
@@ -1224,12 +1118,12 @@
       "id": "2026-12-15-0934dd3b9fbbae21455f",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T15:01:22Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-14T22:49:00Z",
       "latest_published_at": "2026-12-15T11:24:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Globe and Mail",
@@ -1304,12 +1198,12 @@
       "id": "2026-12-15-c07938e637d98145de49",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T04:46:10Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T04:00:00Z",
       "latest_published_at": "2026-12-15T04:46:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "11月份我国工业机器人产量同比增长17.2% - China Daily",
@@ -1384,12 +1278,12 @@
       "id": "2026-12-15-ddc5458fade8e3f7c4c6",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T06:16:26Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T02:09:00Z",
       "latest_published_at": "2026-12-15T03:12:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "从重大工程中读懂有效投资 - 新华网客户端",
@@ -1464,12 +1358,12 @@
       "id": "2026-12-15-b3a6ba3e39ce36cd54e4",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:46:12Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-14T22:17:00Z",
       "latest_published_at": "2026-12-15T02:34:53Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030. - The Globe and Mail",
@@ -1544,12 +1438,12 @@
       "id": "2026-12-15-28e1c1efb7179eb8a943",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:32:42Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-14T23:41:02Z",
       "latest_published_at": "2026-12-15T00:01:54Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit - MPR News",
@@ -1624,12 +1518,12 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "New York City Artificial Intelligence - crossville-chronicle.com",
@@ -1704,12 +1598,12 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "The Lattice Cycle, a Trilogy About Life With AI, Concludes December 15 - IndyStar",
@@ -1771,12 +1665,12 @@
       "id": "2026-12-15-56977ec05178f2fff72e",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T15:16:23Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T12:45:12Z",
       "latest_published_at": "2026-12-15T13:15:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "2026贺岁档总票房破8亿 - 央视网",
@@ -1838,12 +1732,12 @@
       "id": "2026-12-15-b950a04269e21c72e700",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T13:01:23Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T10:43:05Z",
       "latest_published_at": "2026-12-15T11:13:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks - The Globe and Mail",
@@ -1905,12 +1799,12 @@
       "id": "2026-12-15-90092d2c395aec21235a",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T12:01:32Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T10:19:02Z",
       "latest_published_at": "2026-12-15T10:57:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "AI-powered voice tools gain steam among US tech workers - Tech Xplore",
@@ -1972,9 +1866,76 @@
       "id": "2026-12-15-2022b4b8e99c3dee8ea0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T13:16:16Z",
-      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
       "first_published_at": "2026-12-15T05:55:00Z",
       "latest_published_at": "2026-12-15T10:20:08Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开王沪宁出席并讲话 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmdPcWdVVDZVUktOYkpiamZiaEloMjNRUE91bm4wNFlOc0UzeE1XMS1fMlRtMkFuR0huSWh3QUpwOHBQMHdyWmVoRDM1eVkzaEVNM3pMLXVRU2xXTHVEUjBGUHhlc2RDWXhxNWRmemlqbl9qcmkwN2lTNEdyeUllLXFSTlFIT0dWc1dhVw?oc=5",
+      "summary": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开王沪宁出席并讲话 Sohu 民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话 新华网 新气象 新提高 新作为 新面貌 人民日报 始终同中国共产党想在一起、站在一起、干在一起 京报网 受权发布丨关于表彰第一届民主党派、无党派人士“四新”、“三好”先进集体、先进个人、履职尽责优秀成果的决定 中国新闻网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-15T09:57:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "人民网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开王沪宁出席并讲话 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmdPcWdVVDZVUktOYkpiamZiaEloMjNRUE91bm4wNFlOc0UzeE1XMS1fMlRtMkFuR0huSWh3QUpwOHBQMHdyWmVoRDM1eVkzaEVNM3pMLXVRU2xXTHVEUjBGUHhlc2RDWXhxNWRmemlqbl9qcmkwN2lTNEdyeUllLXFSTlFIT0dWc1dhVw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-15T09:57:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VdFljWHFTamtCX0JMRk5kemU0SEpxd3pwQVV5bnpoUWVacTBFSUFwa2FnRUcyWUlYdU55SlNzX2xaai1KZ0EyempkVE5kcDFXa0NFTy1waTJZbndtY2otRXRKVmxEcmY3U3puN1V5aw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-15T09:34:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOenVSdEQwU2pBSllWNzhsSTFyYW1OSkdUbmREaTdqZnpXOXZoY0VhRkY4Nko5Tm9iZ01hSDQ3MUEwNU5tVVFRaGh0V1FYTzR5enhRWENYQU53X1l3NXpxOE5jM1NDMU9GNjFvWnhJTHNKek5ES2gwNkNpbzQwU19WazFjeGNWeS02angtbDlR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-15T09:26:49Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-15-262b439b38cf2c010159",
+      "detail_path": "data/events/2026-12-15.json",
+      "first_seen_at": "2026-12-15T14:16:10Z",
+      "last_ranked_at": "2026-12-15T15:31:23Z",
+      "first_published_at": "2026-12-15T09:26:49Z",
+      "latest_published_at": "2026-12-15T09:57:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
