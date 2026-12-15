@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T02:31:31Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -187,8 +187,8 @@
       "published_at": "2026-12-15T00:13:24Z",
       "lang": "en",
       "t": "微软总裁呼吁对人工智能进行监管-KOKI FOX 23",
-      "source_count": 18,
-      "article_count": 18,
+      "source_count": 19,
+      "article_count": 19,
       "sources": [
         "13WHAM-TV",
         "KDBC",
@@ -197,6 +197,7 @@
         "KMTR",
         "KOKI FOX 23",
         "KRCG",
+        "KVII",
         "The National News Desk",
         "WCHS",
         "WCTI",
@@ -233,6 +234,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WCHS"
+        },
+        {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - KVII",
+          "t": "微软总裁呼吁人工智能监管 - KVII",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVURpcktaMllwS0dKOGpWSzB0aW5uczVrTjB3SjRmZmlld0w0UjNvNFRVRWRwanBZYXYzUVFUVmJCWkd2TURSQy1Vb25veHM3S2xELWVUX0xMWVJYR24wWlVsWDNCX1VjVUZuQWh6cWJYeGxUSGhtRVNuZGVDUlZOMGk2NHlGc1RyRkoxcG5BYVFqbmU3Q3hqQ2ZRbHBiVTVra3BKeF9xNmlIZ2pnOVZqZnUtLWIyS2dramI4a2tYSVRoNzBiZFExMnNYcFJWUFo2WjRaUHVOUjItMkVlaVRUVUFPb1NrSXlJeXlsMGs2c3VpWm4wdTBrckNnMmxmbG8?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7amarillo.com",
+          "published_at": "2026-12-14T21:54:26Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KVII"
         },
         {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - KGAN",
@@ -430,11 +443,11 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T02:31:31Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-15T00:13:24Z",
-      "total_article_count": 18,
-      "total_source_count": 18,
+      "total_article_count": 19,
+      "total_source_count": 19,
       "rank": 1
     },
     "2026-12-15-1ca5be001386cdae00e7": {
@@ -536,7 +549,7 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-15T02:31:31Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
@@ -683,12 +696,12 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-15T02:31:31Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-15-2363d21e7ecf606a3741": {
       "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit - MPR News",
@@ -763,34 +776,47 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T02:31:31Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-15-fb8f8f76d46353ff7df0": {
-      "title": "Suneet Chandvani’s 'The Great Disruption' Examines the Impact of Artificial Intelligence on Economies and Societies - The Post-Crescent",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQT3RhMXUxSkZObU5CTDZPamxtVU5YdUdxNWlZeFJlcmhHZGZKMkYzTURteDgxbUM0Rmtpdy14RExNWVFyTFF4OVVpUC0xOFIzdHYxSm1VY0U0cmFhOG92UGdTS2pXQXNtWmhwV3BnaUxXRTljMDkwNVpqSW52UFNlMVVrbHJIdEthUlY1LXYxVmlCVmdRc1JnMlFDQkRDckhJWVF3bWlreHNtUWh4eU5qRkJyNVl6S0xUM0x4Q2pnd1NBeXZuVUlNRlFLaDd0RERfNGdUd3liOFZEbGpXQkFlbTZzZHVuaWhlcnRkZHA4cjJ5dm5NbUJBaGF0UU5rQQ?oc=5",
-      "summary": "Suneet Chandvani’s 'The Great Disruption' Examines the Impact of Artificial Intelligence on Economies and Societies The Post-Crescent",
+      "title": "Suneet Chandvani’s 'The Great Disruption' Examines the Impact of Artificial Intelligence on Economies and Societies - Reno Gazette Journal",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUNOdERQMHVSN0EtendFVkpQWlhxWG1hVHAyaDhEMlFWZWoyQjAySml5LXZRMXJCV3NSWVhPcnBTcUNDNk9kX01IRFR5VXdCbHF2eU1VbnF2bVJaSkRqMVVmald0ZXRmTmNJcW0yOFBYbnRqbmYydk8zck1rQ2E1dUFXd2R1WjFFZF84ZWthOEtBbkRHOW1JMDk4YmxfTzVlU2padGljMzlac3laZkNvUjQxZUpaTzVnbTlGTW56NmQzR0pkdTQyT3BVM2VLWklVbm9NNzhjdWcwSUZiOEVxSHBIU3ZMckNHVk9GeUN1cWlwZw?oc=5",
+      "summary": "Suneet Chandvani’s 'The Great Disruption' Examines the Impact of Artificial Intelligence on Economies and Societies Reno Gazette Journal",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Post-Crescent",
-      "publisher_url": "https://www.postcrescent.com",
+      "publisher": "Reno Gazette Journal",
+      "publisher_url": "https://www.rgj.com",
       "country": "US",
-      "published_at": "2026-12-14T14:53:24Z",
+      "published_at": "2026-12-14T14:57:24Z",
       "lang": "en",
-      "t": "Suneet Chandvani的“大混乱”考察了人工智能对经济体和社会的影响—— 后世纪",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "Suneet Chandvani的“大混乱”研究人工智能对经济和社会的影响-雷诺公报杂志",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "azcentral.com and The Arizona Republic",
         "IndyStar",
+        "Reno Gazette Journal",
         "The Post-Crescent",
         "The Tennessean"
       ],
       "articles": [
+        {
+          "title": "Suneet Chandvani’s 'The Great Disruption' Examines the Impact of Artificial Intelligence on Economies and Societies - Reno Gazette Journal",
+          "t": "Suneet Chandvani的“大混乱”研究人工智能对经济和社会的影响-雷诺公报杂志",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUNOdERQMHVSN0EtendFVkpQWlhxWG1hVHAyaDhEMlFWZWoyQjAySml5LXZRMXJCV3NSWVhPcnBTcUNDNk9kX01IRFR5VXdCbHF2eU1VbnF2bVJaSkRqMVVmald0ZXRmTmNJcW0yOFBYbnRqbmYydk8zck1rQ2E1dUFXd2R1WjFFZF84ZWthOEtBbkRHOW1JMDk4YmxfTzVlU2padGljMzlac3laZkNvUjQxZUpaTzVnbTlGTW56NmQzR0pkdTQyT3BVM2VLWklVbm9NNzhjdWcwSUZiOEVxSHBIU3ZMckNHVk9GeUN1cWlwZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.rgj.com",
+          "published_at": "2026-12-14T14:57:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reno Gazette Journal"
+        },
         {
           "title": "Suneet Chandvani’s 'The Great Disruption' Examines the Impact of Artificial Intelligence on Economies and Societies - The Post-Crescent",
           "t": "Suneet Chandvani的“大混乱”考察了人工智能对经济体和社会的影响—— 后世纪",
@@ -843,12 +869,12 @@
       "id": "2026-12-15-fb8f8f76d46353ff7df0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T02:31:31Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
       "first_published_at": "2026-12-14T14:47:53Z",
-      "latest_published_at": "2026-12-14T14:53:24Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 13
+      "latest_published_at": "2026-12-14T14:57:24Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 8
     },
     "2026-12-15-e3714903f226d104ee6c": {
       "title": "习近平致电祝贺巴罗当选连任冈比亚总统 - 广州日报",
@@ -936,12 +962,12 @@
       "id": "2026-12-15-e3714903f226d104ee6c",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T01:16:08Z",
-      "last_ranked_at": "2026-12-15T02:31:31Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
       "first_published_at": "2026-12-14T07:03:47Z",
       "latest_published_at": "2026-12-14T19:55:45Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     "2026-12-15-55c81a90b4ce26b4dd15": {
       "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 求是",
@@ -1083,12 +1109,12 @@
       "id": "2026-12-15-0d881ce212aab07089c2",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:16:13Z",
-      "last_ranked_at": "2026-12-15T02:31:31Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
       "first_published_at": "2026-12-14T13:17:00Z",
       "latest_published_at": "2026-12-15T01:45:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-15-783022dc38df305cfedc": {
       "title": "帧藏盛会，回顾第十六届中国航展 - 求是",
@@ -1156,7 +1182,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-15-b3a6ba3e39ce36cd54e4": {
+      "title": "从重大工程中读懂有效投资 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGVodWZSMVpDZnN6TGtjN2E0WmdRRGNUOTB6MldhS2J1Y3F2bzVnNU1tNTlMd3lsLWY1Q1NDZ3FrRWRvZzYzNWNlMjRpbEFaNDhHZ1lFem5aUEhySmdCU3RsdExDQ2M5cGF6anRDblQwekdvXzNDeThwNDNOaGFCci1R?oc=5",
+      "summary": "从重大工程中读懂有效投资 新华网 前11个月投资数据出炉，高技术制造业持续领跑 Jiemian.com 投资的劲头如何重新回来 | 每周经济观察 Sohu 2027年中国经济定调释放哪些信号 促进投资止跌回稳 中华网 王赫：中共2027擴大內需一場夢？ 大紀元",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-15T02:17:07Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国共产党新闻网",
+        "人民网观点",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "从重大工程中读懂有效投资 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGVodWZSMVpDZnN6TGtjN2E0WmdRRGNUOTB6MldhS2J1Y3F2bzVnNU1tNTlMd3lsLWY1Q1NDZ3FrRWRvZzYzNWNlMjRpbEFaNDhHZ1lFem5aUEhySmdCU3RsdExDQ2M5cGF6anRDblQwekdvXzNDeThwNDNOaGFCci1R?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-15T02:17:07Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        },
+        {
+          "title": "从重大工程中读懂有效投资（经济时评） - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ibU04WDJkM2hHRWtkV3hDM2Y4RHNKWjh3bXA3RXl3aEx4VVgyYVhjNlRhZzNIR1dYNDVPbi1aYnFWNFlVUEJHdE1jdjVtRDNGZlI4ckg4TncwZXF4anJWM0NJd2VMWjlfMlE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-15T00:47:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "从重大工程中读懂有效投资（经济时评） --观点 - 人民网观点",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCNWE5RERpTjNDbXBZTWprclJtQkt2TWhuR1pGMnMtOWxGRUxQLTlGdnN6SU9vTVRFTWVQREEtaEtBem9tVmlkLW1uNkVXTlJLbzMtcHU3dHZnb2dQRl95OHFLRm5ValhZN0lkSVkwMmU?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://opinion.people.com.cn",
+          "published_at": "2026-12-14T22:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网观点"
+        }
+      ],
+      "id": "2026-12-15-b3a6ba3e39ce36cd54e4",
+      "detail_path": "data/events/2026-12-15.json",
+      "first_seen_at": "2026-12-15T02:46:12Z",
+      "last_ranked_at": "2026-12-15T02:46:12Z",
+      "first_published_at": "2026-12-14T22:17:00Z",
+      "latest_published_at": "2026-12-15T02:17:07Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-15T02:31:31Z"
+  "updated_at": "2026-12-15T02:46:12Z"
 }
