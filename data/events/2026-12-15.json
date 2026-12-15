@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -176,26 +176,26 @@
       "rank": 5
     },
     "2026-12-15-c21fa1eceea63136a974": {
-      "title": "Microsoft president calls for regulation regarding artificial intelligence - KOKI FOX 23",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOXhmTUptcy1mQXJjWGN6OWpKZ2VmUVd4ZU5pU1JrQkNhYTlUdVJvbTRHSnFublJmVk1MS1NkLU5OQXVfSUNyT2liTWJDR09pa0pqUW5jbGdLODBPLTNYbVUyVkJ4X01weThpZXZiSzJxVTB6SlU2RWpDZWFZR3ZUeEdzY0RrU054MEF4OXJlb3NSb1BKbUI1djktN0VmNUlsOC1hcmdUbFR0RHdWTmlaVWhvbVUydFphb1lXbm5HeHVjS21tMmJJaXJjVWQtU0QxZ0FQQW1nQl9Qd05mZWlJbXNITGg3aTZxNnlacGtFTU9VcUY1Y0E?oc=5",
-      "summary": "Microsoft president calls for regulation regarding artificial intelligence KOKI FOX 23",
+      "title": "Microsoft president calls for regulation regarding artificial intelligence - wtvcfox",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa1dIUGJZNzNON2xjckNneExheFZUSUxLSUNYdTVVaUx6MndoZHR3bm00eXVNZlZtMzA1MWswZXBwcVpyb09yejN5TVNmamVSRUplUUtXU3g5cmVvMGdsM2ZIc1Bxak8xbUJLV3A0U1BkQVlnc3ctUFpHWVgzT1AtdVUxeVZ5ZHFEV0dEeUhvYjdwTThjNWx1SWM1OThSRk5XY3lJQUNTMVZnVDJtMTJ3TVJqRkIwOW45TUFjVktSU3dKRnpBbW1zNjlKY2tHZDRiN0NCUTI1ZlQzaWY2cmYtMl9BSzhPN2tJVTFRb0FnRmtGT3VsZWpmR21Pd1VNb2dBX2c?oc=5",
+      "summary": "Microsoft president calls for regulation regarding artificial intelligence wtvcfox",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KOKI FOX 23",
-      "publisher_url": "https://fox23.com",
+      "publisher": "wtvcfox",
+      "publisher_url": "https://foxchattanooga.com",
       "country": "US",
-      "published_at": "2026-12-15T00:13:24Z",
+      "published_at": "2026-12-15T02:31:41Z",
       "lang": "en",
-      "t": "微软总裁呼吁对人工智能进行监管-KOKI FOX 23",
-      "source_count": 19,
-      "article_count": 19,
+      "t": "微软总裁呼吁对人工智能进行监管-wtvcfox",
+      "source_count": 20,
+      "article_count": 20,
       "sources": [
         "13WHAM-TV",
+        "fox23.com",
         "KDBC",
         "KFDM",
         "KGAN",
         "KMTR",
-        "KOKI FOX 23",
         "KRCG",
         "KVII",
         "The National News Desk",
@@ -208,9 +208,22 @@
         "WLUK",
         "WOAI",
         "WPBN",
-        "WPDE"
+        "WPDE",
+        "wtvcfox"
       ],
       "articles": [
+        {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - wtvcfox",
+          "t": "微软总裁呼吁对人工智能进行监管-wtvcfox",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa1dIUGJZNzNON2xjckNneExheFZUSUxLSUNYdTVVaUx6MndoZHR3bm00eXVNZlZtMzA1MWswZXBwcVpyb09yejN5TVNmamVSRUplUUtXU3g5cmVvMGdsM2ZIc1Bxak8xbUJLV3A0U1BkQVlnc3ctUFpHWVgzT1AtdVUxeVZ5ZHFEV0dEeUhvYjdwTThjNWx1SWM1OThSRk5XY3lJQUNTMVZnVDJtMTJ3TVJqRkIwOW45TUFjVktSU3dKRnpBbW1zNjlKY2tHZDRiN0NCUTI1ZlQzaWY2cmYtMl9BSzhPN2tJVTFRb0FnRmtGT3VsZWpmR21Pd1VNb2dBX2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://foxchattanooga.com",
+          "published_at": "2026-12-15T02:31:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "wtvcfox"
+        },
         {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - KOKI FOX 23",
           "t": "微软总裁呼吁对人工智能进行监管-KOKI FOX 23",
@@ -443,11 +456,11 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T15:54:30Z",
-      "latest_published_at": "2026-12-15T00:13:24Z",
-      "total_article_count": 19,
-      "total_source_count": 19,
+      "latest_published_at": "2026-12-15T02:31:41Z",
+      "total_article_count": 20,
+      "total_source_count": 20,
       "rank": 1
     },
     "2026-12-15-1ca5be001386cdae00e7": {
@@ -549,7 +562,7 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
@@ -696,7 +709,7 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
@@ -776,7 +789,7 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
@@ -869,12 +882,12 @@
       "id": "2026-12-15-fb8f8f76d46353ff7df0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T14:47:53Z",
       "latest_published_at": "2026-12-14T14:57:24Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-15-e3714903f226d104ee6c": {
       "title": "习近平致电祝贺巴罗当选连任冈比亚总统 - 广州日报",
@@ -962,12 +975,12 @@
       "id": "2026-12-15-e3714903f226d104ee6c",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T01:16:08Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T07:03:47Z",
       "latest_published_at": "2026-12-14T19:55:45Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-15-55c81a90b4ce26b4dd15": {
       "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 求是",
@@ -1039,7 +1052,7 @@
     "2026-12-15-0d881ce212aab07089c2": {
       "title": "商务部回应美对量子、半导体领域相关物项实施出口管制 - 习近平外交思想和新时代中国外交",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QcGlIdnA4V1ZVWTEtSlVrNUF5YzEyTUk4OUVzOVo5Qk10R3dOdi1ySTFpZnpwcS1YVUprenB5dm5oZWFvVjZua2tzVElQQnA5d2dRWkJuX0oxaENkWUVYS3Myb1FObnRSaEZydm14NnJiUGtLVFE?oc=5",
-      "summary": "商务部回应美对量子、半导体领域相关物项实施出口管制 习近平外交思想和新时代中国外交 中国商务部：美国一再将科技经贸问题政治化武器化 联合早报 美国芯片封锁再下重手：2nm背部供电被禁 但国产早已自研 驱动之家 美国将对四类量子与半导体技术实施全球出口许可：无国别豁免，非禁运 超能网 美国正对关键量子和半导体商品实施全球范围出口许可要求 www.caiwennews.com",
+      "summary": "商务部回应美对量子、半导体领域相关物项实施出口管制 习近平外交思想和新时代中国外交 商务部发言人就美对量子、半导体领域相关物项实施出口管制事答记者问 经济频道 美国扩大出口管制：量子计算及背面供电等技术受限！ 手机新浪网 中国商务部：美国一再将科技经贸问题政治化武器化 联合早报 美国芯片封锁再下重手：2nm背部供电被禁 但国产早已自研 驱动之家",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "习近平外交思想和新时代中国外交",
@@ -1109,7 +1122,7 @@
       "id": "2026-12-15-0d881ce212aab07089c2",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:16:13Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T13:17:00Z",
       "latest_published_at": "2026-12-15T01:45:03Z",
       "total_article_count": 4,
@@ -1176,12 +1189,12 @@
       "id": "2026-12-15-783022dc38df305cfedc",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:31:31Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T09:21:50Z",
       "latest_published_at": "2026-12-15T01:56:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-15-b3a6ba3e39ce36cd54e4": {
       "title": "从重大工程中读懂有效投资 - 新华网客户端",
@@ -1256,13 +1269,80 @@
       "id": "2026-12-15-b3a6ba3e39ce36cd54e4",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:46:12Z",
-      "last_ranked_at": "2026-12-15T03:31:50Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
       "first_published_at": "2026-12-14T22:17:00Z",
       "latest_published_at": "2026-12-15T02:34:53Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 10
+    },
+    "2026-12-15-6f56304a597e2e9b04a9": {
+      "title": "习近平会见英国首相伯纳姆 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRk5JREFpOGtSVHpqVXYtdFE0WnIyTnI1YXNBRXBNaWZ4alczS0EzaTRHbFJzb3cwNmRuTVJVTUhaVm9Qby1zLTQ1cEpmZlRSRWJvS3BZWllHMXNIdjRUV080Qi14a2tsQ1lBUm9SWlpVWWs3aVllUHRNeHJpM2g0YlVUY1ZRbU5LWWNKTnZR?oc=5",
+      "summary": "习近平会见英国首相伯纳姆 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-15T01:19:41Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "央视网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "习近平会见英国首相伯纳姆 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRk5JREFpOGtSVHpqVXYtdFE0WnIyTnI1YXNBRXBNaWZ4alczS0EzaTRHbFJzb3cwNmRuTVJVTUhaVm9Qby1zLTQ1cEpmZlRSRWJvS3BZWllHMXNIdjRUV080Qi14a2tsQ1lBUm9SWlpVWWs3aVllUHRNeHJpM2g0YlVUY1ZRbU5LWWNKTnZR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-15T01:19:41Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "习近平会见英国首相伯纳姆 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kRFFTOFpmdFlJdkV4d0tZZXdFdVduQUpjWk0xRFJQMFRaMm03MVZOWl9RX1dtdzNsU3VwLVBoQzFTb0ZjVWJZbU1YaWQxN1F0dHVoaEdidG0wVUY0OFVnU0xsV2hRaTJ3T2VKUVRObUdYTE1qdGE1ZQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-15T00:56:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        },
+        {
+          "title": "新华社快讯：习近平会见英国首相伯纳姆 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLV9RX1J4b2xiRTlhZmdRYWpENzNsOUdRaUp6OGNucjctWnF5ek92Z1hEcDAzWUhMUmpVaENfaXA4ZW15OFhqWXNab0lyUThTX2pFc003ckRYVGNHM1J5UHJFVE44czJFYkVxR2N2dHhoQ2ZYYUZqVTZGVWRzV1NiZV9aeHZUb3d0OVVlc2tjNEVkOTNhLVlKUWZB?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-14T22:14:35Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-15-6f56304a597e2e9b04a9",
+      "detail_path": "data/events/2026-12-15.json",
+      "first_seen_at": "2026-12-15T03:46:07Z",
+      "last_ranked_at": "2026-12-15T03:46:07Z",
+      "first_published_at": "2026-12-14T22:14:35Z",
+      "latest_published_at": "2026-12-15T01:19:41Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-15T03:31:50Z"
+  "updated_at": "2026-12-15T03:46:07Z"
 }
