@@ -263,7 +263,7 @@
       "id": "2026-12-16-c38ee35a848f46c84745",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T17:01:27Z",
-      "last_ranked_at": "2026-12-15T20:31:33Z",
+      "last_ranked_at": "2026-12-15T21:16:17Z",
       "first_published_at": "2026-12-15T13:30:03Z",
       "latest_published_at": "2026-12-15T18:10:00Z",
       "total_article_count": 3,
@@ -271,24 +271,25 @@
       "rank": 19
     },
     "2026-12-16-a5ce41afe02d38261865": {
-      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Citizens Voice",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjZuSVlYNVRacXRHLWc1LU1Lak9iUlljWk9EcTVGSkdTY0tGandjNGdaNXlyalVLcGwzUGptcmUzTGZBR09MZkVyM3BVcGpWRHd5cnVOLTFibE1ic1d6STdpSzlxM1NwV3BhRWhfOUVCRDUzbC1aZDkzUzFwQ2s2enk4bFZyYkwyQ2VnZWRVUjE2Q3hSZGc?oc=5",
-      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech Citizens Voice",
+      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeExVMWhISHZOYkNqaUw0b0t3Q3F5WGE5cDJzODZqRXphNllxYU55RGlPbVVuMUZ4b2gxVVZ2WXBneFItMnF0WHF1dkJWVnJDSHkxQzgwa1B0Ny1uaWFPRl8zejNrRGxFM2ZpbEp6NDVCb1R5ZHl4cnhjS3FvODBEdFdHMWs4bzRoR2VtYk5vZkV4ODVfT0U0MGhlZkhINlhqc09YSFpJaVpTS0pjLVdEMTg5OXcxamt4eG9zMw?oc=5",
+      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech Los Angeles Times",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Citizens Voice",
-      "publisher_url": "https://www.citizensvoice.com",
+      "publisher": "Los Angeles Times",
+      "publisher_url": "https://www.latimes.com",
       "country": "US",
-      "published_at": "2026-12-15T17:39:14Z",
+      "published_at": "2026-12-15T18:42:14Z",
       "lang": "en",
-      "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - 公民之声",
-      "source_count": 9,
-      "article_count": 9,
+      "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - 洛杉矶时报",
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
         "Citizens Voice",
         "Daily Herald",
         "Delco Times",
         "Hartford Courant",
+        "Los Angeles Times",
         "Orlando Sentinel",
         "Sun Sentinel",
         "The Morning Call",
@@ -296,6 +297,18 @@
         "WTOP News"
       ],
       "articles": [
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Los Angeles Times",
+          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - 洛杉矶时报",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeExVMWhISHZOYkNqaUw0b0t3Q3F5WGE5cDJzODZqRXphNllxYU55RGlPbVVuMUZ4b2gxVVZ2WXBneFItMnF0WHF1dkJWVnJDSHkxQzgwa1B0Ny1uaWFPRl8zejNrRGxFM2ZpbEp6NDVCb1R5ZHl4cnhjS3FvODBEdFdHMWs4bzRoR2VtYk5vZkV4ODVfT0U0MGhlZkhINlhqc09YSFpJaVpTS0pjLVdEMTg5OXcxamt4eG9zMw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.latimes.com",
+          "published_at": "2026-12-15T18:42:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Los Angeles Times"
+        },
         {
           "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Citizens Voice",
           "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - 公民之声",
@@ -408,11 +421,11 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-15T21:01:34Z",
+      "last_ranked_at": "2026-12-15T21:16:17Z",
       "first_published_at": "2026-12-15T15:25:00Z",
-      "latest_published_at": "2026-12-15T17:39:14Z",
-      "total_article_count": 9,
-      "total_source_count": 9,
+      "latest_published_at": "2026-12-15T18:42:14Z",
+      "total_article_count": 10,
+      "total_source_count": 10,
       "rank": 2
     },
     "2026-12-16-a4b4041bd0d4e7d6be54": {
@@ -427,10 +440,11 @@
       "published_at": "2026-12-15T17:35:03Z",
       "lang": "en",
       "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,因为AI的安全顾虑 - ABC30 Fresno",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "ABC11 News",
+        "ABC13 Houston",
         "ABC30 Fresno",
         "ABC7 Bay Area",
         "ABC7 Los Angeles",
@@ -448,6 +462,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "ABC30 Fresno"
+        },
+        {
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC13 Houston",
+          "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,以维护AI的安全 - ABC13 Houston",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDlhVFZMbk9waGVnMTNsR1pJemZ4U1RkWk9neEFiRjhzWHppMzhlYnlXc2NXcmgtQjgyTHFOTi1FMXRJdTZLdTlidnpWdk1OM0lZYjBnNW81bW9pMHZMeFZzazQzLXhLN2d3Sm1VYkRWQVhfZDkzcTcyb1VIV1h2Wm4tbFd4Q21wS2hyak1PY2FtWjZXZ2t1UVFqZ1h6UzdIeFRYakNfMjJoaTJWQ3hRNWxkd3Z5Y0xl?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc13.com",
+          "published_at": "2026-12-15T17:31:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC13 Houston"
         },
         {
           "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
@@ -501,12 +527,12 @@
       "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:31:28Z",
-      "last_ranked_at": "2026-12-15T21:01:34Z",
+      "last_ranked_at": "2026-12-15T21:16:17Z",
       "first_published_at": "2026-12-15T17:26:15Z",
       "latest_published_at": "2026-12-15T17:35:03Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 5
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 4
     },
     "2026-12-16-e471e4d54268b524a6a5": {
       "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Globe and Mail",
@@ -568,7 +594,7 @@
       "id": "2026-12-16-e471e4d54268b524a6a5",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T19:16:14Z",
-      "last_ranked_at": "2026-12-15T21:01:34Z",
+      "last_ranked_at": "2026-12-15T21:16:17Z",
       "first_published_at": "2026-12-15T18:15:01Z",
       "latest_published_at": "2026-12-15T18:35:05Z",
       "total_article_count": 3,
@@ -635,13 +661,13 @@
       "id": "2026-12-16-e9c60dfac0c52e8e5777",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T19:16:14Z",
-      "last_ranked_at": "2026-12-15T21:01:34Z",
+      "last_ranked_at": "2026-12-15T21:16:17Z",
       "first_published_at": "2026-12-15T14:19:13Z",
       "latest_published_at": "2026-12-15T15:18:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-15T21:01:34Z"
+  "updated_at": "2026-12-15T21:16:17Z"
 }
