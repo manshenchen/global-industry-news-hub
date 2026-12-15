@@ -168,31 +168,32 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 4
     },
     "2026-12-15-c21fa1eceea63136a974": {
-      "title": "Microsoft president calls for regulation regarding artificial intelligence - wtvcfox",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa1dIUGJZNzNON2xjckNneExheFZUSUxLSUNYdTVVaUx6MndoZHR3bm00eXVNZlZtMzA1MWswZXBwcVpyb09yejN5TVNmamVSRUplUUtXU3g5cmVvMGdsM2ZIc1Bxak8xbUJLV3A0U1BkQVlnc3ctUFpHWVgzT1AtdVUxeVZ5ZHFEV0dEeUhvYjdwTThjNWx1SWM1OThSRk5XY3lJQUNTMVZnVDJtMTJ3TVJqRkIwOW45TUFjVktSU3dKRnpBbW1zNjlKY2tHZDRiN0NCUTI1ZlQzaWY2cmYtMl9BSzhPN2tJVTFRb0FnRmtGT3VsZWpmR21Pd1VNb2dBX2c?oc=5",
-      "summary": "Microsoft president calls for regulation regarding artificial intelligence wtvcfox",
+      "title": "Microsoft president calls for regulation regarding artificial intelligence - KEYE",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUF9KdzFQYzZBcWROcURjejNiczJiOVctcG1sNTNEZTdqZmhuYkhJMDIyMzZGZU1yRmRIWktOMGxaNVVfdmJWejZVYTgtV0VlZ1pvdWJ3bjFJbzdMdlNBV2Y3eGZtQWwxSzBZWDBYTGFLMlFVeUpkaXNMbXd4NXYwNUtnMmhZUThyZE10RmRiNnVxbHBpb21aek5UazdIZFVwTm52N3c4TGlrQUEzTU10Qnk5RU55dUJ2b3JUU2hLNW5yYVFIQjh2S2xKOUw0TVVZUVMxZ0pCTXRhczg0Rk5ZekJBVzNWUXpTcUY4d1ktZHJ2dDJVam5QMERDcw?oc=5",
+      "summary": "Microsoft president calls for regulation regarding artificial intelligence KEYE",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "wtvcfox",
-      "publisher_url": "https://foxchattanooga.com",
+      "publisher": "KEYE",
+      "publisher_url": "https://cbsaustin.com",
       "country": "US",
-      "published_at": "2026-12-15T02:31:41Z",
+      "published_at": "2026-12-15T03:56:15Z",
       "lang": "en",
-      "t": "微软总裁呼吁对人工智能进行监管-wtvcfox",
-      "source_count": 20,
-      "article_count": 20,
+      "t": "微软总裁呼吁对人工智能进行监管 - 关键E",
+      "source_count": 21,
+      "article_count": 21,
       "sources": [
         "13WHAM-TV",
         "fox23.com",
         "KDBC",
+        "KEYE",
         "KFDM",
         "KGAN",
         "KMTR",
@@ -212,6 +213,18 @@
         "wtvcfox"
       ],
       "articles": [
+        {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - KEYE",
+          "t": "微软总裁呼吁对人工智能进行监管 - 关键E",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUF9KdzFQYzZBcWROcURjejNiczJiOVctcG1sNTNEZTdqZmhuYkhJMDIyMzZGZU1yRmRIWktOMGxaNVVfdmJWejZVYTgtV0VlZ1pvdWJ3bjFJbzdMdlNBV2Y3eGZtQWwxSzBZWDBYTGFLMlFVeUpkaXNMbXd4NXYwNUtnMmhZUThyZE10RmRiNnVxbHBpb21aek5UazdIZFVwTm52N3c4TGlrQUEzTU10Qnk5RU55dUJ2b3JUU2hLNW5yYVFIQjh2S2xKOUw0TVVZUVMxZ0pCTXRhczg0Rk5ZekJBVzNWUXpTcUY4d1ktZHJ2dDJVam5QMERDcw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cbsaustin.com",
+          "published_at": "2026-12-15T03:56:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KEYE"
+        },
         {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - wtvcfox",
           "t": "微软总裁呼吁对人工智能进行监管-wtvcfox",
@@ -456,11 +469,11 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T15:54:30Z",
-      "latest_published_at": "2026-12-15T02:31:41Z",
-      "total_article_count": 20,
-      "total_source_count": 20,
+      "latest_published_at": "2026-12-15T03:56:15Z",
+      "total_article_count": 21,
+      "total_source_count": 21,
       "rank": 1
     },
     "2026-12-15-1ca5be001386cdae00e7": {
@@ -562,12 +575,12 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 3
     },
     "2026-12-15-8ebcf9d34bd6a3ea0bed": {
       "title": "Merriam-Webster names ‘agency’ its 2026 Word of the Year as artificial intelligence advances - WRNJ Radio",
@@ -709,7 +722,7 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
@@ -789,7 +802,7 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
@@ -882,12 +895,12 @@
       "id": "2026-12-15-fb8f8f76d46353ff7df0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T14:47:53Z",
       "latest_published_at": "2026-12-14T14:57:24Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     "2026-12-15-e3714903f226d104ee6c": {
       "title": "习近平致电祝贺巴罗当选连任冈比亚总统 - 广州日报",
@@ -975,12 +988,12 @@
       "id": "2026-12-15-e3714903f226d104ee6c",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T01:16:08Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T07:03:47Z",
       "latest_published_at": "2026-12-14T19:55:45Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-15-55c81a90b4ce26b4dd15": {
       "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 求是",
@@ -1122,7 +1135,7 @@
       "id": "2026-12-15-0d881ce212aab07089c2",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:16:13Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T13:17:00Z",
       "latest_published_at": "2026-12-15T01:45:03Z",
       "total_article_count": 4,
@@ -1189,7 +1202,7 @@
       "id": "2026-12-15-783022dc38df305cfedc",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:31:31Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T09:21:50Z",
       "latest_published_at": "2026-12-15T01:56:03Z",
       "total_article_count": 3,
@@ -1269,7 +1282,7 @@
       "id": "2026-12-15-b3a6ba3e39ce36cd54e4",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:46:12Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T22:17:00Z",
       "latest_published_at": "2026-12-15T02:34:53Z",
       "total_article_count": 4,
@@ -1336,7 +1349,7 @@
       "id": "2026-12-15-6f56304a597e2e9b04a9",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T03:46:07Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T22:14:35Z",
       "latest_published_at": "2026-12-15T01:19:41Z",
       "total_article_count": 3,
@@ -1483,7 +1496,7 @@
       "id": "2026-12-15-c07938e637d98145de49",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T04:46:10Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-15T04:00:00Z",
       "latest_published_at": "2026-12-15T04:46:56Z",
       "total_article_count": 4,
@@ -1550,7 +1563,7 @@
       "id": "2026-12-15-ef1029775865e2de3ae1",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T05:16:08Z",
-      "last_ranked_at": "2026-12-15T05:16:08Z",
+      "last_ranked_at": "2026-12-15T05:31:09Z",
       "first_published_at": "2026-12-14T21:01:37Z",
       "latest_published_at": "2026-12-15T01:46:00Z",
       "total_article_count": 3,
@@ -1558,5 +1571,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-15T05:16:08Z"
+  "updated_at": "2026-12-15T05:31:09Z"
 }
