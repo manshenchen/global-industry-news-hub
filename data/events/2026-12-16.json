@@ -282,11 +282,12 @@
       "published_at": "2026-12-15T17:39:14Z",
       "lang": "en",
       "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - 公民之声",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "Citizens Voice",
         "Daily Herald",
+        "Hartford Courant",
         "Orlando Sentinel",
         "Sun Sentinel",
         "The Morning Call",
@@ -329,6 +330,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Sun Sentinel"
+        },
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Hartford Courant",
+          "t": "OpenAI的领导人正在推动一个新的联邦机构来监管AI技术 — Hartford Courant",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHdvcVVydWlFNjZ2RFJDVU1Oc0pUM1BVOXljUGV5UWZKR1pfTUxSeklOeTQ0OTVvTnRuRUUwanpDeEV3WHA2anBjU3NhV1hZU3ZOTkpOSDFWM0tCM18wTWNSb09YQjhKSE5wLXQyOUtNWFhzbWg0MDY5TTdCdXZfVVJfMWVhS1A3RUNBbVNn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.courant.com",
+          "published_at": "2026-12-15T17:38:23Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Hartford Courant"
         },
         {
           "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Orlando Sentinel",
@@ -382,11 +395,11 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-15T19:01:32Z",
+      "last_ranked_at": "2026-12-15T19:16:14Z",
       "first_published_at": "2026-12-15T15:25:00Z",
       "latest_published_at": "2026-12-15T17:39:14Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 3
     },
     "2026-12-16-a4b4041bd0d4e7d6be54": {
@@ -449,13 +462,147 @@
       "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:31:28Z",
-      "last_ranked_at": "2026-12-15T19:01:32Z",
+      "last_ranked_at": "2026-12-15T19:16:14Z",
       "first_published_at": "2026-12-15T17:26:15Z",
       "latest_published_at": "2026-12-15T17:28:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 19
+    },
+    "2026-12-16-e471e4d54268b524a6a5": {
+      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUkVST3FwRE5mcXBoTURCc3ZHWjRNVFQyQ3ZrLTdyZloxaVhudXd6UEFRMGVFbUltTWlLNnZZQTF4RlluMU1ySzR6Z3hzcVl6M1ZndE13M0NrY2E4aXBqWUlMeXdhdk85Z0VTY0FaV0xuQXBfRnFPWmhFSGlVVGlfMzlBUmo5dy1XQ3NJVFYxcWJMMW53UHI2LVVaa1puTkZpNF9wOVZjb3piMGhsejVhWXFRdXlyXzFDTEN1Mm1MYTBjc1pNZkNkdEtDRWpiVlA3N2t1ZFNtdWYzSGdmNy12SVVocWRhUk5FVlBKTlFGS0lCNUp1R0lJZnRqckE5dEtUNXRvalpwTmtzNjJ3M19fR0JMd2Z3LVlMcVlhMmNEYXFyTnIyQ0VNSF91WTlLcDBxdVNR?oc=5",
+      "summary": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-15T18:35:05Z",
+      "lang": "en",
+      "t": "Nvidia. Not Broadcom. 如果我能购买和持有1个人工智能(AI)芯片股票到2030年,它将会是这个。 - The Global and Mail",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "The Globe and Mail",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Globe and Mail",
+          "t": "Nvidia. Not Broadcom. 如果我能购买和持有1个人工智能(AI)芯片股票到2030年,它将会是这个。 - The Global and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUkVST3FwRE5mcXBoTURCc3ZHWjRNVFQyQ3ZrLTdyZloxaVhudXd6UEFRMGVFbUltTWlLNnZZQTF4RlluMU1ySzR6Z3hzcVl6M1ZndE13M0NrY2E4aXBqWUlMeXdhdk85Z0VTY0FaV0xuQXBfRnFPWmhFSGlVVGlfMzlBUmo5dy1XQ3NJVFYxcWJMMW53UHI2LVVaa1puTkZpNF9wOVZjb3piMGhsejVhWXFRdXlyXzFDTEN1Mm1MYTBjc1pNZkNkdEtDRWpiVlA3N2t1ZFNtdWYzSGdmNy12SVVocWRhUk5FVlBKTlFGS0lCNUp1R0lJZnRqckE5dEtUNXRvalpwTmtzNjJ3M19fR0JMd2Z3LVlMcVlhMmNEYXFyTnIyQ0VNSF91WTlLcDBxdVNR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-15T18:35:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - Yahoo Finance",
+          "t": "Nvidia. Not Broadcom. 如果我能购买和持有到2030年的1个人工智能(AI)芯片股票,它将会是这个。 - Yahoo Financial",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDRkVk1PWlR0Znp0LTJWcmY2Q1BhSUFHUF9GZHlCdDNjM2U2aklhaE5RWW5IbWFnbnhjSzNYV09pcW1TcjBNS2ZNNjFNSmpRQUxwTmhPZ2dVcFlfWFl1bWdlSFpMaHNIM2xxaG93cHpWeUNPa0FGUU00NzR4blpCa0JXUEpYc0ViTUdIb2JpSDlRT3F3c0dRYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-15T18:35:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool",
+          "t": "Nvidia. Not Broadcom. 如果我能购买和持有到2030年的1个人工智能(AI)芯片股票,它就是这个。",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-15T18:15:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-16-e471e4d54268b524a6a5",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-15T19:16:14Z",
+      "last_ranked_at": "2026-12-15T19:16:14Z",
+      "first_published_at": "2026-12-15T18:15:01Z",
+      "latest_published_at": "2026-12-15T18:35:05Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
+    },
+    "2026-12-16-e9c60dfac0c52e8e5777": {
+      "title": "以色列新任总理埃森科特计划近期访美 - 第一财经",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhdW9wMkl5Y0tZbzc3TnBaTDE4VWlDRWppQ2hIWkZmelVSMG05VHF5ZFNoZmdCdThuU0t0VUJFZVptR1dHcVl5WG9pbDcwcXYwaGY0?oc=5",
+      "summary": "以色列新任总理埃森科特计划近期访美 第一财经 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "第一财经",
+      "publisher_url": "https://www.yicai.com",
+      "country": "CN",
+      "published_at": "2026-12-15T15:18:08Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东方财富网",
+        "央视网",
+        "第一财经"
+      ],
+      "articles": [
+        {
+          "title": "以色列新任总理埃森科特计划近期访美 - 第一财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhdW9wMkl5Y0tZbzc3TnBaTDE4VWlDRWppQ2hIWkZmelVSMG05VHF5ZFNoZmdCdThuU0t0VUJFZVptR1dHcVl5WG9pbDcwcXYwaGY0?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.yicai.com",
+          "published_at": "2026-12-15T15:18:08Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "第一财经"
+        },
+        {
+          "title": "以色列新任总理埃森科特计划近期访美 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Lekt5VDFrOGxscy1tcGp2LWJ2MGJDTXVLTnJ4Mm14ZktZS3VoOFZCYV9Ca08yREJFeXlmYWk4ckFZTzMtUElmYWozd3Y5WkNhUllFRGtqQVU2SU1QcFVVc1lmTWRRclhDY2tMQWVZMVRiS3h2MGgw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.cn",
+          "published_at": "2026-12-15T15:06:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        },
+        {
+          "title": "以色列新任总理埃森科特计划近期访美 - 东方财富网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93VVNSUDBWdFY0aFhkQm40SnU5U0pOZHY5S0QtWW0xUnN0b3pYZEk2VzFVelltUTdHM0h4NDNJMEpLOU1peTMtMXlqeVhaeTZCUkc3eUF5MFRZVlVVeHdJQy1vY1Y5UQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-15T14:19:13Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富网"
+        }
+      ],
+      "id": "2026-12-16-e9c60dfac0c52e8e5777",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-15T19:16:14Z",
+      "last_ranked_at": "2026-12-15T19:16:14Z",
+      "first_published_at": "2026-12-15T14:19:13Z",
+      "latest_published_at": "2026-12-15T15:18:08Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-15T19:01:32Z"
+  "updated_at": "2026-12-15T19:16:14Z"
 }
