@@ -129,7 +129,7 @@
       "id": "2026-12-16-ab9e9d1a303ff864cb06",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T16:16:21Z",
-      "last_ranked_at": "2026-12-15T20:01:38Z",
+      "last_ranked_at": "2026-12-15T20:16:17Z",
       "first_published_at": "2026-12-15T12:11:17Z",
       "latest_published_at": "2026-12-15T14:37:30Z",
       "total_article_count": 3,
@@ -408,7 +408,7 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-15T20:01:38Z",
+      "last_ranked_at": "2026-12-15T20:16:17Z",
       "first_published_at": "2026-12-15T15:25:00Z",
       "latest_published_at": "2026-12-15T17:39:14Z",
       "total_article_count": 9,
@@ -416,25 +416,38 @@
       "rank": 2
     },
     "2026-12-16-a4b4041bd0d4e7d6be54": {
-      "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWJYbm9vMnByVk9rUlRSRU1OcjFmaXg3MnRLcjBaVW90UDU4QUk0dEh0RUdOQ2ZGLXc1UkhNa1ZKVGlEMWQxa09rSkVQT2s3XzB6R0RmYlpCbGVFMWg1a05XXzl5QWMwTnNkbzA4T2k4dzNGUFpKMFFaeExmTkl3bTdvRWZ0T0RLclZxZ0tONFl2MHUxdnBFUTlWNDI1MHlVdlB3YnBiSTlIUGhIS3JKYWZBaXo1NURf?oc=5",
-      "summary": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns ABC11 News",
+      "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC30 Fresno",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzVjUm05eUJ0WWxRNWktak0xaWZBdGk4bmJoaWVSZWhHRFZZVDZmWjB6czE3VDNpR2tseUpid1pfZFRoektKZ3ZudEF5RVlMWUlWeFc1akVEdWdnZm1rVkFqYmM4YUdYS0pwcm92dG9OUmpSM2trY3JlNEZ0bmhacnYzVVF0TW1CRnA3YzVBT2Z4VXNwX1dEM2Y3QjhHanpZbW9CempSWWJJYThBMEtPQWdydmJkYUxx?oc=5",
+      "summary": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns ABC30 Fresno",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "ABC11 News",
-      "publisher_url": "https://abc11.com",
+      "publisher": "ABC30 Fresno",
+      "publisher_url": "https://abc30.com",
       "country": "US",
-      "published_at": "2026-12-15T17:28:38Z",
+      "published_at": "2026-12-15T17:35:03Z",
       "lang": "en",
-      "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,因为AI的安全顾虑 - ABC30 Fresno",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "ABC11 News",
+        "ABC30 Fresno",
         "ABC7 Bay Area",
         "ABC7 New York"
       ],
       "articles": [
+        {
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC30 Fresno",
+          "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,因为AI的安全顾虑 - ABC30 Fresno",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzVjUm05eUJ0WWxRNWktak0xaWZBdGk4bmJoaWVSZWhHRFZZVDZmWjB6czE3VDNpR2tseUpid1pfZFRoektKZ3ZudEF5RVlMWUlWeFc1akVEdWdnZm1rVkFqYmM4YUdYS0pwcm92dG9OUmpSM2trY3JlNEZ0bmhacnYzVVF0TW1CRnA3YzVBT2Z4VXNwX1dEM2Y3QjhHanpZbW9CempSWWJJYThBMEtPQWdydmJkYUxx?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc30.com",
+          "published_at": "2026-12-15T17:35:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC30 Fresno"
+        },
         {
           "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
           "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,",
@@ -475,12 +488,12 @@
       "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:31:28Z",
-      "last_ranked_at": "2026-12-15T20:01:38Z",
+      "last_ranked_at": "2026-12-15T20:16:17Z",
       "first_published_at": "2026-12-15T17:26:15Z",
-      "latest_published_at": "2026-12-15T17:28:38Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "latest_published_at": "2026-12-15T17:35:03Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-16-e471e4d54268b524a6a5": {
       "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Globe and Mail",
@@ -542,12 +555,12 @@
       "id": "2026-12-16-e471e4d54268b524a6a5",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T19:16:14Z",
-      "last_ranked_at": "2026-12-15T20:01:38Z",
+      "last_ranked_at": "2026-12-15T20:16:17Z",
       "first_published_at": "2026-12-15T18:15:01Z",
       "latest_published_at": "2026-12-15T18:35:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-16-e9c60dfac0c52e8e5777": {
       "title": "以色列新任总理埃森科特计划近期访美 - 第一财经",
@@ -609,7 +622,7 @@
       "id": "2026-12-16-e9c60dfac0c52e8e5777",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T19:16:14Z",
-      "last_ranked_at": "2026-12-15T20:01:38Z",
+      "last_ranked_at": "2026-12-15T20:16:17Z",
       "first_published_at": "2026-12-15T14:19:13Z",
       "latest_published_at": "2026-12-15T15:18:08Z",
       "total_article_count": 3,
@@ -617,5 +630,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-15T20:01:38Z"
+  "updated_at": "2026-12-15T20:16:17Z"
 }
