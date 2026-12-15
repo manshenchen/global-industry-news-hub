@@ -168,12 +168,12 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T01:46:13Z",
+      "last_ranked_at": "2026-12-15T02:01:29Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 6
     },
     "2026-12-15-c21fa1eceea63136a974": {
       "title": "Microsoft president calls for regulation regarding artificial intelligence - WCHS",
@@ -187,8 +187,8 @@
       "published_at": "2026-12-14T21:56:15Z",
       "lang": "en",
       "t": "微软总裁呼吁对人工智能进行监管 - WCHS",
-      "source_count": 16,
-      "article_count": 16,
+      "source_count": 17,
+      "article_count": 17,
       "sources": [
         "13WHAM-TV",
         "fox23.com",
@@ -205,7 +205,8 @@
         "WLNE-TV (ABC6)",
         "WLUK",
         "WOAI",
-        "WPBN"
+        "WPBN",
+        "WPDE"
       ],
       "articles": [
         {
@@ -329,6 +330,18 @@
           "publisher": "fox23.com"
         },
         {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - WPDE",
+          "t": "微软总裁呼吁对人工智能进行监管-WPDE",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdzRQal83N0lEVnNCTDVFazJxemxMOFo1OFhrdjBNZHBkblZfRE1WZUY4Y0VtWkpFc04yQ2hYSGQwdFdTVl9GSF9vY2VwTWY1NjVNN3JrSzNscGFyT2dPMEN1MUtUT3M1dTFGTi1tX1U2bUdwM0JsVG9BWW9lZ2dwOE9pOWtHV3l4bHV2eDIwMWhWQ3BVVWVubEN0VnNZVk4xZGdqSk9kd0ZLaG5zYlVWcVFVTlZ1OV9VNGdQM2F1cGRTUS1tSGo2OXF2aU5rTndCLTRmeEdIYUxPRVBfOW1UM3ZiQjVVRTBFSV9UbFZaamhQbVZY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wpde.com",
+          "published_at": "2026-12-14T15:57:46Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPDE"
+        },
+        {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - WPBN",
           "t": "微软总裁呼吁人工智能监管-WPBN",
           "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQy1jaXdoYm1UU1dnS2pqbTBuZXgwcTk0cUJCUXNPbEtveUFYbXo1R01qWWdqRWdJVVRNRjVqcVV6bHlVdFk0SnlkTVF3WjRZaV9CNEpVUVhISTVTem1NdXVQZXZQNVJLTzFnakhmN0pOR2JMZlJYOFYyejFkb280UFdteVMxbF9WMkl0SDJ4aWtlMWotNkYwRHBtdDVwQlppS0daQVdZRDdNVlVNRm5CVmlfYUdvTkQ2MWNQRUhEeldwTDNhVnlxaEU4X1NTeWhPNkFDTkRhSG9kOHAtVDlERUhNZXFYUG5CQUVvbzJYRnNlQ29pRlQza1JNM0RjdXgyVDFWNXQ1UTBjamwtWVFRbmI2anpHVVpTUlZj?oc=5",
@@ -404,11 +417,11 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T01:46:13Z",
+      "last_ranked_at": "2026-12-15T02:01:29Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-14T21:56:15Z",
-      "total_article_count": 16,
-      "total_source_count": 16,
+      "total_article_count": 17,
+      "total_source_count": 17,
       "rank": 1
     },
     "2026-12-15-1ca5be001386cdae00e7": {
@@ -510,12 +523,12 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-15T01:46:13Z",
+      "last_ranked_at": "2026-12-15T02:01:29Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-15-8ebcf9d34bd6a3ea0bed": {
       "title": "Merriam-Webster names ‘agency’ its 2026 Word of the Year as artificial intelligence advances - WRNJ Radio",
@@ -657,7 +670,7 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-15T01:46:13Z",
+      "last_ranked_at": "2026-12-15T02:01:29Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
@@ -737,7 +750,7 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T01:46:13Z",
+      "last_ranked_at": "2026-12-15T02:01:29Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
@@ -817,7 +830,7 @@
       "id": "2026-12-15-fb8f8f76d46353ff7df0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T01:46:13Z",
+      "last_ranked_at": "2026-12-15T02:01:29Z",
       "first_published_at": "2026-12-14T14:47:53Z",
       "latest_published_at": "2026-12-14T14:53:24Z",
       "total_article_count": 4,
@@ -910,7 +923,7 @@
       "id": "2026-12-15-e3714903f226d104ee6c",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T01:16:08Z",
-      "last_ranked_at": "2026-12-15T01:46:13Z",
+      "last_ranked_at": "2026-12-15T02:01:29Z",
       "first_published_at": "2026-12-14T07:03:47Z",
       "latest_published_at": "2026-12-14T19:55:45Z",
       "total_article_count": 5,
@@ -920,7 +933,7 @@
     "2026-12-15-55c81a90b4ce26b4dd15": {
       "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） - 求是",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uQkNNVjlJRmdmaHQ5OHRRS0dzdHYwUlJuYmk0MDA2TkVuS2xScUhXYjB5NHhEaEh1SjJ0bDhhcU1yRmhONXd6R3lTOEd0YzF0V2x3TVZXMVRnVERLQTBjcFVhYTgzTmZVLVYzOWUwYWNSTHJHY1ZDQnUwcjE?oc=5",
-      "summary": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） 求是 习近平出席二十国集团领导人第二十一次峰会并发表重要讲话 新华网 迈阿密G20促成中美元首年内四度会面 特朗普郑重邀请习近平讲话 财新 共谋全球治理共商全球发展--国际 人民网 G20峰会上特朗普这样介绍习主席：跟大家介绍我的好朋友 ThePaper.cn",
+      "summary": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文） 求是 共谋全球治理共商全球发展--国际 人民网 金句海报 | 习近平主席阐述促进世界经济增长之道 新华网 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议 美国之音 大国外交最前线丨关乎世界经济、全球治理、人民福祉！现场关注习主席重要讲话 光明网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "求是",
@@ -977,7 +990,7 @@
       "id": "2026-12-15-55c81a90b4ce26b4dd15",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T01:46:13Z",
-      "last_ranked_at": "2026-12-15T01:46:13Z",
+      "last_ranked_at": "2026-12-15T02:01:29Z",
       "first_published_at": "2026-12-14T16:47:15Z",
       "latest_published_at": "2026-12-15T00:36:11Z",
       "total_article_count": 3,
@@ -985,5 +998,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-15T01:46:13Z"
+  "updated_at": "2026-12-15T02:01:29Z"
 }
