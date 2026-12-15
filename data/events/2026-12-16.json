@@ -129,7 +129,7 @@
       "id": "2026-12-16-ab9e9d1a303ff864cb06",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T16:16:21Z",
-      "last_ranked_at": "2026-12-15T18:31:28Z",
+      "last_ranked_at": "2026-12-15T18:46:20Z",
       "first_published_at": "2026-12-15T12:11:17Z",
       "latest_published_at": "2026-12-15T14:37:30Z",
       "total_article_count": 3,
@@ -271,27 +271,41 @@
       "rank": 20
     },
     "2026-12-16-a5ce41afe02d38261865": {
-      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - The Morning Call",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlV0Mk50SkxIYjR0N1pFbk9yX2lfbHA0Q1lGcVZXVUhKalRTUFJHbUF2alBxMFY4amtnTWZCNVk4bnJrei1OMGtjTVNRZDlhS0xXTWZxVlh5ZGZrczBNbFpGT1ZpZ2w3dUMzV2RiXzNtaVBZeG9HY25ZbFg2WFFDRlRfS2dHRml0akVv?oc=5",
-      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech The Morning Call",
+      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Citizens Voice",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjZuSVlYNVRacXRHLWc1LU1Lak9iUlljWk9EcTVGSkdTY0tGandjNGdaNXlyalVLcGwzUGptcmUzTGZBR09MZkVyM3BVcGpWRHd5cnVOLTFibE1ic1d6STdpSzlxM1NwV3BhRWhfOUVCRDUzbC1aZDkzUzFwQ2s2enk4bFZyYkwyQ2VnZWRVUjE2Q3hSZGc?oc=5",
+      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech Citizens Voice",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Morning Call",
-      "publisher_url": "https://www.mcall.com",
+      "publisher": "Citizens Voice",
+      "publisher_url": "https://www.citizensvoice.com",
       "country": "US",
-      "published_at": "2026-12-15T17:38:40Z",
+      "published_at": "2026-12-15T17:39:14Z",
       "lang": "en",
-      "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术-晨间呼声",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - 公民之声",
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
+        "Citizens Voice",
         "Daily Herald",
+        "Orlando Sentinel",
         "Sun Sentinel",
         "The Morning Call",
         "U.S. News & World Report",
         "WTOP News"
       ],
       "articles": [
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Citizens Voice",
+          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - 公民之声",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjZuSVlYNVRacXRHLWc1LU1Lak9iUlljWk9EcTVGSkdTY0tGandjNGdaNXlyalVLcGwzUGptcmUzTGZBR09MZkVyM3BVcGpWRHd5cnVOLTFibE1ic1d6STdpSzlxM1NwV3BhRWhfOUVCRDUzbC1aZDkzUzFwQ2s2enk4bFZyYkwyQ2VnZWRVUjE2Q3hSZGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.citizensvoice.com",
+          "published_at": "2026-12-15T17:39:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Citizens Voice"
+        },
         {
           "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - The Morning Call",
           "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术-晨间呼声",
@@ -315,6 +329,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Sun Sentinel"
+        },
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Orlando Sentinel",
+          "t": "OpenAI的领导人要求建立一个新的联邦机构来监管AI技术 — Orlando Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaW9lWGZqUkU4UlRlb3VwNU1fbGhPSlhUNWt2aWM0SS1Caks1a2Y2amJ2cm1saGNrTk8yM0NpVE04OVY5cjRsakgtV3BVVEJvMEFZN2ZIUGFrMjNMcDdwLXctNlVfR295YUxDTnZqZEFhZFdLZHNEZE44NG9SY0dwbEtuVWk5S1JsRjFXYkhxUkQtVFJaS2tuQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.orlandosentinel.com",
+          "published_at": "2026-12-15T17:38:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Orlando Sentinel"
         },
         {
           "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Daily Herald",
@@ -356,12 +382,12 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-15T18:31:28Z",
+      "last_ranked_at": "2026-12-15T18:46:20Z",
       "first_published_at": "2026-12-15T15:25:00Z",
-      "latest_published_at": "2026-12-15T17:38:40Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 5
+      "latest_published_at": "2026-12-15T17:39:14Z",
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 3
     },
     "2026-12-16-a4b4041bd0d4e7d6be54": {
       "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
@@ -423,7 +449,7 @@
       "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:31:28Z",
-      "last_ranked_at": "2026-12-15T18:31:28Z",
+      "last_ranked_at": "2026-12-15T18:46:20Z",
       "first_published_at": "2026-12-15T17:26:15Z",
       "latest_published_at": "2026-12-15T17:28:38Z",
       "total_article_count": 3,
@@ -431,5 +457,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-15T18:31:28Z"
+  "updated_at": "2026-12-15T18:46:20Z"
 }
