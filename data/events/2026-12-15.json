@@ -168,7 +168,7 @@
       "id": "2026-12-15-182cae8f4c69af0c1c66",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T14:12:23Z",
       "latest_published_at": "2026-12-14T14:12:23Z",
       "total_article_count": 6,
@@ -187,12 +187,13 @@
       "published_at": "2026-12-15T03:56:15Z",
       "lang": "en",
       "t": "微软总裁呼吁对人工智能进行监管 - 关键E",
-      "source_count": 23,
-      "article_count": 23,
+      "source_count": 24,
+      "article_count": 24,
       "sources": [
         "13WHAM-TV",
         "fox23.com",
         "KATV",
+        "KBTV Fox 4 Beaumont",
         "KDBC",
         "KEYE",
         "KFDM",
@@ -226,6 +227,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KEYE"
+        },
+        {
+          "title": "Microsoft president calls for regulation regarding artificial intelligence - KBTV Fox 4 Beaumont",
+          "t": "微软总裁呼吁对人工智能进行监管 - KBTV Fox 4 Beaumont",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTWVtOEtIOXAwNjlqZXNoRTFPUDI5R2g5T3JUanpzbktjWmthVHoycTh4LWF5VURYWTE2bURycUhNRDdwRnRFNjdfYjljbUxwcUxmZEdFQkJlczBXQVg1OWFyVjF6ZmlwZHh2N0ZpUXM4dlF1QTlCMkNtQkJDeE5YZnd3UGVtWlhpdU9PY1RBczB6X1d3aS1GSnBUV3hlal9EU1pkMmJGYmstYzNXSkxJOWhOSlNkek5IcWkzelk1SG5wWjFFYUpBemtYQXJFMlRRSTRNcVQ4VFRDazVFcThNQ09FaWx4ZVdTRmRYMTBpc3hVRkR6eVB0VjZVaE5kSzQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox4beaumont.com",
+          "published_at": "2026-12-15T03:23:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KBTV Fox 4 Beaumont"
         },
         {
           "title": "Microsoft president calls for regulation regarding artificial intelligence - wtvcfox",
@@ -495,11 +508,11 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-15T03:56:15Z",
-      "total_article_count": 23,
-      "total_source_count": 23,
+      "total_article_count": 24,
+      "total_source_count": 24,
       "rank": 1
     },
     "2026-12-15-1ca5be001386cdae00e7": {
@@ -601,7 +614,7 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
@@ -748,7 +761,7 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
@@ -828,7 +841,7 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
@@ -921,7 +934,7 @@
       "id": "2026-12-15-fb8f8f76d46353ff7df0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T14:47:53Z",
       "latest_published_at": "2026-12-14T14:57:24Z",
       "total_article_count": 5,
@@ -1160,7 +1173,7 @@
       "id": "2026-12-15-0d881ce212aab07089c2",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:16:13Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T13:17:00Z",
       "latest_published_at": "2026-12-15T01:45:03Z",
       "total_article_count": 4,
@@ -1179,12 +1192,11 @@
       "published_at": "2026-12-15T01:56:03Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "中国科技网",
         "军网",
-        "新华网",
         "求是"
       ],
       "articles": [
@@ -1240,12 +1252,12 @@
       "id": "2026-12-15-783022dc38df305cfedc",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:31:31Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T09:21:50Z",
       "latest_published_at": "2026-12-15T01:56:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 19
     },
     "2026-12-15-b3a6ba3e39ce36cd54e4": {
       "title": "从重大工程中读懂有效投资 - 新华网客户端",
@@ -1320,12 +1332,12 @@
       "id": "2026-12-15-b3a6ba3e39ce36cd54e4",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:46:12Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T22:17:00Z",
       "latest_published_at": "2026-12-15T02:34:53Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-15-6f56304a597e2e9b04a9": {
       "title": "习近平会见英国首相伯纳姆 - 求是",
@@ -1339,14 +1351,15 @@
       "published_at": "2026-12-15T02:01:43Z",
       "lang": "zh",
       "t": "",
-      "source_count": 7,
-      "article_count": 8,
+      "source_count": 8,
+      "article_count": 9,
       "sources": [
         "中国共产党新闻网",
         "人民网-图片频道",
         "央视网",
         "新华网",
         "新华网客户端",
+        "水母网",
         "求是",
         "重庆日报"
       ],
@@ -1374,6 +1387,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "重庆日报"
+        },
+        {
+          "title": "习近平会见英国首相伯纳姆-国内新闻 - 水母网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pV05YVkE4T05DM3pobTM3QzNEaHprODVvUXNCVE1ialJMRjA5T2ozc3pMczE2aF9tQlprZlRGTFdqRmhTcE9fTjl4a1RReUZDYjRTSkpKaGEyYlp3WlU0cTd0aEg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.shm.com.cn",
+          "published_at": "2026-12-15T01:23:02Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "水母网"
         },
         {
           "title": "习近平会见英国首相伯纳姆 - 人民网-图片频道",
@@ -1451,11 +1476,11 @@
       "id": "2026-12-15-6f56304a597e2e9b04a9",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T03:46:07Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T22:14:35Z",
       "latest_published_at": "2026-12-15T02:01:43Z",
-      "total_article_count": 8,
-      "total_source_count": 7,
+      "total_article_count": 9,
+      "total_source_count": 8,
       "rank": 2
     },
     "2026-12-15-74fcf0ec34edd1c8aa25": {
@@ -1598,12 +1623,12 @@
       "id": "2026-12-15-c07938e637d98145de49",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T04:46:10Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-15T04:00:00Z",
       "latest_published_at": "2026-12-15T04:46:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-15-ef1029775865e2de3ae1": {
       "title": "国际油价14日微涨 - 中证网",
@@ -1665,7 +1690,7 @@
       "id": "2026-12-15-ef1029775865e2de3ae1",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T05:16:08Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T21:01:37Z",
       "latest_published_at": "2026-12-15T01:46:00Z",
       "total_article_count": 3,
@@ -1673,25 +1698,38 @@
       "rank": 20
     },
     "2026-12-15-15ef6bb2a692cc297c81": {
-      "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交--国际 - 人民网",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pcG5HMnBxeWUwRU1PNlpGRFhxSDJEcm93bEJuNkU1YmFkZU92VFBFRjZwZEZSZTBhQ015Y3FfV1pqeU5YNGhmSG00SWtUQ1JhT0Y3b3RQeEoxMmtBQ2x4OVJvU1hSQkNtQmRn?oc=5",
-      "summary": "哥伦比亚总统宣布与古巴和尼加拉瓜断交--国际 人民网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWEpwaVMySDRpNEdWd3VHUzdrb0VMM042RlBwQUFrSThEZ29NMm5aNXhnLUlFMXB5UmJCaVpHX2ttQWwyUXRody15QTU?oc=5",
+      "summary": "哥伦比亚总统宣布与古巴和尼加拉瓜断交 凤凰网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "人民网",
-      "publisher_url": "http://world.people.com.cn",
+      "publisher": "凤凰网",
+      "publisher_url": "https://news.ifeng.com",
       "country": "CN",
-      "published_at": "2026-12-15T05:23:00Z",
+      "published_at": "2026-12-15T06:12:50Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "人民网",
+        "凤凰网",
         "新华网客户端",
         "观察者网"
       ],
       "articles": [
+        {
+          "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交 - 凤凰网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWEpwaVMySDRpNEdWd3VHUzdrb0VMM042RlBwQUFrSThEZ29NMm5aNXhnLUlFMXB5UmJCaVpHX2ttQWwyUXRody15QTU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.ifeng.com",
+          "published_at": "2026-12-15T06:12:50Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "凤凰网"
+        },
         {
           "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交--国际 - 人民网",
           "t": "",
@@ -1732,12 +1770,12 @@
       "id": "2026-12-15-15ef6bb2a692cc297c81",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T05:46:20Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-15T03:00:02Z",
-      "latest_published_at": "2026-12-15T05:23:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 15
+      "latest_published_at": "2026-12-15T06:12:50Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-15-ddc5458fade8e3f7c4c6": {
       "title": "11月份我国工业机器人产量同比增长17.2% - China Daily",
@@ -1799,12 +1837,12 @@
       "id": "2026-12-15-ddc5458fade8e3f7c4c6",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T06:16:26Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-15T02:09:00Z",
       "latest_published_at": "2026-12-15T03:12:35Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-15-9d1b6aa9d9e72f0a6fc5": {
       "title": "Public sentiment sours on AI as Americans weigh its promise and peril - WZTV",
@@ -1866,12 +1904,12 @@
       "id": "2026-12-15-9d1b6aa9d9e72f0a6fc5",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T06:46:05Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T22:30:33Z",
       "latest_published_at": "2026-12-15T02:18:35Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-15-b9a830c1cb4bdd919bce": {
       "title": "国新办举行新闻发布会 介绍2026年11月份国民经济运行情况 - 新华网",
@@ -1933,12 +1971,12 @@
       "id": "2026-12-15-b9a830c1cb4bdd919bce",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:01:30Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-15T00:55:59Z",
       "latest_published_at": "2026-12-15T03:30:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-15-28e1c1efb7179eb8a943": {
       "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030. - The Globe and Mail",
@@ -2013,7 +2051,7 @@
       "id": "2026-12-15-28e1c1efb7179eb8a943",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:32:42Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-14T23:41:02Z",
       "latest_published_at": "2026-12-15T00:01:54Z",
       "total_article_count": 4,
@@ -2093,7 +2131,7 @@
       "id": "2026-12-15-63ea5273b11ca7f1d483",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:46:21Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-15T07:06:36Z",
       "latest_published_at": "2026-12-15T07:37:50Z",
       "total_article_count": 4,
@@ -2160,13 +2198,13 @@
       "id": "2026-12-15-9fad21c9725545beaf46",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T09:16:11Z",
-      "last_ranked_at": "2026-12-15T09:16:11Z",
+      "last_ranked_at": "2026-12-15T09:31:20Z",
       "first_published_at": "2026-12-15T03:42:31Z",
       "latest_published_at": "2026-12-15T04:42:17Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-15T09:16:11Z"
+  "updated_at": "2026-12-15T09:31:20Z"
 }
