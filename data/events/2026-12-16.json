@@ -129,12 +129,12 @@
       "id": "2026-12-16-ab9e9d1a303ff864cb06",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T16:16:21Z",
-      "last_ranked_at": "2026-12-15T18:01:34Z",
+      "last_ranked_at": "2026-12-15T18:16:08Z",
       "first_published_at": "2026-12-15T12:11:17Z",
       "latest_published_at": "2026-12-15T14:37:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-16-c9a947973a884c7ba550": {
       "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙-中国吉林网 - 第一新闻",
@@ -263,13 +263,80 @@
       "id": "2026-12-16-c38ee35a848f46c84745",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T17:01:27Z",
-      "last_ranked_at": "2026-12-15T18:01:34Z",
+      "last_ranked_at": "2026-12-15T18:16:08Z",
       "first_published_at": "2026-12-15T13:30:03Z",
       "latest_published_at": "2026-12-15T14:06:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
+    },
+    "2026-12-16-a5ce41afe02d38261865": {
+      "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Daily Herald",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFZaelFKaFlWZFg2NGxzOXdoYkliUzV2bkdUNC1nYTI0UjV4eXlyMzRPMmlfUjcwa2RSUnNEM29ETGN0ODdCYWJIanVQOC1JcmJ0RHVBdWN5RFh3b3hQUW9iVlhCUEh4eGpBZVg1MG1XcmxlRDJSUDNZdml4RFNyRENrTTRSX0MzSy1IZEx2TDRZNWc?oc=5",
+      "summary": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech Daily Herald",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Daily Herald",
+      "publisher_url": "https://www.dailyherald.com",
+      "country": "US",
+      "published_at": "2026-12-15T17:38:14Z",
+      "lang": "en",
+      "t": "OpenAI的领导人要求一个新的联邦机构来监管AI技术-每日先驱报",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Daily Herald",
+        "U.S. News & World Report",
+        "WTOP News"
+      ],
+      "articles": [
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - Daily Herald",
+          "t": "OpenAI的领导人要求一个新的联邦机构来监管AI技术-每日先驱报",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFZaelFKaFlWZFg2NGxzOXdoYkliUzV2bkdUNC1nYTI0UjV4eXlyMzRPMmlfUjcwa2RSUnNEM29ETGN0ODdCYWJIanVQOC1JcmJ0RHVBdWN5RFh3b3hQUW9iVlhCUEh4eGpBZVg1MG1XcmxlRDJSUDNZdml4RFNyRENrTTRSX0MzSy1IZEx2TDRZNWc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dailyherald.com",
+          "published_at": "2026-12-15T17:38:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Daily Herald"
+        },
+        {
+          "title": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech - WTOP News",
+          "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - WTOP新闻",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3JIRmpyRVZ3MHd5UEtJZGFHd1d1VkZBYzN0djN6U05VU3hjSzdQSVlpS0R3OXJ5aWlDanBfWXcxeHBMLVpWZ2xHQjFQYjdnTEVCUnVhQWlZbkZwQ25CWDk1azJacUZxZno3YWFwNUJHUV9jeFFKcS1lQ0ZnLXlfU3NYNGtOQ3dkMFVYUjBCRUlOZUxyaEQ5VzRydnFwcVg2cnBqWnJxNFlveHc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wtop.com",
+          "published_at": "2026-12-15T15:30:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTOP News"
+        },
+        {
+          "title": "OpenAI's Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - U.S. News & World Report",
+          "t": "OpenAI的领导人正在推动一个新的联邦机构来监管AI Tech - 美国新闻和世界报道",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazlyT0I2ejJGcWhtd2hlcWtsLUlhTVB2S0VRaVVWY05WLUNYN3hhdU1OdFV3clg0cWo1X0RaWTFYV0ZLZWhmMmc2eXJrcFJ0ak1xMnpieFRCdFI2M2JsVXBkMUhpSU1UaWhHaEZOcjNrUTU5Z3pJQ0VTM1JCUjJjVGY2NElSYThCamVOWjFVcmZkS1VGdDdXb0V1UUZYc1o1ZFY2cHlCenRkUFBEb3JEbzlPUEZweEVxUnRCZzlSRnJ3THhyeEI2Rg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.usnews.com",
+          "published_at": "2026-12-15T15:25:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "U.S. News & World Report"
+        }
+      ],
+      "id": "2026-12-16-a5ce41afe02d38261865",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-15T18:16:08Z",
+      "last_ranked_at": "2026-12-15T18:16:08Z",
+      "first_published_at": "2026-12-15T15:25:00Z",
+      "latest_published_at": "2026-12-15T17:38:14Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-15T18:01:34Z"
+  "updated_at": "2026-12-15T18:16:08Z"
 }
