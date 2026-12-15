@@ -129,7 +129,7 @@
       "id": "2026-12-16-ab9e9d1a303ff864cb06",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T16:16:21Z",
-      "last_ranked_at": "2026-12-15T21:31:14Z",
+      "last_ranked_at": "2026-12-15T21:46:27Z",
       "first_published_at": "2026-12-15T12:11:17Z",
       "latest_published_at": "2026-12-15T14:37:30Z",
       "total_article_count": 3,
@@ -263,7 +263,7 @@
       "id": "2026-12-16-c38ee35a848f46c84745",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T17:01:27Z",
-      "last_ranked_at": "2026-12-15T21:31:14Z",
+      "last_ranked_at": "2026-12-15T21:46:27Z",
       "first_published_at": "2026-12-15T13:30:03Z",
       "latest_published_at": "2026-12-15T18:10:00Z",
       "total_article_count": 3,
@@ -421,7 +421,7 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-15T21:31:14Z",
+      "last_ranked_at": "2026-12-15T21:46:27Z",
       "first_published_at": "2026-12-15T15:25:00Z",
       "latest_published_at": "2026-12-15T18:42:14Z",
       "total_article_count": 10,
@@ -476,6 +476,18 @@
           "publisher": "ABC13 Houston"
         },
         {
+          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC7 Bay Area",
+          "t": "活动者在旧金山Anthropic总部外进行绝食,抗议AI的安全顾虑——ABC7 Bay Area",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk03NFljcTROMmZaN0hqbVhPbEN5UGhSM1hpNFU3aVBOeW50V3dKQ1Q2RzhHWWtJaHBkRmxqVDd5YzdDQXNZZWNVRDItN3FWRUstVW5qM3pleFFsTklieUVWdVpLeVhiMnMwZXp0RkYxVUt4ekRYZGtaQTIxYmVaTHNIU3BWUE5rajZ6QW9xbVZOdmg4a3dtX3J1SUgxY1lic3dVWF9wQ1VaNXpkelZ3TWk4QlFFS2ttT2dGNQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7news.com",
+          "published_at": "2026-12-15T17:29:53Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Bay Area"
+        },
+        {
           "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC11 News",
           "t": "活动分子在旧金山Anthropic总部外进行绝食抗议,",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWJYbm9vMnByVk9rUlRSRU1OcjFmaXg3MnRLcjBaVW90UDU4QUk0dEh0RUdOQ2ZGLXc1UkhNa1ZKVGlEMWQxa09rSkVQT2s3XzB6R0RmYlpCbGVFMWg1a05XXzl5QWMwTnNkbzA4T2k4dzNGUFpKMFFaeExmTkl3bTdvRWZ0T0RLclZxZ0tONFl2MHUxdnBFUTlWNDI1MHlVdlB3YnBiSTlIUGhIS3JKYWZBaXo1NURf?oc=5",
@@ -510,25 +522,13 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "ABC7 New York"
-        },
-        {
-          "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC7 Bay Area",
-          "t": "活动者在旧金山Anthropic总部外进行绝食,抗议AI的安全顾虑——ABC7 Bay Area",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk03NFljcTROMmZaN0hqbVhPbEN5UGhSM1hpNFU3aVBOeW50V3dKQ1Q2RzhHWWtJaHBkRmxqVDd5YzdDQXNZZWNVRDItN3FWRUstVW5qM3pleFFsTklieUVWdVpLeVhiMnMwZXp0RkYxVUt4ekRYZGtaQTIxYmVaTHNIU3BWUE5rajZ6QW9xbVZOdmg4a3dtX3J1SUgxY1lic3dVWF9wQ1VaNXpkelZ3TWk4QlFFS2ttT2dGNQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc7news.com",
-          "published_at": "2026-12-15T17:26:15Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 Bay Area"
         }
       ],
       "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:31:28Z",
-      "last_ranked_at": "2026-12-15T21:31:14Z",
-      "first_published_at": "2026-12-15T17:26:15Z",
+      "last_ranked_at": "2026-12-15T21:46:27Z",
+      "first_published_at": "2026-12-15T17:28:00Z",
       "latest_published_at": "2026-12-15T17:35:03Z",
       "total_article_count": 6,
       "total_source_count": 6,
@@ -594,7 +594,7 @@
       "id": "2026-12-16-e471e4d54268b524a6a5",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T19:16:14Z",
-      "last_ranked_at": "2026-12-15T21:31:14Z",
+      "last_ranked_at": "2026-12-15T21:46:27Z",
       "first_published_at": "2026-12-15T18:15:01Z",
       "latest_published_at": "2026-12-15T18:35:05Z",
       "total_article_count": 3,
@@ -661,7 +661,7 @@
       "id": "2026-12-16-e9c60dfac0c52e8e5777",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T19:16:14Z",
-      "last_ranked_at": "2026-12-15T21:31:14Z",
+      "last_ranked_at": "2026-12-15T21:46:27Z",
       "first_published_at": "2026-12-15T14:19:13Z",
       "latest_published_at": "2026-12-15T15:18:08Z",
       "total_article_count": 3,
@@ -669,5 +669,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-15T21:31:14Z"
+  "updated_at": "2026-12-15T21:46:27Z"
 }
