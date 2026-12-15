@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:01:22Z",
+  "updated_at": "2026-12-15T15:16:23Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -336,7 +336,7 @@
       "id": "2026-12-15-c21fa1eceea63136a974",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T16:31:28Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T15:54:30Z",
       "latest_published_at": "2026-12-15T03:56:15Z",
       "total_article_count": 24,
@@ -480,12 +480,131 @@
       "id": "2026-12-15-6f56304a597e2e9b04a9",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T03:46:07Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T22:14:35Z",
       "latest_published_at": "2026-12-15T02:01:43Z",
       "total_article_count": 9,
       "total_source_count": 8,
       "rank": 2
+    },
+    {
+      "title": "Trump to push G20 leaders on energy and AI as summit enters final day - fox42kptm.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPZ2c3bndiZzItN2FXWFR5ckpJNDM3ODZBNmloUndMbWZOMDZyRmtlY2RqQ1JCTlRoazA1UENlekI3czF2dnVBbGlHTFh0STlPcG5lS1RvVnBlUE5GSDRBdnZTU01FYl8zUzI4ckM3Z1gwZko2SC1iRzRnMm0yMXFsU0szeEZFelhTbWtnSk5XQVJnbV9lTWhlOGFqVHJuanBONHp1WklHRGdyX3JTWEtjTGp5ZlVZQWFZbnlhZXBTclhzQXEya3MxOVRrTXJ3TUNLZ296YUdnOWduSmV6M2ZuNUpRNDVkaHR6N1VtdlpURGlKRU1zaTZnRjJpTWNlUmlzaWZKU1hQeUY0MVFVZDZ5OWJ6Nm9keHY3dERRYzRLZlcxS3RuZGoweFB4clE4WDlJcGJDOVhpLU5pUjBWdnNSeXF1UTNsa01aMV90RDdiQTFpLWo5?oc=5",
+      "summary": "Trump to push G20 leaders on energy and AI as summit enters final day fox42kptm.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "fox42kptm.com",
+      "publisher_url": "https://fox42kptm.com",
+      "country": "US",
+      "published_at": "2026-12-15T13:59:15Z",
+      "lang": "en",
+      "t": "特朗普推动G20领导人用能源,AI作为峰会进入最后一天 - fox42kptm.com",
+      "source_count": 7,
+      "article_count": 7,
+      "sources": [
+        "790 KABC",
+        "fox42kptm.com",
+        "KATU",
+        "KMJ Now",
+        "KOMO",
+        "KPIC",
+        "KTUL"
+      ],
+      "articles": [
+        {
+          "title": "Trump to push G20 leaders on energy and AI as summit enters final day - fox42kptm.com",
+          "t": "特朗普推动G20领导人用能源,AI作为峰会进入最后一天 - fox42kptm.com",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPZ2c3bndiZzItN2FXWFR5ckpJNDM3ODZBNmloUndMbWZOMDZyRmtlY2RqQ1JCTlRoazA1UENlekI3czF2dnVBbGlHTFh0STlPcG5lS1RvVnBlUE5GSDRBdnZTU01FYl8zUzI4ckM3Z1gwZko2SC1iRzRnMm0yMXFsU0szeEZFelhTbWtnSk5XQVJnbV9lTWhlOGFqVHJuanBONHp1WklHRGdyX3JTWEtjTGp5ZlVZQWFZbnlhZXBTclhzQXEya3MxOVRrTXJ3TUNLZ296YUdnOWduSmV6M2ZuNUpRNDVkaHR6N1VtdlpURGlKRU1zaTZnRjJpTWNlUmlzaWZKU1hQeUY0MVFVZDZ5OWJ6Nm9keHY3dERRYzRLZlcxS3RuZGoweFB4clE4WDlJcGJDOVhpLU5pUjBWdnNSeXF1UTNsa01aMV90RDdiQTFpLWo5?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox42kptm.com",
+          "published_at": "2026-12-15T13:59:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "fox42kptm.com"
+        },
+        {
+          "title": "Trump to push G20 leaders on energy and AI as summit enters final day - KPIC",
+          "t": "特朗普推动20国集团领导人投入能源,",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPQ3JFZUhDMF9PRVI2UHh2NUEwNjRtZVo5MFN2dXE3ai1WRDNXVFVXd3JSWmRlS1BSYURpR2diSi03YXJMNldfYXR3QWx5LU41T1BwcElWWWRvMWQybkJrcml6a09kMFZPSFQ4YnZSc21jRHRqaTVOSU1BbjEwZjdEZzlUZUJ4Q1dLSjkyQVk5amh4cVQwQjBacmt6ZU9ET2lyeFp3QWZlLXNpaEtuTDZkSzAwdXdFN3ctc0tPemxFejU4RlRrdS1xcHBEem9zMU1hT3hJaVF4MXVEUDI4SXI0MnppU3g1YTVlVVFrVXJSbFNwUUVMUlVFclhtS2FQR0xMV0R6bXU4NXBDTWZwVnJvT1NGWlllQWZVTDNBNHVUNS00X0IzX1dxVlBxZXFNOF84XzZFb3RGR2lUclpxTk9LNkNRMGZnM3NhN0ROYlF3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kpic.com",
+          "published_at": "2026-12-15T13:55:44Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KPIC"
+        },
+        {
+          "title": "Trump to push G20 leaders on energy and AI as summit enters final day - KOMO",
+          "t": "特朗普推动20国集团领导人投入能源,",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPOTRIY2dZZldONWdKbS1QUUgxTVVsb3NodXlnRzZOZ0t1M0JLSnlCaWZ1MndLdk9UaFRrV2VFN2FIMHZjaVZFVzRlSXFjWGVVNFdiMlRScnZnRF95MFpvWlkyYnZhQVh5QzhTanJKa0NUNVE4d0k2QmdZanpBZlBaLUhWSHdBXzVtb050RGhkdm12MXYxVGFYQWo1XzlqODJ0aDJfSEt4SDR0ZUlGbTg3QmVzU3ZJTnZ4VU5pSzlkYmx4ZlMzNEtfLTlaVkF3Q092bnVhRVppNzVnOXR1VkdsWGw3aWdzWTJUWFZtMGpNbURzZmFlcm1IWkNCUkxJenFNekVWZm5raGF4clUtT0hFbWx6N1dtMlJLeFlDZlNIWGhveGgwMllGLVBYZXBsVFBrT0QtYWtpTm11WXBicGtfX2l1VXlOZi1oaHhMQ0E0T2xLejQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://komonews.com",
+          "published_at": "2026-12-15T13:54:10Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KOMO"
+        },
+        {
+          "title": "Trump to push G20 leaders on energy and AI as summit enters final day - KATU",
+          "t": "特朗普推动20国集团领导人投入能源,",
+          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNN1dPMXVndGNNRGo2ejYxbWdsSXdObzR1TFF3bVJoSndEYjl5NHBSdXlkek5jejAxMTlpdXRLWmFqdENFZTNlX0dxbXE4MjVHVGNsNzY4ZnNldDF6YVhfTDExQWVOZ0NWUWdTNUtoWmgtQ0o5clo1cF9sdm8wYnhxRDFvZnFmZGRjVWJSQUNLLUdsSDlhaHc3UWNpcmt5bk9VMUZsYTRRblNzTWs2TVNJWDVURlpIWDZfSDVjSGt2RGREYUtoRE1BUWhGQmlNN2g2b3VkOTRrSWlqenFBbVhNYWIzSTZyTlVPWkk1cV81dTJlZHNfMmVwOC1rOWxaVnAtZ0M3VXZ2NjkyT0xlS2lXX3ZodURiYTlkVmljYU94TjV0WTZWWENoMHAzSGZDY2NLeFhVWjZxRndDaloyaWRWZGNqZWpEdjRLMVk4NV84b0N6aExqWl9ISXVQbE11QS1CVXlQZldmd2tTVjQxdHc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katu.com",
+          "published_at": "2026-12-15T13:53:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATU"
+        },
+        {
+          "title": "Trump to push G20 leaders on energy and AI as summit enters final day - KTUL",
+          "t": "特朗普推动20国集团领导人投入能源,",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQUWIxWTlub1B5SmFMd2VJcnVscGFUSl9uWDNMYmd1OVhxaDNSZ3psdWM1OGlxdGViQjc3T3djQUM0bUVzOFI1cUYzSDBkdnA2Ymh2UWlzc0M5TlBWM2RaSXpCSko0Wkt5OGFiNDk1ZzZwRnVaYklhTmY2NmhnQnBCbzB2d1lDTmJKTFJIQTlGYkJpQXBlUjkzaE5LVno3WGlHUk5ZeHI5bzEwSXhvdnlkNlREX1hCZnhPNU82cWNTNjBJTVd3SmJtbnVwYTh4cU1MRUMxMVZDaDN1S3FuQzIzNlZhNWVZdmFTZkxTekJFYUQwRUcyZk12M25VNUpEbTZFWFdZMVFJeVphLU1fRi1PbDlONXZfV1ZQbGd3TjU1NHUzaF9FYlVweW5Ub3d2amFXYTJ3bWhwZG8teWQ3MUExNUpsenJnRHF3ajJqbGtB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://ktul.com",
+          "published_at": "2026-12-15T13:51:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KTUL"
+        },
+        {
+          "title": "Trump to Push Energy and AI Priorities on Final Day of G20 Summit - 790 KABC",
+          "t": "特朗普在G20峰会最后一天推动能源与AI优先事项 - 790 KABC",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaG84MVkzWE1QQ3RGSGtGak1fS1B5endrNHZOaWFYUHdWa3Q2YkI2NGVtTDFGVk1BUGl5VEttLWJzem15NTlMeTF6WUFCTTI0YnU4X2VYbmVJZ2ttWk5YSDAxcExOVFB0MzlfZmtsbll4TEE4UFdHdVFMbklGRWQtdlJoU3VfVDJfM0F4d2ZXLXdrbHV4bVdmb1BhSnNNa0k?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kabc.com",
+          "published_at": "2026-12-15T12:45:59Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "790 KABC"
+        },
+        {
+          "title": "Trump to Push Energy and AI Priorities on Final Day of G20 Summit - KMJ Now",
+          "t": "在20国集团峰会最后一天,",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHZUYVZjcUZBaTJpeWZhTFllem1QVU9MMV9iZndOX0o5eWlwbGNRWEhpZ0xOYnRFLWVCejQxNGFnaF82WjdZbGV3Smlid2lWOENaMzlXaXlmSUhGOHVoVE1jRk0xeGFySUxUbXZCYmFRcHZ4eUZwV2NtUzZZRlFtOTQ1NW5ENmZYNzJrQ25LUHVoNF9KVGI0d0I1RXJKalh2MEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kmjnow.com",
+          "published_at": "2026-12-15T12:36:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KMJ Now"
+        }
+      ],
+      "id": "2026-12-15-2f128560898c0ee9dbf6",
+      "detail_path": "data/events/2026-12-15.json",
+      "first_seen_at": "2026-12-15T14:01:27Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "first_published_at": "2026-12-15T12:36:05Z",
+      "latest_published_at": "2026-12-15T13:59:15Z",
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 3
     },
     {
       "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》 - 中国食品药品网",
@@ -586,12 +705,12 @@
       "id": "2026-12-15-63ea5273b11ca7f1d483",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:46:21Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T07:01:12Z",
       "latest_published_at": "2026-12-15T08:26:45Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Trade, AI and Ukraine: What’s at stake as Trump hosts G20 leaders in Florida - WVLT",
@@ -692,12 +811,12 @@
       "id": "2026-12-15-1ca5be001386cdae00e7",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T17:01:31Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T15:28:00Z",
       "latest_published_at": "2026-12-14T15:28:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交 - 华尔街日报中文网",
@@ -785,92 +904,92 @@
       "id": "2026-12-15-15ef6bb2a692cc297c81",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T05:46:20Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T03:00:02Z",
       "latest_published_at": "2026-12-15T06:56:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     {
-      "title": "Trump to push G20 leaders on energy and AI as summit enters final day - fox42kptm.com",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPZ2c3bndiZzItN2FXWFR5ckpJNDM3ODZBNmloUndMbWZOMDZyRmtlY2RqQ1JCTlRoazA1UENlekI3czF2dnVBbGlHTFh0STlPcG5lS1RvVnBlUE5GSDRBdnZTU01FYl8zUzI4ckM3Z1gwZko2SC1iRzRnMm0yMXFsU0szeEZFelhTbWtnSk5XQVJnbV9lTWhlOGFqVHJuanBONHp1WklHRGdyX3JTWEtjTGp5ZlVZQWFZbnlhZXBTclhzQXEya3MxOVRrTXJ3TUNLZ296YUdnOWduSmV6M2ZuNUpRNDVkaHR6N1VtdlpURGlKRU1zaTZnRjJpTWNlUmlzaWZKU1hQeUY0MVFVZDZ5OWJ6Nm9keHY3dERRYzRLZlcxS3RuZGoweFB4clE4WDlJcGJDOVhpLU5pUjBWdnNSeXF1UTNsa01aMV90RDdiQTFpLWo5?oc=5",
-      "summary": "Trump to push G20 leaders on energy and AI as summit enters final day fox42kptm.com",
+      "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - Scripps News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSm1iYmNNWVpjUDZMQjZRUnpCZVpzbTllVEpGUDcwWjM5SlhieWZIaHJtRWRTMFotdlZSQ3ZITFRzbl9jSGkyaHAtd2tfQnp0RnVTMGNRelZRM0kyajhnak9NT3QyNWQ3bFFCdDF6MXJIY1FBQXlwbXlSLW5LZXFFNmlYamg5QTFEU2hQSmxXUWd5TS1rZXB6QUM4YXdZNWZNYkI4cUJJNmxUd2I5R0pZeDRpMzZKN2FYMmZMZ2Vvbks?oc=5",
+      "summary": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit Scripps News",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "fox42kptm.com",
-      "publisher_url": "https://fox42kptm.com",
+      "publisher": "Scripps News",
+      "publisher_url": "https://www.scrippsnews.com",
       "country": "US",
-      "published_at": "2026-12-15T13:59:15Z",
+      "published_at": "2026-12-15T12:39:27Z",
       "lang": "en",
-      "t": "特朗普推动G20领导人用能源,AI作为峰会进入最后一天 - fox42kptm.com",
+      "t": "从flet mignon到AI:特朗普在G20峰会上混合外交与商务 - 斯克里普斯新闻",
       "source_count": 4,
       "article_count": 4,
       "sources": [
-        "790 KABC",
-        "fox42kptm.com",
-        "KMJ Now",
-        "KTUL"
+        "10News.com",
+        "KJRH",
+        "KTVQ",
+        "Scripps News"
       ],
       "articles": [
         {
-          "title": "Trump to push G20 leaders on energy and AI as summit enters final day - fox42kptm.com",
-          "t": "特朗普推动G20领导人用能源,AI作为峰会进入最后一天 - fox42kptm.com",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPZ2c3bndiZzItN2FXWFR5ckpJNDM3ODZBNmloUndMbWZOMDZyRmtlY2RqQ1JCTlRoazA1UENlekI3czF2dnVBbGlHTFh0STlPcG5lS1RvVnBlUE5GSDRBdnZTU01FYl8zUzI4ckM3Z1gwZko2SC1iRzRnMm0yMXFsU0szeEZFelhTbWtnSk5XQVJnbV9lTWhlOGFqVHJuanBONHp1WklHRGdyX3JTWEtjTGp5ZlVZQWFZbnlhZXBTclhzQXEya3MxOVRrTXJ3TUNLZ296YUdnOWduSmV6M2ZuNUpRNDVkaHR6N1VtdlpURGlKRU1zaTZnRjJpTWNlUmlzaWZKU1hQeUY0MVFVZDZ5OWJ6Nm9keHY3dERRYzRLZlcxS3RuZGoweFB4clE4WDlJcGJDOVhpLU5pUjBWdnNSeXF1UTNsa01aMV90RDdiQTFpLWo5?oc=5",
+          "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - Scripps News",
+          "t": "从flet mignon到AI:特朗普在G20峰会上混合外交与商务 - 斯克里普斯新闻",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSm1iYmNNWVpjUDZMQjZRUnpCZVpzbTllVEpGUDcwWjM5SlhieWZIaHJtRWRTMFotdlZSQ3ZITFRzbl9jSGkyaHAtd2tfQnp0RnVTMGNRelZRM0kyajhnak9NT3QyNWQ3bFFCdDF6MXJIY1FBQXlwbXlSLW5LZXFFNmlYamg5QTFEU2hQSmxXUWd5TS1rZXB6QUM4YXdZNWZNYkI4cUJJNmxUd2I5R0pZeDRpMzZKN2FYMmZMZ2Vvbks?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://fox42kptm.com",
-          "published_at": "2026-12-15T13:59:15Z",
+          "publisher_url": "https://www.scrippsnews.com",
+          "published_at": "2026-12-15T12:39:27Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "fox42kptm.com"
+          "publisher": "Scripps News"
         },
         {
-          "title": "Trump to push G20 leaders on energy and AI as summit enters final day - KTUL",
-          "t": "特朗普推动20国集团领导人投入能源,",
-          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQUWIxWTlub1B5SmFMd2VJcnVscGFUSl9uWDNMYmd1OVhxaDNSZ3psdWM1OGlxdGViQjc3T3djQUM0bUVzOFI1cUYzSDBkdnA2Ymh2UWlzc0M5TlBWM2RaSXpCSko0Wkt5OGFiNDk1ZzZwRnVaYklhTmY2NmhnQnBCbzB2d1lDTmJKTFJIQTlGYkJpQXBlUjkzaE5LVno3WGlHUk5ZeHI5bzEwSXhvdnlkNlREX1hCZnhPNU82cWNTNjBJTVd3SmJtbnVwYTh4cU1MRUMxMVZDaDN1S3FuQzIzNlZhNWVZdmFTZkxTekJFYUQwRUcyZk12M25VNUpEbTZFWFdZMVFJeVphLU1fRi1PbDlONXZfV1ZQbGd3TjU1NHUzaF9FYlVweW5Ub3d2amFXYTJ3bWhwZG8teWQ3MUExNUpsenJnRHF3ajJqbGtB?oc=5",
+          "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - KTVQ",
+          "t": "从flet mignon到AI:特朗普在G20峰会上混合外交与商务 - KTVQ",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjdwNVV5N1FRckduSlpuclBSbTl5TzV1OXdIakRQdjFtSS1ReXBjYUVwSVJiaXJ1U040Z1BEcjdZZkpGNDY0TzJWYy1qT2wyc1VRQThueFZpVXk2QWhnUmIwa0JMZVRRUHZDUHhIcnNXM0lqVTVYcjBoX1RNMVAwOFJEZWZIemlmaHVFXzROWDFnYVd6R0lhTTRKR3VRbmlsS1pLN3BfMUpLNlhPMEhETVRGLW05TUE?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://ktul.com",
-          "published_at": "2026-12-15T13:51:22Z",
+          "publisher_url": "https://www.ktvq.com",
+          "published_at": "2026-12-15T12:38:07Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "KTUL"
+          "publisher": "KTVQ"
         },
         {
-          "title": "Trump to Push Energy and AI Priorities on Final Day of G20 Summit - 790 KABC",
-          "t": "特朗普在G20峰会最后一天推动能源与AI优先事项 - 790 KABC",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaG84MVkzWE1QQ3RGSGtGak1fS1B5endrNHZOaWFYUHdWa3Q2YkI2NGVtTDFGVk1BUGl5VEttLWJzem15NTlMeTF6WUFCTTI0YnU4X2VYbmVJZ2ttWk5YSDAxcExOVFB0MzlfZmtsbll4TEE4UFdHdVFMbklGRWQtdlJoU3VfVDJfM0F4d2ZXLXdrbHV4bVdmb1BhSnNNa0k?oc=5",
+          "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - KJRH",
+          "t": "从flet mignon到AI:特朗普混合20国集团峰会的外交与商务 - KJRH",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelpEUzlOMDB5R2JIMkExaEpOcWp5QThXR3dJT1dxX2h1M1pDaWs0aHAwSk5Yc19rb09DR2YtODVJR3g1cGtIa1NCUUVkYnBXZjMtSjNVcVBCckFPS01reXBoaFcwa0hIT2FwOUVHd2J1ekVWN1V0VHBuOXNfT0NrYmRobm9jSXpGbEpRSk5jbDBheGx6d0ZEZ2MyNXBudy1GZnptLWtaeU44LTZaREJiV2F0cnNBV2s?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.kabc.com",
-          "published_at": "2026-12-15T12:45:59Z",
+          "publisher_url": "https://www.kjrh.com",
+          "published_at": "2026-12-15T12:37:24Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "790 KABC"
+          "publisher": "KJRH"
         },
         {
-          "title": "Trump to Push Energy and AI Priorities on Final Day of G20 Summit - KMJ Now",
-          "t": "在20国集团峰会最后一天,",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHZUYVZjcUZBaTJpeWZhTFllem1QVU9MMV9iZndOX0o5eWlwbGNRWEhpZ0xOYnRFLWVCejQxNGFnaF82WjdZbGV3Smlid2lWOENaMzlXaXlmSUhGOHVoVE1jRk0xeGFySUxUbXZCYmFRcHZ4eUZwV2NtUzZZRlFtOTQ1NW5ENmZYNzJrQ25LUHVoNF9KVGI0d0I1RXJKalh2MEE?oc=5",
+          "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - 10News.com",
+          "t": "从flet mignon到AI:特朗普在G20峰会上混合外交与商务 - 10News.com.",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVRoazl2VER3VE90SkJ4NWlwWnMtOG5YTmRZYWZXeEVORHBJd2pkOFg0Njc1LUhQTWM3V0JiVUNLWkRHenVQdDA1ZWt4VkVpTmx0aVVIVzlDcXJWNTR5WEVsTXN0R3hTWGN2MlJwQkpNWlpQQnpHMXJYNklQZjRuTFZiOGp0aHZKa0plSXRYbUpJZkhWbnRRSEVMTl9lYkVoMXJGaTNOSlJpbUptNlRXa0s1aHZIRnBLZmc?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.kmjnow.com",
+          "publisher_url": "https://www.10news.com",
           "published_at": "2026-12-15T12:36:05Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "KMJ Now"
+          "publisher": "10News.com"
         }
       ],
-      "id": "2026-12-15-2f128560898c0ee9dbf6",
+      "id": "2026-12-15-55977a984f0a5a7b6f1e",
       "detail_path": "data/events/2026-12-15.json",
-      "first_seen_at": "2026-12-15T14:01:27Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "first_seen_at": "2026-12-15T14:46:15Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T12:36:05Z",
-      "latest_published_at": "2026-12-15T13:59:15Z",
+      "latest_published_at": "2026-12-15T12:39:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Government races to shore up cyber defenses as AI exposes vulnerabilities - KVII",
@@ -945,12 +1064,12 @@
       "id": "2026-12-15-61ab61b2491e95e70879",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T13:46:08Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T21:30:29Z",
       "latest_published_at": "2026-12-15T11:57:19Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Retired Air Force Intelligence Officer and AI Educator Rick Samara Welcomes a National Push to Make AI Accessible - El Paso Times",
@@ -1025,12 +1144,12 @@
       "id": "2026-12-15-febd6e7eec7f3065d488",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:01:27Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T11:22:06Z",
       "latest_published_at": "2026-12-15T11:38:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "特朗普：已于13日同普京通话，愿看到俄乌永久停火 - Sohu",
@@ -1105,12 +1224,12 @@
       "id": "2026-12-15-0934dd3b9fbbae21455f",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T15:01:22Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T22:49:00Z",
       "latest_published_at": "2026-12-15T11:24:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Prediction: Nvidia Stock Could Go Parabolic in 2027, but It Has Nothing to Do With Artificial Intelligence (AI). (Hint: Watch This Other Metric Instead) - The Globe and Mail",
@@ -1185,12 +1304,12 @@
       "id": "2026-12-15-c07938e637d98145de49",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T04:46:10Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T04:00:00Z",
       "latest_published_at": "2026-12-15T04:46:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "11月份我国工业机器人产量同比增长17.2% - China Daily",
@@ -1265,12 +1384,12 @@
       "id": "2026-12-15-ddc5458fade8e3f7c4c6",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T06:16:26Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T02:09:00Z",
       "latest_published_at": "2026-12-15T03:12:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "从重大工程中读懂有效投资 - 新华网客户端",
@@ -1345,12 +1464,12 @@
       "id": "2026-12-15-b3a6ba3e39ce36cd54e4",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T02:46:12Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T22:17:00Z",
       "latest_published_at": "2026-12-15T02:34:53Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030. - The Globe and Mail",
@@ -1425,12 +1544,12 @@
       "id": "2026-12-15-28e1c1efb7179eb8a943",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:32:42Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T23:41:02Z",
       "latest_published_at": "2026-12-15T00:01:54Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit - MPR News",
@@ -1505,12 +1624,12 @@
       "id": "2026-12-15-2363d21e7ecf606a3741",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T21:31:12Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T19:25:00Z",
       "latest_published_at": "2026-12-14T19:48:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "New York City Artificial Intelligence - crossville-chronicle.com",
@@ -1585,79 +1704,79 @@
       "id": "2026-12-15-f2e31ff716e16803e714",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-14T20:46:02Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-14T19:09:57Z",
       "latest_published_at": "2026-12-14T19:11:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
-      "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - Scripps News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSm1iYmNNWVpjUDZMQjZRUnpCZVpzbTllVEpGUDcwWjM5SlhieWZIaHJtRWRTMFotdlZSQ3ZITFRzbl9jSGkyaHAtd2tfQnp0RnVTMGNRelZRM0kyajhnak9NT3QyNWQ3bFFCdDF6MXJIY1FBQXlwbXlSLW5LZXFFNmlYamg5QTFEU2hQSmxXUWd5TS1rZXB6QUM4YXdZNWZNYkI4cUJJNmxUd2I5R0pZeDRpMzZKN2FYMmZMZ2Vvbks?oc=5",
-      "summary": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit Scripps News",
+      "title": "The Lattice Cycle, a Trilogy About Life With AI, Concludes December 15 - IndyStar",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdUNlQVJNY2tjUUdJamdwUGkxejNCWVRYX2hzU2JQM2o4ZFdHMG1hUExtRXRIaGFLTXYwME1TU3E0VERWM085UUczTU5yWkRxZVFxdFZmdV9MZ0t5WnAyd3ZwTU5abzEyVUY3WXR4UHQtelVMYWFBUUtUbVVmaE5SbjVfR2dGTElqZ3hRMFFVbWJWREtZMEJQaVIwYUg2RFlfallHMGUxb1NSM1FKbFI2OEZ5dmI1LTU4QTVHWGxB?oc=5",
+      "summary": "The Lattice Cycle, a Trilogy About Life With AI, Concludes December 15 IndyStar",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Scripps News",
-      "publisher_url": "https://www.scrippsnews.com",
+      "publisher": "IndyStar",
+      "publisher_url": "https://www.indystar.com",
       "country": "US",
-      "published_at": "2026-12-15T12:39:27Z",
+      "published_at": "2026-12-15T13:15:08Z",
       "lang": "en",
-      "t": "从flet mignon到AI:特朗普在G20峰会上混合外交与商务 - 斯克里普斯新闻",
+      "t": "Lattice Circle,一部关于与AI的人生的三部曲,12月15日结束——IndyStar",
       "source_count": 3,
       "article_count": 3,
       "sources": [
-        "10News.com",
-        "KJRH",
-        "Scripps News"
+        "Bergen Record",
+        "IndyStar",
+        "The Des Moines Register"
       ],
       "articles": [
         {
-          "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - Scripps News",
-          "t": "从flet mignon到AI:特朗普在G20峰会上混合外交与商务 - 斯克里普斯新闻",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSm1iYmNNWVpjUDZMQjZRUnpCZVpzbTllVEpGUDcwWjM5SlhieWZIaHJtRWRTMFotdlZSQ3ZITFRzbl9jSGkyaHAtd2tfQnp0RnVTMGNRelZRM0kyajhnak9NT3QyNWQ3bFFCdDF6MXJIY1FBQXlwbXlSLW5LZXFFNmlYamg5QTFEU2hQSmxXUWd5TS1rZXB6QUM4YXdZNWZNYkI4cUJJNmxUd2I5R0pZeDRpMzZKN2FYMmZMZ2Vvbks?oc=5",
+          "title": "The Lattice Cycle, a Trilogy About Life With AI, Concludes December 15 - IndyStar",
+          "t": "Lattice Circle,一部关于与AI的人生的三部曲,12月15日结束——IndyStar",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdUNlQVJNY2tjUUdJamdwUGkxejNCWVRYX2hzU2JQM2o4ZFdHMG1hUExtRXRIaGFLTXYwME1TU3E0VERWM085UUczTU5yWkRxZVFxdFZmdV9MZ0t5WnAyd3ZwTU5abzEyVUY3WXR4UHQtelVMYWFBUUtUbVVmaE5SbjVfR2dGTElqZ3hRMFFVbWJWREtZMEJQaVIwYUg2RFlfallHMGUxb1NSM1FKbFI2OEZ5dmI1LTU4QTVHWGxB?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.scrippsnews.com",
-          "published_at": "2026-12-15T12:39:27Z",
+          "publisher_url": "https://www.indystar.com",
+          "published_at": "2026-12-15T13:15:08Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "Scripps News"
+          "publisher": "IndyStar"
         },
         {
-          "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - KJRH",
-          "t": "从flet mignon到AI:特朗普混合20国集团峰会的外交与商务 - KJRH",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelpEUzlOMDB5R2JIMkExaEpOcWp5QThXR3dJT1dxX2h1M1pDaWs0aHAwSk5Yc19rb09DR2YtODVJR3g1cGtIa1NCUUVkYnBXZjMtSjNVcVBCckFPS01reXBoaFcwa0hIT2FwOUVHd2J1ekVWN1V0VHBuOXNfT0NrYmRobm9jSXpGbEpRSk5jbDBheGx6d0ZEZ2MyNXBudy1GZnptLWtaeU44LTZaREJiV2F0cnNBV2s?oc=5",
+          "title": "The Lattice Cycle, a Trilogy About Life With AI, Concludes December 15 - The Des Moines Register",
+          "t": "《Lattice Circle》,一部关于与AI共度生活的三部曲,12月15日结束——《得梅因人登记册》",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0VJdDU5bGVhdFlpYUNNa21NQnltMjFuMnlOdlRfQUg4SHg1SV9reXllTkRTOTJzakVBOWhLZXdzWlRPeFB3RHktQ2NRb0ZsTXM4NFZ2MFRlSnZDeWFnNDFxcHBob3FnWWtWM2tDSks2ZG1FcnNPUzVqZ19BbTdYd29wNE5seHF1WjlCdGw0QnlSWkUycjRUdW5UYzhhYWYtOXJ0c1ppUFhVNjRwSlJJaHpFZ0U5QVBIWlR0YUVJZzdZVHNLbUxWZWhR?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.kjrh.com",
-          "published_at": "2026-12-15T12:37:24Z",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2026-12-15T12:57:36Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "KJRH"
+          "publisher": "The Des Moines Register"
         },
         {
-          "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - 10News.com",
-          "t": "从flet mignon到AI:特朗普在G20峰会上混合外交与商务 - 10News.com.",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSVRoazl2VER3VE90SkJ4NWlwWnMtOG5YTmRZYWZXeEVORHBJd2pkOFg0Njc1LUhQTWM3V0JiVUNLWkRHenVQdDA1ZWt4VkVpTmx0aVVIVzlDcXJWNTR5WEVsTXN0R3hTWGN2MlJwQkpNWlpQQnpHMXJYNklQZjRuTFZiOGp0aHZKa0plSXRYbUpJZkhWbnRRSEVMTl9lYkVoMXJGaTNOSlJpbUptNlRXa0s1aHZIRnBLZmc?oc=5",
+          "title": "The Lattice Cycle, a Trilogy About Life With AI, Concludes December 15 - Bergen Record",
+          "t": "《Lattice Circle》,一部关于与AI的人生的三部曲,12月15日结束——卑尔根记录",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOXzNCVXktODdXWC1HcXA5S0lXNkpVV3RyQ196eDJKMUxPTVJrS1ZlSHVTUlEzR2VFSXZHS05laGxKZ3NyQmZlREttaXNrY2QxeXdfN045Y2tmS1BkVW8wY205ZFJRWExvR2M3WEVvQWVwZlIySHBaT0lJSXFBbkVYOTJoemEyV29nc3pEbVo0aHJFcWE1WWtsQlBicENYa1hSYTBVczRmQmRCUC1oYUducWhkdDBuQnlTM3lmTjZsRjlkUQ?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.10news.com",
-          "published_at": "2026-12-15T12:36:05Z",
+          "publisher_url": "https://www.northjersey.com",
+          "published_at": "2026-12-15T12:45:12Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "10News.com"
+          "publisher": "Bergen Record"
         }
       ],
-      "id": "2026-12-15-55977a984f0a5a7b6f1e",
+      "id": "2026-12-15-56977ec05178f2fff72e",
       "detail_path": "data/events/2026-12-15.json",
-      "first_seen_at": "2026-12-15T14:46:15Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
-      "first_published_at": "2026-12-15T12:36:05Z",
-      "latest_published_at": "2026-12-15T12:39:27Z",
+      "first_seen_at": "2026-12-15T15:16:23Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
+      "first_published_at": "2026-12-15T12:45:12Z",
+      "latest_published_at": "2026-12-15T13:15:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "2026贺岁档总票房破8亿 - 央视网",
@@ -1719,12 +1838,12 @@
       "id": "2026-12-15-b950a04269e21c72e700",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T13:01:23Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T10:43:05Z",
       "latest_published_at": "2026-12-15T11:13:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks - The Globe and Mail",
@@ -1786,12 +1905,12 @@
       "id": "2026-12-15-90092d2c395aec21235a",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T12:01:32Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T10:19:02Z",
       "latest_published_at": "2026-12-15T10:57:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "AI-powered voice tools gain steam among US tech workers - Tech Xplore",
@@ -1853,76 +1972,9 @@
       "id": "2026-12-15-2022b4b8e99c3dee8ea0",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T13:16:16Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
+      "last_ranked_at": "2026-12-15T15:16:23Z",
       "first_published_at": "2026-12-15T05:55:00Z",
       "latest_published_at": "2026-12-15T10:20:08Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开王沪宁出席并讲话 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmdPcWdVVDZVUktOYkpiamZiaEloMjNRUE91bm4wNFlOc0UzeE1XMS1fMlRtMkFuR0huSWh3QUpwOHBQMHdyWmVoRDM1eVkzaEVNM3pMLXVRU2xXTHVEUjBGUHhlc2RDWXhxNWRmemlqbl9qcmkwN2lTNEdyeUllLXFSTlFIT0dWc1dhVw?oc=5",
-      "summary": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开王沪宁出席并讲话 Sohu 民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话 新华网 新气象 新提高 新作为 新面貌 人民日报 始终同中国共产党想在一起、站在一起、干在一起 京报网 受权发布丨关于表彰第一届民主党派、无党派人士“四新”、“三好”先进集体、先进个人、履职尽责优秀成果的决定 中国新闻网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "Sohu",
-      "publisher_url": "https://m.sohu.com",
-      "country": "CN",
-      "published_at": "2026-12-15T09:57:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Sohu",
-        "人民网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开王沪宁出席并讲话 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmdPcWdVVDZVUktOYkpiamZiaEloMjNRUE91bm4wNFlOc0UzeE1XMS1fMlRtMkFuR0huSWh3QUpwOHBQMHdyWmVoRDM1eVkzaEVNM3pMLXVRU2xXTHVEUjBGUHhlc2RDWXhxNWRmemlqbl9qcmkwN2lTNEdyeUllLXFSTlFIT0dWc1dhVw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-15T09:57:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        },
-        {
-          "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VdFljWHFTamtCX0JMRk5kemU0SEpxd3pwQVV5bnpoUWVacTBFSUFwa2FnRUcyWUlYdU55SlNzX2xaai1KZ0EyempkVE5kcDFXa0NFTy1waTJZbndtY2otRXRKVmxEcmY3U3puN1V5aw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://politics.people.com.cn",
-          "published_at": "2026-12-15T09:34:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
-        },
-        {
-          "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOenVSdEQwU2pBSllWNzhsSTFyYW1OSkdUbmREaTdqZnpXOXZoY0VhRkY4Nko5Tm9iZ01hSDQ3MUEwNU5tVVFRaGh0V1FYTzR5enhRWENYQU53X1l3NXpxOE5jM1NDMU9GNjFvWnhJTHNKek5ES2gwNkNpbzQwU19WazFjeGNWeS02angtbDlR?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-15T09:26:49Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-15-262b439b38cf2c010159",
-      "detail_path": "data/events/2026-12-15.json",
-      "first_seen_at": "2026-12-15T14:16:10Z",
-      "last_ranked_at": "2026-12-15T15:01:22Z",
-      "first_published_at": "2026-12-15T09:26:49Z",
-      "latest_published_at": "2026-12-15T09:57:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
