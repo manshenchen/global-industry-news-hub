@@ -421,7 +421,7 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T15:25:00Z",
       "latest_published_at": "2026-12-15T18:42:14Z",
       "total_article_count": 10,
@@ -527,12 +527,12 @@
       "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:31:28Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T17:28:00Z",
       "latest_published_at": "2026-12-15T17:35:03Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-16-e471e4d54268b524a6a5": {
       "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Globe and Mail",
@@ -767,12 +767,12 @@
       "id": "2026-12-16-b7459d3cbc0361ef4dbe",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T22:31:11Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T20:45:13Z",
       "latest_published_at": "2026-12-15T23:21:48Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-16-66a3013f849e23d2aa25": {
       "title": "Pope Leo’s 2027 peace message raises alarm over dangers of AI use in warfare and space - The Catholic Sun",
@@ -834,12 +834,12 @@
       "id": "2026-12-16-66a3013f849e23d2aa25",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T23:16:21Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T19:22:00Z",
       "latest_published_at": "2026-12-15T21:57:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-16-424bf10db277f133f148": {
       "title": "美国战略石油储备降至40多年来最低水平 - 中国能源新闻网",
@@ -917,7 +917,7 @@
       "publisher": "WLWT",
       "publisher_url": "https://www.wlwt.com",
       "country": "US",
-      "published_at": "2026-12-15T22:40:00Z",
+      "published_at": "2026-12-15T22:48:18Z",
       "lang": "en",
       "t": "随着OpenAI推动新联邦机构-WLWT,",
       "source_count": 3,
@@ -968,12 +968,12 @@
       "id": "2026-12-16-54dc63fa7c2787c7fd10",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:16:17Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T22:40:00Z",
       "latest_published_at": "2026-12-15T22:48:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-16-639b0cd2610d038feefc": {
       "title": "习近平会见巴西总统卢拉 - 中华人民共和国最高人民法院",
@@ -987,9 +987,10 @@
       "published_at": "2026-12-16T00:39:36Z",
       "lang": "zh",
       "t": "",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
+        "上观",
         "中华人民共和国最高人民法院",
         "人民网",
         "新华网",
@@ -1034,6 +1035,18 @@
           "publisher": "观察者网"
         },
         {
+          "title": "习近平会见巴西总统卢拉 - 上观",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAta29VeEd2TXQzNDR2TjhlZXVYcVNacVBTNUdFamF6Z0tucDJxdEppM19pLXI2UFlEVXlldmd2RkRVS2F1ZEEyYUtISkJneXlXc3V4bEcyNktndw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-15T22:53:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观"
+        },
+        {
           "title": "习近平会见巴西总统卢拉 - 人民网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVTUhOMWJibjJOejFDcTNkdnBwc0FucnJCOFlYSEE2bzlWOGl1c2FWTmhHZDZ3UlkySXpjM0taMkNaeHlsOXB0XzItbkVSek1Qd1JpTEFZRDcwb0lpUkdrdlV1dUplV3ZYaDRRLWNUTQ?oc=5",
@@ -1061,12 +1074,12 @@
       "id": "2026-12-16-639b0cd2610d038feefc",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:46:17Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T22:50:53Z",
       "latest_published_at": "2026-12-16T00:39:36Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 3
     },
     "2026-12-16-f7e881d45dcb8cb16228": {
       "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲（学习贯彻党的二十届五中全会精神） - 人民网",
@@ -1128,12 +1141,12 @@
       "id": "2026-12-16-f7e881d45dcb8cb16228",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:16:13Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T11:57:18Z",
       "latest_published_at": "2026-12-15T23:34:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-16-838ec0af3ef9e6fc8c0e": {
       "title": "新华图讯丨习近平同美国总统特朗普举行会晤 - 新华网",
@@ -1195,7 +1208,7 @@
       "id": "2026-12-16-838ec0af3ef9e6fc8c0e",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:31:23Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T23:28:00Z",
       "latest_published_at": "2026-12-16T00:42:19Z",
       "total_article_count": 3,
@@ -1396,7 +1409,7 @@
       "id": "2026-12-16-8215a381383c4c5584bd",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T21:57:00Z",
       "latest_published_at": "2026-12-16T01:29:25Z",
       "total_article_count": 3,
@@ -1406,7 +1419,7 @@
     "2026-12-16-23290e5b2094bcba653a": {
       "title": "国际油价15日下跌 - 凤凰网",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QZ3huM1liNzlLTU1Oc3JROFQ1Z2hPaFdtUGxjZjZubXlSLTNvSTJUMEFPZU9pN2o3SU50T2RVekZBSlRHSjNaUDRKazF3SXRp?oc=5",
-      "summary": "国际油价15日下跌 凤凰网 原油周报：地缘与基本面共振，原油期价震荡下跌 同花顺 伟伟道来 | 三大原因，油价大幅度下跌 Sohu 财经夜行线1214丨A股四大指数偏强震荡 市场聚焦国际油价定价逻辑生变 第一财经 WTI亚洲早盘徘徊76.70美元附近，供应过剩与中东风险拉锯 证券之星",
+      "summary": "国际油价15日下跌 凤凰网 伟伟道来 | 三大原因，油价大幅度下跌 Sohu 财经夜行线1214丨A股四大指数偏强震荡 市场聚焦国际油价定价逻辑生变 第一财经 国际油价逼近4个月低点 背后大利空是它 万维读者网 WTI看跌盘整于75.50美元附近，库存与美联储鹰派施压 证券之星",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "凤凰网",
@@ -1463,13 +1476,147 @@
       "id": "2026-12-16-23290e5b2094bcba653a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T02:16:39Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
       "first_published_at": "2026-12-15T21:26:21Z",
       "latest_published_at": "2026-12-15T22:59:44Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
+    },
+    "2026-12-16-266b51e721f0fae63856": {
+      "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoZ3ZhZlZSWFFTMUxZdVMzbi1tLTNoTThPdjdBb1lSRnIxZUlFUEZqVU9YSzNyTjBhOXEtS013Tm5yOVhLdHJ0MU1RNnNESE1jWW9yaEg3SkItRDlMcjljd0hQY1lQQ0tDMk5J?oc=5",
+      "summary": "俄乌在白俄罗斯启动迄今规模最大的换俘行动--国际 人民网 俄乌启动冲突以来最大规模战俘交换，泽连斯基发文 凤凰网 俄乌在白俄罗斯启动迄今规模最大的换俘行动 中国经济网 俄罗斯与乌克兰将交换3404名战俘，为战争以来规模最大的一次交换 美国之音 俄乌启动大规模换俘 双方各释500人 RFI",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网",
+      "publisher_url": "http://world.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-16T00:40:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "人民网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoZ3ZhZlZSWFFTMUxZdVMzbi1tLTNoTThPdjdBb1lSRnIxZUlFUEZqVU9YSzNyTjBhOXEtS013Tm5yOVhLdHJ0MU1RNnNESE1jWW9yaEg3SkItRDlMcjljd0hQY1lQQ0tDMk5J?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-16T00:40:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzVtbTl2cEUtNm5iQnpRbEJ4dXJ5WmRMWHF5RV9FdFd4RmNvdnAzMzB4NWZZOVA2US1aY0k2SWUxQUwxM29yOXNfdEZ6TTY5WTg3ZGFNRTZEY203SVlIWE1IZmtyQzNXZHAyQ1RJbVRpYXB4MUoxUDFDN0VxT2ZBLVhkN2UzTW9jTGNETjNlNlE0eEtlSnMwZ2R3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-15T19:59:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91UlE0Q2djODZwWTFzeTZaUng2aldMZXJoZWsxTUl5bzFIc3MwTFl3OUJZNHBqczBxeEVPWDhzOThoeTJXS3RDRkZKLU5KY1NaRUhzYWZPYUNDVFRQTTRaOWdxdlFXWTJQejUwcmhFVUs3SmFnV2lpYU1Tdk9vZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-15T16:00:53Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-16-266b51e721f0fae63856",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-16T02:31:28Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
+      "first_published_at": "2026-12-15T16:00:53Z",
+      "latest_published_at": "2026-12-16T00:40:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
+    },
+    "2026-12-16-d1d7d5b7a40b28a98a19": {
+      "title": "贺岁档票房破8亿、年度总票房超330亿！岁末电影市场热度全开 - 华龙网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QaDh5WjltZjdWUWN2alZRUmJ0SUFYX1F6SzJnRFpPSFJIX3RlRFc4SUhqdnFsTldoSmJpUE9KUHZRNFUweUVXeld1dm50b3FNV2RKdVRXcnV0Y3hjbUE4TTVBT3NkM3A5WEVn?oc=5",
+      "summary": "贺岁档票房破8亿、年度总票房超330亿！岁末电影市场热度全开 华龙网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "华龙网",
+      "publisher_url": "https://www.cqnews.net",
+      "country": "CN",
+      "published_at": "2026-12-15T22:59:05Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "华龙网",
+        "极目新闻"
+      ],
+      "articles": [
+        {
+          "title": "贺岁档票房破8亿、年度总票房超330亿！岁末电影市场热度全开 - 华龙网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QaDh5WjltZjdWUWN2alZRUmJ0SUFYX1F6SzJnRFpPSFJIX3RlRFc4SUhqdnFsTldoSmJpUE9KUHZRNFUweUVXeld1dm50b3FNV2RKdVRXcnV0Y3hjbUE4TTVBT3NkM3A5WEVn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cqnews.net",
+          "published_at": "2026-12-15T22:59:05Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "华龙网"
+        },
+        {
+          "title": "贺岁档票房破8亿、年度总票房超330亿！岁末电影市场热度全开 - 极目新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mTjUxUXVGOF9Hc0RuMnNpOVQtd3E0WkY1T1NEcVlvZ18zTEtzNV96czFmbDJIVHBPN3VBNnROdExHc3YxUjlWcEpqYVZrSktydlY3RnpTaU5DbG8?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.ctdsb.net",
+          "published_at": "2026-12-15T13:35:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "极目新闻"
+        },
+        {
+          "title": "贺岁档票房破8亿、年度总票房超330亿！岁末电影市场热度全开 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEFtMmhXcFBfVXdHLTNzMnYxdnU0N2pITzV6bVhXNjJJR1FtbkhwZnljN0R2eGpWREZJNENPUlM4N2EtdW0yYTd3Wl9mUWF2WC1saENMX0dKZGJFSlhDZkYwYlJDWVJoOWo5ZjJrTXpzc010a1BaLXFFYUV5d3ptQzBoN0ZGVDBoMDNCSw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-15T13:35:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        }
+      ],
+      "id": "2026-12-16-d1d7d5b7a40b28a98a19",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-16T02:31:28Z",
+      "last_ranked_at": "2026-12-16T02:31:28Z",
+      "first_published_at": "2026-12-15T13:35:06Z",
+      "latest_published_at": "2026-12-15T22:59:05Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-16T02:16:39Z"
+  "updated_at": "2026-12-16T02:31:28Z"
 }
