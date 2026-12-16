@@ -1159,7 +1159,7 @@
       "id": "2026-12-16-639b0cd2610d038feefc",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:46:17Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-15T22:50:53Z",
       "latest_published_at": "2026-12-16T05:39:00Z",
       "total_article_count": 10,
@@ -1356,7 +1356,7 @@
       "id": "2026-12-16-838ec0af3ef9e6fc8c0e",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:31:23Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-15T23:28:00Z",
       "latest_published_at": "2026-12-16T02:23:06Z",
       "total_article_count": 6,
@@ -1698,7 +1698,7 @@
       "id": "2026-12-16-23290e5b2094bcba653a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-15T21:26:21Z",
       "latest_published_at": "2026-12-16T00:31:25Z",
       "total_article_count": 5,
@@ -2007,7 +2007,7 @@
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
       "country": "IN",
-      "published_at": "2026-12-16T19:35:02Z",
+      "published_at": "2026-12-16T18:34:54Z",
       "lang": "en",
       "t": "Nvidia CEO黄 Huang承认更多与外国人的关系,",
       "source_count": 4,
@@ -2083,7 +2083,7 @@
       "id": "2026-12-16-c3b5e443cc4aca855cbd",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T04:16:15Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T01:41:00Z",
       "latest_published_at": "2026-12-16T19:35:02Z",
       "total_article_count": 5,
@@ -2238,15 +2238,15 @@
       "rank": 20
     },
     "2026-12-16-298dd3d6f3196798ae19": {
-      "title": "习近平出席美国总统特朗普举行的晚宴 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ONV9IdGFBSlhhVWFVd2gwNlVCT0RUdm9weU9xemlnWVUwTVZlNndabF9pd1hiVk9Xd2JTc0lLQ19tQ0twaVRxWjktcWlWWFBURk9FTXdQU2R5Rl9YcmV2WW9ydVhmQlg4?oc=5",
-      "summary": "习近平出席美国总统特朗普举行的晚宴 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "title": "习近平出席美国总统特朗普举行的晚宴 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81VTl5STF3S3F2M0tKR0J6TFM4UXcyN21MTzVRNnlUTWhxT2JsZWIxX0NxOTRNeXZuOGhMSW9xYmlHUzJmSzlpVUpxQVhOOHFyekxPQXdkMzk2cDA1MFU5cl9VV1g5MFhVMC1NRXV2SQ?oc=5",
+      "summary": "习近平出席美国总统特朗普举行的晚宴 人民网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国新闻网",
-      "publisher_url": "https://www.chinanews.com.cn",
+      "publisher": "人民网",
+      "publisher_url": "http://politics.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-16T05:42:59Z",
+      "published_at": "2026-12-16T22:18:00Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
@@ -2258,6 +2258,18 @@
       ],
       "articles": [
         {
+          "title": "习近平出席美国总统特朗普举行的晚宴 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81VTl5STF3S3F2M0tKR0J6TFM4UXcyN21MTzVRNnlUTWhxT2JsZWIxX0NxOTRNeXZuOGhMSW9xYmlHUzJmSzlpVUpxQVhOOHFyekxPQXdkMzk2cDA1MFU5cl9VV1g5MFhVMC1NRXV2SQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-16T22:18:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
           "title": "习近平出席美国总统特朗普举行的晚宴 - 中国新闻网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ONV9IdGFBSlhhVWFVd2gwNlVCT0RUdm9weU9xemlnWVUwTVZlNndabF9pd1hiVk9Xd2JTc0lLQ19tQ0twaVRxWjktcWlWWFBURk9FTXdQU2R5Rl9YcmV2WW9ydVhmQlg4?oc=5",
@@ -2268,18 +2280,6 @@
           "country": "CN",
           "category": "头条",
           "publisher": "中国新闻网"
-        },
-        {
-          "title": "习近平出席美国总统特朗普举行的晚宴 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90YUJ6dGN3VUd1M2trcGZaM3d3WXdYMGJtejJUcVl2dWN2N2ZLaDdHT0J3UGN3NHFLemFlbTk5OER0VzhmSjlIVldMdlJxN1ZRamZCRE8xTWxvN21UUkdnSXdxanJGblJWTGRYT2QxQQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://politics.people.com.cn",
-          "published_at": "2026-12-16T04:09:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
         },
         {
           "title": "习近平出席美国总统特朗普举行的晚宴 - 新华网",
@@ -2297,12 +2297,12 @@
       "id": "2026-12-16-298dd3d6f3196798ae19",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T07:16:18Z",
-      "last_ranked_at": "2026-12-16T14:01:38Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T04:07:17Z",
-      "latest_published_at": "2026-12-16T05:42:59Z",
+      "latest_published_at": "2026-12-16T22:18:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 17
     },
     "2026-12-16-48df7131aeac4278e3b6": {
       "title": "Pope Leo XIV calls for binding rules on military use of AI - EWTN Vatican",
@@ -2452,15 +2452,15 @@
       "rank": 9
     },
     "2026-12-16-93429328e2cf37964058": {
-      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 求是",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1abTdubXlTZnR0Tm9Pd09aWmNMZXhEX0poSmdUQ0pDMHF6Si1GQTRnUWFqN2VXcUQwcFRPZkZ3VlNILXNUT1ZqaURoWUlQNXBqNzlMQXVna3U3c0QyRmFjdDQtdF9OZGFFejIyaGNNUXV6MEZZWDVUazhlNXU?oc=5",
-      "summary": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 求是 在Google 新闻上查看更多头条新闻和观点",
+      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBVWo2emwtWXJTMGF1WXF1WmpHZkFaSVpmRmVkNkNZbXdjWWUwSUtHSC12RDVyWlFVby1TS3YxOVNsSlFHZl9OanhvYmF3Tm1kT0JiSHNEY3dDRWY5bE9FX0xVdDJUYUR3SGtqMEh4NA?oc=5",
+      "summary": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 人民网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "求是",
-      "publisher_url": "https://www.qstheory.cn",
+      "publisher": "人民网",
+      "publisher_url": "http://politics.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-16T11:52:39Z",
+      "published_at": "2026-12-16T22:18:00Z",
       "lang": "zh",
       "t": "",
       "source_count": 4,
@@ -2472,6 +2472,18 @@
         "求是"
       ],
       "articles": [
+        {
+          "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBVWo2emwtWXJTMGF1WXF1WmpHZkFaSVpmRmVkNkNZbXdjWWUwSUtHSC12RDVyWlFVby1TS3YxOVNsSlFHZl9OanhvYmF3Tm1kT0JiSHNEY3dDRWY5bE9FX0xVdDJUYUR3SGtqMEh4NA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-16T22:18:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
         {
           "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 求是",
           "t": "",
@@ -2519,26 +2531,14 @@
           "country": "CN",
           "category": "头条",
           "publisher": "新华网客户端"
-        },
-        {
-          "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tTFozNVpKWE9RV2tjNlRBQVFzUXhxbmdoeXlGRUtNSTREOE5HZ01nZ2hERnh6TFBNMzBpcGRGM0Nob1pBYnZFWjdla2RiQjVxaHVHQVoxWWVxc3RxaVR5WThzU2tYaGZ3TFRPYzJsRQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://politics.people.com.cn",
-          "published_at": "2026-12-16T09:32:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
         }
       ],
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
-      "first_published_at": "2026-12-16T09:32:00Z",
-      "latest_published_at": "2026-12-16T11:52:39Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
+      "first_published_at": "2026-12-16T09:34:39Z",
+      "latest_published_at": "2026-12-16T22:18:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
       "rank": 10
@@ -2629,7 +2629,7 @@
       "id": "2026-12-16-4851ce34eca5a9b01ed8",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T06:02:32Z",
       "latest_published_at": "2026-12-16T12:29:00Z",
       "total_article_count": 5,
@@ -2842,12 +2842,12 @@
       "id": "2026-12-16-9a76778d26a6e0de6d33",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T12:46:14Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T07:20:00Z",
       "latest_published_at": "2026-12-16T09:02:00Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 16
     },
     "2026-12-16-8b681b479d8090f81fd3": {
       "title": "India's Modi set to sign massive EU trade deal",
@@ -3273,7 +3273,7 @@
       "id": "2026-12-16-690d07f7c5784d5cbbc6",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:14:07Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T13:14:51Z",
       "latest_published_at": "2026-12-16T16:00:05Z",
       "total_article_count": 26,
@@ -3420,7 +3420,7 @@
       "id": "2026-12-16-43cb2da6761abeda4b3f",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:31:29Z",
-      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T06:55:11Z",
       "latest_published_at": "2026-12-16T14:11:05Z",
       "total_article_count": 4,
@@ -3552,7 +3552,7 @@
       "id": "2026-12-16-abf104299218a6fc3512",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:46:14Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T14:03:27Z",
       "latest_published_at": "2026-12-16T21:19:20Z",
       "total_article_count": 8,
@@ -3697,7 +3697,7 @@
       "id": "2026-12-16-552578d6e29102880f8a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:16:16Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T14:03:00Z",
       "latest_published_at": "2026-12-16T14:44:49Z",
       "total_article_count": 9,
@@ -3858,7 +3858,7 @@
       "id": "2026-12-16-e1e04d92f12d5057d7a7",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:46:03Z",
-      "last_ranked_at": "2026-12-16T22:31:30Z",
+      "last_ranked_at": "2026-12-16T22:46:05Z",
       "first_published_at": "2026-12-16T02:39:25Z",
       "latest_published_at": "2026-12-16T03:41:16Z",
       "total_article_count": 4,
@@ -3866,5 +3866,5 @@
       "rank": 14
     }
   },
-  "updated_at": "2026-12-16T22:31:30Z"
+  "updated_at": "2026-12-16T22:46:05Z"
 }
