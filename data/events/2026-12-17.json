@@ -62,12 +62,12 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-17-6e2a1665631dcbb49c89": {
       "title": "习近平对高校思想政治工作作出重要指示 - 求是",
@@ -148,8 +148,8 @@
       "published_at": "2026-12-16T21:11:15Z",
       "lang": "en",
       "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型之前要求采取安全措施----5 EYEWITNESS NEWS",
-      "source_count": 15,
-      "article_count": 15,
+      "source_count": 16,
+      "article_count": 16,
       "sources": [
         "10News.com",
         "5 EYEWITNESS NEWS",
@@ -165,7 +165,8 @@
         "The Globe and Mail",
         "The Mercury",
         "Trentonian",
-        "WSMV"
+        "WSMV",
+        "WTKR"
       ],
       "articles": [
         {
@@ -215,6 +216,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "News 5 Cleveland WEWS"
+        },
+        {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - WTKR",
+          "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型之前要求采取安全措施----WTKR",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZXNQVTc4UGZTaXdETi1xbmpTQnFPdzB3dnc5Q0wtNldtVk5qY0JnQzQwNEgxV1VINWdka2xQRmljZzI5dkowZ0ItQ05acGozUjNSTFd3eHhod05qeGxVMl9NaUxrYVdDUUVxZ2VqSXdBRkNLQjd0YUd6NE1xN2hnejRXaXFWY1l6NFYtSFc5SjRrTHIybnRfVTk3VjhnNG1aeGpDZ3RxT3otN283a1JrT2NxOVc0Smd5MGRKSktEclJ4RVRlaGI1bHFrUDgyckVoc18yQ3pkajRPdkhmMF9waFVEaHZGZWM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wtkr.com",
+          "published_at": "2026-12-16T19:26:54Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTKR"
         },
         {
           "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - 10News.com",
@@ -352,11 +365,11 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:11:15Z",
-      "total_article_count": 15,
-      "total_source_count": 15,
+      "total_article_count": 16,
+      "total_source_count": 16,
       "rank": 2
     },
     "2026-12-17-7e7561a9ac6d8ba0a7b1": {
@@ -419,12 +432,12 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-17-cb810f8658fcc715dda7": {
       "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL News",
@@ -564,7 +577,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
@@ -722,7 +735,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-16T19:27:52Z",
       "total_article_count": 10,
@@ -795,7 +808,166 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-17-56929698dc44e86d626d": {
+      "title": "A股ESG信息披露从“有没有”转向“优不优” - 中证网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBScjdScjlaOHFUZlBSWUdSWi0yLVFsel85RERzSjJ2ZFNRRE9IamVkWDRtQmVRUXRjRllGOXRIS0JMT2h0SV9BbmQtTlY3MFk3TFhiU0xkVlFCMGZjeXo2ZnU2a1ZSamIydUROYXNJX0N6ZGM?oc=5",
+      "summary": "A股ESG信息披露从“有没有”转向“优不优” 中证网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中证网",
+      "publisher_url": "https://www.cs.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-16T04:42:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "中证网",
+        "央广网",
+        "央广财经",
+        "证券时报"
+      ],
+      "articles": [
+        {
+          "title": "A股ESG信息披露从“有没有”转向“优不优” - 中证网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBScjdScjlaOHFUZlBSWUdSWi0yLVFsel85RERzSjJ2ZFNRRE9IamVkWDRtQmVRUXRjRllGOXRIS0JMT2h0SV9BbmQtTlY3MFk3TFhiU0xkVlFCMGZjeXo2ZnU2a1ZSamIydUROYXNJX0N6ZGM?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cs.com.cn",
+          "published_at": "2026-12-16T04:42:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中证网"
+        },
+        {
+          "title": "A股ESG信息披露从“有没有”转向“优不优” - 央广财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02QlkzZ0xETzExVGhnSkhOakpscEpmVEd0S201cmwyWTF3QWlJd1pzX3Z1Nmdod3otZGl1bzlkQWpRMWpNaEhfd3ZndXh2OTRlZHJvdmUzUWZnOVUzRHhSUjRnVlhwdXFnU2plN1lOcw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.cnr.cn",
+          "published_at": "2026-12-16T01:46:50Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广财经"
+        },
+        {
+          "title": "A股ESG信息披露从“有没有”转向“优不优” - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMUFVLU55NXNtQ2wzSEdwWUR0Vkx5Vkt3OFl3YnJVVW1JVDItRXRmUDBlcTBhd1UzTTZOYnRkSzJlUkZ2c2V0WnM2cDloUnl4MWVrUGNMVVJlZURRVTl4d09PSDBtLXpUYTRGU2ZpblhaYVU?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cnr.cn",
+          "published_at": "2026-12-16T01:46:50Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央广网"
+        },
+        {
+          "title": "A股ESG信息披露从“有没有”转向“优不优” - 证券时报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3VVFYTkR2bkczN2pqNFc0UWFNVE9VdklLQWsxRS1WNU1NMDdZSllWdUZXYnJfRFNyektMYzkxVnlaSTV6N0tEak45TVFWWkNhcWlyQTM3ZElYVFQ4?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.stcn.com",
+          "published_at": "2026-12-16T00:05:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "证券时报"
+        }
+      ],
+      "id": "2026-12-17-56929698dc44e86d626d",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "first_published_at": "2026-12-16T00:05:00Z",
+      "latest_published_at": "2026-12-16T04:42:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
+    },
+    "2026-12-17-c27d3721fa3aff8b850d": {
+      "title": "纽约股市三大股指16日显著上涨 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14UEpXSTNQeldWdE9leTFUNTFyZ2c5Wk1uMkRSay1QZTRUdHU2UldqVmp0MGo3QXFZRzlFR3NwTUpMZXF2VE1ZVnFQN3BUcWNkZ1NKUWNIcU1GNXBXSHNmOHZ4OWhpV2kwa2tSVUo4dU5ha0ZYQ0NGdW90OHJzWmM?oc=5",
+      "summary": "纽约股市三大股指16日显著上涨 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-16T21:56:05Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 4,
+      "sources": [
+        "新华网",
+        "新华网客户端",
+        "重庆日报"
+      ],
+      "articles": [
+        {
+          "title": "纽约股市三大股指16日显著上涨 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14UEpXSTNQeldWdE9leTFUNTFyZ2c5Wk1uMkRSay1QZTRUdHU2UldqVmp0MGo3QXFZRzlFR3NwTUpMZXF2VE1ZVnFQN3BUcWNkZ1NKUWNIcU1GNXBXSHNmOHZ4OWhpV2kwa2tSVUo4dU5ha0ZYQ0NGdW90OHJzWmM?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-16T21:56:05Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "纽约股市三大股指15日显著下跌 - 重庆日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HNEdWU3BfWmVaVHBQQjlOYlZ6T01yYlNDT1NDX2VUTnZPZ3R5T1dIbEtVMUVzOXlxSEVvODJJUVd3RE9sNmJLUnZqNW90YnJheHIySkYyVXZOUDQ4ZnJTSA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cqrb.cn",
+          "published_at": "2026-12-16T01:46:24Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "重庆日报"
+        },
+        {
+          "title": "纽约股市三大股指15日显著下跌 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbzFfSTRMQ3pGaFI1Q3hjX0k1b1R4SzBGVnVDb00yS1VQdjF2c0g1N21OeXcxR25fTFdqZ0gtLWdKakx1WXB5bVktMzFfcDBVVnRQWnBNRW9BektSb291VG84RzYxQWF1aWxJdC1LSWhSSzBYTHNoSGJSem5MdG1zbVRVTUJ1dThCNVllTXZFbnZ3cThsMEl1U2R3?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-15T22:44:13Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "纽约股市三大股指15日显著下跌 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGFzS1hjbFAwai1PT1FnS1Q5d1JTem00VHhfZ1dZVWlnVlVONHRoZE40c1N2OFQ5WmhLYVQyU0hiWkxYV0oxaHNNbDBUM01FRHNwUjkzTjN6bmRtNlBDSENSZFBXZXpyRUZDYVJrUXVJaGZjc0VKeVBoM2x6ZDNXc2owMGtmczU1?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-15T22:36:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-17-c27d3721fa3aff8b850d",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "first_published_at": "2026-12-15T22:36:29Z",
+      "latest_published_at": "2026-12-16T21:56:05Z",
+      "total_article_count": 4,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-16T22:01:23Z"
+  "updated_at": "2026-12-16T22:15:20Z"
 }

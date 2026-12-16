@@ -1001,12 +1001,12 @@
       "id": "2026-12-16-54dc63fa7c2787c7fd10",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:16:17Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-15T22:40:00Z",
       "latest_published_at": "2026-12-15T22:48:18Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-16-639b0cd2610d038feefc": {
       "title": "习近平会见巴西总统卢拉_新闻频道 - 厦门网",
@@ -1159,7 +1159,7 @@
       "id": "2026-12-16-639b0cd2610d038feefc",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:46:17Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-15T22:50:53Z",
       "latest_published_at": "2026-12-16T05:39:00Z",
       "total_article_count": 10,
@@ -1356,7 +1356,7 @@
       "id": "2026-12-16-838ec0af3ef9e6fc8c0e",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:31:23Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-15T23:28:00Z",
       "latest_published_at": "2026-12-16T02:23:06Z",
       "total_article_count": 6,
@@ -1698,12 +1698,12 @@
       "id": "2026-12-16-23290e5b2094bcba653a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-15T21:26:21Z",
       "latest_published_at": "2026-12-16T00:31:25Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-16-266b51e721f0fae63856": {
       "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动--国际 - 人民网",
@@ -1999,26 +1999,38 @@
       "rank": 15
     },
     "2026-12-16-c3b5e443cc4aca855cbd": {
-      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
-      "summary": "Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Business live – latest updates Nvidia’s Jensen Huang has reportedly admitted to having mo",
-      "source": "The Guardian World",
-      "category": "国际",
-      "publisher": "The Guardian World",
-      "coverage": "world",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-16T09:47:16Z",
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+      "summary": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns The New York Times Nvidia Faces New York Probe as Lutnick Prepares to Testify Bloomberg Nvidia’s Huang admitted to af",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "country": "IN",
+      "published_at": "2026-12-16T18:34:54Z",
       "lang": "en",
-      "t": "Nvidia的Jensen Huang \" 承认更多与外国人的事务 \"",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "Nvidia CEO黄 Huang承认更多与外国人的关系,",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Rappler",
+        "Reuters",
         "The Guardian",
-        "The Hindu",
-        "The Times of India"
+        "The Hindu"
       ],
       "articles": [
+        {
+          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters",
+          "t": "Nvidia CEO黄 Huang承认更多与外国人的关系,",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-16T18:34:54Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Reuters"
+        },
         {
           "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
           "t": "Nvidia的Jensen Huang \" 承认更多与外国人的事务 \"",
@@ -2071,12 +2083,12 @@
       "id": "2026-12-16-c3b5e443cc4aca855cbd",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T04:16:15Z",
-      "last_ranked_at": "2026-12-16T14:16:18Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T01:41:00Z",
-      "latest_published_at": "2026-12-16T09:47:16Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 20
+      "latest_published_at": "2026-12-16T18:34:54Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 11
     },
     "2026-12-16-581299a211fc1369c13b": {
       "title": "“无理且敌对” 古巴强烈谴责哥伦比亚宣布与古断交 - 重庆日报",
@@ -2524,7 +2536,7 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T09:32:00Z",
       "latest_published_at": "2026-12-16T11:52:39Z",
       "total_article_count": 5,
@@ -2534,7 +2546,7 @@
     "2026-12-16-4851ce34eca5a9b01ed8": {
       "title": "《欢迎来龙餐馆》入围奥斯卡最佳国际影片短名单 - 中证网",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kaTB0a2doODhmRXBMWWRFWGxwWnI2czBjalhSZ2pYQVZ4WGNka1czalJnMzlBRVVBS2tPTE52ZDNETlV5YnhSSFpnbTBYRUZfdHJodmw3aGZLWVA0UW9OLTkxS0VGZHk1QTJjTUh0Wjd5UURwcVRoaw?oc=5",
-      "summary": "《欢迎来龙餐馆》入围奥斯卡最佳国际影片短名单 中证网 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "《欢迎来龙餐馆》入围奥斯卡最佳国际影片短名单 中证网 《欢迎来龙餐馆》进入奥斯卡国际影片15强短名单 新浪财经_金融信息服务商 《欢迎来龙餐馆》入围奥斯卡国际影片 中国日报网 一财主播说丨一间龙餐馆，叩开了奥斯卡的门！《欢迎来龙餐馆》入围奥斯卡国际影片15强短名单 第一财经 《欢迎来龙餐馆》入选奥斯卡，包揽冠亚军，沈腾成第一巨星 Sohu",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中证网",
@@ -2617,7 +2629,7 @@
       "id": "2026-12-16-4851ce34eca5a9b01ed8",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T06:02:32Z",
       "latest_published_at": "2026-12-16T12:29:00Z",
       "total_article_count": 5,
@@ -2830,12 +2842,12 @@
       "id": "2026-12-16-9a76778d26a6e0de6d33",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T12:46:14Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T07:20:00Z",
       "latest_published_at": "2026-12-16T09:02:00Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-16-8b681b479d8090f81fd3": {
       "title": "India's Modi set to sign massive EU trade deal",
@@ -3261,7 +3273,7 @@
       "id": "2026-12-16-690d07f7c5784d5cbbc6",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:14:07Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T13:14:51Z",
       "latest_published_at": "2026-12-16T16:00:05Z",
       "total_article_count": 26,
@@ -3408,12 +3420,12 @@
       "id": "2026-12-16-43cb2da6761abeda4b3f",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:31:29Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T06:55:11Z",
       "latest_published_at": "2026-12-16T14:11:05Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-16-abf104299218a6fc3512": {
       "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - Sentinel Colorado",
@@ -3540,7 +3552,7 @@
       "id": "2026-12-16-abf104299218a6fc3512",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:46:14Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T14:03:27Z",
       "latest_published_at": "2026-12-16T21:19:20Z",
       "total_article_count": 8,
@@ -3685,7 +3697,7 @@
       "id": "2026-12-16-552578d6e29102880f8a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:16:16Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T14:03:00Z",
       "latest_published_at": "2026-12-16T14:44:49Z",
       "total_article_count": 9,
@@ -3776,7 +3788,7 @@
     "2026-12-16-e1e04d92f12d5057d7a7": {
       "title": "我国生物制造产业总规模突破1.25万亿元 - 证券时报",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMW5McmU3SC1LZGFiOG1COXhDNTJXUGdtbUoxTUtoRXF3VGNWUHFZeUtYVWM3VnptU2xLRy1jUXBtZlhlQ005ZWZpd3h0ai1rWkxQOWZSSXY0TUFy?oc=5",
-      "summary": "我国生物制造产业总规模突破1.25万亿元 证券时报 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "我国生物制造产业总规模突破1.25万亿元 证券时报 “数”看生物制造“成绩单” 科技成果跨越从实验室到生产线的“死亡谷” Sohu 十五五生物制造窗口期 雪莲培养物赛道的产业化样本观察 凤凰网 加快推动生物制造产业发展！禅城区举行生物制造产业发展座谈会 fsonline.com.cn 广西举办生物制造大会 探索产业出海东盟新路径 中国新闻网",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "证券时报",
@@ -3846,13 +3858,13 @@
       "id": "2026-12-16-e1e04d92f12d5057d7a7",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:46:03Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:15:20Z",
       "first_published_at": "2026-12-16T02:39:25Z",
       "latest_published_at": "2026-12-16T03:41:16Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-16T22:01:23Z"
+  "updated_at": "2026-12-16T22:15:20Z"
 }
