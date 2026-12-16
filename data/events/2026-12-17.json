@@ -148,12 +148,13 @@
       "published_at": "2026-12-16T18:44:54Z",
       "lang": "en",
       "t": "四个国家 告AI公司在发布 \" 高风险 \" 模式 -- -- 宽带早餐之前要求采取安全措施",
-      "source_count": 10,
-      "article_count": 10,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "Associated Press",
         "Audacy",
         "Broadband Breakfast",
+        "KFYR-TV",
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KTBS 3",
         "KTVN",
@@ -260,6 +261,18 @@
           "publisher": "WSMV"
         },
         {
+          "title": "Four states sue AI companies seeking more safety measures before ‘high-risk AI’ is released - KFYR-TV",
+          "t": "4个州起诉AI公司,",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDJzbS16Vk1sYzBLQmVlVVg4anFlVDczRUwtSTRncV96Vms4OTQ1cmEtR0VhLWtzRXVLMHd6d09GSVVLVm5TNDFJMVVrdUJubUV3RlgxSVpyOGF2OG4yVGF3Rm9vNnU1bHVmVndvRjV4Tm44eXhoOXRzN3F4U2NvNXdFLW5QWjNTMy0tbGd5QmhFSlFucnNSci00TzhKcEwydHpnRnpwOTVBbGx6VzdZbnRFQ0NBSjB1andNT3YydUlYZ9IB1gFBVV95cUxNOEttdm5teGdZOEFUQjQ2SXJyUDVBcUdHUHlPRGhVSHJ5QkxDaldIcUNhQ0MwU3BwMGZvZmUyd2ZhNkNjTHYzcENkbHc5WTh2MWtXX2tBUHJZOC1neVUxVGNfVmgxWjRjeU9FZEhoTnpZdEZnVUNCNUpWXzE3NVMybHB4TWItZHQ5dm9Za1ltS2tlMXN6MU9Kc2VEVlJDSnozVTc4U0ZhWHhHTEhOemgweU5VdVZicGRraE16ZmlzMkswUjJaUEp4YnZXQnBQOWVob292REN3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kfyrtv.com",
+          "published_at": "2026-12-16T15:52:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KFYR-TV"
+        },
+        {
           "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - The Mercury",
           "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----汞",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1waTMyYXpjR0lyQm1ET1RNeTJRVlJtV1FFOG5ZR2lTRlNfOXhkZnc3ZVZ1MC1iYWZrbkVZTzU5ZElYX19zZUsyaEh2TmtJOUNmcU5sMzN5Uy1PQlF4ckFKVEk3blpSSWxURmZXZ3hDenhmWmlNWmNGLXRn?oc=5",
@@ -287,11 +300,11 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T18:44:54Z",
-      "total_article_count": 10,
-      "total_source_count": 10,
+      "total_article_count": 11,
+      "total_source_count": 11,
       "rank": 2
     },
     "2026-12-17-7e7561a9ac6d8ba0a7b1": {
@@ -354,12 +367,12 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-17-cb810f8658fcc715dda7": {
       "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - ABC11 News",
@@ -447,13 +460,119 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:36:14Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
+    },
+    "2026-12-17-fb39a9b396a956bae4bc": {
+      "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - fox23maine.com",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNczBucFFzTUdDTDRvanJySUJlZkh4SnpZM2lKczZWdE1ERDA5dzFUOUlHY0pHQlhMcmY3dWJGdDFaaTVmZUlwQXEyaUFRQ1YxbE5DaXk2VnVscWUzZkFUNmJWMnEyRFFhWFN5SzZSZC0zTUVoLUJJRnlWcFp6dmF3U0x5T2gwX2tQUjdXdE1ua1Zaek5PMElRQ3hDSmdEMDdpUkRhT0pudFNVcDMzTTBMVmpLWGZGZVZLeG1WbEt2UkN1UUx4eEpUaXY2dl94VmFfX05kWHRQUFd3ZGhfSElSUk1Zeld5SW02ZHRHMDJtT0t6ZXZmV0E4ajlmSUp0TkhWM25aN2h5ZzRfSDEteC10OFZ3RFdubEdWM0Y3Y2x4al9JSmNxYnQwZVpBbjJsMVB3dWJROWZON2VoT3Awa2hxbWNiZ3FkLVdHZVBPQWtMUUdBWGFTa1ZaM3FrT3JlMnZPQl9wRWxwazAxUQ?oc=5",
+      "summary": "AI-powered holiday shopping surges as scammers use technology to create fake online stores fox23maine.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "fox23maine.com",
+      "publisher_url": "https://fox23maine.com",
+      "country": "US",
+      "published_at": "2026-12-16T19:11:16Z",
+      "lang": "en",
+      "t": "AI-有动力的假日购物激增,因为骗子利用技术创建了假网络商店-fox23maine.com",
+      "source_count": 6,
+      "article_count": 6,
+      "sources": [
+        "fox23maine.com",
+        "KATU",
+        "KATV",
+        "WCTI",
+        "WEAR-TV",
+        "WLOS"
+      ],
+      "articles": [
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - fox23maine.com",
+          "t": "AI-有动力的假日购物激增,因为骗子利用技术创建了假网络商店-fox23maine.com",
+          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNczBucFFzTUdDTDRvanJySUJlZkh4SnpZM2lKczZWdE1ERDA5dzFUOUlHY0pHQlhMcmY3dWJGdDFaaTVmZUlwQXEyaUFRQ1YxbE5DaXk2VnVscWUzZkFUNmJWMnEyRFFhWFN5SzZSZC0zTUVoLUJJRnlWcFp6dmF3U0x5T2gwX2tQUjdXdE1ua1Zaek5PMElRQ3hDSmdEMDdpUkRhT0pudFNVcDMzTTBMVmpLWGZGZVZLeG1WbEt2UkN1UUx4eEpUaXY2dl94VmFfX05kWHRQUFd3ZGhfSElSUk1Zeld5SW02ZHRHMDJtT0t6ZXZmV0E4ajlmSUp0TkhWM25aN2h5ZzRfSDEteC10OFZ3RFdubEdWM0Y3Y2x4al9JSmNxYnQwZVpBbjJsMVB3dWJROWZON2VoT3Awa2hxbWNiZ3FkLVdHZVBPQWtMUUdBWGFTa1ZaM3FrT3JlMnZPQl9wRWxwazAxUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox23maine.com",
+          "published_at": "2026-12-16T19:11:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "fox23maine.com"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - WEAR-TV",
+          "t": "AI-有动力的节日购物激增,",
+          "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQaVVxMmtpS044bnhwWWJmdjc5WUZKYVpBMm90dTA3QkdrUXMxV0Qzd19fS0NFaktpVlFadGhFREp6RVhwUzE3V1RoTWZMenBZRV9aQ1ZrV0Y3YUVDNk1uMXAwQUR4aWlLcjVzUDh2SDRaTEM2SDlhWGJKb3Q5M0M5YXc0Rk5SSUtLNjlmOC1FNmFrQXFFNWRJOEhaZnNBVFZnWXVfUFBiaDVtUGZudjhqajRWZ2VhTGRZRzFiNUxRcGxVUTF4SlBFMnVHQzBDLVl5a1djM3JYUXhZZGhyMU9Kc3NKS2JKSmJxS0s2cFJyanZoZndWdUNDYmhCYUFoMjNqMXlEeTYyWW5SWGpwTmc0UGJyNnhlWUFXOXl3bjF0THpiazhiLS1hWkpJVjlvalhiZkt4ak1GVC0wVkFSTnhUbVpEREdEWmJmd2djd0E1SjltWEFIOE9CZXJJU01UOGVDbFZ1R09GT3l3Q1gwMWpNbG5teG5HQm5wQlV3Qkl5WHRBUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://weartv.com",
+          "published_at": "2026-12-16T19:10:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WEAR-TV"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - KATV",
+          "t": "由于骗徒利用科技创建假的网上商店,",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVnlNNVJHVjVKeWxVdnRSRVVTUkhiWjREeWh1S3NNVk9sR2RURXAzOVY5ZlhJWmloX0FTc0x2N2VCQkpna0lSUW1hZ2EtRFNDWHQxTXg3T3IzZ0tHS3RRWHU4bDAyREFrX2ZBTVpybGRJcEgwODkxR0R4allQMGdrWVIwbF9teXZNU1FDSjNmbWl1dUtjRnhubTlhSkZ1NWZySmpfWFNXZWM2OUlsTnhubjZuekNta29qeTZ4dE9TQnNZZVNLXzh4eElDdHEzaHJsUk1LdktHS2FMRGNuMmpLTlkwd0VXU3owN1pjX1Ntd3Z4VnpqYzRRR1ZER0NoRUIyN3NpNkVMaFdHMTFnN3dvZ2NvbW5XUWJhSEpLRUc4UWFuMnBDOTQ4cVFPVzhUajZEWXZPRmJWT01JZk9nVTZZN183emFpeUhpbEJSbTl1LUxzNWhkb0NmQ1NKXzlXbTBZNlE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katv.com",
+          "published_at": "2026-12-16T19:09:52Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATV"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - WLOS",
+          "t": "由于诈骗者使用技术创建假的网上商店,AI-动力的假日购物激增-WLOS",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPcTNkajYzckd1eTB6ZDUxeVVXbU42cWF6cy1YR3lLU3c5Z0xSdGRTZmE1YmtGekV6ZGRmNWdlblpGNDJjcVAxdzlPejRQWVg1aWpSZWtHc0gtTF9rXzhRMUVMREM2T01TY1FEbGI4TkRoYW9jNHdZSGh5RU5CME02a255SjhVV0RpRnY3RnhHengxNDZ3cGtJRGlHb0pZVVVrUUFBcUt1NlBmaG1fSDU2aWRjakcxRzRfRzBfVjNHN1hHUjNwTmtUbDdmdDlaV1h2cHEyeVkzN3hEQ2hUS2FBR0NXRmI1NVc0QzlpUW8yVV9TcEZlb2ZEa19ob2VLeW5qUkJoYWZ2UXlsWHcwVml6NHM3Y3p1OXEwX3BjMDllbWZJdzNFX01GTFFZWHB0bTlJRy0tb0ZwdFcyRUlDdEI5WXRYbFRoZGFwT0lTQTZ0TXdWTlJDN0pVY3ZWZ0RTMWlKR2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wlos.com",
+          "published_at": "2026-12-16T19:08:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WLOS"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - KATU",
+          "t": "由于诈骗者使用技术制造假的网上商店,",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQT0YwSl95Y3lRdjZGS05sWE00c1NBekdmWFdCZTlhdGVwa1liMFNtNmpuemFwY3NPbUF3R3RZNnBkazFjcDl3R090OWw2QUJxdFhHdnR0YldVc2l0MXFVeGdGR25SVW5HbTdNXzJWTHBuWGxabG5lcWdiTXRXQTd5aU1pZDJNaTlXSlB0SU85M2lrVjBPZEE5cUZzUVlLYi1wYjhxZmpZT0VEMHVkeEtreV94SHR6aXRxMUdBMTRMN3BmRzJ3bENGQUlNQ2NqUC1sS2pNdU4zMFdYS201UGZNQkw2Z2RSdk1PN29nOWdwZjBpNkpBbjB0NDdBbWR3blN4Nld3TndlZXR1WE9NUHRoTjBFUWNJbG5DaVhWS2doN0hUTThOT19HN08ycUN6Qjk3a1ByVzdMUVpPOTZaUGU0bHRaWWJqb09hRDFOTnVZYlU3aktWUGY0Q01qSmdyY3h3TFE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katu.com",
+          "published_at": "2026-12-16T19:08:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATU"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - WCTI",
+          "t": "由于诈骗者使用技术创建假的网上商店,AI-有动力的假日购物激增-WCTI",
+          "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQYVBfcjJ3UlRSQjBkaUMyMzA0WkJRNklvZUtra0FqR3JyaGNJOUtlMksxZUotdlFlWXBOMHpFT0NZa1Q3R05LNlZzWUp3NEx3SzluWjdPMkFPU0MtdlN2MEJ2ZjQyVE1QODA0RV91LWVEX1owUENPc2JHUm1sRXZDOHE5SVYwdTExZ21zY3RRY0NlazVjNTdlLUlNaDE4SXFIWmF2eTcxdmk5VlZWb1RXNjNkQi1TcDN1TFJ0WEpLUFQ3eEk0TzJrUk1HWnhTOENpTDBNNkZSUjVBdWZfQlpRMHF2VDlJRnhydThqTTlsemN3ZXB2NFpIZzUyclNtX1ZjdVNPU0FpQjdLS3ZfcnpETnVGRTlPemtTd1p2TnBnbTQxZVd2bkhKalUybXBnaXVwaXFfTEYwUE1vVTh5ZGYxb0lMdzRPMW03bEFINEhTcENtOHpTaXM0Qk5QZWZyLTh2WExtaQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wcti12.com",
+          "published_at": "2026-12-16T19:07:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCTI"
+        }
+      ],
+      "id": "2026-12-17-fb39a9b396a956bae4bc",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-16T20:16:17Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
+      "first_published_at": "2026-12-16T19:07:55Z",
+      "latest_published_at": "2026-12-16T19:11:16Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 7
     }
   },
-  "updated_at": "2026-12-16T20:01:35Z"
+  "updated_at": "2026-12-16T20:16:17Z"
 }

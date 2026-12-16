@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:01:35Z",
+  "updated_at": "2026-12-16T20:16:17Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -359,7 +359,7 @@
       "id": "2026-12-16-690d07f7c5784d5cbbc6",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:14:07Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T13:14:51Z",
       "latest_published_at": "2026-12-16T16:00:05Z",
       "total_article_count": 26,
@@ -378,12 +378,13 @@
       "published_at": "2026-12-16T18:44:54Z",
       "lang": "en",
       "t": "四个国家 告AI公司在发布 \" 高风险 \" 模式 -- -- 宽带早餐之前要求采取安全措施",
-      "source_count": 10,
-      "article_count": 10,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "Associated Press",
         "Audacy",
         "Broadband Breakfast",
+        "KFYR-TV",
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KTBS 3",
         "KTVN",
@@ -490,6 +491,18 @@
           "publisher": "WSMV"
         },
         {
+          "title": "Four states sue AI companies seeking more safety measures before ‘high-risk AI’ is released - KFYR-TV",
+          "t": "4个州起诉AI公司,",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDJzbS16Vk1sYzBLQmVlVVg4anFlVDczRUwtSTRncV96Vms4OTQ1cmEtR0VhLWtzRXVLMHd6d09GSVVLVm5TNDFJMVVrdUJubUV3RlgxSVpyOGF2OG4yVGF3Rm9vNnU1bHVmVndvRjV4Tm44eXhoOXRzN3F4U2NvNXdFLW5QWjNTMy0tbGd5QmhFSlFucnNSci00TzhKcEwydHpnRnpwOTVBbGx6VzdZbnRFQ0NBSjB1andNT3YydUlYZ9IB1gFBVV95cUxNOEttdm5teGdZOEFUQjQ2SXJyUDVBcUdHUHlPRGhVSHJ5QkxDaldIcUNhQ0MwU3BwMGZvZmUyd2ZhNkNjTHYzcENkbHc5WTh2MWtXX2tBUHJZOC1neVUxVGNfVmgxWjRjeU9FZEhoTnpZdEZnVUNCNUpWXzE3NVMybHB4TWItZHQ5dm9Za1ltS2tlMXN6MU9Kc2VEVlJDSnozVTc4U0ZhWHhHTEhOemgweU5VdVZicGRraE16ZmlzMkswUjJaUEp4YnZXQnBQOWVob292REN3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kfyrtv.com",
+          "published_at": "2026-12-16T15:52:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KFYR-TV"
+        },
+        {
           "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - The Mercury",
           "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----汞",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1waTMyYXpjR0lyQm1ET1RNeTJRVlJtV1FFOG5ZR2lTRlNfOXhkZnc3ZVZ1MC1iYWZrbkVZTzU5ZElYX19zZUsyaEh2TmtJOUNmcU5sMzN5Uy1PQlF4ckFKVEk3blpSSWxURmZXZ3hDenhmWmlNWmNGLXRn?oc=5",
@@ -517,11 +530,11 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T18:44:54Z",
-      "total_article_count": 10,
-      "total_source_count": 10,
+      "total_article_count": 11,
+      "total_source_count": 11,
       "rank": 2
     },
     {
@@ -675,7 +688,7 @@
       "id": "2026-12-16-639b0cd2610d038feefc",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:46:17Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T22:50:53Z",
       "latest_published_at": "2026-12-16T05:39:00Z",
       "total_article_count": 10,
@@ -694,11 +707,12 @@
       "published_at": "2026-12-16T14:44:49Z",
       "lang": "en",
       "t": "以下是人们对于AI末日恐惧的看法,",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "Chicago Tribune",
         "Jacksonville Journal-Courier",
+        "News4JAX",
         "Norwalk Hour",
         "The Independent",
         "WIVT - News 34",
@@ -792,6 +806,18 @@
           "publisher": "WRBL"
         },
         {
+          "title": "Here's what people are saying about AI doomsday fears, which went mainstream in 2026 - News4JAX",
+          "t": "2026年的AI末日恐惧症成为主流,",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeVRQdGtuTHE5NkUyNlNGV1pPRm1zZEZ2SGVPTkNyV3NwbGpXWWxUdkhwMnZWU0xYUVdLb3F0cDNJNGRYMjRDSUJuRDdfWXduNi1wSTdvYXotSnNmZC02RTEtRFk4a1hlM0pvcUpZMWpBX2hHQjFiZDhSX2JOb18yeFdBZzVPX0dkT1NKbERLOTBpNkRQcnRWNmVROUhUbHVib3BWY05KRnpDaTNnR0ZaX1N6cWRxRWJqaFlVYjdaZGF1Zw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.news4jax.com",
+          "published_at": "2026-12-16T14:03:48Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "News4JAX"
+        },
+        {
           "title": "Here's what people are saying about AI doomsday fears, which went mainstream in 2026 - The Independent",
           "t": "人们在谈论AI末日恐惧,",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3VIQ1AxT0ZubnFPYXhwVnRkaXpWdUJ0NE1UbDNMdVBtYVBSWnVaVkN3Y1RWbHREQVlWTXl3dmtLSlhidXNFMFRyeU1xTHJvUU9qM0VZTW5qeVdkNHR5TlZ3MGVpamEzMUZPZ3hUbXV2ZV90VUNkX3B0MHNjNWgzWk5id0NjbndnczJ5bl9GN0hIN3BDdC1GZElvTzIydUdWTDBNeU5tcXdaNkh3R2hnQkln?oc=5",
@@ -807,11 +833,11 @@
       "id": "2026-12-16-552578d6e29102880f8a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:16:16Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T14:03:00Z",
       "latest_published_at": "2026-12-16T14:44:49Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
+      "total_article_count": 9,
+      "total_source_count": 9,
       "rank": 4
     },
     {
@@ -926,7 +952,7 @@
       "id": "2026-12-16-abf104299218a6fc3512",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:46:14Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T14:03:27Z",
       "latest_published_at": "2026-12-16T16:40:06Z",
       "total_article_count": 7,
@@ -1045,12 +1071,118 @@
       "id": "2026-12-16-b7459d3cbc0361ef4dbe",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T22:31:11Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T20:45:13Z",
       "latest_published_at": "2026-12-15T23:59:23Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 6
+    },
+    {
+      "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - fox23maine.com",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNczBucFFzTUdDTDRvanJySUJlZkh4SnpZM2lKczZWdE1ERDA5dzFUOUlHY0pHQlhMcmY3dWJGdDFaaTVmZUlwQXEyaUFRQ1YxbE5DaXk2VnVscWUzZkFUNmJWMnEyRFFhWFN5SzZSZC0zTUVoLUJJRnlWcFp6dmF3U0x5T2gwX2tQUjdXdE1ua1Zaek5PMElRQ3hDSmdEMDdpUkRhT0pudFNVcDMzTTBMVmpLWGZGZVZLeG1WbEt2UkN1UUx4eEpUaXY2dl94VmFfX05kWHRQUFd3ZGhfSElSUk1Zeld5SW02ZHRHMDJtT0t6ZXZmV0E4ajlmSUp0TkhWM25aN2h5ZzRfSDEteC10OFZ3RFdubEdWM0Y3Y2x4al9JSmNxYnQwZVpBbjJsMVB3dWJROWZON2VoT3Awa2hxbWNiZ3FkLVdHZVBPQWtMUUdBWGFTa1ZaM3FrT3JlMnZPQl9wRWxwazAxUQ?oc=5",
+      "summary": "AI-powered holiday shopping surges as scammers use technology to create fake online stores fox23maine.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "fox23maine.com",
+      "publisher_url": "https://fox23maine.com",
+      "country": "US",
+      "published_at": "2026-12-16T19:11:16Z",
+      "lang": "en",
+      "t": "AI-有动力的假日购物激增,因为骗子利用技术创建了假网络商店-fox23maine.com",
+      "source_count": 6,
+      "article_count": 6,
+      "sources": [
+        "fox23maine.com",
+        "KATU",
+        "KATV",
+        "WCTI",
+        "WEAR-TV",
+        "WLOS"
+      ],
+      "articles": [
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - fox23maine.com",
+          "t": "AI-有动力的假日购物激增,因为骗子利用技术创建了假网络商店-fox23maine.com",
+          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNczBucFFzTUdDTDRvanJySUJlZkh4SnpZM2lKczZWdE1ERDA5dzFUOUlHY0pHQlhMcmY3dWJGdDFaaTVmZUlwQXEyaUFRQ1YxbE5DaXk2VnVscWUzZkFUNmJWMnEyRFFhWFN5SzZSZC0zTUVoLUJJRnlWcFp6dmF3U0x5T2gwX2tQUjdXdE1ua1Zaek5PMElRQ3hDSmdEMDdpUkRhT0pudFNVcDMzTTBMVmpLWGZGZVZLeG1WbEt2UkN1UUx4eEpUaXY2dl94VmFfX05kWHRQUFd3ZGhfSElSUk1Zeld5SW02ZHRHMDJtT0t6ZXZmV0E4ajlmSUp0TkhWM25aN2h5ZzRfSDEteC10OFZ3RFdubEdWM0Y3Y2x4al9JSmNxYnQwZVpBbjJsMVB3dWJROWZON2VoT3Awa2hxbWNiZ3FkLVdHZVBPQWtMUUdBWGFTa1ZaM3FrT3JlMnZPQl9wRWxwazAxUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox23maine.com",
+          "published_at": "2026-12-16T19:11:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "fox23maine.com"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - WEAR-TV",
+          "t": "AI-有动力的节日购物激增,",
+          "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQaVVxMmtpS044bnhwWWJmdjc5WUZKYVpBMm90dTA3QkdrUXMxV0Qzd19fS0NFaktpVlFadGhFREp6RVhwUzE3V1RoTWZMenBZRV9aQ1ZrV0Y3YUVDNk1uMXAwQUR4aWlLcjVzUDh2SDRaTEM2SDlhWGJKb3Q5M0M5YXc0Rk5SSUtLNjlmOC1FNmFrQXFFNWRJOEhaZnNBVFZnWXVfUFBiaDVtUGZudjhqajRWZ2VhTGRZRzFiNUxRcGxVUTF4SlBFMnVHQzBDLVl5a1djM3JYUXhZZGhyMU9Kc3NKS2JKSmJxS0s2cFJyanZoZndWdUNDYmhCYUFoMjNqMXlEeTYyWW5SWGpwTmc0UGJyNnhlWUFXOXl3bjF0THpiazhiLS1hWkpJVjlvalhiZkt4ak1GVC0wVkFSTnhUbVpEREdEWmJmd2djd0E1SjltWEFIOE9CZXJJU01UOGVDbFZ1R09GT3l3Q1gwMWpNbG5teG5HQm5wQlV3Qkl5WHRBUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://weartv.com",
+          "published_at": "2026-12-16T19:10:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WEAR-TV"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - KATV",
+          "t": "由于骗徒利用科技创建假的网上商店,",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVnlNNVJHVjVKeWxVdnRSRVVTUkhiWjREeWh1S3NNVk9sR2RURXAzOVY5ZlhJWmloX0FTc0x2N2VCQkpna0lSUW1hZ2EtRFNDWHQxTXg3T3IzZ0tHS3RRWHU4bDAyREFrX2ZBTVpybGRJcEgwODkxR0R4allQMGdrWVIwbF9teXZNU1FDSjNmbWl1dUtjRnhubTlhSkZ1NWZySmpfWFNXZWM2OUlsTnhubjZuekNta29qeTZ4dE9TQnNZZVNLXzh4eElDdHEzaHJsUk1LdktHS2FMRGNuMmpLTlkwd0VXU3owN1pjX1Ntd3Z4VnpqYzRRR1ZER0NoRUIyN3NpNkVMaFdHMTFnN3dvZ2NvbW5XUWJhSEpLRUc4UWFuMnBDOTQ4cVFPVzhUajZEWXZPRmJWT01JZk9nVTZZN183emFpeUhpbEJSbTl1LUxzNWhkb0NmQ1NKXzlXbTBZNlE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katv.com",
+          "published_at": "2026-12-16T19:09:52Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATV"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - WLOS",
+          "t": "由于诈骗者使用技术创建假的网上商店,AI-动力的假日购物激增-WLOS",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPcTNkajYzckd1eTB6ZDUxeVVXbU42cWF6cy1YR3lLU3c5Z0xSdGRTZmE1YmtGekV6ZGRmNWdlblpGNDJjcVAxdzlPejRQWVg1aWpSZWtHc0gtTF9rXzhRMUVMREM2T01TY1FEbGI4TkRoYW9jNHdZSGh5RU5CME02a255SjhVV0RpRnY3RnhHengxNDZ3cGtJRGlHb0pZVVVrUUFBcUt1NlBmaG1fSDU2aWRjakcxRzRfRzBfVjNHN1hHUjNwTmtUbDdmdDlaV1h2cHEyeVkzN3hEQ2hUS2FBR0NXRmI1NVc0QzlpUW8yVV9TcEZlb2ZEa19ob2VLeW5qUkJoYWZ2UXlsWHcwVml6NHM3Y3p1OXEwX3BjMDllbWZJdzNFX01GTFFZWHB0bTlJRy0tb0ZwdFcyRUlDdEI5WXRYbFRoZGFwT0lTQTZ0TXdWTlJDN0pVY3ZWZ0RTMWlKR2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wlos.com",
+          "published_at": "2026-12-16T19:08:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WLOS"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - KATU",
+          "t": "由于诈骗者使用技术制造假的网上商店,",
+          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQT0YwSl95Y3lRdjZGS05sWE00c1NBekdmWFdCZTlhdGVwa1liMFNtNmpuemFwY3NPbUF3R3RZNnBkazFjcDl3R090OWw2QUJxdFhHdnR0YldVc2l0MXFVeGdGR25SVW5HbTdNXzJWTHBuWGxabG5lcWdiTXRXQTd5aU1pZDJNaTlXSlB0SU85M2lrVjBPZEE5cUZzUVlLYi1wYjhxZmpZT0VEMHVkeEtreV94SHR6aXRxMUdBMTRMN3BmRzJ3bENGQUlNQ2NqUC1sS2pNdU4zMFdYS201UGZNQkw2Z2RSdk1PN29nOWdwZjBpNkpBbjB0NDdBbWR3blN4Nld3TndlZXR1WE9NUHRoTjBFUWNJbG5DaVhWS2doN0hUTThOT19HN08ycUN6Qjk3a1ByVzdMUVpPOTZaUGU0bHRaWWJqb09hRDFOTnVZYlU3aktWUGY0Q01qSmdyY3h3TFE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katu.com",
+          "published_at": "2026-12-16T19:08:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATU"
+        },
+        {
+          "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - WCTI",
+          "t": "由于诈骗者使用技术创建假的网上商店,AI-有动力的假日购物激增-WCTI",
+          "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQYVBfcjJ3UlRSQjBkaUMyMzA0WkJRNklvZUtra0FqR3JyaGNJOUtlMksxZUotdlFlWXBOMHpFT0NZa1Q3R05LNlZzWUp3NEx3SzluWjdPMkFPU0MtdlN2MEJ2ZjQyVE1QODA0RV91LWVEX1owUENPc2JHUm1sRXZDOHE5SVYwdTExZ21zY3RRY0NlazVjNTdlLUlNaDE4SXFIWmF2eTcxdmk5VlZWb1RXNjNkQi1TcDN1TFJ0WEpLUFQ3eEk0TzJrUk1HWnhTOENpTDBNNkZSUjVBdWZfQlpRMHF2VDlJRnhydThqTTlsemN3ZXB2NFpIZzUyclNtX1ZjdVNPU0FpQjdLS3ZfcnpETnVGRTlPemtTd1p2TnBnbTQxZVd2bkhKalUybXBnaXVwaXFfTEYwUE1vVTh5ZGYxb0lMdzRPMW03bEFINEhTcENtOHpTaXM0Qk5QZWZyLTh2WExtaQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wcti12.com",
+          "published_at": "2026-12-16T19:07:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCTI"
+        }
+      ],
+      "id": "2026-12-17-fb39a9b396a956bae4bc",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-16T20:16:17Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
+      "first_published_at": "2026-12-16T19:07:55Z",
+      "latest_published_at": "2026-12-16T19:11:16Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 7
     },
     {
       "title": "习近平同美国总统特朗普举行会晤 - 求是",
@@ -1151,12 +1283,12 @@
       "id": "2026-12-16-838ec0af3ef9e6fc8c0e",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:31:23Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T23:28:00Z",
       "latest_published_at": "2026-12-16T02:23:06Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - ABC11 News",
@@ -1244,12 +1376,12 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:36:14Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "《欢迎来龙餐馆》入围奥斯卡最佳国际影片短名单 - 中证网",
@@ -1337,12 +1469,12 @@
       "id": "2026-12-16-4851ce34eca5a9b01ed8",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T06:02:32Z",
       "latest_published_at": "2026-12-16T12:29:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - Alabama Daily News",
@@ -1430,12 +1562,12 @@
       "id": "2026-12-16-4a3fd3c04daf81e5d79c",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T03:07:21Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T21:01:05Z",
       "latest_published_at": "2026-12-16T13:01:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "国际油价15日下跌 - 重庆日报",
@@ -1523,12 +1655,12 @@
       "id": "2026-12-16-23290e5b2094bcba653a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T21:26:21Z",
       "latest_published_at": "2026-12-16T00:31:25Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic - The Globe and Mail",
@@ -1616,12 +1748,12 @@
       "id": "2026-12-16-ac013c69869aea1cf32c",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:46:10Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T21:32:01Z",
       "latest_published_at": "2026-12-15T21:59:47Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 求是",
@@ -1708,12 +1840,12 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T09:32:00Z",
       "latest_published_at": "2026-12-16T11:52:39Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文） - 法治网",
@@ -1800,17 +1932,17 @@
       "id": "2026-12-16-8215a381383c4c5584bd",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T21:57:00Z",
       "latest_published_at": "2026-12-16T01:29:25Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "我国生物制造产业总规模突破1.25万亿元 - 证券时报",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MMW5McmU3SC1LZGFiOG1COXhDNTJXUGdtbUoxTUtoRXF3VGNWUHFZeUtYVWM3VnptU2xLRy1jUXBtZlhlQ005ZWZpd3h0ai1rWkxQOWZSSXY0TUFy?oc=5",
-      "summary": "我国生物制造产业总规模突破1.25万亿元 证券时报 “数”看生物制造“成绩单” 科技成果跨越从实验室到生产线的“死亡谷” Sohu 十五五生物制造窗口期 雪莲培养物赛道的产业化样本观察 凤凰网 加快推动生物制造产业发展！禅城区举行生物制造产业发展座谈会 www.fsonline.com.cn 广西举办生物制造大会 探索产业出海东盟新路径 中国新闻网",
+      "summary": "我国生物制造产业总规模突破1.25万亿元 证券时报 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "证券时报",
@@ -1880,12 +2012,12 @@
       "id": "2026-12-16-e1e04d92f12d5057d7a7",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:46:03Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T02:39:25Z",
       "latest_published_at": "2026-12-16T03:41:16Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "“无理且敌对” 古巴强烈谴责哥伦比亚宣布与古断交 - 重庆日报",
@@ -1960,12 +2092,12 @@
       "id": "2026-12-16-581299a211fc1369c13b",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T04:46:05Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T22:02:04Z",
       "latest_published_at": "2026-12-16T00:53:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "President Trump opens door to AI regulation as OpenAI pushes for new federal agency - WLWT",
@@ -2040,12 +2172,12 @@
       "id": "2026-12-16-54dc63fa7c2787c7fd10",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:16:17Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-15T22:40:00Z",
       "latest_published_at": "2026-12-15T22:48:18Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "金星に生命は存在したのか 生存に適した環境は「最長約3億年」と米研究 - CNET Japan",
@@ -2119,12 +2251,12 @@
       "id": "2026-12-16-9a76778d26a6e0de6d33",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T12:46:14Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T07:20:00Z",
       "latest_published_at": "2026-12-16T09:02:00Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker - PBS",
@@ -2186,90 +2318,11 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
+      "last_ranked_at": "2026-12-16T20:16:17Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Pope Leo's 2027 peace message raises alarm over dangers of AI use in warfare and space - National Catholic Reporter",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0NiMkVBWUZEVFN5SERvMllFbHI5OFo5YXZQa0w0dUs4eVZ1a3duMTM5UG9jakd3Z3o5Q2E2akRJWi1RUERtNGQtQUhmZUJvOTBveFBrdlM5TlcwTEMtcG13bmpJSVJLRXIwWmVnbXZSZWdSOEVhRFJRckJTM3M5bHd4RURabTNjUGFYTkVzdHhVUlRsMklITUJfXzFUXzRVTVVsSFZCX0g4UHkzSEhVTDQwaw?oc=5",
-      "summary": "Pope Leo's 2027 peace message raises alarm over dangers of AI use in warfare and space National Catholic Reporter",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "National Catholic Reporter",
-      "publisher_url": "https://www.ncronline.org",
-      "country": "US",
-      "published_at": "2026-12-16T18:27:26Z",
-      "lang": "en",
-      "t": "Pope Leo的2027年和平讯息引起人们对于AI在战争和太空中的使用危险的警觉——国家天主教记者.",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Detroit Catholic",
-        "National Catholic Reporter",
-        "The Catholic Sun"
-      ],
-      "articles": [
-        {
-          "title": "Pope Leo's 2027 peace message raises alarm over dangers of AI use in warfare and space - National Catholic Reporter",
-          "t": "Pope Leo的2027年和平讯息引起人们对于AI在战争和太空中的使用危险的警觉——国家天主教记者.",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0NiMkVBWUZEVFN5SERvMllFbHI5OFo5YXZQa0w0dUs4eVZ1a3duMTM5UG9jakd3Z3o5Q2E2akRJWi1RUERtNGQtQUhmZUJvOTBveFBrdlM5TlcwTEMtcG13bmpJSVJLRXIwWmVnbXZSZWdSOEVhRFJRckJTM3M5bHd4RURabTNjUGFYTkVzdHhVUlRsMklITUJfXzFUXzRVTVVsSFZCX0g4UHkzSEhVTDQwaw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.ncronline.org",
-          "published_at": "2026-12-16T18:27:26Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "National Catholic Reporter"
-        },
-        {
-          "title": "Pope Leo's 2027 peace message raises alarm over dangers of AI use in warfare and space - Detroit Catholic",
-          "t": "教宗利奥的2027年和平讯息引起人们对于AI在战争和太空中使用的危险性的警觉——底特律天主教",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMmZlT3luWkcwV3lxT05ISHllWnoxZHV6YWRDb3RncFBhamdjblZQSW1iQmJIc3FZQVlVRjBPSTJtRGl6QTZMNkkwaUpRQjYyQWpTSEZiUVBDRmVGZGZscF9sUkYyNGxnZF85RVRsNzN4aEpOcXFUb1p2MnZxR29fVlNHR3JVY3lCU0o2WUJ5d1BFZGhudkdLUldNSTZxQUJlWk52bmhteTM2V1VEd2hPREthZ2k2UTU1LWoyT3ZCZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.detroitcatholic.com",
-          "published_at": "2026-12-15T23:01:04Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Detroit Catholic"
-        },
-        {
-          "title": "Pope Leo’s 2027 peace message raises alarm over dangers of AI use in warfare and space - The Catholic Sun",
-          "t": "教宗李奥2027年的和平讯息引起人们对于AI在战争和太空中使用的危险的警觉——天主教太阳",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3ZOTFhoV29tTk9tUVJ5NUNmblFTRmNnTmFNRUt1VGd1VFkyaTdZV0h2Y1VQN1FyVmg4ZGpycHhrZ0R0a214Q2laaUY2Nm10dXRKbHZuMFdFSVhNaVZNd25sWkhaNnVZZUw5TDJlaWRfLU5Md3F4NVl3ZWxoZ0lfUE1SaUZoLWkzU1NnN3dTVHBJVjc5ekdPMXFTQUdqYlRTRFVnR2VlUF9jSGh2alB1aTNmT3hDdnhLZlJBOHV6aHRMdmM?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.catholicsun.org",
-          "published_at": "2026-12-15T21:57:31Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Catholic Sun"
-        },
-        {
-          "title": "Pope Leo’s 2027 peace message raises alarm over dangers of AI use in warfare and space - OSV News",
-          "t": "Pope Leo的2027年和平讯息引起人们对于AI在战争和太空中的使用危险的警觉-OSV新闻",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY2o3c3l2V19yUmxDZi1RYnNDVlN1NlZMbjZMNDAxNG5JaG5YSDl4emdfS1JUbW5mUkU5YldwWThHU3otNXVLZGNOTGFuTndVNHN4Z205ay1kNlZrLVMySHE2N3pTbWg3UUxWenRPWUJMd0JPdGhoWm1hakRBS0lyUEFBZTdpaVFGeExTU09NcjJVRFVtUVIzVmdzcV9JRWdSLXpfaC10ZkpfWEhtRkw0?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.osvnews.com",
-          "published_at": "2026-12-15T19:22:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "OSV News"
-        }
-      ],
-      "id": "2026-12-16-66a3013f849e23d2aa25",
-      "detail_path": "data/events/2026-12-16.json",
-      "first_seen_at": "2026-12-15T23:16:21Z",
-      "last_ranked_at": "2026-12-16T20:01:35Z",
-      "first_published_at": "2026-12-15T19:22:00Z",
-      "latest_published_at": "2026-12-16T18:27:26Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
       "rank": 20
     }
   ]
