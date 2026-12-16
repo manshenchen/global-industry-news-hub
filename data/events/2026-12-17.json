@@ -148,10 +148,9 @@
       "published_at": "2026-12-16T18:44:54Z",
       "lang": "en",
       "t": "四个国家 告AI公司在发布 \" 高风险 \" 模式 -- -- 宽带早餐之前要求采取安全措施",
-      "source_count": 11,
-      "article_count": 11,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
-        "Associated Press",
         "Audacy",
         "Broadband Breakfast",
         "KFYR-TV",
@@ -160,7 +159,6 @@
         "KTVN",
         "The Globe and Mail",
         "The Mercury",
-        "Trentonian",
         "WSMV"
       ],
       "articles": [
@@ -300,12 +298,12 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T21:01:26Z",
+      "last_ranked_at": "2026-12-16T21:16:32Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T18:44:54Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 2
+      "rank": 4
     },
     "2026-12-17-7e7561a9ac6d8ba0a7b1": {
       "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker - PBS",
@@ -367,7 +365,7 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T21:01:26Z",
+      "last_ranked_at": "2026-12-16T21:16:32Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
@@ -499,7 +497,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-16T21:01:26Z",
+      "last_ranked_at": "2026-12-16T21:16:32Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 8,
@@ -644,13 +642,13 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-16T21:01:26Z",
+      "last_ranked_at": "2026-12-16T21:16:32Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-16T19:27:52Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 4
+      "rank": 3
     }
   },
-  "updated_at": "2026-12-16T21:01:26Z"
+  "updated_at": "2026-12-16T21:16:32Z"
 }
