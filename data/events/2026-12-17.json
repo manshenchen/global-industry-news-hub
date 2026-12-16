@@ -62,7 +62,7 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-16T19:01:44Z",
+      "last_ranked_at": "2026-12-16T19:16:21Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
@@ -148,8 +148,8 @@
       "published_at": "2026-12-16T18:44:54Z",
       "lang": "en",
       "t": "四个国家 告AI公司在发布 \" 高风险 \" 模式 -- -- 宽带早餐之前要求采取安全措施",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "Associated Press",
         "Audacy",
@@ -158,7 +158,8 @@
         "KTBS 3",
         "KTVN",
         "The Globe and Mail",
-        "Trentonian"
+        "Trentonian",
+        "WSMV"
       ],
       "articles": [
         {
@@ -246,6 +247,18 @@
           "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE"
         },
         {
+          "title": "Four states sue AI companies seeking more safety measures before ‘high-risk AI’ is released - WSMV",
+          "t": "四个州起诉AI公司,",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeG9WRmJnV3AySF9hSEh4WEQwWm1LVEFWN3NyRVRKeXhBa193OUpKZUt6ZDVpc3BNTlBRbVgyd3c5NjhocVpvZEY5dDcydi1PX013bm0wWWR5OWswbUc4UlViOWFxc0liQ19lQ3M1ZGd6MXlhV0VaT2VYdk1iTGZ4SmN4THhseFQ5U0JNaHlmN2paMnMzZ2ZOZjZNSUxnSmFaemVJNDRoUWNCQ3hHWDFMVWtFbUhrbGxrd2FzT3pXb9IB0wFBVV95cUxNVFd2VjRIZWpFSl95S21jUlhYcEt1cGFtZ2xpSHZINHBUM2lyeGM1S3ZjeHhab2Fkd1p3YjQxSzN5VXhpNlpNM2dRb0pWSzBuS0t6VVlybnJsVzVMX1RfV2FUNUlxSnFTWXpBX2Y0M3pZTUF4bnJWUmtJTFMzUGllUDlKQTRQM2FSb1FFN1lYOEZCMWVtOTFua2toMFpFRVVYRmFrTUhUTklDRFg1dll3ajhWc21Zd19GOFJEUUFpcWFxTkF3VUcyNWxiZFFYZVVFRnhz?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wsmv.com",
+          "published_at": "2026-12-16T15:52:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSMV"
+        },
+        {
           "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - Audacy",
           "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施 - Audacy",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1R1Q1EtLUJkanlHYk90UGNSd29hVVlYZ3JXVGh6aFAwbnRELTl2ZmF3RUltUHNGY2FreDd1Q3ZzT3BHbUJPdWIxOFZYQmVENG82WUdSSzJyRlJ0dkdtVHRkcWxZY19zckFmekZoclVFdGRaMXYwN194aklPd1o1YkJXMXJ6WHExN2MzeHhUbjhZdTlWUFczVUc2b3VYZ3BydXF0elJJclZTamlYd2dob3AyMF9EUGZPdEM5MWpvYV8?oc=5",
@@ -261,11 +274,11 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T19:01:44Z",
+      "last_ranked_at": "2026-12-16T19:16:21Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T18:44:54Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
+      "total_article_count": 9,
+      "total_source_count": 9,
       "rank": 3
     },
     "2026-12-17-7e7561a9ac6d8ba0a7b1": {
@@ -328,7 +341,7 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T19:01:44Z",
+      "last_ranked_at": "2026-12-16T19:16:21Z",
       "first_published_at": "2026-12-16T16:18:27Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
@@ -336,5 +349,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-16T19:01:44Z"
+  "updated_at": "2026-12-16T19:16:21Z"
 }
