@@ -62,12 +62,12 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:31:30Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-17-6e2a1665631dcbb49c89": {
       "title": "习近平对高校思想政治工作作出重要指示 - 求是",
@@ -365,7 +365,7 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:31:30Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:11:15Z",
       "total_article_count": 16,
@@ -432,12 +432,12 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:31:30Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-17-cb810f8658fcc715dda7": {
       "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL News",
@@ -577,7 +577,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:31:30Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
@@ -735,7 +735,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:31:30Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-16T19:27:52Z",
       "total_article_count": 10,
@@ -754,11 +754,12 @@
       "published_at": "2026-12-16T14:05:40Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Sohu",
         "中国新闻网",
+        "光明网",
         "手机网易网"
       ],
       "articles": [
@@ -773,6 +774,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "中国新闻网"
+        },
+        {
+          "title": "根特大学汉学家：中国传统智慧为国际协作提供启示 - 光明网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3MjR5YkFZUHZQWW5KeDhRaFRaV1ZRZEh1TnlFUTIxS1MweHN3RUdKR2tLS1Z3RkZmSUs0cUdMcERva1kzM2pGTVMtck5PMXlHc2UzTHhwdnZhaEM2XzhFRU93?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://world.gmw.cn",
+          "published_at": "2026-12-16T13:44:07Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "光明网"
         },
         {
           "title": "根特大学汉学家：中国传统智慧为国际协作提供启示 - Sohu",
@@ -802,12 +815,12 @@
       "id": "2026-12-17-f0b5880bf801a518f2f6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T22:01:23Z",
-      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:31:30Z",
       "first_published_at": "2026-12-16T07:42:10Z",
       "latest_published_at": "2026-12-16T14:05:40Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
     },
     "2026-12-17-56929698dc44e86d626d": {
       "title": "A股ESG信息披露从“有没有”转向“优不优” - 中证网",
@@ -882,12 +895,12 @@
       "id": "2026-12-17-56929698dc44e86d626d",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T22:15:20Z",
-      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:31:30Z",
       "first_published_at": "2026-12-16T00:05:00Z",
       "latest_published_at": "2026-12-16T04:42:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-17-c27d3721fa3aff8b850d": {
       "title": "纽约股市三大股指16日显著上涨 - 新华网",
@@ -961,13 +974,13 @@
       "id": "2026-12-17-c27d3721fa3aff8b850d",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T22:15:20Z",
-      "last_ranked_at": "2026-12-16T22:15:20Z",
+      "last_ranked_at": "2026-12-16T22:31:30Z",
       "first_published_at": "2026-12-15T22:36:29Z",
       "latest_published_at": "2026-12-16T21:56:05Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-16T22:15:20Z"
+  "updated_at": "2026-12-16T22:31:30Z"
 }
