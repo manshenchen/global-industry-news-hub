@@ -62,12 +62,12 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-16T21:46:16Z",
+      "last_ranked_at": "2026-12-16T22:01:23Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-17-6e2a1665631dcbb49c89": {
       "title": "习近平对高校思想政治工作作出重要指示 - 求是",
@@ -148,8 +148,8 @@
       "published_at": "2026-12-16T21:11:15Z",
       "lang": "en",
       "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型之前要求采取安全措施----5 EYEWITNESS NEWS",
-      "source_count": 14,
-      "article_count": 14,
+      "source_count": 15,
+      "article_count": 15,
       "sources": [
         "10News.com",
         "5 EYEWITNESS NEWS",
@@ -160,6 +160,7 @@
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KTBS 3",
         "KTVN",
+        "KXLH News Helena",
         "News 5 Cleveland WEWS",
         "The Globe and Mail",
         "The Mercury",
@@ -178,6 +179,30 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "5 EYEWITNESS NEWS"
+        },
+        {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News",
+          "t": "四个州起诉AI公司在发布\"高风险\"模型前要求安全措施 - AP新闻",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://apnews.com",
+          "published_at": "2026-12-16T21:05:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Associated Press"
+        },
+        {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - KXLH News Helena",
+          "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施 - KXLH News Helena",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdVpJTWJIY2k1cUlSVjFLbzJkMDUzRDFQYjBsd0puak1HNmlBSkdNUHV6VDBIWDR2VXJueF9nRTZfdm91Y1htSEZkTDRwTmt1VVNqcEVMTnMxUVpWMk9YNUpLWTY2RVdBNENVMXhvbWpzTFhUMUVOcC0tNlRLRlBENDZHMzdqZjl5VjU1Z2J2YWhJNVNZR2c0ai1QTG1ESk5WRC1iN0NNUWNfZGhRRFBMYVhkZVFOOUpENmhoYk5HTGE1Y2REcWZNOGlabW9Sb3p2RkVfNWpOR3lsWTlhTTdJeVhtQ3Nkcjg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kxlh.com",
+          "published_at": "2026-12-16T19:27:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KXLH News Helena"
         },
         {
           "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - News 5 Cleveland WEWS",
@@ -264,18 +289,6 @@
           "publisher": "KTVN"
         },
         {
-          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News",
-          "t": "四个州起诉AI公司在发布\"高风险\"模型前要求安全措施 - AP新闻",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://apnews.com",
-          "published_at": "2026-12-16T16:42:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Associated Press"
-        },
-        {
           "title": "Four states sue AI companies seeking more safety measures before ‘high-risk AI’ is released - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
           "t": "四个州起诉AI公司寻求更多安全措施,",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM05PemJXSmZPY1ZPNm5wMkxjZzBCZlVTNThvWVVCQnA0MHFtaC1SQWpfTjItazU2OTlUYnk3R2lzRFhfbTZRZnlGWi1WS3cxcEZEaFZ1MjA2RVRIVUxrTHZUdDlkMFlaQkw2RzJSSk5lNUhxam1LTG5CaW5pT09hT25ZRUM5NlJxTElmT3FUeVNpcDdtQlp4RHFJMHVRbFhoWTR5cXd0cUVDX29tMHl6SjJlWjh4ZW5xTHQyc0g5R0Q0ZjlsaHdaa00xVVV1Q3pRajNUc1BOUdIB1wFBVV95cUxQM05PemJXSmZPY1ZPNm5wMkxjZzBCZlVTNThvWVVCQnA0MHFtaC1SQWpfTjItazU2OTlUYnk3R2lzRFhfbTZRZnlGWi1WS3cxcEZEaFZ1MjA2RVRIVUxrTHZUdDlkMFlaQkw2RzJSSk5lNUhxam1LTG5CaW5pT09hT25ZRUM5NlJxTElmT3FUeVNpcDdtQlp4RHFJMHVRbFhoWTR5cXd0cUVDX29tMHl6SjJlWjh4ZW5xTHQyc0g5R0Q0ZjlsaHdaa00xVVV1Q3pRajNUc1BOUQ?oc=5",
@@ -339,11 +352,11 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T21:46:16Z",
+      "last_ranked_at": "2026-12-16T22:01:23Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:11:15Z",
-      "total_article_count": 14,
-      "total_source_count": 14,
+      "total_article_count": 15,
+      "total_source_count": 15,
       "rank": 2
     },
     "2026-12-17-7e7561a9ac6d8ba0a7b1": {
@@ -406,12 +419,12 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T21:46:16Z",
+      "last_ranked_at": "2026-12-16T22:01:23Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-17-cb810f8658fcc715dda7": {
       "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL News",
@@ -551,7 +564,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-16T21:46:16Z",
+      "last_ranked_at": "2026-12-16T22:01:23Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
@@ -709,13 +722,80 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-16T21:46:16Z",
+      "last_ranked_at": "2026-12-16T22:01:23Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-16T19:27:52Z",
       "total_article_count": 10,
       "total_source_count": 10,
       "rank": 3
+    },
+    "2026-12-17-f0b5880bf801a518f2f6": {
+      "title": "根特大学汉学家：中国传统智慧为国际协作提供启示 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tR2FldkgwZjFUcS1wSm9ONWI0czhvNllZM3Q4elJLa0lsODdqZnYzeERneHVaYzVmcDlqQ3B2eFB0RGJ3bUd4OWNETXRiU3UydnByNEk3MHQtT2VDclZEWlpZb1U3Ul9f?oc=5",
+      "summary": "根特大学汉学家：中国传统智慧为国际协作提供启示 中国新闻网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-16T14:05:40Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "中国新闻网",
+        "手机网易网"
+      ],
+      "articles": [
+        {
+          "title": "根特大学汉学家：中国传统智慧为国际协作提供启示 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tR2FldkgwZjFUcS1wSm9ONWI0czhvNllZM3Q4elJLa0lsODdqZnYzeERneHVaYzVmcDlqQ3B2eFB0RGJ3bUd4OWNETXRiU3UydnByNEk3MHQtT2VDclZEWlpZb1U3Ul9f?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-16T14:05:40Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "根特大学汉学家：中国传统智慧为国际协作提供启示 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcUsxSV84YWRvbHo4UjhHR1o1dHhDT1FQUm5uR2tjdS1zV0FDNHhGZ3JLcnRxckJ0MVM0ZWNqamx5cHhIN3lKLVFBaG9MMHNUQzg2U3NVaGZncTJnbHFmYmZXX1ZBdkpOMm5ERTdGWnc5SkZSR2F0RHNyZDZSVS15RlMtSVYzVk1Y?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-16T13:28:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "根特大学汉学家：中国传统智慧为国际协作提供启示 - 手机网易网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xYUxKUlNFYWdiWFRoUUJybVFQT2pFcGFxWDZaNlJWbXB2alNXSWVEaFo2VUI3NHVSeVljV1Q0SUxLVmQ0VUR0N1lTdjdFZlR0N0lUenpuQUM4MG1QWGg0WXBR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.163.com",
+          "published_at": "2026-12-16T07:42:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "手机网易网"
+        }
+      ],
+      "id": "2026-12-17-f0b5880bf801a518f2f6",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-16T22:01:23Z",
+      "last_ranked_at": "2026-12-16T22:01:23Z",
+      "first_published_at": "2026-12-16T07:42:10Z",
+      "latest_published_at": "2026-12-16T14:05:40Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-16T21:46:16Z"
+  "updated_at": "2026-12-16T22:01:23Z"
 }
