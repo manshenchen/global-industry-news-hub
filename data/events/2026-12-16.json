@@ -282,8 +282,8 @@
       "published_at": "2026-12-15T18:42:14Z",
       "lang": "en",
       "t": "OpenAI的领袖们正在推动一个新的联邦机构来监管AI技术 - 洛杉矶时报",
-      "source_count": 10,
-      "article_count": 10,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "Citizens Voice",
         "Daily Herald",
@@ -292,9 +292,7 @@
         "Los Angeles Times",
         "Orlando Sentinel",
         "Sun Sentinel",
-        "The Morning Call",
-        "U.S. News & World Report",
-        "WTOP News"
+        "The Morning Call"
       ],
       "articles": [
         {
@@ -421,7 +419,7 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T15:25:00Z",
       "latest_published_at": "2026-12-15T18:42:14Z",
       "total_article_count": 10,
@@ -527,7 +525,7 @@
       "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:31:28Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T17:28:00Z",
       "latest_published_at": "2026-12-15T17:35:03Z",
       "total_article_count": 6,
@@ -780,7 +778,7 @@
       "id": "2026-12-16-b7459d3cbc0361ef4dbe",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T22:31:11Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T20:45:13Z",
       "latest_published_at": "2026-12-15T23:59:23Z",
       "total_article_count": 7,
@@ -994,7 +992,7 @@
       "id": "2026-12-16-54dc63fa7c2787c7fd10",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:16:17Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T22:40:00Z",
       "latest_published_at": "2026-12-15T22:48:18Z",
       "total_article_count": 4,
@@ -1152,7 +1150,7 @@
       "id": "2026-12-16-639b0cd2610d038feefc",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:46:17Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T22:50:53Z",
       "latest_published_at": "2026-12-16T05:39:00Z",
       "total_article_count": 10,
@@ -1243,12 +1241,12 @@
       "id": "2026-12-16-f7e881d45dcb8cb16228",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:16:13Z",
-      "last_ranked_at": "2026-12-16T15:01:38Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T11:57:18Z",
       "latest_published_at": "2026-12-16T11:51:02Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-16-838ec0af3ef9e6fc8c0e": {
       "title": "习近平同美国总统特朗普举行会晤 - 求是",
@@ -1349,7 +1347,7 @@
       "id": "2026-12-16-838ec0af3ef9e6fc8c0e",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:31:23Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T23:28:00Z",
       "latest_published_at": "2026-12-16T02:23:06Z",
       "total_article_count": 6,
@@ -1509,12 +1507,12 @@
       "id": "2026-12-16-ac013c69869aea1cf32c",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:46:10Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T21:32:01Z",
       "latest_published_at": "2026-12-15T21:59:47Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-16-8215a381383c4c5584bd": {
       "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文） - 法治网",
@@ -1601,12 +1599,12 @@
       "id": "2026-12-16-8215a381383c4c5584bd",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T21:57:00Z",
       "latest_published_at": "2026-12-16T01:29:25Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-16-23290e5b2094bcba653a": {
       "title": "国际油价15日下跌 - 重庆日报",
@@ -1694,12 +1692,12 @@
       "id": "2026-12-16-23290e5b2094bcba653a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T21:26:21Z",
       "latest_published_at": "2026-12-16T00:31:25Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-16-266b51e721f0fae63856": {
       "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动--国际 - 人民网",
@@ -1988,12 +1986,12 @@
       "id": "2026-12-16-4a3fd3c04daf81e5d79c",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T03:07:21Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T21:01:05Z",
       "latest_published_at": "2026-12-16T13:01:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-16-c3b5e443cc4aca855cbd": {
       "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
@@ -2148,7 +2146,7 @@
       "id": "2026-12-16-581299a211fc1369c13b",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T04:46:05Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-15T22:02:04Z",
       "latest_published_at": "2026-12-16T00:53:45Z",
       "total_article_count": 4,
@@ -2521,12 +2519,12 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-16T09:32:00Z",
       "latest_published_at": "2026-12-16T11:52:39Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-16-4851ce34eca5a9b01ed8": {
       "title": "《欢迎来龙餐馆》入围奥斯卡最佳国际影片短名单 - 中证网",
@@ -2614,12 +2612,12 @@
       "id": "2026-12-16-4851ce34eca5a9b01ed8",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-16T06:02:32Z",
       "latest_published_at": "2026-12-16T12:29:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-16-082943977ec683024444": {
       "title": "中国红十字会总会向会宁5.8级地震灾区追加调拨救灾物资 - 新华网",
@@ -2827,7 +2825,7 @@
       "id": "2026-12-16-9a76778d26a6e0de6d33",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T12:46:14Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-16T07:20:00Z",
       "latest_published_at": "2026-12-16T09:02:00Z",
       "total_article_count": 4,
@@ -2895,12 +2893,12 @@
       "id": "2026-12-16-8b681b479d8090f81fd3",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T13:31:27Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-16T05:09:41Z",
       "latest_published_at": "2026-12-16T13:17:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-16-690d07f7c5784d5cbbc6": {
       "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - WTOP News",
@@ -2914,8 +2912,8 @@
       "published_at": "2026-12-16T14:24:38Z",
       "lang": "en",
       "t": "在发布 \" 高风险 \" 技术之前,",
-      "source_count": 19,
-      "article_count": 19,
+      "source_count": 21,
+      "article_count": 21,
       "sources": [
         "Associated Press",
         "Audacy",
@@ -2924,12 +2922,14 @@
         "CP24",
         "Daily Democrat",
         "hngnews.com",
+        "KCRA",
         "Mainline Media News",
         "Naharnet",
         "Pioneer Press",
         "Reading Eagle",
         "Republican Herald",
         "Scranton Times-Tribune",
+        "The Mercury News",
         "The Morning Call",
         "The Seattle Times",
         "The Standard-Speaker",
@@ -2997,6 +2997,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "BNN Bloomberg"
+        },
+        {
+          "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - KCRA",
+          "t": "4个州起诉的AI公司在 \" 高风险 \" 技术发布前寻求更多的安全措施 -- -- KCRA",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFhCOVluQkhKOW1laUhlcFBKU0dEWEdDZ0FzRVg4VDhOMGhmU3FFbF9QdDNSYXBtNjFkZDl0QlBnQVlSTlNIaXZ6aGhYVERxNlAyMk1uMnNnbDU0b0hwQUs3VU1lQi01dDZ2bDRjS3pzc3pPU3J3czl6MHI0VHNWcA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kcra.com",
+          "published_at": "2026-12-16T13:34:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KCRA"
         },
         {
           "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - Trentonian",
@@ -3095,6 +3107,18 @@
           "publisher": "Pioneer Press"
         },
         {
+          "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - The Mercury News",
+          "t": "在 \" 高风险 \" 技术发布前,4个州起诉的AI公司寻求更多的安全措施 -- -- 水星新闻",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoREJlbGxTSlFLd1JVWndCODR1RGVhUUFXMGJyV0xWaUFzSVZWbDVnNW12d0lRUXpteFNacmtRRlNTVWdlNDhMZEZTWURKZUJiOXN1ZUdJSjNydHJ6UjF5aTFBMW5PTm9RTHkwTGdveFJvRDM3RTNjTWNuM3o?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mercurynews.com",
+          "published_at": "2026-12-16T13:20:52Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Mercury News"
+        },
+        {
           "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - Reading Eagle",
           "t": "4个州在发布 \" 高风险 \" 技术前起诉AI公司,",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VaDBHYWx4YU13cEtpeURFd1JNN3NTaks1NzZQVkZvWElpek5Xd3lkV1FwZU9vZXFoMUZxSEJZTGU2QllJU3FpRldQOERoU3VpLTFjT2lXV0RUVWt0Nko0QzRDbEhsRnowUGpPNU9IcURkTGlCcTZBcEdveVlPdw?oc=5",
@@ -3170,11 +3194,11 @@
       "id": "2026-12-16-690d07f7c5784d5cbbc6",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:14:07Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-16T13:14:51Z",
       "latest_published_at": "2026-12-16T14:24:38Z",
-      "total_article_count": 19,
-      "total_source_count": 19,
+      "total_article_count": 21,
+      "total_source_count": 21,
       "rank": 1
     },
     "2026-12-16-ddc371634aebfcf4435a": {
@@ -3346,6 +3370,18 @@
           "publisher": "Jacksonville Journal-Courier"
         },
         {
+          "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - AP News",
+          "t": "AI末日恐惧已经渗透硅谷多年。2026年,他们进入主流 - AP新闻",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://apnews.com",
+          "published_at": "2026-12-16T14:09:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Associated Press"
+        },
+        {
           "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - CTPost",
           "t": "AI末日恐惧已经渗透硅谷多年。2026年,它们进入主流 - CTPost",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHZwS01ESTY1RGVHaGhONVdGT1VPS1dUTnZqRTJOamhJSWxmdU4wZUNtY0liTWR2WEdOWnZJMkdXeEhfT1Rtb3IwRElQVDBzUzJLZEVBSGJpd1BrUklxWEc3ZUhjQ1A5bEpTVE1ZRllNbnBMeC1BSnNMQzhBdUtZRDdYcjJMUkhvY0xXTmpfdUhQaTUzQ2pOLXJIeUxRdDdianc?oc=5",
@@ -3368,25 +3404,13 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WGN Radio 720"
-        },
-        {
-          "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - AP News",
-          "t": "AI末日恐惧已经渗透硅谷多年。2026年,他们进入主流 - AP新闻",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://apnews.com",
-          "published_at": "2026-12-16T14:03:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Associated Press"
         }
       ],
       "id": "2026-12-16-abf104299218a6fc3512",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:46:14Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
-      "first_published_at": "2026-12-16T14:03:00Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
+      "first_published_at": "2026-12-16T14:03:27Z",
       "latest_published_at": "2026-12-16T14:13:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
@@ -3404,10 +3428,11 @@
       "published_at": "2026-12-16T14:44:49Z",
       "lang": "en",
       "t": "以下是人们对于AI末日恐惧的看法,",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Chicago Tribune",
+        "Jacksonville Journal-Courier",
         "The Independent",
         "WIVT - News 34",
         "WTOP News"
@@ -3424,6 +3449,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Chicago Tribune"
+        },
+        {
+          "title": "Here's what people are saying about AI doomsday fears, which went mainstream in 2026 - Jacksonville Journal-Courier",
+          "t": "以下是人们所说的AI末日恐惧, 这在2026年成为主流 - 杰克逊维尔杂志 - Courier",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdG8yNjFBbkdMTGN5TkxUbVJ2Z2t2RnljS3Jaa0NlMGpqU3k5Z3BKYlBZUnhCV0s3TWlveFJUWXMybWRZXzhQN0gxbm95dlRLbWdLcllUMWZLR0ltRkR3dVlQRmdFRFVsbnpDS3RfWmE2T3JvX0trNndQbFhQdnd3RTRKN1NLWjdjcTJzMGZSYkpkaGxTeVgyX1k0bkI3S2h4S2dzenQ5U2ptQUpEN01R?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.myjournalcourier.com",
+          "published_at": "2026-12-16T14:13:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Jacksonville Journal-Courier"
         },
         {
           "title": "Here’s what people are saying about AI doomsday fears, which went mainstream in 2026 - WTOP News",
@@ -3465,25 +3502,26 @@
       "id": "2026-12-16-552578d6e29102880f8a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:16:16Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-16T14:03:00Z",
       "latest_published_at": "2026-12-16T14:44:49Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 13
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     },
     "2026-12-16-d99bec703c48d5ee440d": {
-      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
-      "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight Reuters",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "country": "US",
-      "published_at": "2026-12-16T13:44:49Z",
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-16T15:25:57Z",
       "lang": "en",
-      "t": "4个美国州起诉美国,中国AI巨头,要求独立安全监督-路透社.",
+      "t": "四州起诉美国和中国AI巨头 要求安全监督",
       "source_count": 3,
       "article_count": 3,
       "sources": [
@@ -3492,6 +3530,18 @@
         "The Guardian"
       ],
       "articles": [
+        {
+          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+          "t": "四州起诉美国和中国AI巨头 要求安全监督",
+          "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-16T15:25:57Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        },
         {
           "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
           "t": "4个美国州起诉美国,中国AI巨头,要求独立安全监督-路透社.",
@@ -3503,18 +3553,6 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Reuters"
-        },
-        {
-          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-          "t": "四州起诉美国和中国AI巨头 要求安全监督",
-          "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-          "source": "The Guardian World",
-          "publisher_url": "",
-          "published_at": "2026-12-16T13:43:32Z",
-          "lang": "en",
-          "country": "UK",
-          "category": "国际",
-          "publisher": "The Guardian"
         },
         {
           "title": "Five US states sue American, Chinese AI giants, demand independent safety oversight - Hilton Head Island Packet",
@@ -3532,13 +3570,13 @@
       "id": "2026-12-16-d99bec703c48d5ee440d",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:16:16Z",
-      "last_ranked_at": "2026-12-16T15:16:16Z",
+      "last_ranked_at": "2026-12-16T15:31:28Z",
       "first_published_at": "2026-12-16T13:10:06Z",
-      "latest_published_at": "2026-12-16T13:44:49Z",
+      "latest_published_at": "2026-12-16T15:25:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-16T15:16:16Z"
+  "updated_at": "2026-12-16T15:31:28Z"
 }
