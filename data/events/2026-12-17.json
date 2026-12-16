@@ -300,7 +300,7 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T20:16:17Z",
+      "last_ranked_at": "2026-12-16T20:31:25Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T18:44:54Z",
       "total_article_count": 11,
@@ -367,7 +367,7 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T20:16:17Z",
+      "last_ranked_at": "2026-12-16T20:31:25Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
@@ -375,27 +375,40 @@
       "rank": 20
     },
     "2026-12-17-cb810f8658fcc715dda7": {
-      "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - ABC11 News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnE1N1J0bjRvcE50ZHgyd0pNV3J5dVBUVXc1ZVRpWmFGdGM0S0w0SE94b2NfeW91VzVBT0UtQm5neFFSTEVCZFNiTEpleXRSckJ2U3RJV095X21vVk5hTENsZ0x4bV9mZ3Q5ZVI0UTM0bXhEQUpDUDhHd0dBVFNBeUVyWTZSamRET0c3dy1hbERkXzkwTl9fZnl1aWNKb2M5UzZuMTRSRjNiMjFuQ2tXNQ?oc=5",
-      "summary": "Google says it will let schools using its search tool opt out of AI following a $1B settlement ABC11 News",
+      "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - ABC7 Chicago",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUVFCTkV6cUprV0l1WTBMajkxdXNHeW5ibWJvQ2d6VVBzZF9yQklpc3pHOHhsdld1Z096Y3JFM0VoMmNhMV9RVkdoRmg3TDdPTW82QTBNWXNPTklqZFRYSXRhNkYwVFpZenVCRzRydWVnSXRuMk91b0VoSE1ORGtOaHBmb0N6OFBwRGI5cEtDXzRBZkxQYWc3SXdyekJFdDhrMXplc1ZPcEMwbW5RT2c1bjlUX3pyZzNu?oc=5",
+      "summary": "Google says it will let schools using its search tool opt out of AI following a $1B settlement ABC7 Chicago",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "ABC11 News",
-      "publisher_url": "https://abc11.com",
+      "publisher": "ABC7 Chicago",
+      "publisher_url": "https://abc7chicago.com",
       "country": "US",
-      "published_at": "2026-12-16T19:36:14Z",
+      "published_at": "2026-12-16T19:40:12Z",
       "lang": "en",
-      "t": "Google说,它将让学校使用自己的搜索工具,在1B和解后选择退出AI - ABC11 News",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "Google表示将让学校使用其搜索工具,",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "ABC11 News",
+        "ABC7 Chicago",
         "Audacy",
         "Channel 3000",
         "PBS",
         "Tech Xplore"
       ],
       "articles": [
+        {
+          "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - ABC7 Chicago",
+          "t": "Google表示将让学校使用其搜索工具,",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUVFCTkV6cUprV0l1WTBMajkxdXNHeW5ibWJvQ2d6VVBzZF9yQklpc3pHOHhsdld1Z096Y3JFM0VoMmNhMV9RVkdoRmg3TDdPTW82QTBNWXNPTklqZFRYSXRhNkYwVFpZenVCRzRydWVnSXRuMk91b0VoSE1ORGtOaHBmb0N6OFBwRGI5cEtDXzRBZkxQYWc3SXdyekJFdDhrMXplc1ZPcEMwbW5RT2c1bjlUX3pyZzNu?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7chicago.com",
+          "published_at": "2026-12-16T19:40:12Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Chicago"
+        },
         {
           "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - ABC11 News",
           "t": "Google说,它将让学校使用自己的搜索工具,在1B和解后选择退出AI - ABC11 News",
@@ -460,12 +473,12 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-16T20:16:17Z",
+      "last_ranked_at": "2026-12-16T20:31:25Z",
       "first_published_at": "2026-12-16T17:37:00Z",
-      "latest_published_at": "2026-12-16T19:36:14Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 9
+      "latest_published_at": "2026-12-16T19:40:12Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 7
     },
     "2026-12-17-fb39a9b396a956bae4bc": {
       "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - fox23maine.com",
@@ -566,13 +579,13 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-16T20:16:17Z",
+      "last_ranked_at": "2026-12-16T20:31:25Z",
       "first_published_at": "2026-12-16T19:07:55Z",
       "latest_published_at": "2026-12-16T19:11:16Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 8
     }
   },
-  "updated_at": "2026-12-16T20:16:17Z"
+  "updated_at": "2026-12-16T20:31:25Z"
 }
