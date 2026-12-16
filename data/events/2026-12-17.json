@@ -148,10 +148,9 @@
       "published_at": "2026-12-16T18:44:54Z",
       "lang": "en",
       "t": "四个国家 告AI公司在发布 \" 高风险 \" 模式 -- -- 宽带早餐之前要求采取安全措施",
-      "source_count": 10,
-      "article_count": 10,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
-        "Associated Press",
         "Audacy",
         "Broadband Breakfast",
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
@@ -159,7 +158,6 @@
         "KTVN",
         "The Globe and Mail",
         "The Mercury",
-        "Trentonian",
         "WSMV"
       ],
       "articles": [
@@ -287,12 +285,12 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T19:31:08Z",
+      "last_ranked_at": "2026-12-16T19:46:16Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T18:44:54Z",
       "total_article_count": 10,
       "total_source_count": 10,
-      "rank": 2
+      "rank": 3
     },
     "2026-12-17-7e7561a9ac6d8ba0a7b1": {
       "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker - PBS",
@@ -354,12 +352,12 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-16T19:31:08Z",
+      "last_ranked_at": "2026-12-16T19:46:16Z",
       "first_published_at": "2026-12-16T16:18:27Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-17-cb810f8658fcc715dda7": {
       "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - Tech Xplore",
@@ -434,7 +432,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-16T19:31:08Z",
+      "last_ranked_at": "2026-12-16T19:46:16Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:20:02Z",
       "total_article_count": 4,
@@ -442,5 +440,5 @@
       "rank": 14
     }
   },
-  "updated_at": "2026-12-16T19:31:08Z"
+  "updated_at": "2026-12-16T19:46:16Z"
 }
