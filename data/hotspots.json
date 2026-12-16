@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:31:28Z",
+  "updated_at": "2026-12-16T05:46:15Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -193,7 +193,7 @@
       "id": "2026-12-15-2f128560898c0ee9dbf6",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:01:27Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T12:36:05Z",
       "latest_published_at": "2026-12-15T19:52:30Z",
       "total_article_count": 13,
@@ -351,7 +351,7 @@
       "id": "2026-12-16-a5ce41afe02d38261865",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:16:08Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T15:25:00Z",
       "latest_published_at": "2026-12-15T18:42:14Z",
       "total_article_count": 10,
@@ -470,7 +470,7 @@
       "id": "2026-12-16-639b0cd2610d038feefc",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T00:46:17Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T22:50:53Z",
       "latest_published_at": "2026-12-16T00:48:00Z",
       "total_article_count": 7,
@@ -589,12 +589,118 @@
       "id": "2026-12-16-b7459d3cbc0361ef4dbe",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T22:31:11Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T20:45:13Z",
       "latest_published_at": "2026-12-15T23:59:23Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 4
+    },
+    {
+      "title": "习近平同美国总统特朗普举行会晤 - 求是",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WUGJpaktGUFVIaFo4WV96V1BzcHpxbTBNVDEzUGVoNVZWMmhFTXlhWm8wc2lpVG1Xdlo4ZjExck1VYWVkeWdIakxGdk1DSnoyNkZ0dFRTQ0ZYV2hULVFmYnhJT1JnMVNlTm5PZlFyRk5BZDJsTUlBYkZfdUQ?oc=5",
+      "summary": "习近平同美国总统特朗普举行会晤 求是 特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？ BBC 特朗普为习近平设私人晚宴 持续两个半小时后结束 联合早报 特朗普与习近平越走越近，中美两国却渐行渐远 华尔街日报中文网 习近平出席美国总统特朗普举行的晚宴 光明网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "求是",
+      "publisher_url": "https://www.qstheory.cn",
+      "country": "CN",
+      "published_at": "2026-12-16T02:23:06Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 6,
+      "article_count": 6,
+      "sources": [
+        "中华人民共和国最高人民法院",
+        "中国共产党新闻网",
+        "人民网",
+        "央视网",
+        "新华网",
+        "求是"
+      ],
+      "articles": [
+        {
+          "title": "习近平同美国总统特朗普举行会晤 - 求是",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WUGJpaktGUFVIaFo4WV96V1BzcHpxbTBNVDEzUGVoNVZWMmhFTXlhWm8wc2lpVG1Xdlo4ZjExck1VYWVkeWdIakxGdk1DSnoyNkZ0dFRTQ0ZYV2hULVFmYnhJT1JnMVNlTm5PZlFyRk5BZDJsTUlBYkZfdUQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.qstheory.cn",
+          "published_at": "2026-12-16T02:23:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "求是"
+        },
+        {
+          "title": "习近平同美国总统特朗普举行会晤 - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YNGNHWUNWLVZKWDY4MUctVjh5akZraXNzZi1nQTN1RVFvSmY2UmFoMncxdmdPQUtMV0FycGhDaVQ3eXZNc0hjdEhKbjJ4QmstTHFlUmZQNUdNMWJ6MXEzRDJEZC1TNk9QNUE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-16T00:48:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "新华图讯丨习近平同美国总统特朗普举行会晤 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNk5YRENqVl9UZWpSUWFLTS1LT0NYU212a3hwbWVTVW8wWldlaV81ckdaT1p2WUVRam5PcnJKRFZ3SGpOek5zS0h5aHQ4MmVpYkdqSEUwaEVWVWVJMXFqYndwODgtbTcxZlhPN0lvNTJEU2xJeWRtY2RMUmtwMkhFOHVMSmE3UjZKcUE1N0h3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-16T00:42:19Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "习近平同美国总统特朗普举行会晤 - 中华人民共和国最高人民法院",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ucmZPTWNMdjNFMW9SZUpSbURDdzBTVW0zMHlDeFJ2bldXRUF4Ym9SYzZXRFEwWno2dTRvQVR1Qlp3NUhqbVh4eHFxN28zV0M2Uno4VGEwWWo0VWQtNzdIekJ3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.court.gov.cn",
+          "published_at": "2026-12-16T00:30:03Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中华人民共和国最高人民法院"
+        },
+        {
+          "title": "大国外交进行时丨习近平同美国总统特朗普举行会晤 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tbVJKR1RKM3A0QWJXaGt1d3pfME5ZWG1HSXBCZXlXNEdPb2w4Q1ctS3NLQThtanBKZ0Y4WE5pSF9QQkRMX0ZFVkdOaVB4SHVFRXZ6TEx0SEhkekNveUUwZ2psV1RLZHpieDd0TFVma1luLTVyNDJXRg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-15T23:37:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        },
+        {
+          "title": "习近平同美国总统特朗普举行会晤 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TNDVsNFJodTlwUHlkRFI0NnZMOGhEc1U4c0I1Tld4cFp0X1JVSnJLUnBrLXpOVDdsT1d1T2xCbjVTZ0RsclVZaFdIUVhfWFpHRDBJbkNWT2JDQWJoNnRNajBLTS1JUEJGcTJmRHpmTQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-15T23:28:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        }
+      ],
+      "id": "2026-12-16-838ec0af3ef9e6fc8c0e",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-16T01:31:23Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
+      "first_published_at": "2026-12-15T23:28:00Z",
+      "latest_published_at": "2026-12-16T02:23:06Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     {
       "title": "Activist stages hunger strike outside Anthropic HQ in San Francisco over AI safety concerns - ABC30 Fresno",
@@ -695,12 +801,12 @@
       "id": "2026-12-16-a4b4041bd0d4e7d6be54",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T18:31:28Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T17:28:00Z",
       "latest_published_at": "2026-12-15T17:35:03Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》 - 中国食品药品网",
@@ -801,104 +907,11 @@
       "id": "2026-12-15-63ea5273b11ca7f1d483",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T07:46:21Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T07:01:12Z",
       "latest_published_at": "2026-12-15T08:26:45Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
-    },
-    {
-      "title": "习近平同美国总统特朗普举行会晤 - 中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YNGNHWUNWLVZKWDY4MUctVjh5akZraXNzZi1nQTN1RVFvSmY2UmFoMncxdmdPQUtMV0FycGhDaVQ3eXZNc0hjdEhKbjJ4QmstTHFlUmZQNUdNMWJ6MXEzRDJEZC1TNk9QNUE?oc=5",
-      "summary": "习近平同美国总统特朗普举行会晤 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中国共产党新闻网",
-      "publisher_url": "http://cpc.people.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-16T00:48:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "中华人民共和国最高人民法院",
-        "中国共产党新闻网",
-        "人民网",
-        "央视网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "习近平同美国总统特朗普举行会晤 - 中国共产党新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YNGNHWUNWLVZKWDY4MUctVjh5akZraXNzZi1nQTN1RVFvSmY2UmFoMncxdmdPQUtMV0FycGhDaVQ3eXZNc0hjdEhKbjJ4QmstTHFlUmZQNUdNMWJ6MXEzRDJEZC1TNk9QNUE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://cpc.people.com.cn",
-          "published_at": "2026-12-16T00:48:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国共产党新闻网"
-        },
-        {
-          "title": "新华图讯丨习近平同美国总统特朗普举行会晤 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNk5YRENqVl9UZWpSUWFLTS1LT0NYU212a3hwbWVTVW8wWldlaV81ckdaT1p2WUVRam5PcnJKRFZ3SGpOek5zS0h5aHQ4MmVpYkdqSEUwaEVWVWVJMXFqYndwODgtbTcxZlhPN0lvNTJEU2xJeWRtY2RMUmtwMkhFOHVMSmE3UjZKcUE1N0h3?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-16T00:42:19Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "习近平同美国总统特朗普举行会晤 - 中华人民共和国最高人民法院",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ucmZPTWNMdjNFMW9SZUpSbURDdzBTVW0zMHlDeFJ2bldXRUF4Ym9SYzZXRFEwWno2dTRvQVR1Qlp3NUhqbVh4eHFxN28zV0M2Uno4VGEwWWo0VWQtNzdIekJ3?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.court.gov.cn",
-          "published_at": "2026-12-16T00:30:03Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中华人民共和国最高人民法院"
-        },
-        {
-          "title": "大国外交进行时丨习近平同美国总统特朗普举行会晤 - 央视网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tbVJKR1RKM3A0QWJXaGt1d3pfME5ZWG1HSXBCZXlXNEdPb2w4Q1ctS3NLQThtanBKZ0Y4WE5pSF9QQkRMX0ZFVkdOaVB4SHVFRXZ6TEx0SEhkekNveUUwZ2psV1RLZHpieDd0TFVma1luLTVyNDJXRg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.cctv.com",
-          "published_at": "2026-12-15T23:37:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "央视网"
-        },
-        {
-          "title": "习近平同美国总统特朗普举行会晤 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TNDVsNFJodTlwUHlkRFI0NnZMOGhEc1U4c0I1Tld4cFp0X1JVSnJLUnBrLXpOVDdsT1d1T2xCbjVTZ0RsclVZaFdIUVhfWFpHRDBJbkNWT2JDQWJoNnRNajBLTS1JUEJGcTJmRHpmTQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://politics.people.com.cn",
-          "published_at": "2026-12-15T23:28:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
-        }
-      ],
-      "id": "2026-12-16-838ec0af3ef9e6fc8c0e",
-      "detail_path": "data/events/2026-12-16.json",
-      "first_seen_at": "2026-12-16T01:31:23Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
-      "first_published_at": "2026-12-15T23:28:00Z",
-      "latest_published_at": "2026-12-16T00:48:00Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
       "rank": 7
     },
     {
@@ -986,12 +999,92 @@
       "id": "2026-12-16-8215a381383c4c5584bd",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T21:57:00Z",
       "latest_published_at": "2026-12-16T01:29:25Z",
       "total_article_count": 5,
       "total_source_count": 4,
       "rank": 8
+    },
+    {
+      "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - Indianapolis Business Journal",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY29nNUlGSjBiQnprMzl2R1JFUEpnZ0FPTnFVUTdhWmlQQ2hVa0ltNGI1Q2NzM21wZnZVNm83YzFMVFRDYjF5WEM2M0R1SWRDMlE5TW15cGt3Y1pGVnY3dTVFWHZfRnNicEc5TmZhdkdQTjFtdjNNZHE4OWNBMlFvQU1JZ1ZmUHJtY3h4em4zMC15MGY3anpNaHBwTFZiTDBMZDJjdkJWQURndEF0TXJPV3MtR0x6Mm14UTRZUGw0VTEtZS1aQm1lY2JRc0VGUHBHQktJcWh1Wmk2LTFSZTVhZ2JsZ3BObjdYSjBEZDVZOC1QMXU2?oc=5",
+      "summary": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation Indianapolis Business Journal",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Indianapolis Business Journal",
+      "publisher_url": "https://www.ibj.com",
+      "country": "US",
+      "published_at": "2026-12-16T05:19:10Z",
+      "lang": "en",
+      "t": "特朗普表示自己对AI Dearrail会谈持开放态度,",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Indianapolis Business Journal",
+        "KRMG",
+        "Santa Fe New Mexican",
+        "Sun Sentinel"
+      ],
+      "articles": [
+        {
+          "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - Indianapolis Business Journal",
+          "t": "特朗普表示自己对AI Dearrail会谈持开放态度,",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY29nNUlGSjBiQnprMzl2R1JFUEpnZ0FPTnFVUTdhWmlQQ2hVa0ltNGI1Q2NzM21wZnZVNm83YzFMVFRDYjF5WEM2M0R1SWRDMlE5TW15cGt3Y1pGVnY3dTVFWHZfRnNicEc5TmZhdkdQTjFtdjNNZHE4OWNBMlFvQU1JZ1ZmUHJtY3h4em4zMC15MGY3anpNaHBwTFZiTDBMZDJjdkJWQURndEF0TXJPV3MtR0x6Mm14UTRZUGw0VTEtZS1aQm1lY2JRc0VGUHBHQktJcWh1Wmk2LTFSZTVhZ2JsZ3BObjdYSjBEZDVZOC1QMXU2?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ibj.com",
+          "published_at": "2026-12-16T05:19:10Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Indianapolis Business Journal"
+        },
+        {
+          "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - Santa Fe New Mexican",
+          "t": "特朗普表示他愿意接受AI的守护者会谈,",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVjB1M21OZHdPVG1hMGt3T3lUeFhfcHEzaDNmc1NPZ3V0cl9CYU9mUE52NHRsZGZRWDl0MzgwU19hQnZ1c2ttODZLbUJBLTV0MFJOQ0Vld0VEUGQtWjlLOXZaM0xhNFRpVDNMT3lKZk5Wd21IeHVncWMxLURDN2FCa1R5V3NpMFE3OTJQc0NiY1duUXlKN0dmT0ROdG90cnFGeU1tSHVsbE5oZTdieHJGYTZ6QnV2RWVpUVp4T3V4N29yWE1hWXhxN25FbHVrTDJ2RGRwRFNUNjI1Wk9ScEFKek41S0dxeWEyaDlBNUZudS1TRXVVeV95blh4amxZTTdzTVNrYlJJeVhTajhU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.santafenewmexican.com",
+          "published_at": "2026-12-16T00:40:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Santa Fe New Mexican"
+        },
+        {
+          "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - KRMG",
+          "t": "特朗普表示自己对AI guardrail会谈持开放态度,",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTFFNX0hZQTl6SzF5MmRfY1Q1VEw1ajZmUGhiZk5kcXg0Zm9LT0xXOFBSQU0xb3p4dHRpZ3l1TDVjTzQxVHA2YTBMb0R1THhuNG1ocGcxQjdtNXNoOUUwQXBmWXBqS1V4azhUcFdXejdFTWk5b3VhOHBwNlJJa1BReFVucTZyaFpLU040QWFFUHB1RTF3Q05nUUdMcXFrUUVLQmMyQTB6a0FIWFZnR2ZmSDkwTW9HNHgw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://krmg.com",
+          "published_at": "2026-12-15T21:15:53Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KRMG"
+        },
+        {
+          "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - Sun Sentinel",
+          "t": "特朗普表示自己对AI Dearrail会谈持开放态度,",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQm1jY0RwMDhUU3I4ek1UYWJ4UEdHM2kwYXZIX2Z2X0h1eExpTS1SLTdWSnQ4LVZDOF8xOVl4a1FMWDJWazdPQ2pibEZXbm9KaTBfdEstN1BpejJyN2d6VFdxWjc3WUZwaVNobDAza1BQTGFTMGxRNTY5eUNRTTN5ZUZiVG5pMHJ0RWFWUmNMV2h3b3ZvRFduVmhPNVVYTkliQlliNzNfSWM2QkNlRS1SN2FzUDlvTldTS3p1cDFvRlFkZzZMV1B5YXdiMA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.sun-sentinel.com",
+          "published_at": "2026-12-15T21:01:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Sun Sentinel"
+        }
+      ],
+      "id": "2026-12-16-4a3fd3c04daf81e5d79c",
+      "detail_path": "data/events/2026-12-16.json",
+      "first_seen_at": "2026-12-16T03:07:21Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
+      "first_published_at": "2026-12-15T21:01:05Z",
+      "latest_published_at": "2026-12-16T05:19:10Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
     },
     {
       "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲 - 中国经济网",
@@ -1066,12 +1159,12 @@
       "id": "2026-12-16-f7e881d45dcb8cb16228",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:16:13Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T11:57:18Z",
       "latest_published_at": "2026-12-16T03:13:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "“无理且敌对” 古巴强烈谴责哥伦比亚宣布与古断交 - 重庆日报",
@@ -1146,12 +1239,12 @@
       "id": "2026-12-16-581299a211fc1369c13b",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T04:46:05Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T22:02:04Z",
       "latest_published_at": "2026-12-16T00:53:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "国际油价15日下跌 - 中证网",
@@ -1226,12 +1319,12 @@
       "id": "2026-12-16-23290e5b2094bcba653a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T02:01:29Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T21:26:21Z",
       "latest_published_at": "2026-12-15T23:07:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic - The Globe and Mail",
@@ -1306,12 +1399,12 @@
       "id": "2026-12-16-ac013c69869aea1cf32c",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T01:46:10Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T21:32:01Z",
       "latest_published_at": "2026-12-15T21:59:47Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "The Lattice Cycle, a Trilogy About Life With AI, Concludes December 15 - Florida Today",
@@ -1386,12 +1479,12 @@
       "id": "2026-12-15-56977ec05178f2fff72e",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T15:16:23Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T12:45:12Z",
       "latest_published_at": "2026-12-15T13:25:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "From filet mignon to AI: Trump mixes diplomacy and business at G20 summit - Scripps News",
@@ -1466,12 +1559,12 @@
       "id": "2026-12-15-55977a984f0a5a7b6f1e",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:46:15Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T12:36:05Z",
       "latest_published_at": "2026-12-15T12:39:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Retired Air Force Intelligence Officer and AI Educator Rick Samara Welcomes a National Push to Make AI Accessible - El Paso Times",
@@ -1546,12 +1639,12 @@
       "id": "2026-12-15-febd6e7eec7f3065d488",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T14:01:27Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T11:22:06Z",
       "latest_published_at": "2026-12-15T11:38:21Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "2026贺岁档总票房破8亿 - 央视网",
@@ -1626,12 +1719,12 @@
       "id": "2026-12-15-b950a04269e21c72e700",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T13:01:23Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T10:42:52Z",
       "latest_published_at": "2026-12-15T11:13:12Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "30.8% of Berkshire Hathaway's $342 Billion Portfolio Is Parked in 2 Artificial Intelligence (AI) Stocks - The Globe and Mail",
@@ -1706,12 +1799,12 @@
       "id": "2026-12-15-90092d2c395aec21235a",
       "detail_path": "data/events/2026-12-15.json",
       "first_seen_at": "2026-12-15T12:01:32Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T10:19:02Z",
       "latest_published_at": "2026-12-15T10:57:12Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report - The Hindu",
@@ -1773,12 +1866,12 @@
       "id": "2026-12-16-c3b5e443cc4aca855cbd",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T04:16:15Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-16T01:41:00Z",
       "latest_published_at": "2026-12-16T02:10:46Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "并购重组未获通过 海南矿业萤石拓展计划折戟 - 央广财经",
@@ -1840,76 +1933,9 @@
       "id": "2026-12-16-8e38d0611234b97dee18",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T03:07:21Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
+      "last_ranked_at": "2026-12-16T05:46:15Z",
       "first_published_at": "2026-12-15T14:33:00Z",
       "latest_published_at": "2026-12-16T01:46:38Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动--国际 - 人民网",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoZ3ZhZlZSWFFTMUxZdVMzbi1tLTNoTThPdjdBb1lSRnIxZUlFUEZqVU9YSzNyTjBhOXEtS013Tm5yOVhLdHJ0MU1RNnNESE1jWW9yaEg3SkItRDlMcjljd0hQY1lQQ0tDMk5J?oc=5",
-      "summary": "俄乌在白俄罗斯启动迄今规模最大的换俘行动--国际 人民网 俄乌启动冲突以来最大规模战俘交换，泽连斯基发文 凤凰网 俄乌在白俄罗斯启动迄今规模最大的换俘行动 中国经济网 俄罗斯与乌克兰将交换3404名战俘，为战争以来规模最大的一次交换 美国之音 俄乌启动大规模换俘 双方各释500人 RFI",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "人民网",
-      "publisher_url": "http://world.people.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-16T00:40:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "人民网",
-        "新华网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动--国际 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoZ3ZhZlZSWFFTMUxZdVMzbi1tLTNoTThPdjdBb1lSRnIxZUlFUEZqVU9YSzNyTjBhOXEtS013Tm5yOVhLdHJ0MU1RNnNESE1jWW9yaEg3SkItRDlMcjljd0hQY1lQQ0tDMk5J?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://world.people.com.cn",
-          "published_at": "2026-12-16T00:40:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
-        },
-        {
-          "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzVtbTl2cEUtNm5iQnpRbEJ4dXJ5WmRMWHF5RV9FdFd4RmNvdnAzMzB4NWZZOVA2US1aY0k2SWUxQUwxM29yOXNfdEZ6TTY5WTg3ZGFNRTZEY203SVlIWE1IZmtyQzNXZHAyQ1RJbVRpYXB4MUoxUDFDN0VxT2ZBLVhkN2UzTW9jTGNETjNlNlE0eEtlSnMwZ2R3?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-15T19:59:10Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "俄乌在白俄罗斯启动迄今规模最大的换俘行动 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91UlE0Q2djODZwWTFzeTZaUng2aldMZXJoZWsxTUl5bzFIc3MwTFl3OUJZNHBqczBxeEVPWDhzOThoeTJXS3RDRkZKLU5KY1NaRUhzYWZPYUNDVFRQTTRaOWdxdlFXWTJQejUwcmhFVUs3SmFnV2lpYU1Tdk9vZw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.xinhuanet.com",
-          "published_at": "2026-12-15T16:00:53Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-16-266b51e721f0fae63856",
-      "detail_path": "data/events/2026-12-16.json",
-      "first_seen_at": "2026-12-16T02:31:28Z",
-      "last_ranked_at": "2026-12-16T05:31:28Z",
-      "first_published_at": "2026-12-15T16:00:53Z",
-      "latest_published_at": "2026-12-16T00:40:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
