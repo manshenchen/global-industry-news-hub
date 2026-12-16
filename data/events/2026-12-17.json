@@ -62,7 +62,7 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-16T18:01:16Z",
+      "last_ranked_at": "2026-12-16T18:16:10Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
@@ -135,7 +135,87 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-17-1f32f62d5d8e228cb797": {
+      "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdU04OWVwZnpqMDhOeXV1SnB4UWJ0bWJCZjR5UnlRLUVUT3dsLW5kM2hhVkQ5Q0xqQlpuQXhIbVl6a0FWUE9VUEh5bVluWk4xY01kUGNHeXc3Y3BKX3lYVmZLMl9EY3JiM2ZidHNxdnE0U1Q3RUZfeGZmZV95aWIzdy0yYllCdlJ0U1ZzMzAzUTZzNmtYV1JXN3hHc0V0MENOc0NjMmhGMnhaNHVTWVZ6QXFqM2JKTEszOFgyTEZWWEtxaGEtSWtLdjl5YTB6NTlITFpDVjVUdkJld1VoUjVMMTR5OHM4dzFjYUFZU1lMU2FfcW95ek1uNDJMM1FzYkdEM0pLTnpFUQ?oc=5",
+      "summary": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-16T16:49:06Z",
+      "lang": "en",
+      "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----环球邮报",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Associated Press",
+        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+        "KTBS 3",
+        "The Globe and Mail"
+      ],
+      "articles": [
+        {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - The Globe and Mail",
+          "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----环球邮报",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdU04OWVwZnpqMDhOeXV1SnB4UWJ0bWJCZjR5UnlRLUVUT3dsLW5kM2hhVkQ5Q0xqQlpuQXhIbVl6a0FWUE9VUEh5bVluWk4xY01kUGNHeXc3Y3BKX3lYVmZLMl9EY3JiM2ZidHNxdnE0U1Q3RUZfeGZmZV95aWIzdy0yYllCdlJ0U1ZzMzAzUTZzNmtYV1JXN3hHc0V0MENOc0NjMmhGMnhaNHVTWVZ6QXFqM2JKTEszOFgyTEZWWEtxaGEtSWtLdjl5YTB6NTlITFpDVjVUdkJld1VoUjVMMTR5OHM4dzFjYUFZU1lMU2FfcW95ek1uNDJMM1FzYkdEM0pLTnpFUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-16T16:49:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - KTBS 3",
+          "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型之前要求采取安全措施----KTBS 3",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaHExSXNQWHNmOExRUm5NU0JKOWVxMURjbVBzem1DX3hSd3p4elIzLVBpYU5HU0lNbGVpMlA2RWR1SXJWQV9waDlfMjhMNWpnOW9XNU5hTHQxTlNsOUlRbjVwMmJLdE41V3NGc0hJaDhPVGNDbnVwWUZWSzZQWDROVzhpVE1CUldnNFo5Y3VxTkphX3NmNEx5cWJiN2REQnQ0WHlGbHZkY3pmRG1yaFh5RHdWX1A1SDM5ekVkTzhyZjBnMmdxeW1iNGVvZ0t6cFNoeXM2VkxRblBGYzlmejFIbEgzb1lPNTR4V0dpbW9GYWpzckkwWVFXNFBLWWZxQmlTbTh6ZERB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ktbs.com",
+          "published_at": "2026-12-16T16:42:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KTBS 3"
+        },
+        {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News",
+          "t": "四个州起诉AI公司在发布\"高风险\"模型前要求安全措施 - AP新闻",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://apnews.com",
+          "published_at": "2026-12-16T16:42:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Associated Press"
+        },
+        {
+          "title": "Four states sue AI companies seeking more safety measures before ‘high-risk AI’ is released - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+          "t": "四个州起诉AI公司寻求更多安全措施,",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM05PemJXSmZPY1ZPNm5wMkxjZzBCZlVTNThvWVVCQnA0MHFtaC1SQWpfTjItazU2OTlUYnk3R2lzRFhfbTZRZnlGWi1WS3cxcEZEaFZ1MjA2RVRIVUxrTHZUdDlkMFlaQkw2RzJSSk5lNUhxam1LTG5CaW5pT09hT25ZRUM5NlJxTElmT3FUeVNpcDdtQlp4RHFJMHVRbFhoWTR5cXd0cUVDX29tMHl6SjJlWjh4ZW5xTHQyc0g5R0Q0ZjlsaHdaa00xVVV1Q3pRajNUc1BOUdIB1wFBVV95cUxQM05PemJXSmZPY1ZPNm5wMkxjZzBCZlVTNThvWVVCQnA0MHFtaC1SQWpfTjItazU2OTlUYnk3R2lzRFhfbTZRZnlGWi1WS3cxcEZEaFZ1MjA2RVRIVUxrTHZUdDlkMFlaQkw2RzJSSk5lNUhxam1LTG5CaW5pT09hT25ZRUM5NlJxTElmT3FUeVNpcDdtQlp4RHFJMHVRbFhoWTR5cXd0cUVDX29tMHl6SjJlWjh4ZW5xTHQyc0g5R0Q0ZjlsaHdaa00xVVV1Q3pRajNUc1BOUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.1011now.com",
+          "published_at": "2026-12-16T16:00:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE"
+        }
+      ],
+      "id": "2026-12-17-1f32f62d5d8e228cb797",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-16T18:16:10Z",
+      "last_ranked_at": "2026-12-16T18:16:10Z",
+      "first_published_at": "2026-12-16T16:00:05Z",
+      "latest_published_at": "2026-12-16T16:49:06Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-16T18:01:16Z"
+  "updated_at": "2026-12-16T18:16:10Z"
 }
