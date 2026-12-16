@@ -62,7 +62,7 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-16T18:31:24Z",
+      "last_ranked_at": "2026-12-16T18:46:15Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
@@ -137,25 +137,39 @@
       "rank": 20
     },
     "2026-12-17-1f32f62d5d8e228cb797": {
-      "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdU04OWVwZnpqMDhOeXV1SnB4UWJ0bWJCZjR5UnlRLUVUT3dsLW5kM2hhVkQ5Q0xqQlpuQXhIbVl6a0FWUE9VUEh5bVluWk4xY01kUGNHeXc3Y3BKX3lYVmZLMl9EY3JiM2ZidHNxdnE0U1Q3RUZfeGZmZV95aWIzdy0yYllCdlJ0U1ZzMzAzUTZzNmtYV1JXN3hHc0V0MENOc0NjMmhGMnhaNHVTWVZ6QXFqM2JKTEszOFgyTEZWWEtxaGEtSWtLdjl5YTB6NTlITFpDVjVUdkJld1VoUjVMMTR5OHM4dzFjYUFZU1lMU2FfcW95ek1uNDJMM1FzYkdEM0pLTnpFUQ?oc=5",
-      "summary": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models The Globe and Mail",
+      "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - Trentonian",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsanRPWFprbXUydnplQVhiTGVFaHRkLThNejlKMi1CUnVNdGtmcnZKdGlQSFl6QlNyTEM1VkI0OVJDVTBhaFZXb0xXQXNaa0ZpQTdrN0VfT3VXWVJ4aEhWOFp1NkpBZGJvMmJodFlneUhXQ1YzSWt0TmpnVQ?oc=5",
+      "summary": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models Trentonian",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Globe and Mail",
-      "publisher_url": "https://www.theglobeandmail.com",
+      "publisher": "Trentonian",
+      "publisher_url": "https://www.trentonian.com",
       "country": "US",
-      "published_at": "2026-12-16T16:49:06Z",
+      "published_at": "2026-12-16T17:21:31Z",
       "lang": "en",
-      "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----环球邮报",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----Trentonian",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "Associated Press",
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KTBS 3",
-        "The Globe and Mail"
+        "The Globe and Mail",
+        "Trentonian"
       ],
       "articles": [
+        {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - Trentonian",
+          "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----Trentonian",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsanRPWFprbXUydnplQVhiTGVFaHRkLThNejlKMi1CUnVNdGtmcnZKdGlQSFl6QlNyTEM1VkI0OVJDVTBhaFZXb0xXQXNaa0ZpQTdrN0VfT3VXWVJ4aEhWOFp1NkpBZGJvMmJodFlneUhXQ1YzSWt0TmpnVQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.trentonian.com",
+          "published_at": "2026-12-16T17:21:31Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Trentonian"
+        },
         {
           "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - The Globe and Mail",
           "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----环球邮报",
@@ -208,13 +222,13 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-16T18:31:24Z",
+      "last_ranked_at": "2026-12-16T18:46:15Z",
       "first_published_at": "2026-12-16T16:00:05Z",
-      "latest_published_at": "2026-12-16T16:49:06Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 18
+      "latest_published_at": "2026-12-16T17:21:31Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     }
   },
-  "updated_at": "2026-12-16T18:31:24Z"
+  "updated_at": "2026-12-16T18:46:15Z"
 }
