@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:26:02Z",
+  "updated_at": "2026-12-17T15:31:24Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -267,7 +267,7 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:43:22Z",
       "total_article_count": 19,
@@ -451,7 +451,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-17T01:54:34Z",
       "total_article_count": 12,
@@ -596,12 +596,105 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
       "total_source_count": 9,
       "rank": 3
+    },
+    {
+      "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNDE1RjJvRTg3X3I4dVQ0UVBfSXdvVWpoaUNOeExBN0VLelA5WkNnMk9USjdoN1ZCOHg4aEVkNXpfaTNoV2ZHRjFzd2pNMEwzQkU3NnItVXdXQ3BCWEd0eDBOZTlHYTF2M1FZcmVYT0RqSDNWY1Z0MW9MUGtPUWpqd2ZxVEJBc2wyUnMwQ1Y5b21qd1ZWRDlKUmg4RWthNzN3V2piWDhHWmdIeWpTejVaaVpGYnhRY1lRVXVLbkM1bVVmTzQ?oc=5",
+      "summary": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry The Detroit News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Detroit News",
+      "publisher_url": "https://www.detroitnews.com",
+      "country": "US",
+      "published_at": "2026-12-17T13:27:23Z",
+      "lang": "en",
+      "t": "Q2i Wins 2026全球AI悬疑与重返创新奖-底特律新闻",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "Bergen Record",
+        "Democrat and Chronicle",
+        "Florida Today",
+        "The Columbus Dispatch",
+        "The Detroit News"
+      ],
+      "articles": [
+        {
+          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - The Detroit News",
+          "t": "Q2i Wins 2026全球AI悬疑与重返创新奖-底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNDE1RjJvRTg3X3I4dVQ0UVBfSXdvVWpoaUNOeExBN0VLelA5WkNnMk9USjdoN1ZCOHg4aEVkNXpfaTNoV2ZHRjFzd2pNMEwzQkU3NnItVXdXQ3BCWEd0eDBOZTlHYTF2M1FZcmVYT0RqSDNWY1Z0MW9MUGtPUWpqd2ZxVEJBc2wyUnMwQ1Y5b21qd1ZWRDlKUmg4RWthNzN3V2piWDhHWmdIeWpTejVaaVpGYnhRY1lRVXVLbkM1bVVmTzQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-17T13:27:23Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - Democrat and Chronicle",
+          "t": "Q2i Wins 2026全球AI感化与再入创新奖 - 民主党与纪事",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHB2RDIyajNMQ1A3SVRmcjNaRDJUdkxhOXZKb3F4RlhkRllFZnJkT0d4NUZXZjg4b21kTEx4U2Jkemd6UjF3UTVReTJhWk55Q1FZOXhUZFAxVFBhMEU1OE1tcEROWXZOLUgxT2ZlY3NUakxuTE5Zc2t4dkYxcHhWSVZSZTZVbGMycTJJbjV1LWFOeG5uR2xfSW84RXdQLVVfQzdJMWhNNFZqTDBCV0RpYjNCR3ZpSTh2cG1FNW9CXzZyWTNka0JEZk5jMm9jdmc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.democratandchronicle.com",
+          "published_at": "2026-12-17T13:24:43Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Democrat and Chronicle"
+        },
+        {
+          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - Florida Today",
+          "t": "Q2i Wins 2026全球AI悬疑与重返创新奖-今日佛罗里达",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORUV5SE9KVVQ4b0xDcDd3VWZWQmpFMmFNUkktTUpBaWxtR3FhaEdGN0xFcGl5cFZ2UmxSNVRFMVRkRExiNV9lVFAzc3RpaHhDZERZYzhSMnRYcGhjOElqRHhZRnRwTFdpZXZZU2ZsV0ttWnlITFN6TDFFaDQwQ0VlWUY2WXpBVnN1OExWOGJjUkJiYmV2bUkxdE1LbWJwWXZrS2RUQ1BaZU9xT1Ffa3A0X2ozZms4WndxQVV2bnhtSVpvall2?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.floridatoday.com",
+          "published_at": "2026-12-17T13:20:52Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Florida Today"
+        },
+        {
+          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - The Columbus Dispatch",
+          "t": "Q2i Wins 2026全球感化与再入创新奖 - 哥伦布调度",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3dLVzEwQVByTmM2b3RFZE0tZ05DUkUtVVhrVTJZamRibWJlUUpQU1J5SEtLSGE2Y09tdW9zckFjY1RuY0VWTVAxUHNEekViUTJOQklCS2pTQzVTV05qbC1TQ0U4N01PakdmNGNCaGhlYXZWejlLTk5YcFZWSnItNHpkemt2RmdvdkdFaTh2VU9aOWVxeTlFTEQwOHNzQV9uZVZmVEhLZ3Zmd2tqTDd3LS1VUzN3R1lLa0dONVBYVQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dispatch.com",
+          "published_at": "2026-12-17T13:20:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Columbus Dispatch"
+        },
+        {
+          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - Bergen Record",
+          "t": "Q2i Wins 2026\"全球AI\"缓刑和再入境创新奖-卑尔根唱片",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd2phbXNta0dMSndzQ284c3lRS0JIRmlQbW1acXZKSEZBdkpBeFl1VXJERHBSUGZGQ0hfVkdSLVZDUFNGRFBEendzRVRPeG1YYmdQRXdaeFVrM3FCNTVRS1dzcW11QnVoZXgxc05keUg0T1lnLWtrWi1Db2ltOEJKeUdTU2ZqNlBrWlZDdm4xQ19vR0gxRW51by14MVVoNnFkTlpqTmVkRG42VnhaWEg4MDhmUlhZTFliT3RGRC1kdDZMNzA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.northjersey.com",
+          "published_at": "2026-12-17T13:15:58Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bergen Record"
+        }
+      ],
+      "id": "2026-12-17-ba9b4ee0056cee79f107",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-17T15:16:23Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
+      "first_published_at": "2026-12-17T13:15:58Z",
+      "latest_published_at": "2026-12-17T13:27:23Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 4
     },
     {
       "title": "三大政策性银行 集体发声 - 新浪财经_金融信息服务商",
@@ -689,91 +782,11 @@
       "id": "2026-12-17-37150c991ca888afd13d",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T08:01:45Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-16T22:19:00Z",
       "latest_published_at": "2026-12-17T01:12:44Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
-    },
-    {
-      "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - Democrat and Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHB2RDIyajNMQ1A3SVRmcjNaRDJUdkxhOXZKb3F4RlhkRllFZnJkT0d4NUZXZjg4b21kTEx4U2Jkemd6UjF3UTVReTJhWk55Q1FZOXhUZFAxVFBhMEU1OE1tcEROWXZOLUgxT2ZlY3NUakxuTE5Zc2t4dkYxcHhWSVZSZTZVbGMycTJJbjV1LWFOeG5uR2xfSW84RXdQLVVfQzdJMWhNNFZqTDBCV0RpYjNCR3ZpSTh2cG1FNW9CXzZyWTNka0JEZk5jMm9jdmc?oc=5",
-      "summary": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry Democrat and Chronicle",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Democrat and Chronicle",
-      "publisher_url": "https://www.democratandchronicle.com",
-      "country": "US",
-      "published_at": "2026-12-17T13:24:43Z",
-      "lang": "en",
-      "t": "Q2i Wins 2026全球AI感化与再入创新奖 - 民主党与纪事",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "Bergen Record",
-        "Democrat and Chronicle",
-        "Florida Today",
-        "The Columbus Dispatch"
-      ],
-      "articles": [
-        {
-          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - Democrat and Chronicle",
-          "t": "Q2i Wins 2026全球AI感化与再入创新奖 - 民主党与纪事",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHB2RDIyajNMQ1A3SVRmcjNaRDJUdkxhOXZKb3F4RlhkRllFZnJkT0d4NUZXZjg4b21kTEx4U2Jkemd6UjF3UTVReTJhWk55Q1FZOXhUZFAxVFBhMEU1OE1tcEROWXZOLUgxT2ZlY3NUakxuTE5Zc2t4dkYxcHhWSVZSZTZVbGMycTJJbjV1LWFOeG5uR2xfSW84RXdQLVVfQzdJMWhNNFZqTDBCV0RpYjNCR3ZpSTh2cG1FNW9CXzZyWTNka0JEZk5jMm9jdmc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.democratandchronicle.com",
-          "published_at": "2026-12-17T13:24:43Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Democrat and Chronicle"
-        },
-        {
-          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - Florida Today",
-          "t": "Q2i Wins 2026全球AI悬疑与重返创新奖-今日佛罗里达",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORUV5SE9KVVQ4b0xDcDd3VWZWQmpFMmFNUkktTUpBaWxtR3FhaEdGN0xFcGl5cFZ2UmxSNVRFMVRkRExiNV9lVFAzc3RpaHhDZERZYzhSMnRYcGhjOElqRHhZRnRwTFdpZXZZU2ZsV0ttWnlITFN6TDFFaDQwQ0VlWUY2WXpBVnN1OExWOGJjUkJiYmV2bUkxdE1LbWJwWXZrS2RUQ1BaZU9xT1Ffa3A0X2ozZms4WndxQVV2bnhtSVpvall2?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.floridatoday.com",
-          "published_at": "2026-12-17T13:20:52Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Florida Today"
-        },
-        {
-          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - The Columbus Dispatch",
-          "t": "Q2i Wins 2026全球感化与再入创新奖 - 哥伦布调度",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3dLVzEwQVByTmM2b3RFZE0tZ05DUkUtVVhrVTJZamRibWJlUUpQU1J5SEtLSGE2Y09tdW9zckFjY1RuY0VWTVAxUHNEekViUTJOQklCS2pTQzVTV05qbC1TQ0U4N01PakdmNGNCaGhlYXZWejlLTk5YcFZWSnItNHpkemt2RmdvdkdFaTh2VU9aOWVxeTlFTEQwOHNzQV9uZVZmVEhLZ3Zmd2tqTDd3LS1VUzN3R1lLa0dONVBYVQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.dispatch.com",
-          "published_at": "2026-12-17T13:20:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Columbus Dispatch"
-        },
-        {
-          "title": "Q2i Wins 2026 Global AI Award for Innovation in Probation and Reentry - Bergen Record",
-          "t": "Q2i Wins 2026\"全球AI\"缓刑和再入境创新奖-卑尔根唱片",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd2phbXNta0dMSndzQ284c3lRS0JIRmlQbW1acXZKSEZBdkpBeFl1VXJERHBSUGZGQ0hfVkdSLVZDUFNGRFBEendzRVRPeG1YYmdQRXdaeFVrM3FCNTVRS1dzcW11QnVoZXgxc05keUg0T1lnLWtrWi1Db2ltOEJKeUdTU2ZqNlBrWlZDdm4xQ19vR0gxRW51by14MVVoNnFkTlpqTmVkRG42VnhaWEg4MDhmUlhZTFliT3RGRC1kdDZMNzA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.northjersey.com",
-          "published_at": "2026-12-17T13:15:58Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bergen Record"
-        }
-      ],
-      "id": "2026-12-17-ba9b4ee0056cee79f107",
-      "detail_path": "data/events/2026-12-17.json",
-      "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
-      "first_published_at": "2026-12-17T13:15:58Z",
-      "latest_published_at": "2026-12-17T13:24:43Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
       "rank": 5
     },
     {
@@ -849,7 +862,7 @@
       "id": "2026-12-17-c996ca6e45648e35d139",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T07:52:02Z",
       "latest_published_at": "2026-12-17T09:08:00Z",
       "total_article_count": 4,
@@ -953,116 +966,12 @@
       "id": "2026-12-17-d0c5b0cb503114e6b5f1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T01:31:13Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-16T15:01:41Z",
       "latest_published_at": "2026-12-17T06:40:00Z",
       "total_article_count": 6,
       "total_source_count": 5,
       "rank": 7
-    },
-    {
-      "title": "河合郁人さん専属契約解除 「重大なコンプライアンス違反が確認された」 - テレ朝NEWS",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EUF9kYnlvVkVGSkZnWm1hYnZEdHdncmVjaUV0YTF4Q3JWQ2VUQ3ZxSENUU0VLamhXTEVFZDlpNGlXaGJLV25xYVplWGFVOVhKeEZwQldtOW05S1FpS0hrTndvQTQzaGFCRGZBRnV2MTQ?oc=5",
-      "summary": "河合郁人さん専属契約解除 「重大なコンプライアンス違反が確認された」 テレ朝NEWS テレ玉、重大コンプラ違反で契約解除の河合郁人、西武応援番組MCとして出演は「対応検討中」 日刊スポーツ STARTO社から契約解除の河合郁人、発表7時間前にはブログ更新…ネットも困惑「何をやった」の声（ENCOUNT） Yahoo!ニュース 【 河合郁人 】「重大なコンプライアンス違反が確認された」STARTO社が専属契約解除（発表全文） TBS NEWS DIG タレントの河合郁人さんとの専属契約解除、STARTO社が発表 「重大なコンプライアンス違反確認」 テレ朝N",
-      "source": "Google News 日本",
-      "category": "头条",
-      "publisher": "テレ朝NEWS",
-      "publisher_url": "https://news.tv-asahi.co.jp",
-      "country": "JP",
-      "published_at": "2026-12-17T03:51:31Z",
-      "lang": "ja",
-      "t": "(原始内容存档于2017-05-21). Ikuto Kawai独家合同\"QQ严重违规\"-遥测.",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "TBS NEWS DIG",
-        "テレ朝NEWS",
-        "日テレNEWS NNN",
-        "読売新聞"
-      ],
-      "articles": [
-        {
-          "title": "河合郁人さん専属契約解除 「重大なコンプライアンス違反が確認された」 - テレ朝NEWS",
-          "t": "(原始内容存档于2017-05-21). Ikuto Kawai独家合同\"QQ严重违规\"-遥测.",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EUF9kYnlvVkVGSkZnWm1hYnZEdHdncmVjaUV0YTF4Q3JWQ2VUQ3ZxSENUU0VLamhXTEVFZDlpNGlXaGJLV25xYVplWGFVOVhKeEZwQldtOW05S1FpS0hrTndvQTQzaGFCRGZBRnV2MTQ?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://news.tv-asahi.co.jp",
-          "published_at": "2026-12-17T03:51:31Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "テレ朝NEWS"
-        },
-        {
-          "title": "【 河合郁人 】「重大なコンプライアンス違反が確認された」STARTO社が専属契約解除（発表全文） - TBS NEWS DIG",
-          "t": "版权所有 TBS NEWS DIG 所有权利保留。",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUanRvaVg4OWFjUGdMUUI1eDR4Zzh1SEdUcHFiamZrR2w2Z1d5YTZ0cG5NdGRGalEwZzJfdFpXRG42UEZIWkx2cEkwTGMwVVZud0J6MXlQRQ?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://newsdig.tbs.co.jp",
-          "published_at": "2026-12-17T03:11:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "TBS NEWS DIG"
-        },
-        {
-          "title": "タレントの河合郁人さんの専属契約解除、「重大なコンプライアンス違反」で…「Ａ．Ｂ．Ｃ―Ｚ」元メンバー - 読売新聞",
-          "t": "Ikuto Kawai的独家合同被取消, \" 严重违反规定 \" . \" A.B.C.Z. \" 的原始成员 -- -- Yomiuri Shimbun",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOWWtKcmZ2a213ZkdmUHZyMkZ2QS1taTB6TzVJNjJmUTdLVVZzYWVGR21BV2txelVYbVhrNjlSZU9lT0ZnLVQwVkszbkVWMEdaWThZcXBrZTQtNHhicG41MDBRTmk3MFdX?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.yomiuri.co.jp",
-          "published_at": "2026-12-17T02:11:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "読売新聞"
-        },
-        {
-          "title": "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕 長野県警が記者会見 “私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか - TBS NEWS DIG",
-          "t": "版权所有 TBS NEWS DIG 所有权利保留。",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SSkhMSGR0cEk5MTY4ZGdULXdPMk9RbXVHNU9meXM0S2xWMURXc1dvUDJEcU0tMmhzNlRuWVN4ZHRLeGVBTmpIbWpsZWxSMWxfSU9NY2FrMA?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://newsdig.tbs.co.jp",
-          "published_at": "2026-12-17T02:00:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "TBS NEWS DIG"
-        },
-        {
-          "title": "【全文】河合郁人、STARTO社の専属契約解除 「重大なコンプライアンス違反が確認された」（2026年12月16日掲載） - 日テレNEWS NNN",
-          "t": "(2026年12月16日发布)",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Qzlhck9UakV2TlkyOTFOV2NxNTdJM3NUMm1Sc1Y3d3ZZRlRScGk4LXRiTnVJcnVOOFNTVzlhV253NVhobi1PZEFfWGZ5V3FLd1p3WUU3OHVnQkktUWdEV0psM21zemxLTmpDVjV4b09fdEo0MmZrTnFKVjc?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://news.ntv.co.jp",
-          "published_at": "2026-12-16T15:31:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "日テレNEWS NNN"
-        },
-        {
-          "title": "STARTO社 河合郁人との専属契約を解除 重大なコンプライアンス違反を確認【全文】（スポニチアネックス） - Yahoo!ニュース",
-          "t": "STANO未订阅独家合同 与井东川井[雅虎]-雅虎新闻!.",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMF9oMXZpSFFQUi1EaVVUaHR2ck9pcE9aS0VrckN6bEJzS0pQSkY5dlVfNTBHcXRRaVVUNjhudVdhQm52Mzg2R1Q5QjlBRF9pSXJxbUNDTlVjX0xxdFJOcFpVWFRYNUNlSHVDR2JUckJFbVJUVHlPekhTZFVESVk?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://news.yahoo.co.jp",
-          "published_at": "2026-12-16T15:07:22Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "Yahoo!ニュース"
-        }
-      ],
-      "id": "2026-12-17-7f5e9442f101dd259cf5",
-      "detail_path": "data/events/2026-12-17.json",
-      "first_seen_at": "2026-12-17T05:16:10Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
-      "first_published_at": "2026-12-16T15:07:22Z",
-      "latest_published_at": "2026-12-17T03:51:31Z",
-      "total_article_count": 6,
-      "total_source_count": 5,
-      "rank": 8
     },
     {
       "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 习近平系列重要讲话数据库",
@@ -1197,12 +1106,12 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-16T09:34:39Z",
       "latest_published_at": "2026-12-17T02:43:18Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "俄乌再次交换千余名被俘人员 - 国际金融报",
@@ -1277,12 +1186,12 @@
       "id": "2026-12-17-3af43ce0eb41d6db002b",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T06:31:35Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-16T15:36:45Z",
       "latest_published_at": "2026-12-17T02:03:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "加强民生保障，促进共同富裕——论学习贯彻中央经济工作会议精神 - 中青在线",
@@ -1369,12 +1278,12 @@
       "id": "2026-12-17-a50612eac40368ef7516",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T04:16:20Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-16T06:55:00Z",
       "latest_published_at": "2026-12-17T01:47:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "UK PM announces plan to replace House of Lords with elected Senate",
@@ -1436,12 +1345,12 @@
       "id": "2026-12-17-029d0eb7afc05734ade7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T12:31:40Z",
       "latest_published_at": "2026-12-17T15:14:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "国家发展改革委 国家能源局发布《关于核发核电零碳电力证书的通知》 - 中国能源新闻网",
@@ -1503,12 +1412,12 @@
       "id": "2026-12-17-a2e8197f4e02861065c0",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:46:06Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T08:44:00Z",
       "latest_published_at": "2026-12-17T11:58:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期 - 军网",
@@ -1570,12 +1479,12 @@
       "id": "2026-12-17-35651ef4c0036a3c4e32",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:16:29Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T07:16:34Z",
       "latest_published_at": "2026-12-17T09:27:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "360WiSE® Wins 2026 TechBehemoths Awards in Artificial Intelligence, Advertising, and Branding - USA Today",
@@ -1637,12 +1546,12 @@
       "id": "2026-12-17-7372b7226a0c3d4621dc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T08:20:00Z",
       "latest_published_at": "2026-12-17T09:09:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Business Insider",
@@ -1704,12 +1613,12 @@
       "id": "2026-12-17-69d36fd63546d2476b0f",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:46:17Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T07:46:00Z",
       "latest_published_at": "2026-12-17T07:46:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "中方敦促日方：停止在台湾问题上挑衅越线 - 京报网",
@@ -1771,12 +1680,12 @@
       "id": "2026-12-17-0dff7bacde26f19fccb4",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T13:16:19Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T07:33:00Z",
       "latest_published_at": "2026-12-17T07:39:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein - BR",
@@ -1838,12 +1747,12 @@
       "id": "2026-12-17-4a3fd07072ff59909cd6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T05:20:48Z",
       "latest_published_at": "2026-12-17T09:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "6DoF内蔵XR/ARグラス「VITURE Luma Cyber Ultra」のサイバーパンクモデル予約開始 - エルミタージュ秋葉原",
@@ -1905,12 +1814,12 @@
       "id": "2026-12-17-bb3536049204ace83be6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T01:00:02Z",
       "latest_published_at": "2026-12-17T07:23:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查 - Sohu",
@@ -1972,9 +1881,76 @@
       "id": "2026-12-17-41ad29b4f4658b3f8258",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T10:16:08Z",
-      "last_ranked_at": "2026-12-17T15:26:02Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
       "first_published_at": "2026-12-17T07:01:25Z",
       "latest_published_at": "2026-12-17T07:15:13Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "特朗普称“普京想结束战争，乌克兰总统不想”，泽连斯基回应：无稽之谈，这表明他站在俄罗斯一边 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHpCbElaclpLWUp5YS1HZXh0a1NDRmxkeGNtVUx3RHd2WnhMZXFIMXctZldQVXFGaF80VGs2SGtheXBUcmp3Ukp5MThYbU8xR2pMUUU3MEhmczJoUWdMTnJNY0RCLTkxd1kwWmtLWER6RlZJQ2ZhVGRTek5zVHVJY2Rza2c1NDZCTGpXMQ?oc=5",
+      "summary": "特朗普称“普京想结束战争，乌克兰总统不想”，泽连斯基回应：无稽之谈，这表明他站在俄罗斯一边 Sohu 泽连斯基驳斥特朗普：无稽之谈 观察者网 泽连斯基：特朗普声称“乌克兰不想结束战争”是无稽之谈 ThePaper.cn 泽连斯基：若能结束冲突，愿辞职并不再参选 中国青年网 特朗普：从北约成立起，乌克兰就甭想加入 凤凰网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-17T06:33:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "21财经",
+        "Sohu",
+        "ThePaper.cn"
+      ],
+      "articles": [
+        {
+          "title": "特朗普称“普京想结束战争，乌克兰总统不想”，泽连斯基回应：无稽之谈，这表明他站在俄罗斯一边 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHpCbElaclpLWUp5YS1HZXh0a1NDRmxkeGNtVUx3RHd2WnhMZXFIMXctZldQVXFGaF80VGs2SGtheXBUcmp3Ukp5MThYbU8xR2pMUUU3MEhmczJoUWdMTnJNY0RCLTkxd1kwWmtLWER6RlZJQ2ZhVGRTek5zVHVJY2Rza2c1NDZCTGpXMQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-17T06:33:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "特朗普称“普京想结束战争，乌克兰总统不想”，泽连斯基回应：无稽之谈，这表明他站在俄罗斯一边 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10VXFnbVVsb0xIMHhKMGxEaC1IMDJfd2dEYTdlT0NXNjhDRTFULThwOFozck9IdDZRSERiT1ZpeWtQQXlwOUFBel85cDdzNjFSOGp4YjU0b2JPcklTZHp4WQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-17T05:30:24Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "特朗普称“普京想结束战争，乌克兰总统不想”，泽连斯基回应：无稽之谈，这表明他站在俄罗斯一边 - 21财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR09veDRSQmF6OUY3eHVMUVJuU0xHZVBDNFh5WkRIQmtHZFBQS1BzV3dFcm9JQjFTZ0dva2tST1ZYb3p0b3Y3dERmNl8zcWlLLUxZcmFLRUlZMkpLU2llSVBvN3hnSGdNZ2N1cjdDU1Y0Ym5uWUg4ZWlEaUZPaEo0TGU4XzZWOW9tZkprRQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.21jingji.com",
+          "published_at": "2026-12-17T05:08:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "21财经"
+        }
+      ],
+      "id": "2026-12-17-9ce1f2be8a3e64fcd2dc",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-17T12:01:30Z",
+      "last_ranked_at": "2026-12-17T15:31:24Z",
+      "first_published_at": "2026-12-17T05:08:00Z",
+      "latest_published_at": "2026-12-17T06:33:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
