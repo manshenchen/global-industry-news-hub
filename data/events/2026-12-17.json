@@ -148,11 +148,12 @@
       "published_at": "2026-12-16T21:43:22Z",
       "lang": "en",
       "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----托莱多刀锋",
-      "source_count": 17,
-      "article_count": 17,
+      "source_count": 18,
+      "article_count": 18,
       "sources": [
         "10News.com",
         "5 EYEWITNESS NEWS",
+        "Associated Press",
         "Audacy",
         "Broadband Breakfast",
         "Delco Times",
@@ -402,7 +403,7 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:43:22Z",
       "total_article_count": 19,
@@ -614,7 +615,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
@@ -798,7 +799,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-17T01:54:34Z",
       "total_article_count": 12,
@@ -1566,12 +1567,12 @@
       "id": "2026-12-17-a50612eac40368ef7516",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T04:16:20Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-16T06:55:00Z",
       "latest_published_at": "2026-12-17T01:47:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-17-7f5e9442f101dd259cf5": {
       "title": "河合郁人さん専属契約解除 「重大なコンプライアンス違反が確認された」 - テレ朝NEWS",
@@ -1671,7 +1672,7 @@
       "id": "2026-12-17-7f5e9442f101dd259cf5",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T05:16:10Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-16T15:07:22Z",
       "latest_published_at": "2026-12-17T03:51:31Z",
       "total_article_count": 6,
@@ -1818,12 +1819,12 @@
       "id": "2026-12-17-3af43ce0eb41d6db002b",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T06:31:35Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-16T15:36:45Z",
       "latest_published_at": "2026-12-17T02:03:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-17-43977f70351fecd9ccd2": {
       "title": "第一观察｜习近平主席为中欧关系指引方向 - 上观新闻",
@@ -1904,10 +1905,11 @@
       "published_at": "2026-12-17T01:12:44Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "21财经",
+        "中国经济网",
         "央广网",
         "新浪财经",
         "新浪财经_金融信息服务商"
@@ -1938,6 +1940,18 @@
           "publisher": "新浪财经"
         },
         {
+          "title": "三大政策性银行 集体发声 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUzhGMF8yUUJzOE9za1E3MlRuMXJFYTZRREZTQUUxb0xvaFFJUDRMMm5TalFZSFZNcDVTdXdJZFF0T3ZlazNMTFE4X0Z6WXdGOVNhdmJ0NmFWR3RYOGktWTRNUGNKUmM3YXJhNF9nWQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.ce.cn",
+          "published_at": "2026-12-16T23:34:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国经济网"
+        },
+        {
           "title": "三大政策性银行 集体发声 - 央广网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RMkJPYjdRSjBRUEptdWNlM0Qxc2FzQkthc0pxc3Nmd3k1aWtWX2x2Smc1YnlXWF9BMUZyYk4zWkRNWWRBdXFFTFhwYnh1ZW5vS1ZUTVBua2NvSVJXZEQzWEN5ajFGWlZOaFNicUVGY0N5QWZqWW9Rc3JsX1U?oc=5",
@@ -1965,12 +1979,12 @@
       "id": "2026-12-17-37150c991ca888afd13d",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T08:01:45Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-16T22:19:00Z",
       "latest_published_at": "2026-12-17T01:12:44Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 8
     },
     "2026-12-17-7372b7226a0c3d4621dc": {
       "title": "360WiSE® Wins 2026 TechBehemoths Awards in Artificial Intelligence, Advertising, and Branding - USA Today",
@@ -2032,12 +2046,12 @@
       "id": "2026-12-17-7372b7226a0c3d4621dc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-17T08:20:00Z",
       "latest_published_at": "2026-12-17T09:09:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-17-bb3536049204ace83be6": {
       "title": "6DoF内蔵XR/ARグラス「VITURE Luma Cyber Ultra」のサイバーパンクモデル予約開始 - エルミタージュ秋葉原",
@@ -2099,7 +2113,7 @@
       "id": "2026-12-17-bb3536049204ace83be6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-17T01:00:02Z",
       "latest_published_at": "2026-12-17T07:23:00Z",
       "total_article_count": 3,
@@ -2166,12 +2180,12 @@
       "id": "2026-12-17-69d36fd63546d2476b0f",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:46:17Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-17T07:46:00Z",
       "latest_published_at": "2026-12-17T07:46:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-17-41ad29b4f4658b3f8258": {
       "title": "中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查 - Sohu",
@@ -2233,7 +2247,7 @@
       "id": "2026-12-17-41ad29b4f4658b3f8258",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T10:16:08Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-17T07:01:25Z",
       "latest_published_at": "2026-12-17T07:15:13Z",
       "total_article_count": 3,
@@ -2434,12 +2448,12 @@
       "id": "2026-12-17-a638e6edb3775f2a83b0",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T10:31:32Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-16T14:32:44Z",
       "latest_published_at": "2026-12-17T07:52:47Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-17-1579d8aac4fa83b3d824": {
       "title": "依法惩处职务犯罪洗钱 最高法发布典型案例 - 内蒙古新闻网",
@@ -2544,12 +2558,12 @@
           "title": "商务部回应“对3家欧盟企业在华实体开展外国补贴影响初步调查”进展 - 中国新闻网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1VE5kOU1EN05yRS1vRVZ0UzRwM2hDdzRxRXpHQWFNbDdtQUU5SXBkX0xBUmMwUEZoeXpyR2ZTRzhna2UwWmdnZ3VzWVRwTkJLektzMDJEOF9kYlJ6bnZQT2h5QUtqU2Na?oc=5",
-          "source": "Google News 中文",
+          "source": "Google News 财经",
           "publisher_url": "https://www.chinanews.com.cn",
           "published_at": "2026-12-17T08:49:03Z",
           "lang": "zh",
           "country": "CN",
-          "category": "头条",
+          "category": "财经",
           "publisher": "中国新闻网"
         },
         {
@@ -2568,25 +2582,25 @@
       "id": "2026-12-17-c996ca6e45648e35d139",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-17T07:52:02Z",
       "latest_published_at": "2026-12-17T09:08:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-17-4a3fd07072ff59909cd6": {
-      "title": "Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein - BR",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNl9wZGxWRV94RDNST2NjYTdpSzZ4b1EtcXZ5bWJYRjFqdWFtN2lXSFA3dk5nb3czcHFweG5TZGFaekY4UHV5UVhNUFBVYjZJSElHaWdvb2VGZ21ubFNTdnVkOTh0SmJiamNoQ25vNjJsY3JOOHhkUW03aHJ2dVhBOHBfVHVQWFhvR3FjdzB1T2VsMUJSMWYyQS1GOXpHSkdzcTF6bVpwX29oUjVfYWF6eUtn?oc=5",
-      "summary": "Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein BR Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein tagesschau.de Donald Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein Spiegel Liveticker USA unter Trump: Trump legt Veto gegen Ge",
+      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein - tagesschau.de",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWjVVMGgza0x4dHNCUlRva1JXSW92aXNEUkEwdmFmOGY3YVFYNnFmekJxSE1wMGJCRkUwOHlZQkZJVmstcW9Xck1QeG53NzM3VXFWVmpZWkh1RG5HX3M5Umx6eEFuQVZ1RDlvcnR5ZlJFcjRZS2RBSXNQNmZtX3hwMG1n?oc=5",
+      "summary": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein tagesschau.de Trump blockiert Epstein-Aufarbeitung ORF Liveticker USA unter Trump: Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein FAZ Donald Trump legt Veto gegen Gesetz zu Epstein-Akten ein BILD Dona",
       "source": "Google News 德国",
       "category": "头条",
-      "publisher": "BR",
-      "publisher_url": "https://www.br.de",
+      "publisher": "tagesschau.de",
+      "publisher_url": "https://www.tagesschau.de",
       "country": "DE",
-      "published_at": "2026-12-17T07:25:56Z",
+      "published_at": "2026-12-17T09:55:00Z",
       "lang": "de",
-      "t": "特朗普否决爱泼斯坦处理法 — BR",
+      "t": "特朗普否决法律发布更多爱泼斯坦文件 - tagesschau.de.",
       "source_count": 3,
       "article_count": 3,
       "sources": [
@@ -2635,12 +2649,12 @@
       "id": "2026-12-17-4a3fd07072ff59909cd6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-17T05:20:48Z",
       "latest_published_at": "2026-12-17T09:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 13
     },
     "2026-12-17-9ce1f2be8a3e64fcd2dc": {
       "title": "特朗普称“普京想结束战争，乌克兰总统不想”，泽连斯基回应：无稽之谈，这表明他站在俄罗斯一边 - Sohu",
@@ -2769,13 +2783,80 @@
       "id": "2026-12-17-35651ef4c0036a3c4e32",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:16:29Z",
-      "last_ranked_at": "2026-12-17T12:31:43Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
       "first_published_at": "2026-12-17T07:16:34Z",
       "latest_published_at": "2026-12-17T09:27:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
+    },
+    "2026-12-17-a2e8197f4e02861065c0": {
+      "title": "国家发展改革委 国家能源局发布《关于核发核电零碳电力证书的通知》 - 中国能源新闻网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYSml6UTRNNmJUNXdDZkgwNFBxSjlUZzlkS29qeklJTG9PbXJzbERTSjJYeHhaUGVoZ21tRWwwYURoc1NpQXpnMUZjTXlyMmROekxDd3pSVzVKcFRaQnE1anZYdkxmY2t1N1RHRDgxSUk?oc=5",
+      "summary": "国家发展改革委 国家能源局发布《关于核发核电零碳电力证书的通知》 中国能源新闻网 国家发展改革委 、国家能源局关于核发核电零碳电力证书的通知 国际能源网 明年起，两部门将在全国范围核发核电零碳电力证书 大河财立方 国家发展改革委、国家能源局：在全国范围核发核电零碳电力证书 富途牛牛",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国能源新闻网",
+      "publisher_url": "https://www.cpnn.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-17T11:58:12Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国能源新闻网",
+        "国际金融报",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "国家发展改革委 国家能源局发布《关于核发核电零碳电力证书的通知》 - 中国能源新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYSml6UTRNNmJUNXdDZkgwNFBxSjlUZzlkS29qeklJTG9PbXJzbERTSjJYeHhaUGVoZ21tRWwwYURoc1NpQXpnMUZjTXlyMmROekxDd3pSVzVKcFRaQnE1anZYdkxmY2t1N1RHRDgxSUk?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cpnn.com.cn",
+          "published_at": "2026-12-17T11:58:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国能源新闻网"
+        },
+        {
+          "title": "国家发展改革委 国家能源局关于核发核电零碳电力证书的通知 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdG9rcDhQMTI2MldwbHdKV0hNNzY2SHozNi1KMWhxby1fc0R0anFiaHcwbzhyV0hTLW00YkF6T01ZQzBmbUFiR0Z5NzFmVlNnUkExUS16WFRidWQ4N3dHVC14NE1iXzBPTFRvVXByZnBRUGpWdXh4T0NLOWhLa1VnWQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-17T09:29:53Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        },
+        {
+          "title": "国家发展改革委、国家能源局：在全国范围核发核电零碳电力证书 - 国际金融报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZGhMSmVnMXpFWU16SkxmbVlqSkpBaklTWnRMUTBtYVZkRWtoU3FxcktGQkJRSTBQRFFwNGxMZVBUODlSenJZOHJ0bmFmdTBqQlJsMXE1Z1BjSUttRnVrelFSZw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.ifnews.com",
+          "published_at": "2026-12-17T08:44:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "国际金融报"
+        }
+      ],
+      "id": "2026-12-17-a2e8197f4e02861065c0",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-17T12:46:06Z",
+      "last_ranked_at": "2026-12-17T12:46:06Z",
+      "first_published_at": "2026-12-17T08:44:00Z",
+      "latest_published_at": "2026-12-17T11:58:12Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 12
     }
   },
-  "updated_at": "2026-12-17T12:31:43Z"
+  "updated_at": "2026-12-17T12:46:06Z"
 }
