@@ -62,7 +62,7 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
@@ -403,7 +403,7 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:43:22Z",
       "total_article_count": 19,
@@ -470,7 +470,7 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
@@ -478,17 +478,17 @@
       "rank": 18
     },
     "2026-12-17-cb810f8658fcc715dda7": {
-      "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL News",
+      "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcU9HbE0tU3lvYk9NRHE2MnJYdFdSTTJScnR3R1lKWENhYm1nQ21vVVlSRUNJYmRkd2ZlUUFBTTFJQmVCOGFrN3RLMXg5TVc4RmVGQkNIdTVPbHVGZTg5NXFWaFEySHFOWlM0ZGNSUUJsMlEwLVpFSmFsNEFFSXVNTDF3MTJHVFNKazBjMkRzZWpMd1NLSnRBeFd5OVhBQzNMcW52Uy1pNG9udk82SS1ZOXhqZlNmN2tXajQ5aEVfMFFnT1FpYkV6czdn?oc=5",
-      "summary": "Google says it will let schools using its search tool opt out of AI following a $1B settlement KSL News",
+      "summary": "Google says it will let schools using its search tool opt out of AI following a $1B settlement KSL",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KSL News",
+      "publisher": "KSL",
       "publisher_url": "https://www.ksl.com",
       "country": "US",
       "published_at": "2026-12-16T19:40:47Z",
       "lang": "en",
-      "t": "Google说,它会让学校使用自己的搜索工具,在1B和解后选择退出AI - KSL News",
+      "t": "Google说,它会让学校使用自己的搜索工具,在1B和解后选择退出AI - KSL",
       "source_count": 9,
       "article_count": 9,
       "sources": [
@@ -498,14 +498,14 @@
         "ABC7 Chicago",
         "Audacy",
         "Channel 3000",
-        "KSL News",
+        "KSL",
         "PBS",
         "Tech Xplore"
       ],
       "articles": [
         {
-          "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL News",
-          "t": "Google说,它会让学校使用自己的搜索工具,在1B和解后选择退出AI - KSL News",
+          "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL",
+          "t": "Google说,它会让学校使用自己的搜索工具,在1B和解后选择退出AI - KSL",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcU9HbE0tU3lvYk9NRHE2MnJYdFdSTTJScnR3R1lKWENhYm1nQ21vVVlSRUNJYmRkd2ZlUUFBTTFJQmVCOGFrN3RLMXg5TVc4RmVGQkNIdTVPbHVGZTg5NXFWaFEySHFOWlM0ZGNSUUJsMlEwLVpFSmFsNEFFSXVNTDF3MTJHVFNKazBjMkRzZWpMd1NLSnRBeFd5OVhBQzNMcW52Uy1pNG9udk82SS1ZOXhqZlNmN2tXajQ5aEVfMFFnT1FpYkV6czdn?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.ksl.com",
@@ -513,7 +513,7 @@
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "KSL News"
+          "publisher": "KSL"
         },
         {
           "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - ABC7 Chicago",
@@ -615,7 +615,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
@@ -786,7 +786,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-17T00:56:15Z",
       "total_article_count": 11,
@@ -866,7 +866,7 @@
       "id": "2026-12-17-f0b5880bf801a518f2f6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T22:01:23Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T07:42:10Z",
       "latest_published_at": "2026-12-16T14:05:40Z",
       "total_article_count": 4,
@@ -1250,7 +1250,7 @@
       "id": "2026-12-17-d0c5b0cb503114e6b5f1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T01:31:13Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T15:01:41Z",
       "latest_published_at": "2026-12-16T23:18:00Z",
       "total_article_count": 4,
@@ -1317,7 +1317,7 @@
       "id": "2026-12-17-e10f037bb2b8f908c1af",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T01:31:13Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T12:00:00Z",
       "latest_published_at": "2026-12-16T22:17:01Z",
       "total_article_count": 3,
@@ -1384,7 +1384,7 @@
       "id": "2026-12-17-867634f9e1c9fe55f6a1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T02:01:39Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T21:49:03Z",
       "latest_published_at": "2026-12-17T00:11:00Z",
       "total_article_count": 3,
@@ -1392,12 +1392,12 @@
       "rank": 15
     },
     "2026-12-17-7eee03c63a7ec92cd4d1": {
-      "title": "三部门向甘肃增调1000套救灾板房 - 新浪财经_金融信息服务商",
+      "title": "三部门向甘肃增调1000套救灾板房 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UbEt4SDlkMlc1MVhJblJIZEtaLTRsdV9GTHNrVld6QnV3WmdRbDJKR3FZS2tsUXVaUDZ1YV82cjJ4a3FneDM1WFdISXBoU0pjQ3BxWkVTSl84WVRBc0s4d3k3czdLb1pGS3JFbU1iQWpTdw?oc=5",
-      "summary": "三部门向甘肃增调1000套救灾板房 新浪财经_金融信息服务商 甘肃会宁：寒冬里的温暖守护 中国日报网 争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时 中国青年网 任务部队官兵持续开展抢险救灾 保障受灾群众安全温暖过冬 光明网 雪塬上，一场中强地震后的损毁、救援与保险前置 ThePaper.cn",
+      "summary": "三部门向甘肃增调1000套救灾板房 新浪财经 甘肃会宁：寒冬里的温暖守护 中国日报网 争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时 中国青年网 任务部队官兵持续开展抢险救灾 保障受灾群众安全温暖过冬 光明网 雪塬上，一场中强地震后的损毁、救援与保险前置 ThePaper.cn",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "新浪财经_金融信息服务商",
+      "publisher": "新浪财经",
       "publisher_url": "https://finance.sina.cn",
       "country": "CN",
       "published_at": "2026-12-17T02:39:33Z",
@@ -1408,11 +1408,11 @@
       "sources": [
         "中国青年网",
         "新华报业网",
-        "新浪财经_金融信息服务商"
+        "新浪财经"
       ],
       "articles": [
         {
-          "title": "三部门向甘肃增调1000套救灾板房 - 新浪财经_金融信息服务商",
+          "title": "三部门向甘肃增调1000套救灾板房 - 新浪财经",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UbEt4SDlkMlc1MVhJblJIZEtaLTRsdV9GTHNrVld6QnV3WmdRbDJKR3FZS2tsUXVaUDZ1YV82cjJ4a3FneDM1WFdISXBoU0pjQ3BxWkVTSl84WVRBc0s4d3k3czdLb1pGS3JFbU1iQWpTdw?oc=5",
           "source": "Google News 中文",
@@ -1421,7 +1421,7 @@
           "lang": "zh",
           "country": "CN",
           "category": "头条",
-          "publisher": "新浪财经_金融信息服务商"
+          "publisher": "新浪财经"
         },
         {
           "title": "三部门向甘肃增调1000套救灾板房 - 中国青年网",
@@ -1451,7 +1451,7 @@
       "id": "2026-12-17-7eee03c63a7ec92cd4d1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T03:31:42Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T11:03:00Z",
       "latest_published_at": "2026-12-17T02:39:33Z",
       "total_article_count": 3,
@@ -1530,7 +1530,7 @@
       "id": "2026-12-17-a50612eac40368ef7516",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T04:16:20Z",
-      "last_ranked_at": "2026-12-17T04:16:20Z",
+      "last_ranked_at": "2026-12-17T04:31:22Z",
       "first_published_at": "2026-12-16T06:55:00Z",
       "latest_published_at": "2026-12-17T01:22:00Z",
       "total_article_count": 4,
@@ -1538,5 +1538,5 @@
       "rank": 12
     }
   },
-  "updated_at": "2026-12-17T04:16:20Z"
+  "updated_at": "2026-12-17T04:31:22Z"
 }
