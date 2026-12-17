@@ -62,7 +62,7 @@
       "id": "2026-12-18-4604a6a9b42f04737f8c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:01:42Z",
-      "last_ranked_at": "2026-12-17T19:46:23Z",
+      "last_ranked_at": "2026-12-17T19:55:52Z",
       "first_published_at": "2026-12-16T22:37:13Z",
       "latest_published_at": "2026-12-17T12:05:49Z",
       "total_article_count": 3,
@@ -130,7 +130,7 @@
       "id": "2026-12-18-f34ed168c991aa41a205",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T19:46:23Z",
+      "last_ranked_at": "2026-12-17T19:55:52Z",
       "first_published_at": "2026-12-17T00:31:43Z",
       "latest_published_at": "2026-12-17T11:04:00Z",
       "total_article_count": 3,
@@ -197,7 +197,7 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T19:46:23Z",
+      "last_ranked_at": "2026-12-17T19:55:52Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
@@ -216,10 +216,11 @@
       "published_at": "2026-12-17T14:13:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国新闻网",
+        "手机网易网",
         "新华报业网",
         "第一新闻"
       ],
@@ -259,17 +260,29 @@
           "country": "CN",
           "category": "头条",
           "publisher": "第一新闻"
+        },
+        {
+          "title": "日本广岛市通过决议，要求坚持“无核三原则” - 手机网易网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14THR6a3hpb3pQNDJ0YmNUY0RFYlBacm1RNjgzRXNhcTJ3Q3UwbFFwcG8yTC1oaWhHSTdkQzI4UDRCcDk0Qm4yMFZjLXl0b3JCWUJfNXBfclhmTHI0ZVJwQ09n?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.163.com",
+          "published_at": "2026-12-17T07:30:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "手机网易网"
         }
       ],
       "id": "2026-12-18-7485baaf8fedf88b6efb",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T17:46:18Z",
-      "last_ranked_at": "2026-12-17T19:46:23Z",
-      "first_published_at": "2026-12-17T13:53:00Z",
+      "last_ranked_at": "2026-12-17T19:55:52Z",
+      "first_published_at": "2026-12-17T07:30:48Z",
       "latest_published_at": "2026-12-17T14:13:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 9
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 6
     },
     "2026-12-18-9891c6aab3fa15c5fe03": {
       "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
@@ -331,7 +344,7 @@
       "id": "2026-12-18-9891c6aab3fa15c5fe03",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T18:01:32Z",
-      "last_ranked_at": "2026-12-17T19:46:23Z",
+      "last_ranked_at": "2026-12-17T19:55:52Z",
       "first_published_at": "2026-12-17T07:46:25Z",
       "latest_published_at": "2026-12-17T13:04:00Z",
       "total_article_count": 3,
@@ -478,7 +491,7 @@
       "id": "2026-12-18-1c6fd8e321fdf9d52526",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:01:19Z",
-      "last_ranked_at": "2026-12-17T19:46:23Z",
+      "last_ranked_at": "2026-12-17T19:55:52Z",
       "first_published_at": "2026-12-17T02:59:48Z",
       "latest_published_at": "2026-12-17T14:55:40Z",
       "total_article_count": 4,
@@ -488,7 +501,7 @@
     "2026-12-18-2fcef5fc98fbe1d52401": {
       "title": "长安汽车或主动暂缓阿维塔10%股权转让，拟延期至2027年交易 - 新京报",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TY2YwTE12WmxDVDJmb0Jzc29xQlZCQmpVWGhQSGh2Z3VialI1bDJMdURkcl9OcEZ1NG00SWlpdU1UdUZQY2ZPZWtPM0o5Sy1EWXVjN2pJLUhiaW4zeFVBbkozak8?oc=5",
-      "summary": "长安汽车或主动暂缓阿维塔10%股权转让，拟延期至2027年交易 新京报 长安暂缓阿维塔 10% 股权拟延至 2027 凤凰网汽车 长安汽车或主动暂缓阿维塔10%股权转让项目，拟延期至2027年交易 36Kr 阿维塔|股权引战首轮延期，31.8亿元挂牌遇冷？ 汽车之家 长安汽车阿维塔股权转让挂牌延期，新投资方仍在推进 电子工程专辑EE Times China",
+      "summary": "长安汽车或主动暂缓阿维塔10%股权转让，拟延期至2027年交易 新京报 长安暂缓阿维塔 10% 股权拟延至 2027 凤凰网汽车 长安汽车或主动暂缓阿维塔10%股权转让项目，拟延期至2027年交易 36Kr 阿维塔|股权引战首轮延期，31.8亿元挂牌遇冷？ 汽车之家 公开挂牌转让阿维塔科技10%股权延期，长安汽车回应：已征集到意向买家！设置5亿元交易保证金，并要求买家一次性付清全额价款 https://www.mrjjxw.com/",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "新京报",
@@ -545,7 +558,7 @@
       "id": "2026-12-18-2fcef5fc98fbe1d52401",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:16:15Z",
-      "last_ranked_at": "2026-12-17T19:46:23Z",
+      "last_ranked_at": "2026-12-17T19:55:52Z",
       "first_published_at": "2026-12-17T10:36:51Z",
       "latest_published_at": "2026-12-17T12:04:00Z",
       "total_article_count": 3,
@@ -612,13 +625,13 @@
       "id": "2026-12-18-6d1fa5874982d8f269ff",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:46:23Z",
-      "last_ranked_at": "2026-12-17T19:46:23Z",
+      "last_ranked_at": "2026-12-17T19:55:52Z",
       "first_published_at": "2026-12-17T14:32:44Z",
       "latest_published_at": "2026-12-17T15:11:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     }
   },
-  "updated_at": "2026-12-17T19:46:23Z"
+  "updated_at": "2026-12-17T19:55:52Z"
 }
