@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:31:27Z",
+  "updated_at": "2026-12-17T18:46:17Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -180,7 +180,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-17T01:54:34Z",
       "total_article_count": 12,
@@ -199,12 +199,11 @@
       "published_at": "2026-12-16T21:43:22Z",
       "lang": "en",
       "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----托莱多刀锋",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "10News.com",
         "5 EYEWITNESS NEWS",
-        "Broadband Breakfast",
         "KMVT",
         "KXLH News Helena",
         "News 5 Cleveland WEWS",
@@ -444,7 +443,7 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:43:22Z",
       "total_article_count": 19,
@@ -550,7 +549,7 @@
       "id": "2026-12-17-ba9b4ee0056cee79f107",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T13:15:58Z",
       "latest_published_at": "2026-12-17T13:27:23Z",
       "total_article_count": 6,
@@ -643,7 +642,7 @@
       "id": "2026-12-17-37150c991ca888afd13d",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T08:01:45Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-16T22:19:00Z",
       "latest_published_at": "2026-12-17T01:12:44Z",
       "total_article_count": 5,
@@ -784,12 +783,92 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
       "total_source_count": 9,
       "rank": 5
+    },
+    {
+      "title": "Xoople and Multiverse Computing Partner to Advance AI Powered Earth Intelligence - HPCwire",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOTZYSl95SFZvaWtJaGhudkU3eFVfWFJXeWNVS2ZIaW16YXc3UjRlZURzbEFtajBicnVUYU9jSnRKUnZ4Vl9YaXBxOUJzZE5EbFZNVm5vV040c08zRFI0T3pvY2dDTGV0U20yRFJ6QjV4Q1o2eTlmbWJkSE5MUGlQQjVHMDZ6enpvVnZqMXhVcnU4MmFiSjBJZE5ONnZIek1Ea0VMUTRBeUVKaDZXMXBLTk5rLWh4VmlmaWl1UVJUTkx6WDBVeVR5bzFB?oc=5",
+      "summary": "Xoople and Multiverse Computing Partner to Advance AI Powered Earth Intelligence HPCwire",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "HPCwire",
+      "publisher_url": "https://www.hpcwire.com",
+      "country": "US",
+      "published_at": "2026-12-17T18:19:24Z",
+      "lang": "en",
+      "t": "Xoople和多面电子计算伙伴推进AI 动力地球情报 - HPCwire",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Business Insider",
+        "HPCwire",
+        "Yahoo Finance",
+        "Yahoo Finance UK"
+      ],
+      "articles": [
+        {
+          "title": "Xoople and Multiverse Computing Partner to Advance AI Powered Earth Intelligence - HPCwire",
+          "t": "Xoople和多面电子计算伙伴推进AI 动力地球情报 - HPCwire",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOTZYSl95SFZvaWtJaGhudkU3eFVfWFJXeWNVS2ZIaW16YXc3UjRlZURzbEFtajBicnVUYU9jSnRKUnZ4Vl9YaXBxOUJzZE5EbFZNVm5vV040c08zRFI0T3pvY2dDTGV0U20yRFJ6QjV4Q1o2eTlmbWJkSE5MUGlQQjVHMDZ6enpvVnZqMXhVcnU4MmFiSjBJZE5ONnZIek1Ea0VMUTRBeUVKaDZXMXBLTk5rLWh4VmlmaWl1UVJUTkx6WDBVeVR5bzFB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.hpcwire.com",
+          "published_at": "2026-12-17T18:19:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "HPCwire"
+        },
+        {
+          "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Business Insider",
+          "t": "Xoople和多相机计算 宣布战略伙伴关系,推进AI Powered Earth Intelligence - 业务内幕",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcXdSTmRUcVhCT04zLVdJZmFMX054WlZGVnNVazE0Zkt6bjI5M1kxcVlnTGxHY3BXZ3NBajZOTzJLUGJIYTZ3bkY2N3ZkU0ZxMVRYdDh0R280NkkyM2xmb1pkeHdJMlpOMWxwUVlHa0g2ZERyWm83UzdVbVNEMUU4V2FpWnZDZ0dMRk1xb1FVWElKaHh6QzliaFIwOVFjSU1yTTFpNEpTa2FSeVVsNDNna3RETTBONk5qdVlHVlNHTzdPN2VqWWFKbEVBOFkwYzVIV1N1R2Zkb2wybnRmc2IwWEFpUHBwYjZGVVo0bnE3OG5jOWpjdGlqQlNVUXd6VC1MWVNIbWQxWDhrRmlNR3Jyeg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://markets.businessinsider.com",
+          "published_at": "2026-12-17T07:46:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Business Insider"
+        },
+        {
+          "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Yahoo Finance UK",
+          "t": "Xoople和多面电子计算宣布战略伙伴关系,推进AI Powered Earth Intelligence - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSk14RmpQZVZwQWNTY0VzSVZocUZSSDZCaHB6SGdjQVRmWUwzZUlma1M5aUptcWlFNTVNenZrdXM1dGJqLXhxT2t5blIwQ2JEeXNWQmNiS3prV3BpdDFjdDdobFZPbkd0eEJEMThfaXpmN2NtSGl3czBxYktKOUNHU3hfb253d3NJRDJFYk5TWXJBaEY0QmQwNk42WQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://uk.finance.yahoo.com",
+          "published_at": "2026-12-17T07:46:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance UK"
+        },
+        {
+          "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Yahoo Finance",
+          "t": "Xoople和多功能计算 宣布推进AI Powered Earth Intelligence的战略伙伴关系 - 雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVNXMWlReFRLZWo2UE9fT0thUXp3b0RIRVNpZ0Z2YWJXU2pCNHNVQ2p3ZEJFeGtKYzl0Rk9oalBVTUQwWHRiUVdIazZSR05rZWdLRWNLcEE4ZDl1anBOYU9qMmRmcVB5elk0ZV9KRDNPOHF5WXNTcFI5NTl6SWJqWjFRdjJsa25QZXBBSmJ2R1JFWktqU2NydUNYQXFXbHpmTWZxTDFXdlZXaWNEUGtB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-17T07:46:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        }
+      ],
+      "id": "2026-12-17-69d36fd63546d2476b0f",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-17T09:46:17Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
+      "first_published_at": "2026-12-17T07:46:00Z",
+      "latest_published_at": "2026-12-17T18:19:24Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 6
     },
     {
       "title": "UK PM announces plan to replace House of Lords with elected Senate",
@@ -864,12 +943,12 @@
       "id": "2026-12-17-029d0eb7afc05734ade7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T12:31:40Z",
       "latest_published_at": "2026-12-17T15:14:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "商务部：近期对三家欧盟企业在华实体开展外国补贴影响初步调查 - 21财经",
@@ -944,12 +1023,12 @@
       "id": "2026-12-17-c996ca6e45648e35d139",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T07:52:02Z",
       "latest_published_at": "2026-12-17T09:08:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京 - 中国共产党新闻网",
@@ -1048,12 +1127,12 @@
       "id": "2026-12-17-d0c5b0cb503114e6b5f1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T01:31:13Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-16T15:01:41Z",
       "latest_published_at": "2026-12-17T06:40:00Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 习近平系列重要讲话数据库",
@@ -1188,12 +1267,12 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-16T09:34:39Z",
       "latest_published_at": "2026-12-17T02:43:18Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "日本广岛市通过决议 要求坚持“无核三原则” - 新华报业网",
@@ -1255,12 +1334,12 @@
       "id": "2026-12-18-7485baaf8fedf88b6efb",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T17:46:18Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T13:53:00Z",
       "latest_published_at": "2026-12-17T14:13:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
@@ -1322,12 +1401,12 @@
       "id": "2026-12-18-9891c6aab3fa15c5fe03",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T18:01:32Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T07:46:25Z",
       "latest_published_at": "2026-12-17T13:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement - Benton Institute for Broadband & Society",
@@ -1389,12 +1468,12 @@
       "id": "2026-12-18-4604a6a9b42f04737f8c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:01:42Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-16T22:37:13Z",
       "latest_published_at": "2026-12-17T12:05:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "国家发展改革委 国家能源局发布《关于核发核电零碳电力证书的通知》 - 中国能源新闻网",
@@ -1456,12 +1535,12 @@
       "id": "2026-12-17-a2e8197f4e02861065c0",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:46:06Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T08:44:00Z",
       "latest_published_at": "2026-12-17T11:58:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "EU leaders agree Ukraine can take further step in membership bid",
@@ -1524,12 +1603,12 @@
       "id": "2026-12-18-f34ed168c991aa41a205",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T00:31:43Z",
       "latest_published_at": "2026-12-17T11:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "菲律宾副总统莎拉被弹劾 - 新华网",
@@ -1591,12 +1670,12 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期 - 军网",
@@ -1658,12 +1737,12 @@
       "id": "2026-12-17-35651ef4c0036a3c4e32",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:16:29Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T07:16:34Z",
       "latest_published_at": "2026-12-17T09:27:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "360WiSE® Wins 2026 TechBehemoths Awards in Artificial Intelligence, Advertising, and Branding - USA Today",
@@ -1725,76 +1804,9 @@
       "id": "2026-12-17-7372b7226a0c3d4621dc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T08:20:00Z",
       "latest_published_at": "2026-12-17T09:09:12Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 17
-    },
-    {
-      "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcXdSTmRUcVhCT04zLVdJZmFMX054WlZGVnNVazE0Zkt6bjI5M1kxcVlnTGxHY3BXZ3NBajZOTzJLUGJIYTZ3bkY2N3ZkU0ZxMVRYdDh0R280NkkyM2xmb1pkeHdJMlpOMWxwUVlHa0g2ZERyWm83UzdVbVNEMUU4V2FpWnZDZ0dMRk1xb1FVWElKaHh6QzliaFIwOVFjSU1yTTFpNEpTa2FSeVVsNDNna3RETTBONk5qdVlHVlNHTzdPN2VqWWFKbEVBOFkwYzVIV1N1R2Zkb2wybnRmc2IwWEFpUHBwYjZGVVo0bnE3OG5jOWpjdGlqQlNVUXd6VC1MWVNIbWQxWDhrRmlNR3Jyeg?oc=5",
-      "summary": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence Business Insider",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Business Insider",
-      "publisher_url": "https://markets.businessinsider.com",
-      "country": "US",
-      "published_at": "2026-12-17T07:46:00Z",
-      "lang": "en",
-      "t": "Xoople和多相机计算 宣布战略伙伴关系,推进AI Powered Earth Intelligence - 业务内幕",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Business Insider",
-        "Yahoo Finance",
-        "Yahoo Finance UK"
-      ],
-      "articles": [
-        {
-          "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Business Insider",
-          "t": "Xoople和多相机计算 宣布战略伙伴关系,推进AI Powered Earth Intelligence - 业务内幕",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcXdSTmRUcVhCT04zLVdJZmFMX054WlZGVnNVazE0Zkt6bjI5M1kxcVlnTGxHY3BXZ3NBajZOTzJLUGJIYTZ3bkY2N3ZkU0ZxMVRYdDh0R280NkkyM2xmb1pkeHdJMlpOMWxwUVlHa0g2ZERyWm83UzdVbVNEMUU4V2FpWnZDZ0dMRk1xb1FVWElKaHh6QzliaFIwOVFjSU1yTTFpNEpTa2FSeVVsNDNna3RETTBONk5qdVlHVlNHTzdPN2VqWWFKbEVBOFkwYzVIV1N1R2Zkb2wybnRmc2IwWEFpUHBwYjZGVVo0bnE3OG5jOWpjdGlqQlNVUXd6VC1MWVNIbWQxWDhrRmlNR3Jyeg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://markets.businessinsider.com",
-          "published_at": "2026-12-17T07:46:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Business Insider"
-        },
-        {
-          "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Yahoo Finance UK",
-          "t": "Xoople和多面电子计算宣布战略伙伴关系,推进AI Powered Earth Intelligence - Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSk14RmpQZVZwQWNTY0VzSVZocUZSSDZCaHB6SGdjQVRmWUwzZUlma1M5aUptcWlFNTVNenZrdXM1dGJqLXhxT2t5blIwQ2JEeXNWQmNiS3prV3BpdDFjdDdobFZPbkd0eEJEMThfaXpmN2NtSGl3czBxYktKOUNHU3hfb253d3NJRDJFYk5TWXJBaEY0QmQwNk42WQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://uk.finance.yahoo.com",
-          "published_at": "2026-12-17T07:46:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance UK"
-        },
-        {
-          "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Yahoo Finance",
-          "t": "Xoople和多功能计算 宣布推进AI Powered Earth Intelligence的战略伙伴关系 - 雅虎金融",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVNXMWlReFRLZWo2UE9fT0thUXp3b0RIRVNpZ0Z2YWJXU2pCNHNVQ2p3ZEJFeGtKYzl0Rk9oalBVTUQwWHRiUVdIazZSR05rZWdLRWNLcEE4ZDl1anBOYU9qMmRmcVB5elk0ZV9KRDNPOHF5WXNTcFI5NTl6SWJqWjFRdjJsa25QZXBBSmJ2R1JFWktqU2NydUNYQXFXbHpmTWZxTDFXdlZXaWNEUGtB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
-          "published_at": "2026-12-17T07:46:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance"
-        }
-      ],
-      "id": "2026-12-17-69d36fd63546d2476b0f",
-      "detail_path": "data/events/2026-12-17.json",
-      "first_seen_at": "2026-12-17T09:46:17Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
-      "first_published_at": "2026-12-17T07:46:00Z",
-      "latest_published_at": "2026-12-17T07:46:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
@@ -1859,7 +1871,7 @@
       "id": "2026-12-17-0dff7bacde26f19fccb4",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T13:16:19Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T07:33:00Z",
       "latest_published_at": "2026-12-17T07:39:50Z",
       "total_article_count": 3,
@@ -1926,7 +1938,7 @@
       "id": "2026-12-17-4a3fd07072ff59909cd6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T18:31:27Z",
+      "last_ranked_at": "2026-12-17T18:46:17Z",
       "first_published_at": "2026-12-17T05:20:48Z",
       "latest_published_at": "2026-12-17T09:55:00Z",
       "total_article_count": 3,
