@@ -2599,12 +2599,12 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-17T13:31:35Z",
+      "last_ranked_at": "2026-12-17T13:46:16Z",
       "first_published_at": "2026-12-16T09:34:39Z",
       "latest_published_at": "2026-12-17T02:43:18Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-16-4851ce34eca5a9b01ed8": {
       "title": "《欢迎来龙餐馆》入围奥斯卡最佳国际影片短名单 - 新快网",
@@ -3002,13 +3002,10 @@
       "published_at": "2026-12-16T15:20:17Z",
       "lang": "en",
       "t": "4个州起诉的AI公司在 \" 高风险 \" 技术发布前寻求更多的安全措施----ABC30 Fresno",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "ABC30 Fresno",
-        "BNN Bloomberg",
-        "CP24",
-        "KCRA",
         "Naharnet",
         "PBS",
         "WTOP News"
@@ -3330,12 +3327,12 @@
       "id": "2026-12-16-690d07f7c5784d5cbbc6",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:14:07Z",
-      "last_ranked_at": "2026-12-17T13:31:35Z",
+      "last_ranked_at": "2026-12-17T13:46:16Z",
       "first_published_at": "2026-12-16T13:14:51Z",
       "latest_published_at": "2026-12-16T16:00:05Z",
       "total_article_count": 26,
       "total_source_count": 26,
-      "rank": 6
+      "rank": 12
     },
     "2026-12-16-ddc371634aebfcf4435a": {
       "title": "Infizierte Tablets: BSI warnt Besitzer mit Pop-up - Borkener Zeitung",
@@ -3609,7 +3606,7 @@
       "id": "2026-12-16-abf104299218a6fc3512",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:46:14Z",
-      "last_ranked_at": "2026-12-17T13:31:35Z",
+      "last_ranked_at": "2026-12-17T13:46:16Z",
       "first_published_at": "2026-12-16T14:03:27Z",
       "latest_published_at": "2026-12-16T21:19:20Z",
       "total_article_count": 8,
@@ -3754,7 +3751,7 @@
       "id": "2026-12-16-552578d6e29102880f8a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:16:16Z",
-      "last_ranked_at": "2026-12-17T13:31:35Z",
+      "last_ranked_at": "2026-12-17T13:46:16Z",
       "first_published_at": "2026-12-16T14:03:00Z",
       "latest_published_at": "2026-12-16T14:44:49Z",
       "total_article_count": 9,
@@ -3946,5 +3943,5 @@
       "rank": 15
     }
   },
-  "updated_at": "2026-12-17T13:31:35Z"
+  "updated_at": "2026-12-17T13:46:16Z"
 }
