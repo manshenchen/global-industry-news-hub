@@ -62,12 +62,12 @@
       "id": "2026-12-18-4604a6a9b42f04737f8c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:01:42Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-16T22:37:13Z",
       "latest_published_at": "2026-12-17T12:05:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-18-f34ed168c991aa41a205": {
       "title": "EU leaders agree Ukraine can take further step in membership bid",
@@ -130,12 +130,12 @@
       "id": "2026-12-18-f34ed168c991aa41a205",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T00:31:43Z",
       "latest_published_at": "2026-12-17T11:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-18-33ca8f30e0966ba36fb3": {
       "title": "菲律宾副总统莎拉被弹劾 - 新华网",
@@ -197,12 +197,12 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-18-7485baaf8fedf88b6efb": {
       "title": "日本广岛市通过决议 要求坚持“无核三原则” - 新华报业网",
@@ -264,12 +264,12 @@
       "id": "2026-12-18-7485baaf8fedf88b6efb",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T17:46:18Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T13:53:00Z",
       "latest_published_at": "2026-12-17T14:13:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-18-9891c6aab3fa15c5fe03": {
       "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
@@ -331,13 +331,80 @@
       "id": "2026-12-18-9891c6aab3fa15c5fe03",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T18:01:32Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T07:46:25Z",
       "latest_published_at": "2026-12-17T13:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
+    },
+    "2026-12-18-6ab3d9326d386fe4604b": {
+      "title": "US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdndxZkg0bVpXTmpDUDh4bk5WS2tyT1lLRTBILXZZWVE3MDJhM0xteURhQ1FaME8zYmdnN1JLd0gxQkRZYzBScnU1NjFaT2JKd3NTYkN1NnVDRXIzTmJyNlRtQXQxM0VMc1hvWnRiV1cwNGFwMWVWeFRIZjhaQlFucTF1SXR5alI3VDRpRVVuSQ?oc=5",
+      "summary": "US House Democrats unveil AI Bill of Rights for 120th Congress IAPP",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "IAPP",
+      "publisher_url": "https://iapp.org",
+      "country": "US",
+      "published_at": "2026-12-17T18:09:02Z",
+      "lang": "en",
+      "t": "美国众议院民主党为第120届国会揭幕AI权利法案 - IAPP",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "IAPP",
+        "The Washington Post",
+        "WRNJ Radio"
+      ],
+      "articles": [
+        {
+          "title": "US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
+          "t": "美国众议院民主党为第120届国会揭幕AI权利法案 - IAPP",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdndxZkg0bVpXTmpDUDh4bk5WS2tyT1lLRTBILXZZWVE3MDJhM0xteURhQ1FaME8zYmdnN1JLd0gxQkRZYzBScnU1NjFaT2JKd3NTYkN1NnVDRXIzTmJyNlRtQXQxM0VMc1hvWnRiV1cwNGFwMWVWeFRIZjhaQlFucTF1SXR5alI3VDRpRVVuSQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://iapp.org",
+          "published_at": "2026-12-17T18:09:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IAPP"
+        },
+        {
+          "title": "Jeffries, Gottheimer and House Democrats unveil AI Bill of Rights ahead of 120th Congress - WRNJ Radio",
+          "t": "Jeffries, Gottheimer and House Democratics 在第120届国会前揭幕AI 《权利法案》 - WRNJ Radio",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0thVmtPd2E1SmdWU1RKSks3U0hLSDRBdERmQ3dQT0lVQ3hyeklpb1pBajUtd1d3UU9IMktZQnJjZmFWYmdTT0x5R0xJT3B3SFVtMWxqNXQ1V3FSazlvX3JEMnVsb1R2dzJRRmxvcmZaU2Z5VTFkYTI3eEFDYnlQUzhQT0h2M0dLMGpranIzdVdxazJucVFfWjdDQ3JxZGw2Z1ZFUzVEaEF6NEE3UnlMUA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wrnjradio.com",
+          "published_at": "2026-12-17T09:19:17Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WRNJ Radio"
+        },
+        {
+          "title": "House Democrats unveil an ‘AI Bill of Rights’ - The Washington Post",
+          "t": "众议院民主党人揭幕“AI权利法案”-华盛顿邮报",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.washingtonpost.com",
+          "published_at": "2026-12-16T18:20:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Washington Post"
+        }
+      ],
+      "id": "2026-12-18-6ab3d9326d386fe4604b",
+      "detail_path": "data/events/2026-12-18.json",
+      "first_seen_at": "2026-12-17T18:16:18Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
+      "first_published_at": "2026-12-16T18:20:20Z",
+      "latest_published_at": "2026-12-17T18:09:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-17T18:01:32Z"
+  "updated_at": "2026-12-17T18:16:18Z"
 }

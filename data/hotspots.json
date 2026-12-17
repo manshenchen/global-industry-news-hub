@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:01:32Z",
+  "updated_at": "2026-12-17T18:16:18Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -180,7 +180,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-17T01:54:34Z",
       "total_article_count": 12,
@@ -444,7 +444,7 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:43:22Z",
       "total_article_count": 19,
@@ -550,7 +550,7 @@
       "id": "2026-12-17-ba9b4ee0056cee79f107",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T13:15:58Z",
       "latest_published_at": "2026-12-17T13:27:23Z",
       "total_article_count": 6,
@@ -692,7 +692,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
@@ -785,7 +785,7 @@
       "id": "2026-12-17-37150c991ca888afd13d",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T08:01:45Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-16T22:19:00Z",
       "latest_published_at": "2026-12-17T01:12:44Z",
       "total_article_count": 5,
@@ -865,7 +865,7 @@
       "id": "2026-12-17-029d0eb7afc05734ade7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T12:31:40Z",
       "latest_published_at": "2026-12-17T15:14:33Z",
       "total_article_count": 4,
@@ -945,7 +945,7 @@
       "id": "2026-12-17-c996ca6e45648e35d139",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T07:52:02Z",
       "latest_published_at": "2026-12-17T09:08:00Z",
       "total_article_count": 4,
@@ -1049,7 +1049,7 @@
       "id": "2026-12-17-d0c5b0cb503114e6b5f1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T01:31:13Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-16T15:01:41Z",
       "latest_published_at": "2026-12-17T06:40:00Z",
       "total_article_count": 6,
@@ -1189,12 +1189,79 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-16T09:34:39Z",
       "latest_published_at": "2026-12-17T02:43:18Z",
       "total_article_count": 9,
       "total_source_count": 8,
       "rank": 9
+    },
+    {
+      "title": "US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdndxZkg0bVpXTmpDUDh4bk5WS2tyT1lLRTBILXZZWVE3MDJhM0xteURhQ1FaME8zYmdnN1JLd0gxQkRZYzBScnU1NjFaT2JKd3NTYkN1NnVDRXIzTmJyNlRtQXQxM0VMc1hvWnRiV1cwNGFwMWVWeFRIZjhaQlFucTF1SXR5alI3VDRpRVVuSQ?oc=5",
+      "summary": "US House Democrats unveil AI Bill of Rights for 120th Congress IAPP",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "IAPP",
+      "publisher_url": "https://iapp.org",
+      "country": "US",
+      "published_at": "2026-12-17T18:09:02Z",
+      "lang": "en",
+      "t": "美国众议院民主党为第120届国会揭幕AI权利法案 - IAPP",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "IAPP",
+        "The Washington Post",
+        "WRNJ Radio"
+      ],
+      "articles": [
+        {
+          "title": "US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
+          "t": "美国众议院民主党为第120届国会揭幕AI权利法案 - IAPP",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdndxZkg0bVpXTmpDUDh4bk5WS2tyT1lLRTBILXZZWVE3MDJhM0xteURhQ1FaME8zYmdnN1JLd0gxQkRZYzBScnU1NjFaT2JKd3NTYkN1NnVDRXIzTmJyNlRtQXQxM0VMc1hvWnRiV1cwNGFwMWVWeFRIZjhaQlFucTF1SXR5alI3VDRpRVVuSQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://iapp.org",
+          "published_at": "2026-12-17T18:09:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IAPP"
+        },
+        {
+          "title": "Jeffries, Gottheimer and House Democrats unveil AI Bill of Rights ahead of 120th Congress - WRNJ Radio",
+          "t": "Jeffries, Gottheimer and House Democratics 在第120届国会前揭幕AI 《权利法案》 - WRNJ Radio",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0thVmtPd2E1SmdWU1RKSks3U0hLSDRBdERmQ3dQT0lVQ3hyeklpb1pBajUtd1d3UU9IMktZQnJjZmFWYmdTT0x5R0xJT3B3SFVtMWxqNXQ1V3FSazlvX3JEMnVsb1R2dzJRRmxvcmZaU2Z5VTFkYTI3eEFDYnlQUzhQT0h2M0dLMGpranIzdVdxazJucVFfWjdDQ3JxZGw2Z1ZFUzVEaEF6NEE3UnlMUA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wrnjradio.com",
+          "published_at": "2026-12-17T09:19:17Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WRNJ Radio"
+        },
+        {
+          "title": "House Democrats unveil an ‘AI Bill of Rights’ - The Washington Post",
+          "t": "众议院民主党人揭幕“AI权利法案”-华盛顿邮报",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.washingtonpost.com",
+          "published_at": "2026-12-16T18:20:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Washington Post"
+        }
+      ],
+      "id": "2026-12-18-6ab3d9326d386fe4604b",
+      "detail_path": "data/events/2026-12-18.json",
+      "first_seen_at": "2026-12-17T18:16:18Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
+      "first_published_at": "2026-12-16T18:20:20Z",
+      "latest_published_at": "2026-12-17T18:09:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     },
     {
       "title": "Pope Leo’s 2027 peace message raises alarm over dangers of AI use in warfare and space - Georgia Bulletin",
@@ -1292,12 +1359,12 @@
       "id": "2026-12-16-66a3013f849e23d2aa25",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-15T23:16:21Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-15T19:22:00Z",
       "latest_published_at": "2026-12-17T17:26:48Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "日本广岛市通过决议 要求坚持“无核三原则” - 新华报业网",
@@ -1359,12 +1426,12 @@
       "id": "2026-12-18-7485baaf8fedf88b6efb",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T17:46:18Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T13:53:00Z",
       "latest_published_at": "2026-12-17T14:13:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
@@ -1426,12 +1493,12 @@
       "id": "2026-12-18-9891c6aab3fa15c5fe03",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T18:01:32Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T07:46:25Z",
       "latest_published_at": "2026-12-17T13:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement - Benton Institute for Broadband & Society",
@@ -1493,12 +1560,12 @@
       "id": "2026-12-18-4604a6a9b42f04737f8c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:01:42Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-16T22:37:13Z",
       "latest_published_at": "2026-12-17T12:05:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "国家发展改革委 国家能源局发布《关于核发核电零碳电力证书的通知》 - 中国能源新闻网",
@@ -1560,12 +1627,12 @@
       "id": "2026-12-17-a2e8197f4e02861065c0",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:46:06Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T08:44:00Z",
       "latest_published_at": "2026-12-17T11:58:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "EU leaders agree Ukraine can take further step in membership bid",
@@ -1628,12 +1695,12 @@
       "id": "2026-12-18-f34ed168c991aa41a205",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T00:31:43Z",
       "latest_published_at": "2026-12-17T11:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "菲律宾副总统莎拉被弹劾 - 新华网",
@@ -1695,12 +1762,12 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期 - 军网",
@@ -1762,12 +1829,12 @@
       "id": "2026-12-17-35651ef4c0036a3c4e32",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:16:29Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T07:16:34Z",
       "latest_published_at": "2026-12-17T09:27:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "360WiSE® Wins 2026 TechBehemoths Awards in Artificial Intelligence, Advertising, and Branding - USA Today",
@@ -1829,12 +1896,12 @@
       "id": "2026-12-17-7372b7226a0c3d4621dc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T08:20:00Z",
       "latest_published_at": "2026-12-17T09:09:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence - Business Insider",
@@ -1896,76 +1963,9 @@
       "id": "2026-12-17-69d36fd63546d2476b0f",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:46:17Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:16:18Z",
       "first_published_at": "2026-12-17T07:46:00Z",
       "latest_published_at": "2026-12-17T07:46:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "中方敦促日方：停止在台湾问题上挑衅越线 - 京报网",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EdHAxVHo2djFkRE9VRmJLcTJCeUc5aVNYemRFR0V1MkRJdlcxUHRONTRGa0VyLWR6dkhrUV9xSE1SelBoQnJhMDZ1cndfSGFmbFZsanhXNU53VTRhUmc?oc=5",
-      "summary": "中方敦促日方：停止在台湾问题上挑衅越线 京报网 外交部：敦促日方停止在台湾问题上挑衅越线- 中国日报网 China Daily 中方已向日方提出严正交涉 腾讯新闻 日本与台湾地区签署所谓经济框架协议，外交部回应 ThePaper.cn 新浪网· 手机新浪网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "京报网",
-      "publisher_url": "https://news.bjd.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-17T07:39:50Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "京报网",
-        "人民网",
-        "新蓝网"
-      ],
-      "articles": [
-        {
-          "title": "中方敦促日方：停止在台湾问题上挑衅越线 - 京报网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EdHAxVHo2djFkRE9VRmJLcTJCeUc5aVNYemRFR0V1MkRJdlcxUHRONTRGa0VyLWR6dkhrUV9xSE1SelBoQnJhMDZ1cndfSGFmbFZsanhXNU53VTRhUmc?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.bjd.com.cn",
-          "published_at": "2026-12-17T07:39:50Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "京报网"
-        },
-        {
-          "title": "外交部：敦促日方停止在台湾问题上挑衅越线 - 新蓝网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vckVDUkRidFlxQ0RVeFBLNkREa0NtYmZZdUs3QUlSRWIyV2c5eVpnaDRJZFhlejF5ZmVteExhTG9KVWI3M1pkcW1hREg2Nm8?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.cztv.com",
-          "published_at": "2026-12-17T07:37:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新蓝网"
-        },
-        {
-          "title": "外交部：敦促日方停止在台湾问题上挑衅越线--国际 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KRTdDS3luWGIzVDNUNWIyZ3ZCR21ZTFRFYkhrT1N3TDJDclU1NjVKb20xVl9ZekhULTJOY19TdUpmdEVzaUowcERmR2pOQXR1aWRUWDNianNiRFpUWDRRYW91d2ZyUUpDUTJHNw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://world.people.com.cn",
-          "published_at": "2026-12-17T07:33:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
-        }
-      ],
-      "id": "2026-12-17-0dff7bacde26f19fccb4",
-      "detail_path": "data/events/2026-12-17.json",
-      "first_seen_at": "2026-12-17T13:16:19Z",
-      "last_ranked_at": "2026-12-17T18:01:32Z",
-      "first_published_at": "2026-12-17T07:33:00Z",
-      "latest_published_at": "2026-12-17T07:39:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
