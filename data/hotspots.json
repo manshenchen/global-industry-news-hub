@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:16:41Z",
+  "updated_at": "2026-12-17T23:31:27Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -102,12 +102,92 @@
       "id": "2026-12-17-ba9b4ee0056cee79f107",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T13:15:58Z",
       "latest_published_at": "2026-12-17T13:27:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 1
+    },
+    {
+      "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks - KATU",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdl9acW4ySmduM0Y5aVp5Rk1VYWJJdWZVNHBiS29zYkU2dE03RndleFhzaDFtNjI1ZVZiNmd2NkpWODM1MXh0cDgxTTR4UEFPd0V1d3RIZDdnUmNFMEZydkw3cWd4cjd3OUJZZkpBUXhDTnh2UVc0NHYyVVZfeENLam4wSjY4MEk5enVhbnFGcmVCdzBrTlctand1VGhIb3dBT3pkRTV2dzJlNkFLLU1sa2I4Y3poMUZYaVQycEVSYjBiOUdtRC05cG9ncUVuazVmazRrWkpCeVpkUHpTNHNwN3NXT0g0UQ?oc=5",
+      "summary": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks KATU",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KATU",
+      "publisher_url": "https://katu.com",
+      "country": "US",
+      "published_at": "2026-12-17T22:42:45Z",
+      "lang": "en",
+      "t": "AI会终结人类吗? 顶尖技术内幕和网络安全专家警告风险增加 - KATU",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "13WHAM-TV",
+        "KATU",
+        "The National News Desk",
+        "WKRC"
+      ],
+      "articles": [
+        {
+          "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks - KATU",
+          "t": "AI会终结人类吗? 顶尖技术内幕和网络安全专家警告风险增加 - KATU",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdl9acW4ySmduM0Y5aVp5Rk1VYWJJdWZVNHBiS29zYkU2dE03RndleFhzaDFtNjI1ZVZiNmd2NkpWODM1MXh0cDgxTTR4UEFPd0V1d3RIZDdnUmNFMEZydkw3cWd4cjd3OUJZZkpBUXhDTnh2UVc0NHYyVVZfeENLam4wSjY4MEk5enVhbnFGcmVCdzBrTlctand1VGhIb3dBT3pkRTV2dzJlNkFLLU1sa2I4Y3poMUZYaVQycEVSYjBiOUdtRC05cG9ncUVuazVmazRrWkpCeVpkUHpTNHNwN3NXT0g0UQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katu.com",
+          "published_at": "2026-12-17T22:42:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATU"
+        },
+        {
+          "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks - 13WHAM-TV",
+          "t": "AI会终结人类吗? 顶尖技术内幕和网络安全专家警告风险增加 - 13 WHAM-TV",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONkxVTE9xRWFXeEkzbXRmdzRxSUJlMGUwUmFVMlhOTVVjNE41NUlGZEFZd0ZxeUtVTGpwMWZ2aURvZ3ZobW94REpjOHBxSEVrek9VMEJ2VFFpa3pyTk9RZXNnN0E4X3E3S1NIdnhZRHhQVmgxS0RjLXBkWmhjTmRIekQzWFNTakhLOC1qdlVZYTd3QkdjUW5keVY0WEtSRVVoR01UNTU0NWp2WUlqMHJGTXhFTi1vVkpIcVBiNUU0RkVlaWdCdnRUVTVyYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://13wham.com",
+          "published_at": "2026-12-17T22:40:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "13WHAM-TV"
+        },
+        {
+          "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks - The National News Desk",
+          "t": "AI会终结人类吗? 顶尖技术内幕和网络安全专家警告风险不断增长 - 国家新闻台",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUEF4Q0RJTV9ZRzJOZXVRNHZTTGVGb001WHBlN2tWLVhRMGJJeXJ4RUViMDZqR1loNjlVbE1ybTJ6TDVTNktZR2ZGT0o1eGNrY0I5WGhDcktNbEo5cFZRRzV5em1QZjRzNWpBVktLMmhyaWtveFRJVGdHb1VJa1c4LTZfMGdDalhBNEd0Q1pXZXp3MGdMYzB5c0NNVS10clBsM1FTVTNQVjZIbWk0YTR3cGxQcXJRR2g4ZGYwN2FVb1cweWhrenlUcDFWeWVSQ1RUS0Eza1MwMA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://thenationaldesk.com",
+          "published_at": "2026-12-17T22:37:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The National News Desk"
+        },
+        {
+          "title": "Will AI end humanity? Top tech insiders, cybersecurity experts warn of growing risks - WKRC",
+          "t": "AI会终结人类吗?顶尖技术内幕,网络安全专家警告风险不断增长-WKRC",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWDhicUl5LTNUbGdwbXNmTWlnelNjaXpOdjNOQ016VXU4N2xpRWlSUmhUTkVYMnZNLW9JeG1PZk1OT1UwQWpSbHktTUZrT240RjVfcm1rSTFxUmxOSFd4SXR2X3RZejJsLU85bW1MeXRRQjM4NHV2cHJPZVJTbENGS1BuTXhJV0xMWVFrLWFlemctaE95bVFJY1ZhSGM4Q3hTVHUxdDlNeEJGTW5NRFlQMEpxR0w1a3JPb3ZIVGpwNEhoSVVsNnpBclB5aVlOeEVRRnNSQnZnX3RUNWx1MTlVTEZVRXUxbVVEVmJzX0xRRFJ2TTE2bFE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://local12.com",
+          "published_at": "2026-12-17T20:54:53Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKRC"
+        }
+      ],
+      "id": "2026-12-18-e9958dff2f5d1bc48830",
+      "detail_path": "data/events/2026-12-18.json",
+      "first_seen_at": "2026-12-17T23:01:38Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
+      "first_published_at": "2026-12-17T20:54:53Z",
+      "latest_published_at": "2026-12-17T22:42:45Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 2
     },
     {
       "title": "Xoople and Multiverse Computing Partner to Advance AI Powered Earth Intelligence - HPCwire",
@@ -182,12 +262,12 @@
       "id": "2026-12-17-69d36fd63546d2476b0f",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:46:17Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T07:46:00Z",
       "latest_published_at": "2026-12-17T18:19:53Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "UK PM announces plan to replace House of Lords with elected Senate",
@@ -262,12 +342,12 @@
       "id": "2026-12-17-029d0eb7afc05734ade7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T12:31:40Z",
       "latest_published_at": "2026-12-17T15:14:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
@@ -342,12 +422,12 @@
       "id": "2026-12-18-1c6fd8e321fdf9d52526",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:01:19Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T02:59:48Z",
       "latest_published_at": "2026-12-17T14:55:40Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "日本广岛市通过决议 要求坚持“无核三原则” - 新华报业网",
@@ -422,12 +502,12 @@
       "id": "2026-12-18-7485baaf8fedf88b6efb",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T17:46:18Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T07:30:48Z",
       "latest_published_at": "2026-12-17T14:13:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "商务部：近期对三家欧盟企业在华实体开展外国补贴影响初步调查 - 21财经",
@@ -502,12 +582,12 @@
       "id": "2026-12-17-c996ca6e45648e35d139",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T07:52:02Z",
       "latest_published_at": "2026-12-17T09:08:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 习近平系列重要讲话数据库",
@@ -642,79 +722,79 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-16T09:34:39Z",
       "latest_published_at": "2026-12-17T02:43:18Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 7
+      "rank": 8
     },
     {
-      "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks - KATU",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdl9acW4ySmduM0Y5aVp5Rk1VYWJJdWZVNHBiS29zYkU2dE03RndleFhzaDFtNjI1ZVZiNmd2NkpWODM1MXh0cDgxTTR4UEFPd0V1d3RIZDdnUmNFMEZydkw3cWd4cjd3OUJZZkpBUXhDTnh2UVc0NHYyVVZfeENLam4wSjY4MEk5enVhbnFGcmVCdzBrTlctand1VGhIb3dBT3pkRTV2dzJlNkFLLU1sa2I4Y3poMUZYaVQycEVSYjBiOUdtRC05cG9ncUVuazVmazRrWkpCeVpkUHpTNHNwN3NXT0g0UQ?oc=5",
-      "summary": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks KATU",
+      "title": "Trump administration begins tracking how AI is transforming the US economy - KY3",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkRRLW52VHNkXzJkbFozNGtPb0IwRXdoSEU5NHZlbTVERmVZaFFDSU1oVnc5aXFhWUFCQ1FHSmt6R1ZGZ1QtR0gxLUdWUnhNZm1iRVYyX0ttVm1FZGhhTVVwWHJHUF91dnAwUHIyeVo0RlExcVRxbk95RnZRMWdIbl9JZTd1TXBrRVlvenBFcnVyNU5ISHV0dlpBVFNqR1dJQlJtRNIBuAFBVV95cUxPUXJDajVDV29PSVBycVV0TjNicnBWTk94RnlsU1VhUWdxMTBzVFZCb1dNUHRva3F6bVhKTWpxekNTYkY3U1VWRHJSdkRRTzk5S0NDcExOeDBpU3lUQTRpT1hlSUZIRlZod2hIYWZKblBIcWNweXlxVnJlMzk3TUhQck1SQXFDUEc5bHI3eVRuWW9lRnVzNktlZjRaeGpiTFViNjY4SkhRd2QycGpvQmxKZjJKTVFIalVE?oc=5",
+      "summary": "Trump administration begins tracking how AI is transforming the US economy KY3",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KATU",
-      "publisher_url": "https://katu.com",
+      "publisher": "KY3",
+      "publisher_url": "https://www.ky3.com",
       "country": "US",
-      "published_at": "2026-12-17T22:42:45Z",
+      "published_at": "2026-12-17T22:41:00Z",
       "lang": "en",
-      "t": "AI会终结人类吗? 顶尖技术内幕和网络安全专家警告风险增加 - KATU",
+      "t": "特朗普政府开始追踪AI如何改变美国经济-KY3",
       "source_count": 3,
       "article_count": 3,
       "sources": [
-        "KATU",
-        "The National News Desk",
-        "WKRC"
+        "KPTV",
+        "KWQC",
+        "KY3"
       ],
       "articles": [
         {
-          "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks - KATU",
-          "t": "AI会终结人类吗? 顶尖技术内幕和网络安全专家警告风险增加 - KATU",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdl9acW4ySmduM0Y5aVp5Rk1VYWJJdWZVNHBiS29zYkU2dE03RndleFhzaDFtNjI1ZVZiNmd2NkpWODM1MXh0cDgxTTR4UEFPd0V1d3RIZDdnUmNFMEZydkw3cWd4cjd3OUJZZkpBUXhDTnh2UVc0NHYyVVZfeENLam4wSjY4MEk5enVhbnFGcmVCdzBrTlctand1VGhIb3dBT3pkRTV2dzJlNkFLLU1sa2I4Y3poMUZYaVQycEVSYjBiOUdtRC05cG9ncUVuazVmazRrWkpCeVpkUHpTNHNwN3NXT0g0UQ?oc=5",
+          "title": "Trump administration begins tracking how AI is transforming the US economy - KY3",
+          "t": "特朗普政府开始追踪AI如何改变美国经济-KY3",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkRRLW52VHNkXzJkbFozNGtPb0IwRXdoSEU5NHZlbTVERmVZaFFDSU1oVnc5aXFhWUFCQ1FHSmt6R1ZGZ1QtR0gxLUdWUnhNZm1iRVYyX0ttVm1FZGhhTVVwWHJHUF91dnAwUHIyeVo0RlExcVRxbk95RnZRMWdIbl9JZTd1TXBrRVlvenBFcnVyNU5ISHV0dlpBVFNqR1dJQlJtRNIBuAFBVV95cUxPUXJDajVDV29PSVBycVV0TjNicnBWTk94RnlsU1VhUWdxMTBzVFZCb1dNUHRva3F6bVhKTWpxekNTYkY3U1VWRHJSdkRRTzk5S0NDcExOeDBpU3lUQTRpT1hlSUZIRlZod2hIYWZKblBIcWNweXlxVnJlMzk3TUhQck1SQXFDUEc5bHI3eVRuWW9lRnVzNktlZjRaeGpiTFViNjY4SkhRd2QycGpvQmxKZjJKTVFIalVE?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://katu.com",
-          "published_at": "2026-12-17T22:42:45Z",
+          "publisher_url": "https://www.ky3.com",
+          "published_at": "2026-12-17T22:41:00Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "KATU"
+          "publisher": "KY3"
         },
         {
-          "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks - The National News Desk",
-          "t": "AI会终结人类吗? 顶尖技术内幕和网络安全专家警告风险不断增长 - 国家新闻台",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUEF4Q0RJTV9ZRzJOZXVRNHZTTGVGb001WHBlN2tWLVhRMGJJeXJ4RUViMDZqR1loNjlVbE1ybTJ6TDVTNktZR2ZGT0o1eGNrY0I5WGhDcktNbEo5cFZRRzV5em1QZjRzNWpBVktLMmhyaWtveFRJVGdHb1VJa1c4LTZfMGdDalhBNEd0Q1pXZXp3MGdMYzB5c0NNVS10clBsM1FTVTNQVjZIbWk0YTR3cGxQcXJRR2g4ZGYwN2FVb1cweWhrenlUcDFWeWVSQ1RUS0Eza1MwMA?oc=5",
+          "title": "Trump administration begins tracking how AI is transforming the US economy - KWQC",
+          "t": "特朗普政府开始追踪AI如何改变美国经济-KWQC",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMG45VDlJQ0RxSTNDUGtpeVlhcG95YUdVOXhibmJQMHp5Z2oydEdpZGhZUDE3SXZENUpYaFlkNUdCcldxNGtYbEhKd3dFdWRYbGk4WFBEWW1ISkIteWFhZkxpZHlFVU5TY01USFM3RWVKRmMtUkhpam4xbzVYOWktSG1DM24tR3VudFZMS0hzOUw2WG1icVMxVGU5Y081QXV4MTlUMFNR0gG6AUFVX3lxTE9RN0t5YUlFQnVTWnpBUnpOY2Vkbkg5TV9BajRnaEdnV2htZ2kyejhUbFlHdzBEaElWNHNsY1hIRkhCYmRGbnR6UmlTSWFrLU9EQUVrY1ZpY0ppTl9Bd1dreU50VjE3ZkktMWVET21kX3ZXZWF2Wm1oM05RV3U3c2JqRTBORkM5VVZ0VUhrbGpVRm9USkFNYzBCZ0c5bTZIU0N3WEhlUUhLek8zSVpOTXF6aVFKNWtPTklFUQ?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://thenationaldesk.com",
-          "published_at": "2026-12-17T22:37:22Z",
+          "publisher_url": "https://www.kwqc.com",
+          "published_at": "2026-12-17T22:41:00Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "The National News Desk"
+          "publisher": "KWQC"
         },
         {
-          "title": "Will AI end humanity? Top tech insiders, cybersecurity experts warn of growing risks - WKRC",
-          "t": "AI会终结人类吗?顶尖技术内幕,网络安全专家警告风险不断增长-WKRC",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWDhicUl5LTNUbGdwbXNmTWlnelNjaXpOdjNOQ016VXU4N2xpRWlSUmhUTkVYMnZNLW9JeG1PZk1OT1UwQWpSbHktTUZrT240RjVfcm1rSTFxUmxOSFd4SXR2X3RZejJsLU85bW1MeXRRQjM4NHV2cHJPZVJTbENGS1BuTXhJV0xMWVFrLWFlemctaE95bVFJY1ZhSGM4Q3hTVHUxdDlNeEJGTW5NRFlQMEpxR0w1a3JPb3ZIVGpwNEhoSVVsNnpBclB5aVlOeEVRRnNSQnZnX3RUNWx1MTlVTEZVRXUxbVVEVmJzX0xRRFJ2TTE2bFE?oc=5",
+          "title": "Trump administration begins tracking how AI is transforming the US economy - KPTV",
+          "t": "特朗普政府开始追踪AI如何改变美国经济-KPTV",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVVBdlZCNkxxQi1rTlNWSDM0cnMzY2FfaWRYbzZ3VW5rYndZNnhNY1dJVVoyWUU2NmNzQVg2RlBDZkRHc25lNFdZUDZrejFMNHF2X1BKU0FBeS1jN3hYaG1vZ3hCcFZNMklYZFRWdmd1bTZQOTNVLUp3RUQzUUdKTE1KUnoyYWZydkc5Nzl2Snc5V2xCQ2tYYlZ2WGt0MkRVdUxQeWxB0gG6AUFVX3lxTFA2enBUb21mVXNtbVV4emRzUE8zQVhORGlOcnNNS3B5b3VtWXpCTU80dTM0X3V2aDRKMER3N2toSGtTeUJnX3FBdHNCaDM4Slc0ekJMSnlyQ2N6Qjd1aDFmRFpiMmhNRnczcjlIMzVLamdTWjl4MGYwSXNTRlpmSDZIcTJDUjUxOWhDX1JWSnFLZTFWU1JIdVNXZ182dk9RNnE2MFVIZzFqdzc4d0QweDdBRlFFUUE2Y3FNQQ?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://local12.com",
-          "published_at": "2026-12-17T20:54:53Z",
+          "publisher_url": "https://www.kptv.com",
+          "published_at": "2026-12-17T22:41:00Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "WKRC"
+          "publisher": "KPTV"
         }
       ],
-      "id": "2026-12-18-e9958dff2f5d1bc48830",
+      "id": "2026-12-18-84ea0dbdd0b658119b89",
       "detail_path": "data/events/2026-12-18.json",
-      "first_seen_at": "2026-12-17T23:01:38Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
-      "first_published_at": "2026-12-17T20:54:53Z",
-      "latest_published_at": "2026-12-17T22:42:45Z",
+      "first_seen_at": "2026-12-17T23:31:27Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
+      "first_published_at": "2026-12-17T22:41:00Z",
+      "latest_published_at": "2026-12-17T22:41:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Sängerin Nicole auch unter den Trauergästen: Trauerfeier für Ralph Siegel: Freunde und Familie nehmen Abschied - Saarbrücker Zeitung",
@@ -776,12 +856,12 @@
       "id": "2026-12-18-6d1fa5874982d8f269ff",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:46:23Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T14:32:44Z",
       "latest_published_at": "2026-12-17T15:11:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
@@ -843,12 +923,12 @@
       "id": "2026-12-18-9891c6aab3fa15c5fe03",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T18:01:32Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T07:46:25Z",
       "latest_published_at": "2026-12-17T13:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "长安汽车或主动暂缓阿维塔10%股权转让，拟延期至2027年交易 - 新京报",
@@ -910,12 +990,12 @@
       "id": "2026-12-18-2fcef5fc98fbe1d52401",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:16:15Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T10:36:51Z",
       "latest_published_at": "2026-12-17T12:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "国家发展改革委 国家能源局发布《关于核发核电零碳电力证书的通知》 - 中国能源新闻网",
@@ -977,12 +1057,12 @@
       "id": "2026-12-17-a2e8197f4e02861065c0",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:46:06Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T08:44:00Z",
       "latest_published_at": "2026-12-17T11:58:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "EU leaders agree Ukraine can take further step in membership bid",
@@ -1045,12 +1125,12 @@
       "id": "2026-12-18-f34ed168c991aa41a205",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T00:31:43Z",
       "latest_published_at": "2026-12-17T11:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "菲律宾副总统莎拉被弹劾 - 新华网",
@@ -1112,12 +1192,12 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期 - 军网",
@@ -1179,12 +1259,12 @@
       "id": "2026-12-17-35651ef4c0036a3c4e32",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:16:29Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T07:16:34Z",
       "latest_published_at": "2026-12-17T09:27:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "360WiSE® Wins 2026 TechBehemoths Awards in Artificial Intelligence, Advertising, and Branding - USA Today",
@@ -1246,12 +1326,12 @@
       "id": "2026-12-17-7372b7226a0c3d4621dc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T08:20:00Z",
       "latest_published_at": "2026-12-17T09:09:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "中方敦促日方：停止在台湾问题上挑衅越线 - 京报网",
@@ -1313,12 +1393,12 @@
       "id": "2026-12-17-0dff7bacde26f19fccb4",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T13:16:19Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T07:33:00Z",
       "latest_published_at": "2026-12-17T07:39:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein - BR",
@@ -1380,12 +1460,12 @@
       "id": "2026-12-17-4a3fd07072ff59909cd6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T05:20:48Z",
       "latest_published_at": "2026-12-17T09:55:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "6DoF内蔵XR/ARグラス「VITURE Luma Cyber Ultra」のサイバーパンクモデル予約開始 - エルミタージュ秋葉原",
@@ -1447,76 +1527,9 @@
       "id": "2026-12-17-bb3536049204ace83be6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
+      "last_ranked_at": "2026-12-17T23:31:27Z",
       "first_published_at": "2026-12-17T01:00:02Z",
       "latest_published_at": "2026-12-17T07:23:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查 - Sohu",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTVrRU9UV3QwZHhzdlVaRHhYMkV0WkkzbUJlLXBLcDg1RHg2SHhzckNhajlELWRRdzBIdS16SS15cGV3bHdybjBuS0pGX3dFWVdiU2tLOE1EODRZQ2JtVVZza1B4dWVTcGxPOFdGcTVXZ2lEaS1FdFpjSDlQcFlNRi00VEg4WXdh?oc=5",
-      "summary": "中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查 Sohu 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "Sohu",
-      "publisher_url": "https://m.sohu.com",
-      "country": "CN",
-      "published_at": "2026-12-17T07:15:13Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Sohu",
-        "新华网",
-        "财联社"
-      ],
-      "articles": [
-        {
-          "title": "中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTVrRU9UV3QwZHhzdlVaRHhYMkV0WkkzbUJlLXBLcDg1RHg2SHhzckNhajlELWRRdzBIdS16SS15cGV3bHdybjBuS0pGX3dFWVdiU2tLOE1EODRZQ2JtVVZza1B4dWVTcGxPOFdGcTVXZ2lEaS1FdFpjSDlQcFlNRi00VEg4WXdh?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-17T07:15:13Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        },
-        {
-          "title": "15:03:51【中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查】 - 财联社",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XSjdLTlVVaVdULWs1UXp4VTB4NEhIV05EcXB6OEQ4NHVOMUVtZ0Z5aHN6b2FMNWJSNWZzMFh6SkN6ZlNDZjd4ag?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.cls.cn",
-          "published_at": "2026-12-17T07:03:51Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "财联社"
-        },
-        {
-          "title": "中国电信内蒙古分公司原党组成员、副总经理萨音高瓦接受纪律审查和监察调查 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaDJSOFY3akEzQnY1aVkwVkJHb1NHdXpYTV9ZUHhhSzVJbkRRMURiSjEzalFlRHNCM1l4ZHF5Qk15TjNuR3Rzd2VBbTJxZFZPRzVlV3BmOVpTeUo0MVAxblNIeDJGakt2U2NJZGhVeC16ckZPNmN2RDY3NzQ1bldCTzFn?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.news.cn",
-          "published_at": "2026-12-17T07:01:25Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-17-41ad29b4f4658b3f8258",
-      "detail_path": "data/events/2026-12-17.json",
-      "first_seen_at": "2026-12-17T10:16:08Z",
-      "last_ranked_at": "2026-12-17T23:16:41Z",
-      "first_published_at": "2026-12-17T07:01:25Z",
-      "latest_published_at": "2026-12-17T07:15:13Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
