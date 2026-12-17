@@ -2599,7 +2599,7 @@
       "id": "2026-12-16-93429328e2cf37964058",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T10:46:07Z",
-      "last_ranked_at": "2026-12-17T13:16:19Z",
+      "last_ranked_at": "2026-12-17T13:31:35Z",
       "first_published_at": "2026-12-16T09:34:39Z",
       "latest_published_at": "2026-12-17T02:43:18Z",
       "total_article_count": 9,
@@ -3002,30 +3002,15 @@
       "published_at": "2026-12-16T15:20:17Z",
       "lang": "en",
       "t": "4个州起诉的AI公司在 \" 高风险 \" 技术发布前寻求更多的安全措施----ABC30 Fresno",
-      "source_count": 22,
-      "article_count": 22,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "ABC30 Fresno",
         "BNN Bloomberg",
-        "Bozeman Daily Chronicle",
         "CP24",
-        "Daily Democrat",
-        "Daily Herald",
-        "hngnews.com",
         "KCRA",
-        "Mainline Media News",
         "Naharnet",
         "PBS",
-        "Pioneer Press",
-        "Reading Eagle",
-        "Republican Herald",
-        "Scranton Times-Tribune",
-        "The Citizens' Voice",
-        "The Mercury News",
-        "The Morning Call",
-        "The Seattle Times",
-        "The Standard-Speaker",
-        "Trentonian",
         "WTOP News"
       ],
       "articles": [
@@ -3345,12 +3330,12 @@
       "id": "2026-12-16-690d07f7c5784d5cbbc6",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:14:07Z",
-      "last_ranked_at": "2026-12-17T13:16:19Z",
+      "last_ranked_at": "2026-12-17T13:31:35Z",
       "first_published_at": "2026-12-16T13:14:51Z",
       "latest_published_at": "2026-12-16T16:00:05Z",
       "total_article_count": 26,
       "total_source_count": 26,
-      "rank": 1
+      "rank": 6
     },
     "2026-12-16-ddc371634aebfcf4435a": {
       "title": "Infizierte Tablets: BSI warnt Besitzer mit Pop-up - Borkener Zeitung",
@@ -3624,12 +3609,12 @@
       "id": "2026-12-16-abf104299218a6fc3512",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T14:46:14Z",
-      "last_ranked_at": "2026-12-17T13:16:19Z",
+      "last_ranked_at": "2026-12-17T13:31:35Z",
       "first_published_at": "2026-12-16T14:03:27Z",
       "latest_published_at": "2026-12-16T21:19:20Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-16-552578d6e29102880f8a": {
       "title": "Here’s what people are saying about AI doomsday fears, which went mainstream in 2026 - Chicago Tribune",
@@ -3769,12 +3754,12 @@
       "id": "2026-12-16-552578d6e29102880f8a",
       "detail_path": "data/events/2026-12-16.json",
       "first_seen_at": "2026-12-16T15:16:16Z",
-      "last_ranked_at": "2026-12-17T13:16:19Z",
+      "last_ranked_at": "2026-12-17T13:31:35Z",
       "first_published_at": "2026-12-16T14:03:00Z",
       "latest_published_at": "2026-12-16T14:44:49Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 5
+      "rank": 4
     },
     "2026-12-16-d99bec703c48d5ee440d": {
       "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
@@ -3961,5 +3946,5 @@
       "rank": 15
     }
   },
-  "updated_at": "2026-12-17T13:16:19Z"
+  "updated_at": "2026-12-17T13:31:35Z"
 }
