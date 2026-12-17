@@ -62,12 +62,12 @@
       "id": "2026-12-18-4604a6a9b42f04737f8c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:01:42Z",
-      "last_ranked_at": "2026-12-17T17:46:18Z",
+      "last_ranked_at": "2026-12-17T18:01:32Z",
       "first_published_at": "2026-12-16T22:37:13Z",
       "latest_published_at": "2026-12-17T12:05:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-18-f34ed168c991aa41a205": {
       "title": "EU leaders agree Ukraine can take further step in membership bid",
@@ -130,12 +130,12 @@
       "id": "2026-12-18-f34ed168c991aa41a205",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T17:46:18Z",
+      "last_ranked_at": "2026-12-17T18:01:32Z",
       "first_published_at": "2026-12-17T00:31:43Z",
       "latest_published_at": "2026-12-17T11:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-18-33ca8f30e0966ba36fb3": {
       "title": "菲律宾副总统莎拉被弹劾 - 新华网",
@@ -197,12 +197,12 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T17:46:18Z",
+      "last_ranked_at": "2026-12-17T18:01:32Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-18-7485baaf8fedf88b6efb": {
       "title": "日本广岛市通过决议 要求坚持“无核三原则” - 新华报业网",
@@ -264,13 +264,80 @@
       "id": "2026-12-18-7485baaf8fedf88b6efb",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T17:46:18Z",
-      "last_ranked_at": "2026-12-17T17:46:18Z",
+      "last_ranked_at": "2026-12-17T18:01:32Z",
       "first_published_at": "2026-12-17T13:53:00Z",
       "latest_published_at": "2026-12-17T14:13:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 11
+    },
+    "2026-12-18-9891c6aab3fa15c5fe03": {
+      "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uTXpsN28tc3duOW1Xdmt6NTV2ZzlET1FEeW9rckdNY2hocE9MX0ZzamVlamwtdVBjbmt1U0NOY19XcHZlR2lDTEROaWE1c1BIOHhhZW0tTjRPM1VWbllZRXFhOA?oc=5",
+      "summary": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 国际金融报 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "国际金融报",
+      "publisher_url": "https://www.ifnews.com",
+      "country": "CN",
+      "published_at": "2026-12-17T13:04:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "同花顺财经",
+        "国际金融报",
+        "第一财经"
+      ],
+      "articles": [
+        {
+          "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uTXpsN28tc3duOW1Xdmt6NTV2ZzlET1FEeW9rckdNY2hocE9MX0ZzamVlamwtdVBjbmt1U0NOY19XcHZlR2lDTEROaWE1c1BIOHhhZW0tTjRPM1VWbllZRXFhOA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.ifnews.com",
+          "published_at": "2026-12-17T13:04:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "国际金融报"
+        },
+        {
+          "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 第一财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tazJ3NUhKTnBBajU5NTk5TUJSZ2h4S2cyLVI5dHBxMDk2cVU0SFZEME96clk0WHA5RWRudU14bkNGLWc1NExUcHZBcnJfd1RSQjZz?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.yicai.com",
+          "published_at": "2026-12-17T07:52:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "第一财经"
+        },
+        {
+          "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 同花顺财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wWkdyTWZTaFVTTUlNMThEWFMwUS02N2g4dWdFYlp4VmJ6YkppUHZYLW0xZlZvNV9ZR2Vad3M4em9YYVlmVTJmcDcwN2lEaDV6eV9SV1FqdS1Sc01sN1E?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://m.10jqka.com.cn",
+          "published_at": "2026-12-17T07:46:25Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "同花顺财经"
+        }
+      ],
+      "id": "2026-12-18-9891c6aab3fa15c5fe03",
+      "detail_path": "data/events/2026-12-18.json",
+      "first_seen_at": "2026-12-17T18:01:32Z",
+      "last_ranked_at": "2026-12-17T18:01:32Z",
+      "first_published_at": "2026-12-17T07:46:25Z",
+      "latest_published_at": "2026-12-17T13:04:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 12
     }
   },
-  "updated_at": "2026-12-17T17:46:18Z"
+  "updated_at": "2026-12-17T18:01:32Z"
 }
