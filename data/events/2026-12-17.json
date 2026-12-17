@@ -62,12 +62,12 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-17-6e2a1665631dcbb49c89": {
       "title": "习近平对高校思想政治工作作出重要指示 - 求是",
@@ -370,12 +370,12 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:11:15Z",
       "total_article_count": 17,
       "total_source_count": 17,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-17-7e7561a9ac6d8ba0a7b1": {
       "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker - PBS",
@@ -437,12 +437,12 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-17-cb810f8658fcc715dda7": {
       "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL",
@@ -582,12 +582,12 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-17-fb39a9b396a956bae4bc": {
       "title": "AI-powered holiday shopping surges as scammers use technology to create fake online stores - WBMA",
@@ -753,7 +753,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-16T21:48:24Z",
       "total_article_count": 11,
@@ -833,7 +833,7 @@
       "id": "2026-12-17-f0b5880bf801a518f2f6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T22:01:23Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T07:42:10Z",
       "latest_published_at": "2026-12-16T14:05:40Z",
       "total_article_count": 4,
@@ -1011,8 +1011,8 @@
       "published_at": "2026-12-16T22:22:00Z",
       "lang": "en",
       "t": "4个州起诉AI公司在发布\"高风险\"模型前要求采取安全措施 - AP新闻",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "10News.com",
         "5 EYEWITNESS NEWS",
@@ -1021,6 +1021,7 @@
         "KXLH News Helena",
         "News 5 Cleveland WEWS",
         "The Mercury",
+        "Toledo Blade",
         "WTKR"
       ],
       "articles": [
@@ -1035,6 +1036,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Associated Press"
+        },
+        {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - Toledo Blade",
+          "t": "四个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施----托莱多刀锋",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTlEzQW9wcGhEMEZwRnJBdWVHQUw1X0RlU1ZIQjJHZ0c0TnZUdk5ucXZuQ3pETWFJdHZVdU9WalhVOEZvTXdSdzBqR0VYVk1sbzF0OHNYSy1mRDhqb0R0ZnBPSmNPOEVKMjRqd0laemhhOFl5SG4zdXEzblZHMGx2Wnp1Sy1Ya2lUMGxmRElSRzhKRGZ4enJwSG90cE1uUnBJbmJjcXQyVWV6RE9Ic0N4aWlkNUdHWHQ4ZjVXYlp1Mm1RYU1SckRWdFhXTjFiTHNxS0s5YjlaRVZSZjhzdktUelBn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.toledoblade.com",
+          "published_at": "2026-12-16T21:43:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Toledo Blade"
         },
         {
           "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - 5 EYEWITNESS NEWS",
@@ -1124,12 +1137,12 @@
       "id": "2026-12-17-57fd68195fe8fdd49e72",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T23:01:24Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T15:50:09Z",
       "latest_published_at": "2026-12-16T22:22:00Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
-      "rank": 6
+      "total_article_count": 9,
+      "total_source_count": 9,
+      "rank": 3
     },
     "2026-12-17-d0c5b0cb503114e6b5f1": {
       "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会 - 杭州新闻",
@@ -1204,7 +1217,7 @@
       "id": "2026-12-17-d0c5b0cb503114e6b5f1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T01:31:13Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T15:01:41Z",
       "latest_published_at": "2026-12-16T23:18:00Z",
       "total_article_count": 4,
@@ -1271,13 +1284,80 @@
       "id": "2026-12-17-e10f037bb2b8f908c1af",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T01:31:13Z",
-      "last_ranked_at": "2026-12-17T01:46:15Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
       "first_published_at": "2026-12-16T12:00:00Z",
       "latest_published_at": "2026-12-16T22:17:01Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
+    },
+    "2026-12-17-867634f9e1c9fe55f6a1": {
+      "title": "国际油价16日上涨 - 中证网",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuYVUwNXdGaU9xZnNEalgwM0hfdjB6Y28xaFNzMEs2R01zRXRmZnhrMUtOS29aQng5b3ZhQ2ROSzBLMGp6N1p3YVlKempOa042dmVnNks5Z2VHNTF2aVJ5amZyZXAybVZRT1hrTFgyb25MTXZvZGhqMW1n?oc=5",
+      "summary": "国际油价16日上涨 中证网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中证网",
+      "publisher_url": "https://www.cs.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-17T00:11:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中证网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "国际油价16日上涨 - 中证网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuYVUwNXdGaU9xZnNEalgwM0hfdjB6Y28xaFNzMEs2R01zRXRmZnhrMUtOS29aQng5b3ZhQ2ROSzBLMGp6N1p3YVlKempOa042dmVnNks5Z2VHNTF2aVJ5amZyZXAybVZRT1hrTFgyb25MTXZvZGhqMW1n?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cs.com.cn",
+          "published_at": "2026-12-17T00:11:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中证网"
+        },
+        {
+          "title": "国际油价16日上涨 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkk2T3BTM05GV1A1RUwyMnBwaTFleTh0VnBiY2YwRGFTWEhJOVM4RG44WEpmczdxQ25SeXVfX0JsS3F3eVM5NEFsaGNSMVU2T01WMTg4bkNFRDQzU1BUeG15dFRWOVB1eTRucnRtSENuOVlxdnZ2bmtVclFQbzRVajBac1UxSEFTSjlQejJ1MHRVS0FvZjg0R3Bn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-16T21:55:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "国际油价16日上涨 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMkNLX1NvY0k3Y2FNcGlDRHBxX0QwamJLWWtSRGx1bF9Kb1gxLXIwMWZoOGoyWjNjY2RVTkV3ZENuVmU1M3FpQ21XbUgyYXl1V0FSOTlEWldKc0dhdlJIdzcwYlZXS2JndTE5ajdOMlRzZlRsai05TWVSb0ZvZEk?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-16T21:49:03Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-17-867634f9e1c9fe55f6a1",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-17T02:01:39Z",
+      "last_ranked_at": "2026-12-17T02:01:39Z",
+      "first_published_at": "2026-12-16T21:49:03Z",
+      "latest_published_at": "2026-12-17T00:11:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 15
     }
   },
-  "updated_at": "2026-12-17T01:46:15Z"
+  "updated_at": "2026-12-17T02:01:39Z"
 }
