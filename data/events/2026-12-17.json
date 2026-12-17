@@ -62,12 +62,12 @@
       "id": "2026-12-17-62c0db7542d9ad38e331",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T17:16:03Z",
-      "last_ranked_at": "2026-12-17T01:16:20Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
       "first_published_at": "2026-12-16T16:00:37Z",
       "latest_published_at": "2026-12-16T16:03:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 19
     },
     "2026-12-17-6e2a1665631dcbb49c89": {
       "title": "习近平对高校思想政治工作作出重要指示 - 求是",
@@ -148,11 +148,12 @@
       "published_at": "2026-12-16T18:44:54Z",
       "lang": "en",
       "t": "四个国家 告AI公司在发布 \" 高风险 \" 模式 -- -- 宽带早餐之前要求采取安全措施",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "Audacy",
         "Broadband Breakfast",
+        "Delco Times",
         "KFYR-TV",
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KTBS 3",
@@ -342,6 +343,18 @@
           "publisher": "The Mercury"
         },
         {
+          "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - Delco Times",
+          "t": "4个州起诉AI公司,要求在发布 \" 高风险 \" 模型之前采取安全措施----Delco Times",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VbVRrbVZVRHFvOFpvYlRESWZPQVo4bVJ4Mlk5NE16dHBtdUdmUVRIMUVuaXRCU1llMkhsUHJndXpxU0ZoTlFvR3pzOVJIMVNqNG9DYWRKaExvdFZ0eE96Qmt2dVN6VDNCV1JmUDlnYzdmYVNINkhuQnpXOA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.delcotimes.com",
+          "published_at": "2026-12-16T14:48:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Delco Times"
+        },
+        {
           "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - Audacy",
           "t": "4个州起诉AI公司在发布 \" 高风险 \" 模型前要求采取安全措施 - Audacy",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1R1Q1EtLUJkanlHYk90UGNSd29hVVlYZ3JXVGh6aFAwbnRELTl2ZmF3RUltUHNGY2FreDd1Q3ZzT3BHbUJPdWIxOFZYQmVENG82WUdSSzJyRlJ0dkdtVHRkcWxZY19zckFmekZoclVFdGRaMXYwN194aklPd1o1YkJXMXJ6WHExN2MzeHhUbjhZdTlWUFczVUc2b3VYZ3BydXF0elJJclZTamlYd2dob3AyMF9EUGZPdEM5MWpvYV8?oc=5",
@@ -357,12 +370,12 @@
       "id": "2026-12-17-1f32f62d5d8e228cb797",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T18:16:10Z",
-      "last_ranked_at": "2026-12-17T01:16:20Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
       "first_published_at": "2026-12-16T13:16:00Z",
       "latest_published_at": "2026-12-16T21:11:15Z",
-      "total_article_count": 16,
-      "total_source_count": 16,
-      "rank": 7
+      "total_article_count": 17,
+      "total_source_count": 17,
+      "rank": 4
     },
     "2026-12-17-7e7561a9ac6d8ba0a7b1": {
       "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker - PBS",
@@ -424,12 +437,12 @@
       "id": "2026-12-17-7e7561a9ac6d8ba0a7b1",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:01:44Z",
-      "last_ranked_at": "2026-12-17T01:16:20Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
       "first_published_at": "2026-12-16T16:18:32Z",
       "latest_published_at": "2026-12-16T18:35:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-17-cb810f8658fcc715dda7": {
       "title": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - KSL",
@@ -569,7 +582,7 @@
       "id": "2026-12-17-cb810f8658fcc715dda7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T19:31:08Z",
-      "last_ranked_at": "2026-12-17T01:16:20Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
       "first_published_at": "2026-12-16T17:37:00Z",
       "latest_published_at": "2026-12-16T19:40:47Z",
       "total_article_count": 9,
@@ -740,7 +753,7 @@
       "id": "2026-12-17-fb39a9b396a956bae4bc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T20:16:17Z",
-      "last_ranked_at": "2026-12-17T01:16:20Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
       "first_published_at": "2026-12-16T19:07:16Z",
       "latest_published_at": "2026-12-16T21:48:24Z",
       "total_article_count": 11,
@@ -820,12 +833,12 @@
       "id": "2026-12-17-f0b5880bf801a518f2f6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T22:01:23Z",
-      "last_ranked_at": "2026-12-17T01:16:20Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
       "first_published_at": "2026-12-16T07:42:10Z",
       "latest_published_at": "2026-12-16T14:05:40Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-17-56929698dc44e86d626d": {
       "title": "A股ESG信息披露从“有没有”转向“优不优” - 中证网",
@@ -1111,13 +1124,160 @@
       "id": "2026-12-17-57fd68195fe8fdd49e72",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-16T23:01:24Z",
-      "last_ranked_at": "2026-12-17T01:16:20Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
       "first_published_at": "2026-12-16T15:50:09Z",
       "latest_published_at": "2026-12-16T22:22:00Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 5
+      "rank": 6
+    },
+    "2026-12-17-d0c5b0cb503114e6b5f1": {
+      "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会 - 杭州新闻",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82MF9KTkEyb2o0emN5NTNsZ19Ta3gwYzNyVExVTVYwMHVDb1RaNXJJTHpORzlGdjhOZk1acTZxOEdzSS1uSEFWQkJ2N3ZNUVVOVUtkSUZiLTJDazUzZzBReG02MVNlcjNoU0ZNY0pB?oc=5",
+      "summary": "习近平圆满结束出席二十国集团领导人第二十一次峰会 杭州新闻 海外侨胞关注G20峰会：中国方案为全球经济增长添动力 新浪新闻_手机新浪网 创新合作推动发展完善治理促进共赢——习近平主席在二十国集团领导人峰会上关于“创新”议题的重要讲话引发国际社会强烈共鸣 光明网 运筹帷幄谋大势 自信从容显担当 中国经济网 【Bilingual】习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）_重要语汇 北京市人民政府外事办公室",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "杭州新闻",
+      "publisher_url": "https://news.hangzhou.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-16T23:18:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "国家体育总局",
+        "新华网",
+        "新华网客户端",
+        "杭州新闻"
+      ],
+      "articles": [
+        {
+          "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会 - 杭州新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82MF9KTkEyb2o0emN5NTNsZ19Ta3gwYzNyVExVTVYwMHVDb1RaNXJJTHpORzlGdjhOZk1acTZxOEdzSS1uSEFWQkJ2N3ZNUVVOVUtkSUZiLTJDazUzZzBReG02MVNlcjNoU0ZNY0pB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.hangzhou.com.cn",
+          "published_at": "2026-12-16T23:18:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "杭州新闻"
+        },
+        {
+          "title": "习近平继续出席二十国集团领导人第二十一次峰会 - 国家体育总局",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56SFh6bjBRLTIxQl9ZQkZlUzloSGVxTE5waTI2Z0dTX21IdnhNS2Y3aXJ3QXpvSjYxU0VabjFMNlFNS3gyRklmTHdrZlVNTjdmSjd0Tjh1MVVab0szb012T2xPNGo?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.sport.gov.cn",
+          "published_at": "2026-12-16T19:18:45Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "国家体育总局"
+        },
+        {
+          "title": "新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGROX2dhLXlXRkhLRnFxZDRfQ3p3LWZ1Y0VOTUsyc2V5R3g4bW1ROGFxZWEtQm5fakQwZEhRSzJVZDlseFFrVGlSNnB6Q3ExVVFPMnN0dm03ODZ1N3RtdzBNSGs3TkN3QlhFZF9mdTRURlZJVHRxNkxMTEJzNlJ2Y1FDbFRXUVVRdlB0WWFyclJSYjE2bXd6UHRB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-16T15:33:45Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVNRSU5MVlI4dUJXLWx2QS00X3JpOUVLaE02WG1JcEwwdjZvR21jZWJuX2JZOFA2S3J0aVNxNkNUNWtyX0R2RkJFQnplLW9wdl9hMHFjOHc2MlRtOVBoOW5rYXB2bDhFYWs2OGh5RnEzQkx0MHVHelNhMkd6WHBUTXFCeEpTVnJPM0htX0FB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-16T15:01:41Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-17-d0c5b0cb503114e6b5f1",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-17T01:31:13Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
+      "first_published_at": "2026-12-16T15:01:41Z",
+      "latest_published_at": "2026-12-16T23:18:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 10
+    },
+    "2026-12-17-e10f037bb2b8f908c1af": {
+      "title": "Bhutan certified malaria-free by WHO - Global Issues.org",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYkNsWDNEZWh0NmFiSGNFc0luQkVQUHk1QmRhYndQRU5CZi1SNXg5UUdzamVmU1BWX1ktajVYeUVxREF5TXFiTVdxYmpTZmFOS3NvV2oxSm1RbFFDbDNZ0gFkQVVfeXFMTkd1ZTZORmNkN0JNV1RpcVpBRjdkQkNPQ1VQOU1XbFlNSjl6YUR2RGI5dFFEdlZjZ09HTFhhZ25yZ29hWGthOGtMTGNVTXJSMTh4Tm5CR2VuWjNLN0NVNHBCQmRkVg?oc=5",
+      "summary": "Bhutan certified malaria-free by WHO Global Issues.org See more headlines and perspectives on Google News",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Global Issues.org",
+      "publisher_url": "https://www.globalissues.org",
+      "country": "IN",
+      "published_at": "2026-12-16T22:17:01Z",
+      "lang": "en",
+      "t": "不丹经世卫组织认证无疟疾----全球问题.org",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Global Issues.org",
+        "UN News",
+        "UN News - Global perspective Human stories"
+      ],
+      "articles": [
+        {
+          "title": "Bhutan certified malaria-free by WHO - Global Issues.org",
+          "t": "不丹经世卫组织认证无疟疾----全球问题.org",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YYkNsWDNEZWh0NmFiSGNFc0luQkVQUHk1QmRhYndQRU5CZi1SNXg5UUdzamVmU1BWX1ktajVYeUVxREF5TXFiTVdxYmpTZmFOS3NvV2oxSm1RbFFDbDNZ0gFkQVVfeXFMTkd1ZTZORmNkN0JNV1RpcVpBRjdkQkNPQ1VQOU1XbFlNSjl6YUR2RGI5dFFEdlZjZ09HTFhhZ25yZ29hWGthOGtMTGNVTXJSMTh4Tm5CR2VuWjNLN0NVNHBCQmRkVg?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.globalissues.org",
+          "published_at": "2026-12-16T22:17:01Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Global Issues.org"
+        },
+        {
+          "title": "Bhutan certified malaria-free by WHO - UN News",
+          "t": "不丹经世卫组织认证无疟疾-联合国新闻",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TN2pnYkJXNlp3UDZLeDkwY0lvX3pvQllBallXVjBWcVpoOTAtWElSam93cjh5R1N0MGc5c2Z5NUoyZDVzY2pNS2ZfcFMxZEZlbFpldXNjNA?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://news.un.org",
+          "published_at": "2026-12-16T12:02:36Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "UN News"
+        },
+        {
+          "title": "Bhutan certified malaria-free by WHO",
+          "t": "不丹经世卫组织认证无疟疾",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+          "source": "UN News",
+          "publisher_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+          "published_at": "2026-12-16T12:00:00Z",
+          "lang": "en",
+          "country": "INTL",
+          "category": "国际",
+          "publisher": "UN News - Global perspective Human stories"
+        }
+      ],
+      "id": "2026-12-17-e10f037bb2b8f908c1af",
+      "detail_path": "data/events/2026-12-17.json",
+      "first_seen_at": "2026-12-17T01:31:13Z",
+      "last_ranked_at": "2026-12-17T01:31:13Z",
+      "first_published_at": "2026-12-16T12:00:00Z",
+      "latest_published_at": "2026-12-16T22:17:01Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-17T01:16:20Z"
+  "updated_at": "2026-12-17T01:31:13Z"
 }
