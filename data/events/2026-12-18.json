@@ -62,12 +62,12 @@
       "id": "2026-12-18-4604a6a9b42f04737f8c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:01:42Z",
-      "last_ranked_at": "2026-12-17T17:31:37Z",
+      "last_ranked_at": "2026-12-17T17:46:18Z",
       "first_published_at": "2026-12-16T22:37:13Z",
       "latest_published_at": "2026-12-17T12:05:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 12
     },
     "2026-12-18-f34ed168c991aa41a205": {
       "title": "EU leaders agree Ukraine can take further step in membership bid",
@@ -130,12 +130,12 @@
       "id": "2026-12-18-f34ed168c991aa41a205",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T17:31:37Z",
+      "last_ranked_at": "2026-12-17T17:46:18Z",
       "first_published_at": "2026-12-17T00:31:43Z",
       "latest_published_at": "2026-12-17T11:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-18-33ca8f30e0966ba36fb3": {
       "title": "菲律宾副总统莎拉被弹劾 - 新华网",
@@ -197,13 +197,80 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-17T17:31:37Z",
+      "last_ranked_at": "2026-12-17T17:46:18Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 15
+    },
+    "2026-12-18-7485baaf8fedf88b6efb": {
+      "title": "日本广岛市通过决议 要求坚持“无核三原则” - 新华报业网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kd1hMeGc1MGxoeHg0S05WRTNtSXFBMVlDVVg4RHhCS2cxaHNVcE5sV29pekJNSTNhb29yWnVvLWl6OHRkSVpmY2EyeEFSYXV0dlQweFFhOExCalhRUHV3Tm5lZnF3VU1MTF9v?oc=5",
+      "summary": "日本广岛市通过决议 要求坚持“无核三原则” 新华报业网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华报业网",
+      "publisher_url": "https://www.xhby.net",
+      "country": "CN",
+      "published_at": "2026-12-17T14:13:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "新华报业网",
+        "第一新闻"
+      ],
+      "articles": [
+        {
+          "title": "日本广岛市通过决议 要求坚持“无核三原则” - 新华报业网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kd1hMeGc1MGxoeHg0S05WRTNtSXFBMVlDVVg4RHhCS2cxaHNVcE5sV29pekJNSTNhb29yWnVvLWl6OHRkSVpmY2EyeEFSYXV0dlQweFFhOExCalhRUHV3Tm5lZnF3VU1MTF9v?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.xhby.net",
+          "published_at": "2026-12-17T14:13:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华报业网"
+        },
+        {
+          "title": "日本广岛市通过决议 要求坚持“无核三原则” - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mNk5LcWR0UUdtU0tZeHNlYU5YUVRFRktoVEJMTkplLUllVXVVbW9Ba1JoaVhuSEtIdkJpdmxNdzZ0eGdKUEZDczZXWjFnYWtVaHhYdEVOZUVTczAxSnZOemY1QS1yQVJW?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-17T13:56:22Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "日本广岛市通过决议要求坚持“无核三原则”-中国吉林网 - 第一新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yU1pYMFVfbFdhZmtvWVRmWmcwZWswcllwVjZPcVUyb1l2ZkNwejRlNTUzV3l3dldpRklwcElLQXhQRk1XMWxTMVczZnJYYjBpeHVsbjdYQXM4NEVp?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cnjiwang.com",
+          "published_at": "2026-12-17T13:53:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "第一新闻"
+        }
+      ],
+      "id": "2026-12-18-7485baaf8fedf88b6efb",
+      "detail_path": "data/events/2026-12-18.json",
+      "first_seen_at": "2026-12-17T17:46:18Z",
+      "last_ranked_at": "2026-12-17T17:46:18Z",
+      "first_published_at": "2026-12-17T13:53:00Z",
+      "latest_published_at": "2026-12-17T14:13:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     }
   },
-  "updated_at": "2026-12-17T17:31:37Z"
+  "updated_at": "2026-12-17T17:46:18Z"
 }
