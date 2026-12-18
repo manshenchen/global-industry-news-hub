@@ -222,12 +222,12 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-18T22:16:38Z",
+      "last_ranked_at": "2026-12-18T22:31:16Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-19-d78eca5939637817a49b": {
       "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - 京报网",
@@ -289,7 +289,7 @@
       "id": "2026-12-19-d78eca5939637817a49b",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-18T22:16:38Z",
+      "last_ranked_at": "2026-12-18T22:31:16Z",
       "first_published_at": "2026-12-18T15:48:35Z",
       "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
@@ -382,7 +382,7 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-18T22:16:38Z",
+      "last_ranked_at": "2026-12-18T22:31:16Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
@@ -449,7 +449,7 @@
       "id": "2026-12-19-39cd3e788e58a26962c0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-18T22:16:38Z",
+      "last_ranked_at": "2026-12-18T22:31:16Z",
       "first_published_at": "2026-12-18T15:51:58Z",
       "latest_published_at": "2026-12-18T15:59:51Z",
       "total_article_count": 3,
@@ -516,33 +516,46 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-18T22:16:38Z",
+      "last_ranked_at": "2026-12-18T22:31:16Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-18T21:36:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-19-47a965c15b6715883add": {
-      "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Democrat and Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN25JbHdETDhvM3lFWWY1MGdwQVRJaUpLY1F6M2xrcmktRENXMTEzWUY3dUtUYks5RU5ZSVVFczhPMWVTZGlvbzFCTDkycUdDNngyNVRJQ1k5MUU3UEZSbkN5M1dtQm9idC1xakhuTW9NVTBsLWMxSnlmamx2ZWZ5eDIyRnRnYzRnTVlFQTROdmk1T2E5VXZqX2lwVHlUWTFQTmxfd3RMVmNjVW1sVmdWRk9RQTZWRl9Uc1k2OWUzNWZaaDZ3TzZ4dXRlZmozSmx1MGp4UWthdlhxLVdTeWFOQzlwcmxoZzA?oc=5",
-      "summary": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future Democrat and Chronicle",
+      "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - IndyStar",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVGhuRVVfQXlrekFZUmxGR0pOM2VoRkwzYkI5bEdvYVFuZXFSZm9TRER4aTFzZzluSXc5U2M1TVVLMXpEUUxHMTA1bjVfdTN0MFA5dkZjLUItZ0xDM3BUR2FTbGtfbnpRTmphSEdmOXdfWmtOZ1pfZUhKT2k2dnVQeEJLMmVaMTBfa2Z1dkpsR1dtTldOdlBOZFlkZmZZWEFKY2JuUG84a2hzWkdTeUFmOFdrOWhvQk1aek1FemowV2lFQkh2c3FuWUJqWnZnWlNoZzJZaWE1Zw?oc=5",
+      "summary": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future IndyStar",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Democrat and Chronicle",
-      "publisher_url": "https://www.democratandchronicle.com",
+      "publisher": "IndyStar",
+      "publisher_url": "https://www.indystar.com",
       "country": "US",
-      "published_at": "2026-12-18T21:34:03Z",
+      "published_at": "2026-12-18T21:53:05Z",
       "lang": "en",
-      "t": "从绘图板到人工智能:设计未来近100年-民主与纪事",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Democrat and Chronicle",
         "EIN News",
-        "El Paso Times"
+        "El Paso Times",
+        "IndyStar"
       ],
       "articles": [
+        {
+          "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - IndyStar",
+          "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVGhuRVVfQXlrekFZUmxGR0pOM2VoRkwzYkI5bEdvYVFuZXFSZm9TRER4aTFzZzluSXc5U2M1TVVLMXpEUUxHMTA1bjVfdTN0MFA5dkZjLUItZ0xDM3BUR2FTbGtfbnpRTmphSEdmOXdfWmtOZ1pfZUhKT2k2dnVQeEJLMmVaMTBfa2Z1dkpsR1dtTldOdlBOZFlkZmZZWEFKY2JuUG84a2hzWkdTeUFmOFdrOWhvQk1aek1FemowV2lFQkh2c3FuWUJqWnZnWlNoZzJZaWE1Zw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.indystar.com",
+          "published_at": "2026-12-18T21:53:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IndyStar"
+        },
         {
           "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Democrat and Chronicle",
           "t": "从绘图板到人工智能:设计未来近100年-民主与纪事",
@@ -583,13 +596,13 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-18T22:16:38Z",
+      "last_ranked_at": "2026-12-18T22:31:16Z",
       "first_published_at": "2026-12-18T20:54:00Z",
-      "latest_published_at": "2026-12-18T21:34:03Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "latest_published_at": "2026-12-18T21:53:05Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-18T22:16:38Z"
+  "updated_at": "2026-12-18T22:31:16Z"
 }
