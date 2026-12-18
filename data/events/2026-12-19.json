@@ -161,12 +161,13 @@
       "published_at": "2026-12-18T14:48:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "京报网",
         "大河财立方",
-        "湖北日报传媒集团"
+        "湖北日报传媒集团",
+        "经济观察网"
       ],
       "articles": [
         {
@@ -194,6 +195,18 @@
           "publisher": "湖北日报传媒集团"
         },
         {
+          "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作 - 经济观察网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yYlBPQ1RZTm43SFZrWVRnb2wtUmRFQndqSlppZTZWU0cxNFVWMkJJMUtCLVdlMDFNb0hPX0NPMjF5QXlkcHFiUE1mWVR6OEhYTmt0cU9Iejg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.eeo.com.cn",
+          "published_at": "2026-12-18T14:37:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "经济观察网"
+        },
+        {
           "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作 - 大河财立方",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSX2FZeDZFTlp5aFNKbUJENXFmSDk0MzYzTjZqenVYSi15ZS0wVU40X3pKT284Uk9acDhydmp3cUhaY2dwdkRINE5vNVBndmVjN3Iw?oc=5",
@@ -209,17 +222,17 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-18T19:46:12Z",
+      "last_ranked_at": "2026-12-18T20:16:10Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
     },
     "2026-12-19-d78eca5939637817a49b": {
       "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - 京报网",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aLV9qZmJZemhRRHFSdkIyZDMxZVdsb1lhMTR1emV2OTY0VUxkMFNIaHJwNk11OEI2cVJ0eWdFNnFrcGRWYlh2Yi0xTVJTODJZLTAyYmYweEdKaXNHZHc?oc=5",
-      "summary": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 京报网 日本北海道发生7.2级地震 凤凰网 北海道附近海域地震 直播画面晃动 考验日本灾害应对能力 中华网 千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震 新京报 日本今年已震2710 次，7.2 级之夜，最惨的竟是天花板|中国地震台网|日本气象厅|日本地震|震度 5 强|7.2 级_新浪新闻 手机新浪网",
+      "summary": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 京报网 千岛群岛发生7.0级地震 凤凰网 北海道附近海域地震 直播画面晃动 考验日本灾害应对能力 中华网 千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震 新京报 日本今年已震2710 次，7.2 级之夜，最惨的竟是天花板|中国地震台网|日本气象厅|日本地震|震度 5 强|7.2 级_新浪新闻 手机新浪网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "京报网",
@@ -276,13 +289,13 @@
       "id": "2026-12-19-d78eca5939637817a49b",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-18T19:46:12Z",
+      "last_ranked_at": "2026-12-18T20:16:10Z",
       "first_published_at": "2026-12-18T15:48:35Z",
       "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-18T19:46:12Z"
+  "updated_at": "2026-12-18T20:16:10Z"
 }
