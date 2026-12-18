@@ -142,12 +142,12 @@
       "id": "2026-12-19-2413feec60dff24b4225",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T16:46:18Z",
-      "last_ranked_at": "2026-12-18T21:16:11Z",
+      "last_ranked_at": "2026-12-18T21:31:24Z",
       "first_published_at": "2026-12-18T02:37:00Z",
       "latest_published_at": "2026-12-18T12:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-19-c2166b2c5e0ed638b6b8": {
       "title": "多部门增加调拨5万件中央救灾物资，支持皖鄂湘低温雨雪冰冻救灾救助工作 - 京报网",
@@ -222,12 +222,12 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-18T21:16:11Z",
+      "last_ranked_at": "2026-12-18T21:31:24Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-19-d78eca5939637817a49b": {
       "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - 京报网",
@@ -289,13 +289,160 @@
       "id": "2026-12-19-d78eca5939637817a49b",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-18T21:16:11Z",
+      "last_ranked_at": "2026-12-18T21:31:24Z",
       "first_published_at": "2026-12-18T15:48:35Z",
       "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 17
+    },
+    "2026-12-19-79862da80c5a9466c354": {
+      "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWJZeENxak9PWGhVRnkzckdTZXB1ZUNjZW1FaFFEVzRXT2E1bnpXaVM4TFVyU2tUODdkUHpjTURXRV8yUEF5X2FxM1V2a3IyV1RiMUdUNVp6WnR6djFTOTNOWEVQN1RFZmx4YUpaRUY1akhCeThBR3ROal8zQlhWd3V0dVR1d1hiX2JDSDY4WFFoQVJacFR4MVgtTnJlMDZ4TEREd0thMEdpVk04dDRoM19keUdCdGlTVmtwYjV5dy0wbGdmOGpnT1B4WFVIOXNQRl9uN2czT0RiVE8wamNWM0hBTUpYZFU?oc=5",
+      "summary": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions Detroit Free Press",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Detroit Free Press",
+      "publisher_url": "https://www.freep.com",
+      "country": "US",
+      "published_at": "2026-12-18T19:13:05Z",
+      "lang": "en",
+      "t": "全球护理协会联盟在联合国护理协会治理讨论中的高级护理代表-底特律自由新闻",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Detroit Free Press",
+        "IndyStar",
+        "The Des Moines Register",
+        "The Detroit News"
+      ],
+      "articles": [
+        {
+          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press",
+          "t": "全球护理协会联盟在联合国护理协会治理讨论中的高级护理代表-底特律自由新闻",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWJZeENxak9PWGhVRnkzckdTZXB1ZUNjZW1FaFFEVzRXT2E1bnpXaVM4TFVyU2tUODdkUHpjTURXRV8yUEF5X2FxM1V2a3IyV1RiMUdUNVp6WnR6djFTOTNOWEVQN1RFZmx4YUpaRUY1akhCeThBR3ROal8zQlhWd3V0dVR1d1hiX2JDSDY4WFFoQVJacFR4MVgtTnJlMDZ4TEREd0thMEdpVk04dDRoM19keUdCdGlTVmtwYjV5dy0wbGdmOGpnT1B4WFVIOXNQRl9uN2czT0RiVE8wamNWM0hBTUpYZFU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.freep.com",
+          "published_at": "2026-12-18T19:13:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Detroit Free Press"
+        },
+        {
+          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - IndyStar",
+          "t": "全球护理协会联盟在联合国护理协会治理讨论方面的进步代表-IndyStar",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMVRLNUpRRDNGVFJock53aE1uNVNwMER6SVF6UkFiMVNGS2xnVzBtcDQ2dHZYTXZsR2hxOXVnQmFmSW5wQWpkd0dvYVREMzhqRDhVdE9VcWI4ZTdLN1RtZUF0THFvWW9LVGVwWjU0RG91T3JDSDdPQzd4Nnd2Qm5NTVVPYXQxRGRfcEpxVWh3QUs1MEdZZFd6N1hkb1JsQTd6VUFmcXhTcmdTc3JOMm9wS3JGNWkyRHNQVU9Vb2hYNjdnSXUtbHRUYWZVYU9LWVJKcjNxenlGUTUteTk4TUVaSFdlbVg0TlEzejhN?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.indystar.com",
+          "published_at": "2026-12-18T19:08:18Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IndyStar"
+        },
+        {
+          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - The Detroit News",
+          "t": "全球护理AI联盟在联合国护理管理讨论中提高护理代表性-底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUEg1MndybVN3UzJFaGJDbjJrc2pPMXFkZmlGSUtMQWR3N3RNR0dyVlNJMUtraUh1MDY4R1FUbXJjZFFCMUlsR05OdzFJQ3JSQVdjTjBwSHNYZFZzSVJuM2NvSi1HWHREZE5GX1pCUkZKakxmWk1hTHVJdW5XYWNpWERsZG1GR0JLeVBoMzFDSlVuVm5XM2gzNEk2TEZ0MHNnZndxSENHbl80Y0wtRU82Mkt3V1hCbGZ3NUxpRW5OWUJ2Vkg2ZGpLbWQyeW1XbHI2WW5DcTg0ckFlbmZkdEZCQ1o5aWdWY0VlTnBKQXA5aw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-18T19:07:10Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - The Des Moines Register",
+          "t": "全球护理AI联盟 促进护理在联合国AI治理讨论中的代表性 -- -- 得梅因人登记册",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQajM5MWJlRWpVSEg4V3JKNUZyRXVLNkNGZW8yWGF3SUV2MWxIeHVHNzlKWmN6TktiZy13cXJ2VFNCSV91dk1RR0NTYVowUFFETjFxUnhjdjlxRV92SlhnMVNzZkVJUUxiWU5ITDdhVEhoaGE4RE1LNWI0dkpmRFIwMms3Q250UE5tMmU2T0R0UEJLdFBnVEFrMUVaVXVCYkJKcGVpb09RVVA4U0NFUGsxeGYyMHJabkdvcFhSRlh6TkVtc3ZzeHB0d3JWM0N6dUR0a18yT0hjc2RsbzdTUVQyY1BzREcwQnFPTk8tbEl0WEpKd3V1TUpF?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2026-12-18T19:06:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Des Moines Register"
+        }
+      ],
+      "id": "2026-12-19-79862da80c5a9466c354",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-18T21:31:24Z",
+      "last_ranked_at": "2026-12-18T21:31:24Z",
+      "first_published_at": "2026-12-18T19:06:06Z",
+      "latest_published_at": "2026-12-18T19:13:05Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
+    },
+    "2026-12-19-39cd3e788e58a26962c0": {
+      "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUjVRMEI0aTdVS01NdnpUM2NVMXdXbjdlc0c0Y2NCTjhZWkFjTXVtOU53MmFZYlZyUG9WeVY4OGRodHVuVzV5M0x5SFBXempwT1ZnYkRkX1RJUXdid090ZTFjdlN2b0FsSUdEZFpscS16NHBfQVNuTFM2U3VwT181cmNrOFhVZWNFWTkwOFV0Q0dzNVRmRzAzdlo5R09YZ19yOEVHMDB6ay0walhlWmF0LS1nbjhOZFl3bzJ2ZnhLaE5ZWWN1MEJoX2ExUGlySXRieGZ3YTIybGZHNzg?oc=5",
+      "summary": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal U.S. News & World Report",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "U.S. News & World Report",
+      "publisher_url": "https://www.usnews.com",
+      "country": "US",
+      "published_at": "2026-12-18T15:59:51Z",
+      "lang": "en",
+      "t": "AI的\"暴走\"2026年:\"流氓特工\",一款日益壮大的美中科技赛跑和恩维迪亚的\"扫荡\"-美国新闻与世界报道.",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "U.S. News & World Report",
+        "WKMG",
+        "WTOP News"
+      ],
+      "articles": [
+        {
+          "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal - U.S. News & World Report",
+          "t": "AI的\"暴走\"2026年:\"流氓特工\",一款日益壮大的美中科技赛跑和恩维迪亚的\"扫荡\"-美国新闻与世界报道.",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUjVRMEI0aTdVS01NdnpUM2NVMXdXbjdlc0c0Y2NCTjhZWkFjTXVtOU53MmFZYlZyUG9WeVY4OGRodHVuVzV5M0x5SFBXempwT1ZnYkRkX1RJUXdid090ZTFjdlN2b0FsSUdEZFpscS16NHBfQVNuTFM2U3VwT181cmNrOFhVZWNFWTkwOFV0Q0dzNVRmRzAzdlo5R09YZ19yOEVHMDB6ay0walhlWmF0LS1nbjhOZFl3bzJ2ZnhLaE5ZWWN1MEJoX2ExUGlySXRieGZ3YTIybGZHNzg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.usnews.com",
+          "published_at": "2026-12-18T15:59:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "U.S. News & World Report"
+        },
+        {
+          "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - WTOP News",
+          "t": "AI动荡的2026:流氓特工,不断加剧的美中科技竞赛和恩维迪亚丑闻-WTOP新闻.",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVY3MS1BUXpUQUlVeFZhQ3Qzek9SVFBpMFpVLVNrT1R4aUJleFJCTGFhdDFkRjdNSEFBS19wNm9ERHd4MG10WHEwVE1DUkdPZEthWERzRXppQURld3lkV20tNUhlSHFfTDByM0JJZXozbWQ5a3ZiT3ZfUWRPcEx5QXVBaEFDTmZZdWxYWXo4Sy1hU19ieHpZQ0Q0aHBjOElVX2kzV0VXV1RBOGJXbVVxcy1hLVgwZE9XZGtpVnJ3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wtop.com",
+          "published_at": "2026-12-18T15:53:09Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTOP News"
+        },
+        {
+          "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - WKMG",
+          "t": "AI动荡的2026年:流氓特工,不断加剧的美中科技竞赛和恩维迪亚丑闻-WKMG",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcGxZRThoaWRteWxDVjl2bzQzbHc5Sm9zdDVRUm9kYUxIMkRUaFJoQnJYTG5Qb1hicElINnp1eEFpWkIzdG5tblJrNjluSFBOaTU1bXh1NWFqdzQ4bF91Smx1RFNVdDdwMEVVTkRMd3RuTUlucnVZY0lSU011NUNvdHhrbE9jejR6bkQ0NFluaFJJY1N0cWwxYWt6SS1ZMmxhMWJzZXVRV2hEV2pKbFRSZl9ZOEZKX1NXakIwWkJSZlc5U3A4RlVCM3I4WEVwTTVySmc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.clickorlando.com",
+          "published_at": "2026-12-18T15:51:58Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKMG"
+        }
+      ],
+      "id": "2026-12-19-39cd3e788e58a26962c0",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-18T21:31:24Z",
+      "last_ranked_at": "2026-12-18T21:31:24Z",
+      "first_published_at": "2026-12-18T15:51:58Z",
+      "latest_published_at": "2026-12-18T15:59:51Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-18T21:16:11Z"
+  "updated_at": "2026-12-18T21:31:24Z"
 }
