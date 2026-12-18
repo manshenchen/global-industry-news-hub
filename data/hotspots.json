@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:31:36Z",
+  "updated_at": "2026-12-18T00:46:19Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -102,7 +102,7 @@
       "id": "2026-12-17-ba9b4ee0056cee79f107",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T13:15:58Z",
       "latest_published_at": "2026-12-17T13:27:23Z",
       "total_article_count": 6,
@@ -182,7 +182,7 @@
       "id": "2026-12-18-e9958dff2f5d1bc48830",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T23:01:38Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T20:54:53Z",
       "latest_published_at": "2026-12-17T22:43:49Z",
       "total_article_count": 4,
@@ -262,7 +262,7 @@
       "id": "2026-12-18-84ea0dbdd0b658119b89",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T23:31:27Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T22:41:00Z",
       "latest_published_at": "2026-12-17T22:41:00Z",
       "total_article_count": 4,
@@ -342,7 +342,7 @@
       "id": "2026-12-17-69d36fd63546d2476b0f",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:46:17Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T07:46:00Z",
       "latest_published_at": "2026-12-17T18:19:53Z",
       "total_article_count": 4,
@@ -422,7 +422,7 @@
       "id": "2026-12-17-029d0eb7afc05734ade7",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T15:16:23Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T12:31:40Z",
       "latest_published_at": "2026-12-17T15:14:33Z",
       "total_article_count": 4,
@@ -502,7 +502,7 @@
       "id": "2026-12-18-1c6fd8e321fdf9d52526",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:01:19Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T02:59:48Z",
       "latest_published_at": "2026-12-17T14:55:40Z",
       "total_article_count": 4,
@@ -582,7 +582,7 @@
       "id": "2026-12-18-7485baaf8fedf88b6efb",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T17:46:18Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T07:30:48Z",
       "latest_published_at": "2026-12-17T14:13:00Z",
       "total_article_count": 4,
@@ -662,12 +662,146 @@
       "id": "2026-12-17-c996ca6e45648e35d139",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T07:52:02Z",
       "latest_published_at": "2026-12-17T09:08:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 8
+    },
+    {
+      "title": "Big tech and small towns: Rural counties face data center surge with limited resources - KATU",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcHA1TzhHSVotMHpjenREY0p3VDVkd0FrZS11TWZ5eTFOTWo1NXhBQzBDZlhsUW43c3hDYS00VncwLW9yODFEaGF3ZXBheHo0VWxoMHA0clFUZ3BSUl9YNm83dS10cEJLbnV4a3hJWnBrYWt6VVZaMDZucWZtdHF5cnJHYWE1TU9NNmJQTW1BYjVaaHExOVFxZHhEV25vSEdVX0h4eElYUGJsY0NhaVdhc0pyblUtWkFCQm5xUmZEcXRJZGpFZ2dYaFFHZ19xRkFVWHZrSnBDclhBNjR1NkIzZUNsc19GczBoT2kzNGxKOEhyLWlCUUZMZ3BHQmJOcXJmQUJQUGFVSzh4a1VD?oc=5",
+      "summary": "Big tech and small towns: Rural counties face data center surge with limited resources KATU",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KATU",
+      "publisher_url": "https://katu.com",
+      "country": "US",
+      "published_at": "2026-12-17T23:08:03Z",
+      "lang": "en",
+      "t": "大科技和小城镇:农村县面临数据中心的激增,资源有限-KATU",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "KATU",
+        "mycbs4.com",
+        "WPMI Local 15 News"
+      ],
+      "articles": [
+        {
+          "title": "Big tech and small towns: Rural counties face data center surge with limited resources - KATU",
+          "t": "大科技和小城镇:农村县面临数据中心的激增,资源有限-KATU",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcHA1TzhHSVotMHpjenREY0p3VDVkd0FrZS11TWZ5eTFOTWo1NXhBQzBDZlhsUW43c3hDYS00VncwLW9yODFEaGF3ZXBheHo0VWxoMHA0clFUZ3BSUl9YNm83dS10cEJLbnV4a3hJWnBrYWt6VVZaMDZucWZtdHF5cnJHYWE1TU9NNmJQTW1BYjVaaHExOVFxZHhEV25vSEdVX0h4eElYUGJsY0NhaVdhc0pyblUtWkFCQm5xUmZEcXRJZGpFZ2dYaFFHZ19xRkFVWHZrSnBDclhBNjR1NkIzZUNsc19GczBoT2kzNGxKOEhyLWlCUUZMZ3BHQmJOcXJmQUJQUGFVSzh4a1VD?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katu.com",
+          "published_at": "2026-12-17T23:08:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATU"
+        },
+        {
+          "title": "Big tech and small towns: Rural counties face data center surge with limited resources - mycbs4.com",
+          "t": "大科技小城镇:农村县面临数据中心激增 资源有限-mycbs4.com.",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGlMMUJJYUs3cjBRYzA5bklvSEFoanp3U3k2cGlOZ3ZjY18wV0VJUElNQVB2WWxsQnhLUjFWQ2sycVNMenFBSnlKUHp6WXl1T19QWVRjRVdabTFYUmZMWFN2TDVTYkJmYk1mbnVBSFM4aFlEYlNQZ05ELTh2VnRZOTF3bmszb3k1WnREcmFYR3lNcjNHekYtMzA1Q2tFN0o0VXFzZ0lidDgzR0xvWW9OZnoxYXU1Y1ZxM3N3cnVHVmNIRWZqZExWSHhXUmkwUHRLc0Yyd0xQbEc2UzlWTVFEMHFZQk0zOTJ5TDZyVXFEZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://mycbs4.com",
+          "published_at": "2026-12-17T23:04:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "mycbs4.com"
+        },
+        {
+          "title": "Big tech and small towns: Rural counties face data center surge with limited resources - WPMI Local 15 News",
+          "t": "大科技和小城镇:农村县面临数据中心激增,资源有限-WPMI地方15新闻",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMl9Bei02d0xwWFBBSzA0QVZUbVFwV3lfZmoxWVp0a0hneFNQVUVXQWNLQ3Jieklid1JxXzVWcTlicXpDUjNaQnZPWkxvVjMwNUh5aF9QWGN5emkxdFNGWnJ3dlNIMkhnZzZkT3pHV0IxUmFMMVFpMXVnd1RWOHdCRmFQV0RVdjdOeExWOEI5cEJiZWN6QmdVS0tJV0k0dXFQRUZRZjhVczlWZ295TVlRU3dxX2dWUnFFWE5OM1BfTDlTQkJEZE8taERwM0QzWWNhZXRnbldGaXlvLUZKMFlEaFZaLXdwZUtzNlRBbFptWlE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://mynbc15.com",
+          "published_at": "2026-12-17T23:01:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPMI Local 15 News"
+        }
+      ],
+      "id": "2026-12-18-d4c90e371c5c7a41219e",
+      "detail_path": "data/events/2026-12-18.json",
+      "first_seen_at": "2026-12-18T00:46:19Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
+      "first_published_at": "2026-12-17T23:01:41Z",
+      "latest_published_at": "2026-12-17T23:08:03Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 9
+    },
+    {
+      "title": "普京：将回应北约遏制政策，在受威胁方向部署相应兵力 - 观察者网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GTFVtS1pGd0Q5Q1FlOUhSNE1DcElqWG01RE5nbU5YZmE5WHZDa1FyblhSQXVYb2xiNEwybDFscnhzMkpXb0dwdmI5cnBpVzBFNzhhVkF2Nmdvc1V1RHVaRmppLWlhTGZaR1FFOE5QbGFwaEU?oc=5",
+      "summary": "普京：将回应北约遏制政策，在受威胁方向部署相应兵力 观察者网 普京称欧洲渲染俄罗斯威胁论是为掩盖自身发展问题 香港電台 普京表示将回应北约遏制 在受威胁方向部署兵力 中国新闻网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "观察者网",
+      "publisher_url": "https://www.guancha.cn",
+      "country": "CN",
+      "published_at": "2026-12-17T22:46:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "中国新闻网",
+        "观察者网"
+      ],
+      "articles": [
+        {
+          "title": "普京：将回应北约遏制政策，在受威胁方向部署相应兵力 - 观察者网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GTFVtS1pGd0Q5Q1FlOUhSNE1DcElqWG01RE5nbU5YZmE5WHZDa1FyblhSQXVYb2xiNEwybDFscnhzMkpXb0dwdmI5cnBpVzBFNzhhVkF2Nmdvc1V1RHVaRmppLWlhTGZaR1FFOE5QbGFwaEU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.guancha.cn",
+          "published_at": "2026-12-17T22:46:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "观察者网"
+        },
+        {
+          "title": "普京表示将回应北约遏制 在受威胁方向部署兵力 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwVnI0MnZlSjJna2loZ1pxb1haejBVV0cwR3l5Qndka1k2NTQwZEQ5SjQ3YVZNTlM0T05tUnNZN2p0ZzVhalJzeFpTcEJoZHRSTG1QYjN0WkkyNU5mSWg5MVZ4b0ZVZllQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-17T19:01:41Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "普京表示将回应北约遏制 在受威胁方向部署兵力 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNlR1emZyVE9OOG9fTFZyTEdhUGJYYW41U05zWUpCcjNaR2dabk14Uk51SkZUdnMzQzA2NF9MVWM4YWZJaU9MdGx4V1NkRUd3VVJGMEpXWlMwbjE5V2VaVXdFY0hSOEF1TjhQZkpkUHBPczJveWxNNURWNjlDUmZFZWFieDhMMGVnT0VWSw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-17T19:01:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        }
+      ],
+      "id": "2026-12-18-ba58685cbe65b7dbb490",
+      "detail_path": "data/events/2026-12-18.json",
+      "first_seen_at": "2026-12-18T00:46:19Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
+      "first_published_at": "2026-12-17T19:01:00Z",
+      "latest_published_at": "2026-12-17T22:46:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     },
     {
       "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years - The Globe and Mail",
@@ -729,12 +863,12 @@
       "id": "2026-12-18-560b82eb912de71b52a1",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T00:16:30Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T20:45:02Z",
       "latest_published_at": "2026-12-17T21:05:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 11
     },
     {
       "title": "Sängerin Nicole auch unter den Trauergästen: Trauerfeier für Ralph Siegel: Freunde und Familie nehmen Abschied - Saarbrücker Zeitung",
@@ -796,12 +930,12 @@
       "id": "2026-12-18-6d1fa5874982d8f269ff",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:46:23Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T14:32:44Z",
       "latest_published_at": "2026-12-17T15:11:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 12
     },
     {
       "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
@@ -863,12 +997,12 @@
       "id": "2026-12-18-9891c6aab3fa15c5fe03",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T18:01:32Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T07:46:25Z",
       "latest_published_at": "2026-12-17T13:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 13
     },
     {
       "title": "长安汽车或主动暂缓阿维塔10%股权转让，拟延期至2027年交易 - 新京报",
@@ -930,12 +1064,12 @@
       "id": "2026-12-18-2fcef5fc98fbe1d52401",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:16:15Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T10:36:51Z",
       "latest_published_at": "2026-12-17T12:04:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "国家发展改革委 国家能源局发布《关于核发核电零碳电力证书的通知》 - 中国能源新闻网",
@@ -997,80 +1131,12 @@
       "id": "2026-12-17-a2e8197f4e02861065c0",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:46:06Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T08:44:00Z",
       "latest_published_at": "2026-12-17T11:58:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
-    },
-    {
-      "title": "EU leaders agree Ukraine can take further step in membership bid",
-      "link": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
-      "summary": "European Union ⁠leaders agreed on Wednesday ​to advance Ukraine's bid to join the bloc by opening up the ​full range of membership negotiations even as the country battles Russia's invasion. The ‌EU accession process generally involves years-long negotiations, further complicated",
-      "source": "France 24 English",
-      "category": "国际",
-      "publisher": "France 24 English",
-      "coverage": "world",
-      "publisher_url": "",
-      "country": "FR",
-      "published_at": "2026-12-17T11:04:00Z",
-      "lang": "en",
-      "t": "欧盟领导人同意,乌克兰可以在入盟投标方面采取进一步的步骤。",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "CNA",
-        "France 24 English",
-        "Reuters"
-      ],
-      "articles": [
-        {
-          "title": "EU leaders agree Ukraine can take further step in membership bid",
-          "t": "欧盟领导人同意,乌克兰可以在入盟投标方面采取进一步的步骤。",
-          "link": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
-          "source": "France 24 English",
-          "publisher_url": "",
-          "published_at": "2026-12-17T11:04:00Z",
-          "lang": "en",
-          "country": "FR",
-          "category": "国际",
-          "publisher": "France 24 English"
-        },
-        {
-          "title": "EU leaders agree Ukraine can take further step in membership bid - CNA",
-          "t": "欧盟领导人同意乌克兰在入盟投标方面可以采取进一步的步骤——CNA.",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT05LWjVtLVJkYWE3VkNtVGlKVlpweTg2RkRwbS1kU0FvTjRRbUl0ZGVaZDhnOWdnY0k1OFpYdEdJUjNFRDFOTTNqSWhjYURnSUx2R3c1blpveFBYZWxJeGw5ZXgyTmxpMUUtT21KWE1kTnNmRm1CeWJXdFhFaTI5dVJGbGg3V1BLaDYwZUQ1TW5qZXBndElXREdzb1M1endGeVRsY3p2SzRHQUU?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.channelnewsasia.com",
-          "published_at": "2026-12-17T02:23:57Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "CNA"
-        },
-        {
-          "title": "EU leaders agree Ukraine can take further step in membership bid - Reuters",
-          "t": "欧盟领导人同意乌克兰在入会投标方面可以采取进一步的步骤-路透社.",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLUpMd0gxcFdLTDNHTDlub01LeWd4ck80QVQ1UFRLVlloVHl1enZ3R0U2cjlUQmFlNEZEbFczLXM4dWtGb3J1cFJCVXVOVks5ZzdDWmtiZ3RrdF9IbGl2UWlJbnQ4cDV2NnYzTDhGcVlpT3Z5TmF0cUVJbFd0SEtnWUM2ZmJSdEVvWW91clR0SUlYczQ3dGNLeHV1SkhBUENNaGdQR1lR?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.reuters.com",
-          "published_at": "2026-12-17T00:31:43Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "Reuters"
-        }
-      ],
-      "id": "2026-12-18-f34ed168c991aa41a205",
-      "detail_path": "data/events/2026-12-18.json",
-      "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
-      "first_published_at": "2026-12-17T00:31:43Z",
-      "latest_published_at": "2026-12-17T11:04:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "菲律宾副总统莎拉被弹劾 - 新华网",
@@ -1132,12 +1198,12 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期 - 军网",
@@ -1199,12 +1265,12 @@
       "id": "2026-12-17-35651ef4c0036a3c4e32",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T12:16:29Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T07:16:34Z",
       "latest_published_at": "2026-12-17T09:27:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "360WiSE® Wins 2026 TechBehemoths Awards in Artificial Intelligence, Advertising, and Branding - USA Today",
@@ -1266,12 +1332,12 @@
       "id": "2026-12-17-7372b7226a0c3d4621dc",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T08:20:00Z",
       "latest_published_at": "2026-12-17T09:09:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "中方敦促日方：停止在台湾问题上挑衅越线 - 京报网",
@@ -1333,12 +1399,12 @@
       "id": "2026-12-17-0dff7bacde26f19fccb4",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T13:16:19Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T07:33:00Z",
       "latest_published_at": "2026-12-17T07:39:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein - BR",
@@ -1400,76 +1466,9 @@
       "id": "2026-12-17-4a3fd07072ff59909cd6",
       "detail_path": "data/events/2026-12-17.json",
       "first_seen_at": "2026-12-17T11:01:31Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
+      "last_ranked_at": "2026-12-18T00:46:19Z",
       "first_published_at": "2026-12-17T05:20:48Z",
       "latest_published_at": "2026-12-17T09:55:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "6DoF内蔵XR/ARグラス「VITURE Luma Cyber Ultra」のサイバーパンクモデル予約開始 - エルミタージュ秋葉原",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82ZGNsdmdLTmpERWxWY1pScU5aaF8zMjJqUjRUMDJHZDZDb243QU9ucjJ4R3FJaEFKV2VLRzgzZEJudzJxOE1rSGdCdml2UmRnLW9mZTVHTE9jWjQ5ZlhYdw?oc=5",
-      "summary": "6DoF内蔵XR/ARグラス「VITURE Luma Cyber Ultra」のサイバーパンクモデル予約開始 エルミタージュ秋葉原 VITUREとサイバーパンク：エッジランナーズ2コラボのXRグラス予約開始 内蔵6DoF特別仕様のLuma Cyber Ultraコレクターズエディション（テクノエッジ） Yahoo!ニュース このメガネをかければ、ナイトシティへ行ける！『サイバーパンク：エッジランナーズ2』コラボのXR/ARグラスが日本でも予約開始！ IGN Japan VITURE、サイバーパンクとコラボしたXRグラスを予約販売、9万9880円 ケータイ",
-      "source": "Google News 日本",
-      "category": "头条",
-      "publisher": "エルミタージュ秋葉原",
-      "publisher_url": "https://www.gdm.or.jp",
-      "country": "JP",
-      "published_at": "2026-12-17T07:23:00Z",
-      "lang": "ja",
-      "t": "6DoF 内置XR/AR 玻璃VITURE Luma Cyber Ultra",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "PHILE WEB",
-        "PR TIMES",
-        "エルミタージュ秋葉原"
-      ],
-      "articles": [
-        {
-          "title": "6DoF内蔵XR/ARグラス「VITURE Luma Cyber Ultra」のサイバーパンクモデル予約開始 - エルミタージュ秋葉原",
-          "t": "6DoF 内置XR/AR 玻璃VITURE Luma Cyber Ultra",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82ZGNsdmdLTmpERWxWY1pScU5aaF8zMjJqUjRUMDJHZDZDb243QU9ucjJ4R3FJaEFKV2VLRzgzZEJudzJxOE1rSGdCdml2UmRnLW9mZTVHTE9jWjQ5ZlhYdw?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.gdm.or.jp",
-          "published_at": "2026-12-17T07:23:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "エルミタージュ秋葉原"
-        },
-        {
-          "title": "VITURE、6DoF対応のサイバーパンクコラボモデルAR/XRグラス「Luma Cyber Ultra」 - PHILE WEB",
-          "t": "VITURE, 6DOF Cyberpunk 协作模型 AR/XR Glass \"Luma Cyber Ultra\" - PHILE WEB",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RS0F6WnRfTjFsa3MzN1NlM2JHWUNyVWhOYm9yQ2xrdnl3cmZnU00tVWhtMkJPb2VMTlVQMzJJalQ0ZGRiRWNhaHUtVTJZUjlwS0h2N1NXb0RScWtnMktISl96UWRQakJDZXc?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.phileweb.com",
-          "published_at": "2026-12-17T05:56:15Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "PHILE WEB"
-        },
-        {
-          "title": "VITURE×CD PROJEKT RED、6DoF内蔵の「Luma Cyber Ultra XR/ARグラス: サイバーパンク: エッジランナーズ2 コレクターズエディション」12月17日予約開始 - PR TIMES",
-          "t": "VITURE×CD PROJEKT RED,\"卢马网络超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超超",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sOGdsTnVuRjRKUEtMQnVTTFRnMzR0NVB6UGg5eGVGUDJYZnlGS09OZ2JOcFhPQnZWUWZKU1p2d3JPYWMwem5EdjBwRWdOOEJxbm5Wbm9JM1dZZGxVN3RiNlIxTS1GOFdnbXc?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://prtimes.jp",
-          "published_at": "2026-12-17T01:00:02Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "PR TIMES"
-        }
-      ],
-      "id": "2026-12-17-bb3536049204ace83be6",
-      "detail_path": "data/events/2026-12-17.json",
-      "first_seen_at": "2026-12-17T09:31:33Z",
-      "last_ranked_at": "2026-12-18T00:31:36Z",
-      "first_published_at": "2026-12-17T01:00:02Z",
-      "latest_published_at": "2026-12-17T07:23:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
