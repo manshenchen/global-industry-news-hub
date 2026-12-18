@@ -222,7 +222,7 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-18T23:31:33Z",
+      "last_ranked_at": "2026-12-18T23:45:45Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
@@ -289,7 +289,7 @@
       "id": "2026-12-19-d78eca5939637817a49b",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-18T23:31:33Z",
+      "last_ranked_at": "2026-12-18T23:45:45Z",
       "first_published_at": "2026-12-18T15:48:35Z",
       "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
@@ -382,7 +382,7 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-18T23:31:33Z",
+      "last_ranked_at": "2026-12-18T23:45:45Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
@@ -449,7 +449,7 @@
       "id": "2026-12-19-39cd3e788e58a26962c0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-18T23:31:33Z",
+      "last_ranked_at": "2026-12-18T23:45:45Z",
       "first_published_at": "2026-12-18T15:51:58Z",
       "latest_published_at": "2026-12-18T15:59:51Z",
       "total_article_count": 3,
@@ -516,12 +516,12 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-18T23:31:33Z",
+      "last_ranked_at": "2026-12-18T23:45:45Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-18T21:36:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-19-47a965c15b6715883add": {
       "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - IndyStar",
@@ -535,11 +535,12 @@
       "published_at": "2026-12-18T21:53:05Z",
       "lang": "en",
       "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "azcentral.com and The Arizona Republic",
         "Cincinnati Enquirer",
+        "Daytona Beach News-Journal",
         "Democrat and Chronicle",
         "EIN News",
         "El Paso Times",
@@ -583,6 +584,18 @@
           "publisher": "azcentral.com and The Arizona Republic"
         },
         {
+          "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Daytona Beach News-Journal",
+          "t": "从绘图板到人工智能:设计未来近100年-代托纳海滩新闻-杂志",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc3pYb1BQVS1rTXhZTnpDME5sUENBQlVjNkdwUWlpUXV5d1F3cFowdEp1c1VHbExMS0FjTmZUUHY0UThtd2ZDZGUzUzVJN2x6R29RYjZwTmlyZ3NQYy1VdjRlbnZvWVl3RTBpNlFONHVORnNBVk1TN3JyUDJ6WXlHVkhTZEZBVUpnSmR4QmREMDlwMDh1dEZjZnVkUTctNW1tbTk1QjNtOFpYMGw4dlhpcmRwY1lxd1pEZktCa0pzUHJubEppc1BXNmpuTXBBdm5FOFFGR0J2SGlkZE1Ma19oRXVVXzM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.news-journalonline.com",
+          "published_at": "2026-12-18T21:34:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Daytona Beach News-Journal"
+        },
+        {
           "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Democrat and Chronicle",
           "t": "从绘图板到人工智能:设计未来近100年-民主与纪事",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN25JbHdETDhvM3lFWWY1MGdwQVRJaUpLY1F6M2xrcmktRENXMTEzWUY3dUtUYks5RU5ZSVVFczhPMWVTZGlvbzFCTDkycUdDNngyNVRJQ1k5MUU3UEZSbkN5M1dtQm9idC1xakhuTW9NVTBsLWMxSnlmamx2ZWZ5eDIyRnRnYzRnTVlFQTROdmk1T2E5VXZqX2lwVHlUWTFQTmxfd3RMVmNjVW1sVmdWRk9RQTZWRl9Uc1k2OWUzNWZaaDZ3TzZ4dXRlZmozSmx1MGp4UWthdlhxLVdTeWFOQzlwcmxoZzA?oc=5",
@@ -622,11 +635,11 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-18T23:31:33Z",
+      "last_ranked_at": "2026-12-18T23:45:45Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
+      "total_article_count": 7,
+      "total_source_count": 7,
       "rank": 2
     },
     "2026-12-19-acdb0bb2582279d2a524": {
@@ -695,7 +708,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 16
+    },
+    "2026-12-19-6bafbd96853ed53a5ceb": {
+      "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15Q1lSZER5OXVoUzNGVzhnZXIzNl8yM0RVVW9pTFBwVWdjSldXQUZqeXloeThPcjQ4X3lGdE80Tkk2WHdqRGJTWjB2T3R0cFQ4TmxZSlE1OVUtbU9jSjZxTDNB?oc=5",
+      "summary": "塞尔维亚军工厂爆炸事故死亡人数升至16人 同花顺财经 塞尔维亚军工厂爆炸的背后：巴尔干的军工强国、灰色通道与脆弱平衡 ThePaper.cn 习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 人民日报 （外代一线）欧盟将援助塞尔维亚开展军工厂爆炸事故恢复工作 Sohu 新浪网· 手机新浪网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "同花顺财经",
+      "publisher_url": "https://news.10jqka.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-18T20:55:35Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "同花顺财经",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人 - 同花顺财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15Q1lSZER5OXVoUzNGVzhnZXIzNl8yM0RVVW9pTFBwVWdjSldXQUZqeXloeThPcjQ4X3lGdE80Tkk2WHdqRGJTWjB2T3R0cFQ4TmxZSlE1OVUtbU9jSjZxTDNB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.10jqka.com.cn",
+          "published_at": "2026-12-18T20:55:35Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "同花顺财经"
+        },
+        {
+          "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPXzF4bXdsUDdGUUN1VDRDcU9JQU0xVXhLNkI1Tm1zbnVJb1RTMkhFeXB5QVZ1UHNxN0JsX01HbkRZREhESE8wWkZTWEQySThpSU5CMVJiZndUT200MG5qNzNCc3ZXcFRUTExsYWRMdzE0RVVod0R5dF9zU1BTR0JVaHR3M0dVZG0xbHU0WGZUZGJ4QjVNaHZHREFB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-18T17:03:03Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RRTJxdE5ZOE52T1g3V2NqMmxDZWc0OHBzWWZjblAxUElid0Z2ZDVieURqcDR0T3JMQTF1VVptcFV5MEhWdG1LeTFHckY4MTBHaU93WDNUZW5ub3hia0VsWThiSFFCQkJDWEFtaC1Eb2hxMU82c0Y5bmZ1U05MQzA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.xinhuanet.com",
+          "published_at": "2026-12-18T16:59:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-19-6bafbd96853ed53a5ceb",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-18T23:45:45Z",
+      "last_ranked_at": "2026-12-18T23:45:45Z",
+      "first_published_at": "2026-12-18T16:59:12Z",
+      "latest_published_at": "2026-12-18T20:55:35Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-18T23:31:33Z"
+  "updated_at": "2026-12-18T23:45:45Z"
 }
