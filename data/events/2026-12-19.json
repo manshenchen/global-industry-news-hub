@@ -222,7 +222,7 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-18T21:31:24Z",
+      "last_ranked_at": "2026-12-18T21:46:18Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
@@ -289,12 +289,12 @@
       "id": "2026-12-19-d78eca5939637817a49b",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-18T21:31:24Z",
+      "last_ranked_at": "2026-12-18T21:46:18Z",
       "first_published_at": "2026-12-18T15:48:35Z",
       "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-19-79862da80c5a9466c354": {
       "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press",
@@ -369,7 +369,7 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-18T21:31:24Z",
+      "last_ranked_at": "2026-12-18T21:46:18Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 4,
@@ -436,13 +436,80 @@
       "id": "2026-12-19-39cd3e788e58a26962c0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-18T21:31:24Z",
+      "last_ranked_at": "2026-12-18T21:46:18Z",
       "first_published_at": "2026-12-18T15:51:58Z",
       "latest_published_at": "2026-12-18T15:59:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
+    },
+    "2026-12-19-68fa87be7f9de5edb494": {
+      "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice - Finviz",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaGxnX0I0TkZ6OWRUdGQ4cWMtbWp3WU1KaEZ4RWZXYlVfNDFPcWF0ZkFTdTBEOHBqMi1OSVNreHJodTRsLVo0d2FCYUZvYXd0VUwwaWdGQTlicU1lSHFGQTl5NnVENHVialJhcE56aFdhZTB4aGpsd0c3LS1IN3RkV1Rlci1OYnJWaGdDM2xUbXI2c2htU0JDX0x1cHZUb0pJZ09UYUVwbnVwYlE5dWFDZl8ySVJxU0tKUS00dGVJWmdCSzRQMmVCYWhkR0JoTmtQM2VNOUdpS3J1c2lpMUFzYk4xZGVpRTUwdm11R1NjclBfSjd1ZS1XTzN6WDZmc3dSb3VHOFJpa25GLWhRYmozMFVhY2lSb2M?oc=5",
+      "summary": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice Finviz",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Finviz",
+      "publisher_url": "https://finviz.com",
+      "country": "US",
+      "published_at": "2026-12-18T21:36:37Z",
+      "lang": "en",
+      "t": "Virtus人工智能和技术机会基金宣布特别年终分配和公布分配来源----第19(a)节 通知----芬维兹",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Business Wire",
+        "FinancialContent",
+        "Finviz"
+      ],
+      "articles": [
+        {
+          "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice - Finviz",
+          "t": "Virtus人工智能和技术机会基金宣布特别年终分配和公布分配来源----第19(a)节 通知----芬维兹",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaGxnX0I0TkZ6OWRUdGQ4cWMtbWp3WU1KaEZ4RWZXYlVfNDFPcWF0ZkFTdTBEOHBqMi1OSVNreHJodTRsLVo0d2FCYUZvYXd0VUwwaWdGQTlicU1lSHFGQTl5NnVENHVialJhcE56aFdhZTB4aGpsd0c3LS1IN3RkV1Rlci1OYnJWaGdDM2xUbXI2c2htU0JDX0x1cHZUb0pJZ09UYUVwbnVwYlE5dWFDZl8ySVJxU0tKUS00dGVJWmdCSzRQMmVCYWhkR0JoTmtQM2VNOUdpS3J1c2lpMUFzYk4xZGVpRTUwdm11R1NjclBfSjd1ZS1XTzN6WDZmc3dSb3VHOFJpa25GLWhRYmozMFVhY2lSb2M?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finviz.com",
+          "published_at": "2026-12-18T21:36:37Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Finviz"
+        },
+        {
+          "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution – Section 19(a) Notice - FinancialContent",
+          "t": "Virtus人工智能和技术机会基金宣布特别年终分配和公布分配来源——第19(a)节通知——财务情况",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPMlA5MW9jT3ZMMDNYSnZkQXl2MWN0OUZweWlZRzVyLVJxR2ttZmYySC1BN0RLOE9EM0dzdGNqaVdmOUhwcjVpRTIxWll1T2RLYjctZmxRMVQxZU1MalZmcWxmYmM0Z3M5azlZQkR2TFlXM2lJUUJZYTZqQkd5ZVp2eUUzZDFtMF85bHVUU1JZNXJ2NXZ3cHhKeEE0Q3JlS01YZkVXVjF3eTh3R3A3WU1ORUpudUtrckZRYjRDQVdBOG5zd3pUeHZ5VUJ3MzZ6M0hVczE3UGh2V3d2d3AwTjJtdjJRajN3Vk13TWV1MGxESDk3UzV4Q1JEMWxZRjRtWm9FYnhzMXdpYWdocmwtTDJTVURCZF8xLWpiQ2YyeURVanpsVzlISXpZYkFRdFBYNm1mRDBCVjcwd0ktM3haR2pOUExTZDJQNGFEb3FJcE1RSE05Zw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://markets.financialcontent.com",
+          "published_at": "2026-12-18T21:10:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "FinancialContent"
+        },
+        {
+          "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution – Section 19(a) Notice - Business Wire",
+          "t": "Virtus人工智能和技术机会基金宣布特别年终分配和公布分配来源——第19(a)节通知——商业线",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOc2ZLdnRtY0ZLQllaRHBrLVNnX052WTZMSWNUUHo2Q1NYUnpMWi1Mazl6UlFlUWtnX00wSm4zNGQ0MDFlWGxDRkFpMXg3WFpPLUliRlNicUdJT0pESkxtUDJyUFhUa3lYQUdWN2E0Ql9QNVEwcFNYRGdrUmFwOF92VE9OaWJHUFJqd3hWMUNaeUtFeHpBSy03d2hjYmVlUWFKTTNvLTM2R3FTTk9NcWlCZWo1YmMtQkRnMXJnemRZb1BZMkNYaEpUaG02QmNpR1YyZTFmNTdsZ0lkbGZYemlTdVpQRklnQkJLMHRyYWRKTFA0OEhWVWlTTnU3d0ZETW1sQldrdVFlVnN2Z3hPY1pBYUlFb0wwbUN0SnpvTkhZODBjLUNieF9GMmRLY3FEY2tCWWo3NWliRy1rdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.businesswire.com",
+          "published_at": "2026-12-18T21:10:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Business Wire"
+        }
+      ],
+      "id": "2026-12-19-68fa87be7f9de5edb494",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-18T21:46:18Z",
+      "last_ranked_at": "2026-12-18T21:46:18Z",
+      "first_published_at": "2026-12-18T21:10:00Z",
+      "latest_published_at": "2026-12-18T21:36:37Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-18T21:31:24Z"
+  "updated_at": "2026-12-18T21:46:18Z"
 }
