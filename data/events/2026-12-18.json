@@ -743,12 +743,12 @@
       "id": "2026-12-18-e9958dff2f5d1bc48830",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T23:01:38Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T22:37:22Z",
       "latest_published_at": "2026-12-18T01:34:39Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-18-84ea0dbdd0b658119b89": {
       "title": "Trump administration begins tracking how AI is transforming the US economy - WCTV",
@@ -849,12 +849,12 @@
       "id": "2026-12-18-84ea0dbdd0b658119b89",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T23:31:27Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T22:41:00Z",
       "latest_published_at": "2026-12-17T22:41:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-18-560b82eb912de71b52a1": {
       "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years - The Globe and Mail",
@@ -1035,7 +1035,7 @@
       "id": "2026-12-18-d4c90e371c5c7a41219e",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T00:46:19Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T23:00:30Z",
       "latest_published_at": "2026-12-18T04:14:30Z",
       "total_article_count": 7,
@@ -1311,27 +1311,40 @@
       "rank": 18
     },
     "2026-12-18-c1e3af8677447d8f72df": {
-      "title": "Former soldier sentenced to 15 years in AI child exploitation case - WBBJ-TV",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEQtZVh2UV9sMEU5WmVfdi14OFVsQjc2MkFfOExfRUo0V1JRYTFxT1U1bXNYbVdRLVF5UW5hVGJoYW5hdEV6d1JqRHI0UkhFNkhOSGNxdnYtUnl4ZmNaX3JzaW1OMXFaX3d0TXdoOE1xUUlqSHhUM0lKajBUZ29SSnZUV3RmX2M1SlUwWXE3OVdOZmZjdUF5OGJVQVJ6NnB3YUdfZFlpcDVCQVVleksw0gGvAUFVX3lxTE9oRC1lWHZRX2wwRTlaZV92LXg4VWxCNzYyQV84TF9FSjRXUlFhMXFPVTVtc1htV1EtUXlRbmFUYmhhbmF0RXp3UmpEcjRSSEU2SE5IY3F2di1SeXhmY1pfcnNpbU4xcVpfd3RNd2g4TXFRSWpIeFQzSUpqMFRnb1JKdlRXdGZfYzVKVTBZcTc5V05mZmN1QXk4YlVBUno2cHdhR19kWWlwNUJBVWV6SzA?oc=5",
-      "summary": "Former soldier sentenced to 15 years in AI child exploitation case WBBJ-TV",
+      "title": "Former soldier sentenced to 15 years in AI child exploitation case - KSLA",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHFJdS1jSy0ydVVaS0d6cGFvSGFzX3JQbUFYRnJjVzRfZ3VCa19KSUZBbjI3eXRUeV9vYnVJTU5ZMS05RXRyYWMxQktqUzV5RHlDUDFSVkZ2Y3FHN3ZCRV9xbEtfRjVXcm9ZS3Q3dFZuYmNnY1pacmFtd2hOQ25fcncydlhsMm9DY2NqaXBhcy13OU94Q0hpWlR6QWE5a1pVVFc1VU0yVUVSSGRC0gGsAUFVX3lxTE1EcUl1LWNLLTJ1VVpLR3pwYW9IYXNfclBtQVhGcmNXNF9ndUJrX0pJRkFuMjd5dFR5X29idUlNTlkxLTlFdHJhYzFCS2pTNXlEeUNQMVJWRnZjcUc3dkJFX3FsS19GNVdyb1lLdDd0Vm5iY2djWlpyYW13aE5Dbl9ydzJ2WGwyb0NjY2ppcGFzLXc5T3hDSGlaVHpBYTlrWlVUVzVVTTJVRVJIZEI?oc=5",
+      "summary": "Former soldier sentenced to 15 years in AI child exploitation case KSLA",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WBBJ-TV",
-      "publisher_url": "https://www.wbbjtv.com",
+      "publisher": "KSLA",
+      "publisher_url": "https://www.ksla.com",
       "country": "US",
-      "published_at": "2026-12-18T03:32:19Z",
+      "published_at": "2026-12-18T10:40:54Z",
       "lang": "en",
-      "t": "在大赦国际剥削儿童案件中被判处15年徒刑的前士兵----WBBJ-TV",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "在大赦国际剥削儿童案中被判处15年徒刑的前士兵-科军",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "ABC7 WWSB",
+        "KSLA",
         "WAND",
         "WBBJ-TV",
         "WILX",
         "WVIR"
       ],
       "articles": [
+        {
+          "title": "Former soldier sentenced to 15 years in AI child exploitation case - KSLA",
+          "t": "在大赦国际剥削儿童案中被判处15年徒刑的前士兵-科军",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHFJdS1jSy0ydVVaS0d6cGFvSGFzX3JQbUFYRnJjVzRfZ3VCa19KSUZBbjI3eXRUeV9vYnVJTU5ZMS05RXRyYWMxQktqUzV5RHlDUDFSVkZ2Y3FHN3ZCRV9xbEtfRjVXcm9ZS3Q3dFZuYmNnY1pacmFtd2hOQ25fcncydlhsMm9DY2NqaXBhcy13OU94Q0hpWlR6QWE5a1pVVFc1VU0yVUVSSGRC0gGsAUFVX3lxTE1EcUl1LWNLLTJ1VVpLR3pwYW9IYXNfclBtQVhGcmNXNF9ndUJrX0pJRkFuMjd5dFR5X29idUlNTlkxLTlFdHJhYzFCS2pTNXlEeUNQMVJWRnZjcUc3dkJFX3FsS19GNVdyb1lLdDd0Vm5iY2djWlpyYW13aE5Dbl9ydzJ2WGwyb0NjY2ppcGFzLXc5T3hDSGlaVHpBYTlrWlVUVzVVTTJVRVJIZEI?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ksla.com",
+          "published_at": "2026-12-18T10:40:54Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KSLA"
+        },
         {
           "title": "Former soldier sentenced to 15 years in AI child exploitation case - WBBJ-TV",
           "t": "在大赦国际剥削儿童案件中被判处15年徒刑的前士兵----WBBJ-TV",
@@ -1396,12 +1409,12 @@
       "id": "2026-12-18-c1e3af8677447d8f72df",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T03:46:31Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T02:36:00Z",
-      "latest_published_at": "2026-12-18T03:32:19Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
+      "latest_published_at": "2026-12-18T10:40:54Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 2
     },
     "2026-12-18-5d6c5b2e2689a98c0d05": {
       "title": "加纳东部发生交通事故已致18人死亡 - 中国新闻网",
@@ -1476,12 +1489,12 @@
       "id": "2026-12-18-5d6c5b2e2689a98c0d05",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T03:46:31Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T20:23:04Z",
       "latest_published_at": "2026-12-18T02:06:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-18-67ca2f86ea3b8f8213d8": {
       "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 - 东方财富",
@@ -1623,12 +1636,12 @@
       "id": "2026-12-18-7ae77e232187c2e07a77",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T04:16:11Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T01:55:00Z",
       "latest_published_at": "2026-12-18T02:08:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-18-4f74cb143c73c1c3ee26": {
       "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - The Hindu",
@@ -1716,7 +1729,7 @@
       "id": "2026-12-18-4f74cb143c73c1c3ee26",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T04:46:05Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T13:27:15Z",
       "latest_published_at": "2026-12-18T06:41:46Z",
       "total_article_count": 5,
@@ -1930,12 +1943,12 @@
       "id": "2026-12-18-f29c74b3bd20ecf9c009",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T05:31:28Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T02:02:02Z",
       "latest_published_at": "2026-12-18T02:20:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-18-d0919057a5705836a344": {
       "title": "日本核心CPI连续63个月上涨 - 新华网",
@@ -2103,12 +2116,12 @@
       "id": "2026-12-18-8fe3a6dc943788b6daf3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T05:46:13Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T05:01:06Z",
       "latest_published_at": "2026-12-18T07:25:27Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-18-c4b8a79dcd4a8f4fa586": {
       "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
@@ -2251,12 +2264,12 @@
       "id": "2026-12-18-bbac12bc723b80535b2b",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T06:16:08Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T21:25:07Z",
       "latest_published_at": "2026-12-18T07:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-18-7b0e36a6abcf7f0783fc": {
       "title": "美国国务院因“潜在安全事件”下线部分系统 - 上观新闻",
@@ -2331,12 +2344,12 @@
       "id": "2026-12-18-7b0e36a6abcf7f0783fc",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T06:16:08Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T04:37:50Z",
       "latest_published_at": "2026-12-18T04:49:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-18-d7fdc44808565bd23636": {
       "title": "伊朗称霍尔木兹海峡以东两艘油轮发生爆炸 - 新浪财经_金融信息服务商",
@@ -2612,12 +2625,12 @@
       "id": "2026-12-18-83f143be39a2f51d548c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T08:16:17Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T05:12:00Z",
       "latest_published_at": "2026-12-18T06:21:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-18-6bccec288878aa3093df": {
       "title": "首批支持民企参与的标志性重大应用场景项目发布- 中国日报网 - China Daily",
@@ -2746,7 +2759,7 @@
       "id": "2026-12-18-b7ddd0ef902ecb67d6d4",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T09:16:27Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T08:34:50Z",
       "latest_published_at": "2026-12-18T08:51:00Z",
       "total_article_count": 3,
@@ -3053,12 +3066,12 @@
       "id": "2026-12-18-803c18984698668c8e5e",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T10:31:18Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T09:00:00Z",
       "latest_published_at": "2026-12-18T09:00:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 2
+      "rank": 3
     },
     "2026-12-18-e4e421acdf4919edc9d8": {
       "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》 - 中华人民共和国最高人民法院",
@@ -3120,12 +3133,12 @@
       "id": "2026-12-18-e4e421acdf4919edc9d8",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:01:38Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T10:02:51Z",
       "latest_published_at": "2026-12-18T10:29:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-18-fd914a8b144278f70d4b": {
       "title": "近50国代表中国行：看到了中国保障经社文权利的具体实践 - 中国日报网",
@@ -3187,7 +3200,7 @@
       "id": "2026-12-18-fd914a8b144278f70d4b",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:01:38Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T14:06:50Z",
       "latest_published_at": "2026-12-18T09:08:37Z",
       "total_article_count": 3,
@@ -3254,12 +3267,12 @@
       "id": "2026-12-18-a17995db0a530e6392a7",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:16:22Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T15:17:06Z",
       "latest_published_at": "2026-12-18T12:04:10Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-18-77ca1ab5fee8e66ea624": {
       "title": "Can Democrats, Trump find common ground on artificial intelligence regulation? - Baltimore Sun",
@@ -3321,12 +3334,12 @@
       "id": "2026-12-18-77ca1ab5fee8e66ea624",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:31:40Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-17T20:40:05Z",
       "latest_published_at": "2026-12-18T12:29:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-18-1b4f908e59c570651cc4": {
       "title": "Northstar Journey Business Institute Rolls Out Expanded AI Quantitative Research and Financial Literacy Programs - The Detroit News",
@@ -3340,10 +3353,11 @@
       "published_at": "2026-12-18T10:02:02Z",
       "lang": "en",
       "t": "北星漫游商学院推出扩展的AI定量研究和金融扫盲计划-底特律新闻.",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Detroit Free Press",
+        "The Courier-Journal",
         "The Des Moines Register",
         "The Detroit News"
       ],
@@ -3359,6 +3373,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Detroit News"
+        },
+        {
+          "title": "Northstar Journey Business Institute Rolls Out Expanded AI Quantitative Research and Financial Literacy Programs - The Courier-Journal",
+          "t": "北星巡回商业学院推出扩展的AI定量研究和金融扫盲方案-Courier-Journal",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRk1XUTlpTTdJVFUxblI3MkNqMHZDY2RfTXhGREFBR0xTV25fT3V1VTF1N0g4c3YyVUM2RWRwbDBzWW9acnF6bFRIMDJaenZFMmZSVDVQQ3lmZlZKdjRJZ25JeU80YVVxaXduRGdOVS1KQldZekhfQi05b2piX1cyRVlZc2RhVWN3Q2YwaTVsN3JHbkptVHBWOFFBMmRrM2hPNm1GWU5xQkt6MkF5WUFfNjlacGxYbmFDb2R2Z18zUUpkUmpSMEFaQXpyYWNLNUx4QmFyRmxrVUNqRkpCaUk0aGlZbXVXUE1TVnM3X3JQdm1aZEN0TXhOUTh3bFM0QTA4VEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.courier-journal.com",
+          "published_at": "2026-12-18T09:57:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Courier-Journal"
         },
         {
           "title": "Northstar Journey Business Institute Rolls Out Expanded AI Quantitative Research and Financial Literacy Programs - The Des Moines Register",
@@ -3388,13 +3414,13 @@
       "id": "2026-12-18-1b4f908e59c570651cc4",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:31:40Z",
-      "last_ranked_at": "2026-12-18T12:46:24Z",
+      "last_ranked_at": "2026-12-18T13:01:26Z",
       "first_published_at": "2026-12-18T09:53:03Z",
       "latest_published_at": "2026-12-18T10:02:02Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
     }
   },
-  "updated_at": "2026-12-18T12:46:24Z"
+  "updated_at": "2026-12-18T13:01:26Z"
 }
