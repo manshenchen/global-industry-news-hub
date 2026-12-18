@@ -197,7 +197,7 @@
       "id": "2026-12-18-33ca8f30e0966ba36fb3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T16:16:23Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T09:07:00Z",
       "latest_published_at": "2026-12-17T10:18:36Z",
       "total_article_count": 3,
@@ -277,12 +277,12 @@
       "id": "2026-12-18-7485baaf8fedf88b6efb",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T17:46:18Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T07:30:48Z",
       "latest_published_at": "2026-12-17T14:13:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-18-9891c6aab3fa15c5fe03": {
       "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 国际金融报",
@@ -296,9 +296,10 @@
       "published_at": "2026-12-17T13:04:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "东盟头条",
         "同花顺财经",
         "国际金融报",
         "每日经济新闻",
@@ -316,6 +317,18 @@
           "country": "CN",
           "category": "财经",
           "publisher": "国际金融报"
+        },
+        {
+          "title": "中国商务部副部长兼中国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 东盟头条",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VeXU1RWxRVW16dmdjMmhHWDRUdnNSd1dfOTBsVnBUUkxxVlBraE55U2ZEWFNIel9UUDdWdWJJUUlaaDh0VDY0MkRqVQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.aseantop.com",
+          "published_at": "2026-12-17T11:36:05Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东盟头条"
         },
         {
           "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激主持召开欧盟企业圆桌会 - 第一财经",
@@ -357,12 +370,12 @@
       "id": "2026-12-18-9891c6aab3fa15c5fe03",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T18:01:32Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T07:46:25Z",
       "latest_published_at": "2026-12-17T13:04:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 7
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 3
     },
     "2026-12-18-6ab3d9326d386fe4604b": {
       "title": "US House Democrats unveil AI Bill of Rights for 120th Congress - IAPP",
@@ -503,7 +516,7 @@
       "id": "2026-12-18-1c6fd8e321fdf9d52526",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:01:19Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T02:59:48Z",
       "latest_published_at": "2026-12-17T14:55:40Z",
       "total_article_count": 4,
@@ -570,7 +583,7 @@
       "id": "2026-12-18-2fcef5fc98fbe1d52401",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:16:15Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T10:36:51Z",
       "latest_published_at": "2026-12-17T12:04:00Z",
       "total_article_count": 3,
@@ -637,7 +650,7 @@
       "id": "2026-12-18-6d1fa5874982d8f269ff",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T19:46:23Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T14:32:44Z",
       "latest_published_at": "2026-12-17T15:11:00Z",
       "total_article_count": 3,
@@ -646,14 +659,14 @@
     },
     "2026-12-18-e9958dff2f5d1bc48830": {
       "title": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks - KATU",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdl9acW4ySmduM0Y5aVp5Rk1VYWJJdWZVNHBiS29zYkU2dE03RndleFhzaDFtNjI1ZVZiNmd2NkpWODM1MXh0cDgxTTR4UEFPd0V1d3RIZDdnUmNFMEZydkw3cWd4cjd3OUJZZkpBUXhDTnh2UVc0NHYyVVZfeENLam4wSjY4MEk5enVhbnFGcmVCdzBrTlctand1VGhIb3dBT3pkRTV2dzJlNkFLLU1sa2I4Y3poMUZYaVQycEVSYjBiOUdtRC05cG9ncUVuazVmazRrWkpCeVpkUHpTNHNwN3NXT0g0UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZWF1RXdXdEZ4aFprRXFDRmMxTVVNOUljd3VWbWgxNHNaZVZRZmltdUNvMVNNWnVPUy04Vng2RENQNEQ4bFI0WGFYWXJvZXNpWU5Ya1UyT1FkRGVtQnlzS09rWkV0aFJqRE01UHJoV3dnb1p4ZEVUYWg2b1lLMmZabzljeVJ5ZVNaakhldnd1Z3Mtak9FNEt4N2NGYUUxMXZ5X1F4SUxTWHVNaUxmNlhlSXdmRjZjYUw3NTFkUE5qamdSZ1pNMkRnUlNDRlFnRVozc1FUZHBfbVpNbWNld1dYTHlWeHJKQWN3?oc=5",
       "summary": "Will AI end humanity? Top tech insiders and cybersecurity experts warn of growing risks KATU",
       "source": "Google News AI",
       "category": "人工智能",
       "publisher": "KATU",
       "publisher_url": "https://katu.com",
       "country": "US",
-      "published_at": "2026-12-17T22:42:45Z",
+      "published_at": "2026-12-17T22:43:49Z",
       "lang": "en",
       "t": "AI会终结人类吗? 顶尖技术内幕和网络安全专家警告风险增加 - KATU",
       "source_count": 4,
@@ -717,12 +730,12 @@
       "id": "2026-12-18-e9958dff2f5d1bc48830",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T23:01:38Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T20:54:53Z",
       "latest_published_at": "2026-12-17T22:43:49Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-18-84ea0dbdd0b658119b89": {
       "title": "Trump administration begins tracking how AI is transforming the US economy - KY3",
@@ -810,7 +823,7 @@
       "id": "2026-12-18-84ea0dbdd0b658119b89",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-17T23:31:27Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T22:41:00Z",
       "latest_published_at": "2026-12-17T22:41:00Z",
       "total_article_count": 5,
@@ -819,14 +832,14 @@
     },
     "2026-12-18-560b82eb912de71b52a1": {
       "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYk9mcDEtZkVNRWd5NHRaRW9yTFlKNGMzMkhwNU1CaG42NmFXNmF4azlaMjF1YlRiX2pOWUhtNXBQSlNTQVhzY2xqYlR4RFZxNHFCMnNzSzZxQ3V5bnNKN2xfUDFZQm1FTF9FTFVIQ3JJU1pjZGYtOTRKaWFheDJwQTF2anlpNXhlQW40STFaYlJ0Y2V5ZWlZdlc4NUZVRWdBOVFzVmpESWZna2ctdTVETmlyMHFhTnd5cFJKdUVmZl8xNy1lWUYyQmtwdnMybnpXRGVWOEp5Z2dlQU1ndDhpTjgxcHRlS2FkYXlPRklleGpueFZ5TTBOQ01SYjYyLWFwU3ctQkR1ZGJZQUo4N1Q3Z1ZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb3I3Y05RanhPcUVjeUh6SmpleDB1UmRuZ2txMXJIYktHY0NVTTRvRkNYNjBxQnVqdDhqclpmaWJGVEtpUFdVNXc5Tlo0ekNadW1tcXJPMFhTMVpHVXRZQ0pMQlJiYWlTMHFvOGUwMDFDeGdjNXA3aXpHWW9xdzMyeV82dUpDTTZCNVA2ZHZzaHR1MXZOcWlCclNjQnFmTDQxV1MzcExnNzFHUExTa0ZYN2lhZ1ZrenN1OGhIVjJDbGhvRkczalV6RzZ2dTU5SWhFSmNFS1ZzTUdqelk5ODhCVmhKcjJZTWZzTzVGdFVLRERjMXMxOHpnT1FiTnZUenc2a3oxaDdPbw?oc=5",
       "summary": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
       "publisher": "The Globe and Mail",
       "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-17T21:05:23Z",
+      "published_at": "2026-12-17T21:28:55Z",
       "lang": "en",
       "t": "人工智能股票一天冲出20%。 三年后再双倍购买它 - 环球邮递",
       "source_count": 3,
@@ -877,7 +890,7 @@
       "id": "2026-12-18-560b82eb912de71b52a1",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T00:16:30Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T20:45:02Z",
       "latest_published_at": "2026-12-17T21:28:55Z",
       "total_article_count": 3,
@@ -901,7 +914,7 @@
       "sources": [
         "KATU",
         "mycbs4.com",
-        "WPMI Local 15 News"
+        "NBC 15 WPMI"
       ],
       "articles": [
         {
@@ -929,8 +942,8 @@
           "publisher": "mycbs4.com"
         },
         {
-          "title": "Big tech and small towns: Rural counties face data center surge with limited resources - WPMI Local 15 News",
-          "t": "大科技和小城镇:农村县面临数据中心激增,资源有限-WPMI地方15新闻",
+          "title": "Big tech and small towns: Rural counties face data center surge with limited resources - NBC 15 WPMI",
+          "t": "大技术和小城镇:农村县面临数据中心的激增,资源有限 -- -- NBC 15 WPMI",
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMl9Bei02d0xwWFBBSzA0QVZUbVFwV3lfZmoxWVp0a0hneFNQVUVXQWNLQ3Jieklid1JxXzVWcTlicXpDUjNaQnZPWkxvVjMwNUh5aF9QWGN5emkxdFNGWnJ3dlNIMkhnZzZkT3pHV0IxUmFMMVFpMXVnd1RWOHdCRmFQV0RVdjdOeExWOEI5cEJiZWN6QmdVS0tJV0k0dXFQRUZRZjhVczlWZ295TVlRU3dxX2dWUnFFWE5OM1BfTDlTQkJEZE8taERwM0QzWWNhZXRnbldGaXlvLUZKMFlEaFZaLXdwZUtzNlRBbFptWlE?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://mynbc15.com",
@@ -938,13 +951,13 @@
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "WPMI Local 15 News"
+          "publisher": "NBC 15 WPMI"
         }
       ],
       "id": "2026-12-18-d4c90e371c5c7a41219e",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T00:46:19Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T23:01:41Z",
       "latest_published_at": "2026-12-17T23:08:03Z",
       "total_article_count": 3,
@@ -1011,7 +1024,7 @@
       "id": "2026-12-18-ba58685cbe65b7dbb490",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T00:46:19Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T19:01:00Z",
       "latest_published_at": "2026-12-17T22:46:00Z",
       "total_article_count": 3,
@@ -1020,12 +1033,12 @@
     },
     "2026-12-18-f2d5b16b76ca97251ee4": {
       "title": "英国央行维持基准利率在4% - 央广网",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vbmtPR3RHcHltekRwMjFPamYyR080NkJNQm5kNmFUZXRFMkdxOGU5cnUxOWVvNVNCczhXY2plVzlfMkZvR24tNnR4YzczN3ppSTBwaXpOdjNOVFFJMU9vNFdRbERkeWhpdDYxYXpxZXIzR3U1VGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPcHdOcTJ5R2RFaEJZWTgteWE5djJFYU15aVN3TEs1bG1yZ2ViUkUxWFNkT0tmYmg2X0EwejNIYzAzdTVDbHdVdzZESnlkYTdTRFREMFMwbWhfcUJjT0IyUHdlemU0RXEy?oc=5",
       "summary": "英国央行维持基准利率在4% 央广网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "央广网",
-      "publisher_url": "https://www.cnr.cn",
+      "publisher_url": "https://news.cnr.cn",
       "country": "CN",
       "published_at": "2026-12-17T15:18:50Z",
       "lang": "zh",
@@ -1078,7 +1091,7 @@
       "id": "2026-12-18-f2d5b16b76ca97251ee4",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T01:31:24Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T12:02:56Z",
       "latest_published_at": "2026-12-17T15:18:50Z",
       "total_article_count": 3,
@@ -1145,7 +1158,7 @@
       "id": "2026-12-18-5411dd645666137b6077",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T02:16:21Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-17T20:46:50Z",
       "latest_published_at": "2026-12-18T00:14:00Z",
       "total_article_count": 3,
@@ -1212,7 +1225,7 @@
       "id": "2026-12-18-33fc56e441aa5276ea15",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T02:46:13Z",
-      "last_ranked_at": "2026-12-18T03:01:39Z",
+      "last_ranked_at": "2026-12-18T03:16:20Z",
       "first_published_at": "2026-12-18T01:27:16Z",
       "latest_published_at": "2026-12-18T01:48:47Z",
       "total_article_count": 3,
@@ -1220,5 +1233,5 @@
       "rank": 9
     }
   },
-  "updated_at": "2026-12-18T03:01:39Z"
+  "updated_at": "2026-12-18T03:16:20Z"
 }
