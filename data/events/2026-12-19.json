@@ -222,12 +222,12 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-18T23:01:36Z",
+      "last_ranked_at": "2026-12-18T23:16:29Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-19-d78eca5939637817a49b": {
       "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - 京报网",
@@ -289,12 +289,12 @@
       "id": "2026-12-19-d78eca5939637817a49b",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-18T23:01:36Z",
+      "last_ranked_at": "2026-12-18T23:16:29Z",
       "first_published_at": "2026-12-18T15:48:35Z",
       "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-19-79862da80c5a9466c354": {
       "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press",
@@ -382,7 +382,7 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-18T23:01:36Z",
+      "last_ranked_at": "2026-12-18T23:16:29Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
@@ -449,12 +449,12 @@
       "id": "2026-12-19-39cd3e788e58a26962c0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-18T23:01:36Z",
+      "last_ranked_at": "2026-12-18T23:16:29Z",
       "first_published_at": "2026-12-18T15:51:58Z",
       "latest_published_at": "2026-12-18T15:59:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-19-68fa87be7f9de5edb494": {
       "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution - Section 19(a) Notice - Finviz",
@@ -516,12 +516,12 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-18T23:01:36Z",
+      "last_ranked_at": "2026-12-18T23:16:29Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-18T21:36:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-19-47a965c15b6715883add": {
       "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - IndyStar",
@@ -535,10 +535,11 @@
       "published_at": "2026-12-18T21:53:05Z",
       "lang": "en",
       "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "azcentral.com and The Arizona Republic",
+        "Cincinnati Enquirer",
         "Democrat and Chronicle",
         "EIN News",
         "El Paso Times",
@@ -556,6 +557,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "IndyStar"
+        },
+        {
+          "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Cincinnati Enquirer",
+          "t": "从绘图板到人工智能:设计未来近百年-辛辛那提问讯器",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWVhaDhCcjROdXdTTk5TY2VkX3lrTDdpQmpVSWZodHg2eTFBaUVmdi0yZGV5TmU5Z2ZCMHlfcjNOQVZjWms5OUxiQ0ZZaHQ5R0E1blB2Sll0WFR3blpXN3M1a1BkQjJ5ay1GcHdabjFISDRQMldBbmZWc25rU3cyRlVSMlRzYV8td3J4cDk1MHU0YXhWeUxuRnd4S0lzOFhLLUh3VHQ3TXRXb2JsamNFVVYzY1hVYmphT3pFODNYZ2pEVXU4WUcwSFIwTlBGajVpR3d5N0VxS3pjUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cincinnati.com",
+          "published_at": "2026-12-18T21:48:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Cincinnati Enquirer"
         },
         {
           "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - azcentral.com and The Arizona Republic",
@@ -609,12 +622,12 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-18T23:01:36Z",
+      "last_ranked_at": "2026-12-18T23:16:29Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 4
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 2
     },
     "2026-12-19-acdb0bb2582279d2a524": {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -676,13 +689,13 @@
       "id": "2026-12-19-acdb0bb2582279d2a524",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:01:36Z",
-      "last_ranked_at": "2026-12-18T23:01:36Z",
+      "last_ranked_at": "2026-12-18T23:16:29Z",
       "first_published_at": "2026-12-18T21:37:37Z",
       "latest_published_at": "2026-12-18T22:41:40Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-18T23:01:36Z"
+  "updated_at": "2026-12-18T23:16:29Z"
 }
