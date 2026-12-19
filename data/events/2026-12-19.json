@@ -222,7 +222,7 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
@@ -382,12 +382,12 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-19-39cd3e788e58a26962c0": {
       "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal - U.S. News & World Report",
@@ -529,7 +529,7 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 4,
@@ -661,7 +661,7 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
       "total_article_count": 8,
@@ -875,7 +875,7 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 4,
@@ -942,12 +942,12 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-19-de38620b3ae40643657c": {
       "title": "伦敦股市18日上涨 - 东方财富",
@@ -1028,10 +1028,11 @@
       "published_at": "2026-12-19T02:52:45Z",
       "lang": "en",
       "t": "第二任Google工程师在AI关注下公开辞职 - ABC新闻 - 突破新闻,最新新闻和视频",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
+        "Bangor Daily News",
         "Bozeman Daily Chronicle",
         "U.S. News & World Report",
         "WKMG"
@@ -1074,6 +1075,18 @@
           "publisher": "Bozeman Daily Chronicle"
         },
         {
+          "title": "Second Google engineer resigns publicly amid AI concerns - Bangor Daily News",
+          "t": "第二任Google工程师在AI关注下公开辞职-Bangor Daily News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0VRMDhTU3B1RHFqanFZQVFQakhud2FUazZ6NHJIeTBTVXhzZVV1akV2TGxUcjFDdGN1a2FUbFRpYmFydDdUa0RzQjQ2b2pPYzJCZ2dXUFpzcjRFaFZRV2IzS1kwdGNxSmpVRnNDWVcwQXpCTi1UWnEwYmhodzg0aENHSFFFYWczbjctU1l0dHpIaHFQV3FsSXgteEU2S0hfbGkzZmRNSHAtcXc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bangordailynews.com",
+          "published_at": "2026-12-19T01:56:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bangor Daily News"
+        },
+        {
           "title": "Second Google Engineer Resigns Publicly Amid AI Concerns - U.S. News & World Report",
           "t": "第二任Google工程师在AI关切中公开签名-美国新闻与世界报道",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaW1fT1V5QmM1VDdxZEdTaXZ5QktHel9WcjhsU3dja1gybGNEa1VyeURwdEN6M2tJUDVXeTlncEZrX2JSQ3N4MEpfS1RocERhVkJUVkVQUkdhaTNQU1d2REJncExtS0RyR2tPNUpxNnRzUWIwMWhhMjIxU3hURmdUUnU5RWpPY0docDZHLWdYVXhNOGkwQWoyVFJNV3g5ZGhrYTM3UUtXV0szTmloQUgtYzNRMnE2UmU3LXc0TWZOYXhWS1dCelE?oc=5",
@@ -1089,12 +1102,12 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T02:52:45Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 9
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     "2026-12-19-50f23f6ab27486b9b4d7": {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 新浪财经",
@@ -1156,12 +1169,12 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T03:45:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-19-de4388aca4386d41fe6d": {
       "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
@@ -1223,13 +1236,80 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T04:16:09Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
+    },
+    "2026-12-19-8462875b074c3bef9a3f": {
+      "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports - Forth.News",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53djZNVEc2TEFYd191UmZfZHFsSFMzWGk0YWNGNlN1SkVCamxlRWNhU3VsRzRKUmotTWIyTDYxMjRaeHN4YTI3OTdENTdNZlk1T20xRV9JMy1KR2UtZTV0ZzFXNA?oc=5",
+      "summary": "FAA officials privately push for AI to take some air traffic control duties, NYT reports Forth.News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Forth.News",
+      "publisher_url": "https://www.forth.news",
+      "country": "US",
+      "published_at": "2026-12-19T03:47:11Z",
+      "lang": "en",
+      "t": "FAA官员私下推动AI承担一些空中交通管制职责,NYT报告 - Forth.News.",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Forth.News",
+        "Reuters",
+        "The New York Times"
+      ],
+      "articles": [
+        {
+          "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports - Forth.News",
+          "t": "FAA官员私下推动AI承担一些空中交通管制职责,NYT报告 - Forth.News.",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53djZNVEc2TEFYd191UmZfZHFsSFMzWGk0YWNGNlN1SkVCamxlRWNhU3VsRzRKUmotTWIyTDYxMjRaeHN4YTI3OTdENTdNZlk1T20xRV9JMy1KR2UtZTV0ZzFXNA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.forth.news",
+          "published_at": "2026-12-19T03:47:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Forth.News"
+        },
+        {
+          "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports - Reuters",
+          "t": "FAA官员私下推动AI承担一些空中交通管制职责,NYT报道-路透社",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-19T03:42:48Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times",
+          "t": "F.A.A. 官员们私人推动A.I. 接管一些空中交通职责 - 纽约时报",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nytimes.com",
+          "published_at": "2026-12-19T03:21:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The New York Times"
+        }
+      ],
+      "id": "2026-12-19-8462875b074c3bef9a3f",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-19T04:31:26Z",
+      "last_ranked_at": "2026-12-19T04:31:26Z",
+      "first_published_at": "2026-12-19T03:21:01Z",
+      "latest_published_at": "2026-12-19T03:47:11Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-19T04:16:09Z"
+  "updated_at": "2026-12-19T04:31:26Z"
 }
