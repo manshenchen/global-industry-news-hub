@@ -382,7 +382,7 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
@@ -542,7 +542,7 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 5,
@@ -561,8 +561,8 @@
       "published_at": "2026-12-18T21:53:05Z",
       "lang": "en",
       "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "azcentral.com and The Arizona Republic",
         "Cincinnati Enquirer",
@@ -575,6 +575,7 @@
         "Savannah Morning News",
         "The Courier-Journal",
         "The Jackson Sun",
+        "Wisconsin Farmer",
         "York Daily Record"
       ],
       "articles": [
@@ -625,6 +626,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Courier-Journal"
+        },
+        {
+          "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Wisconsin Farmer",
+          "t": "从绘图板到人工智能:设计未来近100年——威斯康辛州农民",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSHRBVTRTc2ZKV0VVNnN3OFFXanRuazhFZGZJT2xadkd1dm96UU8xNXJDZG5qYmhLWWhLWlF2ZE1DX3pNU0FfNHN1YU1RYjZfM1lsZG1XMW5kYW9YVUU0bFRnVm5fb2dDbkc1Y0RPcHBkcTl0b0NvV0gtS2dVWnlHSlRHejRDelhnVTVhc25HeW4zN2xhaE1iVHNkVVppRjdWRGxpV2gyUHhmOTl1OHM1OWZHamVMcjFjUFZnUUhzMlN5ZXQ3RmRpVWhIMHdILVROTktfODNjQVQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wisfarmer.com",
+          "published_at": "2026-12-18T21:43:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Wisconsin Farmer"
         },
         {
           "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Knoxville News Sentinel",
@@ -726,11 +739,11 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
-      "total_article_count": 12,
-      "total_source_count": 12,
+      "total_article_count": 13,
+      "total_source_count": 13,
       "rank": 1
     },
     "2026-12-19-acdb0bb2582279d2a524": {
@@ -819,7 +832,7 @@
       "id": "2026-12-19-acdb0bb2582279d2a524",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:01:36Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T21:37:37Z",
       "latest_published_at": "2026-12-19T13:52:17Z",
       "total_article_count": 5,
@@ -838,12 +851,11 @@
       "published_at": "2026-12-18T23:10:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "同花顺财经",
         "新京报",
-        "新华网",
         "新华网客户端"
       ],
       "articles": [
@@ -899,12 +911,12 @@
       "id": "2026-12-19-6bafbd96853ed53a5ceb",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:45:45Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T16:59:12Z",
       "latest_published_at": "2026-12-18T23:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 20
     },
     "2026-12-19-01cdfcb03307a0efd4b1": {
       "title": "我国成功发射遥感五十号05星 - 同花顺财经",
@@ -979,12 +991,12 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-19-2efd6562cbcd954ea2b0": {
       "title": "美联邦法院判处美医保巨头高管被害案凶手35年零5个月监禁 - 央广网",
@@ -1046,12 +1058,12 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 18
     },
     "2026-12-19-de38620b3ae40643657c": {
       "title": "伦敦股市18日上涨 - 东方财富",
@@ -1113,7 +1125,7 @@
       "id": "2026-12-19-de38620b3ae40643657c",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:44:48Z",
-      "last_ranked_at": "2026-12-19T15:31:30Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T21:36:36Z",
       "latest_published_at": "2026-12-19T01:10:16Z",
       "total_article_count": 3,
@@ -1258,7 +1270,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T13:14:43Z",
       "total_article_count": 9,
@@ -1325,12 +1337,12 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T06:48:53Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 15
     },
     "2026-12-19-de4388aca4386d41fe6d": {
       "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
@@ -1392,12 +1404,12 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 17
     },
     "2026-12-19-8462875b074c3bef9a3f": {
       "title": "FAA officials advocate for AI to take over some air traffic control duties: Report - The Hill",
@@ -1510,7 +1522,7 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-19T14:22:00Z",
       "total_article_count": 7,
@@ -1750,7 +1762,7 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T06:05:40Z",
       "total_article_count": 6,
@@ -1817,12 +1829,12 @@
       "id": "2026-12-19-19fe60349fb7fc1ab51f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T07:31:20Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T23:38:06Z",
       "latest_published_at": "2026-12-19T05:48:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 14
     },
     "2026-12-19-9577572da4f23f48e742": {
       "title": "电影《复仇者联盟5》内地票房破6亿 - Sohu",
@@ -1896,12 +1908,12 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-19-ac0b436437023ce98dd0": {
       "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence - Yahoo Sports",
@@ -1963,12 +1975,12 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 12
     },
     "2026-12-19-cd50890dab8179858923": {
       "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
@@ -2054,12 +2066,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 10
     },
     "2026-12-19-06bf4418c9e478b149aa": {
       "title": "2026年贺岁档总票房破13亿元 - 同花顺财经",
@@ -2256,13 +2268,13 @@
       "id": "2026-12-19-3b00b6b8b5cbfff847b5",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T15:46:24Z",
-      "last_ranked_at": "2026-12-19T16:46:20Z",
+      "last_ranked_at": "2026-12-19T17:01:51Z",
       "first_published_at": "2026-12-18T20:49:00Z",
       "latest_published_at": "2026-12-19T09:49:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-19T16:46:20Z"
+  "updated_at": "2026-12-19T17:01:51Z"
 }
