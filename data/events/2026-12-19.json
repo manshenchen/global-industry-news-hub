@@ -222,12 +222,12 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-19-d78eca5939637817a49b": {
       "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - 京报网",
@@ -289,7 +289,7 @@
       "id": "2026-12-19-d78eca5939637817a49b",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T15:48:35Z",
       "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
@@ -382,12 +382,12 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-19-39cd3e788e58a26962c0": {
       "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal - U.S. News & World Report",
@@ -449,7 +449,7 @@
       "id": "2026-12-19-39cd3e788e58a26962c0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T15:51:58Z",
       "latest_published_at": "2026-12-18T15:59:51Z",
       "total_article_count": 3,
@@ -529,12 +529,12 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-19-47a965c15b6715883add": {
       "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - IndyStar",
@@ -548,8 +548,8 @@
       "published_at": "2026-12-18T21:53:05Z",
       "lang": "en",
       "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "azcentral.com and The Arizona Republic",
         "Cincinnati Enquirer",
@@ -557,7 +557,8 @@
         "Democrat and Chronicle",
         "EIN News",
         "El Paso Times",
-        "IndyStar"
+        "IndyStar",
+        "The Jackson Sun"
       ],
       "articles": [
         {
@@ -595,6 +596,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "azcentral.com and The Arizona Republic"
+        },
+        {
+          "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - The Jackson Sun",
+          "t": "从绘图板到人工智能:设计未来近百年——杰克逊太阳",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMmVScEwzNGFzaFplY1hQbndtYUdPdHdvY19NRmFuX1FvQ3l5UnV6NlhReVlIRUxHMnFGR1RXb3lJcUdDY3dGVzdReEN6aXhJcHBtNTJCMXY4NjZRbDFlcXZuMWlWdXdrWHdrVEhSOW4tNU5UWlBrbVllZS0zRVIyWjh5WnR2QV9sRzlHM0Q3UmxVOGZfaE1TM1JuNUlsZ1d1UXlEemZFMEpXeUVMblJodm5LY2tTRkp2NDluQWR1SnRmNFR1cjdwVDZyU0ZaajU5MEkyT1RMSjg4QQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.jacksonsun.com",
+          "published_at": "2026-12-18T21:35:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Jackson Sun"
         },
         {
           "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Daytona Beach News-Journal",
@@ -648,11 +661,11 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 2
     },
     "2026-12-19-acdb0bb2582279d2a524": {
@@ -782,7 +795,7 @@
       "id": "2026-12-19-6bafbd96853ed53a5ceb",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:45:45Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T16:59:12Z",
       "latest_published_at": "2026-12-18T20:55:35Z",
       "total_article_count": 3,
@@ -849,7 +862,7 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 3,
@@ -916,13 +929,80 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
+    },
+    "2026-12-19-de38620b3ae40643657c": {
+      "title": "伦敦股市18日上涨 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84X1Q5R0JOMzlTb2Z4WEFZZHhyTjFoTURKMWpYR0dNQ1BUYjFSeUlVWENOdUhfSkEtMi0yT3dHdzhRaWFjWlc4V0JvQmwxQWZYT3NFZ051ODJEa0hUZjR4VDBmTXRzQQ?oc=5",
+      "summary": "伦敦股市18日上涨 东方财富 （图表）欧洲三大股指12月17日全线上涨 Sohu 德国股市上涨；截至收盘DAX 30上涨1.40% 提供者 Investing.com 英为财情 Investing.com 英法德股市升近0.8%至逾1%收市 香港電台 欧洲主要股指集体收涨 德国DAX30指数涨1.53% 东方财富",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东方财富",
+      "publisher_url": "https://finance.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-19T01:10:16Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东方财富",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "伦敦股市18日上涨 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84X1Q5R0JOMzlTb2Z4WEFZZHhyTjFoTURKMWpYR0dNQ1BUYjFSeUlVWENOdUhfSkEtMi0yT3dHdzhRaWFjWlc4V0JvQmwxQWZYT3NFZ051ODJEa0hUZjR4VDBmTXRzQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-19T01:10:16Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "伦敦股市18日上涨 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXY2eUd6QWtsdUNhSzBBUjRFOHB5aHo5Ylg0bWFjUjJhUFEyelFSM1Ywa282Y3lXQUZraEVlcFM1dFMtQVJidHFpTDFTTDEzMk1yR3djSjBVV0R1eUNxLTVYOGNmbW9PTGxIMXJtRFRpbTJVYkQyQ3k1T0pOblZiUldaQ05wcXR1TktEemxRenNRcXZJRWNnaEpR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-18T21:43:21Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "伦敦股市18日上涨 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkRxRjN2QnB3VC1WdWIwckJfc1hxWXVyY2lLNHFjX3JuZDJ2NkYyTFNPbmN5SFRtN0VaMExqRkdRNVBJTWJnVDkwaEVkSm1hZVYtcWEzTUluZmdNS25zNzhkU1Q2YURpVXZxRU54UkRSRXpQNGJUZlhJVHFwTGVnSkcwRE9kOUNI?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-18T21:36:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-19-de38620b3ae40643657c",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-19T02:44:48Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
+      "first_published_at": "2026-12-18T21:36:36Z",
+      "latest_published_at": "2026-12-19T01:10:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 15
     }
   },
-  "updated_at": "2026-12-19T02:31:15Z"
+  "updated_at": "2026-12-19T02:44:48Z"
 }

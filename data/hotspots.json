@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:31:15Z",
+  "updated_at": "2026-12-19T02:44:48Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -219,7 +219,7 @@
       "id": "2026-12-18-803c18984698668c8e5e",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T10:31:18Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T09:00:00Z",
       "latest_published_at": "2026-12-18T09:00:00Z",
       "total_article_count": 15,
@@ -238,8 +238,8 @@
       "published_at": "2026-12-18T21:53:05Z",
       "lang": "en",
       "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "azcentral.com and The Arizona Republic",
         "Cincinnati Enquirer",
@@ -247,7 +247,8 @@
         "Democrat and Chronicle",
         "EIN News",
         "El Paso Times",
-        "IndyStar"
+        "IndyStar",
+        "The Jackson Sun"
       ],
       "articles": [
         {
@@ -285,6 +286,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "azcentral.com and The Arizona Republic"
+        },
+        {
+          "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - The Jackson Sun",
+          "t": "从绘图板到人工智能:设计未来近百年——杰克逊太阳",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMmVScEwzNGFzaFplY1hQbndtYUdPdHdvY19NRmFuX1FvQ3l5UnV6NlhReVlIRUxHMnFGR1RXb3lJcUdDY3dGVzdReEN6aXhJcHBtNTJCMXY4NjZRbDFlcXZuMWlWdXdrWHdrVEhSOW4tNU5UWlBrbVllZS0zRVIyWjh5WnR2QV9sRzlHM0Q3UmxVOGZfaE1TM1JuNUlsZ1d1UXlEemZFMEpXeUVMblJodm5LY2tTRkp2NDluQWR1SnRmNFR1cjdwVDZyU0ZaajU5MEkyT1RMSjg4QQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.jacksonsun.com",
+          "published_at": "2026-12-18T21:35:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Jackson Sun"
         },
         {
           "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Daytona Beach News-Journal",
@@ -338,118 +351,12 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 2
-    },
-    {
-      "title": "Former soldier sentenced to 15 years in AI child exploitation case - KSLA",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHFJdS1jSy0ydVVaS0d6cGFvSGFzX3JQbUFYRnJjVzRfZ3VCa19KSUZBbjI3eXRUeV9vYnVJTU5ZMS05RXRyYWMxQktqUzV5RHlDUDFSVkZ2Y3FHN3ZCRV9xbEtfRjVXcm9ZS3Q3dFZuYmNnY1pacmFtd2hOQ25fcncydlhsMm9DY2NqaXBhcy13OU94Q0hpWlR6QWE5a1pVVFc1VU0yVUVSSGRC0gGsAUFVX3lxTE1EcUl1LWNLLTJ1VVpLR3pwYW9IYXNfclBtQVhGcmNXNF9ndUJrX0pJRkFuMjd5dFR5X29idUlNTlkxLTlFdHJhYzFCS2pTNXlEeUNQMVJWRnZjcUc3dkJFX3FsS19GNVdyb1lLdDd0Vm5iY2djWlpyYW13aE5Dbl9ydzJ2WGwyb0NjY2ppcGFzLXc5T3hDSGlaVHpBYTlrWlVUVzVVTTJVRVJIZEI?oc=5",
-      "summary": "Former soldier sentenced to 15 years in AI child exploitation case KSLA",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "KSLA",
-      "publisher_url": "https://www.ksla.com",
-      "country": "US",
-      "published_at": "2026-12-18T10:40:54Z",
-      "lang": "en",
-      "t": "在大赦国际剥削儿童案中被判处15年徒刑的前士兵-科军",
-      "source_count": 6,
-      "article_count": 6,
-      "sources": [
-        "ABC7 WWSB",
-        "KSLA",
-        "WAND",
-        "WBBJ-TV",
-        "WILX",
-        "WVIR"
-      ],
-      "articles": [
-        {
-          "title": "Former soldier sentenced to 15 years in AI child exploitation case - KSLA",
-          "t": "在大赦国际剥削儿童案中被判处15年徒刑的前士兵-科军",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHFJdS1jSy0ydVVaS0d6cGFvSGFzX3JQbUFYRnJjVzRfZ3VCa19KSUZBbjI3eXRUeV9vYnVJTU5ZMS05RXRyYWMxQktqUzV5RHlDUDFSVkZ2Y3FHN3ZCRV9xbEtfRjVXcm9ZS3Q3dFZuYmNnY1pacmFtd2hOQ25fcncydlhsMm9DY2NqaXBhcy13OU94Q0hpWlR6QWE5a1pVVFc1VU0yVUVSSGRC0gGsAUFVX3lxTE1EcUl1LWNLLTJ1VVpLR3pwYW9IYXNfclBtQVhGcmNXNF9ndUJrX0pJRkFuMjd5dFR5X29idUlNTlkxLTlFdHJhYzFCS2pTNXlEeUNQMVJWRnZjcUc3dkJFX3FsS19GNVdyb1lLdDd0Vm5iY2djWlpyYW13aE5Dbl9ydzJ2WGwyb0NjY2ppcGFzLXc5T3hDSGlaVHpBYTlrWlVUVzVVTTJVRVJIZEI?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.ksla.com",
-          "published_at": "2026-12-18T10:40:54Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KSLA"
-        },
-        {
-          "title": "Former soldier sentenced to 15 years in AI child exploitation case - WBBJ-TV",
-          "t": "在大赦国际剥削儿童案件中被判处15年徒刑的前士兵----WBBJ-TV",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEQtZVh2UV9sMEU5WmVfdi14OFVsQjc2MkFfOExfRUo0V1JRYTFxT1U1bXNYbVdRLVF5UW5hVGJoYW5hdEV6d1JqRHI0UkhFNkhOSGNxdnYtUnl4ZmNaX3JzaW1OMXFaX3d0TXdoOE1xUUlqSHhUM0lKajBUZ29SSnZUV3RmX2M1SlUwWXE3OVdOZmZjdUF5OGJVQVJ6NnB3YUdfZFlpcDVCQVVleksw0gGvAUFVX3lxTE9oRC1lWHZRX2wwRTlaZV92LXg4VWxCNzYyQV84TF9FSjRXUlFhMXFPVTVtc1htV1EtUXlRbmFUYmhhbmF0RXp3UmpEcjRSSEU2SE5IY3F2di1SeXhmY1pfcnNpbU4xcVpfd3RNd2g4TXFRSWpIeFQzSUpqMFRnb1JKdlRXdGZfYzVKVTBZcTc5V05mZmN1QXk4YlVBUno2cHdhR19kWWlwNUJBVWV6SzA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wbbjtv.com",
-          "published_at": "2026-12-18T03:32:19Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WBBJ-TV"
-        },
-        {
-          "title": "Former soldier sentenced to 15 years in AI child exploitation case - WVIR",
-          "t": "在大赦国际剥削儿童案件中被判处15年徒刑的前士兵-WVIR",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNkp6M1JMWTZqWlYzeDNiTTdRSDFSUkJ0VDU2LWpZSG9MM1JMWS1qbnBhbmFPZ0N1bkNvX3lqVUtnTjhpMTI1RXN4Z1Z6MzBOaG5xWGpGTXdIT2dmV3RXWmxnSXlwcnRoQmpQUXYxN0c0dUFTNGQ2REsyS3NzQnUzWVNuQmRlT2FJYURwS1pZeE51RlJ6Q2Y5R3Uxd9IBrwFBVV95cUxNRnEwVWpLUmsyQVEtb3lURXVkbTJUaGVaWEdhVXVMV2xuT2tvZGhHN2JTMnc3bEo3dWhLSk5tUjAxYmxDM0VaUklTVFlaNjhHRWxiQWZ4NzFVdVhTODRVUk1hTzF2V2Q0ZXEzdkRpZTZaUEJTVkJheWxNTFp4ZUl2OEFiLVQwc3l3VXBpUUlmWHZtdGJOS21DLXEyQ1JGSVhZZHNURDFaalJJY3l3LWt3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.29news.com",
-          "published_at": "2026-12-18T02:36:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WVIR"
-        },
-        {
-          "title": "Former soldier sentenced to 15 years in AI child exploitation case - WAND",
-          "t": "在大赦国际剥削儿童案中被判处15年徒刑的前士兵-WAND",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXRkbjlCcUJVT3l1RENwcThBTVFVcllHZGNkZEVha0dDQVd2b2JXQjZGRU1WNlZvRmliS1FicTNpMy12emQzdVM0ZzlZQjVuenNaS25FTFZuWlBSSEhtNFhJdGt0QmdidFY2MWs3VmEzOE41c1plOTFYMDZUS1dwQzYtTExQMkJ4MXpTR1cyRk9OdjR4MUgtVVVjSdIBrwFBVV95cUxNdWlKekU2Y1ZrV2RIT0tUNnk1eldjY2U3eV9lZlV5dHJwVzdUcUtxU3JVZDZkcHd3VXJ6OXpGNVdKQm9QTTlvQ3JOdHBiOFo0aTRRa3gxc19aQmhNa243X01sdHdmUmVQSFYwYkgxbHJOZ0JKdV9IODA2M0diVngwX1haM3RNU0dRaG56LXMwcUtmZl9raElxU1pXOTlSbkk0dklOQXJBdFVSWjh2d29n?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wandtv.com",
-          "published_at": "2026-12-18T02:36:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WAND"
-        },
-        {
-          "title": "Former soldier sentenced to 15 years in AI child exploitation case - ABC7 WWSB",
-          "t": "前士兵在大赦国际儿童剥削案中被判处15年徒刑----ABC7 WWSB",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNS11YU8yX1RwQ240R1p3aFQ5NnNsZUJ4bWV0QzFmMFphdFYtd3puOGZDaHJtMHhDU0F1a2VMV1o3YXBNTHp5Wm5MRFpKTWdYY01SLXU3WFhWLXhyVFYyV0lQT1FrRURTVzhGTTRfODZQQ2tEU3p0S19GZkt1dVJQSUJYVUJNU2NQdWdIQ0ItSFlzY3pZdlptUUVKb0hYVEdy0gG0AUFVX3lxTE1lWm5jblhCcTlOQlc2bGJQd3g0SExORHFoMW00RVhCNDR4WUhuZy1CZE5xcFJYQWZsTVdjX1E2c3htbFBOcVhpNkxOcHZHaUd5YWFseXhmaUUxZkJpOEdBN3ZwQlJmbG9FeFV1REtURXNnQk9wNkl5SHdpYW14VUNLRzFzcEVfTHRqZ25kbWtNNlByR1dnM2M4WElFMGtqV3NkZ25GdGtTUzlJNXFpbG1PRW1fMA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.mysuncoast.com",
-          "published_at": "2026-12-18T02:36:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 WWSB"
-        },
-        {
-          "title": "Former soldier sentenced to 15 years in AI child exploitation case - WILX",
-          "t": "在大赦国际剥削儿童案中被判处15年徒刑的前士兵-WILX",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbW54RF9EWjU4bkZ4NmJiUUxZbDlZb0llRGJqX19PT2hfbGFnOWdKVmduNWRLaWdqdUdGOHdfQ25ZT3BrZWtqOE9ub0IyOHR0bDFIalRua19mR1k4ZnltNGprUWNTY0p5LUxNbDg2YWJxVUpfaWw5VUVwc3ZqVkZKbklyaTBBZGhVeEJZcDZlRGh5RjRqZFBEN0VVSkp3SkpVX09DUUlILW1iVlpw0gGsAUFVX3lxTE9tbnhEX0RaNThuRng2YmJRTFlsOVlvSWVEYmpfX09PaF9sYWc5Z0pWZ241ZEtpZ2p1R0Y4d19DbllPcGtla2o4T25vQjI4dHRsMUhqVG5rX2ZHWThmeW00amtRY1NjSnktTE1sODZhYnFVSl9pbDlVRXBzdmpWRkpuSXJpMEFkaFV4QllwNmVEaHlGNGpkUEQ3RVVKSndKSlVfT0NRSUgtbWJWWnA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wilx.com",
-          "published_at": "2026-12-18T02:36:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WILX"
-        }
-      ],
-      "id": "2026-12-18-c1e3af8677447d8f72df",
-      "detail_path": "data/events/2026-12-18.json",
-      "first_seen_at": "2026-12-18T03:46:31Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
-      "first_published_at": "2026-12-18T02:36:00Z",
-      "latest_published_at": "2026-12-18T10:40:54Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 3
     },
     {
       "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - ABC News - Breaking News, Latest News and Videos",
@@ -550,12 +457,12 @@
       "id": "2026-12-18-8fe3a6dc943788b6daf3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T05:46:13Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T05:01:06Z",
       "latest_published_at": "2026-12-18T07:25:27Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "Major U.S. Retailers Pull AI Toys After Consumer Tests Yield Sex Talk and Dangerous Advice - Broadband Breakfast",
@@ -655,12 +562,12 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-18T20:41:38Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press",
@@ -748,12 +655,12 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream - Boston Herald",
@@ -853,12 +760,12 @@
       "id": "2026-12-18-438a4ed6c0e8c38f89c4",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T13:16:15Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-17T20:46:55Z",
       "latest_published_at": "2026-12-18T13:01:39Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "Northstar Journey Business Institute Rolls Out Expanded AI Quantitative Research and Financial Literacy Programs - The Detroit News",
@@ -946,12 +853,12 @@
       "id": "2026-12-18-1b4f908e59c570651cc4",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:31:40Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T09:52:02Z",
       "latest_published_at": "2026-12-18T10:02:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution – Section 19(a) Notice - 01net",
@@ -1026,12 +933,12 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "多部门增加调拨5万件中央救灾物资，支持皖鄂湘低温雨雪冰冻救灾救助工作 - 京报网",
@@ -1106,12 +1013,12 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "Floating data center will operate off Norway to show how offshore wind could power AI - ABC News - Breaking News, Latest News and Videos",
@@ -1186,12 +1093,12 @@
       "id": "2026-12-18-65cb2a869bb5031a2275",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:46:35Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T14:02:00Z",
       "latest_published_at": "2026-12-18T14:36:11Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》 - 中华人民共和国最高人民法院",
@@ -1266,12 +1173,12 @@
       "id": "2026-12-18-e4e421acdf4919edc9d8",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:01:38Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T10:02:29Z",
       "latest_published_at": "2026-12-18T10:29:16Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "依法严惩“保护伞”“关系网” 5件涉黑恶案件宣判 - 中国日报网",
@@ -1346,12 +1253,12 @@
       "id": "2026-12-18-83f143be39a2f51d548c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T08:16:17Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T05:12:00Z",
       "latest_published_at": "2026-12-18T06:21:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "美国国务院因“潜在安全事件”下线部分系统 - 上观新闻",
@@ -1426,12 +1333,12 @@
       "id": "2026-12-18-7b0e36a6abcf7f0783fc",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T06:16:08Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T04:37:50Z",
       "latest_published_at": "2026-12-18T04:49:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "美联邦法院判处美医保巨头高管被害案凶手35年零5个月监禁 - 央广网",
@@ -1493,9 +1400,76 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
+    },
+    {
+      "title": "伦敦股市18日上涨 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84X1Q5R0JOMzlTb2Z4WEFZZHhyTjFoTURKMWpYR0dNQ1BUYjFSeUlVWENOdUhfSkEtMi0yT3dHdzhRaWFjWlc4V0JvQmwxQWZYT3NFZ051ODJEa0hUZjR4VDBmTXRzQQ?oc=5",
+      "summary": "伦敦股市18日上涨 东方财富 （图表）欧洲三大股指12月17日全线上涨 Sohu 德国股市上涨；截至收盘DAX 30上涨1.40% 提供者 Investing.com 英为财情 Investing.com 英法德股市升近0.8%至逾1%收市 香港電台 欧洲主要股指集体收涨 德国DAX30指数涨1.53% 东方财富",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东方财富",
+      "publisher_url": "https://finance.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-19T01:10:16Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东方财富",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "伦敦股市18日上涨 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84X1Q5R0JOMzlTb2Z4WEFZZHhyTjFoTURKMWpYR0dNQ1BUYjFSeUlVWENOdUhfSkEtMi0yT3dHdzhRaWFjWlc4V0JvQmwxQWZYT3NFZ051ODJEa0hUZjR4VDBmTXRzQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-19T01:10:16Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "伦敦股市18日上涨 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXY2eUd6QWtsdUNhSzBBUjRFOHB5aHo5Ylg0bWFjUjJhUFEyelFSM1Ywa282Y3lXQUZraEVlcFM1dFMtQVJidHFpTDFTTDEzMk1yR3djSjBVV0R1eUNxLTVYOGNmbW9PTGxIMXJtRFRpbTJVYkQyQ3k1T0pOblZiUldaQ05wcXR1TktEemxRenNRcXZJRWNnaEpR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-18T21:43:21Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "伦敦股市18日上涨 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkRxRjN2QnB3VC1WdWIwckJfc1hxWXVyY2lLNHFjX3JuZDJ2NkYyTFNPbmN5SFRtN0VaMExqRkdRNVBJTWJnVDkwaEVkSm1hZVYtcWEzTUluZmdNS25zNzhkU1Q2YURpVXZxRU54UkRSRXpQNGJUZlhJVHFwTGVnSkcwRE9kOUNI?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-18T21:36:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-19-de38620b3ae40643657c",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-19T02:44:48Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
+      "first_published_at": "2026-12-18T21:36:36Z",
+      "latest_published_at": "2026-12-19T01:10:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 15
@@ -1560,7 +1534,7 @@
       "id": "2026-12-19-6bafbd96853ed53a5ceb",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:45:45Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T16:59:12Z",
       "latest_published_at": "2026-12-18T20:55:35Z",
       "total_article_count": 3,
@@ -1627,7 +1601,7 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 3,
@@ -1694,7 +1668,7 @@
       "id": "2026-12-19-d78eca5939637817a49b",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T15:48:35Z",
       "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
@@ -1761,7 +1735,7 @@
       "id": "2026-12-19-39cd3e788e58a26962c0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T15:51:58Z",
       "latest_published_at": "2026-12-18T15:59:51Z",
       "total_article_count": 3,
@@ -1828,7 +1802,7 @@
       "id": "2026-12-18-b4f2cdb4913ec79012ba",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T15:42:34Z",
-      "last_ranked_at": "2026-12-19T02:31:15Z",
+      "last_ranked_at": "2026-12-19T02:44:48Z",
       "first_published_at": "2026-12-18T07:17:09Z",
       "latest_published_at": "2026-12-18T12:31:23Z",
       "total_article_count": 3,
