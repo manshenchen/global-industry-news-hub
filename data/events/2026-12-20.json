@@ -62,12 +62,12 @@
       "id": "2026-12-20-eb74f88c6c730b60e8e3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T16:01:36Z",
-      "last_ranked_at": "2026-12-19T17:31:25Z",
+      "last_ranked_at": "2026-12-19T17:46:33Z",
       "first_published_at": "2026-12-19T07:13:58Z",
       "latest_published_at": "2026-12-19T10:24:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-20-0fb1bd402d97aac2395d": {
       "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 中国经济网",
@@ -129,13 +129,80 @@
       "id": "2026-12-20-0fb1bd402d97aac2395d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:16:25Z",
-      "last_ranked_at": "2026-12-19T17:31:25Z",
+      "last_ranked_at": "2026-12-19T17:46:33Z",
       "first_published_at": "2026-12-19T11:36:53Z",
       "latest_published_at": "2026-12-19T12:12:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
+    },
+    "2026-12-20-ef623de7cf55c9e43a70": {
+      "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWhyb2hzZVl2N3dyMDE1U3k0QUZYTE5udHlMZENjRTNqczJkNWR1UmRDMHJmOXJwRVotOG4zLS03NGo2dVh5UEhzTGNxSEZrNldHQ3RBdHFaNXZiYnBWWXFRQW9LWVlEZEJ1MUs4dFl3bl95bUZRX0dSa0x2RnRkVmZtZlZON21ycUdPZW9yd2xBZ05Gb0FMbURB?oc=5",
+      "summary": "也门胡塞武装称袭击沙特贾赞地区三座发电站 新华网客户端 一周看天下｜也门胡塞武装称沙特空袭萨那附近致8死12伤 凤凰网 胡塞武装称打击沙特多个能源及军事目标 手机新浪网 释疑｜首都地标接连遭袭，经济同比萎缩3.2%，沙特正失去“安全招牌”？ ThePaper.cn 沙特南部一发电站遭袭 部分用户停电 新华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-19T13:39:33Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国经济网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWhyb2hzZVl2N3dyMDE1U3k0QUZYTE5udHlMZENjRTNqczJkNWR1UmRDMHJmOXJwRVotOG4zLS03NGo2dVh5UEhzTGNxSEZrNldHQ3RBdHFaNXZiYnBWWXFRQW9LWVlEZEJ1MUs4dFl3bl95bUZRX0dSa0x2RnRkVmZtZlZON21ycUdPZW9yd2xBZ05Gb0FMbURB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-19T13:39:33Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PdmtOWEVHcDM1ZDRwMXhGZldSNklxV3AwbTRsRXRqSVhSRGhPRUlpZG1zSnJidEltRXBMS0UyTFRpTTc2YVdWNGdFNUNGTHZQS2YwNmZSM0dBVWFCNFY4c0M3MA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://intl.ce.cn",
+          "published_at": "2026-12-19T13:24:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国经济网"
+        },
+        {
+          "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mYjE2RGZKTndFY1dqOEJfWWUxMkJfS0p5RDVHSDNNM3JtbkNHOFVCVFJQOEgtN0xCVENTSkV6RUxiRFVYVWlhOWgzTlhrUnJQMFdOcjRXREMzNzFQbFJpY1FQMV8yZnpRc1pmSjFtMEhRbnJmaE9KbFBkLVFndw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2026-12-19T13:18:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-20-ef623de7cf55c9e43a70",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-19T17:46:33Z",
+      "last_ranked_at": "2026-12-19T17:46:33Z",
+      "first_published_at": "2026-12-19T13:18:10Z",
+      "latest_published_at": "2026-12-19T13:39:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 11
     }
   },
-  "updated_at": "2026-12-19T17:31:25Z"
+  "updated_at": "2026-12-19T17:46:33Z"
 }
