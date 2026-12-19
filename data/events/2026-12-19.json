@@ -222,7 +222,7 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
@@ -382,12 +382,12 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-19-39cd3e788e58a26962c0": {
       "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal - U.S. News & World Report",
@@ -542,12 +542,12 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-19-47a965c15b6715883add": {
       "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - IndyStar",
@@ -561,8 +561,8 @@
       "published_at": "2026-12-18T21:53:05Z",
       "lang": "en",
       "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
-      "source_count": 9,
-      "article_count": 9,
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
         "azcentral.com and The Arizona Republic",
         "Cincinnati Enquirer",
@@ -571,6 +571,7 @@
         "EIN News",
         "El Paso Times",
         "IndyStar",
+        "Savannah Morning News",
         "The Courier-Journal",
         "The Jackson Sun"
       ],
@@ -672,6 +673,18 @@
           "publisher": "El Paso Times"
         },
         {
+          "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - Savannah Morning News",
+          "t": "从绘图板到人工智能:设计未来近百年-草原晨报.",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMGVyZW9oZ0E0NUZTWVZkdTUxdGxlaXZOd2YyOS1qUTRNd1ZoS3U0SGdnUnZvT2x6M3lmdGgyckJMQWNlbEV2RWZERjF5Q1BpSFZVZ1NrSi1YMUZoQlFvSW1QbEdWbW5MU3ZKdnB4ZXF0VS1CZm56SW9WWElvWGJwTlA4b1JIR2daZjVoU1pIX2tsTlotcW01SkRfZEhkOG4tTVBQZEpSd09XZHo1YnU5NXBOdGJQMnJCU3BRZEtyUkVPMDJDR2dwMGt4ZXh5UXhTMDNHRHpnZmYzYmM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.savannahnow.com",
+          "published_at": "2026-12-18T21:29:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Savannah Morning News"
+        },
+        {
           "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - EIN News",
           "t": "从绘图板到人工智能:设计未来近100年-EIN新闻",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYm42VUp6UDdtSVVHQktZTzNDZWF1bWVJa29tZkdacU5UWFdIUXJoRk1HRFhZTWt2VjFQTTY4akF3TXNPTXBCcGpxRUR6Vm1LRnh6aW1QTGhPc3NXNVVnNjhxendtNG9PeGdEMmRmVTBfaDJ2QmtVNTNQclNMRkpOTHZGMGxMZE9nMmszT21nZ25MVWtYTndRdHFFUVNjME00TFlvZHN5MllMMDhWeEFaN0tTWWd2S3dXTzdDc2h2M3hOVzk5Qm5ZeA?oc=5",
@@ -687,11 +700,11 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
-      "total_article_count": 9,
-      "total_source_count": 9,
+      "total_article_count": 10,
+      "total_source_count": 10,
       "rank": 2
     },
     "2026-12-19-acdb0bb2582279d2a524": {
@@ -901,7 +914,7 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 4,
@@ -1043,27 +1056,40 @@
       "rank": 20
     },
     "2026-12-19-d49f3bd4fab031434f90": {
-      "title": "Second Google engineer resigns publicly amid AI concerns - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVM5WDd1WWRuSEdPZUtYaUNiajVvTFF0cVpVTTQzV0Z3cUExWHkxZU9SZk1LSkNVWTA5ZXZ5UWFicjRWUGRHRF8yNlVWakhud1JFRFJzWjBDczBaWUJPc19EeS1ERnBMbS1mV3ZHY3hDS2ZXZy0xcGI4U3NXN2J3R01lckdPb2ZWbmhFb1pIWml0OXNZTDdoZk1QVFRhdEk1aUHSAacBQVVfeXFMUHBfeUdJcS1raGxGRTVidm5QWlBSc2Q5bjJMWUExMHgtZVh5RkxrR2xzRmZrYVlxajBTRVV0TzdxRmwzcGN2MzJZSmktcmpRTzR6Q1hPWGJZb0FBNk1YdEZZQ0xuT09vei1Zb0dsRnhNR2RyalFId1lEQm9LOGNHZEZfUG5CR0I3OVpWOEdvaHBJV041N0FkenBNam5leTFCNldyX3Rhdjg?oc=5",
-      "summary": "Second Google engineer resigns publicly amid AI concerns ABC News - Breaking News, Latest News and Videos",
+      "title": "Second Google engineer resigns publicly amid AI concerns - NBC New York",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSExZZ2tOVXhMN2pxM2twUERIYUhOX002RlVoZEt3Wjl6RHdJZHpKb0c3Y0FOSnlCSGExRGNKb2Z2Z0xBTEUyVmxaZDBzNmJ4a3JIbjA1QUIwUG1LNVg4X2E1UnpaSVk5RzJrMGxXdDZXTjhDcEVqWl9VcWVQR1F4YVhnaFA0bGpfekFDbjc2YUZXS2VmM1Q1a2duU2F3X21yMjhSWFZSVQ?oc=5",
+      "summary": "Second Google engineer resigns publicly amid AI concerns NBC New York",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "publisher_url": "https://abcnews.com",
+      "publisher": "NBC New York",
+      "publisher_url": "https://www.nbcnewyork.com",
       "country": "US",
-      "published_at": "2026-12-19T02:52:45Z",
+      "published_at": "2026-12-19T07:39:32Z",
       "lang": "en",
-      "t": "第二任Google工程师在AI关注下公开辞职 - ABC新闻 - 突破新闻,最新新闻和视频",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "第二任谷歌工程师在AI关注下公开辞职-NBC纽约",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "Bangor Daily News",
         "Bozeman Daily Chronicle",
+        "NBC New York",
         "U.S. News & World Report",
         "WKMG"
       ],
       "articles": [
+        {
+          "title": "Second Google engineer resigns publicly amid AI concerns - NBC New York",
+          "t": "第二任谷歌工程师在AI关注下公开辞职-NBC纽约",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSExZZ2tOVXhMN2pxM2twUERIYUhOX002RlVoZEt3Wjl6RHdJZHpKb0c3Y0FOSnlCSGExRGNKb2Z2Z0xBTEUyVmxaZDBzNmJ4a3JIbjA1QUIwUG1LNVg4X2E1UnpaSVk5RzJrMGxXdDZXTjhDcEVqWl9VcWVQR1F4YVhnaFA0bGpfekFDbjc2YUZXS2VmM1Q1a2duU2F3X21yMjhSWFZSVQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nbcnewyork.com",
+          "published_at": "2026-12-19T07:39:32Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NBC New York"
+        },
         {
           "title": "Second Google engineer resigns publicly amid AI concerns - ABC News - Breaking News, Latest News and Videos",
           "t": "第二任Google工程师在AI关注下公开辞职 - ABC新闻 - 突破新闻,最新新闻和视频",
@@ -1128,12 +1154,12 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-19T01:56:00Z",
-      "latest_published_at": "2026-12-19T02:52:45Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 8
+      "latest_published_at": "2026-12-19T07:39:32Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 3
     },
     "2026-12-19-50f23f6ab27486b9b4d7": {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 观察者网",
@@ -1195,7 +1221,7 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T06:48:53Z",
       "total_article_count": 3,
@@ -1262,7 +1288,7 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
@@ -1355,7 +1381,7 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-19T05:18:58Z",
       "total_article_count": 5,
@@ -1422,7 +1448,7 @@
       "id": "2026-12-19-330164a5eb59c7e23c1c",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:01:35Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T13:12:53Z",
       "latest_published_at": "2026-12-19T03:18:07Z",
       "total_article_count": 3,
@@ -1595,17 +1621,17 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T06:05:40Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-19-19fe60349fb7fc1ab51f": {
       "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NF93QXNpSkQ4eWJ1cWFwYTV6bTRGSUw3T3pnV3NBeV81XzA4Z3BGZlo1RHZLak11SGZQM1p3RVhyUGF5RHFGaW5mOVBLOUxfWER3U2FBejB0VkROcUd5WkdQcVlWQ3ZtMGQ0R0RtdW9jeURGQ014dlEtVmY?oc=5",
-      "summary": "古巴外长：美国政府执意给古巴人民制造苦难 中国日报网 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "古巴外长：美国政府执意给古巴人民制造苦难 中国日报网 从经济封锁到军事施压 美国对古政策引发多重质疑 凤凰网 美国国防部被曝正筹划对古巴的军事行动，消息人士：该行动计划在很大程度上倾向于使用美国特种作战部队 ThePaper.cn 特朗普警告古巴“可能有事发生”，美国会发动入侵吗？ BBC 古巴外长：古巴不对美构成威胁 愿通过对话解决分歧 Sohu",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国日报网",
@@ -1662,7 +1688,7 @@
       "id": "2026-12-19-19fe60349fb7fc1ab51f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T07:31:20Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T23:38:06Z",
       "latest_published_at": "2026-12-19T05:48:23Z",
       "total_article_count": 3,
@@ -1729,7 +1755,7 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-19T08:31:33Z",
+      "last_ranked_at": "2026-12-19T08:41:34Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 3,
@@ -1737,5 +1763,5 @@
       "rank": 17
     }
   },
-  "updated_at": "2026-12-19T08:31:33Z"
+  "updated_at": "2026-12-19T08:41:34Z"
 }
