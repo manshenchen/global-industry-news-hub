@@ -382,7 +382,7 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
@@ -542,7 +542,7 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 5,
@@ -726,7 +726,7 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
       "total_article_count": 12,
@@ -819,7 +819,7 @@
       "id": "2026-12-19-acdb0bb2582279d2a524",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:01:36Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T21:37:37Z",
       "latest_published_at": "2026-12-19T13:52:17Z",
       "total_article_count": 5,
@@ -899,12 +899,12 @@
       "id": "2026-12-19-6bafbd96853ed53a5ceb",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:45:45Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T16:59:12Z",
       "latest_published_at": "2026-12-18T23:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-19-01cdfcb03307a0efd4b1": {
       "title": "我国成功发射遥感五十号05星 - 同花顺财经",
@@ -979,12 +979,12 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-19-2efd6562cbcd954ea2b0": {
       "title": "美联邦法院判处美医保巨头高管被害案凶手35年零5个月监禁 - 央广网",
@@ -1258,7 +1258,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T13:14:43Z",
       "total_article_count": 9,
@@ -1325,7 +1325,7 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T06:48:53Z",
       "total_article_count": 3,
@@ -1392,7 +1392,7 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
@@ -1400,26 +1400,52 @@
       "rank": 20
     },
     "2026-12-19-8462875b074c3bef9a3f": {
-      "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports - Forth.News",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53djZNVEc2TEFYd191UmZfZHFsSFMzWGk0YWNGNlN1SkVCamxlRWNhU3VsRzRKUmotTWIyTDYxMjRaeHN4YTI3OTdENTdNZlk1T20xRV9JMy1KR2UtZTV0ZzFXNA?oc=5",
-      "summary": "FAA officials privately push for AI to take some air traffic control duties, NYT reports Forth.News",
+      "title": "FAA officials advocate for AI to take over some air traffic control duties: Report - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnRnWkxfdHVWbGNQcF9BMVY1dEtIYVk0MkNyOWRfTG5XMjhiWDdjWGgwNXdZbHBtT2F4TWlQX3FzTVVpWGJ2ekFmcTBEZ0YteGFmcUo1SDlUaFN5d0VZZVdTWmhJS0NqNjlDVEIwbVZSckNYTnRybUxEQmloN1JMYkFR0gGHAUFVX3lxTE9vdWo4OWZDOXRVNU9acTVQeHVMUUw2ZnUtc3cyYlNibXp6amhTQ3p3MjdNeWwwTmZIOV9qamxhNFdkajRrV1REWmVvUm9YaXhxeVBuYm91MHlsYmZDSFdTWnp4aFFmNXJqeEhHVnhjdzRBYnhEM1lYQVVzU2Z6a2xZXzJDTHRDNA?oc=5",
+      "summary": "FAA officials advocate for AI to take over some air traffic control duties: Report The Hill",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Forth.News",
-      "publisher_url": "https://www.forth.news",
+      "publisher": "The Hill",
+      "publisher_url": "https://thehill.com",
       "country": "US",
-      "published_at": "2026-12-19T03:47:11Z",
+      "published_at": "2026-12-19T14:22:00Z",
       "lang": "en",
-      "t": "FAA官员私下推动AI承担一些空中交通管制职责,NYT报告 - Forth.News.",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "FAA官员主张AI接管一些空中交通管制职责:报告-The Hill",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "Forth.News",
-        "The New York Times",
+        "Lexington Herald Leader",
+        "Reuters",
+        "The Hill",
         "U.S. News & World Report",
         "Yahoo"
       ],
       "articles": [
+        {
+          "title": "FAA officials advocate for AI to take over some air traffic control duties: Report - The Hill",
+          "t": "FAA官员主张AI接管一些空中交通管制职责:报告-The Hill",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnRnWkxfdHVWbGNQcF9BMVY1dEtIYVk0MkNyOWRfTG5XMjhiWDdjWGgwNXdZbHBtT2F4TWlQX3FzTVVpWGJ2ekFmcTBEZ0YteGFmcUo1SDlUaFN5d0VZZVdTWmhJS0NqNjlDVEIwbVZSckNYTnRybUxEQmloN1JMYkFR0gGHAUFVX3lxTE9vdWo4OWZDOXRVNU9acTVQeHVMUUw2ZnUtc3cyYlNibXp6amhTQ3p3MjdNeWwwTmZIOV9qamxhNFdkajRrV1REWmVvUm9YaXhxeVBuYm91MHlsYmZDSFdTWnp4aFFmNXJqeEhHVnhjdzRBYnhEM1lYQVVzU2Z6a2xZXzJDTHRDNA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://thehill.com",
+          "published_at": "2026-12-19T14:22:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Lexington Herald Leader",
+          "t": "FAA官员推动AI承担一些空中交通管制职责,NYT报道-列克星敦先驱领袖.",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FVGVib3M3Z2xhdGg1UDNSQmVHS3MtOVlQZVZuYlBvQXp1NzREUDlBdkF3cU4yeEh0NHVLejM2SFJ4VmlxZW9LTnJ3TVZhUWxtNkd5UWlzczZPNWdjbS1HT2ZFRTBra0pnNkphN0JnVDFwNWh2V1ZsWk43bzhoZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kentucky.com",
+          "published_at": "2026-12-19T05:32:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Lexington Herald Leader"
+        },
         {
           "title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Reuters",
           "t": "FAA官员催促AI承担一些空中交通管制职责,NYT报道-路透社",
@@ -1484,12 +1510,12 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-19T03:21:01Z",
-      "latest_published_at": "2026-12-19T05:18:58Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 8
+      "latest_published_at": "2026-12-19T14:22:00Z",
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 3
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
       "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑 - 张家口新闻",
@@ -1724,12 +1750,12 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T06:05:40Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-19-19fe60349fb7fc1ab51f": {
       "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
@@ -1791,7 +1817,7 @@
       "id": "2026-12-19-19fe60349fb7fc1ab51f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T07:31:20Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T23:38:06Z",
       "latest_published_at": "2026-12-19T05:48:23Z",
       "total_article_count": 3,
@@ -1870,12 +1896,12 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 10
     },
     "2026-12-19-ac0b436437023ce98dd0": {
       "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence - Yahoo Sports",
@@ -1937,7 +1963,7 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
@@ -1956,14 +1982,12 @@
       "published_at": "2026-12-19T12:25:22Z",
       "lang": "en",
       "t": "FAA AI新闻:联邦航空管理局官员推动人工智能接管部分空中交通管制职责-ABC7 Bay Area",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "ABC11 News",
         "ABC7 Bay Area",
-        "ABC7 Los Angeles",
-        "Lexington Herald Leader",
-        "Reuters"
+        "ABC7 Los Angeles"
       ],
       "articles": [
         {
@@ -2030,12 +2054,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
+      "rank": 13
     },
     "2026-12-19-06bf4418c9e478b149aa": {
       "title": "2026年贺岁档总票房破13亿元 - 同花顺财经",
@@ -2097,12 +2121,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T13:44:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-19-73e029f7cff2d323f450": {
       "title": "France deploys police and imposes restrictions ahead of cost of living protests",
@@ -2165,12 +2189,12 @@
       "id": "2026-12-19-73e029f7cff2d323f450",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T15:46:24Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-19T13:26:57Z",
       "latest_published_at": "2026-12-19T14:08:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-19-3b00b6b8b5cbfff847b5": {
       "title": "Study finds sharp variations in cancer diagnoses across Indian states - Free Press Kashmir",
@@ -2232,7 +2256,7 @@
       "id": "2026-12-19-3b00b6b8b5cbfff847b5",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T15:46:24Z",
-      "last_ranked_at": "2026-12-19T16:16:25Z",
+      "last_ranked_at": "2026-12-19T16:31:38Z",
       "first_published_at": "2026-12-18T20:49:00Z",
       "latest_published_at": "2026-12-19T09:49:02Z",
       "total_article_count": 3,
@@ -2240,5 +2264,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-19T16:16:25Z"
+  "updated_at": "2026-12-19T16:31:38Z"
 }
