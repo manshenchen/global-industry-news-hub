@@ -222,7 +222,7 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
@@ -382,12 +382,12 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-19-39cd3e788e58a26962c0": {
       "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal - U.S. News & World Report",
@@ -468,13 +468,14 @@
       "published_at": "2026-12-19T00:10:00Z",
       "lang": "en",
       "t": "Virtus人工智能和技术机会基金宣布特别年终分配和公布分配来源——第19(a)节通知——01net",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "01net",
         "Business Wire",
         "FinancialContent",
-        "Finviz"
+        "Finviz",
+        "Yahoo Finance Australia"
       ],
       "articles": [
         {
@@ -514,6 +515,18 @@
           "publisher": "FinancialContent"
         },
         {
+          "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution – Section 19(a) Notice - Yahoo Finance Australia",
+          "t": "Virtus人工智能和技术机会基金宣布特别年终分配和公布分配来源——第19(a)节通知——雅虎澳大利亚金融",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcDVOWDQwVnJLci1ucjlMYVJqOWM5TEpOZ1oxdUxJNlN3T2Z1aVBFLXFuckw1VWdlRnpkVlhPamlfRU5QWUNhdnFSZXRpN0M1WFhJQ2xHa2R6RkpUdlFNd0RHeFVwa1NzU3RadHotU2hSNlhtZU5jTFZMd1BJTVpIaHY5VzJqdGRpTndBMk9XS2hrbUxFWU4waG1OeWUxbW5jUEFFMmtQNA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://au.finance.yahoo.com",
+          "published_at": "2026-12-18T21:10:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance Australia"
+        },
+        {
           "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution – Section 19(a) Notice - Business Wire",
           "t": "Virtus人工智能和技术机会基金宣布特别年终分配和公布分配来源——第19(a)节通知——商业线",
           "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOc2ZLdnRtY0ZLQllaRHBrLVNnX052WTZMSWNUUHo2Q1NYUnpMWi1Mazl6UlFlUWtnX00wSm4zNGQ0MDFlWGxDRkFpMXg3WFpPLUliRlNicUdJT0pESkxtUDJyUFhUa3lYQUdWN2E0Ql9QNVEwcFNYRGdrUmFwOF92VE9OaWJHUFJqd3hWMUNaeUtFeHpBSy03d2hjYmVlUWFKTTNvLTM2R3FTTk9NcWlCZWo1YmMtQkRnMXJnemRZb1BZMkNYaEpUaG02QmNpR1YyZTFmNTdsZ0lkbGZYemlTdVpQRklnQkJLMHRyYWRKTFA0OEhWVWlTTnU3d0ZETW1sQldrdVFlVnN2Z3hPY1pBYUlFb0wwbUN0SnpvTkhZODBjLUNieF9GMmRLY3FEY2tCWWo3NWliRy1rdw?oc=5",
@@ -529,12 +542,12 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     },
     "2026-12-19-47a965c15b6715883add": {
       "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - IndyStar",
@@ -661,7 +674,7 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
       "total_article_count": 8,
@@ -875,7 +888,7 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 4,
@@ -942,12 +955,12 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-19-de38620b3ae40643657c": {
       "title": "伦敦股市18日上涨 - 东方财富",
@@ -1102,7 +1115,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T02:52:45Z",
       "total_article_count": 5,
@@ -1112,7 +1125,7 @@
     "2026-12-19-50f23f6ab27486b9b4d7": {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX21aQXBQNUxBYkZ1QWFCME5Vcm85bV85OXpBcEp3YVh0YzRYa3UzajhXZGNLcUQ4WnZlRFREeVIxek82cF81Tk1Xcll1RGpHcGgtRWRwVnpIYVlEZWFVak1aYWFZLTczOUNoSTd2NGVBczJLMGhwT2wwbUtqTWU0Mm5qQQ?oc=5",
-      "summary": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 新浪财经 中国取消『沙丘3』试映 据称男主角服装灵感来自达赖喇嘛 RFI 《沙丘3》点映突然取消，网传内地公映悬了 凤凰网 从不被看好到票房突破10亿美元，《沙丘》是如何逆袭的？ 华尔街日报中文网 《沙丘3》多个城市首轮点映取消，导演原定下周来华宣传 新浪财经",
+      "summary": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 新浪财经 中国取消『沙丘3』试映 据称男主角服装灵感来自达赖喇嘛 RFI 沙丘3多个城市首轮点映取消，沙丘导演原定下周来华宣传 新浪财经 《沙丘3》点映突然取消，网传内地公映悬了 凤凰网 中国影博：《沙丘3》超前点映场次取消 原因待官方说明 中华网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新浪财经",
@@ -1169,7 +1182,7 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T06:48:53Z",
       "total_article_count": 3,
@@ -1236,12 +1249,12 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-19-8462875b074c3bef9a3f": {
       "title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Reuters",
@@ -1316,12 +1329,12 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-19T05:18:58Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
       "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑 - 张家口新闻",
@@ -1383,12 +1396,12 @@
       "id": "2026-12-19-330164a5eb59c7e23c1c",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:01:35Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-18T13:12:53Z",
       "latest_published_at": "2026-12-19T03:18:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-19-824b1293db5758fcd69f": {
       "title": "伊朗称霍尔木兹海峡以东一艘油轮起火 - 界面新闻",
@@ -1543,13 +1556,80 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-19T07:16:26Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T05:49:21Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 5
+    },
+    "2026-12-19-19fe60349fb7fc1ab51f": {
+      "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NF93QXNpSkQ4eWJ1cWFwYTV6bTRGSUw3T3pnV3NBeV81XzA4Z3BGZlo1RHZLak11SGZQM1p3RVhyUGF5RHFGaW5mOVBLOUxfWER3U2FBejB0VkROcUd5WkdQcVlWQ3ZtMGQ0R0RtdW9jeURGQ014dlEtVmY?oc=5",
+      "summary": "古巴外长：美国政府执意给古巴人民制造苦难 中国日报网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国日报网",
+      "publisher_url": "https://cn.chinadaily.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-19T05:48:23Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国日报网",
+        "京报网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52NF93QXNpSkQ4eWJ1cWFwYTV6bTRGSUw3T3pnV3NBeV81XzA4Z3BGZlo1RHZLak11SGZQM1p3RVhyUGF5RHFGaW5mOVBLOUxfWER3U2FBejB0VkROcUd5WkdQcVlWQ3ZtMGQ0R0RtdW9jeURGQ014dlEtVmY?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://cn.chinadaily.com.cn",
+          "published_at": "2026-12-19T05:48:23Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国日报网"
+        },
+        {
+          "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 京报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zN1U5YVBka3A4UE1yeDFNUGtUd1cwYUpDbk9CX2RpWm9WaEpCNElHNFVFbEJNQjhYVXZxU09vTHlxZVhTMjIwUzIyUzJqUWVHWHdXRW5vVVZuTk03ZG1sM1l2TzdKTlgwWUdTUmNoVmVsQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://xinwen.bjd.com.cn",
+          "published_at": "2026-12-19T01:34:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "京报网"
+        },
+        {
+          "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcWluQXBLTWJpMmswSFY4R2RUUEpuUUM2clZRR0xRbzU1UjJFN1dCdlRNZ1Q3c19qNmhWN0pFLTdLdVo3XzAwYk5ELUJRY0dTOEVyVzk1WUJOVmQ2RWJEOV9lTmRfRHdjZFFnYnZrc1VYZ3hyRnBkVXlhVl9kZWlWSW5qelRBZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-18T23:38:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-19-19fe60349fb7fc1ab51f",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-19T07:31:20Z",
+      "last_ranked_at": "2026-12-19T07:31:20Z",
+      "first_published_at": "2026-12-18T23:38:06Z",
+      "latest_published_at": "2026-12-19T05:48:23Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-19T07:16:26Z"
+  "updated_at": "2026-12-19T07:31:20Z"
 }
