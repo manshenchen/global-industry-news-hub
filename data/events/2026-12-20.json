@@ -62,7 +62,7 @@
       "id": "2026-12-20-eb74f88c6c730b60e8e3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T16:01:36Z",
-      "last_ranked_at": "2026-12-19T18:54:57Z",
+      "last_ranked_at": "2026-12-19T19:01:41Z",
       "first_published_at": "2026-12-19T07:13:58Z",
       "latest_published_at": "2026-12-19T10:24:28Z",
       "total_article_count": 3,
@@ -129,7 +129,7 @@
       "id": "2026-12-20-0fb1bd402d97aac2395d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:16:25Z",
-      "last_ranked_at": "2026-12-19T18:54:57Z",
+      "last_ranked_at": "2026-12-19T19:01:41Z",
       "first_published_at": "2026-12-19T11:36:53Z",
       "latest_published_at": "2026-12-19T12:12:00Z",
       "total_article_count": 3,
@@ -196,12 +196,12 @@
       "id": "2026-12-20-ef623de7cf55c9e43a70",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:46:33Z",
-      "last_ranked_at": "2026-12-19T18:54:57Z",
+      "last_ranked_at": "2026-12-19T19:01:41Z",
       "first_published_at": "2026-12-19T13:18:10Z",
       "latest_published_at": "2026-12-19T13:39:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-20-a899163dc6049d2c8355": {
       "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
@@ -215,12 +215,13 @@
       "published_at": "2026-12-19T12:30:25Z",
       "lang": "en",
       "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "ABC11 News",
         "ABC7 Bay Area",
-        "ABC7 Chicago"
+        "ABC7 Chicago",
+        "ABC7 Los Angeles"
       ],
       "articles": [
         {
@@ -234,6 +235,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "ABC7 Chicago"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC7 Los Angeles",
+          "t": "ABC7 洛杉矶",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnlGM0poOFFTRlRJbi1ZVnExRnNfV3hhb2kwc0xBNkR6NFBuNGc0VnYwRXBEZXp0T1VNYWlManduLW8xRFlRVjdIdFE3SVFyMldzTzVPUzg0TWsxdTBEcTNaSFU2UkZoNEptTjRCWEdYMF9QZFFfTTFEOHpwcWxHaGRDeHpRSHQ3S0N1cA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Los Angeles"
         },
         {
           "title": "FAA officials push for AI to take over some duties - ABC11 News",
@@ -263,13 +276,80 @@
       "id": "2026-12-20-a899163dc6049d2c8355",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T18:46:11Z",
-      "last_ranked_at": "2026-12-19T18:54:57Z",
+      "last_ranked_at": "2026-12-19T19:01:41Z",
       "first_published_at": "2026-12-19T12:18:07Z",
       "latest_published_at": "2026-12-19T12:30:25Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
+    },
+    "2026-12-20-995bcd08a7a710676447": {
+      "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - FOX40",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalktSm8wTnF4Y3AwaEU2RUIzUWhvdDlWLVNlVmk2TnUxTkZ3dEpEZGlIZ004SUE4TkIwckt5ZzduY1BuM3huVUhud2VwXzVWaDJPNVdEYzM3T2ZkalgwWWZST2ozRmxvWXZyYWpEaG9UU255R3NMMWRSWmRxVEVGWGFiZElQOTVmNVZ2UDJwdVp3Rk05dFpDWHROS05TNDdxTUdSQ0ROMlRLbFgxelNranBMOXNBUTBmTXJjZjI1eTd6U2YyMTVnY2RrWkN2Y2FaZmhpd0h30gHbAUFVX3lxTE5GZkxiUjVGczJwWDVjb3ctX2NMandDT0lMaDJ6SGdHZzYybGJDUU5mVmtqSFdtbDdwallsV0RlaWtfdzBCdkUyYXRNUzRQZk5EMHVmNXZYYkxPUmJUR2Utakk1WTBydmczX25BTHJHaWc4cHFfSzlOWW5MVExaNmF6M1I4SlhYZFhXSnBRanRCeXRIVFh2Ukw5eENQbngxcDRnc2JwZzhEdnQyOU13SnplcG1VeG16ZE0xMDNmcG00cHFfcWlSek9fWUZFZzJMajdWT3BoV1lMbmxBWQ?oc=5",
+      "summary": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation FOX40",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "FOX40",
+      "publisher_url": "https://fox40.com",
+      "country": "US",
+      "published_at": "2026-12-19T07:11:27Z",
+      "lang": "en",
+      "t": "2026年是更多人反抗大科技,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Broadband Breakfast",
+        "FOX40",
+        "NEWS10 ABC"
+      ],
+      "articles": [
+        {
+          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - FOX40",
+          "t": "2026年是更多人反抗大科技,",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalktSm8wTnF4Y3AwaEU2RUIzUWhvdDlWLVNlVmk2TnUxTkZ3dEpEZGlIZ004SUE4TkIwckt5ZzduY1BuM3huVUhud2VwXzVWaDJPNVdEYzM3T2ZkalgwWWZST2ozRmxvWXZyYWpEaG9UU255R3NMMWRSWmRxVEVGWGFiZElQOTVmNVZ2UDJwdVp3Rk05dFpDWHROS05TNDdxTUdSQ0ROMlRLbFgxelNranBMOXNBUTBmTXJjZjI1eTd6U2YyMTVnY2RrWkN2Y2FaZmhpd0h30gHbAUFVX3lxTE5GZkxiUjVGczJwWDVjb3ctX2NMandDT0lMaDJ6SGdHZzYybGJDUU5mVmtqSFdtbDdwallsV0RlaWtfdzBCdkUyYXRNUzRQZk5EMHVmNXZYYkxPUmJUR2Utakk1WTBydmczX25BTHJHaWc4cHFfSzlOWW5MVExaNmF6M1I4SlhYZFhXSnBRanRCeXRIVFh2Ukw5eENQbngxcDRnc2JwZzhEdnQyOU13SnplcG1VeG16ZE0xMDNmcG00cHFfcWlSek9fWUZFZzJMajdWT3BoV1lMbmxBWQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox40.com",
+          "published_at": "2026-12-19T07:11:27Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "FOX40"
+        },
+        {
+          "title": "2026 Was the Year More People Stood Up to Big Tech and Pushed Back Against AI Proliferation - Broadband Breakfast",
+          "t": "2026年是\"更多人爬上大科技\" 推回AI扩散-宽带早餐\".",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGZPcmxyVXdLUEdVWG9UZTYyRnhMakh4WHcyZldtLVliY0ZvdHFnYUlEVG5iNlhLN1J2YWxxRXQ0cHdEWkZWM0VEcWZxcEdpVnZfVExaeDU4MUJaUG5aQ1BtWEU0Z3ljZnN5Q2xYdDhGT3MzVnQxdFM5T0ZTNzVXc1U5cjJ6bkVPUGlZNGgyR2FXRzNSUkMzNWZQdDFiTzgzMXNfN3otenBKeHo3QkNiTF9Db3N5RW1Jd2hSNHlPLWU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://broadbandbreakfast.com",
+          "published_at": "2026-12-19T03:10:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Broadband Breakfast"
+        },
+        {
+          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - NEWS10 ABC",
+          "t": "2026年是更多人反抗大科技 抵制AI扩散的一年 - NEWS10 ABC",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnhYaURaSFU2Z3dyb1BkUk9aLVVweXkyV2Exam5UZFpWanBYQXd4bWFvWkc0R1pJQzJjT01BQWY5cWtSTHFHb3I0YXd3emZTYkFhOHZfbzh6VDY4VDI4VTc2aEFWXzc4QkFtb0M3WW1WX2RJTlRabTlYaUFpSjI5Qk96QWhpRElOd0NuZFNnTWVHRTBrSHJCNGJoWU04T2VHd1BFYjRlVHpvUmw0ZGVUWVZLelQwcGthaFVja3pfZlhkVmt4TlMwTEJhWXVhUdIBzgFBVV95cUxPMnhYaURaSFU2Z3dyb1BkUk9aLVVweXkyV2Exam5UZFpWanBYQXd4bWFvWkc0R1pJQzJjT01BQWY5cWtSTHFHb3I0YXd3emZTYkFhOHZfbzh6VDY4VDI4VTc2aEFWXzc4QkFtb0M3WW1WX2RJTlRabTlYaUFpSjI5Qk96QWhpRElOd0NuZFNnTWVHRTBrSHJCNGJoWU04T2VHd1BFYjRlVHpvUmw0ZGVUWVZLelQwcGthaFVja3pfZlhkVmt4TlMwTEJhWXVhUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.news10.com",
+          "published_at": "2026-12-19T02:11:31Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NEWS10 ABC"
+        }
+      ],
+      "id": "2026-12-20-995bcd08a7a710676447",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "first_published_at": "2026-12-19T02:11:31Z",
+      "latest_published_at": "2026-12-19T07:11:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-19T18:54:57Z"
+  "updated_at": "2026-12-19T19:01:41Z"
 }
