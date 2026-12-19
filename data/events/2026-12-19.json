@@ -1287,7 +1287,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T23:31:28Z",
+      "last_ranked_at": "2026-12-19T23:46:14Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T19:26:00Z",
       "total_article_count": 11,
@@ -1421,7 +1421,7 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T23:31:28Z",
+      "last_ranked_at": "2026-12-19T23:46:14Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
@@ -1429,28 +1429,41 @@
       "rank": 16
     },
     "2026-12-19-8462875b074c3bef9a3f": {
-      "title": "FAA officials advocate for AI to take over some air traffic control duties: Report - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnRnWkxfdHVWbGNQcF9BMVY1dEtIYVk0MkNyOWRfTG5XMjhiWDdjWGgwNXdZbHBtT2F4TWlQX3FzTVVpWGJ2ekFmcTBEZ0YteGFmcUo1SDlUaFN5d0VZZVdTWmhJS0NqNjlDVEIwbVZSckNYTnRybUxEQmloN1JMYkFR0gGHAUFVX3lxTE9vdWo4OWZDOXRVNU9acTVQeHVMUUw2ZnUtc3cyYlNibXp6amhTQ3p3MjdNeWwwTmZIOV9qamxhNFdkajRrV1REWmVvUm9YaXhxeVBuYm91MHlsYmZDSFdTWnp4aFFmNXJqeEhHVnhjdzRBYnhEM1lYQVVzU2Z6a2xZXzJDTHRDNA?oc=5",
-      "summary": "FAA officials advocate for AI to take over some air traffic control duties: Report The Hill",
+      "title": "FAA officials advocate for AI to take over some air traffic control duties: Report - NewsNation",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmU3dUhiNmpEV0hKZDlnQVhVTTRpWFZqdmhqOVdfbUdUeGlpcVBnM0Iwa0h2U1BSQXlNVTN4LVIxdDBZNlduUlBVOHFnQmVBcXZRZnJQUUJaZ0lodTA1eWJmVFFJY0EwdDA3NHI3cWtQT0tPUDlNMS1HVE5lSUMxdGlDZ3NMZFR4R2lVWdIBkgFBVV95cUxPanc3NnZrR0NyaXdLU2JTZVpXSk1mTHUzRUkzem5ySjlsSlhJWm9ObUhZSWdhQTBPQUlTMHUzczJlRktUTzhRazlqQnBGZWtUUnBGSG9oeUFhVzFSV0o5enJ4TVk4a1FRYnJidGFkVUU2ajE2TExaTjUxeVIzZXczeWJESVNOZWZUbHotQjNjdkVTQQ?oc=5",
+      "summary": "FAA officials advocate for AI to take over some air traffic control duties: Report NewsNation",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Hill",
-      "publisher_url": "https://thehill.com",
+      "publisher": "NewsNation",
+      "publisher_url": "https://www.newsnationnow.com",
       "country": "US",
-      "published_at": "2026-12-19T14:22:00Z",
+      "published_at": "2026-12-19T23:25:05Z",
       "lang": "en",
-      "t": "FAA官员主张AI接管一些空中交通管制职责:报告-The Hill",
-      "source_count": 6,
-      "article_count": 6,
+      "t": "FAA官员主张AI接管部分空中交通管制职责:报告-新闻网.",
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "Forth.News",
         "Lexington Herald Leader",
+        "NewsNation",
         "Reuters",
         "The Hill",
         "U.S. News & World Report",
         "Yahoo"
       ],
       "articles": [
+        {
+          "title": "FAA officials advocate for AI to take over some air traffic control duties: Report - NewsNation",
+          "t": "FAA官员主张AI接管部分空中交通管制职责:报告-新闻网.",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmU3dUhiNmpEV0hKZDlnQVhVTTRpWFZqdmhqOVdfbUdUeGlpcVBnM0Iwa0h2U1BSQXlNVTN4LVIxdDBZNlduUlBVOHFnQmVBcXZRZnJQUUJaZ0lodTA1eWJmVFFJY0EwdDA3NHI3cWtQT0tPUDlNMS1HVE5lSUMxdGlDZ3NMZFR4R2lVWdIBkgFBVV95cUxPanc3NnZrR0NyaXdLU2JTZVpXSk1mTHUzRUkzem5ySjlsSlhJWm9ObUhZSWdhQTBPQUlTMHUzczJlRktUTzhRazlqQnBGZWtUUnBGSG9oeUFhVzFSV0o5enJ4TVk4a1FRYnJidGFkVUU2ajE2TExaTjUxeVIzZXczeWJESVNOZWZUbHotQjNjdkVTQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.newsnationnow.com",
+          "published_at": "2026-12-19T23:25:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NewsNation"
+        },
         {
           "title": "FAA officials advocate for AI to take over some air traffic control duties: Report - The Hill",
           "t": "FAA官员主张AI接管一些空中交通管制职责:报告-The Hill",
@@ -1539,12 +1552,12 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-19T23:31:28Z",
+      "last_ranked_at": "2026-12-19T23:46:14Z",
       "first_published_at": "2026-12-19T03:21:01Z",
-      "latest_published_at": "2026-12-19T14:22:00Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
-      "rank": 3
+      "latest_published_at": "2026-12-19T23:25:05Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 2
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
       "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑 - 张家口新闻",
@@ -1792,12 +1805,12 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-19T23:31:28Z",
+      "last_ranked_at": "2026-12-19T23:46:14Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T20:25:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 2
+      "rank": 3
     },
     "2026-12-19-19fe60349fb7fc1ab51f": {
       "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
@@ -1938,7 +1951,7 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-19T23:31:28Z",
+      "last_ranked_at": "2026-12-19T23:46:14Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
@@ -2005,12 +2018,12 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-19T23:31:28Z",
+      "last_ranked_at": "2026-12-19T23:46:14Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-19-cd50890dab8179858923": {
       "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
@@ -2096,17 +2109,17 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-19T23:31:28Z",
+      "last_ranked_at": "2026-12-19T23:46:14Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-19-06bf4418c9e478b149aa": {
       "title": "2026贺岁档总票房破13亿 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rZnZCRW12dlpYMU00Z2Y5Q1Fua2h5TVg1czV6cENCQ0J4TXdrSXAwdlpPeERmSTVWLXBySDRaRWRjekJBM0VRWGRLdGEtVF9TdmFfc3R3ZXlBTmJERF9PRkxiY2REeFRPakFKM1B2ZEVoYnNsa2pORA?oc=5",
-      "summary": "2026贺岁档总票房破13亿 新浪财经 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "2026贺岁档总票房破13亿 新浪财经 2026贺岁档总票房破12亿元 央视网 2026年12月电影票房突破10亿元，《复仇者联盟5》以5.88亿领跑 凤凰网科技 2026电影贺岁档票房已超10亿元！超70部影片奉上年末观影大餐 中国网 从真假美猴王到复仇者联盟，这个贺岁档有70 多部新片等你|央视新闻|贺岁档|票房_新浪新闻 手机新浪网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新浪财经",
@@ -2187,12 +2200,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-19T23:31:28Z",
+      "last_ranked_at": "2026-12-19T23:46:14Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-19-73e029f7cff2d323f450": {
       "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests - Al Jazeera",
@@ -2341,5 +2354,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-19T23:31:28Z"
+  "updated_at": "2026-12-19T23:46:14Z"
 }
