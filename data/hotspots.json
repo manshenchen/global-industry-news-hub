@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:01:41Z",
+  "updated_at": "2026-12-19T19:16:26Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -193,7 +193,7 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
       "total_article_count": 13,
@@ -351,7 +351,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T13:14:43Z",
       "total_article_count": 10,
@@ -469,7 +469,7 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-19T14:22:00Z",
       "total_article_count": 7,
@@ -575,12 +575,105 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T06:05:40Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 4
+    },
+    {
+      "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HRDhDeG5RTVQ1SUloaDQyTEdlN2xTT1lxUGJZT1B3dHdhaE9JMlFlV20ybHFRc1QxWkpXWVYtcVRPb00wVjZVUnFheE5ESVFqeFpscDJ3?oc=5",
+      "summary": "FAA officials push for AI to take over some duties ABC7 Chicago",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ABC7 Chicago",
+      "publisher_url": "https://abc7chicago.com",
+      "country": "US",
+      "published_at": "2026-12-19T12:30:25Z",
+      "lang": "en",
+      "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "ABC11 News",
+        "ABC30 Fresno",
+        "ABC7 Bay Area",
+        "ABC7 Chicago",
+        "ABC7 Los Angeles"
+      ],
+      "articles": [
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
+          "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HRDhDeG5RTVQ1SUloaDQyTEdlN2xTT1lxUGJZT1B3dHdhaE9JMlFlV20ybHFRc1QxWkpXWVYtcVRPb00wVjZVUnFheE5ESVFqeFpscDJ3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7chicago.com",
+          "published_at": "2026-12-19T12:30:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Chicago"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC7 Los Angeles",
+          "t": "ABC7 洛杉矶",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnlGM0poOFFTRlRJbi1ZVnExRnNfV3hhb2kwc0xBNkR6NFBuNGc0VnYwRXBEZXp0T1VNYWlManduLW8xRFlRVjdIdFE3SVFyMldzTzVPUzg0TWsxdTBEcTNaSFU2UkZoNEptTjRCWEdYMF9QZFFfTTFEOHpwcWxHaGRDeHpRSHQ3S0N1cA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Los Angeles"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC11 News",
+          "t": "FAA官员推动AI接手一些职责-ABC11新闻.",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTJUeUtpZjdFbk80SXYtblQzaC1uMXFYbXpJUXBndHpqT3QtMGhpWXExVXpQam0wX05oUURDTENmdXFGV2tTUkVTTHFseVFTUGpiTFpXZVoxeE5JMUd2TE9Vb2lrS0J1SEpWZlR2Wnc2OTYyQ092NnFaNy1BTmdkdnVLcGQteDVmUml2Zkxn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc11.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC11 News"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC7 Bay Area",
+          "t": "ABC7 湾区",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmRuN2M2ZE9xT3plYWhKOG5ndGhJTHlyT0YyZ0VJMFFfT3NoNWxNVXRvWjQyeTBxc3RvbWJ0VWg4TmV2WTVXcE0zYUxQYXBjdFAxY0o0YkwzNG9TbzJqd2hOZFBHTDJnbDRZLWZRczUzN1ZwaWlkZ1pWUGRLMXVCNG5jeF9kZnJPUUF4SzF3WkpPdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7news.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Bay Area"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC30 Fresno",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbW1YNXRxSmZGb0N5a2oxMXppdFlLekVYM0Vra1E1czNUVWNvWjRBLWo0THpwdUtGRzAzdDBRQlpONGNFRGhrQ3VnN1ExMEdKZW1UUnYtT0s1Y0lfME04bTJXa0Z1Z2oxT3FzekxGWFdCbW9VdXNCVVpvMGxXWXp4WVlyai14MlpLZjhKSXBn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc30.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC30 Fresno"
+        }
+      ],
+      "id": "2026-12-20-a899163dc6049d2c8355",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-19T18:46:11Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
+      "first_published_at": "2026-12-19T12:18:07Z",
+      "latest_published_at": "2026-12-19T12:30:25Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     {
       "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution – Section 19(a) Notice - 01net",
@@ -668,102 +761,9 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 5
-    },
-    {
-      "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWJZeENxak9PWGhVRnkzckdTZXB1ZUNjZW1FaFFEVzRXT2E1bnpXaVM4TFVyU2tUODdkUHpjTURXRV8yUEF5X2FxM1V2a3IyV1RiMUdUNVp6WnR6djFTOTNOWEVQN1RFZmx4YUpaRUY1akhCeThBR3ROal8zQlhWd3V0dVR1d1hiX2JDSDY4WFFoQVJacFR4MVgtTnJlMDZ4TEREd0thMEdpVk04dDRoM19keUdCdGlTVmtwYjV5dy0wbGdmOGpnT1B4WFVIOXNQRl9uN2czT0RiVE8wamNWM0hBTUpYZFU?oc=5",
-      "summary": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions Detroit Free Press",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Detroit Free Press",
-      "publisher_url": "https://www.freep.com",
-      "country": "US",
-      "published_at": "2026-12-18T19:13:05Z",
-      "lang": "en",
-      "t": "全球护理协会联盟在联合国护理协会治理讨论中的高级护理代表-底特律自由新闻",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "Bergen Record",
-        "Detroit Free Press",
-        "IndyStar",
-        "The Des Moines Register",
-        "The Detroit News"
-      ],
-      "articles": [
-        {
-          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press",
-          "t": "全球护理协会联盟在联合国护理协会治理讨论中的高级护理代表-底特律自由新闻",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWJZeENxak9PWGhVRnkzckdTZXB1ZUNjZW1FaFFEVzRXT2E1bnpXaVM4TFVyU2tUODdkUHpjTURXRV8yUEF5X2FxM1V2a3IyV1RiMUdUNVp6WnR6djFTOTNOWEVQN1RFZmx4YUpaRUY1akhCeThBR3ROal8zQlhWd3V0dVR1d1hiX2JDSDY4WFFoQVJacFR4MVgtTnJlMDZ4TEREd0thMEdpVk04dDRoM19keUdCdGlTVmtwYjV5dy0wbGdmOGpnT1B4WFVIOXNQRl9uN2czT0RiVE8wamNWM0hBTUpYZFU?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.freep.com",
-          "published_at": "2026-12-18T19:13:05Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Detroit Free Press"
-        },
-        {
-          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Bergen Record",
-          "t": "全球护理AI联盟 在联合国护理协会治理讨论中提高护理代表性-卑尔根记录",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeEYwR3hDS2kwMFgxVzVVS3RUOVdpMTJpcl95X096cDhRUHYtV3o1SnJmZ1BvOHk1Q1Q4bHFoUm1nYWZDRmdRVkpYMlRlQmZNeHIwbHRFWHIwVlF3N3FDUkktWlhDdk9BSXlZOE9jUFM0NFRtRGVpLXBhWVluR3ptbDZHU0lUajVvRXRHWTRMZUhyUXZDenVhT3FmYUdlOFd0ZGZnSTFPbHFFeS13X3hETnNTVHJ0SlZ5ZldieDExUW5aUG9nWFlhVzN5aXZqRVNkckYwaDlNUTdySE1fbmFtMnVFdEg1Q1ZOWlVTY2JFQQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.northjersey.com",
-          "published_at": "2026-12-18T19:09:17Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bergen Record"
-        },
-        {
-          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - IndyStar",
-          "t": "全球护理协会联盟在联合国护理协会治理讨论方面的进步代表-IndyStar",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMVRLNUpRRDNGVFJock53aE1uNVNwMER6SVF6UkFiMVNGS2xnVzBtcDQ2dHZYTXZsR2hxOXVnQmFmSW5wQWpkd0dvYVREMzhqRDhVdE9VcWI4ZTdLN1RtZUF0THFvWW9LVGVwWjU0RG91T3JDSDdPQzd4Nnd2Qm5NTVVPYXQxRGRfcEpxVWh3QUs1MEdZZFd6N1hkb1JsQTd6VUFmcXhTcmdTc3JOMm9wS3JGNWkyRHNQVU9Vb2hYNjdnSXUtbHRUYWZVYU9LWVJKcjNxenlGUTUteTk4TUVaSFdlbVg0TlEzejhN?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.indystar.com",
-          "published_at": "2026-12-18T19:08:18Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "IndyStar"
-        },
-        {
-          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - The Detroit News",
-          "t": "全球护理AI联盟在联合国护理管理讨论中提高护理代表性-底特律新闻",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUEg1MndybVN3UzJFaGJDbjJrc2pPMXFkZmlGSUtMQWR3N3RNR0dyVlNJMUtraUh1MDY4R1FUbXJjZFFCMUlsR05OdzFJQ3JSQVdjTjBwSHNYZFZzSVJuM2NvSi1HWHREZE5GX1pCUkZKakxmWk1hTHVJdW5XYWNpWERsZG1GR0JLeVBoMzFDSlVuVm5XM2gzNEk2TEZ0MHNnZndxSENHbl80Y0wtRU82Mkt3V1hCbGZ3NUxpRW5OWUJ2Vkg2ZGpLbWQyeW1XbHI2WW5DcTg0ckFlbmZkdEZCQ1o5aWdWY0VlTnBKQXA5aw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.detroitnews.com",
-          "published_at": "2026-12-18T19:07:10Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Detroit News"
-        },
-        {
-          "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - The Des Moines Register",
-          "t": "全球护理AI联盟 促进护理在联合国AI治理讨论中的代表性 -- -- 得梅因人登记册",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQajM5MWJlRWpVSEg4V3JKNUZyRXVLNkNGZW8yWGF3SUV2MWxIeHVHNzlKWmN6TktiZy13cXJ2VFNCSV91dk1RR0NTYVowUFFETjFxUnhjdjlxRV92SlhnMVNzZkVJUUxiWU5ITDdhVEhoaGE4RE1LNWI0dkpmRFIwMms3Q250UE5tMmU2T0R0UEJLdFBnVEFrMUVaVXVCYkJKcGVpb09RVVA4U0NFUGsxeGYyMHJabkdvcFhSRlh6TkVtc3ZzeHB0d3JWM0N6dUR0a18yT0hjc2RsbzdTUVQyY1BzREcwQnFPTk8tbEl0WEpKd3V1TUpF?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.desmoinesregister.com",
-          "published_at": "2026-12-18T19:06:06Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Des Moines Register"
-        }
-      ],
-      "id": "2026-12-19-79862da80c5a9466c354",
-      "detail_path": "data/events/2026-12-19.json",
-      "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
-      "first_published_at": "2026-12-18T19:06:06Z",
-      "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 6
@@ -854,92 +854,12 @@
       "id": "2026-12-19-acdb0bb2582279d2a524",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:01:36Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-18T21:37:37Z",
       "latest_published_at": "2026-12-19T13:52:17Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 7
-    },
-    {
-      "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HRDhDeG5RTVQ1SUloaDQyTEdlN2xTT1lxUGJZT1B3dHdhaE9JMlFlV20ybHFRc1QxWkpXWVYtcVRPb00wVjZVUnFheE5ESVFqeFpscDJ3?oc=5",
-      "summary": "FAA officials push for AI to take over some duties ABC7 Chicago",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "ABC7 Chicago",
-      "publisher_url": "https://abc7chicago.com",
-      "country": "US",
-      "published_at": "2026-12-19T12:30:25Z",
-      "lang": "en",
-      "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "ABC11 News",
-        "ABC7 Bay Area",
-        "ABC7 Chicago",
-        "ABC7 Los Angeles"
-      ],
-      "articles": [
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
-          "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HRDhDeG5RTVQ1SUloaDQyTEdlN2xTT1lxUGJZT1B3dHdhaE9JMlFlV20ybHFRc1QxWkpXWVYtcVRPb00wVjZVUnFheE5ESVFqeFpscDJ3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc7chicago.com",
-          "published_at": "2026-12-19T12:30:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 Chicago"
-        },
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC7 Los Angeles",
-          "t": "ABC7 洛杉矶",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnlGM0poOFFTRlRJbi1ZVnExRnNfV3hhb2kwc0xBNkR6NFBuNGc0VnYwRXBEZXp0T1VNYWlManduLW8xRFlRVjdIdFE3SVFyMldzTzVPUzg0TWsxdTBEcTNaSFU2UkZoNEptTjRCWEdYMF9QZFFfTTFEOHpwcWxHaGRDeHpRSHQ3S0N1cA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc7.com",
-          "published_at": "2026-12-19T12:18:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 Los Angeles"
-        },
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC11 News",
-          "t": "FAA官员推动AI接手一些职责-ABC11新闻.",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTJUeUtpZjdFbk80SXYtblQzaC1uMXFYbXpJUXBndHpqT3QtMGhpWXExVXpQam0wX05oUURDTENmdXFGV2tTUkVTTHFseVFTUGpiTFpXZVoxeE5JMUd2TE9Vb2lrS0J1SEpWZlR2Wnc2OTYyQ092NnFaNy1BTmdkdnVLcGQteDVmUml2Zkxn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc11.com",
-          "published_at": "2026-12-19T12:18:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC11 News"
-        },
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC7 Bay Area",
-          "t": "ABC7 湾区",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmRuN2M2ZE9xT3plYWhKOG5ndGhJTHlyT0YyZ0VJMFFfT3NoNWxNVXRvWjQyeTBxc3RvbWJ0VWg4TmV2WTVXcE0zYUxQYXBjdFAxY0o0YkwzNG9TbzJqd2hOZFBHTDJnbDRZLWZRczUzN1ZwaWlkZ1pWUGRLMXVCNG5jeF9kZnJPUUF4SzF3WkpPdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc7news.com",
-          "published_at": "2026-12-19T12:18:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 Bay Area"
-        }
-      ],
-      "id": "2026-12-20-a899163dc6049d2c8355",
-      "detail_path": "data/events/2026-12-20.json",
-      "first_seen_at": "2026-12-19T18:46:11Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
-      "first_published_at": "2026-12-19T12:18:07Z",
-      "latest_published_at": "2026-12-19T12:30:25Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 8
     },
     {
       "title": "电影《复仇者联盟5》内地票房破6亿 - Sohu",
@@ -1013,12 +933,12 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "2026贺岁档总票房破13亿 - 新浪财经",
@@ -1104,12 +1024,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网客户端",
@@ -1171,12 +1091,12 @@
       "id": "2026-12-20-ef623de7cf55c9e43a70",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:46:33Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T13:18:10Z",
       "latest_published_at": "2026-12-19T13:39:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
@@ -1262,12 +1182,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 中国经济网",
@@ -1329,12 +1249,12 @@
       "id": "2026-12-20-0fb1bd402d97aac2395d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:16:25Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T11:36:53Z",
       "latest_published_at": "2026-12-19T12:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "今年11月全社会用电量同比增长4.3% - 新华网客户端",
@@ -1396,12 +1316,12 @@
       "id": "2026-12-20-eb74f88c6c730b60e8e3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T16:01:36Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T07:13:58Z",
       "latest_published_at": "2026-12-19T10:24:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence - Yahoo Sports",
@@ -1463,12 +1383,12 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "Study finds sharp variations in cancer diagnoses across Indian states - Free Press Kashmir",
@@ -1530,12 +1450,12 @@
       "id": "2026-12-19-3b00b6b8b5cbfff847b5",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T15:46:24Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-18T20:49:00Z",
       "latest_published_at": "2026-12-19T09:49:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - FOX40",
@@ -1597,12 +1517,12 @@
       "id": "2026-12-20-995bcd08a7a710676447",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T19:01:41Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-19T02:11:31Z",
       "latest_published_at": "2026-12-19T07:11:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
@@ -1664,12 +1584,12 @@
       "id": "2026-12-19-19fe60349fb7fc1ab51f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T07:31:20Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-18T23:38:06Z",
       "latest_published_at": "2026-12-19T05:48:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 观察者网",
@@ -1731,12 +1651,12 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T06:48:53Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - NEWS10 ABC",
@@ -1858,11 +1778,78 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T02:02:55Z",
       "total_article_count": 8,
       "total_source_count": 8,
+      "rank": 19
+    },
+    {
+      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2R0a1JGcEdLTHRqZms4X2JEWDlISWhISlhPU3lWajhqam1nQ2VUTXVFbGtSZWl6cExoYXd0SC1WdzE3bVNROUF5bEd3bldranFEVGQ3dlZVRkRKVWFha3pqQ3lpZ01XZk5CQTNjTlA5cjFrNWI1UVltRkRjNm8teXl4c21pWHNGd29od3Z0NW9CY05nRHAwRnV3?oc=5",
+      "summary": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 新华网 江淮召回 2.5 万辆尊界 凤凰网汽车 央视披露“尊界V800事件”调查过程细节，中国汽车工业协会最新发声 新浪财经 尊界启动召回 汽车之家 《人民日报》评尊界事件：可成中国汽车向上支点 正视问题而非抹黑民族工业、相关企业 驱动之家",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-19T01:58:32Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "央视网",
+        "新华网",
+        "重庆日报"
+      ],
+      "articles": [
+        {
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2R0a1JGcEdLTHRqZms4X2JEWDlISWhISlhPU3lWajhqam1nQ2VUTXVFbGtSZWl6cExoYXd0SC1WdzE3bVNROUF5bEd3bldranFEVGQ3dlZVRkRKVWFha3pqQ3lpZ01XZk5CQTNjTlA5cjFrNWI1UVltRkRjNm8teXl4c21pWHNGd29od3Z0NW9CY05nRHAwRnV3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-19T01:58:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05ZldTb09rMHVnNmlNV01wd2Zkb3p4dUhENVhSMXcyUU1ZUGU2THJScE9OTTlKTlhSUnU3bUNrdkxOR2tyNl9jcEt1ZDBOeUxYWkxxTV8xQjVoclY0TW4zSkI4NFFyRWlyOS1YLTdzWktMU09OX2Y4Qg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-19T01:54:04Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        },
+        {
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 重庆日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lM21rSTR3NTJFcXR5MnhRWmhCdUZ5TEJTYWFIV0JqbEVoZHp3STVKX1U4Zy1kNXByWWhTN2gwN1lLSXpTcXVOaFc0WENjSDM5bkdsWVJaUFlGYkJObTBoXw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cqrb.cn",
+          "published_at": "2026-12-19T01:46:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "重庆日报"
+        }
+      ],
+      "id": "2026-12-19-de4388aca4386d41fe6d",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-19T03:46:23Z",
+      "last_ranked_at": "2026-12-19T19:16:26Z",
+      "first_published_at": "2026-12-19T01:46:10Z",
+      "latest_published_at": "2026-12-19T01:58:32Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
       "rank": 20
     }
   ]
