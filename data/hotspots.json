@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:31:43Z",
+  "updated_at": "2026-12-19T03:46:23Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -219,7 +219,7 @@
       "id": "2026-12-18-803c18984698668c8e5e",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T10:31:18Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T09:00:00Z",
       "latest_published_at": "2026-12-18T09:00:00Z",
       "total_article_count": 15,
@@ -351,7 +351,7 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
       "total_article_count": 8,
@@ -469,7 +469,7 @@
       "id": "2026-12-18-438a4ed6c0e8c38f89c4",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T13:16:15Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-17T20:46:55Z",
       "latest_published_at": "2026-12-19T02:56:32Z",
       "total_article_count": 7,
@@ -575,12 +575,117 @@
       "id": "2026-12-18-8fe3a6dc943788b6daf3",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T05:46:13Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T05:01:06Z",
       "latest_published_at": "2026-12-18T07:25:27Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 4
+    },
+    {
+      "title": "《国家人形机器人产业标准体系建设指南（2026版）》印发 - 人民网财经",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wRlNyRW1JZHZpVy1MWlVUeGVwSEN0U2E5MXN3enl6azk1RkxBWjdfeEJyZ0xobGp0b3ozWlJZbWpYREpkdFBRMjhKUDY5QmJZQTFDai04V290OUpvRTY4bEpwVWZmX2liVk5VZHhB?oc=5",
+      "summary": "《国家人形机器人产业标准体系建设指南（2026版）》印发 人民网财经 九部门发布人形机器人产业标准体系建设指南 新华网 【风口研报】9部门联合印发产业标准! 行业再迎密集催化 人形机器人商业化加速落地 新浪财经 工信部等九部门，印发重要文件 凤凰网 界面晚报| 中央农村工作会议再提稳妥有序推进二轮延包试点；九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 Jiemian.com",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网财经",
+      "publisher_url": "http://finance.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-19T00:22:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 5,
+      "article_count": 6,
+      "sources": [
+        "21财经",
+        "东方财富",
+        "人民网财经",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "《国家人形机器人产业标准体系建设指南（2026版）》印发 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wRlNyRW1JZHZpVy1MWlVUeGVwSEN0U2E5MXN3enl6azk1RkxBWjdfeEJyZ0xobGp0b3ozWlJZbWpYREpkdFBRMjhKUDY5QmJZQTFDai04V290OUpvRTY4bEpwVWZmX2liVk5VZHhB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-19T00:22:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "《国家人形机器人产业标准体系建设指南（2026版）》专题座谈会在京举办 - 21财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzVyMm1jS1pXcUJ2c05KWDkxejFoTGZmRGtvdGV6NHY3UFMzQTJWZ1BUSEgwWjRKZW1UMEVGMUNWb01iY3lGVV82S29SUlpMNWxUZGpDbzhhMGItRTZHSmFfT2pWRkxBS3RlNzlzbkZrdWEzT1FZR1RaTkgwdEd3QXE1WVlzWm5Jdl9Xeg?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://m.21jingji.com",
+          "published_at": "2026-12-18T15:07:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "21财经"
+        },
+        {
+          "title": "九部门发布人形机器人产业标准体系建设指南 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16REpOMXdGQ3EwUDNBdTNLZ3FobFZIVUQ0aGJWczA0T1JqVzVua2NkWUxHUFJORVctenFyaXo4bWxlbzFMTFZSZDBUb0FwTndkREdMMUZFcEw4MlBwb0MyTllfQzJkVGs1T0lTMFRn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-18T08:51:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "九部门发布人形机器人产业标准体系建设指南 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQU1vLUJnUEtKRTA5Y29sNzRRVzJVNEpzRDJSWGoydmh5dkI2bHV5WWFrbXBJTXVUdWtFUUhVZkZWeVJMSHZBYzgzRGJvZ09ZdnVVQ3BMMDRnUHRIVXFTMnV3bmNCRnBhRUZvcTduY0R5WFRmWmdXem9NZEJPV0w1S1lKSm16TEI0alVjeU94aDBVZTlGaGZuMWhR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-18T08:42:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "九部门发布人形机器人产业标准体系建设指南 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53ZndBYTJRZXJvSGRrQ09FUnQ5d0Z6djRHS2JURVFMekUxb0p1bnhfUW00cDB5NmpmTGh6T0N6UmkzT2lGaHB6c2FvVWg1VDJDc1diM28xRkUzSzRaZzR1U3BmNFBmX2VqOGFaV1pMbDFMZU9SWGJGNU5aaFdBQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-18T08:34:50Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        },
+        {
+          "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yVkctdUJjS3NBMUw5QUZTb1Y3Q04tNjVYV1VmSDkyR1NUZ0NlYm5SaDYxTGw2dFdhVzA1R0RERGJUd3dpRWoxdS16Z2ZSRkFRRnBaX0ZBOVpHSGg3Smg5bg?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://wap.eastmoney.com",
+          "published_at": "2026-12-18T03:50:22Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富"
+        }
+      ],
+      "id": "2026-12-18-b7ddd0ef902ecb67d6d4",
+      "detail_path": "data/events/2026-12-18.json",
+      "first_seen_at": "2026-12-18T09:16:27Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
+      "first_published_at": "2026-12-18T03:50:22Z",
+      "latest_published_at": "2026-12-19T00:22:00Z",
+      "total_article_count": 6,
+      "total_source_count": 5,
+      "rank": 5
     },
     {
       "title": "Major U.S. Retailers Pull AI Toys After Consumer Tests Yield Sex Talk and Dangerous Advice - Broadband Breakfast",
@@ -680,12 +785,12 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-18T20:41:38Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press",
@@ -773,12 +878,12 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Northstar Journey Business Institute Rolls Out Expanded AI Quantitative Research and Financial Literacy Programs - The Detroit News",
@@ -866,12 +971,12 @@
       "id": "2026-12-18-1b4f908e59c570651cc4",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:31:40Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T09:52:02Z",
       "latest_published_at": "2026-12-18T10:02:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Virtus Artificial Intelligence & Technology Opportunities Fund Announces Special Year-End Distribution and Discloses Sources of Distribution – Section 19(a) Notice - 01net",
@@ -946,12 +1051,12 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "多部门增加调拨5万件中央救灾物资，支持皖鄂湘低温雨雪冰冻救灾救助工作 - 京报网",
@@ -1026,12 +1131,12 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Floating data center will operate off Norway to show how offshore wind could power AI - ABC News - Breaking News, Latest News and Videos",
@@ -1106,12 +1211,12 @@
       "id": "2026-12-18-65cb2a869bb5031a2275",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:46:35Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T14:02:00Z",
       "latest_published_at": "2026-12-18T14:36:11Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》 - 中华人民共和国最高人民法院",
@@ -1186,12 +1291,12 @@
       "id": "2026-12-18-e4e421acdf4919edc9d8",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T12:01:38Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T10:02:29Z",
       "latest_published_at": "2026-12-18T10:29:16Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "依法严惩“保护伞”“关系网” 5件涉黑恶案件宣判 - 中国日报网",
@@ -1266,12 +1371,12 @@
       "id": "2026-12-18-83f143be39a2f51d548c",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T08:16:17Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T05:12:00Z",
       "latest_published_at": "2026-12-18T06:21:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "美国国务院因“潜在安全事件”下线部分系统 - 上观新闻",
@@ -1346,12 +1451,12 @@
       "id": "2026-12-18-7b0e36a6abcf7f0783fc",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T06:16:08Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T04:37:50Z",
       "latest_published_at": "2026-12-18T04:49:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Second Google engineer resigns publicly amid AI concerns - ABC News - Breaking News, Latest News and Videos",
@@ -1413,17 +1518,17 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T02:52:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzBfUXN2bmtpVHdyVFc4NW1qTGNPNWp6Vk9vQ2JIQ0FFQTlvYWhIYmw5YmJQMGRlRk05VUdadTZ5MWpXaUtVcWVvRVhVSnpsMnFhemJZNElGQkhFUVkyVjBMeEdPNWRxcXl3MkVVY2V3dFFYVEJUSVgtT3htUjlkYTBqYW1jdmMtaUFN?oc=5",
-      "summary": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 新浪财经 中国取消『沙丘3』试映 据称男主角服装灵感来自达赖喇嘛 RFI 至少还能饱眼福 驱动之家 《沙丘3》点映突然取消，网传内地公映悬了 凤凰网 中国影博：《沙丘3》超前点映场次取消 原因待官方说明 中华网",
+      "summary": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 新浪财经 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新浪财经",
@@ -1480,12 +1585,79 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T02:41:06Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
+    },
+    {
+      "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2R0a1JGcEdLTHRqZms4X2JEWDlISWhISlhPU3lWajhqam1nQ2VUTXVFbGtSZWl6cExoYXd0SC1WdzE3bVNROUF5bEd3bldranFEVGQ3dlZVRkRKVWFha3pqQ3lpZ01XZk5CQTNjTlA5cjFrNWI1UVltRkRjNm8teXl4c21pWHNGd29od3Z0NW9CY05nRHAwRnV3?oc=5",
+      "summary": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 新华网 江淮召回 2.5 万辆尊界 凤凰网汽车 央视披露“尊界V800事件”调查过程细节，中国汽车工业协会最新发声 新浪财经 尊界启动召回 汽车之家 《人民日报》评尊界事件：可成中国汽车向上支点 正视问题而非抹黑民族工业、相关企业 驱动之家",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-19T01:58:32Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "央视网",
+        "新华网",
+        "重庆日报"
+      ],
+      "articles": [
+        {
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2R0a1JGcEdLTHRqZms4X2JEWDlISWhISlhPU3lWajhqam1nQ2VUTXVFbGtSZWl6cExoYXd0SC1WdzE3bVNROUF5bEd3bldranFEVGQ3dlZVRkRKVWFha3pqQ3lpZ01XZk5CQTNjTlA5cjFrNWI1UVltRkRjNm8teXl4c21pWHNGd29od3Z0NW9CY05nRHAwRnV3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-19T01:58:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05ZldTb09rMHVnNmlNV01wd2Zkb3p4dUhENVhSMXcyUU1ZUGU2THJScE9OTTlKTlhSUnU3bUNrdkxOR2tyNl9jcEt1ZDBOeUxYWkxxTV8xQjVoclY0TW4zSkI4NFFyRWlyOS1YLTdzWktMU09OX2Y4Qg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-19T01:54:04Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        },
+        {
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 重庆日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lM21rSTR3NTJFcXR5MnhRWmhCdUZ5TEJTYWFIV0JqbEVoZHp3STVKX1U4Zy1kNXByWWhTN2gwN1lLSXpTcXVOaFc0WENjSDM5bkdsWVJaUFlGYkJObTBoXw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.cqrb.cn",
+          "published_at": "2026-12-19T01:46:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "重庆日报"
+        }
+      ],
+      "id": "2026-12-19-de4388aca4386d41fe6d",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-19T03:46:23Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
+      "first_published_at": "2026-12-19T01:46:10Z",
+      "latest_published_at": "2026-12-19T01:58:32Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     },
     {
       "title": "美联邦法院判处美医保巨头高管被害案凶手35年零5个月监禁 - 央广网",
@@ -1547,12 +1719,12 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
     },
     {
       "title": "伦敦股市18日上涨 - 东方财富",
@@ -1614,12 +1786,12 @@
       "id": "2026-12-19-de38620b3ae40643657c",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:44:48Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T21:36:36Z",
       "latest_published_at": "2026-12-19T01:10:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     {
       "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人 - 同花顺财经",
@@ -1681,143 +1853,9 @@
       "id": "2026-12-19-6bafbd96853ed53a5ceb",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:45:45Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T03:46:23Z",
       "first_published_at": "2026-12-18T16:59:12Z",
       "latest_published_at": "2026-12-18T20:55:35Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
-    },
-    {
-      "title": "我国成功发射遥感五十号05星 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaS244dmdNQWo4TEdRdFRTVjByekt5ZG0xUUoxNWMzby1KcjVzV2d0c1hoQjJPaThfb01POGd1a1pfZ0JCMWNab09zRUxKX2NlaldCV0UzRlpMcVBkdGc?oc=5",
-      "summary": "我国成功发射遥感五十号05星 同花顺财经 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "同花顺财经",
-      "publisher_url": "https://m.10jqka.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-18T17:55:49Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "同花顺财经",
-        "新华网",
-        "财联社"
-      ],
-      "articles": [
-        {
-          "title": "我国成功发射遥感五十号05星 - 同花顺财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaS244dmdNQWo4TEdRdFRTVjByekt5ZG0xUUoxNWMzby1KcjVzV2d0c1hoQjJPaThfb01POGd1a1pfZ0JCMWNab09zRUxKX2NlaldCV0UzRlpMcVBkdGc?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.10jqka.com.cn",
-          "published_at": "2026-12-18T17:55:49Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "同花顺财经"
-        },
-        {
-          "title": "我国成功发射遥感五十号05星 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MMU9pOFRSUWZqelQ2b19iTERxc1hHbnJ1OTR1ZTN1QWpHcGRmeGJnRUstbEo0U0ZvcnZRVkRlNkRqOHZDQlRTQVROY0FwTlU3S2tmMFNuRHV1dzZfNUswT3BGMTIzempPMGhGb1BsWnhmOE9uYjQ2bEM4RE92eDg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.xinhuanet.com",
-          "published_at": "2026-12-18T17:46:27Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "01:45:46【我国成功发射遥感五十号05星】 - 财联社",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RTFlVbWp4cUdNenZ4YWo5X2Y0Mkh4YktLWlR4MWtXVW9QVHNLWTA4QXI3MEFUMlAxXzRNcDRYRGU2aTV5Ym5GLQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.cls.cn",
-          "published_at": "2026-12-18T17:12:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "财联社"
-        }
-      ],
-      "id": "2026-12-19-01cdfcb03307a0efd4b1",
-      "detail_path": "data/events/2026-12-19.json",
-      "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
-      "first_published_at": "2026-12-18T17:12:00Z",
-      "latest_published_at": "2026-12-18T17:55:49Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - 京报网",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aLV9qZmJZemhRRHFSdkIyZDMxZVdsb1lhMTR1emV2OTY0VUxkMFNIaHJwNk11OEI2cVJ0eWdFNnFrcGRWYlh2Yi0xTVJTODJZLTAyYmYweEdKaXNHZHc?oc=5",
-      "summary": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 京报网 日本北海道发生7.2级地震 凤凰网 北海道附近海域地震 直播画面晃动 考验日本灾害应对能力 中华网 千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震 新京报 日本今年已震2710 次，7.2 级之夜，最惨的竟是天花板|中国地震台网|日本气象厅|日本地震|震度 5 强|7.2 级_新浪新闻 手机新浪网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "京报网",
-      "publisher_url": "https://news.bjd.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-18T16:01:09Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Sohu",
-        "京报网",
-        "央广网"
-      ],
-      "articles": [
-        {
-          "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - 京报网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aLV9qZmJZemhRRHFSdkIyZDMxZVdsb1lhMTR1emV2OTY0VUxkMFNIaHJwNk11OEI2cVJ0eWdFNnFrcGRWYlh2Yi0xTVJTODJZLTAyYmYweEdKaXNHZHc?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.bjd.com.cn",
-          "published_at": "2026-12-18T16:01:09Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "京报网"
-        },
-        {
-          "title": "千岛群岛附近海域发生7.0级地震 俄罗斯发布海啸警报 - 央广网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZ2YtaVdZWkhBemtDczQ1Y0N6RTVUNDh6cG0ybEpwQ29YejIzRGNsRzRrUHNsY0ZhWVZZSFRSZEtKTUtZeHdVeVRVWTgzeU5mQm9MVVFRRGdhRWlzb0tuMlV3b1R5T2NN?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.cnr.cn",
-          "published_at": "2026-12-18T15:55:23Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "央广网"
-        },
-        {
-          "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2tfM3lvTXZlSkdHTzRIRkU2RjE2YzZoTkNYcldjbDNyX3UzX0JhVW02Z1llTy1JYkpqMC1kUFpoYnRjTlhXSEMwc09BQ2xfYUluYWRBNlAtM1UtZDMzUVM0Z05IQXJKem9EQXZJU1VQX3ZqaFZqRk1XV1hobkl4RVZ1ZEVidk9F?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-18T15:48:35Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        }
-      ],
-      "id": "2026-12-19-d78eca5939637817a49b",
-      "detail_path": "data/events/2026-12-19.json",
-      "first_seen_at": "2026-12-18T19:16:25Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
-      "first_published_at": "2026-12-18T15:48:35Z",
-      "latest_published_at": "2026-12-18T16:01:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
