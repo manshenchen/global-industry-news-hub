@@ -62,13 +62,80 @@
       "id": "2026-12-20-eb74f88c6c730b60e8e3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T16:01:36Z",
-      "last_ranked_at": "2026-12-19T17:01:51Z",
+      "last_ranked_at": "2026-12-19T17:16:25Z",
       "first_published_at": "2026-12-19T07:13:58Z",
       "latest_published_at": "2026-12-19T10:24:28Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 12
+    },
+    "2026-12-20-0fb1bd402d97aac2395d": {
+      "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wT1BSalJQMmRld3Vsa2J4LXZhc3Jpa2hmd3g5RXhNUlBXSXM2YTlhZEE2aHFLanAxTEdJSG8xQ3hSSVJvNWZXc3VLbzRxQjN6dkpNckRwZXJuUncyRFBjT0dfRQ?oc=5",
+      "summary": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 中国经济网 伊朗称又一艘油轮在霍尔木兹海峡以东海域触雷 手机新浪网 “数量堪比海中鱼群”！伊朗首次展示霍尔木兹海峡水雷 凤凰网 伊朗：两艘由美军战斗机掩护的油轮爆炸 Sohu 油轮运费暴跌可能刚刚拉开序幕 雪球",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国经济网",
+      "publisher_url": "http://intl.ce.cn",
+      "country": "CN",
+      "published_at": "2026-12-19T12:12:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国经济网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wT1BSalJQMmRld3Vsa2J4LXZhc3Jpa2hmd3g5RXhNUlBXSXM2YTlhZEE2aHFLanAxTEdJSG8xQ3hSSVJvNWZXc3VLbzRxQjN6dkpNckRwZXJuUncyRFBjT0dfRQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://intl.ce.cn",
+          "published_at": "2026-12-19T12:12:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国经济网"
+        },
+        {
+          "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUt0cnN3X1ZVN24tZHZWeTdIenh3V3ZzQUtCZnJiaThBVVcxdjFwQ0tkZ3RSWjJtN3NaWTdscG1hV3NnaWZwQURDY19NTzNuQ3pKLVpYODdOWVJjd2lGQzVoTl83STFRMVRHTXliU1hxdllPamZ5aEFBOEVtdEVEdEdodVBBaW1RTXU3TFNFOWVwSFNpS1FUcktn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-19T11:44:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5VTBNWGtmNlpxQm1aZkFHVks2QUFjWFBSRzlSSjJveGR1THJGMEtlQVdxOERLRFgyUHNyY3d6QXJXNmhwNzg3TVhyXzZkYjdldEt5d3p2QnFfNm1tQmdjY2JESnBfZmlsMGpxQ0QtNkRrOUFGdDNzM0hQam1iNUU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-19T11:36:53Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-20-0fb1bd402d97aac2395d",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-19T17:16:25Z",
+      "last_ranked_at": "2026-12-19T17:16:25Z",
+      "first_published_at": "2026-12-19T11:36:53Z",
+      "latest_published_at": "2026-12-19T12:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 11
     }
   },
-  "updated_at": "2026-12-19T17:01:51Z"
+  "updated_at": "2026-12-19T17:16:25Z"
 }
