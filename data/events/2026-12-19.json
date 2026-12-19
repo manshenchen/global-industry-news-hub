@@ -222,7 +222,7 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
@@ -382,12 +382,12 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-19-39cd3e788e58a26962c0": {
       "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying US-China Tech Race and Nvidia’s Scandal - U.S. News & World Report",
@@ -542,12 +542,12 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 4
     },
     "2026-12-19-47a965c15b6715883add": {
       "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - IndyStar",
@@ -561,8 +561,8 @@
       "published_at": "2026-12-18T21:53:05Z",
       "lang": "en",
       "t": "从绘图板到人工智能:近百年设计未来-IndyStar",
-      "source_count": 11,
-      "article_count": 11,
+      "source_count": 12,
+      "article_count": 12,
       "sources": [
         "azcentral.com and The Arizona Republic",
         "Cincinnati Enquirer",
@@ -574,7 +574,8 @@
         "Knoxville News Sentinel",
         "Savannah Morning News",
         "The Courier-Journal",
-        "The Jackson Sun"
+        "The Jackson Sun",
+        "York Daily Record"
       ],
       "articles": [
         {
@@ -636,6 +637,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Knoxville News Sentinel"
+        },
+        {
+          "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - York Daily Record",
+          "t": "从绘图板到人工智能:设计未来近100年-纽约每日纪录",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazNxcDRYSDVNanhGcEp6d0tLY2F6R0t0RXZqUmtIX1JxbW4tbEhBb29SQVVDVWhXcGFRWlFoY2oxZjVkc1VGNGg2T1p1Mk5VbWcwSmRiN09uTldYbkM5dHl0RDVFTXlGZmtjMm1NdFhpRnRibUM2Qzc1OW1pQzJualFnQkRUTElqNDU3WVFpa1g3ZUtLMW8xWmJ4LVE2Z3ZIVmdidjZwalNGLUJGMVhoWGpocm5VamhFRmk3alY1WlJMMHotMTFmcHVhcXY1QzY2?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ydr.com",
+          "published_at": "2026-12-18T21:40:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "York Daily Record"
         },
         {
           "title": "From Drawing Boards to Artificial Intelligence: Nearly 100 Years of Designing the Future - The Jackson Sun",
@@ -713,11 +726,11 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
-      "total_article_count": 11,
-      "total_source_count": 11,
+      "total_article_count": 12,
+      "total_source_count": 12,
       "rank": 1
     },
     "2026-12-19-acdb0bb2582279d2a524": {
@@ -806,12 +819,12 @@
       "id": "2026-12-19-acdb0bb2582279d2a524",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:01:36Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T21:37:37Z",
       "latest_published_at": "2026-12-19T13:52:17Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     "2026-12-19-6bafbd96853ed53a5ceb": {
       "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人 - 新京报",
@@ -886,7 +899,7 @@
       "id": "2026-12-19-6bafbd96853ed53a5ceb",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:45:45Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T16:59:12Z",
       "latest_published_at": "2026-12-18T23:10:00Z",
       "total_article_count": 4,
@@ -966,7 +979,7 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 4,
@@ -1033,12 +1046,12 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-19-de38620b3ae40643657c": {
       "title": "伦敦股市18日上涨 - 东方财富",
@@ -1100,12 +1113,12 @@
       "id": "2026-12-19-de38620b3ae40643657c",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:44:48Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T21:36:36Z",
       "latest_published_at": "2026-12-19T01:10:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-19-d49f3bd4fab031434f90": {
       "title": "Second Google engineer resigns publicly amid AI concerns - NBC New York",
@@ -1232,7 +1245,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T07:39:32Z",
       "total_article_count": 8,
@@ -1299,12 +1312,12 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T06:48:53Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-19-de4388aca4386d41fe6d": {
       "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
@@ -1366,12 +1379,12 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-19-8462875b074c3bef9a3f": {
       "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports - Forth.News",
@@ -1458,12 +1471,12 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-19T05:18:58Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
       "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑 - 张家口新闻",
@@ -1698,7 +1711,7 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T06:05:40Z",
       "total_article_count": 6,
@@ -1765,12 +1778,12 @@
       "id": "2026-12-19-19fe60349fb7fc1ab51f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T07:31:20Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T23:38:06Z",
       "latest_published_at": "2026-12-19T05:48:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-19-9577572da4f23f48e742": {
       "title": "电影《复仇者联盟5》内地票房破6亿 - Sohu",
@@ -1844,12 +1857,12 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-19-ac0b436437023ce98dd0": {
       "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence - Yahoo Sports",
@@ -1911,12 +1924,12 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-19-cd50890dab8179858923": {
       "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
@@ -1991,12 +2004,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:25:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 7
     },
     "2026-12-19-06bf4418c9e478b149aa": {
       "title": "2026年贺岁档总票房破13亿元 - 同花顺财经",
@@ -2058,13 +2071,13 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:16:18Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T13:44:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     }
   },
-  "updated_at": "2026-12-19T14:01:38Z"
+  "updated_at": "2026-12-19T14:16:18Z"
 }
