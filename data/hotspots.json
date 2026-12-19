@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:46:28Z",
+  "updated_at": "2026-12-19T14:01:38Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -167,7 +167,7 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
       "total_article_count": 11,
@@ -299,7 +299,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T07:39:32Z",
       "total_article_count": 8,
@@ -405,7 +405,7 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T06:05:40Z",
       "total_article_count": 6,
@@ -535,7 +535,7 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T02:02:55Z",
       "total_article_count": 8,
@@ -628,7 +628,7 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 5,
@@ -721,12 +721,105 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 6
+    },
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "link": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "France 24 English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "FR",
+      "published_at": "2026-12-19T13:52:17Z",
+      "lang": "en",
+      "t": "Luigi Mangione因杀害健康保险总裁被判处35年徒刑",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Al Jazeera English",
+        "BBC",
+        "France 24 English",
+        "© Steven Hirsch, Pool New York Post"
+      ],
+      "articles": [
+        {
+          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "t": "Luigi Mangione因杀害健康保险总裁被判处35年徒刑",
+          "link": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-19T13:52:17Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "t": "路易吉·曼吉奥内因杀害保健首席执行官被判35年以上徒刑",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "publisher_url": "",
+          "published_at": "2026-12-18T23:54:54Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+          "t": "Luigi Mangione因杀害联合保健总裁被判处35年徒刑",
+          "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-18T21:45:18Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+          "t": "路易吉·曼吉奥内在健康主管杀人后被判处35年以上徒刑",
+          "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-18T21:38:49Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+          "t": "Luigi Mangione因杀害保健主管被判35年徒刑",
+          "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+          "source": "France 24 English",
+          "publisher_url": "https://s.france24.com/media/display/dd7073ca-fb02-11f1-a61c-b345180e84f4/w:1024/p:16x9/AP26344559778486-1.jpg",
+          "published_at": "2026-12-18T21:37:37Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "© Steven Hirsch, Pool New York Post"
+        }
+      ],
+      "id": "2026-12-19-acdb0bb2582279d2a524",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-18T23:01:36Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "first_published_at": "2026-12-18T21:37:37Z",
+      "latest_published_at": "2026-12-19T13:52:17Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     },
     {
       "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
@@ -801,12 +894,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:25:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports - Forth.News",
@@ -893,12 +986,12 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-19T05:18:58Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人 - 新京报",
@@ -973,12 +1066,12 @@
       "id": "2026-12-19-6bafbd96853ed53a5ceb",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T23:45:45Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T16:59:12Z",
       "latest_published_at": "2026-12-18T23:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "我国成功发射遥感五十号05星 - 同花顺财经",
@@ -1053,12 +1146,12 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "多部门增加调拨5万件中央救灾物资，支持皖鄂湘低温雨雪冰冻救灾救助工作 - 京报网",
@@ -1133,12 +1226,12 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Floating data center will operate off Norway to show how offshore wind could power AI - ABC News - Breaking News, Latest News and Videos",
@@ -1213,12 +1306,12 @@
       "id": "2026-12-18-65cb2a869bb5031a2275",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:46:35Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T14:02:00Z",
       "latest_published_at": "2026-12-18T14:36:11Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "电影《复仇者联盟5》内地票房破6亿 - Sohu",
@@ -1292,12 +1385,79 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
+    },
+    {
+      "title": "2026年贺岁档总票房破13亿元 - 同花顺财经",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1R21HSmhYTGZJYnpFdl9qbDlDMXZtYXR0aURESmJoZllqaU5pLV9Sc3lQbWo0MUk2bE5SYW5PdW1OMklBVHdqTFZQbmtZZ2R6bkVZZzNpeVpyNXgzNHc?oc=5",
+      "summary": "2026年贺岁档总票房破13亿元 同花顺财经 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "同花顺财经",
+      "publisher_url": "https://m.10jqka.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-19T13:44:02Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东方财富",
+        "同花顺财经",
+        "新浪新闻_手机新浪网"
+      ],
+      "articles": [
+        {
+          "title": "2026年贺岁档总票房破13亿元 - 同花顺财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1R21HSmhYTGZJYnpFdl9qbDlDMXZtYXR0aURESmJoZllqaU5pLV9Sc3lQbWo0MUk2bE5SYW5PdW1OMklBVHdqTFZQbmtZZ2R6bkVZZzNpeVpyNXgzNHc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.10jqka.com.cn",
+          "published_at": "2026-12-19T13:44:02Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "同花顺财经"
+        },
+        {
+          "title": "2026贺岁档总票房破12亿 - 新浪新闻_手机新浪网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2hYVVZQMnp6eE1QYzd2TGdYd1hoZ3k3dzBTSGVOVWpJWThFcWc2SHlnc2FseE9LN3R1RkZRY3dENjVZU0FXc29Kc3lHV21NOTlLVDg1U25FTWwtRnRaNW1EYkZaWjRpVF96RFRUUnNMV01LS3hhUXJLU1A5LXBOS3dPcw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.sina.cn",
+          "published_at": "2026-12-19T05:47:54Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新浪新闻_手机新浪网"
+        },
+        {
+          "title": "2026贺岁档总票房破12亿元 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RQkNHZlVnRFAtczlSRkVSMHFvVnBRVlJyQXRYbnlJc0VuV1NaLWhPWXdEVHNhLXQ4TGdPbEh2OUlRWVFiLVZWS1k3TWc3eFhjcnBILVNBRXJLdXltX3pZSw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://wap.eastmoney.com",
+          "published_at": "2026-12-19T05:38:22Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富"
+        }
+      ],
+      "id": "2026-12-19-06bf4418c9e478b149aa",
+      "detail_path": "data/events/2026-12-19.json",
+      "first_seen_at": "2026-12-19T14:01:38Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
+      "first_published_at": "2026-12-19T05:38:22Z",
+      "latest_published_at": "2026-12-19T13:44:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
     },
     {
       "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence - Yahoo Sports",
@@ -1359,12 +1519,12 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 16
     },
     {
       "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
@@ -1426,12 +1586,12 @@
       "id": "2026-12-19-19fe60349fb7fc1ab51f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T07:31:20Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T23:38:06Z",
       "latest_published_at": "2026-12-19T05:48:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 观察者网",
@@ -1493,12 +1653,12 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T06:48:53Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
     },
     {
       "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
@@ -1560,12 +1720,12 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     {
       "title": "美联邦法院判处美医保巨头高管被害案凶手35年零5个月监禁 - 央广网",
@@ -1627,193 +1787,11 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
+      "last_ranked_at": "2026-12-19T14:01:38Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
-    },
-    {
-      "title": "伦敦股市18日上涨 - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84X1Q5R0JOMzlTb2Z4WEFZZHhyTjFoTURKMWpYR0dNQ1BUYjFSeUlVWENOdUhfSkEtMi0yT3dHdzhRaWFjWlc4V0JvQmwxQWZYT3NFZ051ODJEa0hUZjR4VDBmTXRzQQ?oc=5",
-      "summary": "伦敦股市18日上涨 东方财富 （图表）欧洲三大股指12月17日全线上涨 Sohu 德国股市上涨；截至收盘DAX 30上涨1.40% 提供者 Investing.com 英为财情 Investing.com 英法德股市升近0.8%至逾1%收市 香港電台 欧洲主要股指集体收涨 德国DAX30指数涨1.53% 东方财富",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "东方财富",
-      "publisher_url": "https://finance.eastmoney.com",
-      "country": "CN",
-      "published_at": "2026-12-19T01:10:16Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "东方财富",
-        "新华网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "伦敦股市18日上涨 - 东方财富",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84X1Q5R0JOMzlTb2Z4WEFZZHhyTjFoTURKMWpYR0dNQ1BUYjFSeUlVWENOdUhfSkEtMi0yT3dHdzhRaWFjWlc4V0JvQmwxQWZYT3NFZ051ODJEa0hUZjR4VDBmTXRzQQ?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://finance.eastmoney.com",
-          "published_at": "2026-12-19T01:10:16Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "东方财富"
-        },
-        {
-          "title": "伦敦股市18日上涨 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXY2eUd6QWtsdUNhSzBBUjRFOHB5aHo5Ylg0bWFjUjJhUFEyelFSM1Ywa282Y3lXQUZraEVlcFM1dFMtQVJidHFpTDFTTDEzMk1yR3djSjBVV0R1eUNxLTVYOGNmbW9PTGxIMXJtRFRpbTJVYkQyQ3k1T0pOblZiUldaQ05wcXR1TktEemxRenNRcXZJRWNnaEpR?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-18T21:43:21Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "伦敦股市18日上涨 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkRxRjN2QnB3VC1WdWIwckJfc1hxWXVyY2lLNHFjX3JuZDJ2NkYyTFNPbmN5SFRtN0VaMExqRkdRNVBJTWJnVDkwaEVkSm1hZVYtcWEzTUluZmdNS25zNzhkU1Q2YURpVXZxRU54UkRSRXpQNGJUZlhJVHFwTGVnSkcwRE9kOUNI?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://www.xinhuanet.com",
-          "published_at": "2026-12-18T21:36:36Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-19-de38620b3ae40643657c",
-      "detail_path": "data/events/2026-12-19.json",
-      "first_seen_at": "2026-12-19T02:44:48Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
-      "first_published_at": "2026-12-18T21:36:36Z",
-      "latest_published_at": "2026-12-19T01:10:16Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "《国家人形机器人产业标准体系建设指南（2026版）》印发 - 人民网财经",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wRlNyRW1JZHZpVy1MWlVUeGVwSEN0U2E5MXN3enl6azk1RkxBWjdfeEJyZ0xobGp0b3ozWlJZbWpYREpkdFBRMjhKUDY5QmJZQTFDai04V290OUpvRTY4bEpwVWZmX2liVk5VZHhB?oc=5",
-      "summary": "《国家人形机器人产业标准体系建设指南（2026版）》印发 人民网财经 九部门发布人形机器人产业标准体系建设指南 新华网 【风口研报】9部门联合印发产业标准! 行业再迎密集催化 人形机器人商业化加速落地 新浪财经 工信部等九部门，印发重要文件 凤凰网 界面晚报| 中央农村工作会议再提稳妥有序推进二轮延包试点；九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 Jiemian.com",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "人民网财经",
-      "publisher_url": "http://finance.people.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-19T00:22:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "21财经",
-        "人民网财经",
-        "证券时报"
-      ],
-      "articles": [
-        {
-          "title": "《国家人形机器人产业标准体系建设指南（2026版）》印发 - 人民网财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wRlNyRW1JZHZpVy1MWlVUeGVwSEN0U2E5MXN3enl6azk1RkxBWjdfeEJyZ0xobGp0b3ozWlJZbWpYREpkdFBRMjhKUDY5QmJZQTFDai04V290OUpvRTY4bEpwVWZmX2liVk5VZHhB?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://finance.people.com.cn",
-          "published_at": "2026-12-19T00:22:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网财经"
-        },
-        {
-          "title": "人形机器人产业标准体系建设指南出炉 - 证券时报",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RQkcwSmkzVmtzVF9LUFltR1M3Qm9IMTUyS3l3TnBRWi1zNHAwZXNmLU9FSVpCdTVwLUh5NC1TS09LNXA4M3hURTNvRkw2dUtGQnpMR2FobXhvLS0y?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.stcn.com",
-          "published_at": "2026-12-18T23:55:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "证券时报"
-        },
-        {
-          "title": "《国家人形机器人产业标准体系建设指南（2026版）》专题座谈会在京举办 - 21财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzVyMm1jS1pXcUJ2c05KWDkxejFoTGZmRGtvdGV6NHY3UFMzQTJWZ1BUSEgwWjRKZW1UMEVGMUNWb01iY3lGVV82S29SUlpMNWxUZGpDbzhhMGItRTZHSmFfT2pWRkxBS3RlNzlzbkZrdWEzT1FZR1RaTkgwdEd3QXE1WVlzWm5Jdl9Xeg?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://m.21jingji.com",
-          "published_at": "2026-12-18T15:07:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "21财经"
-        },
-        {
-          "title": "九部门发布人形机器人产业标准体系建设指南 - 人民网财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16REpOMXdGQ3EwUDNBdTNLZ3FobFZIVUQ0aGJWczA0T1JqVzVua2NkWUxHUFJORVctenFyaXo4bWxlbzFMTFZSZDBUb0FwTndkREdMMUZFcEw4MlBwb0MyTllfQzJkVGs1T0lTMFRn?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://finance.people.com.cn",
-          "published_at": "2026-12-18T08:51:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "人民网财经"
-        },
-        {
-          "title": "九部门发布人形机器人产业标准体系建设指南 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQU1vLUJnUEtKRTA5Y29sNzRRVzJVNEpzRDJSWGoydmh5dkI2bHV5WWFrbXBJTXVUdWtFUUhVZkZWeVJMSHZBYzgzRGJvZ09ZdnVVQ3BMMDRnUHRIVXFTMnV3bmNCRnBhRUZvcTduY0R5WFRmWmdXem9NZEJPV0w1S1lKSm16TEI0alVjeU94aDBVZTlGaGZuMWhR?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-18T08:42:47Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "九部门发布人形机器人产业标准体系建设指南 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53ZndBYTJRZXJvSGRrQ09FUnQ5d0Z6djRHS2JURVFMekUxb0p1bnhfUW00cDB5NmpmTGh6T0N6UmkzT2lGaHB6c2FvVWg1VDJDc1diM28xRkUzSzRaZzR1U3BmNFBmX2VqOGFaV1pMbDFMZU9SWGJGNU5aaFdBQQ?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://www.xinhuanet.com",
-          "published_at": "2026-12-18T08:34:50Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网"
-        },
-        {
-          "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 - 东方财富",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yVkctdUJjS3NBMUw5QUZTb1Y3Q04tNjVYV1VmSDkyR1NUZ0NlYm5SaDYxTGw2dFdhVzA1R0RERGJUd3dpRWoxdS16Z2ZSRkFRRnBaX0ZBOVpHSGg3Smg5bg?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://wap.eastmoney.com",
-          "published_at": "2026-12-18T03:50:22Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "东方财富"
-        }
-      ],
-      "id": "2026-12-18-b7ddd0ef902ecb67d6d4",
-      "detail_path": "data/events/2026-12-18.json",
-      "first_seen_at": "2026-12-18T09:16:27Z",
-      "last_ranked_at": "2026-12-19T13:46:28Z",
-      "first_published_at": "2026-12-18T03:50:22Z",
-      "latest_published_at": "2026-12-19T00:22:00Z",
-      "total_article_count": 7,
-      "total_source_count": 6,
       "rank": 20
     }
   ]
