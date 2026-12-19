@@ -222,12 +222,12 @@
       "id": "2026-12-19-c2166b2c5e0ed638b6b8",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T17:16:29Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-18T14:36:01Z",
       "latest_published_at": "2026-12-18T14:48:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-19-d78eca5939637817a49b": {
       "title": "千岛群岛附近海域发生7.0级地震，俄罗斯发布海啸警报 - 京报网",
@@ -382,7 +382,7 @@
       "id": "2026-12-19-79862da80c5a9466c354",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:31:24Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-18T19:06:06Z",
       "latest_published_at": "2026-12-18T19:13:05Z",
       "total_article_count": 5,
@@ -529,7 +529,7 @@
       "id": "2026-12-19-68fa87be7f9de5edb494",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T21:46:18Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-18T21:10:00Z",
       "latest_published_at": "2026-12-19T00:10:00Z",
       "total_article_count": 4,
@@ -661,7 +661,7 @@
       "id": "2026-12-19-47a965c15b6715883add",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-18T22:01:56Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-18T20:54:00Z",
       "latest_published_at": "2026-12-18T21:53:05Z",
       "total_article_count": 8,
@@ -814,9 +814,10 @@
       "published_at": "2026-12-18T17:55:49Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Sohu",
         "同花顺财经",
         "新华网",
         "财联社"
@@ -847,6 +848,18 @@
           "publisher": "新华网"
         },
         {
+          "title": "我国成功发射遥感五十号05星 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSldtamhySDZrbkFpcHlSYXpiTUI1Y0RQR01Uam85Y3ZlRFVLUGVybGxwTnJNYzJneTFORGJnazVyM2h4Wkdkb1czWnFna2NBTVhOQkF4UU5Cc1M4UjZKYnR2X2N5MFNxZm5XcUVPS3hiT1ZxNy1DQmJvUFBZaUtQMlNpSEJ5eC04?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-18T17:46:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
           "title": "01:45:46【我国成功发射遥感五十号05星】 - 财联社",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RTFlVbWp4cUdNenZ4YWo5X2Y0Mkh4YktLWlR4MWtXVW9QVHNLWTA4QXI3MEFUMlAxXzRNcDRYRGU2aTV5Ym5GLQ?oc=5",
@@ -862,12 +875,12 @@
       "id": "2026-12-19-01cdfcb03307a0efd4b1",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T00:16:25Z",
-      "last_ranked_at": "2026-12-19T03:31:43Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-18T17:12:00Z",
       "latest_published_at": "2026-12-18T17:55:49Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     },
     "2026-12-19-2efd6562cbcd954ea2b0": {
       "title": "美联邦法院判处美医保巨头高管被害案凶手35年零5个月监禁 - 央广网",
@@ -929,12 +942,12 @@
       "id": "2026-12-19-2efd6562cbcd954ea2b0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:31:15Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T01:17:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-19-de38620b3ae40643657c": {
       "title": "伦敦股市18日上涨 - 东方财富",
@@ -996,12 +1009,12 @@
       "id": "2026-12-19-de38620b3ae40643657c",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T02:44:48Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-18T21:36:36Z",
       "latest_published_at": "2026-12-19T01:10:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-19-d49f3bd4fab031434f90": {
       "title": "Second Google engineer resigns publicly amid AI concerns - ABC News - Breaking News, Latest News and Videos",
@@ -1076,7 +1089,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T02:52:45Z",
       "total_article_count": 4,
@@ -1143,12 +1156,12 @@
       "id": "2026-12-19-50f23f6ab27486b9b4d7",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:16:20Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-18T23:22:00Z",
       "latest_published_at": "2026-12-19T03:45:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-19-de4388aca4386d41fe6d": {
       "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
@@ -1210,13 +1223,13 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-19T04:01:46Z",
+      "last_ranked_at": "2026-12-19T04:16:09Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-19T04:01:46Z"
+  "updated_at": "2026-12-19T04:16:09Z"
 }
