@@ -75,12 +75,12 @@
       "id": "2026-12-20-eb74f88c6c730b60e8e3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T16:01:36Z",
-      "last_ranked_at": "2026-12-19T21:31:15Z",
+      "last_ranked_at": "2026-12-19T21:46:19Z",
       "first_published_at": "2026-12-19T07:13:58Z",
       "latest_published_at": "2026-12-19T10:24:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 5
     },
     "2026-12-20-0fb1bd402d97aac2395d": {
       "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 中国经济网",
@@ -142,7 +142,7 @@
       "id": "2026-12-20-0fb1bd402d97aac2395d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:16:25Z",
-      "last_ranked_at": "2026-12-19T21:31:15Z",
+      "last_ranked_at": "2026-12-19T21:46:19Z",
       "first_published_at": "2026-12-19T11:36:53Z",
       "latest_published_at": "2026-12-19T12:12:00Z",
       "total_article_count": 3,
@@ -209,7 +209,7 @@
       "id": "2026-12-20-ef623de7cf55c9e43a70",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:46:33Z",
-      "last_ranked_at": "2026-12-19T21:31:15Z",
+      "last_ranked_at": "2026-12-19T21:46:19Z",
       "first_published_at": "2026-12-19T13:18:10Z",
       "latest_published_at": "2026-12-19T13:39:33Z",
       "total_article_count": 3,
@@ -302,12 +302,12 @@
       "id": "2026-12-20-a899163dc6049d2c8355",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T18:46:11Z",
-      "last_ranked_at": "2026-12-19T21:31:15Z",
+      "last_ranked_at": "2026-12-19T21:46:19Z",
       "first_published_at": "2026-12-19T12:18:07Z",
       "latest_published_at": "2026-12-19T12:30:25Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 4
     },
     "2026-12-20-995bcd08a7a710676447": {
       "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - FOX40",
@@ -369,7 +369,7 @@
       "id": "2026-12-20-995bcd08a7a710676447",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T19:01:41Z",
-      "last_ranked_at": "2026-12-19T21:31:15Z",
+      "last_ranked_at": "2026-12-19T21:46:19Z",
       "first_published_at": "2026-12-19T02:11:31Z",
       "latest_published_at": "2026-12-19T07:11:27Z",
       "total_article_count": 3,
@@ -436,13 +436,79 @@
       "id": "2026-12-20-9d99982c1f2538645957",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T19:31:33Z",
-      "last_ranked_at": "2026-12-19T21:31:15Z",
+      "last_ranked_at": "2026-12-19T21:46:19Z",
       "first_published_at": "2026-12-19T01:37:00Z",
       "latest_published_at": "2026-12-19T14:15:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 9
+    },
+    "2026-12-20-8af14103ea6a2d7918d1": {
+      "title": "Jeanette Biedermann teilt neue Babyfotos mit ihrem Sohn - STERN.de",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVUpnelhhSXFlNUgzUHBGNUJ5Q3FzRjkzQzJsMGNDZWl1Z3lZWnNmY3dMUllBYW1fZnFpekhyRHZXUzUyX2tMcXIxU3VOTFphRzRRcFI5M3V3R0dxYjc4QzFVTkxiYzczb2kxaDBiSFVuZ2o0cU5FVU41RjBlT3RDZmlHcDZRdTRlUTI0bm5EVWdZbDQ2THgydnRWNzV0aHVCeTA0WE5DV3hEQQ?oc=5",
+      "summary": "Jeanette Biedermann teilt neue Babyfotos mit ihrem Sohn STERN.de Jeanette Biedermann: Ex-GZSZ-Star teilt Babyfotos mit ihrem Sohn RTL.de Erstmals Mama mit 46: Jeanette Biedermann zeigt sich mit ihrem Baby T-Online Jeanette Biedermann teilt Baby-Fotos vor Weihnachten: Rührende Wor",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "STERN.de",
+      "publisher_url": "https://www.stern.de",
+      "country": "DE",
+      "published_at": "2026-12-19T13:27:00Z",
+      "lang": "de",
+      "t": "珍妮特·比德曼与儿子分享新婴儿照片-STERN.de.",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "RTL.de",
+        "STERN.de"
+      ],
+      "articles": [
+        {
+          "title": "Jeanette Biedermann teilt neue Babyfotos mit ihrem Sohn - STERN.de",
+          "t": "珍妮特·比德曼与儿子分享新婴儿照片-STERN.de.",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVUpnelhhSXFlNUgzUHBGNUJ5Q3FzRjkzQzJsMGNDZWl1Z3lZWnNmY3dMUllBYW1fZnFpekhyRHZXUzUyX2tMcXIxU3VOTFphRzRRcFI5M3V3R0dxYjc4QzFVTkxiYzczb2kxaDBiSFVuZ2o0cU5FVU41RjBlT3RDZmlHcDZRdTRlUTI0bm5EVWdZbDQ2THgydnRWNzV0aHVCeTA0WE5DV3hEQQ?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.stern.de",
+          "published_at": "2026-12-19T13:27:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "STERN.de"
+        },
+        {
+          "title": "Jeanette Biedermann: Ex-GZSZ-Star teilt Babyfotos mit ihrem Sohn - RTL.de",
+          "t": "珍妮特·比德曼:前GZSZ明星与儿子分享婴儿照片-RTL.de.",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVGJvdGF2TmZyMVJWSzFtLV8zTldPaDFyN0x3QzVnSWpfeDZRcnJFX1plZ2VUQlFOX295bUlFOWZzSUhwVDVYNVhHSzVBUkE1SmtkdHZacXAwaE1mb0J1bWNvZ2N6ZmZ1YTZ0OWlFZEZUakJTNm5KMG5LZ3d1WXRONElzWlZKdlVfWjl6ZHQ4cE9qQVBoTTFxZ3RCNU1Ya1RiZmY2R2UwcTVQYVR1VGE0NDQwdWR3T01wSWcxeWRacE53dXJoSzFZR0RRaw?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.rtl.de",
+          "published_at": "2026-12-19T11:54:37Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "RTL.de"
+        },
+        {
+          "title": "Jeanette Biedermann: Neue Babyfotos mit ihrem Sohn - STERN.de",
+          "t": "珍妮特·比德曼:和她儿子的新婴儿照片 - STERN.de.",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlBRSWJMclE0b3hNTFplX2ZvbEwwNTl6RVYwamR5d292XzlvSDJaRjFVZWZnNDBac1I2V1dWa3BscE5sNXc5SzdybENBMGtWRHRHRG8wUnd2X1JjYkxIb1Y3dWp5U09zVmlBQy1LejJ6MkFyZGh3R3M0SWg2OS1GMjN2ejl6MTVWM1NjVFpVRG51YWFJeEY0TUhUS2hzMUVIQl9v?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.stern.de",
+          "published_at": "2026-12-19T08:16:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "STERN.de"
+        }
+      ],
+      "id": "2026-12-20-8af14103ea6a2d7918d1",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-19T21:46:19Z",
+      "last_ranked_at": "2026-12-19T21:46:19Z",
+      "first_published_at": "2026-12-19T08:16:00Z",
+      "latest_published_at": "2026-12-19T13:27:00Z",
+      "total_article_count": 3,
+      "total_source_count": 2,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-19T21:31:15Z"
+  "updated_at": "2026-12-19T21:46:19Z"
 }
