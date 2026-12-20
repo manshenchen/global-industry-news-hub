@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:16:15Z",
+  "updated_at": "2026-12-20T11:31:26Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,8 +15,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 82,
-      "article_count": 82,
+      "source_count": 83,
+      "article_count": 83,
       "sources": [
         "14 News",
         "ABC11 News",
@@ -24,6 +24,7 @@
         "ABC7 Bay Area",
         "ABC7 Chicago",
         "ABC7 Los Angeles",
+        "ABC7 WWSB",
         "Action News 5",
         "Alaska's News Source",
         "CBS7",
@@ -811,6 +812,18 @@
           "publisher": "WMTV 15 NEWS"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - ABC7 WWSB",
+          "t": "FAA官员推动AI接管一些空中交通管制职责 - ABC7 WWSB",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEJ2V3V5NndIRDZ2dkNYTlNrR0xaOHVMYTRiVWU2U1RlZmZpTnVLcEhHejZtYzlxZXJ2QTN0U1o4RWRVR3RLLW40eXg4a1BMMjd0dXhHTW9mYWFveW9PWXVxdTBSWnhaRElHRVNfMXBKd3ZZeFRBRnAtLU1rTFdiOE1LbGVyZEhVaE11cnpJZnBIem9LNUhKc1diazV4QmlSdlVOakszWjlDYmFVZnpsYQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mysuncoast.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 WWSB"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - CBS7",
           "t": "FAA官员推动AI接管部分空中交通管制职责-CBS7",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa25ILU1BazIxeXc4bVo5ZGVyN2dkMWIzeUFFQXNENXBZT1dfUGRJcnZvLURhZ25IdXlpRTB0c0tvdGVUSy1pNWloamFFRkhYOHVYZER6WWVaY0N5eGlEN3c4OHpTd01zeTh4M1JvMzdnbmZ4SUE0OVJmSjRsTThkdm12T1R4YXZrNm1FUDV3QXFLMnRoMEhrenZURUhRalJNMEhjUnM2d2R2Zmc4VTc4LWZB?oc=5",
@@ -1162,11 +1175,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 88,
-      "total_source_count": 88,
+      "total_article_count": 89,
+      "total_source_count": 89,
       "rank": 1
     },
     {
@@ -1242,7 +1255,7 @@
       "id": "2026-12-20-5c696ee4f89658fb7b05",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T02:31:22Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T14:58:05Z",
       "latest_published_at": "2026-12-20T02:29:05Z",
       "total_article_count": 4,
@@ -1322,7 +1335,7 @@
       "id": "2026-12-20-c77ed075f532f8724782",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:46:14Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T15:40:18Z",
       "latest_published_at": "2026-12-20T02:28:57Z",
       "total_article_count": 4,
@@ -1402,12 +1415,79 @@
       "id": "2026-12-20-1382e62d4ddea63a3b3a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T00:16:04Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T17:28:56Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 4
+    },
+    {
+      "title": "黑龙江省对哈尔滨有关企业宰销濒死病猪问题提级调查 - 凤凰网财经",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yZDlRbEJqTXQzRzVWeUVFeFZzVk53OEVxV2todnhFdThsNzZINWw3QVBkZGprUVpQM25XYjV3NWd2OHRnNmFhaGVWNEt1NVdv?oc=5",
+      "summary": "黑龙江省对哈尔滨有关企业宰销濒死病猪问题提级调查 凤凰网财经 60人被采取刑事强制措施，黑龙江提级调查濒死病猪问题 凤凰网 哈尔滨宰销濒死病猪事件，已有60人被采取刑事强制措施、15人被批捕、5人被留置 新浪财经 病猪肉流入多省 新闻报道遭删除——中国四部门约谈哈尔滨官员，要求严惩违法行为 DW.com 哈尔滨曝违法屠宰销售濒死病猪丑闻，中国国务院4机构约谈市政府主要负责人 美国之音",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "凤凰网财经",
+      "publisher_url": "https://finance.ifeng.com",
+      "country": "CN",
+      "published_at": "2026-12-20T08:58:36Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "ThePaper.cn",
+        "凤凰网财经",
+        "川观新闻"
+      ],
+      "articles": [
+        {
+          "title": "黑龙江省对哈尔滨有关企业宰销濒死病猪问题提级调查 - 凤凰网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yZDlRbEJqTXQzRzVWeUVFeFZzVk53OEVxV2todnhFdThsNzZINWw3QVBkZGprUVpQM25XYjV3NWd2OHRnNmFhaGVWNEt1NVdv?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.ifeng.com",
+          "published_at": "2026-12-20T08:58:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "凤凰网财经"
+        },
+        {
+          "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查 - 川观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52aFFCdHozUjI3TTladDdCRzA1RmxkTFk3Y1VPVkFNQWxGQlRlZGd4cFFOZ2JtckQwYy1wM1p0MVRrbmhNZmRKVHU3bjZUZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://cbgc.scol.com.cn",
+          "published_at": "2026-12-20T08:46:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "川观新闻"
+        },
+        {
+          "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLM1h3QXRycmRJZ3V5SHlrVGZ4Vy1iZmdKTlRUUFVLYXpOeHdZNDVZRl8zMF9MaWU5aGFiZ1pWZDBsRS1rczRUczdLNDZ3RmxFempWN0J2TC1aMEd4T3ZRcA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-20T08:40:34Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-20-f2d92730b06f32015eb8",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-20T11:31:26Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
+      "first_published_at": "2026-12-20T08:40:34Z",
+      "latest_published_at": "2026-12-20T08:58:36Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 5
     },
     {
       "title": "2026电影贺岁档票房超13亿元，各地迎来观影热潮 - 上观新闻",
@@ -1469,12 +1549,12 @@
       "id": "2026-12-20-3b378dab29b7e69f4262",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T06:31:22Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-20T02:09:36Z",
       "latest_published_at": "2026-12-20T05:44:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "韩文秀：要扎实有序化解地方政府债务风险 - 证券时报",
@@ -1536,12 +1616,12 @@
       "id": "2026-12-20-606877b3fd1f046fa0c2",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T11:16:15Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-20T03:57:36Z",
       "latest_published_at": "2026-12-20T04:12:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换-新闻中心 - 中国宁波网",
@@ -1603,12 +1683,12 @@
       "id": "2026-12-20-818d25f80096701bca8a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T05:31:19Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-20T02:01:52Z",
       "latest_published_at": "2026-12-20T03:12:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "土耳其东部发生5.7级地震已展开大规模搜救--国际 - 人民网",
@@ -1670,12 +1750,12 @@
       "id": "2026-12-20-6298ede834d09fcc8bb3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:46:46Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T23:25:17Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "多只AI硬件龙头，被机构盯上！机器人概念火了 - 21财经",
@@ -1737,12 +1817,12 @@
       "id": "2026-12-20-0e49432a4cc74dbf277c",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T09:01:35Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T23:48:00Z",
       "latest_published_at": "2026-12-20T00:51:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "湖南全力防范应对低温雨雪冰冻天气 - 湖南红网",
@@ -1804,12 +1884,12 @@
       "id": "2026-12-20-e88d2f05449340f221d9",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T04:16:26Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T23:14:00Z",
       "latest_published_at": "2026-12-20T00:46:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "『M-1』裏番組にネット悲鳴「視聴者泣かせ」「リモコンの奪い合いが始まるぞ」 - オリコンニュース",
@@ -1871,12 +1951,12 @@
       "id": "2026-12-20-9879f28b05868de5b7a9",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T07:46:18Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-20T00:30:00Z",
       "latest_published_at": "2026-12-20T00:30:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "物流大数据平台“物流有数”发布 - 中国共产党新闻网",
@@ -1938,12 +2018,12 @@
       "id": "2026-12-20-09e85d659431eaac35d7",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:16:24Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T11:32:50Z",
       "latest_published_at": "2026-12-20T00:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "美军在东太平洋打击一艘所谓“贩毒船” - 紫牛新闻",
@@ -2005,12 +2085,12 @@
       "id": "2026-12-20-c028a5e31e41aa0c7924",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:31:28Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T21:54:53Z",
       "latest_published_at": "2026-12-19T23:37:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "莫斯科市中心餐厅火灾已致9人受伤 - 新蓝网",
@@ -2072,12 +2152,12 @@
       "id": "2026-12-20-30e1b8e0bddc3126bf77",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T07:31:21Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T13:32:00Z",
       "latest_published_at": "2026-12-19T23:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "意大利罗马一庄园多件艺术品遭破坏 预估损失超1100万欧元 - 潮新闻客户端",
@@ -2139,12 +2219,12 @@
       "id": "2026-12-20-8a5eac5c1a7bc7b186a3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T05:44:19Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T22:38:22Z",
       "latest_published_at": "2026-12-19T23:13:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - WKRG",
@@ -2242,12 +2322,12 @@
       "id": "2026-12-20-995bcd08a7a710676447",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T19:01:41Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T02:11:31Z",
       "latest_published_at": "2026-12-19T22:02:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Second Google engineer resigns publicly amid AI concerns - Los Angeles Times",
@@ -2417,12 +2497,12 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
       "total_source_count": 12,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - WGN-TV",
@@ -2580,12 +2660,12 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T15:56:36Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "2026贺岁档总票房破13亿 - 新浪财经",
@@ -2671,78 +2751,11 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
+      "last_ranked_at": "2026-12-20T11:31:26Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 19
-    },
-    {
-      "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWhyb2hzZVl2N3dyMDE1U3k0QUZYTE5udHlMZENjRTNqczJkNWR1UmRDMHJmOXJwRVotOG4zLS03NGo2dVh5UEhzTGNxSEZrNldHQ3RBdHFaNXZiYnBWWXFRQW9LWVlEZEJ1MUs4dFl3bl95bUZRX0dSa0x2RnRkVmZtZlZON21ycUdPZW9yd2xBZ05Gb0FMbURB?oc=5",
-      "summary": "也门胡塞武装称袭击沙特贾赞地区三座发电站 新华网客户端 一周看天下｜也门胡塞武装称沙特空袭萨那附近致8死12伤 凤凰网 胡塞武装称打击沙特多个能源及军事目标 手机新浪网 释疑｜首都地标接连遭袭，经济同比萎缩3.2%，沙特正失去“安全招牌”？ ThePaper.cn 沙特南部一发电站遭袭 部分用户停电 新华网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新华网客户端",
-      "publisher_url": "https://app.xinhuanet.com",
-      "country": "CN",
-      "published_at": "2026-12-19T13:39:33Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国经济网",
-        "新华网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWhyb2hzZVl2N3dyMDE1U3k0QUZYTE5udHlMZENjRTNqczJkNWR1UmRDMHJmOXJwRVotOG4zLS03NGo2dVh5UEhzTGNxSEZrNldHQ3RBdHFaNXZiYnBWWXFRQW9LWVlEZEJ1MUs4dFl3bl95bUZRX0dSa0x2RnRkVmZtZlZON21ycUdPZW9yd2xBZ05Gb0FMbURB?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-19T13:39:33Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 中国经济网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PdmtOWEVHcDM1ZDRwMXhGZldSNklxV3AwbTRsRXRqSVhSRGhPRUlpZG1zSnJidEltRXBMS0UyTFRpTTc2YVdWNGdFNUNGTHZQS2YwNmZSM0dBVWFCNFY4c0M3MA?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://intl.ce.cn",
-          "published_at": "2026-12-19T13:24:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国经济网"
-        },
-        {
-          "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mYjE2RGZKTndFY1dqOEJfWWUxMkJfS0p5RDVHSDNNM3JtbkNHOFVCVFJQOEgtN0xCVENTSkV6RUxiRFVYVWlhOWgzTlhrUnJQMFdOcjRXREMzNzFQbFJpY1FQMV8yZnpRc1pmSjFtMEhRbnJmaE9KbFBkLVFndw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.news.cn",
-          "published_at": "2026-12-19T13:18:10Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-20-ef623de7cf55c9e43a70",
-      "detail_path": "data/events/2026-12-20.json",
-      "first_seen_at": "2026-12-19T17:46:33Z",
-      "last_ranked_at": "2026-12-20T11:16:15Z",
-      "first_published_at": "2026-12-19T13:18:10Z",
-      "latest_published_at": "2026-12-19T13:39:33Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
       "rank": 20
     }
   ]
