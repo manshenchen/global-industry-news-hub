@@ -75,7 +75,7 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-20T20:01:48Z",
+      "last_ranked_at": "2026-12-20T20:10:02Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
       "total_article_count": 4,
@@ -142,12 +142,12 @@
       "id": "2026-12-21-2808d932906ce62574b2",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T17:16:28Z",
-      "last_ranked_at": "2026-12-20T20:01:48Z",
+      "last_ranked_at": "2026-12-20T20:10:02Z",
       "first_published_at": "2026-12-19T22:30:00Z",
       "latest_published_at": "2026-12-20T00:45:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-21-5556d7a50edbc4336b8d": {
       "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
@@ -215,7 +215,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 8
+    },
+    "2026-12-21-cc05ebdc54bfc7aad839": {
+      "title": "Cyberattack hits Australia’s Home Affairs Department",
+      "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+      "summary": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-20T09:04:55Z",
+      "lang": "en",
+      "t": "网络攻击袭击澳大利亚内政部",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera English",
+        "The Times of India"
+      ],
+      "articles": [
+        {
+          "title": "Cyberattack hits Australia’s Home Affairs Department",
+          "t": "网络攻击袭击澳大利亚内政部",
+          "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-20T09:04:55Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        },
+        {
+          "title": "Australia’s Department of Home Affairs hit by cyberattack",
+          "t": "澳大利亚内政部受到网络攻击",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-20T03:55:02Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        },
+        {
+          "title": "Australia’s home affairs department reports cyberattack, several major firms targeted - The Times of India",
+          "t": "澳大利亚内政部门报道网络攻击,",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZi13TXVGQWppUldVcWVCdS00cHlOVHJNQ21jY3o3eGw2SEtOWG4wRWhhNmF6c0ktOFpFZmFYZVpjdC1Tb1RwM2tFV01YX1g1NXViVUJLSHpTWGVLRG1DVzZFRUxHazhxM2dRMHJNRlN0Qm1fbmN0Ylltc2FwYzQtY3I1VC1MRmhhbW1yT2cxR2xKZFZaWFN6S2JJMVlmY3JBakpOTE8yM3B2dVNhSVhkWDVxTDhzZDhRcEJrcXJJaWlFSzRiOUVLd2RsZUE2cG1LeWw0ZUM2dlJoT1lPV0NYRHBMS3R6eFdXdFlRVlN2TlFhQlp6Ynp3Q1h2ZUJFWmItcjBn?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "published_at": "2026-12-20T01:52:00Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "The Times of India"
+        }
+      ],
+      "id": "2026-12-21-cc05ebdc54bfc7aad839",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-20T20:10:02Z",
+      "last_ranked_at": "2026-12-20T20:10:02Z",
+      "first_published_at": "2026-12-20T01:52:00Z",
+      "latest_published_at": "2026-12-20T09:04:55Z",
+      "total_article_count": 3,
+      "total_source_count": 2,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-20T20:01:48Z"
+  "updated_at": "2026-12-20T20:10:02Z"
 }
