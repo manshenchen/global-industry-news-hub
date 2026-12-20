@@ -1291,7 +1291,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T09:01:35Z",
+      "last_ranked_at": "2026-12-20T09:16:21Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
@@ -1444,8 +1444,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 73,
-      "article_count": 73,
+      "source_count": 74,
+      "article_count": 74,
       "sources": [
         "14 News",
         "ABC11 News",
@@ -1458,6 +1458,7 @@
         "Cleveland 19 News",
         "Dakota News Now",
         "FOX Carolina News",
+        "fox10tv.com",
         "FOX19 | Cincinnati",
         "FOX5 Vegas",
         "Hawaii News Now",
@@ -2099,6 +2100,18 @@
           "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - fox10tv.com",
+          "t": "FAA官员推动AI接管部分空中交通管制职责-fox10tv.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVJiMlA1aEY3WG5JNW1YeFo3VDVrdzNWMloxMW9ja1JEWTE2WkRKOXVqVlZTOHlQWEdnWXdqRFhQMGw4WVM5OXM0SzkzdHV5UnhRQ0VGYXRBdkx3ZTY3TW9YNUdldEtHYldzaV90RzUxLXBndk1GRWF3QVoxaUl0UndxVGNrTmhTNno5U0RkcDluYm54OGptV3YyeG5EOVZCSW1FSHNYdEo2RTRC?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fox10tv.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "fox10tv.com"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WDRB",
           "t": "FAA官员推动AI接管一些空中交通管制员的职责 - WDRB",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWpaZ2NoQ2Y1czdKZjRpVDZHcHpYMVk2ZzV5OVR2ZHhDdFR3MnR5OUY2V18xY3hiUlVIOXZPY3dVcC1aRV9RYjZNa1BjVXA0bUNIdGpydUw1emZHZHhzNTkwZDZEWWhFamZfYVpELWFWeVkyUU1FMUtUWGFUclA3eG55TTVQRnpSOEV0dXV0VzZYdTE0dW5IeDRxRzJPa1Q0bGpDenpaSXRIVWJrakE?oc=5",
@@ -2474,11 +2487,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T09:01:35Z",
+      "last_ranked_at": "2026-12-20T09:16:21Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 79,
-      "total_source_count": 79,
+      "total_article_count": 80,
+      "total_source_count": 80,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -3118,7 +3131,7 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T09:01:35Z",
+      "last_ranked_at": "2026-12-20T09:16:21Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
@@ -3272,5 +3285,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T09:01:35Z"
+  "updated_at": "2026-12-20T09:16:21Z"
 }
