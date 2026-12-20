@@ -75,7 +75,7 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-20T21:46:25Z",
+      "last_ranked_at": "2026-12-20T22:16:13Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
       "total_article_count": 4,
@@ -142,12 +142,12 @@
       "id": "2026-12-21-2808d932906ce62574b2",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T17:16:28Z",
-      "last_ranked_at": "2026-12-20T21:46:25Z",
+      "last_ranked_at": "2026-12-20T22:16:13Z",
       "first_published_at": "2026-12-19T22:30:00Z",
       "latest_published_at": "2026-12-20T00:45:16Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-21-5556d7a50edbc4336b8d": {
       "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility - Al Jazeera",
@@ -209,12 +209,12 @@
       "id": "2026-12-21-5556d7a50edbc4336b8d",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T17:46:23Z",
-      "last_ranked_at": "2026-12-20T21:31:17Z",
+      "last_ranked_at": "2026-12-20T22:16:13Z",
       "first_published_at": "2026-12-20T08:14:52Z",
       "latest_published_at": "2026-12-20T09:44:18Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-21-cc05ebdc54bfc7aad839": {
       "title": "Cyberattack hits Australia’s Home Affairs Department",
@@ -295,13 +295,14 @@
       "published_at": "2026-12-20T21:03:37Z",
       "lang": "en",
       "t": "国会在Nvidia调查后,",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "Bozeman Daily Chronicle",
         "PBS",
         "U.S. News & World Report",
+        "WHAS11",
         "WRAL"
       ],
       "articles": [
@@ -316,6 +317,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "PBS"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - WHAS11",
+          "t": "国会在Nvidia调查后急于加强大赦国际的出口管制 -- -- WHAS11",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1lBdVIyLXFVZlF4X0tBX2tZN2hxRUxCal9WV3FmY0M3Rzdnbkp1OWJxVDlLQU1wTi1qODE0UXNaVUdLZEhlZHBFNTVhSEZlRjNUeUZwb3o5MXotVVI2dUJOUmxCWjBzTHNuZXpnejZuX19lX09lYWo3UGw4ZjE4OVg0MTFVQnR6SEt4OTNSYmpHdEswQURaV0E5b0MzYTlTRnlXZGhOdnNTQ09QTkNKd1JzSmU5a19DWGFucWpJS2F6NEZPUnNmYkFjaUlMS0VHWF9PWG5BR1RlZHdneG5pcEN4SQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.whas11.com",
+          "published_at": "2026-12-20T20:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WHAS11"
         },
         {
           "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - ABC News - Breaking News, Latest News and Videos",
@@ -369,11 +382,11 @@
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-20T21:46:25Z",
+      "last_ranked_at": "2026-12-20T22:16:13Z",
       "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-20T21:03:37Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
+      "total_article_count": 6,
+      "total_source_count": 6,
       "rank": 3
     },
     "2026-12-21-cd85cbab491fa4e0e309": {
@@ -436,7 +449,7 @@
       "id": "2026-12-21-cd85cbab491fa4e0e309",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-20T21:46:25Z",
+      "last_ranked_at": "2026-12-20T22:16:13Z",
       "first_published_at": "2026-12-20T10:30:16Z",
       "latest_published_at": "2026-12-20T15:27:35Z",
       "total_article_count": 3,
@@ -444,27 +457,40 @@
       "rank": 9
     },
     "2026-12-21-3db436723a4bd0340aef": {
-      "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - KFBK News Radio",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMkIwa1I0aFk0cTN4dUtSd0tQQk1IaUhPWnZIN2ZoQzNPbElZWmV2UEFwQVZLTkdqM0ZpcmhzNmRtSWVDbWtrRzRxaHJiQnN3RWxKRm9EYmRtcUxjLU8xRUVlVXU3RjZqYkh2T29ncTAtZE9mS29xaU9SY1JPM0JBUzg1dnRoQ1ltZ3Nmc29CYWNIeEdqaXU4MElvVTRFMm0wLWtBRGlxM2VkQkVsb2I1NnJDdEdwTy1TdU1oeDlHWQ?oc=5",
-      "summary": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video KFBK News Radio",
+      "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - News Radio 1190 KEX",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVDNzNnpicjV6UHR0TmltZVFGR1pJTGsxZXFrVzFveV9ybHF4aWtheHpqRnFreXhqSGxPV1VNb0xtRFdsVUZ0ZHYzTG5QdUtPbXdZcnU3OHE2M053TTdvbmFxUW5UYXF0dXY4cjlmYkpFNHRuV0ZwbVAwdURGX3VHb0NoeUJ1d2RzWTNzcUQ2MlpPRkczbVRvZGxrM0pqTUZQaGRZU1hwWFdZRERDR2Z0MXU0SDRLcGlBR200MmVTV1U4U2c?oc=5",
+      "summary": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video News Radio 1190 KEX",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KFBK News Radio",
-      "publisher_url": "https://kfbk.iheart.com",
+      "publisher": "News Radio 1190 KEX",
+      "publisher_url": "https://1190kex.iheart.com",
       "country": "US",
-      "published_at": "2026-12-20T19:41:00Z",
+      "published_at": "2026-12-20T19:57:43Z",
       "lang": "en",
-      "t": "Timothée Chalamet Drops F-Bomb On SNL 为AI Guardrails欢呼:参见视频 - KFBK新闻电台",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "Timothée Chalamet Drops F-Bomb On SNL With Please for AI Guardrails:参见视频-新闻广播1190 KEX",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "1075 The River - Nashville",
         "KFBK News Radio",
         "LateNighter",
+        "News Radio 1190 KEX",
         "Newsradio WOOD 1300 and 106.9 FM",
         "Star 94.1"
       ],
       "articles": [
+        {
+          "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - News Radio 1190 KEX",
+          "t": "Timothée Chalamet Drops F-Bomb On SNL With Please for AI Guardrails:参见视频-新闻广播1190 KEX",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVDNzNnpicjV6UHR0TmltZVFGR1pJTGsxZXFrVzFveV9ybHF4aWtheHpqRnFreXhqSGxPV1VNb0xtRFdsVUZ0ZHYzTG5QdUtPbXdZcnU3OHE2M053TTdvbmFxUW5UYXF0dXY4cjlmYkpFNHRuV0ZwbVAwdURGX3VHb0NoeUJ1d2RzWTNzcUQ2MlpPRkczbVRvZGxrM0pqTUZQaGRZU1hwWFdZRERDR2Z0MXU0SDRLcGlBR200MmVTV1U4U2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://1190kex.iheart.com",
+          "published_at": "2026-12-20T19:57:43Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "News Radio 1190 KEX"
+        },
         {
           "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - KFBK News Radio",
           "t": "Timothée Chalamet Drops F-Bomb On SNL 为AI Guardrails欢呼:参见视频 - KFBK新闻电台",
@@ -529,13 +555,13 @@
       "id": "2026-12-21-3db436723a4bd0340aef",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:46:21Z",
-      "last_ranked_at": "2026-12-20T21:46:25Z",
+      "last_ranked_at": "2026-12-20T22:16:13Z",
       "first_published_at": "2026-12-20T06:37:56Z",
-      "latest_published_at": "2026-12-20T19:41:00Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
+      "latest_published_at": "2026-12-20T19:57:43Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
       "rank": 4
     }
   },
-  "updated_at": "2026-12-20T21:46:25Z"
+  "updated_at": "2026-12-20T22:16:13Z"
 }
