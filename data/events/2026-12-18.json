@@ -3787,11 +3787,10 @@
       "published_at": "2026-12-19T15:56:36Z",
       "lang": "en",
       "t": "美国主要零售商在消费者测试后拉出 AI 聊天器玩具 产生性谈话和危险的建议 - WGN-TV",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "NEWS10 ABC",
-        "PBS",
         "WGN-TV",
         "WSAV-TV",
         "WTNH.com"
@@ -3933,12 +3932,12 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T15:56:36Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-18-65cb2a869bb5031a2275": {
       "title": "Floating data center will operate off Norway to show how offshore wind could power AI - ABC News - Breaking News, Latest News and Videos",
@@ -4156,5 +4155,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-20T00:01:41Z"
+  "updated_at": "2026-12-20T00:16:04Z"
 }

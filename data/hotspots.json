@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:01:41Z",
+  "updated_at": "2026-12-20T00:16:04Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -167,7 +167,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T19:26:00Z",
       "total_article_count": 11,
@@ -298,7 +298,7 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-19T23:25:05Z",
       "total_article_count": 8,
@@ -417,12 +417,105 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T20:25:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 3
+    },
+    {
+      "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HRDhDeG5RTVQ1SUloaDQyTEdlN2xTT1lxUGJZT1B3dHdhaE9JMlFlV20ybHFRc1QxWkpXWVYtcVRPb00wVjZVUnFheE5ESVFqeFpscDJ3?oc=5",
+      "summary": "FAA officials push for AI to take over some duties ABC7 Chicago",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ABC7 Chicago",
+      "publisher_url": "https://abc7chicago.com",
+      "country": "US",
+      "published_at": "2026-12-19T12:30:25Z",
+      "lang": "en",
+      "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "ABC11 News",
+        "ABC30 Fresno",
+        "ABC7 Bay Area",
+        "ABC7 Chicago",
+        "ABC7 Los Angeles"
+      ],
+      "articles": [
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
+          "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HRDhDeG5RTVQ1SUloaDQyTEdlN2xTT1lxUGJZT1B3dHdhaE9JMlFlV20ybHFRc1QxWkpXWVYtcVRPb00wVjZVUnFheE5ESVFqeFpscDJ3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7chicago.com",
+          "published_at": "2026-12-19T12:30:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Chicago"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC7 Los Angeles",
+          "t": "ABC7 洛杉矶",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnlGM0poOFFTRlRJbi1ZVnExRnNfV3hhb2kwc0xBNkR6NFBuNGc0VnYwRXBEZXp0T1VNYWlManduLW8xRFlRVjdIdFE3SVFyMldzTzVPUzg0TWsxdTBEcTNaSFU2UkZoNEptTjRCWEdYMF9QZFFfTTFEOHpwcWxHaGRDeHpRSHQ3S0N1cA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Los Angeles"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC30 Fresno",
+          "t": "ABC30 弗雷斯诺",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbW1YNXRxSmZGb0N5a2oxMXppdFlLekVYM0Vra1E1czNUVWNvWjRBLWo0THpwdUtGRzAzdDBRQlpONGNFRGhrQ3VnN1ExMEdKZW1UUnYtT0s1Y0lfME04bTJXa0Z1Z2oxT3FzekxGWFdCbW9VdXNCVVpvMGxXWXp4WVlyai14MlpLZjhKSXBn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc30.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC30 Fresno"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC11 News",
+          "t": "FAA官员推动AI接手一些职责-ABC11新闻.",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTJUeUtpZjdFbk80SXYtblQzaC1uMXFYbXpJUXBndHpqT3QtMGhpWXExVXpQam0wX05oUURDTENmdXFGV2tTUkVTTHFseVFTUGpiTFpXZVoxeE5JMUd2TE9Vb2lrS0J1SEpWZlR2Wnc2OTYyQ092NnFaNy1BTmdkdnVLcGQteDVmUml2Zkxn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc11.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC11 News"
+        },
+        {
+          "title": "FAA officials push for AI to take over some duties - ABC7 Bay Area",
+          "t": "ABC7 湾区",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmRuN2M2ZE9xT3plYWhKOG5ndGhJTHlyT0YyZ0VJMFFfT3NoNWxNVXRvWjQyeTBxc3RvbWJ0VWg4TmV2WTVXcE0zYUxQYXBjdFAxY0o0YkwzNG9TbzJqd2hOZFBHTDJnbDRZLWZRczUzN1ZwaWlkZ1pWUGRLMXVCNG5jeF9kZnJPUUF4SzF3WkpPdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7news.com",
+          "published_at": "2026-12-19T12:18:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Bay Area"
+        }
+      ],
+      "id": "2026-12-20-a899163dc6049d2c8355",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-19T18:46:11Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
+      "first_published_at": "2026-12-19T12:18:07Z",
+      "latest_published_at": "2026-12-19T12:30:25Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 4
     },
     {
       "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - WGN-TV",
@@ -436,11 +529,10 @@
       "published_at": "2026-12-19T15:56:36Z",
       "lang": "en",
       "t": "美国主要零售商在消费者测试后拉出 AI 聊天器玩具 产生性谈话和危险的建议 - WGN-TV",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "NEWS10 ABC",
-        "PBS",
         "WGN-TV",
         "WSAV-TV",
         "WTNH.com"
@@ -582,104 +674,11 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T15:56:36Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 4
-    },
-    {
-      "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HRDhDeG5RTVQ1SUloaDQyTEdlN2xTT1lxUGJZT1B3dHdhaE9JMlFlV20ybHFRc1QxWkpXWVYtcVRPb00wVjZVUnFheE5ESVFqeFpscDJ3?oc=5",
-      "summary": "FAA officials push for AI to take over some duties ABC7 Chicago",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "ABC7 Chicago",
-      "publisher_url": "https://abc7chicago.com",
-      "country": "US",
-      "published_at": "2026-12-19T12:30:25Z",
-      "lang": "en",
-      "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "ABC11 News",
-        "ABC30 Fresno",
-        "ABC7 Bay Area",
-        "ABC7 Chicago",
-        "ABC7 Los Angeles"
-      ],
-      "articles": [
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC7 Chicago",
-          "t": "FAA官员推请AI接手一些职责——ABC7芝加哥",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HRDhDeG5RTVQ1SUloaDQyTEdlN2xTT1lxUGJZT1B3dHdhaE9JMlFlV20ybHFRc1QxWkpXWVYtcVRPb00wVjZVUnFheE5ESVFqeFpscDJ3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc7chicago.com",
-          "published_at": "2026-12-19T12:30:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 Chicago"
-        },
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC7 Los Angeles",
-          "t": "ABC7 洛杉矶",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnlGM0poOFFTRlRJbi1ZVnExRnNfV3hhb2kwc0xBNkR6NFBuNGc0VnYwRXBEZXp0T1VNYWlManduLW8xRFlRVjdIdFE3SVFyMldzTzVPUzg0TWsxdTBEcTNaSFU2UkZoNEptTjRCWEdYMF9QZFFfTTFEOHpwcWxHaGRDeHpRSHQ3S0N1cA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc7.com",
-          "published_at": "2026-12-19T12:18:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 Los Angeles"
-        },
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC30 Fresno",
-          "t": "ABC30 弗雷斯诺",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbW1YNXRxSmZGb0N5a2oxMXppdFlLekVYM0Vra1E1czNUVWNvWjRBLWo0THpwdUtGRzAzdDBRQlpONGNFRGhrQ3VnN1ExMEdKZW1UUnYtT0s1Y0lfME04bTJXa0Z1Z2oxT3FzekxGWFdCbW9VdXNCVVpvMGxXWXp4WVlyai14MlpLZjhKSXBn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc30.com",
-          "published_at": "2026-12-19T12:18:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC30 Fresno"
-        },
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC11 News",
-          "t": "FAA官员推动AI接手一些职责-ABC11新闻.",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTJUeUtpZjdFbk80SXYtblQzaC1uMXFYbXpJUXBndHpqT3QtMGhpWXExVXpQam0wX05oUURDTENmdXFGV2tTUkVTTHFseVFTUGpiTFpXZVoxeE5JMUd2TE9Vb2lrS0J1SEpWZlR2Wnc2OTYyQ092NnFaNy1BTmdkdnVLcGQteDVmUml2Zkxn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc11.com",
-          "published_at": "2026-12-19T12:18:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC11 News"
-        },
-        {
-          "title": "FAA officials push for AI to take over some duties - ABC7 Bay Area",
-          "t": "ABC7 湾区",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmRuN2M2ZE9xT3plYWhKOG5ndGhJTHlyT0YyZ0VJMFFfT3NoNWxNVXRvWjQyeTBxc3RvbWJ0VWg4TmV2WTVXcE0zYUxQYXBjdFAxY0o0YkwzNG9TbzJqd2hOZFBHTDJnbDRZLWZRczUzN1ZwaWlkZ1pWUGRLMXVCNG5jeF9kZnJPUUF4SzF3WkpPdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc7news.com",
-          "published_at": "2026-12-19T12:18:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 Bay Area"
-        }
-      ],
-      "id": "2026-12-20-a899163dc6049d2c8355",
-      "detail_path": "data/events/2026-12-20.json",
-      "first_seen_at": "2026-12-19T18:46:11Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
-      "first_published_at": "2026-12-19T12:18:07Z",
-      "latest_published_at": "2026-12-19T12:30:25Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
       "rank": 5
     },
     {
@@ -755,7 +754,7 @@
       "id": "2026-12-20-995bcd08a7a710676447",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T19:01:41Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T02:11:31Z",
       "latest_published_at": "2026-12-19T12:09:22Z",
       "total_article_count": 4,
@@ -835,7 +834,7 @@
       "id": "2026-12-20-eb74f88c6c730b60e8e3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T16:01:36Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T07:13:58Z",
       "latest_published_at": "2026-12-19T10:24:28Z",
       "total_article_count": 4,
@@ -902,12 +901,79 @@
       "id": "2026-12-20-c028a5e31e41aa0c7924",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:31:28Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T21:54:53Z",
       "latest_published_at": "2026-12-19T23:37:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 8
+    },
+    {
+      "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUXhBZW8xd1JHcnlFMWNVaXpXeGJYYm5EcnpQbnYzTjJTdkprWE1QcDNkNTJhc1FSaFA4VEpGbFBnTGNoVkZHS2dxblkyWlpkVklyRGNMb3JUUmdVbGpxQkNKcUFUOWhiUW1fX0tDRm1ZLWg1RDl4MFd0Mndra1V2SWlOTXg4cVhxTngxbWUzVnNkXzROX19pUDhn?oc=5",
+      "summary": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 新华网客户端 伊朗称又一艘油轮在霍尔木兹海峡以东海域触雷 手机新浪网 “数量堪比海中鱼群”！伊朗首次展示霍尔木兹海峡水雷 凤凰网 伊朗称4艘油轮在霍尔木兹海峡爆炸起火 新华网 “水雷可能和鱼一样多”，霍尔木兹海峡，传来大消息！至少8艘油轮遭袭，美媒：这是开战以来最暴力的一天 Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-19T17:34:50Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "商洛之窗",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUXhBZW8xd1JHcnlFMWNVaXpXeGJYYm5EcnpQbnYzTjJTdkprWE1QcDNkNTJhc1FSaFA4VEpGbFBnTGNoVkZHS2dxblkyWlpkVklyRGNMb3JUUmdVbGpxQkNKcUFUOWhiUW1fX0tDRm1ZLWg1RDl4MFd0Mndra1V2SWlOTXg4cVhxTngxbWUzVnNkXzROX19pUDhn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-19T17:34:50Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 商洛之窗",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUkdlNFM4VkZWZjlPQXZUaGZ6Sm15NFlGQnkwUDlzUVgyWXhqa1JVWHpIYlYtNUdqamlkYjdpR2t2QnVSMmV5dk1BUkZLSXd3VWg2QVNwNC1DQ2FRRG1Jd1kwOTVYdGM?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.slrbs.com",
+          "published_at": "2026-12-19T17:28:56Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "商洛之窗"
+        },
+        {
+          "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56WkRQSllMY0w1VDZLVE43UVFqU1lZOWQwTUFnQmxLdHh4SEZVNDh4dVpyX0J3UVZxa0dRZE12am55RGJ1Z3BHZWRzb2d4WllXWlJRQldFR0V4MEJteW1FMm10QU5reDZkaFFHa09pb1QtVnRqN3IxejVsdVVKRG8?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-19T17:28:56Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-20-1382e62d4ddea63a3b3a",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-20T00:16:04Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
+      "first_published_at": "2026-12-19T17:28:56Z",
+      "latest_published_at": "2026-12-19T17:34:50Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 9
     },
     {
       "title": "新华社评论员：把准经济工作正确政治方向——论学习贯彻中央经济工作会议精神 - 新华网客户端",
@@ -969,12 +1035,12 @@
       "id": "2026-12-20-c77ed075f532f8724782",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:46:14Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T15:40:18Z",
       "latest_published_at": "2026-12-19T16:10:35Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "持续筑牢农业农村发展基础 - 中国日报网",
@@ -1036,17 +1102,17 @@
       "id": "2026-12-20-9d99982c1f2538645957",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T19:31:33Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T01:37:00Z",
       "latest_published_at": "2026-12-19T14:15:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "2026贺岁档总票房破13亿 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rZnZCRW12dlpYMU00Z2Y5Q1Fua2h5TVg1czV6cENCQ0J4TXdrSXAwdlpPeERmSTVWLXBySDRaRWRjekJBM0VRWGRLdGEtVF9TdmFfc3R3ZXlBTmJERF9PRkxiY2REeFRPakFKM1B2ZEVoYnNsa2pORA?oc=5",
-      "summary": "2026贺岁档总票房破13亿 新浪财经 2026贺岁档总票房破12亿元 央视网 2026年12月电影票房突破10亿元，《复仇者联盟5》以5.88亿领跑 凤凰网科技 2026电影贺岁档票房已超10亿元！超70部影片奉上年末观影大餐 中国网 从真假美猴王到复仇者联盟，这个贺岁档有70 多部新片等你|央视新闻|贺岁档|票房_新浪新闻 手机新浪网",
+      "summary": "2026贺岁档总票房破13亿 新浪财经 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新浪财经",
@@ -1127,12 +1193,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网客户端",
@@ -1194,12 +1260,12 @@
       "id": "2026-12-20-ef623de7cf55c9e43a70",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:46:33Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T13:18:10Z",
       "latest_published_at": "2026-12-19T13:39:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
@@ -1285,12 +1351,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 中国经济网",
@@ -1352,12 +1418,12 @@
       "id": "2026-12-20-0fb1bd402d97aac2395d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:16:25Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T11:36:53Z",
       "latest_published_at": "2026-12-19T12:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence - Yahoo Sports",
@@ -1419,12 +1485,12 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "电影《复仇者联盟5》内地票房破6亿 - Sohu",
@@ -1498,12 +1564,12 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车 - 新华网",
@@ -1565,12 +1631,12 @@
       "id": "2026-12-19-de4388aca4386d41fe6d",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:46:23Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T01:46:10Z",
       "latest_published_at": "2026-12-19T01:58:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Jeanette Biedermann teilt neue Babyfotos mit ihrem Sohn - STERN.de",
@@ -1631,12 +1697,12 @@
       "id": "2026-12-20-8af14103ea6a2d7918d1",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T21:46:19Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T08:16:00Z",
       "latest_published_at": "2026-12-19T13:27:00Z",
       "total_article_count": 3,
       "total_source_count": 2,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田 - 産経ニュース",
@@ -1697,65 +1763,10 @@
       "id": "2026-12-20-a112fda54f369c2518a6",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T22:00:12Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
+      "last_ranked_at": "2026-12-20T00:16:04Z",
       "first_published_at": "2026-12-19T09:15:17Z",
       "latest_published_at": "2026-12-19T12:02:55Z",
       "total_article_count": 3,
-      "total_source_count": 2,
-      "rank": 19
-    },
-    {
-      "title": "King Charles to give Christmas message from Highgrove home for first time",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-      "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles, 78, has varied the location for his traditional festive speech ",
-      "source": "The Guardian World",
-      "category": "国际",
-      "publisher": "The Guardian World",
-      "coverage": "world",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-19T23:16:17Z",
-      "lang": "en",
-      "t": "查尔斯国王第一次给Highgrove的圣诞贺词",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC",
-        "The Guardian"
-      ],
-      "articles": [
-        {
-          "title": "King Charles to give Christmas message from Highgrove home for first time",
-          "t": "查尔斯国王第一次给Highgrove的圣诞贺词",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-          "source": "The Guardian World",
-          "publisher_url": "",
-          "published_at": "2026-12-19T23:16:17Z",
-          "lang": "en",
-          "country": "UK",
-          "category": "国际",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "King's Christmas message to come from Highgrove for first time",
-          "t": "国王的圣诞贺词 第一次来自Highgrove",
-          "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "publisher_url": "",
-          "published_at": "2026-12-19T22:02:29Z",
-          "lang": "en",
-          "country": "UK",
-          "category": "头条",
-          "publisher": "BBC"
-        }
-      ],
-      "id": "2026-12-20-150b1f6821e4d631b462",
-      "detail_path": "data/events/2026-12-20.json",
-      "first_seen_at": "2026-12-19T23:31:28Z",
-      "last_ranked_at": "2026-12-20T00:01:41Z",
-      "first_published_at": "2026-12-19T22:02:29Z",
-      "latest_published_at": "2026-12-19T23:16:17Z",
-      "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
     }
