@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:13:43Z",
+  "updated_at": "2026-12-20T16:16:19Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,8 +15,8 @@
       "published_at": "2026-12-20T02:16:02Z",
       "lang": "en",
       "t": "FAA官员推动AI接管一些空中交通管制员职责-WIBW",
-      "source_count": 81,
-      "article_count": 81,
+      "source_count": 82,
+      "article_count": 82,
       "sources": [
         "14 News",
         "ABC7 WWSB",
@@ -88,6 +88,7 @@
         "WOWT",
         "WPTA | 21Alive | Fort Wayne, IN",
         "WRDW",
+        "WSAW",
         "WSAZ",
         "WSFA",
         "WSMV",
@@ -678,6 +679,18 @@
           "publisher": "WRDW"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WSAW",
+          "t": "FAA官员催促AI接手一些空中交通管制员的职责 - WASW",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2E1STFkbXhLbF9jREtLS1FVcWU2eTVPVnNWY0h2eGZrU2pPODlQNUFSWnhhZE9JMXVBcTNxbG1xdUNHRG92bC1tLXRhX1VfWVg4LWtaYTZydzh5ZW9UMENQNzlFWndoVDh4NUROanJERlVIOEQ0MklBYUcwak5VclpQWVNwS0stVGY1U084emduNmpPSHl0ZG9xckRhZ1NDczVWQUZ1M2Y?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wsaw.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSAW"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WBAY",
           "t": "FAA官员催促AI接管一些空中交通管制职责 - WBAY",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWNTY1VoNDFCbTFLaFJubVFNSzZIVTdKYnBHamR3YXhUUnVMaS03UXI3Ry1tNi1OM1ZPbmZLTE5RTWJ2aldfT25vYlk5d2RlZFlWbk1tWi1waTJhRWFLalVUYWd3UmNjUWZyNlk2UlJ0VG1yWlU5QkJJTFItSUE2ZFQzbmtGWWs0VXRiNkk2UE5GaFVVNkh4VHJKYU03NmhlSTZyM0MtUC0?oc=5",
@@ -1257,11 +1270,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 96,
-      "total_source_count": 96,
+      "total_article_count": 97,
+      "total_source_count": 97,
       "rank": 1
     },
     {
@@ -1363,7 +1376,7 @@
       "id": "2026-12-20-3b378dab29b7e69f4262",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T06:31:22Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T02:09:36Z",
       "latest_published_at": "2026-12-20T12:23:00Z",
       "total_article_count": 6,
@@ -1443,7 +1456,7 @@
       "id": "2026-12-20-c7c42880bd5aca6681b0",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T14:46:13Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T23:25:05Z",
       "latest_published_at": "2026-12-20T14:40:36Z",
       "total_article_count": 4,
@@ -1523,7 +1536,7 @@
       "id": "2026-12-20-3817ee24f6e3642f836a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T13:46:26Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T00:49:12Z",
       "latest_published_at": "2026-12-20T10:15:00Z",
       "total_article_count": 4,
@@ -1603,12 +1616,79 @@
       "id": "2026-12-20-1382e62d4ddea63a3b3a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T00:16:04Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T17:28:56Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 5
+    },
+    {
+      "title": "第七届庐山国际爱情电影周启幕 - Sohu",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHpZOGFVenZlSWI2VXdzbXRJT0JJbkkxb3F4OVhpRDFDdm40NmZ5NHpWWm9pRXFFTzNyVEh3ajRBY2FuQ3owc01aN3ZfZkR6bUNJSEMwN3I1elVaenN3WG9IYUZoNjk5WVdkdjg2dDFFeGVGckp6ZW1INzZ4blJYTTdFNVdhZ2RhME9qeQ?oc=5",
+      "summary": "第七届庐山国际爱情电影周启幕 Sohu 第七届庐山国际爱情电影周12月19日开幕 近40部影片亮相 凤凰网江西 56岁钟丽缇-8℃暴雪天穿抹胸走红毯，冻得全程捂肚上热搜，本人回应：真的不冷，穿了很厚的光腿神器，难得的美景当然要配美美的造型 ThePaper.cn 意大利电影人马可·穆勒：“年轻人镜头下有中国新景” 新浪财经 女明星暴风雪中走红毯引热议，钟丽缇冻得全程捂着肚子登上热搜 网易新闻客户端",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "Sohu",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-20T13:56:33Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Sohu",
+        "ThePaper.cn",
+        "新浪财经"
+      ],
+      "articles": [
+        {
+          "title": "第七届庐山国际爱情电影周启幕 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHpZOGFVenZlSWI2VXdzbXRJT0JJbkkxb3F4OVhpRDFDdm40NmZ5NHpWWm9pRXFFTzNyVEh3ajRBY2FuQ3owc01aN3ZfZkR6bUNJSEMwN3I1elVaenN3WG9IYUZoNjk5WVdkdjg2dDFFeGVGckp6ZW1INzZ4blJYTTdFNVdhZ2RhME9qeQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-20T13:56:33Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "第七届庐山国际爱情电影周启幕，不断擦亮庐山文化名片 - 新浪财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1ZSWFplcEdLS2pjREwxbGx1SHczaGJzeUhoYTRSalhscFpQenIzMUo5YUpCQjJ2MnJLNVdTaExma2tYUjhqbnl4UTI1OXItVDJpLThhYlVFV215bDFMU2xJdXM5blh1a3A1UlVhejVFb3FXbm9DRW9OeklZcjdOOEdGQXNsbXppaW5J?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.sina.cn",
+          "published_at": "2026-12-20T07:19:46Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新浪财经"
+        },
+        {
+          "title": "第七届庐山国际爱情电影周启幕，不断擦亮庐山文化名片 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMi1PSDVldlFabVVsT215NmVvWWFIZDZlZTNTUzdkWDNCSElSOUZFM2VXQVNpY19wWFBMX1R4REJjR1FJNV81OVo3RTBsTWlDVWJsMVpvajhqSFFISWc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.thepaper.cn",
+          "published_at": "2026-12-20T07:14:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-21-fe28388ce9883eaed112",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-20T16:16:19Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
+      "first_published_at": "2026-12-20T07:14:20Z",
+      "latest_published_at": "2026-12-20T13:56:33Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 6
     },
     {
       "title": "AI anxiety shifts from layoff worries to existential fears - Lee News Central",
@@ -1670,12 +1750,12 @@
       "id": "2026-12-20-ac03973bcc9bf45e10b4",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T13:31:29Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T12:30:00Z",
       "latest_published_at": "2026-12-20T12:30:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "伊朗德黑兰省发生两辆汽车爆炸事件 - 中国新闻网",
@@ -1737,12 +1817,12 @@
       "id": "2026-12-20-4e7128af662d9c00904e",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T15:46:13Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T11:22:24Z",
       "latest_published_at": "2026-12-20T11:54:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "黑龙江省对哈尔滨有关企业宰销濒死病猪问题提级调查 - 凤凰网财经",
@@ -1804,12 +1884,12 @@
       "id": "2026-12-20-f2d92730b06f32015eb8",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T11:31:26Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T08:40:34Z",
       "latest_published_at": "2026-12-20T08:58:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "中通快递全面自查自纠 暂停涉事网点国际业务 - 新浪财经",
@@ -1871,12 +1951,12 @@
       "id": "2026-12-20-5cf8f58ba8fcf92f7f9b",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T13:16:23Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T04:20:53Z",
       "latest_published_at": "2026-12-20T08:52:13Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "广电运通(002152.SZ)控股子公司中金支付《支付业务许可证》处于中止续展审查阶段 - Sohu",
@@ -1938,12 +2018,12 @@
       "id": "2026-12-20-1cdaf48f68bd319e4e6d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T14:46:13Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T08:07:00Z",
       "latest_published_at": "2026-12-20T08:50:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻- 中国日报网 - China Daily",
@@ -2005,12 +2085,12 @@
       "id": "2026-12-20-8d66f5f8cc46cbdee80e",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T12:31:33Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T20:05:00Z",
       "latest_published_at": "2026-12-20T08:32:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "韩文秀：要扎实有序化解地方政府债务风险 - 证券时报",
@@ -2072,12 +2152,12 @@
       "id": "2026-12-20-606877b3fd1f046fa0c2",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T11:16:15Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T03:57:36Z",
       "latest_published_at": "2026-12-20T04:12:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换-新闻中心 - 中国宁波网",
@@ -2139,12 +2219,12 @@
       "id": "2026-12-20-818d25f80096701bca8a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T05:31:19Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T02:01:52Z",
       "latest_published_at": "2026-12-20T03:12:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "土耳其东部发生5.7级地震已展开大规模搜救--国际 - 人民网",
@@ -2206,12 +2286,12 @@
       "id": "2026-12-20-6298ede834d09fcc8bb3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:46:46Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T23:25:17Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "多只AI硬件龙头，被机构盯上！机器人概念火了 - 21财经",
@@ -2273,12 +2353,12 @@
       "id": "2026-12-20-0e49432a4cc74dbf277c",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T09:01:35Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T23:48:00Z",
       "latest_published_at": "2026-12-20T00:51:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "湖南全力防范应对低温雨雪冰冻天气 - 湖南红网",
@@ -2340,12 +2420,12 @@
       "id": "2026-12-20-e88d2f05449340f221d9",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T04:16:26Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T23:14:00Z",
       "latest_published_at": "2026-12-20T00:46:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "『M-1』裏番組にネット悲鳴「視聴者泣かせ」「リモコンの奪い合いが始まるぞ」 - オリコンニュース",
@@ -2407,12 +2487,12 @@
       "id": "2026-12-20-9879f28b05868de5b7a9",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T07:46:18Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-20T00:30:00Z",
       "latest_published_at": "2026-12-20T00:30:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "美军在东太平洋打击一艘所谓“贩毒船” - 紫牛新闻",
@@ -2474,12 +2554,12 @@
       "id": "2026-12-20-c028a5e31e41aa0c7924",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:31:28Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T21:54:53Z",
       "latest_published_at": "2026-12-19T23:37:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "意大利罗马一庄园多件艺术品遭破坏 预估损失超1100万欧元 - 潮新闻客户端",
@@ -2541,65 +2621,11 @@
       "id": "2026-12-20-8a5eac5c1a7bc7b186a3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T05:44:19Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
+      "last_ranked_at": "2026-12-20T16:16:19Z",
       "first_published_at": "2026-12-19T22:38:22Z",
       "latest_published_at": "2026-12-19T23:13:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
-      "summary": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies Al Jazeera Tens of thousands of Hezbollah supporters stage mass protest in central Beirut BBC One killed, three injured in gunfire after Hezbollah rally in Beirut, security officials say The Hindu ‘We won’",
-      "source": "Google News 印度",
-      "category": "头条",
-      "publisher": "Al Jazeera",
-      "publisher_url": "https://www.aljazeera.com",
-      "country": "IN",
-      "published_at": "2026-12-20T14:37:30Z",
-      "lang": "en",
-      "t": "黎巴嫩权力斗争加剧,",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "Al Jazeera English"
-      ],
-      "articles": [
-        {
-          "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies - Al Jazeera",
-          "t": "黎巴嫩权力斗争加剧,",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.aljazeera.com",
-          "published_at": "2026-12-20T14:37:30Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-          "t": "黎巴嫩权力斗争加剧,",
-          "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "publisher_url": "",
-          "published_at": "2026-12-20T11:22:57Z",
-          "lang": "en",
-          "country": "QA",
-          "category": "国际",
-          "publisher": "Al Jazeera English"
-        }
-      ],
-      "id": "2026-12-20-5a62e17eda03af0db224",
-      "detail_path": "data/events/2026-12-20.json",
-      "first_seen_at": "2026-12-20T15:16:20Z",
-      "last_ranked_at": "2026-12-20T16:13:43Z",
-      "first_published_at": "2026-12-20T11:22:57Z",
-      "latest_published_at": "2026-12-20T14:37:30Z",
-      "total_article_count": 2,
-      "total_source_count": 2,
       "rank": 20
     }
   ]
