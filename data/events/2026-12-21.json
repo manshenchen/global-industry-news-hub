@@ -75,12 +75,12 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-20T20:46:21Z",
+      "last_ranked_at": "2026-12-20T21:01:25Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 6
     },
     "2026-12-21-2808d932906ce62574b2": {
       "title": "美股重要调整，下周一生效 - 京报网",
@@ -142,7 +142,7 @@
       "id": "2026-12-21-2808d932906ce62574b2",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T17:16:28Z",
-      "last_ranked_at": "2026-12-20T20:46:21Z",
+      "last_ranked_at": "2026-12-20T21:01:25Z",
       "first_published_at": "2026-12-19T22:30:00Z",
       "latest_published_at": "2026-12-20T00:45:16Z",
       "total_article_count": 3,
@@ -295,11 +295,12 @@
       "published_at": "2026-12-20T20:24:28Z",
       "lang": "en",
       "t": "国会在Nvidia调查后,",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "Bozeman Daily Chronicle",
+        "U.S. News & World Report",
         "WRAL"
       ],
       "articles": [
@@ -338,17 +339,29 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Bozeman Daily Chronicle"
+        },
+        {
+          "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations - U.S. News & World Report",
+          "t": "Nvidia Aftermath调查中的国会Rushes to Tighten AI出口管制 - 美国新闻和世界报告",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd19NWDBPbm1kSmVwZnhvOFk3SUFZWmhtNmxSV0VxVWdIcE9fT21MMk5ndzh3bThYalE0NDhycnFKYmhjZjNsd1o5RURiZ0otdUxISU94TDY0NU5BYmtnb1NIWHR0eF9KeU4zSm1qREk3NlpnelJWT20tWHJNVHVBM00tYVdxenNIYXBfcU1HaDllM0kxbXEzbWkxV3pNaUtxYXFQa2h4b3Z3NjZDRGhKTGNseHNsMEtoWF80bzV0S2JTSXoxNk94ZmFHTlFOdXBfZFJ4Vmc3SQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.usnews.com",
+          "published_at": "2026-12-20T19:46:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "U.S. News & World Report"
         }
       ],
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-20T20:46:21Z",
-      "first_published_at": "2026-12-20T19:46:39Z",
+      "last_ranked_at": "2026-12-20T21:01:25Z",
+      "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-20T20:24:28Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 7
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 3
     },
     "2026-12-21-cd85cbab491fa4e0e309": {
       "title": "700项重要国家标准发布！涉高新、安全、民生 - 新浪财经",
@@ -410,7 +423,7 @@
       "id": "2026-12-21-cd85cbab491fa4e0e309",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-20T20:46:21Z",
+      "last_ranked_at": "2026-12-20T21:01:25Z",
       "first_published_at": "2026-12-20T10:30:16Z",
       "latest_published_at": "2026-12-20T15:27:35Z",
       "total_article_count": 3,
@@ -429,12 +442,13 @@
       "published_at": "2026-12-20T19:41:00Z",
       "lang": "en",
       "t": "Timothée Chalamet Drops F-Bomb On SNL 为AI Guardrails欢呼:参见视频 - KFBK新闻电台",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "KFBK News Radio",
         "LateNighter",
-        "Newsradio WOOD 1300 and 106.9 FM"
+        "Newsradio WOOD 1300 and 106.9 FM",
+        "Star 94.1"
       ],
       "articles": [
         {
@@ -462,6 +476,18 @@
           "publisher": "Newsradio WOOD 1300 and 106.9 FM"
         },
         {
+          "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - Star 94.1",
+          "t": "Timothée Chalamet Drops F-Bomb On SNL With Please for AI Guardrails:见\"视频-明星94.1\".",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHE2QWdqLV9CUWFXYlA1SWhRZlpwYUZ3dkRCRl9od1pTYW0tZ3FINGpseTJ2SEZTMzFiOUpVbXVoYmVtYXNZTkRaZTFsQ2gtRzlfUWx6OTh5VzdKcFdqWUtKcHJwM20tMFpTZVN2RGFWb1U1YktUVXNBc1ZsVm1yV01Rb0xwMzZEQU9kZ21CSzFLUWhmT01VWm9fTldMM2RtX3E2VW01OU5tZnBMMXpaaFpFYXZSOUlpUEcyTTM3elY2TWQxc0E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://star941fm.iheart.com",
+          "published_at": "2026-12-20T19:41:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Star 94.1"
+        },
+        {
           "title": "Timothée Chalamet Drops F-Bomb in SNL Goodnights Plea for AI Guardrails - LateNighter",
           "t": "Timothée Chalamet Drops F-Bomb in SNL 《晚安》为AI Guardrails-晚夜报",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15Z2MwOTNoQjI4aGVwakZ4VW9sb2daZTNOWWFVRFFQWUtEbWNUdjBfbHJ4X3c5VzBRLTVVTmxzSGNCb3ZSZmk5a3YwZ3JLZU9wTFAwaDNFbnpjNTVVWlN0OWthUndRRjlyVl8yaXM3MEhia1Y5RFpvOQ?oc=5",
@@ -477,13 +503,13 @@
       "id": "2026-12-21-3db436723a4bd0340aef",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:46:21Z",
-      "last_ranked_at": "2026-12-20T20:46:21Z",
+      "last_ranked_at": "2026-12-20T21:01:25Z",
       "first_published_at": "2026-12-20T06:37:56Z",
       "latest_published_at": "2026-12-20T19:41:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 8
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     }
   },
-  "updated_at": "2026-12-20T20:46:21Z"
+  "updated_at": "2026-12-20T21:01:25Z"
 }
