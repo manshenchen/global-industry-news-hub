@@ -1294,12 +1294,12 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T04:46:21Z",
+      "last_ranked_at": "2026-12-20T05:01:44Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
       "total_source_count": 12,
-      "rank": 3
+      "rank": 2
     },
     "2026-12-19-50f23f6ab27486b9b4d7": {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 观察者网",
@@ -2283,7 +2283,7 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T04:46:21Z",
+      "last_ranked_at": "2026-12-20T05:01:44Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
       "total_article_count": 64,
@@ -2436,16 +2436,13 @@
       "published_at": "2026-12-19T20:25:00Z",
       "lang": "en",
       "t": "为什么Nvidia很重要?这是AI产业,华尔街和美国经济的支柱-日本今日",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
-        "Bozeman Daily Chronicle",
         "Japan Today",
         "NBC Bay Area",
-        "The Seattle Times",
-        "WRAL",
-        "WTOP News"
+        "WRAL"
       ],
       "articles": [
         {
@@ -2536,12 +2533,12 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-20T04:46:21Z",
+      "last_ranked_at": "2026-12-20T05:01:44Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T20:25:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 2
+      "rank": 6
     },
     "2026-12-19-19fe60349fb7fc1ab51f": {
       "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
@@ -2749,7 +2746,7 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-20T04:46:21Z",
+      "last_ranked_at": "2026-12-20T05:01:44Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
@@ -2840,7 +2837,7 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-20T04:46:21Z",
+      "last_ranked_at": "2026-12-20T05:01:44Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
@@ -2931,7 +2928,7 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T04:46:21Z",
+      "last_ranked_at": "2026-12-20T05:01:44Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
@@ -3085,5 +3082,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T04:46:21Z"
+  "updated_at": "2026-12-20T05:01:44Z"
 }
