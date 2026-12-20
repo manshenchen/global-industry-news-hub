@@ -1294,7 +1294,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T05:31:19Z",
+      "last_ranked_at": "2026-12-20T05:44:19Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
@@ -1447,8 +1447,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 63,
-      "article_count": 63,
+      "source_count": 62,
+      "article_count": 62,
       "sources": [
         "14 News",
         "ABC11 News",
@@ -1475,7 +1475,6 @@
         "KWQC",
         "KWTX",
         "KY3",
-        "Lexington Herald Leader",
         "News Channel 6 | Wichita Falls, TX",
         "NewsChannel 10",
         "NewsNation",
@@ -1586,6 +1585,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WAFB"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KLTV.com",
+          "t": "FAA官员推动AI接管部分空中交通管制职责 - KLTV.com.",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREtkQTVQaWQzckxmQUZQVHVJVUluYzNldlBXZHBibDdEaWY2TmZncXlWMVhCZVdwakVBdFdaZVNCblkzWW5HZThSbDdNZDBnRVZqdkZDcVZUaWFzWnJPX041a0h1T2ZydkdjbWV1ZTE5QWdrd2lDdXZuRHlHZlQxeWtGUWt1R3VtQXBIWmNzMnpJa0V0MnpNbkFrbmU2bmJR0gG0AUFVX3lxTFBBQU5sNmdKYUhtaTZoQm1GMlFPaFdYMkxocEtaT2VyYjU5WWJGZ3dfNFd2b3hmVG5HRjFIc2kxMHZza1c1OGFjWUhMaEoydW5PVU4yT182ZEgyOWJXOTY0WnRZeXhUT2dMVmVYYlVERFY0X3VhczFQVDhWYUpZdDFjV25SS0VfNURtRmk3ZVJPbndpQkdoZ1lFRFhyaUg4eHBWMVpYQW5zc0dsNUtsUXdGR180OA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kltv.com",
+          "published_at": "2026-12-20T01:40:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KLTV.com"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WIS News 10",
@@ -1730,18 +1741,6 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WECT"
-        },
-        {
-          "title": "FAA officials push for AI to take over some air traffic controller duties - KLTV.com",
-          "t": "FAA官员推动AI接管部分空中交通管制职责 - KLTV.com.",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2p5bjNqaHJOX0FTM0V5YmtzUko0SEo3djRTX1BqYU00dUdESUZwRXpCT3pGdndzdFBoaVJzazdZSkpfeUI2Rlh1Q2NJWmpqLUhQcmFoQlVkM1ZZRldrWUhNR2diYXpnSWxocjg1S1IxODJ6QUZ1cDNtR3JNTkRYcHItLVJaa1hNWWdyOVNlNGx6eGVpMS1YTmhRRjVlMEZBZGo0VUlKeS0?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kltv.com",
-          "published_at": "2026-12-20T01:38:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KLTV.com"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WDTV 5",
@@ -2335,7 +2334,7 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T05:31:19Z",
+      "last_ranked_at": "2026-12-20T05:44:19Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
       "total_article_count": 68,
@@ -2584,12 +2583,12 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-20T05:31:19Z",
+      "last_ranked_at": "2026-12-20T05:44:19Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T20:25:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-19-19fe60349fb7fc1ab51f": {
       "title": "古巴外长：美国政府执意给古巴人民制造苦难 - 中国日报网",
@@ -2888,12 +2887,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-20T05:31:19Z",
+      "last_ranked_at": "2026-12-20T05:44:19Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-19-06bf4418c9e478b149aa": {
       "title": "2026贺岁档总票房破13亿 - 新浪财经",
@@ -2979,12 +2978,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T05:31:19Z",
+      "last_ranked_at": "2026-12-20T05:44:19Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-19-73e029f7cff2d323f450": {
       "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests - Al Jazeera",
@@ -3133,5 +3132,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T05:31:19Z"
+  "updated_at": "2026-12-20T05:44:19Z"
 }
