@@ -1291,12 +1291,12 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T12:16:29Z",
+      "last_ranked_at": "2026-12-20T12:31:33Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
       "total_source_count": 12,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-19-50f23f6ab27486b9b4d7": {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 观察者网",
@@ -1444,15 +1444,10 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 86,
-      "article_count": 86,
+      "source_count": 82,
+      "article_count": 82,
       "sources": [
         "14 News",
-        "ABC11 News",
-        "ABC30 Fresno",
-        "ABC7 Bay Area",
-        "ABC7 Chicago",
-        "ABC7 Los Angeles",
         "ABC7 WWSB",
         "Action News 5",
         "Alaska's News Source",
@@ -1503,6 +1498,7 @@
         "WCTV",
         "WDRB",
         "WDTV 5",
+        "WEAU",
         "WECT",
         "Western Mass News",
         "WFLX",
@@ -1894,6 +1890,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WFLX"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WEAU",
+          "t": "FAA官员推动AI接管一些空中交通管制员职责 - WEAU.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3R1MkZmLTFIM1RlMFZ5T0dXNF9lY1QtY3hMbk9weElRRENCVDhyQTVhMDZCaWxwODVfOWdIdnlUd2cyai1zcVVUcExiT18wWVlLNHVzR0pEek9XOFV6ei04RXlKbThORDZGTEhQTDdyUEZ5a3pXaTh2RUd4Vll2b0Y3WnBhTjUwaEIzbEZlT1JiMndNcWI3bzVxZ2xnSjA0N3lyYVA0LVg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.weau.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WEAU"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WNDU",
@@ -2643,11 +2651,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T12:16:29Z",
+      "last_ranked_at": "2026-12-20T12:31:33Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 92,
-      "total_source_count": 92,
+      "total_article_count": 93,
+      "total_source_count": 93,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -3287,12 +3295,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T12:16:29Z",
+      "last_ranked_at": "2026-12-20T12:31:33Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-19-73e029f7cff2d323f450": {
       "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests - Al Jazeera",
@@ -3441,5 +3449,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T12:16:29Z"
+  "updated_at": "2026-12-20T12:31:33Z"
 }
