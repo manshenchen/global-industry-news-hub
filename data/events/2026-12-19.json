@@ -1444,8 +1444,8 @@
       "published_at": "2026-12-20T02:16:02Z",
       "lang": "en",
       "t": "FAA官员推动AI接管一些空中交通管制员职责-WIBW",
-      "source_count": 80,
-      "article_count": 80,
+      "source_count": 81,
+      "article_count": 81,
       "sources": [
         "14 News",
         "ABC7 WWSB",
@@ -1523,6 +1523,7 @@
         "WTOK",
         "WTVA",
         "WTVM.com",
+        "WTVY",
         "WVIR",
         "WVVA",
         "WWNY",
@@ -1924,6 +1925,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WCAX"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WTVY",
+          "t": "FAA官员推动AI接管部分空中交通管制职责-WTVY.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmVDcjRsdDFRYWpHeVctaW5jbWJ2UVczQ2l2YlFqb1FuMmxRUUlSakhVWkI3X1Y5dGhBM2xhalZTRFRlNmJWbkJmcU9qdjFpeVVtQTJsRXVBdm9oRTlPQ1FmRnZlRFVfNVo1bk9CUmVpUVQxa0RmM3h1ZG1ENEpqV2Ztdks4X3FoTnlGSmtvdURZYkJsQ3JJLTJabzRLRnVSUnJxUUpKZkc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wtvy.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTVY"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WSFA",
@@ -2673,11 +2686,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T16:01:44Z",
+      "last_ranked_at": "2026-12-20T16:13:43Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 95,
-      "total_source_count": 95,
+      "total_article_count": 96,
+      "total_source_count": 96,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -3471,5 +3484,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T16:01:44Z"
+  "updated_at": "2026-12-20T16:13:43Z"
 }
