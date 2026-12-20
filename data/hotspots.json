@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:01:41Z",
+  "updated_at": "2026-12-20T03:16:19Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,23 +15,27 @@
       "published_at": "2026-12-20T01:40:00Z",
       "lang": "en",
       "t": "FAA官员推动AI接管一些空中交通管制职责 - WABI.",
-      "source_count": 35,
-      "article_count": 35,
+      "source_count": 46,
+      "article_count": 46,
       "sources": [
         "ABC11 News",
         "ABC30 Fresno",
         "ABC7 Bay Area",
         "ABC7 Chicago",
         "ABC7 Los Angeles",
+        "Cleveland 19 News",
         "Forth.News",
         "FOX Carolina News",
+        "FOX19 | Cincinnati",
         "Hawaii News Now",
         "KBTX News 3",
         "KCTV",
         "KFVS12",
         "KLTV.com",
+        "KNOE",
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KPTV",
+        "KWQC",
         "KWTX",
         "KY3",
         "Lexington Herald Leader",
@@ -46,12 +50,19 @@
         "WCAX",
         "WCJB",
         "WDRB",
+        "WDTV 5",
         "WECT",
+        "WFSB",
         "WIS News 10",
+        "WITN",
+        "WJHG",
         "WKYT",
         "WLFI",
         "WMTV 15 NEWS",
+        "WNEM",
+        "WRDW",
         "WSFA",
+        "WTVA",
         "Yahoo"
       ],
       "articles": [
@@ -104,6 +115,18 @@
           "publisher": "KY3"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WJHG",
+          "t": "FAA官员催促AI接管一些空中交通管制员的职责-WJHG.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckFpV2xfZ19GNERZQVBhUF9fcUswRkY4WUVDbmNtLVpBMmRuVjZUdkxheE1WNmJYYVc1eDdnanl5Q0lhUWR5YnJBTEQzTTJMaFR5OFUwbUJuY3hXVFhNSXdpRFMxUWJlQ1hJbWNRLTFIdk1zMzFlTU04ZGZ6RGU3elpTUlhWdzY3WkxGRTljcnMyREVDOU5tRV9VZ0EwbUFRVEJsUFlZNjk?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wjhg.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WJHG"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - KBTX News 3",
           "t": "FAA官员推动AI接管部分空中交通管制职责-KBTX新闻3",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNenZPS24ydm5YZWlCVTVmdHZ2N2JpczNIMkVESmdYUEFreTdFY1pMUmh2VXVqUTVhVUdYMkdlYnVsT1dYM0diZXRfTGVTaDJLYmlxRkJxd0hyTnVvTEdwNE5XWXlFOVJ0Z183LTQ3SVhBMEFSUlhUdnJtak5UWHd5NkMxc3hzMnl4a0tuTTRtbmdkLUJ1UVRyNWlVM01jd0xJMkRkbWwweUk?oc=5",
@@ -126,6 +149,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WBTV"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WITN",
+          "t": "FAA官员推动AI接管部分空中交通管制员职责 - WITN",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOTcwb0oxbUlVdGR5Yl9qRmR5MGlVeTZ2cW5iYjdySWg1V2F3a0R5NC0tMjRMd2pEellGREl3bmUxY2ZPU1FmUDJHUW9CS19GTm9IbEpLY2Jud0tpOV9zdmdQeDNHYXBMblhJU1VHTFFsU1V3R0xlbWZOUFFySUtVaW5nR2R4QklqVTQ1OWJnbHlqbHJ2am5rNDdXcDFlbmFoOUcwMkNKWUs?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.witn.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WITN"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WCJB",
@@ -164,6 +199,30 @@
           "publisher": "KLTV.com"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WDTV 5",
+          "t": "FAA官员催促AI接管部分空中交通管制职责 - WDTV 5",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHdxWnBxQTFlVHVQenpXb2tSVDhlbjQ4N3kxX0ZfTTZBLTdYNkJ1ZHFqeEk4bWdUS2ZqRElac2laMUFmRzBXWlZjUHdjeHVKbkl1QVpIdDZrNllzb3VELVQ3SVRKYkppdUVaX05EZ0ItdkdlRFdWZUU4WERieVlwUm5MajFuV1I2Q1F0UFBDR0w3TF9wa25SOFozdWZhSHp4T29iVkVuV0U?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wdtv.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WDTV 5"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WFSB",
+          "t": "FAA官员催促AI接管部分空中交通管制职责 - WFSB",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjRpQ0hmaXQyNEFRNXJYNWNvRUtNUUgtQ2U5a0lTUmNhNFIyVGNZQTExZk40SGp2NkIyNXB3bk5Hd29TUnBiU3VUTzJFbUk3bHBFZTdaZHFsV2NPWGxyTkQtWnY3a3ZJWWtPZWVEeTByZDVrVGVKQ1B0a0pDM2ZNTmxKdEZtX0xKTkpGTUpCNXlDX1dyQ0FVZ2htNlRDeFg0cXJTTklkNHU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wfsb.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WFSB"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WCAX",
           "t": "FAA官员推动AI接管一些空中交通管制职责 - WCAX",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUWhmWDFoY2djMjQ0clFMMGZFQU1GSDlQQ2NqTEM2c1dVUERpclg0d2VrMmJBWTJCaXpTVEhSYWFwQkQ2RDhOTm9uM2dnNEdYU1ZzdTJQWm1naGxmREhvVVZndnJsRXJWY3hVT3lsWlhCem1OUjFLQnNDVEdHZldUck80a0tHckRaaXRZZWE5TGprWnBKcmNGd0tZMVg3YmlSbUFqNF9peWM?oc=5",
@@ -186,6 +245,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WSFA"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WTVA",
+          "t": "FAA官员推动AI接管一些空中交通管制职责 - WTVA",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHNMSGxXUGhubDBTYzAtNFRERXNVaHludXM3T29PY3lMeTEzU1ZGbHVEWmF5WXVXdWxYel9QZEVmd2hnZ2ZiYURMdFgyR3NwT2tpWG5wdDlLYm5uZlEyLUdMcW5IX25ITTkwcnIwYTZvZnZJaXlOM2lyU3pOUVZDczEzXzBjVDUzMUU5aXlTYU1TU25wemtIME5pZTN4WkxqaTc4NGVKOGs?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wtva.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTVA"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WKYT",
@@ -212,6 +283,18 @@
           "publisher": "KWTX"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KNOE",
+          "t": "FAA官员推动AI接管一些空中交通管制员的职责-KNOE",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2phY3ZxZ1AxZzU1TTNHYnYxa3RMbC1xcGptWmRKemZlV2p3R3NRdDdmNFdNTU9seVdaN0JjbEw5c1JOSUZFWGtLSXZJNXVfd0Z6LXFPbnp4NEE0MUNDZEtJTWdCSzlpRzQtSVlSVHE4eXBNUGNWb1FaSms2N25WM05BTEpoa2o1cm9tbXhySENGMzNlSnZNamswbmpNMm82MjJ2eEVoTW8?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.knoe.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KNOE"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WAFF",
           "t": "FAA官员催促AI接管一些空中交通管制职责 - WAFF.",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTFhcGNnb1laaGUwVGFKR3BpLW9tcG90aXZ2Y0JxTW93a2ZjcDRwb0l1cEh0ODBQWXhoRl9xNjJDeENnVnVqR2xGVnIxMkYyRUs0b3FBeGJLaGF6ZTExemZxUTY0OHNJaHdkVGZwQ3FqSDIwMy1MdkxMUjNwZnhFRDNtMG1vYm1qd1FxOGRLMFMxT1g1WUdqR214ZFRRR1RScnExRF9LUUw?oc=5",
@@ -222,6 +305,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WAFF"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WRDW",
+          "t": "FAA官员催促AI接管部分空中交通管制职责 - WRDW.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXE5bG4tbmZJTTZrWlFLcnQ1RWRVcENtSWlHZVV6dHhEYnBVYkFpRDJEQS02azRPM2dZc0trYnUxYTJ5Y2ZEUThybndnSTQtaXo5clFJSTFfYmhRbV9iU09iQk9wWnNCRV9wVFZwUWF4alpaMGVUYWxqSW5FdmFGTlctSnZjaU9MOXkwTVNYXzl5UGpOY2tvYjBXb1pxYnQ1RTlldkRmYlU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wrdw.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WRDW"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WLFI",
@@ -236,6 +331,18 @@
           "publisher": "WLFI"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KWQC",
+          "t": "FAA官员推动AI接管一些空中交通管制员的职责 - KWQC.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQejJ4MWdkLW85RjBjeFpUTFJNbDNqdk53RklQTUplZlNWaTktMzNqTGRRbFYxcFpEQjd2a2VZWHlpbER4OU4zZENjYV9CdThuT1lIc2piSmxPS243NWdZbzZjX0VPWEZxaThEZ0RGT1dvTENXWm93cGZnbjZObjY1Z2hSSmdRbkhmcm9pNnZOTE9WRGFsM1drcm1WcUZmbDEwekJYZm8wbTc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kwqc.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KWQC"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - KCTV",
           "t": "FAA官员催促AI接管一些空中交通管制职责 - KCTV",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDRiQ2Y4TGRsODhDODNBMlYwZE80V01fcTRJWjl0QkJjS1VTQXFoT0s4TVpVRDBuaDVkUm1RUG9Kd3R2TTM4cURVOE5iVVNGeXh5R2FPN2pPazZPaHgzR0dHMXZEZ2lhQlFwYlhTTzNOaG5JWUxUREw1VVJPSXpLMEF5RnFxT29EUHJyMkYzT3JHbU5GU1pISlEteFBzVzBUUE1UWHJlMjJEZw?oc=5",
@@ -246,6 +353,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KCTV"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - FOX19 | Cincinnati",
+          "t": "FAA官员催促AI接管一些空中交通管制员职责 - FOX19 QQ辛辛那提.",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0JJX0RzMFp0X204S0k0UG9WX2p5ZUhhOXRhc3B4aUZRU0NKWlljMU0wOVJXM1VZTUg3LU42c29ISm1CdUlURDhTY0NhZWhieHdrbGJtNC1JakhtTmJFc1RWUEU4SHVfMkFqNkRYclRFN2FYMU5ZajZzWnBjQWt0MUZFc01UVUVUYTFRdHVOdGJIN0s0alZRNDNPMlVfUkd2ektCeEtaQk9BUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fox19.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "FOX19 | Cincinnati"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - KFVS12",
@@ -296,6 +415,18 @@
           "publisher": "WMTV 15 NEWS"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - Cleveland 19 News",
+          "t": "FAA官员催促AI接管部分空中交通管制职责-克利夫兰19新闻.",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGJBa2QxaFpxZWVRWGUxRFhqdGNnYlAtcExPUVVfZlFJOEItUEU0S1NwSF8xQVdYbDgzNkVNWGxYZWtRdHY5d3djTkgzQ1o4YVdqdEUxbXNxNWRoNEFLV0lCSXV0UzdsSi1icjBfTmxWcU1xV2NPRVBpcS12bW1SbXpyeWYxdkM0MU5BX25vWloyTEZIX3E0UnFSc18ydjhndDY2LWpnMWtMbVF0Qk50Ulln?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cleveland19.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Cleveland 19 News"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - FOX Carolina News",
           "t": "FAA官员推动AI接管一些空中交通管制职责-FOX Carolina News",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU9KZjRyU3JPWUJHa1lEb3hmUFFoQzBTMElDRFlXSE9YWlBrUENDcndGM25GMng5dVU4MGhnejBobThBWGxreE1HNDRvVWhKNkc2eFJtdzNjOXBfdmk5czBaQ2FIWExnVzBpZWFmb0RPQ0dHWXNFYVVla1R6aUdNRFRXNEx2ckthRnZLVWgyUkNHbUdnVWRFU01QbTZjSm9pNml4R2Q2bGZkRHdBQmZRODd3?oc=5",
@@ -318,6 +449,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Hawaii News Now"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WNEM",
+          "t": "FAA官员催促AI接管一些空中交通管制职责 - WNEM",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb1E0UzhyZmFpWUloZzVoVk5BTE1yamc2V2tKM2ZzQWxGMmhmQ1FDQXdjbkRsODV4VV8zbm9Iamx5LWh6aXBZYjBuTGpabk1aaF9BMXJUdlhaNmdiWi1HS0IxQjF0ekxSLUFNNENNdlROdDVvTjZVVGZwQnRWdTJkZEtDY3k1NmZzd3V6ejBqS2E3X055OTdRc3dZTkRjZU5hS2lfdWd6QkVHdW9MRUVfYzI2R2NvQmhSZWdISg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wnem.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WNEM"
         },
         {
           "title": "FAA officials advocate for AI to take over some air traffic control duties: Report - NewsNation",
@@ -479,11 +622,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T01:40:00Z",
-      "total_article_count": 35,
-      "total_source_count": 35,
+      "total_article_count": 46,
+      "total_source_count": 46,
       "rank": 1
     },
     {
@@ -658,7 +801,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
@@ -777,104 +920,12 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T20:25:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 3
-    },
-    {
-      "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - MyStateline",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVURZbzNTTEtmMEdWM3BhdEZwYllOOENPeWpfRVF4d1prQWs4QUZvdHMyZGJRbE96NzJUUzBhazFtMmMzV01FaTZYUFBnRkZjM214WmFFZ193c0o0aGVCWldiMUh6UDBLTUtSaFgyaFV4XzlVUTBZbzRlNmFvZFJHZGMzdUI0V2pINlZZaUdxVUN6Z2tOcGtibmtzVDVkWlEtNkstV01kQ1QwUjRXVU9mTFRyV2hmeFlyd1VSd0JDanJYWEd4bFBSRNIByAFBVV95cUxNVURZbzNTTEtmMEdWM3BhdEZwYllOOENPeWpfRVF4d1prQWs4QUZvdHMyZGJRbE96NzJUUzBhazFtMmMzV01FaTZYUFBnRkZjM214WmFFZ193c0o0aGVCWldiMUh6UDBLTUtSaFgyaFV4XzlVUTBZbzRlNmFvZFJHZGMzdUI0V2pINlZZaUdxVUN6Z2tOcGtibmtzVDVkWlEtNkstV01kQ1QwUjRXVU9mTFRyV2hmeFlyd1VSd0JDanJYWEd4bFBSRA?oc=5",
-      "summary": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation MyStateline",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "MyStateline",
-      "publisher_url": "https://www.mystateline.com",
-      "country": "US",
-      "published_at": "2026-12-19T18:02:36Z",
-      "lang": "en",
-      "t": "2026年是更多人反抗大科技,",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "Broadband Breakfast",
-        "FOX40",
-        "KRQE",
-        "MyStateline"
-      ],
-      "articles": [
-        {
-          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - MyStateline",
-          "t": "2026年是更多人反抗大科技,",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVURZbzNTTEtmMEdWM3BhdEZwYllOOENPeWpfRVF4d1prQWs4QUZvdHMyZGJRbE96NzJUUzBhazFtMmMzV01FaTZYUFBnRkZjM214WmFFZ193c0o0aGVCWldiMUh6UDBLTUtSaFgyaFV4XzlVUTBZbzRlNmFvZFJHZGMzdUI0V2pINlZZaUdxVUN6Z2tOcGtibmtzVDVkWlEtNkstV01kQ1QwUjRXVU9mTFRyV2hmeFlyd1VSd0JDanJYWEd4bFBSRNIByAFBVV95cUxNVURZbzNTTEtmMEdWM3BhdEZwYllOOENPeWpfRVF4d1prQWs4QUZvdHMyZGJRbE96NzJUUzBhazFtMmMzV01FaTZYUFBnRkZjM214WmFFZ193c0o0aGVCWldiMUh6UDBLTUtSaFgyaFV4XzlVUTBZbzRlNmFvZFJHZGMzdUI0V2pINlZZaUdxVUN6Z2tOcGtibmtzVDVkWlEtNkstV01kQ1QwUjRXVU9mTFRyV2hmeFlyd1VSd0JDanJYWEd4bFBSRA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.mystateline.com",
-          "published_at": "2026-12-19T18:02:36Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "MyStateline"
-        },
-        {
-          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - KRQE",
-          "t": "2026年是更多人反抗大科技,",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSjBzR1h2NXZFSDNMYkw5ODBfelVnaHVwSXFVTTVyNXAyU2xPNnQzYllTak1NTUV3RTkwcWhhcnZQUWlMcnpScEprUlQyeUJqTDUyWUE2Y3FEZ2R4MEg3TW1PZTRrajcwT1lKXzdfVDU3aHBrREgyUnBOc01ZemZKaXJ1aURwbjItc2JBTmpEZ2FNb2QzRDZzSDJaWkJza2ZzQldvT2JFT2J3TVRkS2k3aHNlb0NlUGg3TkNXaS03QXRPeFNUWHFUcjFpNNIBywFBVV95cUxQSjBzR1h2NXZFSDNMYkw5ODBfelVnaHVwSXFVTTVyNXAyU2xPNnQzYllTak1NTUV3RTkwcWhhcnZQUWlMcnpScEprUlQyeUJqTDUyWUE2Y3FEZ2R4MEg3TW1PZTRrajcwT1lKXzdfVDU3aHBrREgyUnBOc01ZemZKaXJ1aURwbjItc2JBTmpEZ2FNb2QzRDZzSDJaWkJza2ZzQldvT2JFT2J3TVRkS2k3aHNlb0NlUGg3TkNXaS03QXRPeFNUWHFUcjFpNA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.krqe.com",
-          "published_at": "2026-12-19T12:09:22Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KRQE"
-        },
-        {
-          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - FOX40",
-          "t": "2026年是更多人反抗大科技,",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalktSm8wTnF4Y3AwaEU2RUIzUWhvdDlWLVNlVmk2TnUxTkZ3dEpEZGlIZ004SUE4TkIwckt5ZzduY1BuM3huVUhud2VwXzVWaDJPNVdEYzM3T2ZkalgwWWZST2ozRmxvWXZyYWpEaG9UU255R3NMMWRSWmRxVEVGWGFiZElQOTVmNVZ2UDJwdVp3Rk05dFpDWHROS05TNDdxTUdSQ0ROMlRLbFgxelNranBMOXNBUTBmTXJjZjI1eTd6U2YyMTVnY2RrWkN2Y2FaZmhpd0h30gHbAUFVX3lxTE5GZkxiUjVGczJwWDVjb3ctX2NMandDT0lMaDJ6SGdHZzYybGJDUU5mVmtqSFdtbDdwallsV0RlaWtfdzBCdkUyYXRNUzRQZk5EMHVmNXZYYkxPUmJUR2Utakk1WTBydmczX25BTHJHaWc4cHFfSzlOWW5MVExaNmF6M1I4SlhYZFhXSnBRanRCeXRIVFh2Ukw5eENQbngxcDRnc2JwZzhEdnQyOU13SnplcG1VeG16ZE0xMDNmcG00cHFfcWlSek9fWUZFZzJMajdWT3BoV1lMbmxBWQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://fox40.com",
-          "published_at": "2026-12-19T07:11:27Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "FOX40"
-        },
-        {
-          "title": "2026 Was the Year More People Stood Up to Big Tech and Pushed Back Against AI Proliferation - Broadband Breakfast",
-          "t": "2026年是\"更多人爬上大科技\" 推回AI扩散-宽带早餐\".",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGZPcmxyVXdLUEdVWG9UZTYyRnhMakh4WHcyZldtLVliY0ZvdHFnYUlEVG5iNlhLN1J2YWxxRXQ0cHdEWkZWM0VEcWZxcEdpVnZfVExaeDU4MUJaUG5aQ1BtWEU0Z3ljZnN5Q2xYdDhGT3MzVnQxdFM5T0ZTNzVXc1U5cjJ6bkVPUGlZNGgyR2FXRzNSUkMzNWZQdDFiTzgzMXNfN3otenBKeHo3QkNiTF9Db3N5RW1Jd2hSNHlPLWU?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://broadbandbreakfast.com",
-          "published_at": "2026-12-19T03:10:22Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Broadband Breakfast"
-        },
-        {
-          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - NEWS10 ABC",
-          "t": "2026年是更多人反抗大科技 抵制AI扩散的一年 - NEWS10 ABC",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnhYaURaSFU2Z3dyb1BkUk9aLVVweXkyV2Exam5UZFpWanBYQXd4bWFvWkc0R1pJQzJjT01BQWY5cWtSTHFHb3I0YXd3emZTYkFhOHZfbzh6VDY4VDI4VTc2aEFWXzc4QkFtb0M3WW1WX2RJTlRabTlYaUFpSjI5Qk96QWhpRElOd0NuZFNnTWVHRTBrSHJCNGJoWU04T2VHd1BFYjRlVHpvUmw0ZGVUWVZLelQwcGthaFVja3pfZlhkVmt4TlMwTEJhWXVhUdIBzgFBVV95cUxPMnhYaURaSFU2Z3dyb1BkUk9aLVVweXkyV2Exam5UZFpWanBYQXd4bWFvWkc0R1pJQzJjT01BQWY5cWtSTHFHb3I0YXd3emZTYkFhOHZfbzh6VDY4VDI4VTc2aEFWXzc4QkFtb0M3WW1WX2RJTlRabTlYaUFpSjI5Qk96QWhpRElOd0NuZFNnTWVHRTBrSHJCNGJoWU04T2VHd1BFYjRlVHpvUmw0ZGVUWVZLelQwcGthaFVja3pfZlhkVmt4TlMwTEJhWXVhUQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.news10.com",
-          "published_at": "2026-12-19T02:11:31Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "NEWS10 ABC"
-        }
-      ],
-      "id": "2026-12-20-995bcd08a7a710676447",
-      "detail_path": "data/events/2026-12-20.json",
-      "first_seen_at": "2026-12-19T19:01:41Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
-      "first_published_at": "2026-12-19T02:11:31Z",
-      "latest_published_at": "2026-12-19T18:02:36Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 4
     },
     {
       "title": "今年11月全社会用电量同比增长4.3% - 新华网客户端",
@@ -949,12 +1000,12 @@
       "id": "2026-12-20-eb74f88c6c730b60e8e3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T16:01:36Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T07:13:58Z",
       "latest_published_at": "2026-12-19T10:24:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "土耳其东部发生5.7级地震已展开大规模搜救--国际 - 人民网",
@@ -1016,12 +1067,12 @@
       "id": "2026-12-20-6298ede834d09fcc8bb3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:46:46Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T23:25:17Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "物流大数据平台“物流有数”发布 - 中国共产党新闻网",
@@ -1083,12 +1134,12 @@
       "id": "2026-12-20-09e85d659431eaac35d7",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:16:24Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T11:32:50Z",
       "latest_published_at": "2026-12-20T00:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "海南自贸港封关一年：封关展新程 开放向未来 - 中华网",
@@ -1150,12 +1201,12 @@
       "id": "2026-12-20-14c32de3a1fdcc4b0f4d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T02:16:30Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T07:58:00Z",
       "latest_published_at": "2026-12-20T00:04:30Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "美军在东太平洋打击一艘所谓“贩毒船” - 紫牛新闻",
@@ -1217,12 +1268,12 @@
       "id": "2026-12-20-c028a5e31e41aa0c7924",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:31:28Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T21:54:53Z",
       "latest_published_at": "2026-12-19T23:37:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "大国元首外交，跨山越海再谱新篇 - 中国网",
@@ -1284,11 +1335,102 @@
       "id": "2026-12-20-5c696ee4f89658fb7b05",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T02:31:22Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T14:58:05Z",
       "latest_published_at": "2026-12-19T22:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
+      "rank": 9
+    },
+    {
+      "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - MyStateline",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVURZbzNTTEtmMEdWM3BhdEZwYllOOENPeWpfRVF4d1prQWs4QUZvdHMyZGJRbE96NzJUUzBhazFtMmMzV01FaTZYUFBnRkZjM214WmFFZ193c0o0aGVCWldiMUh6UDBLTUtSaFgyaFV4XzlVUTBZbzRlNmFvZFJHZGMzdUI0V2pINlZZaUdxVUN6Z2tOcGtibmtzVDVkWlEtNkstV01kQ1QwUjRXVU9mTFRyV2hmeFlyd1VSd0JDanJYWEd4bFBSRNIByAFBVV95cUxNVURZbzNTTEtmMEdWM3BhdEZwYllOOENPeWpfRVF4d1prQWs4QUZvdHMyZGJRbE96NzJUUzBhazFtMmMzV01FaTZYUFBnRkZjM214WmFFZ193c0o0aGVCWldiMUh6UDBLTUtSaFgyaFV4XzlVUTBZbzRlNmFvZFJHZGMzdUI0V2pINlZZaUdxVUN6Z2tOcGtibmtzVDVkWlEtNkstV01kQ1QwUjRXVU9mTFRyV2hmeFlyd1VSd0JDanJYWEd4bFBSRA?oc=5",
+      "summary": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation MyStateline",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "MyStateline",
+      "publisher_url": "https://www.mystateline.com",
+      "country": "US",
+      "published_at": "2026-12-19T18:02:36Z",
+      "lang": "en",
+      "t": "2026年是更多人反抗大科技,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "FOX40",
+        "KRQE",
+        "MyStateline"
+      ],
+      "articles": [
+        {
+          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - MyStateline",
+          "t": "2026年是更多人反抗大科技,",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVURZbzNTTEtmMEdWM3BhdEZwYllOOENPeWpfRVF4d1prQWs4QUZvdHMyZGJRbE96NzJUUzBhazFtMmMzV01FaTZYUFBnRkZjM214WmFFZ193c0o0aGVCWldiMUh6UDBLTUtSaFgyaFV4XzlVUTBZbzRlNmFvZFJHZGMzdUI0V2pINlZZaUdxVUN6Z2tOcGtibmtzVDVkWlEtNkstV01kQ1QwUjRXVU9mTFRyV2hmeFlyd1VSd0JDanJYWEd4bFBSRNIByAFBVV95cUxNVURZbzNTTEtmMEdWM3BhdEZwYllOOENPeWpfRVF4d1prQWs4QUZvdHMyZGJRbE96NzJUUzBhazFtMmMzV01FaTZYUFBnRkZjM214WmFFZ193c0o0aGVCWldiMUh6UDBLTUtSaFgyaFV4XzlVUTBZbzRlNmFvZFJHZGMzdUI0V2pINlZZaUdxVUN6Z2tOcGtibmtzVDVkWlEtNkstV01kQ1QwUjRXVU9mTFRyV2hmeFlyd1VSd0JDanJYWEd4bFBSRA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.mystateline.com",
+          "published_at": "2026-12-19T18:02:36Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "MyStateline"
+        },
+        {
+          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - KRQE",
+          "t": "2026年是更多人反抗大科技,",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSjBzR1h2NXZFSDNMYkw5ODBfelVnaHVwSXFVTTVyNXAyU2xPNnQzYllTak1NTUV3RTkwcWhhcnZQUWlMcnpScEprUlQyeUJqTDUyWUE2Y3FEZ2R4MEg3TW1PZTRrajcwT1lKXzdfVDU3aHBrREgyUnBOc01ZemZKaXJ1aURwbjItc2JBTmpEZ2FNb2QzRDZzSDJaWkJza2ZzQldvT2JFT2J3TVRkS2k3aHNlb0NlUGg3TkNXaS03QXRPeFNUWHFUcjFpNNIBywFBVV95cUxQSjBzR1h2NXZFSDNMYkw5ODBfelVnaHVwSXFVTTVyNXAyU2xPNnQzYllTak1NTUV3RTkwcWhhcnZQUWlMcnpScEprUlQyeUJqTDUyWUE2Y3FEZ2R4MEg3TW1PZTRrajcwT1lKXzdfVDU3aHBrREgyUnBOc01ZemZKaXJ1aURwbjItc2JBTmpEZ2FNb2QzRDZzSDJaWkJza2ZzQldvT2JFT2J3TVRkS2k3aHNlb0NlUGg3TkNXaS03QXRPeFNUWHFUcjFpNA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.krqe.com",
+          "published_at": "2026-12-19T12:09:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KRQE"
+        },
+        {
+          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - FOX40",
+          "t": "2026年是更多人反抗大科技,",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalktSm8wTnF4Y3AwaEU2RUIzUWhvdDlWLVNlVmk2TnUxTkZ3dEpEZGlIZ004SUE4TkIwckt5ZzduY1BuM3huVUhud2VwXzVWaDJPNVdEYzM3T2ZkalgwWWZST2ozRmxvWXZyYWpEaG9UU255R3NMMWRSWmRxVEVGWGFiZElQOTVmNVZ2UDJwdVp3Rk05dFpDWHROS05TNDdxTUdSQ0ROMlRLbFgxelNranBMOXNBUTBmTXJjZjI1eTd6U2YyMTVnY2RrWkN2Y2FaZmhpd0h30gHbAUFVX3lxTE5GZkxiUjVGczJwWDVjb3ctX2NMandDT0lMaDJ6SGdHZzYybGJDUU5mVmtqSFdtbDdwallsV0RlaWtfdzBCdkUyYXRNUzRQZk5EMHVmNXZYYkxPUmJUR2Utakk1WTBydmczX25BTHJHaWc4cHFfSzlOWW5MVExaNmF6M1I4SlhYZFhXSnBRanRCeXRIVFh2Ukw5eENQbngxcDRnc2JwZzhEdnQyOU13SnplcG1VeG16ZE0xMDNmcG00cHFfcWlSek9fWUZFZzJMajdWT3BoV1lMbmxBWQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox40.com",
+          "published_at": "2026-12-19T07:11:27Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "FOX40"
+        },
+        {
+          "title": "2026 Was the Year More People Stood Up to Big Tech and Pushed Back Against AI Proliferation - Broadband Breakfast",
+          "t": "2026年是\"更多人爬上大科技\" 推回AI扩散-宽带早餐\".",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGZPcmxyVXdLUEdVWG9UZTYyRnhMakh4WHcyZldtLVliY0ZvdHFnYUlEVG5iNlhLN1J2YWxxRXQ0cHdEWkZWM0VEcWZxcEdpVnZfVExaeDU4MUJaUG5aQ1BtWEU0Z3ljZnN5Q2xYdDhGT3MzVnQxdFM5T0ZTNzVXc1U5cjJ6bkVPUGlZNGgyR2FXRzNSUkMzNWZQdDFiTzgzMXNfN3otenBKeHo3QkNiTF9Db3N5RW1Jd2hSNHlPLWU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://broadbandbreakfast.com",
+          "published_at": "2026-12-19T03:10:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Broadband Breakfast"
+        },
+        {
+          "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation - NEWS10 ABC",
+          "t": "2026年是更多人反抗大科技 抵制AI扩散的一年 - NEWS10 ABC",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnhYaURaSFU2Z3dyb1BkUk9aLVVweXkyV2Exam5UZFpWanBYQXd4bWFvWkc0R1pJQzJjT01BQWY5cWtSTHFHb3I0YXd3emZTYkFhOHZfbzh6VDY4VDI4VTc2aEFWXzc4QkFtb0M3WW1WX2RJTlRabTlYaUFpSjI5Qk96QWhpRElOd0NuZFNnTWVHRTBrSHJCNGJoWU04T2VHd1BFYjRlVHpvUmw0ZGVUWVZLelQwcGthaFVja3pfZlhkVmt4TlMwTEJhWXVhUdIBzgFBVV95cUxPMnhYaURaSFU2Z3dyb1BkUk9aLVVweXkyV2Exam5UZFpWanBYQXd4bWFvWkc0R1pJQzJjT01BQWY5cWtSTHFHb3I0YXd3emZTYkFhOHZfbzh6VDY4VDI4VTc2aEFWXzc4QkFtb0M3WW1WX2RJTlRabTlYaUFpSjI5Qk96QWhpRElOd0NuZFNnTWVHRTBrSHJCNGJoWU04T2VHd1BFYjRlVHpvUmw0ZGVUWVZLelQwcGthaFVja3pfZlhkVmt4TlMwTEJhWXVhUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.news10.com",
+          "published_at": "2026-12-19T02:11:31Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NEWS10 ABC"
+        }
+      ],
+      "id": "2026-12-20-995bcd08a7a710676447",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-19T19:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
+      "first_published_at": "2026-12-19T02:11:31Z",
+      "latest_published_at": "2026-12-19T18:02:36Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
       "rank": 10
     },
     {
@@ -1351,7 +1493,7 @@
       "id": "2026-12-20-1382e62d4ddea63a3b3a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T00:16:04Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T17:28:56Z",
       "latest_published_at": "2026-12-19T17:34:50Z",
       "total_article_count": 3,
@@ -1418,7 +1560,7 @@
       "id": "2026-12-20-c77ed075f532f8724782",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:46:14Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T15:40:18Z",
       "latest_published_at": "2026-12-19T16:10:35Z",
       "total_article_count": 3,
@@ -1581,7 +1723,7 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T15:56:36Z",
       "total_article_count": 11,
@@ -1672,7 +1814,7 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
@@ -1739,7 +1881,7 @@
       "id": "2026-12-20-ef623de7cf55c9e43a70",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:46:33Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T13:18:10Z",
       "latest_published_at": "2026-12-19T13:39:33Z",
       "total_article_count": 3,
@@ -1830,7 +1972,7 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
@@ -1897,7 +2039,7 @@
       "id": "2026-12-20-0fb1bd402d97aac2395d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:16:25Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T11:36:53Z",
       "latest_published_at": "2026-12-19T12:12:00Z",
       "total_article_count": 3,
@@ -1964,7 +2106,7 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
@@ -2043,7 +2185,7 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
@@ -2109,7 +2251,7 @@
       "id": "2026-12-20-8af14103ea6a2d7918d1",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T21:46:19Z",
-      "last_ranked_at": "2026-12-20T03:01:41Z",
+      "last_ranked_at": "2026-12-20T03:16:19Z",
       "first_published_at": "2026-12-19T08:16:00Z",
       "latest_published_at": "2026-12-19T13:27:00Z",
       "total_article_count": 3,
