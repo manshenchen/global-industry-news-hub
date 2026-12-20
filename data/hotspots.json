@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:16:30Z",
+  "updated_at": "2026-12-20T02:31:22Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,8 +15,8 @@
       "published_at": "2026-12-20T01:40:00Z",
       "lang": "en",
       "t": "FAA官员推动AI接管一些空中交通管制职责 - WABI.",
-      "source_count": 26,
-      "article_count": 26,
+      "source_count": 32,
+      "article_count": 32,
       "sources": [
         "ABC11 News",
         "ABC30 Fresno",
@@ -26,8 +26,10 @@
         "Forth.News",
         "FOX Carolina News",
         "Hawaii News Now",
+        "KCTV",
         "KFVS12",
         "KLTV.com",
+        "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KPTV",
         "KY3",
         "Lexington Herald Leader",
@@ -40,8 +42,12 @@
         "WAFF",
         "WBTV",
         "WCAX",
+        "WCJB",
         "WDRB",
         "WECT",
+        "WIS News 10",
+        "WKYT",
+        "WLFI",
         "WSFA",
         "Yahoo"
       ],
@@ -71,6 +77,18 @@
           "publisher": "KPTV"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WIS News 10",
+          "t": "FAA官员推动AI接管部分空中交通管制职责-WIS新闻10",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRFRYbUp4bXVWaW84ZFNvN1FxSTFqcDBmMjBNaFNjUzgyRnh4dmpLeVB0VGVrVjN0UmtLaTVSa1NWdzRMZUZCMWZRZEliY1ZzQXZPWUtGN1dVb3MxdmdpR2FITzZSZWtsTVNIdENUV3RxZFBMc2UwQkdSNy1zQm5fbEVSb25jV0tNY216MEljanVWNnNYNXIyRlhILWhrekRDNVHSAbYBQVVfeXFMTkwtVUdIbVB2bHRPYjlaV0VrSW16cmRnOHVKOEQtZTB5OC1SdEZSeGgtUG0tcEQyNmxjaUtLdmM2TGRIbURrSV9OWkRuR2h3Q0pucldVYmVLNTV5S29xYXhOTzZTZU8yT0NJeHRhRk5SajFfajRGRWZyNlF2aEdmTjY2dmthbmRZRFBjbXpOXy1qSEEwa1pzQldWcXFZWmxseVpVVHVlU2M2ZnJsREVQcjFBeGFlT2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wistv.com",
+          "published_at": "2026-12-20T01:40:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WIS News 10"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - KY3",
           "t": "FAA官员推动AI接管一些空中交通管制员的职责 - KY3",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSWdPS2NuT25CSFF2XzIybE1NS2RYWnZESFpGdnB5WW5NbUpJN1V0aWZ6QnUzT2lyMWRYNVZjdDd0UE9EUUdkeE9YS1A2cnEtMUZteHlleVpRb3lYS25WN2RBb3lMUHpWbU1wT004QnFmSDRjeHV5SzFIUXhDT2N2OGdzUEsxY3ViSFVsb3lGY2xuT0NSeXNod0J4ZzhkTHJnSDktdUQ2MA?oc=5",
@@ -93,6 +111,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WBTV"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WCJB",
+          "t": "FAA官员催促AI接管一些空中交通管制员的职责——WCJB.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOam5MWmJyLUF3b2dlNHczaVBpMGpZeFZWRTI2NnlWMkNLYm5ZZ2ZmVmhkcnEybUExQ1N5anpGUnJfR1RoRDNYd1VveTBGaVFEZ3F3VWtPd2FzcEZhVWd1TFZvZVl6V3hWS1Ruakh3aHBBMlVTYzkzTTlZU2x1VnlmdHpOUm00M3pCNW4zb25Fc1NybzFlS0Fxci1GaG9wdHEyRkJUcFZfT1U?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wcjb.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCJB"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WECT",
@@ -143,6 +173,18 @@
           "publisher": "WSFA"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WKYT",
+          "t": "FAA官员催促AI接管部分空中交通管制职责 - WKYT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWIxdG5GVndhUXJrVGFsZngxcmRTXy0wajByMGk3OGYtdXdiS05EX2tOOFpPeVBQUV9DUmRpdUt4RXFDQTAxaVRFVlpUcEJNSmFkT1l0cGpIY0otRzlqVnUzZmh6Q0R2aEVSWVlBVEJZTzNBVS1CcVJFNTdTZ1dKNmxtU19MVUxhcFd3ejZqSlBvUnRJdTl2WE8tc2hIanppM3I2NjF0bFo?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wkyt.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKYT"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WAFF",
           "t": "FAA官员催促AI接管一些空中交通管制职责 - WAFF.",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTFhcGNnb1laaGUwVGFKR3BpLW9tcG90aXZ2Y0JxTW93a2ZjcDRwb0l1cEh0ODBQWXhoRl9xNjJDeENnVnVqR2xGVnIxMkYyRUs0b3FBeGJLaGF6ZTExemZxUTY0OHNJaHdkVGZwQ3FqSDIwMy1MdkxMUjNwZnhFRDNtMG1vYm1qd1FxOGRLMFMxT1g1WUdqR214ZFRRR1RScnExRF9LUUw?oc=5",
@@ -155,6 +197,30 @@
           "publisher": "WAFF"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WLFI",
+          "t": "FAA官员催促AI接管一些空中交通管制员职责 - WLFI",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeTBjQzN2TW16bkRSZjRUNVItTlZ5R251bG1WM2QzTzRlVWVicUhvLU1yQThoT1N6djdaZmNKTW9BYmJrTFAxWFRCdHVMSWRnRE9nOWJqRV9mQnR6eHRmcWVzdkFuU0UzVVRTOEpPc0E3SVNtUUkzZVp5eWxoRXBGT3R4R3QzM3lXd3QzOTVrYlk0d1BiLUpWSHIwOU56a0dQRGtERG84ZHQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wlfi.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WLFI"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KCTV",
+          "t": "FAA官员催促AI接管一些空中交通管制职责 - KCTV",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDRiQ2Y4TGRsODhDODNBMlYwZE80V01fcTRJWjl0QkJjS1VTQXFoT0s4TVpVRDBuaDVkUm1RUG9Kd3R2TTM4cURVOE5iVVNGeXh5R2FPN2pPazZPaHgzR0dHMXZEZ2lhQlFwYlhTTzNOaG5JWUxUREw1VVJPSXpLMEF5RnFxT29EUHJyMkYzT3JHbU5GU1pISlEteFBzVzBUUE1UWHJlMjJEZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kctv5.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KCTV"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - KFVS12",
           "t": "FAA官员推动AI接管一些空中交通管制员职责 - KFVS12",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3ZMM0QwYWVGbDhtTlFHMjZFZTZkNjVYVzdFdnJXTkJHNERoS09Ob0hZdnJHSDhZanQzVU1hQWNZeUNnZV9telR4X3E2U0pDNmYxNWZfQlVobURJdWgxVXZ6ZFdMUWNqRFhUWTFQUXFEV1RRYWp2Y283OVdFMFhHeFpobnhwZDVRZkJpRGlTZVA5Z0xQTVpiMW9GWXRPUnBacjV0b2luenFpWnM?oc=5",
@@ -165,6 +231,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KFVS12"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+          "t": "FAA官员催促AI接管部分空中交通管制职责-KOLN QQ内布拉斯加州地方新闻,天气,体育 QQ林肯,NE",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWw0ZFVpMXVLcGJlcTBQQ3Z1MkxVNEQ1eFVuMHhqS1lwa1FvUjhkbjdHVi02aXBpekl2Z2ZBTzhyTnVnY3F6NGNHbUJiLXl3TV9CMDlxSTFZMWxSTWhUTW1VTFZoU0MzZk56cXZsQURKTjRENDNST1hILXR4ZG5vSEVXc19RcnduUkNqUDVEOU8xY25zN0RqV0w3a2xGaUFlZzBRUDlJUzBoRlND?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.1011now.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WDRB",
@@ -362,11 +440,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T01:40:00Z",
-      "total_article_count": 26,
-      "total_source_count": 26,
+      "total_article_count": 32,
+      "total_source_count": 32,
       "rank": 1
     },
     {
@@ -542,7 +620,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
@@ -661,7 +739,7 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T20:25:00Z",
       "total_article_count": 7,
@@ -753,7 +831,7 @@
       "id": "2026-12-20-995bcd08a7a710676447",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T19:01:41Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T02:11:31Z",
       "latest_published_at": "2026-12-19T18:02:36Z",
       "total_article_count": 5,
@@ -833,7 +911,7 @@
       "id": "2026-12-20-eb74f88c6c730b60e8e3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T16:01:36Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T07:13:58Z",
       "latest_published_at": "2026-12-19T10:24:28Z",
       "total_article_count": 4,
@@ -900,7 +978,7 @@
       "id": "2026-12-20-6298ede834d09fcc8bb3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:46:46Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T23:25:17Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 3,
@@ -967,7 +1045,7 @@
       "id": "2026-12-20-09e85d659431eaac35d7",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:16:24Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T11:32:50Z",
       "latest_published_at": "2026-12-20T00:12:00Z",
       "total_article_count": 3,
@@ -1034,7 +1112,7 @@
       "id": "2026-12-20-14c32de3a1fdcc4b0f4d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T02:16:30Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T07:58:00Z",
       "latest_published_at": "2026-12-20T00:04:30Z",
       "total_article_count": 3,
@@ -1101,12 +1179,79 @@
       "id": "2026-12-20-c028a5e31e41aa0c7924",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:31:28Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T21:54:53Z",
       "latest_published_at": "2026-12-19T23:37:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 9
+    },
+    {
+      "title": "大国元首外交，跨山越海再谱新篇 - 中国网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lY0dDb3VhZTk5R29jckE1eUc2WEw2MTVjcHdGbWU2MDRONlF2dWpRZ2ZCOEhFSWVmd0drb2swaFJMVWhzX0xNcUhQeWtTTjJ6bFdhbDNhVURXek5PS19NU1BUaV9TNzh5bEU1TVhuWQ?oc=5",
+      "summary": "大国元首外交，跨山越海再谱新篇 中国网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国网",
+      "publisher_url": "http://www.china.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-19T22:00:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国网",
+        "人民网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "大国元首外交，跨山越海再谱新篇 - 中国网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lY0dDb3VhZTk5R29jckE1eUc2WEw2MTVjcHdGbWU2MDRONlF2dWpRZ2ZCOEhFSWVmd0drb2swaFJMVWhzX0xNcUhQeWtTTjJ6bFdhbDNhVURXek5PS19NU1BUaV9TNzh5bEU1TVhuWQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.china.com.cn",
+          "published_at": "2026-12-19T22:00:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国网"
+        },
+        {
+          "title": "大国元首外交，跨山越海再谱新篇 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1WFZOSk96QnZ6bFRWS25KRmpkeEcxYjFwbnh3ODZoX2lOUW9HYUxPWkpaNDNRVXlONVczLUVZRWRyc2R0Rmo5WEZ2a2tTa3JacXJIYzZXZmZiMnZXSHR5dkFxQ0xIMWhudzdKN2RqT3NEUQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-19T15:18:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "大国元首外交，跨山越海再谱新篇 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVko2Y3pZX250QXl6Nkh0TGJHS25SZDdTT2RsSHlkNkFvcEY0ZGlrcmdjUndjWEV2QVNqaTdtTFEzNGxON043ZGt4dzRKMVZzSmV0RTR5QVdJbjFZaHpMVjRvd2NSaDRseExjRHVnVEpfbTJ6SXVlVUpid1FhSUdKZ0Q5UEtSWmpIQlVLaTln?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-19T14:58:05Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-20-5c696ee4f89658fb7b05",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-20T02:31:22Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
+      "first_published_at": "2026-12-19T14:58:05Z",
+      "latest_published_at": "2026-12-19T22:00:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     },
     {
       "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火 - 新华网客户端",
@@ -1168,12 +1313,12 @@
       "id": "2026-12-20-1382e62d4ddea63a3b3a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T00:16:04Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T17:28:56Z",
       "latest_published_at": "2026-12-19T17:34:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "新华社评论员：把准经济工作正确政治方向——论学习贯彻中央经济工作会议精神 - 新华网客户端",
@@ -1235,12 +1380,12 @@
       "id": "2026-12-20-c77ed075f532f8724782",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:46:14Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T15:40:18Z",
       "latest_published_at": "2026-12-19T16:10:35Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - WGN-TV",
@@ -1398,12 +1543,12 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T15:56:36Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "2026贺岁档总票房破13亿 - 新浪财经",
@@ -1489,12 +1634,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "也门胡塞武装称袭击沙特贾赞地区三座发电站 - 新华网客户端",
@@ -1556,12 +1701,12 @@
       "id": "2026-12-20-ef623de7cf55c9e43a70",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:46:33Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T13:18:10Z",
       "latest_published_at": "2026-12-19T13:39:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Bay Area",
@@ -1647,12 +1792,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火 - 中国经济网",
@@ -1714,12 +1859,12 @@
       "id": "2026-12-20-0fb1bd402d97aac2395d",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:16:25Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T11:36:53Z",
       "latest_published_at": "2026-12-19T12:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence - Yahoo Sports",
@@ -1781,12 +1926,12 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "电影《复仇者联盟5》内地票房破6亿 - Sohu",
@@ -1860,12 +2005,12 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "Jeanette Biedermann teilt neue Babyfotos mit ihrem Sohn - STERN.de",
@@ -1926,75 +2071,9 @@
       "id": "2026-12-20-8af14103ea6a2d7918d1",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T21:46:19Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
+      "last_ranked_at": "2026-12-20T02:31:22Z",
       "first_published_at": "2026-12-19T08:16:00Z",
       "latest_published_at": "2026-12-19T13:27:00Z",
-      "total_article_count": 3,
-      "total_source_count": 2,
-      "rank": 19
-    },
-    {
-      "title": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田 - 産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUHVjRGxvaGFCX0ZJUFFTNkNaaUlNRnYwOHFxejVpbDRtVExHdk5GRlh1UjF4SG9wc3VBcWtaYWh0Wktyal9fNlJwQWhzOEtlTUQ3UkZMVi13N1dxdUlaN252Y1cwQTRmdFZyNTU3YzU2bDlDYkE?oc=5",
-      "summary": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田 産経ニュース Google ニュースで見出しと意見をもっと見る",
-      "source": "Google News 日本",
-      "category": "头条",
-      "publisher": "産経ニュース",
-      "publisher_url": "https://www.sankei.com",
-      "country": "JP",
-      "published_at": "2026-12-19T12:02:55Z",
-      "lang": "ja",
-      "t": "一个女人在车底上死了 这个女人掉进一个男人洞里 或者被逮捕 39岁男子 大阪志和田 - 动画新闻",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "日本経済新聞",
-        "産経ニュース"
-      ],
-      "articles": [
-        {
-          "title": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田 - 産経ニュース",
-          "t": "一个女人在车底上死了 这个女人掉进一个男人洞里 或者被逮捕 39岁男子 大阪志和田 - 动画新闻",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUHVjRGxvaGFCX0ZJUFFTNkNaaUlNRnYwOHFxejVpbDRtVExHdk5GRlh1UjF4SG9wc3VBcWtaYWh0Wktyal9fNlJwQWhzOEtlTUQ3UkZMVi13N1dxdUlaN252Y1cwQTRmdFZyNTU3YzU2bDlDYkE?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.sankei.com",
-          "published_at": "2026-12-19T12:02:55Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "産経ニュース"
-        },
-        {
-          "title": "車の下敷きで女性死亡、女児は穴に転落 大阪・岸和田 - 日本経済新聞",
-          "t": "女尸在车底上死亡,",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zMmpQWEJma3JUcUxrR0NNUDNEQ0dQWmRwYnowUWhFSkVMRWcxWUpMZUxYQzlGbHZnR2ozOEtlTDlreFRiMUF5LWxsMG1FcGkycGZIS0c2YlFYbXhKX1lZYnZ1VFp5VHJfVlVjSA?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.nikkei.com",
-          "published_at": "2026-12-19T11:15:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "日本経済新聞"
-        },
-        {
-          "title": "車の下敷きになり女性死亡 女児はマンホールに転落か 大阪・岸和田の公園 運転の男逮捕 - 産経ニュース",
-          "t": "女子在车底的死亡 掉进大阪Kishiwada的厕所或公园-三井新闻",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zSUE2RkFzX0VKVU02QkpEX2F0MkZVOXVTZVJ5dFl5Y2VHX1JMNy1leTRhVUtaRXFOUVUyUWV5bmdWd0xvRFV3UVFVNDhfQVVZVDdNRTdJWnBRU0JUamFkanZaZXpDdHNHa2lZa24xa1BFM0JEUGc?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.sankei.com",
-          "published_at": "2026-12-19T09:15:17Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "産経ニュース"
-        }
-      ],
-      "id": "2026-12-20-a112fda54f369c2518a6",
-      "detail_path": "data/events/2026-12-20.json",
-      "first_seen_at": "2026-12-19T22:00:12Z",
-      "last_ranked_at": "2026-12-20T02:16:30Z",
-      "first_published_at": "2026-12-19T09:15:17Z",
-      "latest_published_at": "2026-12-19T12:02:55Z",
       "total_article_count": 3,
       "total_source_count": 2,
       "rank": 20
