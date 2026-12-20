@@ -62,13 +62,80 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-20T17:01:33Z",
+      "last_ranked_at": "2026-12-20T17:16:28Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 7
+    },
+    "2026-12-21-2808d932906ce62574b2": {
+      "title": "美股重要调整，下周一生效 - 京报网",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MTjV1MGx6eE03LTgxRU5ENnMzZ0NtQlNYU0dqeWJNZ1dBWndQd3FKY2wwcDhHZjJwR3pvSDlfdVM3T2RoeklzYTl6UFMyQWFfVGE2RFg2ZXI4eWw3aGc?oc=5",
+      "summary": "美股重要调整，下周一生效 京报网 纳指100年度重组 Anthropic等五家公司纳入 新浪财经 AI巨头传来大消息！Anthropic等将纳入纳斯达克100指数 Sohu Anthropic(ANT.US)即将加入纳指100！小摩预计将吸引187亿美元被动资金 凤凰网 微型纳斯达克100指数期货2703期货价格、走势、图表 Moomoo",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "京报网",
+      "publisher_url": "https://news.bjd.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-20T00:45:16Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "上观新闻",
+        "京报网",
+        "国际金融报"
+      ],
+      "articles": [
+        {
+          "title": "美股重要调整，下周一生效 - 京报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MTjV1MGx6eE03LTgxRU5ENnMzZ0NtQlNYU0dqeWJNZ1dBWndQd3FKY2wwcDhHZjJwR3pvSDlfdVM3T2RoeklzYTl6UFMyQWFfVGE2RFg2ZXI4eWw3aGc?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.bjd.com.cn",
+          "published_at": "2026-12-20T00:45:16Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "京报网"
+        },
+        {
+          "title": "美股重要调整，下周一生效 - 国际金融报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CWnB0T2lWNldITWlNblpSaG5NSm9vY1dxa3lFN2JWVHM1SXRMbHN6MVFWM01CWFJONjR3aUFub3JGNk9rTzZtQnFGYWh5N2N6S01mWG9ZU3oyWTNhQ1hUak0yTQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.ifnews.com",
+          "published_at": "2026-12-20T00:12:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "国际金融报"
+        },
+        {
+          "title": "美股重要调整，下周一生效 - 上观新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFd21oc2lnUVAyQmJQUkJYSThzN0VvbUhUaHA2NHpVeG01NENJVFB2aGdHZTVGWVotaTlyaGR0NGpQd1VzWEhtNDVmMENLQ3RPT3B3bU1LYkVRZw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-19T22:30:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "上观新闻"
+        }
+      ],
+      "id": "2026-12-21-2808d932906ce62574b2",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-20T17:16:28Z",
+      "last_ranked_at": "2026-12-20T17:16:28Z",
+      "first_published_at": "2026-12-19T22:30:00Z",
+      "latest_published_at": "2026-12-20T00:45:16Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-20T17:01:33Z"
+  "updated_at": "2026-12-20T17:16:28Z"
 }
