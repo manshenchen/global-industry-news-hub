@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:01:35Z",
+  "updated_at": "2026-12-20T13:16:23Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,8 +15,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 83,
-      "article_count": 83,
+      "source_count": 84,
+      "article_count": 84,
       "sources": [
         "14 News",
         "ABC7 WWSB",
@@ -64,6 +64,7 @@
         "WALB",
         "WBAY",
         "WBKO",
+        "WBNG",
         "WBTV",
         "WCAX",
         "WCJB",
@@ -618,6 +619,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KWTX"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WBNG",
+          "t": "FAA官员催促AI接管一些空中交通管制员的职责-WBNG.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2dpbnZnaUttdUJuRG93OFhIdWNFbnpXZXBrQlQ2aVFyOEx3cF9zVTcteUc5RF9kcjJKN085cGpkb2JnZmNnRnpnVndMQU5SaW9TcTM2RGRWUlhvTTFBa0dDTk9IbmM0dmN3RGVuWVZwNXN1a0k1UDF2TmpKbW5OYW5UdS1qOUYwVU9BLXBYc1pKcFNCVkJMTlVaVmlScjl4bGdjNkt6dDM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wbng.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBNG"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - KNOE",
@@ -1235,11 +1248,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 94,
-      "total_source_count": 94,
+      "total_article_count": 95,
+      "total_source_count": 95,
       "rank": 1
     },
     {
@@ -1328,7 +1341,7 @@
       "id": "2026-12-20-3b378dab29b7e69f4262",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T06:31:22Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-20T02:09:36Z",
       "latest_published_at": "2026-12-20T12:21:30Z",
       "total_article_count": 5,
@@ -1408,7 +1421,7 @@
       "id": "2026-12-20-5c696ee4f89658fb7b05",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T02:31:22Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T14:58:05Z",
       "latest_published_at": "2026-12-20T02:29:05Z",
       "total_article_count": 4,
@@ -1488,7 +1501,7 @@
       "id": "2026-12-20-c77ed075f532f8724782",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:46:14Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T15:40:18Z",
       "latest_published_at": "2026-12-20T02:28:57Z",
       "total_article_count": 4,
@@ -1568,7 +1581,7 @@
       "id": "2026-12-20-1382e62d4ddea63a3b3a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T00:16:04Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T17:28:56Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 4,
@@ -1635,12 +1648,79 @@
       "id": "2026-12-20-f2d92730b06f32015eb8",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T11:31:26Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-20T08:40:34Z",
       "latest_published_at": "2026-12-20T08:58:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 6
+    },
+    {
+      "title": "中通快递全面自查自纠 暂停涉事网点国际业务 - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81TmJjbVE2Z1RSTHlPcjBvS1BIMlNtQUpmSVBmSkVCQ3VEQjhvSGNKRjdfTzgxYWFlcnZWV0VpWDFWTEpsSENYSHNBc3Nlc0s3ODNLRVlMNVF0YldQeDE1N2dmTk5GR3F6NVM1WjJkbHg0dw?oc=5",
+      "summary": "中通快递全面自查自纠 暂停涉事网点国际业务 新浪财经 宣称“日韩直邮”实际从青岛打包发货，中通快递回应 ThePaper.cn 央视揭秘海外直邮骗局！每单5元就让青岛女装变日韩直邮 驱动之家 吴小姐韩代翻车：虚假物流轨迹曝光 中华网 你的“海外直邮”可能从没出过国，物流产业链揭秘→ Sohu",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新浪财经",
+      "publisher_url": "https://finance.sina.cn",
+      "country": "CN",
+      "published_at": "2026-12-20T08:52:13Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "DoNews",
+        "新浪财经",
+        "第一财经"
+      ],
+      "articles": [
+        {
+          "title": "中通快递全面自查自纠 暂停涉事网点国际业务 - 新浪财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81TmJjbVE2Z1RSTHlPcjBvS1BIMlNtQUpmSVBmSkVCQ3VEQjhvSGNKRjdfTzgxYWFlcnZWV0VpWDFWTEpsSENYSHNBc3Nlc0s3ODNLRVlMNVF0YldQeDE1N2dmTk5GR3F6NVM1WjJkbHg0dw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.sina.cn",
+          "published_at": "2026-12-20T08:52:13Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新浪财经"
+        },
+        {
+          "title": "中通快递全面自查自纠，暂停涉事网点国际业务 - DoNews",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yRDhZRzVtSGQyRWcwVUV4Uk1tLWRWMGJ6LU1DckpmcFBQWWwtbzlKZGIyektfeUJMZDVkcWlqSS1OX19HRXJZZWh2ZjJVTDVoeHhrNzZRZGV3U2FkSFE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.donews.com",
+          "published_at": "2026-12-20T04:43:40Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "DoNews"
+        },
+        {
+          "title": "中通快递全面自查自纠 暂停涉事网点国际业务 - 第一财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nU29kSW9WM0E2N2RQUm1MOVdtQzh2a2hvcENqcGF6WllSdEt4M19NSkZEcS1fSHVQaDduc1RzcUo0ZGo3ODdfWDBJdEVGU2dXajZV?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.yicai.com",
+          "published_at": "2026-12-20T04:20:53Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "第一财经"
+        }
+      ],
+      "id": "2026-12-20-5cf8f58ba8fcf92f7f9b",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-20T13:16:23Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
+      "first_published_at": "2026-12-20T04:20:53Z",
+      "latest_published_at": "2026-12-20T08:52:13Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 7
     },
     {
       "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻- 中国日报网 - China Daily",
@@ -1702,12 +1782,12 @@
       "id": "2026-12-20-8d66f5f8cc46cbdee80e",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T12:31:33Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T20:05:00Z",
       "latest_published_at": "2026-12-20T08:32:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "韩文秀：要扎实有序化解地方政府债务风险 - 证券时报",
@@ -1769,12 +1849,12 @@
       "id": "2026-12-20-606877b3fd1f046fa0c2",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T11:16:15Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-20T03:57:36Z",
       "latest_published_at": "2026-12-20T04:12:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换-新闻中心 - 中国宁波网",
@@ -1836,12 +1916,12 @@
       "id": "2026-12-20-818d25f80096701bca8a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T05:31:19Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-20T02:01:52Z",
       "latest_published_at": "2026-12-20T03:12:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "土耳其东部发生5.7级地震已展开大规模搜救--国际 - 人民网",
@@ -1903,12 +1983,12 @@
       "id": "2026-12-20-6298ede834d09fcc8bb3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:46:46Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T23:25:17Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "多只AI硬件龙头，被机构盯上！机器人概念火了 - 21财经",
@@ -1970,12 +2050,12 @@
       "id": "2026-12-20-0e49432a4cc74dbf277c",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T09:01:35Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T23:48:00Z",
       "latest_published_at": "2026-12-20T00:51:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "湖南全力防范应对低温雨雪冰冻天气 - 湖南红网",
@@ -2037,12 +2117,12 @@
       "id": "2026-12-20-e88d2f05449340f221d9",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T04:16:26Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T23:14:00Z",
       "latest_published_at": "2026-12-20T00:46:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "『M-1』裏番組にネット悲鳴「視聴者泣かせ」「リモコンの奪い合いが始まるぞ」 - オリコンニュース",
@@ -2104,12 +2184,12 @@
       "id": "2026-12-20-9879f28b05868de5b7a9",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T07:46:18Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-20T00:30:00Z",
       "latest_published_at": "2026-12-20T00:30:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "美军在东太平洋打击一艘所谓“贩毒船” - 紫牛新闻",
@@ -2171,12 +2251,12 @@
       "id": "2026-12-20-c028a5e31e41aa0c7924",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:31:28Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T21:54:53Z",
       "latest_published_at": "2026-12-19T23:37:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "莫斯科市中心餐厅火灾已致9人受伤 - 新蓝网",
@@ -2238,12 +2318,12 @@
       "id": "2026-12-20-30e1b8e0bddc3126bf77",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T07:31:21Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T13:32:00Z",
       "latest_published_at": "2026-12-19T23:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "意大利罗马一庄园多件艺术品遭破坏 预估损失超1100万欧元 - 潮新闻客户端",
@@ -2305,186 +2385,11 @@
       "id": "2026-12-20-8a5eac5c1a7bc7b186a3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T05:44:19Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T22:38:22Z",
       "latest_published_at": "2026-12-19T23:13:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
-    },
-    {
-      "title": "Second Google engineer resigns publicly amid AI concerns - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONU1GQWVzV255M3l4YjRyNDQzd1o1U0xNZkFtTlQ5ZkNrSS1EcFk1YklQOTNrYUtVSmpZdGh2Nm1sazJpRWpkX1FKSDh4WF9mZ1JidDdPenB0VGgwRnFwNng1VDBaM0M3bVM1dnUzUXBUdG93YWlPdVR4ek1MZW5odzg3MFVQU3VnQ09FQ3FQZ2g3Zmw3TzAzUDduMS1LdzV3NnNYMDdVWnJYYmk1YW1F?oc=5",
-      "summary": "Second Google engineer resigns publicly amid AI concerns Los Angeles Times",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Los Angeles Times",
-      "publisher_url": "https://www.latimes.com",
-      "country": "US",
-      "published_at": "2026-12-19T21:37:05Z",
-      "lang": "en",
-      "t": "第二任谷歌工程师在AI关注下公开辞职-洛杉矶时报.",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Action News Now",
-        "Los Angeles Times",
-        "Orlando Sentinel"
-      ],
-      "articles": [
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - Los Angeles Times",
-          "t": "第二任谷歌工程师在AI关注下公开辞职-洛杉矶时报.",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONU1GQWVzV255M3l4YjRyNDQzd1o1U0xNZkFtTlQ5ZkNrSS1EcFk1YklQOTNrYUtVSmpZdGh2Nm1sazJpRWpkX1FKSDh4WF9mZ1JidDdPenB0VGgwRnFwNng1VDBaM0M3bVM1dnUzUXBUdG93YWlPdVR4ek1MZW5odzg3MFVQU3VnQ09FQ3FQZ2g3Zmw3TzAzUDduMS1LdzV3NnNYMDdVWnJYYmk1YW1F?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.latimes.com",
-          "published_at": "2026-12-19T21:37:05Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Los Angeles Times"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - Action News Now",
-          "t": "第二任Google工程师在AI关注下公开辞职-行动新闻Now",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORG9oTkQ3YVhMTWpaSlR4cGFrQWdEUm53ZmFiN2F6cEowM2JaLWFWNXl1cXhrZDZGWnNYUmZrNXJFTWEyUWE4a3JRN0VmTFQ4dFIzOUdjNEhvY2piTG1qdkJFLUlpMUdaQmYtaWdhdXRIcjh0clJ6SEE3RlhpVUxTN3NvZ3ZHQjVnX0NFZ1h6VzRxWDZwTWFEcXNKRE1aSFl6TTAxcVZpVGpmZWg2bVlqX3RlLWJyczVtX0tLTS02azNPY0RlZ2FDNHc4WE5uT3VMOFpnUVVIZ1hPLUVZcGRZT09LaVY?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.actionnewsnow.com",
-          "published_at": "2026-12-19T19:26:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Action News Now"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - Orlando Sentinel",
-          "t": "第二名谷歌工程师在AI关注下公开辞职——奥兰多哨兵.",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2NEMlJ5SzVmY1RZRTYxUk1YazQtRDNKQUIwbWRCbXZuNmlaSHlsS1hiOWVRZXFieE9xS2haOUpGS1ZOVmJ4UnZ6cEVnaHJ6V20wTERaamZwUkItSjBya2IxMkNRV1ItSWtFcEpDUlEwNE1oRFh3VW5Da0FLS09tZHBESGk1aHV4ck5xbXROMGRpVTNFNVByb0NHYkFZa3V2UFE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.orlandosentinel.com",
-          "published_at": "2026-12-19T13:14:43Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Orlando Sentinel"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - NBC New York",
-          "t": "第二任谷歌工程师在AI关注下公开辞职-NBC纽约",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSExZZ2tOVXhMN2pxM2twUERIYUhOX002RlVoZEt3Wjl6RHdJZHpKb0c3Y0FOSnlCSGExRGNKb2Z2Z0xBTEUyVmxaZDBzNmJ4a3JIbjA1QUIwUG1LNVg4X2E1UnpaSVk5RzJrMGxXdDZXTjhDcEVqWl9VcWVQR1F4YVhnaFA0bGpfekFDbjc2YUZXS2VmM1Q1a2duU2F3X21yMjhSWFZSVQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nbcnewyork.com",
-          "published_at": "2026-12-19T07:39:32Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "NBC New York"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - NBC Bay Area",
-          "t": "第二任Google工程师在AI关注下公开辞职——NBC湾区.",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGhjRGdReDlGUVpxNjBma1hoOXpNbld2aks0VWJuU2VXX0cyZVh0MFlDX1BqRUFmTGtCMnlGOE1aYmZvQ0stQ2VBS0RoN1NtWUJaNElPVllpSkt2WkdZWUZWYU91MlprUGNiNFpLZ2VOdWsyS3JYQWsxeV9iWi02RFlrcVoxTExfbm1iTUFid050MGQwaXc5OUJrZHRsVW43b1dzQmtVUdIBrwFBVV95cUxOQUVOZGgzVEJURGd1THJkNURZM3RxRkl5Q251dUw2TkMzWG5oZ21rZDlxY0dUV3lsQms2Q2NwanFwNWhMUmFjWjBta2dsNERKZkg2VHAwdkYyYnNRQ2dVdUxRT2EyZ0dOTUp0czdwSV9SSFVoWEhtVWZkV01MYkVqc01MeGxieEJHaE80R25Kclo3SUNKU0NsVzNrclN4SlNTOVBEZGhxMWVQY3NiaGJV?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nbcbayarea.com",
-          "published_at": "2026-12-19T07:39:32Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "NBC Bay Area"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - NBC4 Washington",
-          "t": "第二任Google工程师在AI关注下公开辞职 - NBC4 Washington",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNHM3MVpPQ1I3OHZBam5Vc0h0dHJCOWc1WVNVNnhER3Z1SjdZZDV3aldhU1ZFNlRYOVVGMjA2TkRfbUpFUWlxMHdRSVJJTkJuUDhFT1R4NWVSLVVMRDhaa1VJcGJzSWkxYXU5cVE5TTdpT0FOVjJHY2htY21tVXZLbkF4R1ZIaUxxQ0xWanFFRUJQUENGWUpCdG5NVENGZmhOazdEeDNMbW8wdzDSAbMBQVVfeXFMUHBqVjZQSTNrOFlOdFNTMkk5VDJ6aV9fU2lfdTJyY0ZwNmM4UVN6YlJxeGxvRTRidkdkQXVkemFxN2ZnZnRLQ0hBSlFsZTh2eXMwRzhPbWxDeXpNSGxDeVZUNmQ1emViYjV4YzFCY2lMOXoxUVdTU1daejBkYVBfWU14Yy04TGdXSEV1VXVLRjVESV82UkNVaXlLemRLclpxZk91RWF5dk4wbW4yeW85NWNZam8?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nbcwashington.com",
-          "published_at": "2026-12-19T07:39:32Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "NBC4 Washington"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - The Hindu",
-          "t": "第二名Google工程师在AI的担忧下公开辞职——印度教",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHBxc253Wmh6bEt5NjJTa0psVG54aGI1TTlfczV3MFVjMGxqMElKVmJSS2VSeEVQU2E0d2hTT2FRdU9Kd1BVazFNNjJJUUtqdjlmMFJSb3lidExVZV9jS2JialFic2FfSWRVTVdlU2MtUkt5WXVJWVJEZGRnN05JVHdvZUpIVzlwX2VfV212ODlQcU1BaGJTYko3V1dJWWgtSFZHMnR6c09GM0dFQ2pVdi1VQzBFa3JqMmUyTkNR0gHEAUFVX3lxTE9jUG9YZ09kdkJTaTEyUzBMNHZTUUhKbW8yY0ppMzJJZWNuTFlUaHZORmR5Z29jTXZLbXhGTWU4bXRnQkhoU0E1MWtqTUpUVzUxUHg1T3R3MGRYa3ZqQ2NVRno3QTljaGZ4clV2SFdaZ3UwbUZaN0JweU4yYm9ia2w4WTN0YWs5dDNxN3F6d29ubjY4cjBwNTJUb2pDV0NWelM5Rm1NTWhQWC1ZN3lpVEFTZDBBTmFoWUZ0c0hQSFYzdWNNTUk?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.thehindu.com",
-          "published_at": "2026-12-19T04:22:22Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "The Hindu"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - ABC News - Breaking News, Latest News and Videos",
-          "t": "第二任Google工程师在AI关注下公开辞职 - ABC新闻 - 突破新闻,最新新闻和视频",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVM5WDd1WWRuSEdPZUtYaUNiajVvTFF0cVpVTTQzV0Z3cUExWHkxZU9SZk1LSkNVWTA5ZXZ5UWFicjRWUGRHRF8yNlVWakhud1JFRFJzWjBDczBaWUJPc19EeS1ERnBMbS1mV3ZHY3hDS2ZXZy0xcGI4U3NXN2J3R01lckdPb2ZWbmhFb1pIWml0OXNZTDdoZk1QVFRhdEk1aUHSAacBQVVfeXFMUHBfeUdJcS1raGxGRTVidm5QWlBSc2Q5bjJMWUExMHgtZVh5RkxrR2xzRmZrYVlxajBTRVV0TzdxRmwzcGN2MzJZSmktcmpRTzR6Q1hPWGJZb0FBNk1YdEZZQ0xuT09vei1Zb0dsRnhNR2RyalFId1lEQm9LOGNHZEZfUG5CR0I3OVpWOEdvaHBJV041N0FkenBNam5leTFCNldyX3Rhdjg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abcnews.com",
-          "published_at": "2026-12-19T03:45:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - WKMG",
-          "t": "第二任Google工程师在AI关注下公开辞职-WKMG.",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWktBU0ZTVDJLSHJWbFRJcjNyWi1YeXNXdmF3ay1kLUxBNmVvVlVVSnh6X0tLT1BSbmtPUnlQOFh0XzRxTVYyR3dVelFhT3MwdmJscHlxWGpQSmt4b0JmR3BUNkk4U2R3a2E5bEhTaGpPWlBqTzlEeWU4SXNxNFRobFhtT0NEc3BhUkpPdExmTDNKNDIzZ21Gb1ZBQ0l0aFZ0WmFVdXRkU1E1dw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.clickorlando.com",
-          "published_at": "2026-12-19T01:58:27Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WKMG"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - Bozeman Daily Chronicle",
-          "t": "第二名Google工程师在AI关注下公开辞职-博泽曼\"每日纪事\"",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYVZoTDhPblYxdHo3YV9QNXZTN1k3OUwya09kQmYtUDdwQ01QUUlPcWdxN3cxWTFoN05TOHRlV3JBWW9pd3VQWG13VDdGZXh3QlRVVXZEUHpPZjgzeC11LTVvMkVjMXc5T1M1OFZ2dG1kaDVIMGNkWHVadmh5TVZCOVRLZlpYN1VkVGxJOUdNdDVOa05KN1ZERjUtQjFjS3RiSGZDRXRDbFEtMWdZVnNTRkhKMTVZWEVRX1VfZjhkSGZYNHV4R3ZzODFPSlhBXzFUZFkzVFQ1dnFrRlRNQmUtdjB2M2d3czRPNnJtT09wZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bozemandailychronicle.com",
-          "published_at": "2026-12-19T01:56:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bozeman Daily Chronicle"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns - Bangor Daily News",
-          "t": "第二任Google工程师在AI关注下公开辞职-Bangor Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0VRMDhTU3B1RHFqanFZQVFQakhud2FUazZ6NHJIeTBTVXhzZVV1akV2TGxUcjFDdGN1a2FUbFRpYmFydDdUa0RzQjQ2b2pPYzJCZ2dXUFpzcjRFaFZRV2IzS1kwdGNxSmpVRnNDWVcwQXpCTi1UWnEwYmhodzg0aENHSFFFYWczbjctU1l0dHpIaHFQV3FsSXgteEU2S0hfbGkzZmRNSHAtcXc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bangordailynews.com",
-          "published_at": "2026-12-19T01:56:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bangor Daily News"
-        },
-        {
-          "title": "Second Google Engineer Resigns Publicly Amid AI Concerns - U.S. News & World Report",
-          "t": "第二任Google工程师在AI关切中公开签名-美国新闻与世界报道",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaW1fT1V5QmM1VDdxZEdTaXZ5QktHel9WcjhsU3dja1gybGNEa1VyeURwdEN6M2tJUDVXeTlncEZrX2JSQ3N4MEpfS1RocERhVkJUVkVQUkdhaTNQU1d2REJncExtS0RyR2tPNUpxNnRzUWIwMWhhMjIxU3hURmdUUnU5RWpPY0docDZHLWdYVXhNOGkwQWoyVFJNV3g5ZGhrYTM3UUtXV0szTmloQUgtYzNRMnE2UmU3LXc0TWZOYXhWS1dCelE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.usnews.com",
-          "published_at": "2026-12-19T01:56:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "U.S. News & World Report"
-        }
-      ],
-      "id": "2026-12-19-d49f3bd4fab031434f90",
-      "detail_path": "data/events/2026-12-19.json",
-      "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
-      "first_published_at": "2026-12-19T01:56:00Z",
-      "latest_published_at": "2026-12-19T21:37:05Z",
-      "total_article_count": 12,
-      "total_source_count": 12,
       "rank": 17
     },
     {
@@ -2643,7 +2548,7 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T15:56:36Z",
       "total_article_count": 11,
@@ -2734,7 +2639,7 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
@@ -2801,7 +2706,7 @@
       "id": "2026-12-20-ef623de7cf55c9e43a70",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T17:46:33Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T13:18:10Z",
       "latest_published_at": "2026-12-19T13:39:33Z",
       "total_article_count": 3,

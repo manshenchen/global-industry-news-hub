@@ -1444,8 +1444,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 83,
-      "article_count": 83,
+      "source_count": 84,
+      "article_count": 84,
       "sources": [
         "14 News",
         "ABC7 WWSB",
@@ -1493,6 +1493,7 @@
         "WALB",
         "WBAY",
         "WBKO",
+        "WBNG",
         "WBTV",
         "WCAX",
         "WCJB",
@@ -2047,6 +2048,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KWTX"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WBNG",
+          "t": "FAA官员催促AI接管一些空中交通管制员的职责-WBNG.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2dpbnZnaUttdUJuRG93OFhIdWNFbnpXZXBrQlQ2aVFyOEx3cF9zVTcteUc5RF9kcjJKN085cGpkb2JnZmNnRnpnVndMQU5SaW9TcTM2RGRWUlhvTTFBa0dDTk9IbmM0dmN3RGVuWVZwNXN1a0k1UDF2TmpKbW5OYW5UdS1qOUYwVU9BLXBYc1pKcFNCVkJMTlVaVmlScjl4bGdjNkt6dDM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wbng.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBNG"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - KNOE",
@@ -2664,11 +2677,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 94,
-      "total_source_count": 94,
+      "total_article_count": 95,
+      "total_source_count": 95,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -3308,7 +3321,7 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T13:01:35Z",
+      "last_ranked_at": "2026-12-20T13:16:23Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
@@ -3462,5 +3475,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T13:01:35Z"
+  "updated_at": "2026-12-20T13:16:23Z"
 }
