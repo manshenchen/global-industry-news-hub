@@ -1291,7 +1291,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T09:16:21Z",
+      "last_ranked_at": "2026-12-20T09:31:31Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
@@ -1444,8 +1444,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 74,
-      "article_count": 74,
+      "source_count": 75,
+      "article_count": 75,
       "sources": [
         "14 News",
         "ABC11 News",
@@ -1454,6 +1454,7 @@
         "ABC7 Chicago",
         "ABC7 Los Angeles",
         "Action News 5",
+        "Alaska's News Source",
         "CBS7",
         "Cleveland 19 News",
         "Dakota News Now",
@@ -1630,6 +1631,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "14 News"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KSNB",
+          "t": "FAA官员催促AI接管一些空中交通管制员的职责 - KSNB",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmtEbzBrNUpuQTA4QU1BQzZ0SkxkemNROG02X0ZXMlZvMWkwUW5JOU1uRVhBZVNLaXk2Q1psZExIcXdqeENRQm9aeHNZd29JbGM5Vm1IYjl5UWJuemhUSWFqMlA0YjFDekZDdTlPTDhNSng4ai12TmxuZ3NwRW11UXR4NUNkcVBjZUNXZWJ6bUJSMjlDLXJzWlhvQ284MUQ4TUtMVWV4bm7SAbwBQVVfeXFMT3VEMUdFUkk2YTZXSk1nMEMxdFp0cVd3OFRQNkNSZjVHWjFnM3lBRzdKUW03YzBDdEx4aFJYYlQ0Wk1ONVRhdUhwRVREYXJvUVFmOG9ydU9SUFVLQ2tudl9mMUh5Z0tjclY5UHVhQWdwSXplMjNfQkVsdnc0ZGE3bjJucVRBMm5hdEVNWDYyd0Y0aS1HOHh6Unk5Rk10bi1sWi1FeEJmMnlMUHplbEJXOTFLRjVfckFkMFdUR2M?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ksnblocal4.com",
+          "published_at": "2026-12-20T01:40:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KSNB"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - KY3",
@@ -2148,18 +2161,6 @@
           "publisher": "WMTV 15 NEWS"
         },
         {
-          "title": "FAA officials push for AI to take over some air traffic controller duties - KSNB",
-          "t": "FAA官员催促AI接管一些空中交通管制员的职责 - KSNB",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3BjSDNZcVhuSkt5bEx0RDJJUjFHZzAzd2pJN04xQzFBejRLQzduWGdjdngtMDJkWWwzWHRDcU9rNlJyczFVYTdZejV5dFJkeDBzZGh5ejZySXFiQVB6R3hiYXRjcjgybXhQNnNpcXFkT2NpT2dNS0tXV0taT0NuSUdoVExESmI3emJkSWlFWUJxWW1ZWENYUWxwdlh6cDlUMlJlUWRHalhhMDgyVUJIdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.ksnblocal4.com",
-          "published_at": "2026-12-20T01:38:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KSNB"
-        },
-        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - CBS7",
           "t": "FAA官员推动AI接管部分空中交通管制职责-CBS7",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa25ILU1BazIxeXc4bVo5ZGVyN2dkMWIzeUFFQXNENXBZT1dfUGRJcnZvLURhZ25IdXlpRTB0c0tvdGVUSy1pNWloamFFRkhYOHVYZER6WWVaY0N5eGlEN3c4OHpTd01zeTh4M1JvMzdnbmZ4SUE0OVJmSjRsTThkdm12T1R4YXZrNm1FUDV3QXFLMnRoMEhrenZURUhRalJNMEhjUnM2d2R2Zmc4VTc4LWZB?oc=5",
@@ -2278,6 +2279,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Northern News Now"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - Alaska's News Source",
+          "t": "FAA官员推动AI接管部分空中交通管制职责-阿拉斯加新闻来源.",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS3dDR1ZzcXlhc2ZjZlZfZExjXzdPa0w1MGNhTU9vTnlmTzdCVGlDWlpYMkJKNE1ORlRwTmtXWUltcWxnRkpCRXY4cVNRcnVTQlZwTkprdC1yS25HTndmb201QzRxWnFPZWl2QTZneTBiY1ZWUTc0Vmg4ODR2ZTBrYVFQOGtxY2loVi1kWlNUdV90SWNVWTBrTUtWb09nd3pKMkVEby00dUhvS1k5RGQtQ3l6T1lFQzFGVmc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.alaskasnewssource.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Alaska's News Source"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WIFR",
@@ -2487,11 +2500,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T09:16:21Z",
+      "last_ranked_at": "2026-12-20T09:31:31Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 80,
-      "total_source_count": 80,
+      "total_article_count": 81,
+      "total_source_count": 81,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -3131,7 +3144,7 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T09:16:21Z",
+      "last_ranked_at": "2026-12-20T09:31:31Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
@@ -3285,5 +3298,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T09:16:21Z"
+  "updated_at": "2026-12-20T09:31:31Z"
 }
