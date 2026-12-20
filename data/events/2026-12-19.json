@@ -1291,12 +1291,12 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T12:01:27Z",
+      "last_ranked_at": "2026-12-20T12:16:29Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
       "total_source_count": 12,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-19-50f23f6ab27486b9b4d7": {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 观察者网",
@@ -1444,8 +1444,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 85,
-      "article_count": 85,
+      "source_count": 86,
+      "article_count": 86,
       "sources": [
         "14 News",
         "ABC11 News",
@@ -1505,6 +1505,7 @@
         "WDTV 5",
         "WECT",
         "Western Mass News",
+        "WFLX",
         "WFSB",
         "WGEM",
         "WIBW",
@@ -1881,6 +1882,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WFSB"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WFLX",
+          "t": "FAA官员催促AI接管一些空中交通管制员职责 - WFLX",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkxlU05UYk1GMkUyQ0V3Y2NzX3FhXzJVRTI5SnhxMlE2NmtLQkQycUdsd20zc3pYeWZleEpJdzFiNWVSb1ExbFJ3aTRBUjVCbWlKU0x3LS0wOVFCN3doUXRUeHlmaVctYjBENnJRcWk1Z1MzYkVHLW5WVEU5dzJld3BjSmlnT2drMGlMem1ZdlU4MjdpRWR0emJucEgzX3RTOENHSlBJTzE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wflx.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WFLX"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WNDU",
@@ -2630,11 +2643,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T12:01:27Z",
+      "last_ranked_at": "2026-12-20T12:16:29Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 91,
-      "total_source_count": 91,
+      "total_article_count": 92,
+      "total_source_count": 92,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -3183,7 +3196,7 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-20T11:14:33Z",
+      "last_ranked_at": "2026-12-20T12:16:29Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
@@ -3274,12 +3287,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T12:01:27Z",
+      "last_ranked_at": "2026-12-20T12:16:29Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-19-73e029f7cff2d323f450": {
       "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests - Al Jazeera",
@@ -3428,5 +3441,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T12:01:27Z"
+  "updated_at": "2026-12-20T12:16:29Z"
 }
