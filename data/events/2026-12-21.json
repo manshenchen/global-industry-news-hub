@@ -75,7 +75,7 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-20T23:41:09Z",
+      "last_ranked_at": "2026-12-20T23:46:38Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
       "total_article_count": 4,
@@ -382,7 +382,7 @@
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-20T23:41:09Z",
+      "last_ranked_at": "2026-12-20T23:46:38Z",
       "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-20T21:03:37Z",
       "total_article_count": 6,
@@ -449,12 +449,12 @@
       "id": "2026-12-21-cd85cbab491fa4e0e309",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-20T23:41:09Z",
+      "last_ranked_at": "2026-12-20T23:46:38Z",
       "first_published_at": "2026-12-20T10:30:16Z",
       "latest_published_at": "2026-12-20T15:45:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-21-3db436723a4bd0340aef": {
       "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - News Radio 1190 KEX",
@@ -555,7 +555,7 @@
       "id": "2026-12-21-3db436723a4bd0340aef",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:46:21Z",
-      "last_ranked_at": "2026-12-20T23:41:09Z",
+      "last_ranked_at": "2026-12-20T23:46:38Z",
       "first_published_at": "2026-12-20T06:37:56Z",
       "latest_published_at": "2026-12-20T19:57:43Z",
       "total_article_count": 6,
@@ -622,12 +622,12 @@
       "id": "2026-12-21-e28745b53c1d3efb10e4",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T22:31:32Z",
-      "last_ranked_at": "2026-12-20T23:41:09Z",
+      "last_ranked_at": "2026-12-20T23:46:38Z",
       "first_published_at": "2026-12-20T20:05:00Z",
       "latest_published_at": "2026-12-20T20:11:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-21-16f2aebf8ebf7f975a73": {
       "title": "Senate unanimously passes AI chip control laws amid Nvidia scandal - Gephardt Daily",
@@ -743,13 +743,80 @@
       "id": "2026-12-21-29dd3f3cbd68a64d5874",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T23:41:09Z",
-      "last_ranked_at": "2026-12-20T23:41:09Z",
+      "last_ranked_at": "2026-12-20T23:46:38Z",
       "first_published_at": "2026-12-20T03:19:00Z",
       "latest_published_at": "2026-12-20T05:10:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
+    },
+    "2026-12-21-70cfcfd6f0a0c2e7c8be": {
+      "title": "伊朗政府机构将暂停办公一天以节约能源 - 央视网",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52NEhuVUlhSksxVDR5TzRJU3BaWTMtcEZ0NEl2cDRpdm9VSWY0Tmd2WW4xcXRCOFUwY2thMWlBd0dDRDBaLWlrRTUtbk8xWjF6bWIxOVRMVy1nNDlHcXQyd05GZjdWYnNXMjM2dUdVbmZqaUFsX1hYaA?oc=5",
+      "summary": "伊朗政府机构将暂停办公一天以节约能源 央视网 伊朗冬季能源危机加剧：全国一周两度停工停学 搜狐网 天然气危机导致伊朗学校关闭，电力严重短缺 华尔街日报中文网 伊朗还在靠今夏那批油撑着？制裁专家：最后一笔货款料12月支付-市场参考 金十数据 战火加剧天然气短缺 伊朗宣布22日政府停摆一天 SWI swissinfo.ch",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "央视网",
+      "publisher_url": "https://news.cctv.com",
+      "country": "CN",
+      "published_at": "2026-12-20T23:18:16Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "央视网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "伊朗政府机构将暂停办公一天以节约能源 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52NEhuVUlhSksxVDR5TzRJU3BaWTMtcEZ0NEl2cDRpdm9VSWY0Tmd2WW4xcXRCOFUwY2thMWlBd0dDRDBaLWlrRTUtbk8xWjF6bWIxOVRMVy1nNDlHcXQyd05GZjdWYnNXMjM2dUdVbmZqaUFsX1hYaA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-20T23:18:16Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        },
+        {
+          "title": "为节约能源 伊朗全国政府机构将暂停办公一天 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00ZUY5U0FGVUVod1lHMEttdXhPLWZlTmJVbi1OTUFnR2F0TGFmNkpOcUtkd1VsZW1TbE12WnBDU25zZUw1S3RpaGZkTm16LUdLQWNwQXptQ3hTSHY5SjJKY050WjFVTG5W?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-20T22:27:01Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "伊朗政府机构将暂停办公一天以节约能源 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCMnpaQU1UenAyQzA2aGo2UHBTend1TFhVekxLUlphTWF4MmUtbk5nSlUtRU9KQnctWTZjZ2FVbU9QWDB1S3FzZVpmQWtkd21Cb0l5bWQ3SHFFSmVMaURiUjY1NHZ1cms0WnNWb21NYlZWYlh4eUs3ZTVUWXU4SlE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-20T19:08:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-21-70cfcfd6f0a0c2e7c8be",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-20T23:46:38Z",
+      "last_ranked_at": "2026-12-20T23:46:38Z",
+      "first_published_at": "2026-12-20T19:08:11Z",
+      "latest_published_at": "2026-12-20T23:18:16Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 8
     }
   },
-  "updated_at": "2026-12-20T23:41:09Z"
+  "updated_at": "2026-12-20T23:46:38Z"
 }
