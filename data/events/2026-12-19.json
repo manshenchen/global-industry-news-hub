@@ -1444,8 +1444,8 @@
       "published_at": "2026-12-20T02:16:02Z",
       "lang": "en",
       "t": "FAA官员推动AI接管一些空中交通管制员职责-WIBW",
-      "source_count": 82,
-      "article_count": 82,
+      "source_count": 83,
+      "article_count": 83,
       "sources": [
         "14 News",
         "ABC7 WWSB",
@@ -1494,6 +1494,7 @@
         "WCAX",
         "WCJB",
         "WCTV",
+        "WDAM-TV",
         "WDRB",
         "WDTV 5",
         "WEAU",
@@ -2120,6 +2121,18 @@
           "publisher": "WSAW"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WDAM-TV",
+          "t": "FAA官员催促AI接管一些空中交通管制职责 - WDAM-TV",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnFDaWp6SWFEMVAxU0s0QjV1QnNSMHI1VHFLcXZzd1haRFliZFNvZ3MxbnlaOENBaUNwMENFMjZnMkR5a2Y5amhNc20yME5ValF3NmlyUlgzMTYwOWFHNUxfNnVWMnVuaE1Pd0xVbFZFbXRGdE1nNGxpV2RfQnZCb19Ud1F0ZlRtTDJvLXVKcWJtSXAzMlFnNDNtSzdpTHNjRzFoQ0pwX2o?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wdam.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WDAM-TV"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WBAY",
           "t": "FAA官员催促AI接管一些空中交通管制职责 - WBAY",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWNTY1VoNDFCbTFLaFJubVFNSzZIVTdKYnBHamR3YXhUUnVMaS03UXI3Ry1tNi1OM1ZPbmZLTE5RTWJ2aldfT25vYlk5d2RlZFlWbk1tWi1waTJhRWFLalVUYWd3UmNjUWZyNlk2UlJ0VG1yWlU5QkJJTFItSUE2ZFQzbmtGWWs0VXRiNkk2UE5GaFVVNkh4VHJKYU03NmhlSTZyM0MtUC0?oc=5",
@@ -2699,11 +2712,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T18:46:24Z",
+      "last_ranked_at": "2026-12-20T19:01:48Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 97,
-      "total_source_count": 97,
+      "total_article_count": 98,
+      "total_source_count": 98,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -3497,5 +3510,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T18:46:24Z"
+  "updated_at": "2026-12-20T19:01:48Z"
 }
