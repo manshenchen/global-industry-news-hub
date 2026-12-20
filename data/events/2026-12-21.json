@@ -14,11 +14,12 @@
       "published_at": "2026-12-20T13:56:33Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Sohu",
         "ThePaper.cn",
+        "凤凰网江西",
         "新浪财经"
       ],
       "articles": [
@@ -33,6 +34,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "Sohu"
+        },
+        {
+          "title": "第七届庐山国际爱情电影周启幕 - 凤凰网江西",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rX1BVTjYwSEIwNHczOGhTQXg4YWFJcFdhWlFZMGNkTnFRN0ozTEFiVEdLTE1QVFJ1V0Y3UERRSkVObGJxMzZzRmNn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://jx.ifeng.com",
+          "published_at": "2026-12-20T10:35:35Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "凤凰网江西"
         },
         {
           "title": "第七届庐山国际爱情电影周启幕，不断擦亮庐山文化名片 - 新浪财经",
@@ -62,12 +75,12 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-20T17:46:23Z",
+      "last_ranked_at": "2026-12-20T18:01:42Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 6
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     },
     "2026-12-21-2808d932906ce62574b2": {
       "title": "美股重要调整，下周一生效 - 京报网",
@@ -129,7 +142,7 @@
       "id": "2026-12-21-2808d932906ce62574b2",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T17:16:28Z",
-      "last_ranked_at": "2026-12-20T17:46:23Z",
+      "last_ranked_at": "2026-12-20T18:01:42Z",
       "first_published_at": "2026-12-19T22:30:00Z",
       "latest_published_at": "2026-12-20T00:45:16Z",
       "total_article_count": 3,
@@ -196,7 +209,7 @@
       "id": "2026-12-21-5556d7a50edbc4336b8d",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T17:46:23Z",
-      "last_ranked_at": "2026-12-20T17:46:23Z",
+      "last_ranked_at": "2026-12-20T18:01:42Z",
       "first_published_at": "2026-12-20T08:14:52Z",
       "latest_published_at": "2026-12-20T09:44:18Z",
       "total_article_count": 3,
@@ -204,5 +217,5 @@
       "rank": 8
     }
   },
-  "updated_at": "2026-12-20T17:46:23Z"
+  "updated_at": "2026-12-20T18:01:42Z"
 }
