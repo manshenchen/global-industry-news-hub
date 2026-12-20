@@ -1135,14 +1135,11 @@
       "published_at": "2026-12-19T21:37:05Z",
       "lang": "en",
       "t": "第二任谷歌工程师在AI关注下公开辞职-洛杉矶时报.",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "Action News Now",
         "Los Angeles Times",
-        "NBC Bay Area",
-        "NBC New York",
-        "NBC4 Washington",
         "Orlando Sentinel"
       ],
       "articles": [
@@ -1294,12 +1291,12 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T07:31:21Z",
+      "last_ranked_at": "2026-12-20T07:46:18Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
       "total_source_count": 12,
-      "rank": 2
+      "rank": 17
     },
     "2026-12-19-50f23f6ab27486b9b4d7": {
       "title": "中国电影博物馆：《沙丘3》点映场次取消，将为已购票观众办理退票 - 观察者网",
@@ -1447,8 +1444,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 69,
-      "article_count": 69,
+      "source_count": 71,
+      "article_count": 71,
       "sources": [
         "14 News",
         "ABC11 News",
@@ -1471,6 +1468,7 @@
         "KFVS12",
         "KLTV.com",
         "KNOE",
+        "KOLD",
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KOLO | 8 News Now",
         "KOTA Territory News",
@@ -1508,6 +1506,7 @@
         "WLFI",
         "WLOX",
         "WMTV 15 NEWS",
+        "WNDU",
         "WNEM",
         "WRDW",
         "WSAZ",
@@ -1738,6 +1737,18 @@
           "publisher": "WITN"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KOLD",
+          "t": "FAA官员催促AI接管一些空中交通管制员的职责 - KOLD",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS09IVTFpbkRyTm1xSHN0VWxwU0Y2OEF0LWN2WGNGb2I3ak5MWjVEdkdYM2VHQVRrbnAyWE9ZY3BoRWZwNEdIU2VMOHNSX2o3aFFYNUNYTUpCWlNSS0pYNnJELV9mQkd5MDI0cjVSeVh3YXR2UmR4am5NMHphaEVoS1BqbkZLWm0zWWE4OHVrcWd5OXBESmpreDc4YTUtbUFzRzg1Y0lncTg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kold.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KOLD"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WILX",
           "t": "FAA官员推动AI接管一些空中交通管制员的职责 - WILX",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUmFsVkR6ZmZBNE9ncHo3RFRMV2VIQnEtSGxiOGdnZm1mMHNsU3pETmxJOXRzaDZtY1gxcmtBa2pJLXRMS1pGdzVFNlp6S2VibVJLaERrTGdtWmZxa0xibzg4ajFjRXA5UzdNeTZjNjZqLUo2bHJTd2hyeGtZd3RHYzk5MEpLVUVQbU8xalRhOTB1d21tdFF4TF9iakhtVC1nYWh0aWt3MnY?oc=5",
@@ -1796,6 +1807,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WFSB"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WNDU",
+          "t": "FAA官员催促AI接管一些空中交通管制员的职责 - WNDU.",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGd4aXktZEItNW9OYVZ6dGRHZjJIb0hvamc1alpfNHpzbk5CMUhUdldpVVN5ZHM4clU0QUJSbndHOVRRSFV2YnhBcEhNWmt6NFFJSFJTVzFWWVZuelpyc2IzQlk4Z0g5WlJHSHVxaDJxX3pwNWgwanNIOTc0Y2NSRHhia1Z4Vk42WGpkX1N6UGNfbnpKeG5OWWVUS1Y1LU13VnNOQkhJR1E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wndu.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WNDU"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WCAX",
@@ -2425,11 +2448,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T07:31:21Z",
+      "last_ranked_at": "2026-12-20T07:46:18Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 75,
-      "total_source_count": 75,
+      "total_article_count": 77,
+      "total_source_count": 77,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -3069,12 +3092,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T07:31:21Z",
+      "last_ranked_at": "2026-12-20T07:46:18Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-19-73e029f7cff2d323f450": {
       "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests - Al Jazeera",
@@ -3223,5 +3246,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T07:31:21Z"
+  "updated_at": "2026-12-20T07:46:18Z"
 }
