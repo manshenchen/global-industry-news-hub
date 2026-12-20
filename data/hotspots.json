@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:31:29Z",
+  "updated_at": "2026-12-20T13:46:26Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -1248,7 +1248,7 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
       "total_article_count": 95,
@@ -1258,7 +1258,7 @@
     {
       "title": "视频丨2026电影贺岁档票房超13亿元 各地迎来观影热潮 - 新浪财经",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQkZLb2lTV2VYVXVFWllDR01MSFp5WUIxdENFaXMxVUpsTDNoWGJSSDI5U0hkcElGeWtoZmcxMXE2eERKR1BsM3BQR0RiR0Z3TFZZZHRPVW53TFNkY1RfSG1mY3ZYUFh2aDU5VmVuNTZvY1hSWjBEb3g4Q05OTXl1cDNjZw?oc=5",
-      "summary": "视频丨2026电影贺岁档票房超13亿元 各地迎来观影热潮 新浪财经 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "视频丨2026电影贺岁档票房超13亿元 各地迎来观影热潮 新浪财经 2026电影贺岁档票房超13亿元 各地迎来观影热潮 光明网 2026贺岁档总票房破13亿 新浪财经 2026年12月电影票房突破10亿元，《复仇者联盟5》以5.88亿领跑 凤凰网科技 大片之外也有看头 天津日报",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新浪财经",
@@ -1341,12 +1341,92 @@
       "id": "2026-12-20-3b378dab29b7e69f4262",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T06:31:22Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-20T02:09:36Z",
       "latest_published_at": "2026-12-20T12:21:30Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 2
+    },
+    {
+      "title": "澳门举行升旗仪式和酒会庆祝回归祖国27周年 - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CaXlNSno4anhJMkR2a24yMTRVcVVlNS1MMlJMcTVyZzJkTmVuUl9rQnAyaTg2SzBhWjZpUlplUEJESEU5R2RGaFdfb2o0U09zWG5DVnZweWhVWU9Mb0RfTEM1MXVkWHdrZVFWbVFKQQ?oc=5",
+      "summary": "澳门举行升旗仪式和酒会庆祝回归祖国27周年 中国经济网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国经济网",
+      "publisher_url": "http://www.ce.cn",
+      "country": "CN",
+      "published_at": "2026-12-20T10:15:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Sohu",
+        "中国经济网",
+        "军网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "澳门举行升旗仪式和酒会庆祝回归祖国27周年 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CaXlNSno4anhJMkR2a24yMTRVcVVlNS1MMlJMcTVyZzJkTmVuUl9rQnAyaTg2SzBhWjZpUlplUEJESEU5R2RGaFdfb2o0U09zWG5DVnZweWhVWU9Mb0RfTEM1MXVkWHdrZVFWbVFKQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.ce.cn",
+          "published_at": "2026-12-20T10:15:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国经济网"
+        },
+        {
+          "title": "澳门特区政府举行升旗仪式和酒会庆祝回归祖国27周年 - Sohu",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1hCU2tHYmhVa3RMLU40S3ZSY2RNRHllanp1NkJwMW9KZjN5Ti1MSE1HZkZvY3kxOVdYRVVXRE5hT2xZdlVjZVZnLUJMSGV6VDNPLUlISW1LMXBQdXBsM1pwVVNyMVJ3M0FpNmR1MjFaTmRwbTloMThnV05EYTlVdUdldlRjVGZD?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-20T10:06:43Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "Sohu"
+        },
+        {
+          "title": "澳门举行升旗仪式等活动庆祝回归祖国27周年 - 军网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UVHItbUJWTmlmLWNXNUphOHJNVEJjLW5XM2JSLU5fYXJ5bXgyWURqRkMyUERRSEQxVno2TzhFNDBRbUhsdzVfcW1yQ0RPSTRWZUE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.81.cn",
+          "published_at": "2026-12-20T02:20:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "军网"
+        },
+        {
+          "title": "澳门举行升旗仪式等活动庆祝回归祖国27周年 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lR2xhWEdwZGxXOHlzckttN1U2bTNYV0ZmRWRjMzJrU1RPRkFFYXFJMS13QXJXTUhWYkt3VXhnblF5OU5aNkZ6THZKR1V4cEFsVW03aWZJWjhsMzkwcTUtWnVKT0dUbUhRMFRLT2U3MGhacWVnSnFaRlpoT1hoRWM?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-20T00:49:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-20-3817ee24f6e3642f836a",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-20T13:46:26Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
+      "first_published_at": "2026-12-20T00:49:12Z",
+      "latest_published_at": "2026-12-20T10:15:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 3
     },
     {
       "title": "大国元首外交，跨山越海再谱新篇 - 求是",
@@ -1421,12 +1501,12 @@
       "id": "2026-12-20-5c696ee4f89658fb7b05",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T02:31:22Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T14:58:05Z",
       "latest_published_at": "2026-12-20T02:29:05Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "把准经济工作正确政治方向——论学习贯彻中央经济工作会议精神 - 求是",
@@ -1501,12 +1581,12 @@
       "id": "2026-12-20-c77ed075f532f8724782",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:46:14Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T15:40:18Z",
       "latest_published_at": "2026-12-20T02:28:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "伊朗革命卫队称霍尔木兹海峡又有两艘油轮爆炸起火--国际 - 人民网",
@@ -1581,12 +1661,12 @@
       "id": "2026-12-20-1382e62d4ddea63a3b3a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T00:16:04Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T17:28:56Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "黑龙江省对哈尔滨有关企业宰销濒死病猪问题提级调查 - 凤凰网财经",
@@ -1648,12 +1728,12 @@
       "id": "2026-12-20-f2d92730b06f32015eb8",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T11:31:26Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-20T08:40:34Z",
       "latest_published_at": "2026-12-20T08:58:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "中通快递全面自查自纠 暂停涉事网点国际业务 - 新浪财经",
@@ -1715,12 +1795,12 @@
       "id": "2026-12-20-5cf8f58ba8fcf92f7f9b",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T13:16:23Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-20T04:20:53Z",
       "latest_published_at": "2026-12-20T08:52:13Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻- 中国日报网 - China Daily",
@@ -1782,12 +1862,12 @@
       "id": "2026-12-20-8d66f5f8cc46cbdee80e",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T12:31:33Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T20:05:00Z",
       "latest_published_at": "2026-12-20T08:32:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "韩文秀：要扎实有序化解地方政府债务风险 - 证券时报",
@@ -1849,12 +1929,12 @@
       "id": "2026-12-20-606877b3fd1f046fa0c2",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T11:16:15Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-20T03:57:36Z",
       "latest_published_at": "2026-12-20T04:12:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换-新闻中心 - 中国宁波网",
@@ -1916,12 +1996,12 @@
       "id": "2026-12-20-818d25f80096701bca8a",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T05:31:19Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-20T02:01:52Z",
       "latest_published_at": "2026-12-20T03:12:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "土耳其东部发生5.7级地震已展开大规模搜救--国际 - 人民网",
@@ -1983,12 +2063,12 @@
       "id": "2026-12-20-6298ede834d09fcc8bb3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T01:46:46Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T23:25:17Z",
       "latest_published_at": "2026-12-20T01:47:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "多只AI硬件龙头，被机构盯上！机器人概念火了 - 21财经",
@@ -2050,12 +2130,12 @@
       "id": "2026-12-20-0e49432a4cc74dbf277c",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T09:01:35Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T23:48:00Z",
       "latest_published_at": "2026-12-20T00:51:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "湖南全力防范应对低温雨雪冰冻天气 - 湖南红网",
@@ -2117,12 +2197,12 @@
       "id": "2026-12-20-e88d2f05449340f221d9",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T04:16:26Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T23:14:00Z",
       "latest_published_at": "2026-12-20T00:46:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "『M-1』裏番組にネット悲鳴「視聴者泣かせ」「リモコンの奪い合いが始まるぞ」 - オリコンニュース",
@@ -2184,12 +2264,12 @@
       "id": "2026-12-20-9879f28b05868de5b7a9",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T07:46:18Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-20T00:30:00Z",
       "latest_published_at": "2026-12-20T00:30:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "美军在东太平洋打击一艘所谓“贩毒船” - 紫牛新闻",
@@ -2251,76 +2331,9 @@
       "id": "2026-12-20-c028a5e31e41aa0c7924",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-19T23:31:28Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T21:54:53Z",
       "latest_published_at": "2026-12-19T23:37:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 15
-    },
-    {
-      "title": "莫斯科市中心餐厅火灾已致9人受伤 - 新蓝网",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqTkpZSlF3MzQ0eHVTWFI0OVg5bXp1UDkzVTZoQW14Xzd4Uk9UUk5QWTFfc1lrakt4c0htbjczaEJteWlURVlMTEVudXNseGM?oc=5",
-      "summary": "莫斯科市中心餐厅火灾已致9人受伤 新蓝网 莫斯科市中心餐厅突发大火：138人正在聚会，9人送医 ThePaper.cn 莫斯科市中心一餐厅起火 致1死多伤 过火面积达620平方米 中华网 莫斯科市中心餐厅突发大火！138人正在聚会，现场包括66名儿童 网易新闻客户端 莫斯科餐廳失火釀9傷 事發時66幼童在場 联合日报",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新蓝网",
-      "publisher_url": "https://www.cztv.com",
-      "country": "CN",
-      "published_at": "2026-12-19T23:25:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Sohu",
-        "上观新闻",
-        "新蓝网"
-      ],
-      "articles": [
-        {
-          "title": "莫斯科市中心餐厅火灾已致9人受伤 - 新蓝网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqTkpZSlF3MzQ0eHVTWFI0OVg5bXp1UDkzVTZoQW14Xzd4Uk9UUk5QWTFfc1lrakt4c0htbjczaEJteWlURVlMTEVudXNseGM?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.cztv.com",
-          "published_at": "2026-12-19T23:25:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新蓝网"
-        },
-        {
-          "title": "莫斯科市中心餐厅火灾已致9人受伤 - Sohu",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmNEcnB4Nk45TzVkNzlHbUxITHRxNGhzZlBlNmQtb2JLOTdOVHh1YnQ4NGV1TW9aN3pYUV81eWc1TjJIY3hwRDc2d3NjMGZLdW52dTFmR0twcm9kRWxabE9pd2E3Zno0RXA5cnVDUG0yY3h1dkxmUnJwQlRQQTVITEVUbGx0RDFXdzcyVg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-19T15:34:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Sohu"
-        },
-        {
-          "title": "莫斯科市中心餐厅火灾已致9人受伤 - 上观新闻",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54Z0NNVVJTdzdmWWptbVJpMTZCRURVLTJ4b0FEdk5IYksxb3EyNlJ6Y0F3NFdWd0l1ZXFvaWNmTlJGc1QwSW5aWGZqTXhEdlN3X3pqci10OExmdw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.jfdaily.com",
-          "published_at": "2026-12-19T13:32:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "上观新闻"
-        }
-      ],
-      "id": "2026-12-20-30e1b8e0bddc3126bf77",
-      "detail_path": "data/events/2026-12-20.json",
-      "first_seen_at": "2026-12-20T07:31:21Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
-      "first_published_at": "2026-12-19T13:32:00Z",
-      "latest_published_at": "2026-12-19T23:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 16
@@ -2385,7 +2398,7 @@
       "id": "2026-12-20-8a5eac5c1a7bc7b186a3",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T05:44:19Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-19T22:38:22Z",
       "latest_published_at": "2026-12-19T23:13:31Z",
       "total_article_count": 3,
@@ -2548,103 +2561,12 @@
       "id": "2026-12-18-c1357a57e3acdc45ef41",
       "detail_path": "data/events/2026-12-18.json",
       "first_seen_at": "2026-12-18T14:16:29Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-18T05:01:07Z",
       "latest_published_at": "2026-12-19T15:56:36Z",
       "total_article_count": 11,
       "total_source_count": 11,
       "rank": 18
-    },
-    {
-      "title": "2026贺岁档总票房破13亿 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rZnZCRW12dlpYMU00Z2Y5Q1Fua2h5TVg1czV6cENCQ0J4TXdrSXAwdlpPeERmSTVWLXBySDRaRWRjekJBM0VRWGRLdGEtVF9TdmFfc3R3ZXlBTmJERF9PRkxiY2REeFRPakFKM1B2ZEVoYnNsa2pORA?oc=5",
-      "summary": "2026贺岁档总票房破13亿 新浪财经 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新浪财经",
-      "publisher_url": "https://finance.sina.cn",
-      "country": "CN",
-      "published_at": "2026-12-19T14:05:15Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Jiemian.com",
-        "同花顺财经",
-        "新浪财经"
-      ],
-      "articles": [
-        {
-          "title": "2026贺岁档总票房破13亿 - 新浪财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rZnZCRW12dlpYMU00Z2Y5Q1Fua2h5TVg1czV6cENCQ0J4TXdrSXAwdlpPeERmSTVWLXBySDRaRWRjekJBM0VRWGRLdGEtVF9TdmFfc3R3ZXlBTmJERF9PRkxiY2REeFRPakFKM1B2ZEVoYnNsa2pORA?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://finance.sina.cn",
-          "published_at": "2026-12-19T14:05:15Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新浪财经"
-        },
-        {
-          "title": "2026贺岁档总票房破13亿 - Jiemian.com",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTThEZTlUTjFKTlRrY0tORkstbGNRLVNhNDI4QzZBa1pfa2U3RTAtZDdjRVFBSlhxVU9FU1FndThIeC1hRHF0bmVtSThMaVhta0UyUlVaQzc?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.jiemian.com",
-          "published_at": "2026-12-19T13:51:05Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "Jiemian.com"
-        },
-        {
-          "title": "2026年贺岁档总票房破13亿元 - 同花顺财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1R21HSmhYTGZJYnpFdl9qbDlDMXZtYXR0aURESmJoZllqaU5pLV9Sc3lQbWo0MUk2bE5SYW5PdW1OMklBVHdqTFZQbmtZZ2R6bkVZZzNpeVpyNXgzNHc?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.10jqka.com.cn",
-          "published_at": "2026-12-19T13:44:02Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "同花顺财经"
-        },
-        {
-          "title": "2026贺岁档总票房破12亿 - 新浪新闻_手机新浪网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2hYVVZQMnp6eE1QYzd2TGdYd1hoZ3k3dzBTSGVOVWpJWThFcWc2SHlnc2FseE9LN3R1RkZRY3dENjVZU0FXc29Kc3lHV21NOTlLVDg1U25FTWwtRnRaNW1EYkZaWjRpVF96RFRUUnNMV01LS3hhUXJLU1A5LXBOS3dPcw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.sina.cn",
-          "published_at": "2026-12-19T05:47:54Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新浪新闻_手机新浪网"
-        },
-        {
-          "title": "2026贺岁档总票房破12亿元 - 东方财富",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RQkNHZlVnRFAtczlSRkVSMHFvVnBRVlJyQXRYbnlJc0VuV1NaLWhPWXdEVHNhLXQ4TGdPbEh2OUlRWVFiLVZWS1k3TWc3eFhjcnBILVNBRXJLdXltX3pZSw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://wap.eastmoney.com",
-          "published_at": "2026-12-19T05:38:22Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "东方财富"
-        }
-      ],
-      "id": "2026-12-19-06bf4418c9e478b149aa",
-      "detail_path": "data/events/2026-12-19.json",
-      "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
-      "first_published_at": "2026-12-19T05:38:22Z",
-      "latest_published_at": "2026-12-19T14:05:15Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 19
     },
     {
       "title": "AI anxiety shifts from layoff worries to existential fears - Lee News Central",
@@ -2693,9 +2615,63 @@
       "id": "2026-12-20-ac03973bcc9bf45e10b4",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T13:31:29Z",
-      "last_ranked_at": "2026-12-20T13:31:29Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
       "first_published_at": "2026-12-20T12:30:00Z",
       "latest_published_at": "2026-12-20T12:30:00Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 19
+    },
+    {
+      "title": "第七届庐山国际爱情电影周12月19日开幕 近40部影片亮相 - 凤凰网江西",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE95a3hQU1ZqZERaOHB4UjhWSTVyYkdfOGVDZElDSFItUEhXZFhKLUlqMVRPdXcwWkl6YXpqSVZLM3o0WmJXbXNHNU9B?oc=5",
+      "summary": "第七届庐山国际爱情电影周12月19日开幕 近40部影片亮相 凤凰网江西 56岁钟丽缇回应“-8℃暴雪天穿抹胸走红毯”：谢谢关心，真的不冷 ThePaper.cn 意大利电影人马可·穆勒：“年轻人镜头下有中国新景” 新浪财经 女明星暴风雪中走红毯引热议，钟丽缇冻得全程捂着肚子登上热搜 网易新闻客户端 第七届庐山国际爱情电影周启幕 凤凰网江西",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "凤凰网江西",
+      "publisher_url": "https://jx.ifeng.com",
+      "country": "CN",
+      "published_at": "2026-12-20T12:18:11Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "凤凰网江西",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "第七届庐山国际爱情电影周12月19日开幕 近40部影片亮相 - 凤凰网江西",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE95a3hQU1ZqZERaOHB4UjhWSTVyYkdfOGVDZElDSFItUEhXZFhKLUlqMVRPdXcwWkl6YXpqSVZLM3o0WmJXbXNHNU9B?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://jx.ifeng.com",
+          "published_at": "2026-12-20T12:18:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "凤凰网江西"
+        },
+        {
+          "title": "近40部影片亮相第七届庐山国际爱情电影周 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHF0bUFzVzZZQ3l6Qy15T2dLQ3N3VEF5WmtiWmV3ZmdYWk0zLXBrc1ZLS19ucW1lU2ZaN1FhMk5sTldQZ3RyX0hxMlZxN1FELUdqbzBYQmFmUzZJYW1ELWNqOVdyWXN4eVpQbDZXbFAwZlozWVhzVV9nWFhzSDVMTmROdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-20T08:30:43Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-20-041a7be6f019886ce65d",
+      "detail_path": "data/events/2026-12-20.json",
+      "first_seen_at": "2026-12-20T13:46:26Z",
+      "last_ranked_at": "2026-12-20T13:46:26Z",
+      "first_published_at": "2026-12-20T08:30:43Z",
+      "latest_published_at": "2026-12-20T12:18:11Z",
       "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
