@@ -1294,7 +1294,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T05:46:27Z",
+      "last_ranked_at": "2026-12-20T06:01:42Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
@@ -1447,8 +1447,8 @@
       "published_at": "2026-12-20T03:34:37Z",
       "lang": "en",
       "t": "FAA官员催促AI接管部分空中交通管制职责-WBKO.",
-      "source_count": 62,
-      "article_count": 62,
+      "source_count": 63,
+      "article_count": 63,
       "sources": [
         "14 News",
         "ABC11 News",
@@ -1492,6 +1492,7 @@
         "WDRB",
         "WDTV 5",
         "WECT",
+        "Western Mass News",
         "WFSB",
         "WIBW",
         "WILX",
@@ -2127,6 +2128,18 @@
           "publisher": "News Channel 6 | Wichita Falls, TX"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - Western Mass News",
+          "t": "FAA官员推动AI接管部分空中交通管制职责-西部大众新闻.",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2FzY3FBQy1OZlVCWmlZRnptN0swU1hPVEhwYm9DQUNUUTBBTS1IYklUaWp1OVJSMWdWMGY5bW5la2RSQ0RYWmd3TEJqTmtWMGdCUTRfZ2hod3daNEN2Qk1yWHl2blNxUUpyVzBoS3J5aHZrUEFNWHdzbnJQZ1BaeUhtR1dRaGl2VkQ3NnBJZTBOQ1hJSVAyeWFtMWdObmczWWVxd2FBTHl2RUhuWk1IdmpvQU5OZnc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.westernmassnews.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Western Mass News"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - Northern News Now",
           "t": "FAA官员推动AI接管部分空中交通管制职责-北方新闻Now",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDFVSm1abUVUT2FBcEpvWkhsaF9wZWdXbTlzLWlGN1lsNUFvRmFNNjFLSWVIS3B2eGd0R3k0dnd0Nks3WURvNXBjSHVza3ZUd2hxZDhnand1S3h6dW1MOVFybWFHY2FqYk9CWWVFN1lJbmFZQ1JGYVhvQ1dBYjlxT2tsQ183QnRlakRRellrSF84OHF3UE5JNTU0SVc1Ul8tVi1pR0lxLW9ORXVtb09YUEVYVk4tTTg?oc=5",
@@ -2334,11 +2347,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T05:46:27Z",
+      "last_ranked_at": "2026-12-20T06:01:42Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T03:34:37Z",
-      "total_article_count": 68,
-      "total_source_count": 68,
+      "total_article_count": 69,
+      "total_source_count": 69,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -2796,7 +2809,7 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-20T05:31:19Z",
+      "last_ranked_at": "2026-12-20T06:01:42Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
@@ -2887,12 +2900,12 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-20T05:46:27Z",
+      "last_ranked_at": "2026-12-20T06:01:42Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-19-06bf4418c9e478b149aa": {
       "title": "2026贺岁档总票房破13亿 - 新浪财经",
@@ -2978,12 +2991,12 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T05:46:27Z",
+      "last_ranked_at": "2026-12-20T06:01:42Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-19-73e029f7cff2d323f450": {
       "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests - Al Jazeera",
@@ -3132,5 +3145,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T05:46:27Z"
+  "updated_at": "2026-12-20T06:01:42Z"
 }
