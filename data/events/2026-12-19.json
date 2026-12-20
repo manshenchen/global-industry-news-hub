@@ -1296,7 +1296,7 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-20T02:31:22Z",
+      "last_ranked_at": "2026-12-20T02:46:19Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-19T21:37:05Z",
       "total_article_count": 12,
@@ -1449,8 +1449,8 @@
       "published_at": "2026-12-20T01:40:00Z",
       "lang": "en",
       "t": "FAA官员推动AI接管一些空中交通管制职责 - WABI.",
-      "source_count": 32,
-      "article_count": 32,
+      "source_count": 35,
+      "article_count": 35,
       "sources": [
         "ABC11 News",
         "ABC30 Fresno",
@@ -1460,11 +1460,13 @@
         "Forth.News",
         "FOX Carolina News",
         "Hawaii News Now",
+        "KBTX News 3",
         "KCTV",
         "KFVS12",
         "KLTV.com",
         "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
         "KPTV",
+        "KWTX",
         "KY3",
         "Lexington Herald Leader",
         "NewsNation",
@@ -1482,6 +1484,7 @@
         "WIS News 10",
         "WKYT",
         "WLFI",
+        "WMTV 15 NEWS",
         "WSFA",
         "Yahoo"
       ],
@@ -1533,6 +1536,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KY3"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KBTX News 3",
+          "t": "FAA官员推动AI接管部分空中交通管制职责-KBTX新闻3",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNenZPS24ydm5YZWlCVTVmdHZ2N2JpczNIMkVESmdYUEFreTdFY1pMUmh2VXVqUTVhVUdYMkdlYnVsT1dYM0diZXRfTGVTaDJLYmlxRkJxd0hyTnVvTEdwNE5XWXlFOVJ0Z183LTQ3SVhBMEFSUlhUdnJtak5UWHd5NkMxc3hzMnl4a0tuTTRtbmdkLUJ1UVRyNWlVM01jd0xJMkRkbWwweUk?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kbtx.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KBTX News 3"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WBTV",
@@ -1619,6 +1634,18 @@
           "publisher": "WKYT"
         },
         {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - KWTX",
+          "t": "FAA官员催促AI接管一些空中交通管制员职责 - KWTX",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFJ2Rms2NjRSYUpybE96dFNqeDVGSldSekJ3RUF3TWhvU0kza0JrTlFmVHp5REdtLXd4NVQ4RVlzd1hFS2FvZ3BFUDNlWGpXY19GSjBsTHpqYzRRbUNDUmp2OWd1WWJ2cTZSNTExLVhYRDB0VW5JbFNfVGJ3WHhCZDNNOTV4OUw5MXlucW9DSW9CVGVSYXpTUko5RnJlQVhzSGxqdzJZQmc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kwtx.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KWTX"
+        },
+        {
           "title": "FAA officials push for AI to take over some air traffic controller duties - WAFF",
           "t": "FAA官员催促AI接管一些空中交通管制职责 - WAFF.",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTFhcGNnb1laaGUwVGFKR3BpLW9tcG90aXZ2Y0JxTW93a2ZjcDRwb0l1cEh0ODBQWXhoRl9xNjJDeENnVnVqR2xGVnIxMkYyRUs0b3FBeGJLaGF6ZTExemZxUTY0OHNJaHdkVGZwQ3FqSDIwMy1MdkxMUjNwZnhFRDNtMG1vYm1qd1FxOGRLMFMxT1g1WUdqR214ZFRRR1RScnExRF9LUUw?oc=5",
@@ -1689,6 +1716,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WDRB"
+        },
+        {
+          "title": "FAA officials push for AI to take over some air traffic controller duties - WMTV 15 NEWS",
+          "t": "FAA官员推动AI接管一些空中交通管制职责 - WMTV 15 NEWS",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOVd5QlVwdUlkOHhnNmtuSlVOZEZCSEY1VzlOb29hVHNSSmJkdzN5bXdCQzZRNlAtdEFxXzJ6NXBESHZjWUdsVjBuYWFOMHFTQVQ1LUVDSml5N01BZ3BqYUE2MG9OZjZDVTRudFkzWGNKTUEyYmcxa3JHdHppM1Njcl82SXRnaXBSN1lvZWxMa0syNVExekQzY0IxV3g2WDBEWUVZOGtFdHBPb3hyd3NCdg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wmtv15news.com",
+          "published_at": "2026-12-20T01:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WMTV 15 NEWS"
         },
         {
           "title": "FAA officials push for AI to take over some air traffic controller duties - FOX Carolina News",
@@ -1874,11 +1913,11 @@
       "id": "2026-12-19-8462875b074c3bef9a3f",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T04:31:26Z",
-      "last_ranked_at": "2026-12-20T02:31:22Z",
+      "last_ranked_at": "2026-12-20T02:46:19Z",
       "first_published_at": "2026-12-19T03:21:01Z",
       "latest_published_at": "2026-12-20T01:40:00Z",
-      "total_article_count": 32,
-      "total_source_count": 32,
+      "total_article_count": 35,
+      "total_source_count": 35,
       "rank": 1
     },
     "2026-12-19-330164a5eb59c7e23c1c": {
@@ -2127,7 +2166,7 @@
       "id": "2026-12-19-e5b50e2b509718ae17f9",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T05:46:14Z",
-      "last_ranked_at": "2026-12-20T02:31:22Z",
+      "last_ranked_at": "2026-12-20T02:46:19Z",
       "first_published_at": "2026-12-19T05:00:06Z",
       "latest_published_at": "2026-12-19T20:25:00Z",
       "total_article_count": 7,
@@ -2273,7 +2312,7 @@
       "id": "2026-12-19-9577572da4f23f48e742",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T08:01:21Z",
-      "last_ranked_at": "2026-12-20T02:31:22Z",
+      "last_ranked_at": "2026-12-20T02:46:19Z",
       "first_published_at": "2026-12-18T23:10:10Z",
       "latest_published_at": "2026-12-19T05:03:41Z",
       "total_article_count": 4,
@@ -2340,7 +2379,7 @@
       "id": "2026-12-19-ac0b436437023ce98dd0",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T10:16:27Z",
-      "last_ranked_at": "2026-12-20T02:31:22Z",
+      "last_ranked_at": "2026-12-20T02:46:19Z",
       "first_published_at": "2026-12-19T09:23:21Z",
       "latest_published_at": "2026-12-19T09:53:21Z",
       "total_article_count": 3,
@@ -2431,7 +2470,7 @@
       "id": "2026-12-19-cd50890dab8179858923",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T12:46:21Z",
-      "last_ranked_at": "2026-12-20T02:31:22Z",
+      "last_ranked_at": "2026-12-20T02:46:19Z",
       "first_published_at": "2026-12-19T05:18:58Z",
       "latest_published_at": "2026-12-19T12:26:26Z",
       "total_article_count": 5,
@@ -2522,7 +2561,7 @@
       "id": "2026-12-19-06bf4418c9e478b149aa",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T14:01:38Z",
-      "last_ranked_at": "2026-12-20T02:31:22Z",
+      "last_ranked_at": "2026-12-20T02:46:19Z",
       "first_published_at": "2026-12-19T05:38:22Z",
       "latest_published_at": "2026-12-19T14:05:15Z",
       "total_article_count": 5,
@@ -2676,5 +2715,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-20T02:31:22Z"
+  "updated_at": "2026-12-20T02:46:19Z"
 }
