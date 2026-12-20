@@ -75,7 +75,7 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-20T21:01:25Z",
+      "last_ranked_at": "2026-12-20T21:16:31Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
       "total_article_count": 4,
@@ -142,7 +142,7 @@
       "id": "2026-12-21-2808d932906ce62574b2",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T17:16:28Z",
-      "last_ranked_at": "2026-12-20T21:01:25Z",
+      "last_ranked_at": "2026-12-20T21:16:31Z",
       "first_published_at": "2026-12-19T22:30:00Z",
       "latest_published_at": "2026-12-20T00:45:16Z",
       "total_article_count": 3,
@@ -356,12 +356,12 @@
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-20T21:01:25Z",
+      "last_ranked_at": "2026-12-20T21:16:31Z",
       "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-20T20:24:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-21-cd85cbab491fa4e0e309": {
       "title": "700项重要国家标准发布！涉高新、安全、民生 - 新浪财经",
@@ -423,7 +423,7 @@
       "id": "2026-12-21-cd85cbab491fa4e0e309",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-20T21:01:25Z",
+      "last_ranked_at": "2026-12-20T21:16:31Z",
       "first_published_at": "2026-12-20T10:30:16Z",
       "latest_published_at": "2026-12-20T15:27:35Z",
       "total_article_count": 3,
@@ -442,9 +442,10 @@
       "published_at": "2026-12-20T19:41:00Z",
       "lang": "en",
       "t": "Timothée Chalamet Drops F-Bomb On SNL 为AI Guardrails欢呼:参见视频 - KFBK新闻电台",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "1075 The River - Nashville",
         "KFBK News Radio",
         "LateNighter",
         "Newsradio WOOD 1300 and 106.9 FM",
@@ -488,6 +489,18 @@
           "publisher": "Star 94.1"
         },
         {
+          "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - 1075 The River - Nashville",
+          "t": "Timothée Chalamet Drops F-Bomb On SNL With Please for AI Guardrails:参见视频 - 1075 河 - 纳什维尔",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3c0cVRLXzVZTkxvbzZ2OFFNR2ZhRDYybkFNakxEMEI1X19QZmV1a053M3FBeU04dzh5YTQ4YWFsR3E1MGEzaVp6M2J5b3lxbFNmYUtHWFRxLUt3YURHUmxkclZCOElyX1hWWC01STM5MDFIVjJmOV9JY2xubHJ3Tm91MEkwWG8wRmJWQjBwcGQycWhVZ0dTNmd5bXgzU05Kd0EwUFRaVGc0em9GV3pnUnk5QnVxZ3daS1VWMlhQYkFWajNDRkpSMFlR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://1075theriver.iheart.com",
+          "published_at": "2026-12-20T19:41:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "1075 The River - Nashville"
+        },
+        {
           "title": "Timothée Chalamet Drops F-Bomb in SNL Goodnights Plea for AI Guardrails - LateNighter",
           "t": "Timothée Chalamet Drops F-Bomb in SNL 《晚安》为AI Guardrails-晚夜报",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15Z2MwOTNoQjI4aGVwakZ4VW9sb2daZTNOWWFVRFFQWUtEbWNUdjBfbHJ4X3c5VzBRLTVVTmxzSGNCb3ZSZmk5a3YwZ3JLZU9wTFAwaDNFbnpjNTVVWlN0OWthUndRRjlyVl8yaXM3MEhia1Y5RFpvOQ?oc=5",
@@ -503,13 +516,13 @@
       "id": "2026-12-21-3db436723a4bd0340aef",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:46:21Z",
-      "last_ranked_at": "2026-12-20T21:01:25Z",
+      "last_ranked_at": "2026-12-20T21:16:31Z",
       "first_published_at": "2026-12-20T06:37:56Z",
       "latest_published_at": "2026-12-20T19:41:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 4
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 3
     }
   },
-  "updated_at": "2026-12-20T21:01:25Z"
+  "updated_at": "2026-12-20T21:16:31Z"
 }
