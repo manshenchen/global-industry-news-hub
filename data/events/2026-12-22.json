@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-21T18:46:20Z",
+      "last_ranked_at": "2026-12-21T19:01:34Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T15:20:24Z",
       "total_article_count": 17,
@@ -378,12 +378,12 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-21T18:46:20Z",
+      "last_ranked_at": "2026-12-21T19:01:34Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:20:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-22-f9b0cf4791f106dc0c2c": {
       "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - WRAL",
@@ -397,10 +397,11 @@
       "published_at": "2026-12-21T17:00:04Z",
       "lang": "en",
       "t": "理解AI术语的指南,从\"调整\"到\"障碍\" - WRAL",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "10TV",
+        "The Boston Globe",
         "Washington Times",
         "WRAL"
       ],
@@ -416,6 +417,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WRAL"
+        },
+        {
+          "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’ - The Boston Globe",
+          "t": "理解AI术语的指南,从“调整”到“障碍”——波士顿环球报",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa09nVlQ0VnlSNFFIbkdibzVPOHRLUGV5c0NxcURjOFZDbkcyWTY2QUJuMWRwYU05SHZ4eUpaUmxHQi1WNHBSM0lDdy1zTTh1SHBSWmpGd01hY3E5c3cwUk1MMGNWTWI2OVdWRkVLdzgyc19tOGhjd0Nwci1YdzVrX1ZNNjgxY0RCUlpDYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bostonglobe.com",
+          "published_at": "2026-12-21T16:59:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Boston Globe"
         },
         {
           "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - Washington Times",
@@ -445,13 +458,80 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-21T18:46:20Z",
+      "last_ranked_at": "2026-12-21T19:01:34Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 14
+    },
+    "2026-12-22-c6fbd6808a1971e3be82": {
+      "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZm9ra25oVHMxeHpyVmo1UWpmWkpNLVRkVWJtYm9QMjc5VnROaEczOWRBUDdlZXVWWHRNQmZIb1FmRkxDcHRXN0lCUkVUTGhxN3ZHZDlZdTBCTFVqM2dTd0JjbWdtWkk1N2JLX2JkTnppeHl6ZjJyQ1FHVjNVbmVyN21aRWY1dWpPX3dCbDN1YUlUSXh1NmZDMEswLUgwZURaYTVZUFFHVFBlT0Y2ODZvOFpENWZ5ZUdQR1lvUUlDdmtSLXVjLXNIbmRRbVNHZGhnTUtuNkhqSHZmTTdiRTF4Q0lEY2k5WUVHUnl6WTI5OW1nSHpFbzVrTmJtTTNnb0E?oc=5",
+      "summary": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-21T18:31:48Z",
+      "lang": "en",
+      "t": "Anthropic Is Plummeting Today. 人工智能股票是2027年的股票吗? - 环球邮报",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "The Globe and Mail",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
+          "t": "Anthropic Is Plummeting Today. 人工智能股票是2027年的股票吗? - 环球邮报",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZm9ra25oVHMxeHpyVmo1UWpmWkpNLVRkVWJtYm9QMjc5VnROaEczOWRBUDdlZXVWWHRNQmZIb1FmRkxDcHRXN0lCUkVUTGhxN3ZHZDlZdTBCTFVqM2dTd0JjbWdtWkk1N2JLX2JkTnppeHl6ZjJyQ1FHVjNVbmVyN21aRWY1dWpPX3dCbDN1YUlUSXh1NmZDMEswLUgwZURaYTVZUFFHVFBlT0Y2ODZvOFpENWZ5ZUdQR1lvUUlDdmtSLXVjLXNIbmRRbVNHZGhnTUtuNkhqSHZmTTdiRTF4Q0lEY2k5WUVHUnl6WTI5OW1nSHpFbzVrTmJtTTNnb0E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-21T18:31:48Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Yahoo Finance",
+          "t": "Anthropic Is Plummeting Today. 人工智能股票是2027年的股票吗? - 雅虎金融.",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc0lNM1E0N1dDektEbG05ZmdPWG5xNkJwOGE0ODBtYjItclRDS1BhYXJnZmlxZnJMVnFENWNrN0tudTQzRjR6eXRpOFdZZ3oyZG5MOUJTUkcyem9nLU9DTFZPLWQ3VHowck1RUEtPbklNMkpHeEVCaDc3T3llaFkyd2JFcUxER09fRUhEVWlsNElDQnBLeFB3VTFTc2NQQ3lfbnFuWXFHQWR3empXTEZ1LUFzcFU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-21T18:30:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Motley Fool",
+          "t": "Anthropic is Plummeting Today. 人工智能是2027年的股票吗?",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRlJiUTlYZ1dvTklWUUJqS0NQWFFqUk1Bd1hTLUVDZzNxQnNzX1VaZ3ZXNVM2UmUxOWNxdXpCemtyM29XdVdfQUZ5a1hGSTZzaTZyWjNyY082bWg1UnhwcE5IZmczZ0dSUUpYVVZLUlZMZlQtb3RWU3pjMnZGTG5TMzNySFJrdks2Rmhfc24tWUJQV3RCWU9rME5mbGt6bmd1NWRpYlVOUklOSWpYaXh4WFBTRGtJaE90OC00VVQ3N0RwSzNuWEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-21T18:10:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-22-c6fbd6808a1971e3be82",
+      "detail_path": "data/events/2026-12-22.json",
+      "first_seen_at": "2026-12-21T19:01:34Z",
+      "last_ranked_at": "2026-12-21T19:01:34Z",
+      "first_published_at": "2026-12-21T18:10:02Z",
+      "latest_published_at": "2026-12-21T18:31:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-21T18:46:20Z"
+  "updated_at": "2026-12-21T19:01:34Z"
 }
