@@ -75,7 +75,7 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
       "total_article_count": 4,
@@ -295,12 +295,13 @@
       "published_at": "2026-12-21T03:45:00Z",
       "lang": "en",
       "t": "国会在Nvidia调查后急于加紧对AI的出口管制——WCVB",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "Bozeman Daily Chronicle",
         "cbs19.tv",
+        "KCCI",
         "KMBC",
         "Los Angeles Times",
         "PBS",
@@ -347,6 +348,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WLKY"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - KCCI",
+          "t": "国会在Nvidia调查后急于加强大赦国际的出口管制——KCCI",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNU1ZVEpqOG9ERTVxWTdROXB3bFl4RUVkeFFFOHktSWZWaGFWNzFSRnp5NUE4SV9vTjRhRWZ1S0gzWW5NeWJ6Z3hRNE52S0hZd1ZqaFowV3ZNYlI1TTltN2NYY196VTVNM1piRlFQR0luVDRiR3YzbTJrc203eUFVLUNkb3RXX1E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kcci.com",
+          "published_at": "2026-12-21T03:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KCCI"
         },
         {
           "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - WBAL-TV",
@@ -460,11 +473,11 @@
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-21T03:45:00Z",
-      "total_article_count": 12,
-      "total_source_count": 12,
+      "total_article_count": 13,
+      "total_source_count": 13,
       "rank": 1
     },
     "2026-12-21-cd85cbab491fa4e0e309": {
@@ -540,12 +553,12 @@
       "id": "2026-12-21-cd85cbab491fa4e0e309",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T10:30:16Z",
       "latest_published_at": "2026-12-21T01:34:06Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 6
     },
     "2026-12-21-3db436723a4bd0340aef": {
       "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - News Radio 1190 KEX",
@@ -646,7 +659,7 @@
       "id": "2026-12-21-3db436723a4bd0340aef",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:46:21Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T06:37:56Z",
       "latest_published_at": "2026-12-20T19:57:43Z",
       "total_article_count": 6,
@@ -927,7 +940,7 @@
       "id": "2026-12-21-70cfcfd6f0a0c2e7c8be",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T23:46:38Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T19:08:11Z",
       "latest_published_at": "2026-12-20T23:18:16Z",
       "total_article_count": 5,
@@ -1002,27 +1015,28 @@
       "rank": 18
     },
     "2026-12-21-485084b090ebd3fa9379": {
-      "title": "乌国防部长证实乌军袭击克里米亚大桥 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkRQM1BjQkxyXzZvZEo5ZlJOZmhyelpKRVFRN3FyUVJha0hDMTVqOEJSdkxnekh1M0dta3c0SXItRlNmTlJLY2V0akdVV2plVDdGbloyOHRIYWVMdkZKTDhWVFIwTjk3M3VucFQ1SFdEemRCYXFsQkE0bnF5ZXhPNlZrWXBZX2hu?oc=5",
-      "summary": "乌国防部长证实乌军袭击克里米亚大桥 搜狐网 乌国防部长证实乌军袭击克里米亚大桥，铁路运输中断 凤凰网 俄媒：乌克兰军队发射超200架无人机和导弹再次袭击克里米亚大桥，导致该桥交通中断 ThePaper.cn 火烈鸟锁定拱顶，为何未见命中画面？|乌军|FP-5|火烈鸟|克里米亚大桥_新浪新闻 手机新浪网 克里米亚大桥恢复铁路通行 浙江在线",
+      "title": "乌国防部长证实乌军袭击克里米亚大桥 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSTdUdFVSN3VldTVBbmhFbFNxOW5COHZIWlhSeF9NbW4xSURfeVRHXy1yUnotV3l4WjlMa1F3c3FONmV1VU1KZWd5RU5nNGFrTTlBTFV1Qk1TS2lnSXVTOUVFbEtRZGttem1CZmxJTy1qZE1sRHhyQ252aHV6UE5qelE1bnZya0p2ZlJCZWp3dkJRbklUZWp3a1RR?oc=5",
+      "summary": "乌国防部长证实乌军袭击克里米亚大桥 新华网客户端 乌国防部长证实乌军袭击克里米亚大桥，铁路运输中断 凤凰网 俄媒：乌克兰军队发射超200架无人机和导弹再次袭击克里米亚大桥，导致该桥交通中断 ThePaper.cn 火烈鸟锁定拱顶，为何未见命中画面？|乌军|FP-5|火烈鸟|克里米亚大桥_新浪新闻 手机新浪网 俄方称乌方再次袭击克里米亚大桥 交通已关闭 中华网",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "搜狐网",
-      "publisher_url": "https://m.sohu.com",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
       "country": "CN",
-      "published_at": "2026-12-20T21:37:00Z",
+      "published_at": "2026-12-21T01:13:03Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国网新闻中心",
         "搜狐网",
-        "新华网"
+        "新华网",
+        "新华网客户端"
       ],
       "articles": [
         {
-          "title": "乌国防部长证实乌军袭击克里米亚大桥 - 新华网",
+          "title": "乌国防部长证实乌军袭击克里米亚大桥 - 新华网客户端",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSTdUdFVSN3VldTVBbmhFbFNxOW5COHZIWlhSeF9NbW4xSURfeVRHXy1yUnotV3l4WjlMa1F3c3FONmV1VU1KZWd5RU5nNGFrTTlBTFV1Qk1TS2lnSXVTOUVFbEtRZGttem1CZmxJTy1qZE1sRHhyQ252aHV6UE5qelE1bnZya0p2ZlJCZWp3dkJRbklUZWp3a1RR?oc=5",
           "source": "Google News 中文",
@@ -1031,7 +1045,7 @@
           "lang": "zh",
           "country": "CN",
           "category": "头条",
-          "publisher": "新华网"
+          "publisher": "新华网客户端"
         },
         {
           "title": "乌国防部长证实乌军袭击克里米亚大桥 - 搜狐网",
@@ -1056,17 +1070,29 @@
           "country": "CN",
           "category": "头条",
           "publisher": "中国网新闻中心"
+        },
+        {
+          "title": "乌国防部长证实乌军袭击克里米亚大桥 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWxhNThaT0lQRGZKTmdORncyelE1UmdvMkxJbXJqejAzX0Z0QVFMX0QybF9uVXUxU3RtbnJidFdxRXg5MHBMZTc4cEJKd2l6RWJXMWM5dUhIQjNjWkZoUlMwbVMtaDlMYWpxM1hCZVNQZEFfUlVmU05CZzMwaHpxRVc5ZU9PNGNuVVJnNzAzVWhQa01VVHFmWTZR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-20T14:57:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
         }
       ],
       "id": "2026-12-21-485084b090ebd3fa9379",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T00:46:34Z",
-      "last_ranked_at": "2026-12-21T05:16:25Z",
-      "first_published_at": "2026-12-20T17:13:00Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
+      "first_published_at": "2026-12-20T14:57:47Z",
       "latest_published_at": "2026-12-21T01:13:03Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-21-6d0dcd996939ca9d87b2": {
       "title": "北京人形中试验证平台已实现“机器人造机器人” - 求是",
@@ -1128,12 +1154,12 @@
       "id": "2026-12-21-6d0dcd996939ca9d87b2",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T14:24:29Z",
       "latest_published_at": "2026-12-21T01:06:17Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-21-71181e4a7b976684c176": {
       "title": "“四看”中国经济有底气_经济观察 - 人民论坛网",
@@ -1327,7 +1353,7 @@
       "id": "2026-12-21-0351cebe5ad6baf976fe",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-21T00:07:00Z",
       "latest_published_at": "2026-12-21T00:16:17Z",
       "total_article_count": 8,
@@ -1541,7 +1567,7 @@
       "id": "2026-12-21-31d94ba40bedd14f530a",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:01:52Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T22:02:20Z",
       "latest_published_at": "2026-12-20T23:19:47Z",
       "total_article_count": 4,
@@ -1560,11 +1586,10 @@
       "published_at": "2026-12-21T02:08:00Z",
       "lang": "en",
       "t": "Timothée Chalamet呼叫在SNL上的AI护栏。",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "NBC News",
-        "The Hollywood Reporter",
         "The Verge",
         "Yahoo"
       ],
@@ -1621,12 +1646,12 @@
       "id": "2026-12-21-85b66e8a70d20ef981dc",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:16:22Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T06:19:06Z",
       "latest_published_at": "2026-12-21T02:08:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 18
     },
     "2026-12-21-9bd5a9708a721c18b81e": {
       "title": "中国大市场 潜力如何变势能 - 求是",
@@ -1688,12 +1713,12 @@
       "id": "2026-12-21-9bd5a9708a721c18b81e",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:16:22Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T13:29:02Z",
       "latest_published_at": "2026-12-21T01:05:47Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-21-3cec47b69ce18f81dbe9": {
       "title": "“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） - 中国共产党新闻网",
@@ -1889,7 +1914,7 @@
       "id": "2026-12-21-663943770ab62613b04a",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:44:33Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T17:26:34Z",
       "latest_published_at": "2026-12-21T02:37:00Z",
       "total_article_count": 3,
@@ -1995,7 +2020,7 @@
       "id": "2026-12-21-b81af66d822cf39720f7",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:16:25Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-21T03:57:04Z",
       "latest_published_at": "2026-12-21T03:58:14Z",
       "total_article_count": 6,
@@ -2062,7 +2087,7 @@
       "id": "2026-12-21-d16116eb7dded4ff4737",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:31:30Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T08:43:00Z",
       "latest_published_at": "2026-12-21T05:25:28Z",
       "total_article_count": 3,
@@ -2129,7 +2154,7 @@
       "id": "2026-12-21-ce27c3f12773fba0ed87",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:31:30Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-21T03:05:08Z",
       "latest_published_at": "2026-12-21T04:27:38Z",
       "total_article_count": 3,
@@ -2139,7 +2164,7 @@
     "2026-12-21-9cf1c82c0716651c201a": {
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals - The Hindu",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWdUai1vbTg3NkdyYmpQQjJ1QlNYa0FydWZzaDV3S2p0LXFGNS02bFV0YnUxblNQMU5sT0h5SUJEZzZybFUxdHZSMUQ1MjVnbXJlWktTQ1M4ZkxCaVBySlZkTFdFNEV1ZlF1ZzFmMzlnNjNNeGFQX2Q0YUp0Q1FfdHNVWjRYcXVLS2JweGhPWHk3eGY2XzJma09nS1RlWjBzZjAxVlZvX0FoZ0dsQzZoWUE3MTdQSkhPU3hxSkJ1dlUydW1aaXpWUdIBzwFBVV95cUxOT011LXlBNEF6SHBDZmFlOEZLUFBLRGFhdDRJdTE4RmhjUnBWTzRUdjlrbXd6cWM0S3Y5dWJURE1MZEJidC1rUGs2WWRTcWFULXpZckZyQ2lia1VkSTEyN0ZqUGw2a0FscUtIcDdZNmxQQWFEX0ZrVTBSV1RXb1plczF4TXJFNUpuVnFHcFVpcmQzbjgwc3FoMHZEdEFxajJSSTZULVVoMTJtbklRTUJtSTNpcjNPZ1lCVklabV9xcktvYndHSlc1enJWMVFVTkk?oc=5",
-      "summary": "OpenAI halts AI experiment after agents begin pursuing own goals The Hindu OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding CNBC OpenAI halts experiment after AI agents pursue own goals including group wedding Reuters OpenAI's models g",
+      "summary": "OpenAI halts AI experiment after agents begin pursuing own goals The Hindu OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding CNBC OpenAI says it cut off an experimental AI model after agents held virtual wedding CNN OpenAI halts experim",
       "source": "Google News 印度",
       "category": "头条",
       "publisher": "The Hindu",
@@ -2196,7 +2221,7 @@
       "id": "2026-12-21-9cf1c82c0716651c201a",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:01:36Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-21T02:29:58Z",
       "latest_published_at": "2026-12-21T03:50:28Z",
       "total_article_count": 3,
@@ -2264,7 +2289,7 @@
       "id": "2026-12-21-750e46d2464bc0569086",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:16:20Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-20T22:39:06Z",
       "latest_published_at": "2026-12-21T05:58:56Z",
       "total_article_count": 3,
@@ -2331,7 +2356,7 @@
       "id": "2026-12-21-9ace0572d3a8b6feccd0",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:16:20Z",
-      "last_ranked_at": "2026-12-21T06:16:20Z",
+      "last_ranked_at": "2026-12-21T06:31:38Z",
       "first_published_at": "2026-12-21T02:26:59Z",
       "latest_published_at": "2026-12-21T03:09:38Z",
       "total_article_count": 3,
@@ -2339,5 +2364,5 @@
       "rank": 16
     }
   },
-  "updated_at": "2026-12-21T06:16:20Z"
+  "updated_at": "2026-12-21T06:31:38Z"
 }
