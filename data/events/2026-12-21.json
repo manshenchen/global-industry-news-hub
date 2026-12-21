@@ -75,12 +75,12 @@
       "id": "2026-12-21-fe28388ce9883eaed112",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T16:16:19Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T07:14:20Z",
       "latest_published_at": "2026-12-20T13:56:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 9
     },
     "2026-12-21-2808d932906ce62574b2": {
       "title": "美股重要调整，下周一生效 - 京报网",
@@ -295,11 +295,12 @@
       "published_at": "2026-12-20T22:23:00Z",
       "lang": "en",
       "t": "国会在Nvidia调查后,",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "Bozeman Daily Chronicle",
+        "cbs19.tv",
         "Los Angeles Times",
         "PBS",
         "U.S. News & World Report",
@@ -318,6 +319,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - cbs19.tv",
+          "t": "国会在Nvidia调查后急于加强AI的出口管制-cbs19.tv",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGpuZmhoTUR0ZThIaFNkdEk4R19aQ3Q1Mkg3XzRWYjROZ1dObVhyZkdFZUg2NERCa1dhWDdtb2NDQmw4SmhyX0hOc3R5TXZiaFA1c0h3eGVLUDhFOERfV2tNcXFYRVZudjVRYy03UW1IZ2tWOWpmOFp1SWZKUkYwSHRZVEZWRm1rRFdQTnY3SUNVeTNldUJORUZpcTk3ZmplYXNsMUd0cWNBY1pKZFlGd1JpeHJZeHFJanoyNzlOY2c2NjdKOW9jNW13Ul9tRkVXOGhBal90SktRcjBfbEkwcw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cbs19.tv",
+          "published_at": "2026-12-20T21:12:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "cbs19.tv"
         },
         {
           "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - PBS",
@@ -395,11 +408,11 @@
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-20T22:23:00Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 1
     },
     "2026-12-21-cd85cbab491fa4e0e309": {
@@ -411,7 +424,7 @@
       "publisher": "新浪财经",
       "publisher_url": "https://finance.sina.cn",
       "country": "CN",
-      "published_at": "2026-12-20T15:27:35Z",
+      "published_at": "2026-12-20T15:45:23Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
@@ -462,12 +475,12 @@
       "id": "2026-12-21-cd85cbab491fa4e0e309",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T10:30:16Z",
       "latest_published_at": "2026-12-20T15:45:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 20
     },
     "2026-12-21-3db436723a4bd0340aef": {
       "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - News Radio 1190 KEX",
@@ -568,12 +581,12 @@
       "id": "2026-12-21-3db436723a4bd0340aef",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:46:21Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T06:37:56Z",
       "latest_published_at": "2026-12-20T19:57:43Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 3
+      "rank": 2
     },
     "2026-12-21-e28745b53c1d3efb10e4": {
       "title": "The AI Boom’s Next Bottleneck Is Natural Gas. These 3 High-Yield Stocks Sit in the Middle. - The Globe and Mail",
@@ -635,12 +648,12 @@
       "id": "2026-12-21-e28745b53c1d3efb10e4",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T22:31:32Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T20:05:00Z",
       "latest_published_at": "2026-12-20T20:11:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 18
     },
     "2026-12-21-16f2aebf8ebf7f975a73": {
       "title": "Senate unanimously passes AI chip control laws amid Nvidia scandal - Gephardt Daily",
@@ -849,7 +862,7 @@
       "id": "2026-12-21-70cfcfd6f0a0c2e7c8be",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T23:46:38Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T19:08:11Z",
       "latest_published_at": "2026-12-20T23:18:16Z",
       "total_article_count": 5,
@@ -983,12 +996,12 @@
       "id": "2026-12-21-485084b090ebd3fa9379",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T00:46:34Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T17:13:00Z",
       "latest_published_at": "2026-12-21T01:13:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 11
     },
     "2026-12-21-6d0dcd996939ca9d87b2": {
       "title": "北京人形中试验证平台已实现“机器人造机器人” - 求是",
@@ -1050,12 +1063,12 @@
       "id": "2026-12-21-6d0dcd996939ca9d87b2",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T14:24:29Z",
       "latest_published_at": "2026-12-21T01:06:17Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 12
     },
     "2026-12-21-71181e4a7b976684c176": {
       "title": "“四看”中国经济有底气_经济观察 - 人民论坛网",
@@ -1117,12 +1130,12 @@
       "id": "2026-12-21-71181e4a7b976684c176",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T22:04:36Z",
       "latest_published_at": "2026-12-21T01:01:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 14
     },
     "2026-12-21-0351cebe5ad6baf976fe": {
       "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense - News4JAX",
@@ -1136,9 +1149,10 @@
       "published_at": "2026-12-21T00:16:17Z",
       "lang": "en",
       "t": "微软CEOSatya Nadella以AI实验室的网络防御定价为目标 - News4JAX",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Audacy",
         "News4JAX",
         "U.S. News & World Report",
         "WSLS"
@@ -1169,6 +1183,18 @@
           "publisher": "WSLS"
         },
         {
+          "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense - Audacy",
+          "t": "微软CEOSatya Nadella以AI实验室的网络防御定价为目标 - Audacy",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWs1U01ReU1aUm9LQUtHcmVuS2FTZndXcEFRZFRmbnpqbE11NWJIR19aM05NTkxmX1A1al9od0dkRGIyR2gxWV9UUkRsd194djBGcW4yTjFwUVFCenFOa2NXSXRIbE5uU2JHc0wydHVEaXYzeHh5VmpHcGdZWVZ0UFdEcEVjMnpvaEUtNXJhODdhU2ltazFrYVRFMi1vWUp0T3ZkYlRVNlhrOXBjQjdFdkt1Vks?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.audacy.com",
+          "published_at": "2026-12-21T00:07:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Audacy"
+        },
+        {
           "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs' Pricing for Cyber Defense - U.S. News & World Report",
           "t": "微软CEO Satya Nadella 瞄准AI Labs的网络防御定价-美国新闻与世界报道",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREpoeWNVTmRnMWZzXzRFNWxqeW5rY1dCbmtwZTJQaTMyMFZlT0c3Y2hyUkkwVjhXQTFEYzBTQVJxajdYTzhQQWdzVnB6aTdWWEN4QXFVOWpSOV9TLWY1bUI4RU5zT09UX040aEJibFh4VE1XZzBTX3pRMV9zamU1MGRlbW01UWU1SFAzU1JObGdVR2VlNVJrc28tT3lMQWpVX2lTaE9LUThVaWxhM2x3VWtqQTRpV0UyVDNhdzVMd2VqWVp3ckZlY0hHOA?oc=5",
@@ -1184,12 +1210,12 @@
       "id": "2026-12-21-0351cebe5ad6baf976fe",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-21T00:07:00Z",
       "latest_published_at": "2026-12-21T00:16:17Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 11
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-21-3f873c6441abed348869": {
       "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - Yahoo Finance",
@@ -1251,12 +1277,12 @@
       "id": "2026-12-21-3f873c6441abed348869",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T17:30:01Z",
       "latest_published_at": "2026-12-20T17:50:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 19
     },
     "2026-12-21-906080ed01144a1a9870": {
       "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？ - 中国新闻网",
@@ -1318,33 +1344,46 @@
       "id": "2026-12-21-906080ed01144a1a9870",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:01:52Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T22:58:00Z",
       "latest_published_at": "2026-12-20T23:31:36Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 17
     },
     "2026-12-21-31d94ba40bedd14f530a": {
-      "title": "集中整治以来 全国已查处群众身边不正之风和腐败问题257万起 - 凤凰网",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GdkVlSEsxS3BTdHZsaGEwWjlHZC1naTFlcHhmNGthdFhhaUJCNk9ncWdpNzFkUlUwRUtsWDhjNFNnanQ5dnBBcVY2bmI?oc=5",
-      "summary": "集中整治以来 全国已查处群众身边不正之风和腐败问题257万起 凤凰网 正风反腐在身边 中央纪委国家监委这三年干了这些事 央视网 以钉钉子精神解决群众急难愁盼 人民日报 集中整治以来，全国查处群众身边不正之风和腐败问题257万起 ThePaper.cn 让人民群众切实感受到公平正义就在身边 搜狐网",
+      "title": "集中整治以来全国已查处群众身边不正之风和腐败问题257万起- 湖北日报新闻客户端 - 湖北日报传媒集团",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzWDh4RTBaQ3ZsR1BUZ1p5M1IzNU9qWjRIU3JmeTF1OHJ1bmlxcHNPcEJ2eWRvd3BYb0UwZDA3TG9kVy0xMDlaeEtiRFktTUw1OUVRX2g3VVY?oc=5",
+      "summary": "集中整治以来全国已查处群众身边不正之风和腐败问题257万起- 湖北日报新闻客户端 湖北日报传媒集团 正风反腐在身边 中央纪委国家监委这三年干了这些事 央视网 以钉钉子精神解决群众急难愁盼 人民日报 集中整治以来，全国查处群众身边不正之风和腐败问题257万起 ThePaper.cn 河北省委书记罗文：坚决采取有力有效措施推进整改 Sohu",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "凤凰网",
-      "publisher_url": "https://news.ifeng.com",
+      "publisher": "湖北日报传媒集团",
+      "publisher_url": "https://news.hubeidaily.net",
       "country": "CN",
-      "published_at": "2026-12-20T22:33:23Z",
+      "published_at": "2026-12-20T23:19:47Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "凤凰网",
         "新华网",
-        "新华网客户端"
+        "新华网客户端",
+        "湖北日报传媒集团"
       ],
       "articles": [
+        {
+          "title": "集中整治以来全国已查处群众身边不正之风和腐败问题257万起- 湖北日报新闻客户端 - 湖北日报传媒集团",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzWDh4RTBaQ3ZsR1BUZ1p5M1IzNU9qWjRIU3JmeTF1OHJ1bmlxcHNPcEJ2eWRvd3BYb0UwZDA3TG9kVy0xMDlaeEtiRFktTUw1OUVRX2g3VVY?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.hubeidaily.net",
+          "published_at": "2026-12-20T23:19:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "湖北日报传媒集团"
+        },
         {
           "title": "集中整治以来 全国已查处群众身边不正之风和腐败问题257万起 - 凤凰网",
           "t": "",
@@ -1385,13 +1424,294 @@
       "id": "2026-12-21-31d94ba40bedd14f530a",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:01:52Z",
-      "last_ranked_at": "2026-12-21T02:01:52Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
       "first_published_at": "2026-12-20T22:02:20Z",
-      "latest_published_at": "2026-12-20T22:33:23Z",
+      "latest_published_at": "2026-12-20T23:19:47Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
+    },
+    "2026-12-21-85b66e8a70d20ef981dc": {
+      "title": "Timothée Chalamet calls for AI guardrails on SNL. - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVko3TVJJZzNFdEZFOGtneU9wS0ZpUm5VeXpmeFJFbnFpdTdzRk9MRFc1eXdrcVVTdGw3VjdJM09XUGJyendyQlNPblFXU2ZLTnpiQ0REQXd3RTB4UHVCNmd4dlhPQ3kzTnZDalF4bnp6bUlDTHlFc2JRVmpUVnpON3JKeDBiVEszcXg2WFEtTzN0UkY5NWdHSW1TdjZpcWxZa0phTm90M2FGV1di?oc=5",
+      "summary": "Timothée Chalamet calls for AI guardrails on SNL. The Verge",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Verge",
+      "publisher_url": "https://www.theverge.com",
+      "country": "US",
+      "published_at": "2026-12-21T02:08:00Z",
+      "lang": "en",
+      "t": "Timothée Chalamet呼叫在SNL上的AI护栏。",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "NBC News",
+        "The Hollywood Reporter",
+        "The Verge",
+        "Yahoo"
+      ],
+      "articles": [
+        {
+          "title": "Timothée Chalamet calls for AI guardrails on SNL. - The Verge",
+          "t": "Timothée Chalamet呼叫在SNL上的AI护栏。",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVko3TVJJZzNFdEZFOGtneU9wS0ZpUm5VeXpmeFJFbnFpdTdzRk9MRFc1eXdrcVVTdGw3VjdJM09XUGJyendyQlNPblFXU2ZLTnpiQ0REQXd3RTB4UHVCNmd4dlhPQ3kzTnZDalF4bnp6bUlDTHlFc2JRVmpUVnpON3JKeDBiVEszcXg2WFEtTzN0UkY5NWdHSW1TdjZpcWxZa0phTm90M2FGV1di?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theverge.com",
+          "published_at": "2026-12-21T02:08:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Verge"
+        },
+        {
+          "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’ - Yahoo",
+          "t": "Timothée Chalamet在托管“SNL”时,",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalF6b2lTUnNFSFRYYmpLT3hlalRSNjkydHZHMzgwbU1WeFpkSmoxLXpyUU9NWnp5eXF6WmU5Q0JGempyQy02TGs2aU94QnFPME5Ga1dpVFVUaVZNV1hjc1VWbXVkekJqMGlhTUZQS0pBRUtIY0cyUUxfQS16SWdQSWw5TGpOdjczMXVPTE1hZXlOd2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.yahoo.com",
+          "published_at": "2026-12-20T07:59:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’ - NBC News",
+          "t": "Timothée Chalamet在主持 \" SNL \" 时,",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nbcnews.com",
+          "published_at": "2026-12-20T07:59:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NBC News"
+        },
+        {
+          "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights - The Hollywood Reporter",
+          "t": "Timothée Chalamet在AI \" SNL \" 之夜呼吁“守护者”-好莱坞记者",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM3BVdV91ZVlHcFZUVE5vRmY0Q3N3X19aMWFGSllhQk5ETUY1Y2FzV2dBQUU1MXFvR3IwR3pNdk0wbUM3VUFJdnJlRTRKdV9qdjU2QURuMlUydmNMcEdsN1hmMEhRcldqRnY5Q1lnSElub3FtLThteFRBMXhkMXRmbWZPYVp1ejdDT1FBWXRxNHFUOWdlaDZr?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.hollywoodreporter.com",
+          "published_at": "2026-12-20T06:19:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Hollywood Reporter"
+        }
+      ],
+      "id": "2026-12-21-85b66e8a70d20ef981dc",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-21T02:16:22Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
+      "first_published_at": "2026-12-20T06:19:06Z",
+      "latest_published_at": "2026-12-21T02:08:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
+    },
+    "2026-12-21-9bd5a9708a721c18b81e": {
+      "title": "中国大市场 潜力如何变势能 - 求是",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IWlZmRk9McEM4X2liYXVjRHlHU1hiSG5wZnBaSUl5bFdvR0ZJVHd0aDJldkZkMHd2SmEwY1I3TFc4QlZub1drTGt3NF85SkFhdDZ5aW1IRVJGbEQxbVRnR2otQXZOXy1vd29sN0RZSU1wRXNiZFlzRngxUHU?oc=5",
+      "summary": "中国大市场 潜力如何变势能 求是 韩文秀谈以旧换新“国补”优化：要顺应居民消费升级趋势 中国青年网 中央经济工作会议部署扩大内需与就业优先：城市需以新消费场景拉动消费和岗位增长 虎嗅网 把潜力变为势能 2027年扩大内需怎么干 新浪财经 商务部：推动消费扩容提质，优化消费品以旧换新政策 搜狐网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "求是",
+      "publisher_url": "https://www.qstheory.cn",
+      "country": "CN",
+      "published_at": "2026-12-21T01:05:47Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国青年报",
+        "新华网",
+        "求是"
+      ],
+      "articles": [
+        {
+          "title": "中国大市场 潜力如何变势能 - 求是",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IWlZmRk9McEM4X2liYXVjRHlHU1hiSG5wZnBaSUl5bFdvR0ZJVHd0aDJldkZkMHd2SmEwY1I3TFc4QlZub1drTGt3NF85SkFhdDZ5aW1IRVJGbEQxbVRnR2otQXZOXy1vd29sN0RZSU1wRXNiZFlzRngxUHU?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.qstheory.cn",
+          "published_at": "2026-12-21T01:05:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "求是"
+        },
+        {
+          "title": "中国大市场潜力如何变势能—— - 中国青年报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOUZnWVZoenV4ZDFCR3hFVEZIdXpyYklRaUdYNmFKM1A2eFpuZlMzcHBUZDNHTEI3R1pZRWNFLTl0TjBMYmE3OGhqcmFlN0RuMHZsX1lGaWxYbk80YzVIUmloQ25qa2Uwa2wyTQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://zqb.cyol.com",
+          "published_at": "2026-12-20T22:01:21Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国青年报"
+        },
+        {
+          "title": "新华述评丨中国大市场 潜力如何变势能 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORFlBZFBsbUtVUllzcXJjdWNma0cwV0wtbmphT0FET29MdU1pcGhweGpya2wwaDNWRGtDV19TVDU5c1gzZFRpVEdKb2ktX0tMWng3OUU0VHc3MHFlalhIdHMxdUdHTkNNNzNnS3E5cEpfR3ZITm5hOE54dENfQmxlWDJJdWJUTi1YM0tEaU5R?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-20T13:29:02Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-21-9bd5a9708a721c18b81e",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-21T02:16:22Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
+      "first_published_at": "2026-12-20T13:29:02Z",
+      "latest_published_at": "2026-12-21T01:05:47Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 13
+    },
+    "2026-12-21-3cec47b69ce18f81dbe9": {
+      "title": "“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） - 中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUE85RTZqd1YwSHNMd3RMQUZEMGxRRG5hSUhmRmdfWWlKanZDMnBVb1g1Q3YydFlTeFFLdWtVSkhiMWxsTGcybzBVSWhrLUhHcVFXQy1wdWpIZWlndFJiZk5BalR6U1p5Z0E?oc=5",
+      "summary": "“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国共产党新闻网",
+      "publisher_url": "http://cpc.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-21T00:52:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国共产党新闻网",
+        "人民日报",
+        "人民网"
+      ],
+      "articles": [
+        {
+          "title": "“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sUE85RTZqd1YwSHNMd3RMQUZEMGxRRG5hSUhmRmdfWWlKanZDMnBVb1g1Q3YydFlTeFFLdWtVSkhiMWxsTGcybzBVSWhrLUhHcVFXQy1wdWpIZWlndFJiZk5BalR6U1p5Z0E?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-21T00:52:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDTlFWVEl1dWZqeHRDYkJCTk53OTBhWkMxa2dvbTFoZzJMdFJRTGwwN0tkNU9qcHA3TEQ4THJGS0p4Ml9aYnBxT2FuakJ6bUJrUlpJYnQ4QV9SUVJ3SXMzbVZBS2ZRdG1qcVowME9kdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-20T22:20:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02d0gxVDh6MGtndExpdmt4bXBOaXlBZl9CUVZDRXZsSlM5eklxNlcwTFpkV3NjeEZWZThsTU9vOUoxOFJIMU15b2hnRGVfdlAtdDcxVldyZzJUb3MybnhWUGxWSkR5R2tFdDBvemZuVGQtMWc4Zm9kZ3EzTHE5bnc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-20T22:04:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民日报"
+        }
+      ],
+      "id": "2026-12-21-3cec47b69ce18f81dbe9",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-21T02:16:22Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
+      "first_published_at": "2026-12-20T22:04:36Z",
+      "latest_published_at": "2026-12-21T00:52:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
+    },
+    "2026-12-21-8558cf3736be4ec74f77": {
+      "title": "王毅分别会见乌兹别克斯坦、哈萨克斯坦、吉尔吉斯斯坦外长 - 习近平外交思想和新时代中国外交",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pZldiblRBWmhkX1VKNldlbFBCa2luMklYeFJycV9uSUxRWWFuZ1FMMkFhdzlZUlMySFMtdTc1WVpBS2RicjhLUm9hUVEtYXI3NmRucUFJWG00cTJWVlhLVmtfeDJLUEh6T0Qyb1FfUm5PQXhYWkE?oc=5",
+      "summary": "王毅分别会见乌兹别克斯坦、哈萨克斯坦、吉尔吉斯斯坦外长 习近平外交思想和新时代中国外交 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "习近平外交思想和新时代中国外交",
+      "publisher_url": "https://cn.chinadiplomacy.org.cn",
+      "country": "CN",
+      "published_at": "2026-12-21T00:46:12Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "习近平外交思想和新时代中国外交",
+        "人民网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "王毅分别会见乌兹别克斯坦、哈萨克斯坦、吉尔吉斯斯坦外长 - 习近平外交思想和新时代中国外交",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pZldiblRBWmhkX1VKNldlbFBCa2luMklYeFJycV9uSUxRWWFuZ1FMMkFhdzlZUlMySFMtdTc1WVpBS2RicjhLUm9hUVEtYXI3NmRucUFJWG00cTJWVlhLVmtfeDJLUEh6T0Qyb1FfUm5PQXhYWkE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://cn.chinadiplomacy.org.cn",
+          "published_at": "2026-12-21T00:46:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "习近平外交思想和新时代中国外交"
+        },
+        {
+          "title": "王毅分别会见乌兹别克斯坦、哈萨克斯坦、吉尔吉斯斯坦外长 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zUm44MU5sWVdsU1BKMzhFdVhWTHVaRG9Sd0xvNV9haUwzekV6cGVsVlFMLUYtbFgzUElOLTFzUmdweUR4dkhmdTh1UExYdEVBRVJYV3dfMFRTSzhFOXFoeXpSWUY5WktlVkMta2hhWQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-20T22:19:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "王毅分别会见乌兹别克斯坦、哈萨克斯坦、吉尔吉斯斯坦外长 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FbE9JdnJ3encxSWtMRlBFZWFqZDdVSUFPQmJUb2xOdC1xeHFuNExLNi05elhZNlMtT0Z1TkNTMHZtQ0hEZnpCUXAzbjhTVlZxbHU5QU51S1FzMTN6Vkw4WnZCdTB0WjNEMU9MYTZrVzlTMXhBLVl3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-20T16:09:40Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-21-8558cf3736be4ec74f77",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-21T02:16:22Z",
+      "last_ranked_at": "2026-12-21T02:16:22Z",
+      "first_published_at": "2026-12-20T16:09:40Z",
+      "latest_published_at": "2026-12-21T00:46:12Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-21T02:01:52Z"
+  "updated_at": "2026-12-21T02:16:22Z"
 }
