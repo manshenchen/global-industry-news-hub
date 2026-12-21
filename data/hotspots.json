@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:46:27Z",
+  "updated_at": "2026-12-21T10:01:32Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -193,7 +193,7 @@
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-21T03:45:00Z",
       "total_article_count": 13,
@@ -325,7 +325,7 @@
       "id": "2026-12-21-0351cebe5ad6baf976fe",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-21T00:07:00Z",
       "latest_published_at": "2026-12-21T00:16:17Z",
       "total_article_count": 8,
@@ -444,7 +444,7 @@
       "id": "2026-12-21-9ace0572d3a8b6feccd0",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:16:20Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-21T02:26:59Z",
       "latest_published_at": "2026-12-21T06:27:49Z",
       "total_article_count": 7,
@@ -563,12 +563,119 @@
       "id": "2026-12-21-b81af66d822cf39720f7",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:16:25Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-21T03:57:04Z",
       "latest_published_at": "2026-12-21T05:30:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 4
+    },
+    {
+      "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+      "link": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+      "summary": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelat",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "France 24 English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "FR",
+      "published_at": "2026-12-21T09:50:19Z",
+      "lang": "en",
+      "t": "Nvidia丑闻后,美国参议院通过AI芯片出口管制法案",
+      "source_count": 6,
+      "article_count": 6,
+      "sources": [
+        "Al Jazeera English",
+        "China Labour Bulletin",
+        "France 24",
+        "France 24 English",
+        "The Guardian",
+        "ThePaper.cn"
+      ],
+      "articles": [
+        {
+          "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+          "t": "Nvidia丑闻后,美国参议院通过AI芯片出口管制法案",
+          "link": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-21T09:50:19Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        },
+        {
+          "title": "Business - US Senate passes AI chip export control bill in wake of Nvidia scandal - France 24",
+          "t": "商业 - 美国参议院在恩维迪亚丑闻后通过AI芯片出口管制法案 - 法国 24",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd194UXpNUjMyNUQ2d3RHNGZOTk9WYkVINUwzMUpyendwbmpKckF5Z0h5V1JjdEFxOGhwSGR1dHplOVFIMzdKYTI4VllMME5HU0ZlRlozcVFXTHBiTnJXbkpkaVZHc29lYk42V2pVVUNPV0NSemN6LVlpY1hqVGNWVERJZWlEN1Z6WVRXdEg0Y3ladGQ3RjFjZVUtRE14Mk5nUXg0SWMyYXpxckJRWWRpd1RBakdYaWlTSmtXN2M5cFFnc1U?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.france24.com",
+          "published_at": "2026-12-21T09:50:19Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "France 24"
+        },
+        {
+          "title": "美国参议院通过AI芯片出口管制法案，外交部回应 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02MTdiMTJNRlYxYWJNY2ZNbzloWl9OSGhyZlNlaHduSXNia1o1UnhHOXBVQ243aXdVb1J2aXUwTkZNdEZpSUxBSl9ITXRJbU1yaDdHT2w4cTVreGZXcjhrQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-21T08:17:52Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "US Senate passes chip export-control bill targeting Nvidia and China - China Labour Bulletin",
+          "t": "美国参议院通过针对Nvidia和中国的芯片出口管制法案-中国劳工公报",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbE1LMmZmMXJ1LTVIa040c3JuVXQ4ZjFHYV83VTN1WWRDRmFkdzVkclNkNWpDRGh3bkg0VDRRVkRCbl94aG5leWhvV3I1UnJORThNa1pGb1YwVkZuSmFWQnhPeWphcXZLNk1YU04zNktyMUJ3YlJEZmhMMDMyOTQ2YVU1UDV3TkI3VnR1Q29lVE1heFVTcENZU3ZLbFNwWUxQTGVyRkp0UWd0ai01dWdTMFJRTQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://clb.org.hk",
+          "published_at": "2026-12-21T02:20:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "China Labour Bulletin"
+        },
+        {
+          "title": "US Senate passes chip export controls amid Nvidia scandal",
+          "t": "美国参议院在Nvidia丑闻中通过芯片出口管制",
+          "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-21T01:46:28Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        },
+        {
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "t": "美国参议院通过出口控制法案,",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "source": "The Guardian World",
+          "publisher_url": "",
+          "published_at": "2026-12-21T00:19:42Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "国际",
+          "publisher": "The Guardian"
+        }
+      ],
+      "id": "2026-12-21-68fd19d0c9ded8a7874d",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-21T10:01:32Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
+      "first_published_at": "2026-12-21T00:19:42Z",
+      "latest_published_at": "2026-12-21T09:50:19Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     {
       "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them - NPR",
@@ -669,12 +776,105 @@
       "id": "2026-12-21-87f9c9ad241db14b1d70",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:46:33Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-21T00:08:00Z",
       "latest_published_at": "2026-12-21T00:08:55Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbmFpcmRIeTFteWhMQWdMc3R4SFQ1MFB0d2Vya0xXWWxpNnhGbmNQYk9MdlRIeGRrdGhEWmF3NUR5dEdQWkJnSndid3JHYzh1bTN4dlRPejlIU0VNNm85RWE1NnBjeURidjV6bDNQeXphR1o1Wm8td0ZWWEgwb1hTbnZLZUpmTmNjbjNLUjNXMkhpMl9XYUkzVWZSbEd0QWp1dWxFTDJWcXpBbThLTlhoUmpPR3c3VFBJRU9CYnJYNE50NlhSZmNHRjQwb0ZUS1kxWGZEbmJsOEpRUQ?oc=5",
+      "summary": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail The Des Moines Register",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Des Moines Register",
+      "publisher_url": "https://www.desmoinesregister.com",
+      "country": "US",
+      "published_at": "2026-12-21T08:31:05Z",
+      "lang": "en",
+      "t": "Beyond Automation: Contact Pigeon 带一个新的AI-Driven营销模式来零售 - 德摩因注册",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "Cincinnati Enquirer",
+        "Democrat and Chronicle",
+        "Milwaukee Journal Sentinel",
+        "The Des Moines Register",
+        "The Detroit News"
+      ],
+      "articles": [
+        {
+          "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - The Des Moines Register",
+          "t": "Beyond Automation: Contact Pigeon 带一个新的AI-Driven营销模式来零售 - 德摩因注册",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbmFpcmRIeTFteWhMQWdMc3R4SFQ1MFB0d2Vya0xXWWxpNnhGbmNQYk9MdlRIeGRrdGhEWmF3NUR5dEdQWkJnSndid3JHYzh1bTN4dlRPejlIU0VNNm85RWE1NnBjeURidjV6bDNQeXphR1o1Wm8td0ZWWEgwb1hTbnZLZUpmTmNjbjNLUjNXMkhpMl9XYUkzVWZSbEd0QWp1dWxFTDJWcXpBbThLTlhoUmpPR3c3VFBJRU9CYnJYNE50NlhSZmNHRjQwb0ZUS1kxWGZEbmJsOEpRUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2026-12-21T08:31:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Des Moines Register"
+        },
+        {
+          "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - Milwaukee Journal Sentinel",
+          "t": "Beyond Automation: Contact Pigeon 带来一个新的AI-Driven营销模式来零售 - 密尔沃基杂志 Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2MxTGJ6SDlWMjRPUGw4RFdsaVBJRWdGLXBJQTNHQ0wyQzh1bDZtanl1eXJ1aXFnU04wN2lkQ29FeVBidEVFVE4xMHI1eDdWMm8wVWVRTjBhMklnNDA5NVk3QmJSNjAxcXRod0ptWElreF9wVWpvVjJ4V3JESW1BWWEtM0ZGb1lKdjg2YzcxUmI4M1FLckR2NVZxUGFtbWdKOWVsT3J4OUpKSGY3NWZJTnU2TnB5S1J3d1FQV0NZUWxoRFpQa2taaUhzWFR0UQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.jsonline.com",
+          "published_at": "2026-12-21T08:24:09Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Milwaukee Journal Sentinel"
+        },
+        {
+          "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - The Detroit News",
+          "t": "Beyond Automation: Contact Pigeon 为零售带来一个新的AI-Driven营销模式 - 底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdlEybWRWbjFBMDd3VWFBYUhvRTZCMXNGQjhIMF93enZHRVlqWnp6SEJzU2NtZE5oSEF4S2dUbG1TdWhtR0JIY3ZBMlViaFlyS1FVVWFnTlFUenRZelNqU21GS0w3QzFmaDZZX2ZJazFOT1plVjBSaHVLaERKNURMYkVlMkJnVWxiZUxUODJhTmZjdloydG5ieHBENzkxRkM4dFFYZ1ZSOE9GR2M1ZTlSdFFHbnRKSXhBS3B0ZGZkMWZib192ZjZ1ZTlaR0d2RmN0T2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-21T08:22:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - Democrat and Chronicle",
+          "t": "Beyond Automation: Contact Pigeon 带一个新的AI-Driven营销模式来零售 - 民主党和纪事",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS1B3T0tjSXpOR2dIVFBXdUgxTUVyM3N1MmF3c1hkY0Q1c3ZCRkhBT05ZdmNHYTBHc0E4c2JJeG5KRG5hU25zcjlZWjRodE8tUVdRMUJhRVllRTNOclFyVDBjaXRlaldJR0pjSWJhYnNqNnlCUDhmZTdUdUVUV2I5TnJvN0h0TlRqV3JhS05WZmFSdDVsbDQxemlPOWNTSTFqdlUtVmtZV01ycTFXS1VGaXd0blJHYnZvSE1haHA3Tjdlc0t6NV8ydzVNOTdPOWhzbFRJZ0JnWmNDS2xsSlE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.democratandchronicle.com",
+          "published_at": "2026-12-21T08:14:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Democrat and Chronicle"
+        },
+        {
+          "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - Cincinnati Enquirer",
+          "t": "Beyond Automation: Contact Pigeon 带一个新的AI-Driven营销模式进行零售 - 辛辛那提询问器",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaHJsMEVjdWVsOXUxMFoxQWN3b2w0bEkwbndxcW5WR3FJOVRDV1VmcGt5eF9xS0RCSWhzYVZtcUpDUGxTaV94MDBqTklvQ0Q2cWdZci1mVlpfOEJQRU5RclNsMjBXNW55RDdqWXVoTkVxeVltNTRMRVl2WnByd2NnalNPY2x2R3R5N2VjOGVsR2tEVEVvVGxTTlIxWnl2Z3BtNmFqQmdyaDlVbzBHUmk1ano5cXY0VEh0TUNMaHRZVUd3MWV4SWt0bUl6WlIzRWEz?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cincinnati.com",
+          "published_at": "2026-12-21T08:13:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Cincinnati Enquirer"
+        }
+      ],
+      "id": "2026-12-21-98dd0d6c55ceb20a52d9",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-21T09:31:19Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
+      "first_published_at": "2026-12-21T08:13:14Z",
+      "latest_published_at": "2026-12-21T08:31:05Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 7
     },
     {
       "title": "伊朗政府机构将暂停办公一天以节约能源 - 央视网",
@@ -762,12 +962,12 @@
       "id": "2026-12-21-70cfcfd6f0a0c2e7c8be",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T23:46:38Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T19:08:11Z",
       "latest_published_at": "2026-12-20T23:18:16Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "Timothée Chalamet Drops F-Bomb On SNL With Plea For AI Guardrails: See The Video - News Radio 1190 KEX",
@@ -867,12 +1067,12 @@
       "id": "2026-12-21-3db436723a4bd0340aef",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:46:21Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T06:37:56Z",
       "latest_published_at": "2026-12-20T19:57:43Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 9
     },
     {
       "title": "布局太平洋纵深岛屿、大幅增加防卫预算日本暗藏何种图谋？-中国吉林网 - 第一新闻",
@@ -947,12 +1147,12 @@
       "id": "2026-12-21-906080ed01144a1a9870",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:01:52Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T22:58:00Z",
       "latest_published_at": "2026-12-21T02:16:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 10
     },
     {
       "title": "700项重要国家标准发布！涉高新、安全、民生 - 中国科技网",
@@ -1027,12 +1227,12 @@
       "id": "2026-12-21-cd85cbab491fa4e0e309",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T10:30:16Z",
       "latest_published_at": "2026-12-21T01:34:06Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 11
     },
     {
       "title": "乌国防部长证实乌军袭击克里米亚大桥 - 新华网客户端",
@@ -1107,12 +1307,12 @@
       "id": "2026-12-21-485084b090ebd3fa9379",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T00:46:34Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T14:57:47Z",
       "latest_published_at": "2026-12-21T01:13:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 12
     },
     {
       "title": "集中整治以来全国已查处群众身边不正之风和腐败问题257万起- 湖北日报新闻客户端 - 湖北日报传媒集团",
@@ -1187,12 +1387,12 @@
       "id": "2026-12-21-31d94ba40bedd14f530a",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:01:52Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T22:02:20Z",
       "latest_published_at": "2026-12-20T23:19:47Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 13
     },
     {
       "title": "Nvidia vs. Super Micro Computer: Which beaten-down artificial intelligence (AI) stock is the better buy? - MSN",
@@ -1267,12 +1467,12 @@
       "id": "2026-12-21-3f873c6441abed348869",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T17:30:01Z",
       "latest_published_at": "2026-12-20T18:41:29Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "2026电影贺岁档票房超13亿元 各地迎来观影热潮 - 红星新闻",
@@ -1383,12 +1583,12 @@
       "id": "2026-12-20-3b378dab29b7e69f4262",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T06:31:22Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T02:09:36Z",
       "latest_published_at": "2026-12-20T14:31:05Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "AI anxiety shifts from layoff worries to existential fears - crossroadstoday.com",
@@ -1463,12 +1663,12 @@
       "id": "2026-12-20-ac03973bcc9bf45e10b4",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T13:31:29Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T12:30:00Z",
       "latest_published_at": "2026-12-20T12:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 16
     },
     {
       "title": "世行上调2026年中国经济增速预期 - 中国一带一路网",
@@ -1542,79 +1742,12 @@
       "id": "2026-12-21-cc5e35564dea490c94d6",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T09:31:19Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-21T01:32:54Z",
       "latest_published_at": "2026-12-21T09:07:48Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 15
-    },
-    {
-      "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - Milwaukee Journal Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2MxTGJ6SDlWMjRPUGw4RFdsaVBJRWdGLXBJQTNHQ0wyQzh1bDZtanl1eXJ1aXFnU04wN2lkQ29FeVBidEVFVE4xMHI1eDdWMm8wVWVRTjBhMklnNDA5NVk3QmJSNjAxcXRod0ptWElreF9wVWpvVjJ4V3JESW1BWWEtM0ZGb1lKdjg2YzcxUmI4M1FLckR2NVZxUGFtbWdKOWVsT3J4OUpKSGY3NWZJTnU2TnB5S1J3d1FQV0NZUWxoRFpQa2taaUhzWFR0UQ?oc=5",
-      "summary": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail Milwaukee Journal Sentinel",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Milwaukee Journal Sentinel",
-      "publisher_url": "https://www.jsonline.com",
-      "country": "US",
-      "published_at": "2026-12-21T08:24:09Z",
-      "lang": "en",
-      "t": "Beyond Automation: Contact Pigeon 带来一个新的AI-Driven营销模式来零售 - 密尔沃基杂志 Sentinel",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Cincinnati Enquirer",
-        "Milwaukee Journal Sentinel",
-        "The Detroit News"
-      ],
-      "articles": [
-        {
-          "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - Milwaukee Journal Sentinel",
-          "t": "Beyond Automation: Contact Pigeon 带来一个新的AI-Driven营销模式来零售 - 密尔沃基杂志 Sentinel",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2MxTGJ6SDlWMjRPUGw4RFdsaVBJRWdGLXBJQTNHQ0wyQzh1bDZtanl1eXJ1aXFnU04wN2lkQ29FeVBidEVFVE4xMHI1eDdWMm8wVWVRTjBhMklnNDA5NVk3QmJSNjAxcXRod0ptWElreF9wVWpvVjJ4V3JESW1BWWEtM0ZGb1lKdjg2YzcxUmI4M1FLckR2NVZxUGFtbWdKOWVsT3J4OUpKSGY3NWZJTnU2TnB5S1J3d1FQV0NZUWxoRFpQa2taaUhzWFR0UQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.jsonline.com",
-          "published_at": "2026-12-21T08:24:09Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Milwaukee Journal Sentinel"
-        },
-        {
-          "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - The Detroit News",
-          "t": "Beyond Automation: Contact Pigeon 为零售带来一个新的AI-Driven营销模式 - 底特律新闻",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdlEybWRWbjFBMDd3VWFBYUhvRTZCMXNGQjhIMF93enZHRVlqWnp6SEJzU2NtZE5oSEF4S2dUbG1TdWhtR0JIY3ZBMlViaFlyS1FVVWFnTlFUenRZelNqU21GS0w3QzFmaDZZX2ZJazFOT1plVjBSaHVLaERKNURMYkVlMkJnVWxiZUxUODJhTmZjdloydG5ieHBENzkxRkM4dFFYZ1ZSOE9GR2M1ZTlSdFFHbnRKSXhBS3B0ZGZkMWZib192ZjZ1ZTlaR0d2RmN0T2c?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.detroitnews.com",
-          "published_at": "2026-12-21T08:22:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Detroit News"
-        },
-        {
-          "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - Cincinnati Enquirer",
-          "t": "Beyond Automation: Contact Pigeon 带一个新的AI-Driven营销模式进行零售 - 辛辛那提询问器",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaHJsMEVjdWVsOXUxMFoxQWN3b2w0bEkwbndxcW5WR3FJOVRDV1VmcGt5eF9xS0RCSWhzYVZtcUpDUGxTaV94MDBqTklvQ0Q2cWdZci1mVlpfOEJQRU5RclNsMjBXNW55RDdqWXVoTkVxeVltNTRMRVl2WnByd2NnalNPY2x2R3R5N2VjOGVsR2tEVEVvVGxTTlIxWnl2Z3BtNmFqQmdyaDlVbzBHUmk1ano5cXY0VEh0TUNMaHRZVUd3MWV4SWt0bUl6WlIzRWEz?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.cincinnati.com",
-          "published_at": "2026-12-21T08:13:14Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Cincinnati Enquirer"
-        }
-      ],
-      "id": "2026-12-21-98dd0d6c55ceb20a52d9",
-      "detail_path": "data/events/2026-12-21.json",
-      "first_seen_at": "2026-12-21T09:31:19Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
-      "first_published_at": "2026-12-21T08:13:14Z",
-      "latest_published_at": "2026-12-21T08:24:09Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "China confirms first Mers virus cases since 2015, including one death",
@@ -1677,12 +1810,12 @@
       "id": "2026-12-21-750e46d2464bc0569086",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:16:20Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-20T22:39:06Z",
       "latest_published_at": "2026-12-21T05:58:56Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab - heise online",
@@ -1744,12 +1877,12 @@
       "id": "2026-12-21-e1d7f47e6b71c0210230",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T07:46:19Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-21T01:00:49Z",
       "latest_published_at": "2026-12-21T07:53:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "外媒：菲律宾总统马科斯提名参议员索托担任副总统 - 中国新闻网",
@@ -1811,76 +1944,9 @@
       "id": "2026-12-21-ce27c3f12773fba0ed87",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:31:30Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
+      "last_ranked_at": "2026-12-21T10:01:32Z",
       "first_published_at": "2026-12-21T03:05:08Z",
       "latest_published_at": "2026-12-21T04:27:38Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "风雪之中 人民至上——甘肃会宁5.8级地震抗震救灾见闻 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWhBVGRCV0tmQi1WQjRPYzhWdXFRMzRadkpRcGFWdzR5WEdPNGo2czQ5RW1DRmE3b0JSUkJPUnUtS2x0RVUzNnF3MlduVkZNNnpYemJFRnpzWmNkdEtQSWU1c0Y2bkJPai03aHJud3N1STZwYl9rUzBxT3NkbG1STDVOa3lRX00zel81Zg?oc=5",
-      "summary": "风雪之中 人民至上——甘肃会宁5.8级地震抗震救灾见闻 搜狐网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "搜狐网",
-      "publisher_url": "https://m.sohu.com",
-      "country": "CN",
-      "published_at": "2026-12-21T03:57:12Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国青年网",
-        "搜狐网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "风雪之中 人民至上——甘肃会宁5.8级地震抗震救灾见闻 - 搜狐网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWhBVGRCV0tmQi1WQjRPYzhWdXFRMzRadkpRcGFWdzR5WEdPNGo2czQ5RW1DRmE3b0JSUkJPUnUtS2x0RVUzNnF3MlduVkZNNnpYemJFRnpzWmNkdEtQSWU1c0Y2bkJPai03aHJud3N1STZwYl9rUzBxT3NkbG1STDVOa3lRX00zel81Zg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-21T03:57:12Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "搜狐网"
-        },
-        {
-          "title": "风雪之中 人民至上——甘肃会宁抗震救灾见闻 - 中国青年网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NWnFGMjdIX2h0b3dCcDFJaFVBZ0dvdkNZWEVPbkRGcHZ0WXB2UDZqRXEtb3RxLVlXT253NU96WXl4UU1jWFYyQlRkYTdEb3kzd3dONWxOdl9VNzlQcnpRaHU3a3k?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.youth.cn",
-          "published_at": "2026-12-20T22:43:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国青年网"
-        },
-        {
-          "title": "风雪之中 人民至上——甘肃会宁5.8级地震抗震救灾见闻 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xM3RnMzZwMWdyTDQtWWZWWWtzcE9kNF9lOTJ0VERyb1RNcjJFdDlqUU5FSUlRUWtyNmZnVHFmLVBrbHdOdGJUOHhRWEF4anA1RWNYQzhmbG9ZTWF1LXV2dnpTRUlLdGo1SVNsUl92MHNFbldEdkhNT0ZRMjNKUlE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-20T12:33:26Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-21-1176afb58d08e9a0b76d",
-      "detail_path": "data/events/2026-12-21.json",
-      "first_seen_at": "2026-12-21T06:46:33Z",
-      "last_ranked_at": "2026-12-21T09:46:27Z",
-      "first_published_at": "2026-12-20T12:33:26Z",
-      "latest_published_at": "2026-12-21T03:57:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
