@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-21T19:46:14Z",
+      "last_ranked_at": "2026-12-21T20:01:30Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T15:20:24Z",
       "total_article_count": 17,
@@ -378,12 +378,12 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-21T19:46:14Z",
+      "last_ranked_at": "2026-12-21T20:01:30Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:20:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-22-f9b0cf4791f106dc0c2c": {
       "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - WRAL",
@@ -458,7 +458,7 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-21T19:46:14Z",
+      "last_ranked_at": "2026-12-21T20:01:30Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
@@ -525,13 +525,80 @@
       "id": "2026-12-22-c6fbd6808a1971e3be82",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T19:01:34Z",
-      "last_ranked_at": "2026-12-21T19:46:14Z",
+      "last_ranked_at": "2026-12-21T20:01:30Z",
       "first_published_at": "2026-12-21T18:10:02Z",
       "latest_published_at": "2026-12-21T18:31:48Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-22-9dc1813bb7a535ee6351": {
+      "title": "AI regulations, consumer measures among new 2027 laws in Illinois - KHQA",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUWtORWo5YkgwSUV5SlZ0NzNud0RYbkozMTdZLUZRcDJWVVY2RE5mR0M5T2Fpc0FGbGRyZWpLLWNFS1gwQU5GY2RzV24tTHBDMF93WktEeVpKekk4YnB3VTQ4blY1Y1RvX0lIb21jVTVvVktHaFZLNkQ2UGpwdE5TTWdyYzdjeEQxMm5nSUc4ejd6dHM5UXV0ZzRrZTZ2ZTJjQ2dDcjctXzVlOFpYNzR2U01jNzU4ZVB6c3ZyN29yMjZUMFFiOWJWR2NtbTRiX3VFQmFzancxTl9SX1liMnp3?oc=5",
+      "summary": "AI regulations, consumer measures among new 2027 laws in Illinois KHQA",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KHQA",
+      "publisher_url": "https://www.khqa.com",
+      "country": "US",
+      "published_at": "2026-12-21T19:00:00Z",
+      "lang": "en",
+      "t": "在伊利诺伊州2027年新的法律中,大赦国际的条例、消费者措施 -- -- KHQA",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Capitol News Illinois",
+        "KHQA",
+        "KWQC"
+      ],
+      "articles": [
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws in Illinois - KHQA",
+          "t": "在伊利诺伊州2027年新的法律中,大赦国际的条例、消费者措施 -- -- KHQA",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUWtORWo5YkgwSUV5SlZ0NzNud0RYbkozMTdZLUZRcDJWVVY2RE5mR0M5T2Fpc0FGbGRyZWpLLWNFS1gwQU5GY2RzV24tTHBDMF93WktEeVpKekk4YnB3VTQ4blY1Y1RvX0lIb21jVTVvVktHaFZLNkQ2UGpwdE5TTWdyYzdjeEQxMm5nSUc4ejd6dHM5UXV0ZzRrZTZ2ZTJjQ2dDcjctXzVlOFpYNzR2U01jNzU4ZVB6c3ZyN29yMjZUMFFiOWJWR2NtbTRiX3VFQmFzancxTl9SX1liMnp3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.khqa.com",
+          "published_at": "2026-12-21T19:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KHQA"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws - KWQC",
+          "t": "大赦国际的条例、2027年新法律中的消费者措施----KWQC",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX1hVSVFHbXUxNjJ3ZW5FVVZuQlBJeHZXZmxaMFc4ZFJtT2E3TjB0V0lKRkUteVRlbV9kbzJJc2RuTXNYNF9oUUtLajhnMWxXTWliVkgxNjZSREhLSzFZc1FiY0w5QnY3b2thODBudng0N0l4aF9sMXplRDltd1RZNzBLV3JaOEMxc2ZuLTBB0gGiAUFVX3lxTFAzZEQwalkwVkdxckhmdHkzU0hnZGVUbFBsLUgyaFl1SUpEVEkxRW5TcUY5dFoxU0RNNGd2Z1N5bk1CTU5aYmx5LWQybGN1X2szdm1UdzEyenFheEwwVDFxNVphd0phN0Vva2dxX3g4WVBWSExwb0NyUDBtQVlJUFROek1ISm9kX3V5aEZsRFJuTVhTbVZqZUx6Z0lHWFN6VWR1QQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kwqc.com",
+          "published_at": "2026-12-21T18:02:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KWQC"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws - Capitol News Illinois",
+          "t": "大赦国际条例、2027年新法律中的消费者措施 -- -- 伊利诺伊州都城新闻",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjhuREJLYXpHMEZGUXRFcWJyWDVBTVlQbG8tR3hGV1lzblNNMmZWZ3Nycm54TVRxQUh3Um9CY29jdXlCUldsTXJOMWpJS09OV2I1UHI4VGM3ZTFLbDl5UTVSUWFHTkU2LWIzXzVmaGJRTlB6ZEp4cFF3Tm1xd1hEbElpSXY1eGRuc2kyQzlYdFMxOVBo?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://capitolnewsillinois.com",
+          "published_at": "2026-12-21T13:14:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Capitol News Illinois"
+        }
+      ],
+      "id": "2026-12-22-9dc1813bb7a535ee6351",
+      "detail_path": "data/events/2026-12-22.json",
+      "first_seen_at": "2026-12-21T20:01:30Z",
+      "last_ranked_at": "2026-12-21T20:01:30Z",
+      "first_published_at": "2026-12-21T13:14:20Z",
+      "latest_published_at": "2026-12-21T19:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     }
   },
-  "updated_at": "2026-12-21T19:46:14Z"
+  "updated_at": "2026-12-21T20:01:30Z"
 }
