@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-21T20:31:57Z",
+      "last_ranked_at": "2026-12-21T20:46:11Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T15:20:24Z",
       "total_article_count": 17,
@@ -253,19 +253,20 @@
     },
     "2026-12-22-edb4e6f3adf09ff50ac8": {
       "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - ABC13 Houston",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnVrOE1MWE5Tc1hxWGRtbm9fZjFSTzVLdUlvLU1kMTNacmRYWkhfUUJXdDhpM0wzbUVGUDlsdkRKcE1NWkxCTFFlTEZwUWRMM0t0NmhHRGszZVBwUHM3VGl0UnJTd1J0bmtDWF94T05WWi1ZT1g3SG1sMVpXeGpFdEVBNVIwU25vQzUxNDZOd3dfYTdDMTYzLXVVZXBIdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5mYzVvRmwzeWJoU0lycWZEb0FlSVIyaGRUN3d6a0tnQzV5NHoyNlluY2dycng5M3BHSm1zTTkzYks?oc=5",
       "summary": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding ABC13 Houston",
       "source": "Google News AI",
       "category": "人工智能",
       "publisher": "ABC13 Houston",
       "publisher_url": "https://abc13.com",
       "country": "US",
-      "published_at": "2026-12-21T13:41:15Z",
+      "published_at": "2026-12-21T18:01:27Z",
       "lang": "en",
       "t": "OpenAI特工训练了一个他们命名为\"女儿\"的模特,并举行了虚拟婚礼 - ABC13 休斯顿",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "6abc Philadelphia",
         "ABC News - Breaking News, Latest News and Videos",
         "ABC13 Houston",
         "ABC7 Chicago"
@@ -274,14 +275,26 @@
         {
           "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - ABC13 Houston",
           "t": "OpenAI特工训练了一个他们命名为\"女儿\"的模特,并举行了虚拟婚礼 - ABC13 休斯顿",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnVrOE1MWE5Tc1hxWGRtbm9fZjFSTzVLdUlvLU1kMTNacmRYWkhfUUJXdDhpM0wzbUVGUDlsdkRKcE1NWkxCTFFlTEZwUWRMM0t0NmhHRGszZVBwUHM3VGl0UnJTd1J0bmtDWF94T05WWi1ZT1g3SG1sMVpXeGpFdEVBNVIwU25vQzUxNDZOd3dfYTdDMTYzLXVVZXBIdw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5mYzVvRmwzeWJoU0lycWZEb0FlSVIyaGRUN3d6a0tnQzV5NHoyNlluY2dycng5M3BHSm1zTTkzYks?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://abc13.com",
-          "published_at": "2026-12-21T13:41:15Z",
+          "published_at": "2026-12-21T18:01:27Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
           "publisher": "ABC13 Houston"
+        },
+        {
+          "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - 6abc Philadelphia",
+          "t": "OpenAI特工训练了一个他们命名为\"女儿\"的模特,并举行了虚拟婚礼——费城6abc",
+          "link": "https://news.google.com/rss/articles/CBMi9whBVV95cUxQR2Q2WlZNeENOZmJUTDZGa0pGenBSYmZpb1VjSjdXck42XzJpaGFkbjdPRFkwbnJQNndKZkRSNUZmRllkYWF3VXg4UkYtVWtJT3dsZVVGUHJYUkptbllpcGdId0IzQWFiRGd5azlqaENqQjRScm05RzhVUjQtTDFKTFdGX19kYXBLQzdLOWRYbzdvT3FNNG55TmE4M2xMVnQ3VkNvTUZkTC1BNUV4NUNWLWxXcXNDQ0JZbnE5bWNYRmNqdUNJRTI3T1FyTDg4UzQ1YWMzV3U2a2hlR1RfZmxNT0ZKcXpLSTlidE5qZDVUOXB4OUtQaDA5LWp2ZEloZWZtUE1OQUJkY1ZJN2dyNTZ0YUlMMkstS0pNdVhhRzdQTWQ5VHp2LU1SS0FjU1dJNHkzcWtoblVMWFh0UjNPMTExQm5zbXhDUzFOcnJjSmR4VlU1SU5FTDJGOVVTRDRyanFmRVMxWVRDTlRSUE1jcFdQUkMzVlRZelVXLVRuYkRkbVlxQ3JKZWtwTmxLeG44ZjZFdmVoS3E3bnkyV2ZTeGFKTUlQQkk4UzIyazJVME53TkRUdzZYMEZEUUFzallqajNGcm9td0YzMlRIajV6b2JxdjFZS1RXbzhmUVlRalJTdXIzTkZWa2l6ZWloRVJxOUZvOWZ0N1ZrYWdFdE1DZHVjQzU1TVktOUVnZFNZXzM0cGxiNWNtYWRGc3o2dnRheGQydGQwMWRwcFBnamkyUXc1MzA0c0NLVHJ5ZmJ0SjVmaGI1V3NIOW0zQW9iNDd6NXZmTHZ0aWdqMmVoc0xYQlYxc0JoSVdpNGpzN2NGWEZXOEx2UDlMTWhNbnFZTVRicC1BSG42Z1NtT3R1MkFDOFp4YW5ocDJwb0w2Um1UbTJ1ZW0xNTR3dTNJS0czSnF2TF9SNjg4a1EzbHFLMzB0bUdOQmhNLXpVX2lVSnNJZ3R6UFZ6SGFrZlpUQXI1TDM3WHd2MS1LUzlTdTctMGFGU2Y0Nk0zY3V2Y1hybXZkUVJ2Z29jVkRMWmJpYW5TQzluNmVQOFdlaWJ1TnJuMURDbnpONHlZc055cl9LSWpjS0VaVk1NRHJ5NWtLTXphSV9TWmxyVFVQX3gwU2RGLW1Nc0JyMmZOT3NIMTROc1NDUVBRQUhfSzJ0Z2xSalI3eHhaeC0zTEpWV1BiZENuODM0cmVFM3JhUnlZa1NpbWNSNUw2ZlJEQ014Q2Rfa2RVRnFGYU5pd3ZwbDNhRUU1ck9hRFdiUXFGQUhYWV92Y2hITnctSUQ4YmFId3QzcW12VTVfZnJsU2FjYVQ0ekN0RVFzVndKS3VZS0E0U0xjbHVGYTJYRmxaSFEydXpuMml1R1lsVVRxZVMyT1pjdkpfVkdiRC12Z2RhUU1PS2dsSklhbkI0QlhXdjJoaHpFVDZTVXN0bDk0T2g0TEloeDRaZ21GSXN4eXBiWVl5YmNGYnB5Y3lDd3Fjb1RfblhmOS1VQ1dUS1I4ZGQ3dTEwaFl3R1VaY0xqcFZKRG9kZnM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://6abc.com",
+          "published_at": "2026-12-21T17:30:13Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "6abc Philadelphia"
         },
         {
           "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - ABC7 Chicago",
@@ -311,12 +324,12 @@
       "id": "2026-12-22-edb4e6f3adf09ff50ac8",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:16:41Z",
-      "last_ranked_at": "2026-12-21T18:31:39Z",
+      "last_ranked_at": "2026-12-21T20:46:11Z",
       "first_published_at": "2026-12-21T02:23:26Z",
-      "latest_published_at": "2026-12-21T13:41:15Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "latest_published_at": "2026-12-21T18:01:27Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
     },
     "2026-12-22-98227b93a42b1e450082": {
       "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - Yahoo Finance",
@@ -458,23 +471,23 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-21T20:31:57Z",
+      "last_ranked_at": "2026-12-21T20:46:11Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-22-c6fbd6808a1971e3be82": {
       "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZm9ra25oVHMxeHpyVmo1UWpmWkpNLVRkVWJtYm9QMjc5VnROaEczOWRBUDdlZXVWWHRNQmZIb1FmRkxDcHRXN0lCUkVUTGhxN3ZHZDlZdTBCTFVqM2dTd0JjbWdtWkk1N2JLX2JkTnppeHl6ZjJyQ1FHVjNVbmVyN21aRWY1dWpPX3dCbDN1YUlUSXh1NmZDMEswLUgwZURaYTVZUFFHVFBlT0Y2ODZvOFpENWZ5ZUdQR1lvUUlDdmtSLXVjLXNIbmRRbVNHZGhnTUtuNkhqSHZmTTdiRTF4Q0lEY2k5WUVHUnl6WTI5OW1nSHpFbzVrTmJtTTNnb0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdDEyLU54aHFKaVNZYjFzc0NwT2R2S0d4Y1hodDRyOWVTT0tTdl9XNWg5THlGY0pScXZFVDJNcWZhVDAwUlBMMHI5Rmo1akYydHdqTmJmRklvcVE5bzJZYVFnUTV0aG9oNWxkSklVRUV5QTVrQU9zSnVvelM2V2xVOXh2d0k1ckpBdGM4elNwR2lKdW8tV0pnbU5IVWFOZkJoQ0Zuc05jYlNuNWJTYWpBSkIxNDFsYl9sQmJVbFpHUjlQMnhvWFE5WHdFd0lNMEtSeFlGeDNFcTRSbE5rTjFrdVJtQlE4X0RRN2t6TXl5bnJqRG4yMmNXTXF3ZHUzdw?oc=5",
       "summary": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
       "publisher": "The Globe and Mail",
       "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-21T18:31:48Z",
+      "published_at": "2026-12-21T18:35:29Z",
       "lang": "en",
       "t": "Anthropic Is Plummeting Today. 人工智能股票是2027年的股票吗? - 环球邮报",
       "source_count": 3,
@@ -488,10 +501,10 @@
         {
           "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
           "t": "Anthropic Is Plummeting Today. 人工智能股票是2027年的股票吗? - 环球邮报",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZm9ra25oVHMxeHpyVmo1UWpmWkpNLVRkVWJtYm9QMjc5VnROaEczOWRBUDdlZXVWWHRNQmZIb1FmRkxDcHRXN0lCUkVUTGhxN3ZHZDlZdTBCTFVqM2dTd0JjbWdtWkk1N2JLX2JkTnppeHl6ZjJyQ1FHVjNVbmVyN21aRWY1dWpPX3dCbDN1YUlUSXh1NmZDMEswLUgwZURaYTVZUFFHVFBlT0Y2ODZvOFpENWZ5ZUdQR1lvUUlDdmtSLXVjLXNIbmRRbVNHZGhnTUtuNkhqSHZmTTdiRTF4Q0lEY2k5WUVHUnl6WTI5OW1nSHpFbzVrTmJtTTNnb0E?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdDEyLU54aHFKaVNZYjFzc0NwT2R2S0d4Y1hodDRyOWVTT0tTdl9XNWg5THlGY0pScXZFVDJNcWZhVDAwUlBMMHI5Rmo1akYydHdqTmJmRklvcVE5bzJZYVFnUTV0aG9oNWxkSklVRUV5QTVrQU9zSnVvelM2V2xVOXh2d0k1ckpBdGM4elNwR2lKdW8tV0pnbU5IVWFOZkJoQ0Zuc05jYlNuNWJTYWpBSkIxNDFsYl9sQmJVbFpHUjlQMnhvWFE5WHdFd0lNMEtSeFlGeDNFcTRSbE5rTjFrdVJtQlE4X0RRN2t6TXl5bnJqRG4yMmNXTXF3ZHUzdw?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.theglobeandmail.com",
-          "published_at": "2026-12-21T18:31:48Z",
+          "published_at": "2026-12-21T18:35:29Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
@@ -525,12 +538,12 @@
       "id": "2026-12-22-c6fbd6808a1971e3be82",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T19:01:34Z",
-      "last_ranked_at": "2026-12-21T20:31:57Z",
+      "last_ranked_at": "2026-12-21T20:46:11Z",
       "first_published_at": "2026-12-21T18:10:02Z",
-      "latest_published_at": "2026-12-21T18:31:48Z",
+      "latest_published_at": "2026-12-21T18:35:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-22-9dc1813bb7a535ee6351": {
       "title": "AI regulations, consumer measures among new 2027 laws in Illinois - KHQA",
@@ -592,13 +605,13 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-21T20:31:57Z",
+      "last_ranked_at": "2026-12-21T20:46:11Z",
       "first_published_at": "2026-12-21T13:14:20Z",
       "latest_published_at": "2026-12-21T19:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-21T20:31:57Z"
+  "updated_at": "2026-12-21T20:46:11Z"
 }
