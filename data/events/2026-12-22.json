@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-21T22:46:15Z",
+      "last_ranked_at": "2026-12-21T23:01:49Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T15:20:24Z",
       "total_article_count": 17,
@@ -324,7 +324,7 @@
       "id": "2026-12-22-edb4e6f3adf09ff50ac8",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:16:41Z",
-      "last_ranked_at": "2026-12-21T22:46:15Z",
+      "last_ranked_at": "2026-12-21T23:01:49Z",
       "first_published_at": "2026-12-21T02:23:26Z",
       "latest_published_at": "2026-12-21T18:01:27Z",
       "total_article_count": 4,
@@ -391,12 +391,12 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-21T22:46:15Z",
+      "last_ranked_at": "2026-12-21T23:01:49Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:20:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-22-f9b0cf4791f106dc0c2c": {
       "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - WRAL",
@@ -471,7 +471,7 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-21T22:46:15Z",
+      "last_ranked_at": "2026-12-21T23:01:49Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
@@ -538,12 +538,12 @@
       "id": "2026-12-22-c6fbd6808a1971e3be82",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T19:01:34Z",
-      "last_ranked_at": "2026-12-21T22:46:15Z",
+      "last_ranked_at": "2026-12-21T23:01:49Z",
       "first_published_at": "2026-12-21T18:10:02Z",
       "latest_published_at": "2026-12-21T18:35:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-22-9dc1813bb7a535ee6351": {
       "title": "AI regulations, consumer measures among new 2027 laws in Illinois - KHQA",
@@ -605,13 +605,80 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-21T22:46:15Z",
+      "last_ranked_at": "2026-12-21T23:01:49Z",
       "first_published_at": "2026-12-21T13:14:20Z",
       "latest_published_at": "2026-12-21T19:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
+    },
+    "2026-12-22-db7c59c4a9ad83e277c3": {
+      "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027 - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNXNDS18teVhmUjRaUEVSMElROU1YT1QtUm45RjZhLXY4VHBOaWVyUEM0eFJ1SnZZeVRJRTNjSzgxREtGVzN1MDVjXzlqZEk5cktIUGV5TGw1X2ZCZzFabFRRWHlqbmU0aFlMT1ZDLW8tYjFFTW5mVzg1QUx0aDVzWjJSTmMxdVpkYXlWS0pYbnpoNElHSmhnUVhYRXE5T2xyOFgxOXUxb1hxR2s3QTVVOU0zOHZJVHd6VGRnWEJxVnNLNHR4eXVlNkJaa1NmVHFXTWVPUEpLQUhBaGtrWDNXRk9uUUR3cl84WDlpZlpWcnR2T1BuU0xXTXVhYXh5UVg3bWhJVmExejFKbEVLM3VTUw?oc=5",
+      "summary": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027 The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-21T17:50:53Z",
+      "lang": "en",
+      "t": "Cerebras Systems vs. Nebius:这里的人工智能股票是2027年的更好的买家——环球邮报",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Nasdaq",
+        "The Globe and Mail",
+        "The Motley Fool"
+      ],
+      "articles": [
+        {
+          "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027 - The Globe and Mail",
+          "t": "Cerebras Systems vs. Nebius:这里的人工智能股票是2027年的更好的买家——环球邮报",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNXNDS18teVhmUjRaUEVSMElROU1YT1QtUm45RjZhLXY4VHBOaWVyUEM0eFJ1SnZZeVRJRTNjSzgxREtGVzN1MDVjXzlqZEk5cktIUGV5TGw1X2ZCZzFabFRRWHlqbmU0aFlMT1ZDLW8tYjFFTW5mVzg1QUx0aDVzWjJSTmMxdVpkYXlWS0pYbnpoNElHSmhnUVhYRXE5T2xyOFgxOXUxb1hxR2s3QTVVOU0zOHZJVHd6VGRnWEJxVnNLNHR4eXVlNkJaa1NmVHFXTWVPUEpLQUhBaGtrWDNXRk9uUUR3cl84WDlpZlpWcnR2T1BuU0xXTXVhYXh5UVg3bWhJVmExejFKbEVLM3VTUw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-21T17:50:53Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027 - Nasdaq",
+          "t": "Cerebras Systems vs. Nebius:这里的人工智能股票是2027年的更好的买家 - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ19COVVackp1SFhKQkRuLW1QMWZpREctNzQ2MGswX0VNNDByZXBmUF91aHBLaHlZT2VFVUNxaHBJREZLSVo4cWdMZHNvSDliRjNGcElVR1lPVFgyX2NpMmlhTjJ6dEo5Q3ZXQUZJdG9YSFhvOVFEOHBkVXVwS3QyWDdWYnpvR1ZiWmdjLWdZRWRiZEZlZkJlOFdkQjQ4WEVvLVhCakNwVWJLVmxWX2tvQm1NQ0ZkZU0?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-21T17:46:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027 - The Motley Fool",
+          "t": "Cerebras Systems vs. Nebius:这里的人工智能股票是2027年的更好的买家——莫特利傻瓜",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQckVOZjY4NEtuYVRHNUJOQWVoVTVmY29SR1VIYklyUEc0QThtTDRCYTBOZHVCcTFpaTZaMXVWd20wRjR1YlZOLVFkUGlwNmViOW5INHpGakdzcFBwU1ZUSEtONnZmaVJlV0dzMUt4MG5mdy00Y3JPX1hWeGhUVF9vR0duNDQzRGJvc0xpWS1YZ0tmYVUxbFlIVVp6QWxLRi13QkMwRlBLWUNjWHQ5R1UzN2V3b1ZJd3F4QzQyd0x1NEpUSnNFdm4wdFY3NFpvY2RDNlpvRjN0RWNxdlozejJIQVJVdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-21T17:26:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-22-db7c59c4a9ad83e277c3",
+      "detail_path": "data/events/2026-12-22.json",
+      "first_seen_at": "2026-12-21T23:01:49Z",
+      "last_ranked_at": "2026-12-21T23:01:49Z",
+      "first_published_at": "2026-12-21T17:26:56Z",
+      "latest_published_at": "2026-12-21T17:50:53Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-21T22:46:15Z"
+  "updated_at": "2026-12-21T23:01:49Z"
 }
