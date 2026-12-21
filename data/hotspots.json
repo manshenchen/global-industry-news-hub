@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:46:17Z",
+  "updated_at": "2026-12-21T09:01:31Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -193,7 +193,7 @@
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-21T03:45:00Z",
       "total_article_count": 13,
@@ -325,7 +325,7 @@
       "id": "2026-12-21-0351cebe5ad6baf976fe",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T01:31:24Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-21T00:07:00Z",
       "latest_published_at": "2026-12-21T00:16:17Z",
       "total_article_count": 8,
@@ -444,7 +444,7 @@
       "id": "2026-12-21-b81af66d822cf39720f7",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:16:25Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-21T03:57:04Z",
       "latest_published_at": "2026-12-21T05:30:00Z",
       "total_article_count": 7,
@@ -550,7 +550,7 @@
       "id": "2026-12-21-9ace0572d3a8b6feccd0",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:16:20Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-21T02:26:59Z",
       "latest_published_at": "2026-12-21T06:27:49Z",
       "total_article_count": 6,
@@ -569,11 +569,12 @@
       "published_at": "2026-12-21T00:08:55Z",
       "lang": "en",
       "t": "许多美国人在新民意测验中在AI发表演说,",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "NPR",
         "VPM",
+        "WCLK",
         "WGCU",
         "WRVO Public Media",
         "WYSO Public Radio"
@@ -602,6 +603,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "VPM"
+        },
+        {
+          "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them - WCLK",
+          "t": "许多美国人在新民意调查中在AI上胡言乱语,",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVDM5Uzhwd2YzanVHam1VRVZQUlZudWxWQzVxRlBfM25fc0FCenV4NEFKX25BSmZmdGYxcndDSkRfSmpka00wOTh2MVB5azlzWUdpMWExMGMwaHNvMjBRbC15ZkdScDVmMFBndC1neFNsdkFyLW1kSVNvMzZGeWpyNW41WW5WZEZLaTFQZVFRRmVJRWJrZmFOVWJpMWl6RTM5NGRENWJuV0xtd010M1JVY28zeG8?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wclk.com",
+          "published_at": "2026-12-21T00:08:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCLK"
         },
         {
           "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them - WRVO Public Media",
@@ -643,11 +656,11 @@
       "id": "2026-12-21-87f9c9ad241db14b1d70",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:46:33Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-21T00:08:00Z",
       "latest_published_at": "2026-12-21T00:08:55Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
+      "total_article_count": 6,
+      "total_source_count": 6,
       "rank": 5
     },
     {
@@ -736,7 +749,7 @@
       "id": "2026-12-21-70cfcfd6f0a0c2e7c8be",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T23:46:38Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T19:08:11Z",
       "latest_published_at": "2026-12-20T23:18:16Z",
       "total_article_count": 5,
@@ -841,7 +854,7 @@
       "id": "2026-12-21-3db436723a4bd0340aef",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:46:21Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T06:37:56Z",
       "latest_published_at": "2026-12-20T19:57:43Z",
       "total_article_count": 6,
@@ -921,7 +934,7 @@
       "id": "2026-12-21-cd85cbab491fa4e0e309",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T10:30:16Z",
       "latest_published_at": "2026-12-21T01:34:06Z",
       "total_article_count": 4,
@@ -1001,7 +1014,7 @@
       "id": "2026-12-21-485084b090ebd3fa9379",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T00:46:34Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T14:57:47Z",
       "latest_published_at": "2026-12-21T01:13:03Z",
       "total_article_count": 4,
@@ -1081,12 +1094,92 @@
       "id": "2026-12-21-31d94ba40bedd14f530a",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T02:01:52Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T22:02:20Z",
       "latest_published_at": "2026-12-20T23:19:47Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 10
+    },
+    {
+      "title": "Nvidia vs. Super Micro Computer: Which beaten-down artificial intelligence (AI) stock is the better buy? - MSN",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOLVhHc3ZqMHJDUHhpS1JETnMyQ1pZeTYwSGNXSnUtX2lDbmdDNEVTUjFlYlVBdURTcldVZENITXdBU3ZNZWc4RUV1SFlzbDZnckdyM0hHLWpwMmlUOGtpZmFNSjJXWFBmR3V5RS1nODVTVHQ0WmphZmFDUHVHbkZWeHJfbnBkM3NpaGplV2VMOGltSUlUMEp5ODROcDhkV1dGYlBjXzNuY3hxSlJkWU9xb3NIYWhJSnNUXy1ISHhFX2J0S0p0Tml0bVNWRFZRY2EzYkI4RWE5QWtTY1hXSjJFeE84c0wtakFYRmlQc2JqNmhsWDktdjJRLTBLdTVPM3dTcTFJRXRyVzc?oc=5",
+      "summary": "Nvidia vs. Super Micro Computer: Which beaten-down artificial intelligence (AI) stock is the better buy? MSN",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "MSN",
+      "publisher_url": "https://www.msn.com",
+      "country": "US",
+      "published_at": "2026-12-20T18:41:29Z",
+      "lang": "en",
+      "t": "Nvidia vs. Super Micro Computer:哪家被打倒的人工智能(AI)股票更好买? - MSN",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "MSN",
+        "Nasdaq",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Nvidia vs. Super Micro Computer: Which beaten-down artificial intelligence (AI) stock is the better buy? - MSN",
+          "t": "Nvidia vs. Super Micro Computer:哪家被打倒的人工智能(AI)股票更好买? - MSN",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOLVhHc3ZqMHJDUHhpS1JETnMyQ1pZeTYwSGNXSnUtX2lDbmdDNEVTUjFlYlVBdURTcldVZENITXdBU3ZNZWc4RUV1SFlzbDZnckdyM0hHLWpwMmlUOGtpZmFNSjJXWFBmR3V5RS1nODVTVHQ0WmphZmFDUHVHbkZWeHJfbnBkM3NpaGplV2VMOGltSUlUMEp5ODROcDhkV1dGYlBjXzNuY3hxSlJkWU9xb3NIYWhJSnNUXy1ISHhFX2J0S0p0Tml0bVNWRFZRY2EzYkI4RWE5QWtTY1hXSjJFeE84c0wtakFYRmlQc2JqNmhsWDktdjJRLTBLdTVPM3dTcTFJRXRyVzc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.msn.com",
+          "published_at": "2026-12-20T18:41:29Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "MSN"
+        },
+        {
+          "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - Yahoo Finance",
+          "t": "Nvidia vs. Super Micro Computer:哪家Beaten-Down 人工智能(AI)股票才是更好的买家? - 雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW1sY0lHaEtGN2ZIaGVNbkloQ1UtdUJBY0NCUy1aS0lIYml1cnpDeHJPRWRBbDI1UTZsM2Z3eVJqc3RpMkNCOHBVLXhQeTNyWlhrUURnQlhhRUJ1QTFwbjcxZmVMOWt4enRMaG9iTEdYWTdpZW1Sc0E1SDFSeGlHVXQ3cGdFTUd3WTFweGY0XzVacXRNNkVNSG9Bdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-20T17:50:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - Nasdaq",
+          "t": "Nvidia vs. Super Micro Computer:哪家Beaten-Down 人工智能(AI)股票才是更好的买家?.",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVRDdC1MMl8tcXJReEpKR3RSczNNcUVmTVR5VlFVQzc3N1p4c1BrWFl6RzNiZ2s2RXZkRTl4ZkJzaEIyY1VWUGRCalNweUt6ZlZRQ01iZ1M5ZEJtbkM5RzdPTHRaRVl0bEtiVWtMb2FHQkZBUVRzR0RLRFlkN19VQWg5eG9EeGxPVDVYV0s3Y2JpODBzQjR5bmZmXzUzc3A1cU8wN1o5WnY4blhWUjFEODF6Z2QxVXpxcUxpQg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-20T17:50:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - The Motley Fool",
+          "t": "Nvidia vs. Super Micro Computer:哪家Beaten-Down 人工智能(AI)股票是更好的买家? - Motley 傻瓜",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTGJyV1UwV3RlYzZlZUpidFZ0b2NULTlFMUQxWlVjOTEwQUhMZHJ2eVRWUGtsM1pUWkViMGdpcHhMNk5OOTZQb09vWHNkb3RiMzJaVHRhbGowT2VFOXpDLXh6cFNTaWRFb3R0V1B4LWRVRDNBakxGVkRUWHlUMkNKbWZGSVZqaV9TVEVXWXB3ZVlJMXlKZFVBT3F4S0FpZC11enMtYVFKbjhXT3lLRmJUenFiWkM2OWtUYk5wV3ZYUGdyb3VRSElhNQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-20T17:30:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-21-3f873c6441abed348869",
+      "detail_path": "data/events/2026-12-21.json",
+      "first_seen_at": "2026-12-21T01:31:24Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
+      "first_published_at": "2026-12-20T17:30:01Z",
+      "latest_published_at": "2026-12-20T18:41:29Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     },
     {
       "title": "2026电影贺岁档票房超13亿元 各地迎来观影热潮 - 红星新闻",
@@ -1197,12 +1290,12 @@
       "id": "2026-12-20-3b378dab29b7e69f4262",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T06:31:22Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T02:09:36Z",
       "latest_published_at": "2026-12-20T14:31:05Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "AI anxiety shifts from layoff worries to existential fears - crossroadstoday.com",
@@ -1277,12 +1370,12 @@
       "id": "2026-12-20-ac03973bcc9bf45e10b4",
       "detail_path": "data/events/2026-12-20.json",
       "first_seen_at": "2026-12-20T13:31:29Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T12:30:00Z",
       "latest_published_at": "2026-12-20T12:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "【立命館】小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載 - PR TIMES",
@@ -1344,12 +1437,12 @@
       "id": "2026-12-21-d0eb14e9f03b47a77715",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T08:01:55Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T09:19:00Z",
       "latest_published_at": "2026-12-21T06:10:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "China confirms first Mers virus cases since 2015, including one death",
@@ -1412,12 +1505,12 @@
       "id": "2026-12-21-750e46d2464bc0569086",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:16:20Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T22:39:06Z",
       "latest_published_at": "2026-12-21T05:58:56Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab - heise online",
@@ -1479,12 +1572,12 @@
       "id": "2026-12-21-e1d7f47e6b71c0210230",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T07:46:19Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-21T01:00:49Z",
       "latest_published_at": "2026-12-21T07:53:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "外媒：菲律宾总统马科斯提名参议员索托担任副总统 - 中国新闻网",
@@ -1546,12 +1639,12 @@
       "id": "2026-12-21-ce27c3f12773fba0ed87",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:31:30Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-21T03:05:08Z",
       "latest_published_at": "2026-12-21T04:27:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "风雪之中 人民至上——甘肃会宁5.8级地震抗震救灾见闻 - 搜狐网",
@@ -1613,12 +1706,12 @@
       "id": "2026-12-21-1176afb58d08e9a0b76d",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:46:33Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-20T12:33:26Z",
       "latest_published_at": "2026-12-21T03:57:12Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals - The Hindu",
@@ -1680,12 +1773,12 @@
       "id": "2026-12-21-9cf1c82c0716651c201a",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:01:36Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-21T02:29:58Z",
       "latest_published_at": "2026-12-21T03:50:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "Second Google engineer resigns publicly amid AI concerns - thestokesnews.com",
@@ -1891,78 +1984,11 @@
       "id": "2026-12-19-d49f3bd4fab031434f90",
       "detail_path": "data/events/2026-12-19.json",
       "first_seen_at": "2026-12-19T03:01:49Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
+      "last_ranked_at": "2026-12-21T09:01:31Z",
       "first_published_at": "2026-12-19T01:56:00Z",
       "latest_published_at": "2026-12-21T03:09:39Z",
       "total_article_count": 15,
       "total_source_count": 15,
-      "rank": 19
-    },
-    {
-      "title": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’ - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzM5RnQyblVKOEpUenJkeE1DUjZBVC12QjBweXpKdHAyTUVjeTNpX0hfS3lLVzFHeHhvMTR4UWc4UFRYSU93aU84YXdYN3plY1FmZmNXQmM0V040UzJHSE53ZFFPd3hWWTRFZDlxRXZsU0F0MW1fckdIWWxBU25DSG1JWUVGU1ZEdzdMeURlYUdkV3ZRdmF2YUVmUGxtS0t1WWZ2dU1ZNDdtUXNzMTVvMg?oc=5",
-      "summary": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’ NBC News",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "NBC News",
-      "publisher_url": "https://www.nbcnews.com",
-      "country": "US",
-      "published_at": "2026-12-21T02:37:00Z",
-      "lang": "en",
-      "t": "民主党人赞美Timothée Chalamet在“SNL”上为AI Guardrails辩护,",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "NBC News",
-        "TechCrunch",
-        "The Washington Post"
-      ],
-      "articles": [
-        {
-          "title": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’ - NBC News",
-          "t": "民主党人赞美Timothée Chalamet在“SNL”上为AI Guardrails辩护,",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzM5RnQyblVKOEpUenJkeE1DUjZBVC12QjBweXpKdHAyTUVjeTNpX0hfS3lLVzFHeHhvMTR4UWc4UFRYSU93aU84YXdYN3plY1FmZmNXQmM0V040UzJHSE53ZFFPd3hWWTRFZDlxRXZsU0F0MW1fckdIWWxBU25DSG1JWUVGU1ZEdzdMeURlYUdkV3ZRdmF2YUVmUGxtS0t1WWZ2dU1ZNDdtUXNzMTVvMg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nbcnews.com",
-          "published_at": "2026-12-21T02:37:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "NBC News"
-        },
-        {
-          "title": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails - The Washington Post",
-          "t": "民主党人聚集在Timothée Chalamet的SNL 上,",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYW5ORkgtbmFhbWhtNXRqc3l5czBWa2ZEUnVuSkFwdDNxdm1ZSkxzRFpIYVd4dlVtUzNMbVJnRExRYm1oYmEzdE1YelBOaG45UWNwSXN2VVNkOF91VmlUUHMxajMxSVpSN3UzNVJtMVh0UTM2QjJmOVBNcDZlS3BuNXJxR203S3UxdFY4VFYzN0ZySjUyUjhucUJRbnhzUDlzZWlrSVprM0lYZ2hOZkx2cVZjY0NWcnZ5OVlFNC1xVUZiSDNrek5paw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.washingtonpost.com",
-          "published_at": "2026-12-20T22:16:19Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Washington Post"
-        },
-        {
-          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails - TechCrunch",
-          "t": "Timothée Chalamet 关闭 SNL 请求 AI 守护者 - TechCrunch",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTJHNkRJdjh5UzBDWDZNd2RON3k1UGFnYXhjdTNXbVVFT2NCT21KQWNQZkxIcVYyLTBJYnhmaGx5bF9zbFppYjlsbVBmWEJwZkkwSnpQTkNyT1htX3NYamZLQUpUT3JFZEdtdzF1aUxmckhFNC03T3J4TXJFMWpSZUdwT1l6YnlkaXBwQjVoaUZpUWxMTkh1YQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://techcrunch.com",
-          "published_at": "2026-12-20T17:26:34Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "TechCrunch"
-        }
-      ],
-      "id": "2026-12-21-663943770ab62613b04a",
-      "detail_path": "data/events/2026-12-21.json",
-      "first_seen_at": "2026-12-21T02:44:33Z",
-      "last_ranked_at": "2026-12-21T08:46:17Z",
-      "first_published_at": "2026-12-20T17:26:34Z",
-      "latest_published_at": "2026-12-21T02:37:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
       "rank": 20
     }
   ]
