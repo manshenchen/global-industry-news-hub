@@ -3,23 +3,24 @@
   "date": "2026-12-22",
   "events": {
     "2026-12-22-af31eaf43214b73c80e9": {
-      "title": "VOTE: Are you afraid of an AI 'doomsday'? - WGME",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYVl5eGUzeXUwaXFDdE9fUjNSWDNGbTd2ZmhrUkNzc0JCWXAxamMwNHk3enkwWG10N3IwZG1BbDhCQ2FqYkRPekdaaEUwdlZNSXpOb19oYXJMcUpRcFgyTklxdWpfUkZSSkU1Q2R1dHBPXzFLZEZlNVJhR09USkloXzFfRi1SQkh5azJ2ZnctcEtKSXR0TlFFQ0tBU3VGWE9peDZ2dGZPUUVjcHQ0Y1ZjOVBpVEM3S1dMaG1qbUNKWWNoT0ZGOGRiSmtESG1tMWtJeHN4cDdtZTZkLW9ieDJ4OWdyXzlpT2dFbGtUbzJ6SnUyU1dxUjJNS2FoZE9xX0xBMHN4VjZ4Zw?oc=5",
-      "summary": "VOTE: Are you afraid of an AI 'doomsday'? WGME",
+      "title": "VOTE: Are you afraid of an AI 'doomsday'? - KGAN",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMktNR1p0MFdYYUdMWmtwZXRDMnZmTllQMGFyNTBMdFM4cTVBbXEtMjFzUE1ELU1nQWZUVnhXR2owREE3STFmVUJTOEZpd2doa0x2Q3RVWVExeVRwQTdyRkZWWWNBdm9qajRPLW5CU1l1bFA2Q2FlbXdLd2JoLWo5dURCWmJBdjU4X3Q2N0lnclg4UGtUVlNqRHFWOXJFcW5rOHhUWlM0akVwY2JoTy1YRlBva3gxcGtXV1UwbnpoWUs3RlVlc0oxU2RyT3VrNjhoblBRWnFveTNQdzIxUE55MnFDeEZBNjMycXVfcHJvZWtTM3ZQU3dYNHFNMUM0Z2dwOXVXdHhDeWYxa00tR3NVVm5lWU92Q2tTeWdZ?oc=5",
+      "summary": "VOTE: Are you afraid of an AI 'doomsday'? KGAN",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WGME",
-      "publisher_url": "https://wgme.com",
+      "publisher": "KGAN",
+      "publisher_url": "https://cbs2iowa.com",
       "country": "US",
-      "published_at": "2026-12-21T15:18:20Z",
+      "published_at": "2026-12-21T15:20:24Z",
       "lang": "en",
       "t": "你怕AI'domsday'吗?",
-      "source_count": 16,
-      "article_count": 16,
+      "source_count": 17,
+      "article_count": 17,
       "sources": [
         "13WHAM-TV",
         "fox23maine.com",
         "KBOI",
+        "KGAN",
         "KMTR",
         "KOMO",
         "KRCG",
@@ -35,6 +36,18 @@
         "WZTV"
       ],
       "articles": [
+        {
+          "title": "VOTE: Are you afraid of an AI 'doomsday'? - KGAN",
+          "t": "你怕AI'domsday'吗?",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQMktNR1p0MFdYYUdMWmtwZXRDMnZmTllQMGFyNTBMdFM4cTVBbXEtMjFzUE1ELU1nQWZUVnhXR2owREE3STFmVUJTOEZpd2doa0x2Q3RVWVExeVRwQTdyRkZWWWNBdm9qajRPLW5CU1l1bFA2Q2FlbXdLd2JoLWo5dURCWmJBdjU4X3Q2N0lnclg4UGtUVlNqRHFWOXJFcW5rOHhUWlM0akVwY2JoTy1YRlBva3gxcGtXV1UwbnpoWUs3RlVlc0oxU2RyT3VrNjhoblBRWnFveTNQdzIxUE55MnFDeEZBNjMycXVfcHJvZWtTM3ZQU3dYNHFNMUM0Z2dwOXVXdHhDeWYxa00tR3NVVm5lWU92Q2tTeWdZ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cbs2iowa.com",
+          "published_at": "2026-12-21T15:20:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KGAN"
+        },
         {
           "title": "VOTE: Are you afraid of an AI 'doomsday'? - WGME",
           "t": "你怕AI'domsday'吗?",
@@ -231,11 +244,11 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-21T18:16:24Z",
+      "last_ranked_at": "2026-12-21T18:31:39Z",
       "first_published_at": "2026-12-21T15:09:06Z",
-      "latest_published_at": "2026-12-21T15:18:20Z",
-      "total_article_count": 16,
-      "total_source_count": 16,
+      "latest_published_at": "2026-12-21T15:20:24Z",
+      "total_article_count": 17,
+      "total_source_count": 17,
       "rank": 2
     },
     "2026-12-22-edb4e6f3adf09ff50ac8": {
@@ -298,7 +311,7 @@
       "id": "2026-12-22-edb4e6f3adf09ff50ac8",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:16:41Z",
-      "last_ranked_at": "2026-12-21T18:16:24Z",
+      "last_ranked_at": "2026-12-21T18:31:39Z",
       "first_published_at": "2026-12-21T02:23:26Z",
       "latest_published_at": "2026-12-21T13:41:15Z",
       "total_article_count": 3,
@@ -306,5 +319,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-21T18:16:24Z"
+  "updated_at": "2026-12-21T18:31:39Z"
 }
