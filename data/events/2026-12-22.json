@@ -14,9 +14,10 @@
       "published_at": "2026-12-21T15:18:14Z",
       "lang": "en",
       "t": "你怕AI'domsday'吗?",
-      "source_count": 14,
-      "article_count": 14,
+      "source_count": 15,
+      "article_count": 15,
       "sources": [
+        "13WHAM-TV",
         "fox23maine.com",
         "KBOI",
         "KMTR",
@@ -190,6 +191,18 @@
           "publisher": "WGXA"
         },
         {
+          "title": "VOTE: Are you afraid of an AI 'doomsday'? - 13WHAM-TV",
+          "t": "- 你怕AI'domsday'吗?",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOWdpbDN6ak5CNG0xc1BkbjBVeFFRT1MzbkZ0aVhjY19lTWd5MmJwZVpvRzZ3eVA0eHZsSDdfa1ZnNEZqalE3cEt0Qi11RzlJalV3TWs2WUtHR2ktY3BWbXhWMDA3M0xnTUJiOFFmSUFhZzlTZ3VhRkY4RHlIcmdDYXVTaXlBeHFuMzdLNlc1UUFrb2dMQ1BGRFM3TUZNN1NWZld5NWVUU2JsWnhaQU1WalBLM1gwcmJHNHdxSEtiUWFIY1JqLUNjUXUtVndDZmg5bmg1SzN5UHdycGpxTjl6am5FS2M0cXRoZUp3WkZFdGwxajNfSjBEaVFYdEUxekJZbmdrcW9fYXpOZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://13wham.com",
+          "published_at": "2026-12-21T15:12:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "13WHAM-TV"
+        },
+        {
           "title": "VOTE: Are you afraid of an AI 'doomsday'? - The National News Desk",
           "t": "你怕AI'doomsday'吗?",
           "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOY3E4ZUhPQ1JheXhjM1V0ZGJPMkItOG1Bdjh2bDJCYkREZHpuTVNySS1Rdk9qTFZ3OTFCTlV1R1dGc0FEcVFKUENHZWdGVlR2dk93LTdlcDVJSWFzV0JrTm4tUEh0c3BvUnNxaU1EVllYWVRWdjBIc3hidmlxRFZwUkRYeHMtWGdhS1J2c29xcTE2YnpHR2lZSElTSUZrTERzN1lxd0ZPNjdpZFZNYWdkV0Mwc0N1MDhHM3o4bzVDYXBjS0cwWVVkbUNjd2hNT0lMNzFaZjcxQ3lqZjk5WmVtVGI2VVpPVTJFc3gwaC1DcmtSWFpqRVloMkUtMVNydDBkSHN4T0JJU3ZIZzRPYlpCcGFKNWR3clN6RlY0dFM1Wk52eFZOX3NyTQ?oc=5",
@@ -205,11 +218,11 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-21T16:46:25Z",
+      "last_ranked_at": "2026-12-21T17:01:33Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T15:18:14Z",
-      "total_article_count": 14,
-      "total_source_count": 14,
+      "total_article_count": 15,
+      "total_source_count": 15,
       "rank": 2
     },
     "2026-12-22-edb4e6f3adf09ff50ac8": {
@@ -280,5 +293,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-21T16:46:25Z"
+  "updated_at": "2026-12-21T17:01:33Z"
 }
