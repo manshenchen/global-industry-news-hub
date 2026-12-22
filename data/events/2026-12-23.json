@@ -142,7 +142,7 @@
       "id": "2026-12-23-2237bc5c0edf039a184a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:01:33Z",
-      "last_ranked_at": "2026-12-22T20:46:22Z",
+      "last_ranked_at": "2026-12-22T21:01:35Z",
       "first_published_at": "2026-12-22T14:39:11Z",
       "latest_published_at": "2026-12-22T14:51:07Z",
       "total_article_count": 4,
@@ -209,12 +209,12 @@
       "id": "2026-12-23-2b2f5083dedf5932621a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:16:28Z",
-      "last_ranked_at": "2026-12-22T20:46:22Z",
+      "last_ranked_at": "2026-12-22T21:01:35Z",
       "first_published_at": "2026-12-22T15:00:00Z",
       "latest_published_at": "2026-12-22T15:22:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-23-40a2cbcae2ec00ad57a7": {
       "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks - KTVH",
@@ -289,7 +289,7 @@
       "id": "2026-12-23-40a2cbcae2ec00ad57a7",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:46:41Z",
-      "last_ranked_at": "2026-12-22T20:46:22Z",
+      "last_ranked_at": "2026-12-22T21:01:35Z",
       "first_published_at": "2026-12-22T16:54:22Z",
       "latest_published_at": "2026-12-22T16:54:22Z",
       "total_article_count": 4,
@@ -382,13 +382,93 @@
       "id": "2026-12-23-3d68feccc26110e62fe4",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T18:01:39Z",
-      "last_ranked_at": "2026-12-22T20:46:22Z",
+      "last_ranked_at": "2026-12-22T21:01:35Z",
       "first_published_at": "2026-12-22T12:32:11Z",
       "latest_published_at": "2026-12-22T16:38:06Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 5
+    },
+    "2026-12-23-345c3ace9999ec8e7cb3": {
+      "title": "5次出访、接待50多国领导人：2026年中国元首外交的往来与定格 - 珠海网",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tdUxFYXUzVThtOTVLelotM1FObFlZdXRwNmxCWkpaM285QlpLVjFmNlpickN3TExXTUdYSGZsZ1ZvYm9Cem0tVVhzVzh1N0Q2c1pTS19rcEVsSGF5Q183QVhOdmxPbWFjaTg2YnBuLXpnUUxsdmFB?oc=5",
+      "summary": "5次出访、接待50多国领导人：2026年中国元首外交的往来与定格 珠海网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "珠海网",
+      "publisher_url": "https://pub-zhtb.hizh.cn",
+      "country": "CN",
+      "published_at": "2026-12-22T14:05:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "China Daily",
+        "www.xbfzb.com",
+        "央视网",
+        "珠海网"
+      ],
+      "articles": [
+        {
+          "title": "5次出访、接待50多国领导人：2026年中国元首外交的往来与定格 - 珠海网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tdUxFYXUzVThtOTVLelotM1FObFlZdXRwNmxCWkpaM285QlpLVjFmNlpickN3TExXTUdYSGZsZ1ZvYm9Cem0tVVhzVzh1N0Q2c1pTS19rcEVsSGF5Q183QVhOdmxPbWFjaTg2YnBuLXpnUUxsdmFB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://pub-zhtb.hizh.cn",
+          "published_at": "2026-12-22T14:05:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "珠海网"
+        },
+        {
+          "title": "5次出访、接待50多国领导人：2026年中国元首外交的往来与定格- 中国日报网 - China Daily",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRU5ZSmtsdXVvQ0kwMmJjQ3VFaHlCVUhoeVdnZEs3STVGN1FPclFuc2JlX3d0aUloS0xGd0Q5dkNjQ2dpVFNheTAtNW01THRYVlV4NnhkTzV4SnVyMWtFNjQxazVLQm5pX3ZoVHFNLW53TEZ0RHdLLWliMUZCU044QQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://china.chinadaily.com.cn",
+          "published_at": "2026-12-22T12:55:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "China Daily"
+        },
+        {
+          "title": "5次出访、接待50多国领导人：2026年中国元首外交的往来与定格_要闻_政法新闻网_西部法治权威网媒 - www.xbfzb.com",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13aUxjbFhDeGVpelA1LTctVHE5cGtrdkVQMEpvTi1YMlVFOHN3cHdQRG83dE1KeUgyRjF4bzhTOVpWRUNVTTZfMGZWaWFSNm5VTnZpcjF1Yk5iYXplS0xlY3EtVXk?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.xbfzb.com",
+          "published_at": "2026-12-22T12:34:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "www.xbfzb.com"
+        },
+        {
+          "title": "5次出访、接待50多国领导人：2026年中国元首外交的往来与定格 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xRWFCaDdrckNERk9Sa05TTkxBTXZud05JZ0htNkdCZTdyNG1PcGY1Z2FPcExTSGpGZnNHaFN2OVFHTnpyMmhGbWNtTXNpODExUmhFdmFtZy1jV3BjUFRRS1lfMWJpUXd3U3I4UDE3YjktMkFXVzVWMQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-22T12:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        }
+      ],
+      "id": "2026-12-23-345c3ace9999ec8e7cb3",
+      "detail_path": "data/events/2026-12-23.json",
+      "first_seen_at": "2026-12-22T21:01:35Z",
+      "last_ranked_at": "2026-12-22T21:01:35Z",
+      "first_published_at": "2026-12-22T12:17:00Z",
+      "latest_published_at": "2026-12-22T14:05:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-22T20:46:22Z"
+  "updated_at": "2026-12-22T21:01:35Z"
 }
