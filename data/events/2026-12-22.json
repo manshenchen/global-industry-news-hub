@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T21:11:13Z",
       "total_article_count": 17,
@@ -404,12 +404,12 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:23:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-22-f9b0cf4791f106dc0c2c": {
       "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - WRAL",
@@ -484,12 +484,12 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-22-c6fbd6808a1971e3be82": {
       "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
@@ -570,10 +570,11 @@
       "published_at": "2026-12-22T02:37:00Z",
       "lang": "en",
       "t": "大赦国际条例、伊利诺伊州2027年新法律中的消费者措施——WPSD地方6",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Capitol News Illinois",
+        "IPM Newsroom",
         "KHQA",
         "KWQC",
         "WPSD Local 6"
@@ -590,6 +591,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WPSD Local 6"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws - IPM Newsroom",
+          "t": "大赦国际的条例、2027年新法律中的消费者措施 -- -- IPM新闻室",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU3FsbHc2b2FHSUZzRTJOcGRnWGd0SUdLV2dfTlFpd3BnNU9KUG9nVXFaUnhKbTBScExGdWo5LWlLa3hxdjZmOXdfbTB0RlQ3SmpYN2NJRWliMUZUa3NhaXd5RU83VW1kbS16QVlMM2xsTzR1UERZeXJLZjJmeUNEMnI0RQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://ipmnewsroom.org",
+          "published_at": "2026-12-22T01:15:54Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IPM Newsroom"
         },
         {
           "title": "AI regulations, consumer measures among new 2027 laws in Illinois - KHQA",
@@ -631,12 +644,12 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T13:14:20Z",
       "latest_published_at": "2026-12-22T02:37:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 13
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 9
     },
     "2026-12-22-db7c59c4a9ad83e277c3": {
       "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027 - The Globe and Mail",
@@ -817,7 +830,7 @@
       "id": "2026-12-22-0a5836739570944ec95e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T23:46:32Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T22:54:47Z",
       "latest_published_at": "2026-12-22T01:29:00Z",
       "total_article_count": 7,
@@ -1118,7 +1131,7 @@
       "id": "2026-12-22-93dcacc719133dff1314",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-22T00:23:14Z",
       "latest_published_at": "2026-12-22T04:50:56Z",
       "total_article_count": 21,
@@ -1195,7 +1208,7 @@
     "2026-12-22-c76c6987103059e4324b": {
       "title": "习近平听取李家超述职报告 - 中国共产党新闻网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTFpLZEJJaFRITlVIQTk1SUFEVzhkSUZSank5YlMwUThvdU0xd0N3VVlkVWhiMlFOSXc4RU1GdDhMOFJqTkEwazFZMldDdXJVVmtpR1RQdng0eUVzb0VzbjNpZGxFN2FYNVlV?oc=5",
-      "summary": "习近平听取李家超述职报告 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "习近平听取李家超述职报告 中国共产党新闻网 中央港澳办理论学习中心组举行集体学习 专题学习贯彻习近平主席听取香港、澳门特区行政长官述职报告时的重要讲话精神 手机新浪网 视频丨香港特首李家超：发挥独特优势融入和服务国家发展大局 搜狐网 习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 RFI 习近平肯定李家超工作 要求保持香港大局稳定增强新动能 联合早报",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国共产党新闻网",
@@ -1265,12 +1278,12 @@
       "id": "2026-12-22-c76c6987103059e4324b",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T10:26:14Z",
       "latest_published_at": "2026-12-22T00:49:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-22-71d87e507e6217875576": {
       "title": "法国外长巴罗进入加沙地带 - 中国新闻网",
@@ -1492,7 +1505,7 @@
       "id": "2026-12-22-94960bf459ff26d9675f",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T02:01:39Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T20:19:29Z",
       "latest_published_at": "2026-12-22T04:45:11Z",
       "total_article_count": 5,
@@ -1719,12 +1732,12 @@
       "id": "2026-12-22-1a3af44023655f5834ef",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T03:31:32Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-22T01:00:33Z",
       "latest_published_at": "2026-12-22T02:16:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-22-8b71c9f02bd6454947ed": {
       "title": "我国快递年业务量首次突破2000亿件 - 人民网财经",
@@ -1812,7 +1825,7 @@
       "id": "2026-12-22-8b71c9f02bd6454947ed",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T03:46:21Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-22T01:01:00Z",
       "latest_published_at": "2026-12-22T04:02:00Z",
       "total_article_count": 5,
@@ -1904,12 +1917,12 @@
       "id": "2026-12-22-2cd6f9099cdd79a0aab6",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T04:16:25Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T21:08:37Z",
       "latest_published_at": "2026-12-22T01:10:16Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-22-2aa1676c6d38ce749fe8": {
       "title": "苏丹西南部无人机袭击死亡人数升至43人 - 搜狐网",
@@ -1981,7 +1994,7 @@
     "2026-12-22-3fd0a2531c43fc648b6d": {
       "title": "月面にマントル由来の石＝探査機ＳＬＩＭが観測―ＪＡＸＡなど - Nippon.com",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHckR6OGUyU0kyYm9pQUpNbHhsMkZLMlI0cnIyOWtnMTI5SktlaXA1bUtMYy1JbWV4cVVJYVRBa1VQNElydnBmRm5ibF9Gdk5idWNTcQ?oc=5",
-      "summary": "月面にマントル由来の石＝探査機ＳＬＩＭが観測―ＪＡＸＡなど Nippon.com 岡山大学など 月のマントル由来の岩石を観測（KSB瀬戸内海放送） Yahoo!ニュース 小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載 JAXA｜宇宙航空研究開発機構 日本の月探査機SLIMの観測成果 地下のマントル由来の岩石発見 | NHKニュース | 宇宙 NHKニュース 月面にマントル由来の石 探査機ＳＬＩＭが観測―ＪＡＸＡなど 時事ドットコム",
+      "summary": "月面にマントル由来の石＝探査機ＳＬＩＭが観測―ＪＡＸＡなど Nippon.com 岡山大学など 月のマントル由来の岩石を観測（KSB瀬戸内海放送） Yahoo!ニュース 日本の月探査機SLIMの観測成果 地下のマントル由来の岩石発見 NHKニュース 小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載 JAXA｜宇宙航空研究開発機構 月面にマントル由来の石 探査機ＳＬＩＭが観測―ＪＡＸＡなど 時事ドットコム",
       "source": "Google News 日本",
       "category": "头条",
       "publisher": "Nippon.com",
@@ -2038,7 +2051,7 @@
       "id": "2026-12-22-3fd0a2531c43fc648b6d",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T05:46:18Z",
-      "last_ranked_at": "2026-12-22T08:31:31Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T10:53:00Z",
       "latest_published_at": "2026-12-22T05:25:25Z",
       "total_article_count": 3,
@@ -2118,12 +2131,12 @@
       "id": "2026-12-22-40f0ce8af3bf4e19986e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T05:46:18Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-22T02:02:01Z",
       "latest_published_at": "2026-12-22T02:58:17Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-22-413a3f476adfff3342b3": {
       "title": "2027年产品质量国家监督抽查计划公开征求意见 - 求是",
@@ -2319,7 +2332,7 @@
       "id": "2026-12-22-b26244c59123a4928a0c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T07:31:35Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T13:33:45Z",
       "latest_published_at": "2026-12-22T07:20:12Z",
       "total_article_count": 3,
@@ -2338,9 +2351,10 @@
       "published_at": "2026-12-22T07:05:43Z",
       "lang": "en",
       "t": "加州数以千计的凯泽护士 开始48小时的针对AI的罢工 - ABC7 Bay Area",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
         "ABC7 Bay Area",
         "Bozeman Daily Chronicle",
         "U.S. News & World Report"
@@ -2357,6 +2371,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "ABC7 Bay Area"
+        },
+        {
+          "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - ABC News - Breaking News, Latest News and Videos",
+          "t": "加州数以千计的Kaiser护士开始48小时的罢工,",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3FPTEh0a3FhczRfRlBNZndWTHhKc29QaFdJd3JER3o0TzR0Q2ZMMHdwZXRGZWQ1THBONnpsS1NVVmtYNFFGblpxOXlITk5kSWUyOFpmMzREa0pxdjg1MHNmaGxrYS1LM2tLZVoyX1ptdXQtZklmTWxPLVhYU0xXcTkzd2ZQMXpBRmVobDdlanRvdTFZdnA4UHZ4YWFrYUczZENTbHdfU1BhQdIBrwFBVV95cUxNc19uMGwzMTBRMVpHMDQ2ZmtjZjlEdlBaMnJadEJGbHVrelpmeGs1bF9QNTA2RXVBVTMyNVRQc1lzbzI4Y0J0WUE3NkFxek81SUM5a3hQeW16bkNWemRycWM0eU9NRVVya2l2RzMwcDZkWktjclAwTjB3SE5IYy1oS3I3ZUdQVG5DVkNvWFhmYXVHLW5RZG80cFlPZWpQXzNhdHlpVVg5d21ZQk9HeWxJ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-22T01:51:58Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
         },
         {
           "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - Bozeman Daily Chronicle",
@@ -2386,12 +2412,12 @@
       "id": "2026-12-22-64bdf30c927563d05fb0",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T07:31:35Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-22T01:08:00Z",
       "latest_published_at": "2026-12-22T07:05:43Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
     },
     "2026-12-22-372e9b97308fe94ced42": {
       "title": "聚焦扩大优质铁水联运服务供给 多部门作出部署 - 中国一带一路网",
@@ -2546,7 +2572,7 @@
       "id": "2026-12-22-cfcd4875156245edb00b",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T08:16:26Z",
-      "last_ranked_at": "2026-12-22T08:46:29Z",
+      "last_ranked_at": "2026-12-22T09:01:32Z",
       "first_published_at": "2026-12-21T09:37:50Z",
       "latest_published_at": "2026-12-22T07:05:00Z",
       "total_article_count": 5,
@@ -2554,5 +2580,5 @@
       "rank": 6
     }
   },
-  "updated_at": "2026-12-22T08:46:29Z"
+  "updated_at": "2026-12-22T09:01:32Z"
 }
