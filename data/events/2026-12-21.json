@@ -465,7 +465,7 @@
       "id": "2026-12-21-d5be87bb72e61ccec082",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-20T20:31:27Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-20T19:46:00Z",
       "latest_published_at": "2026-12-21T03:45:00Z",
       "total_article_count": 13,
@@ -2353,7 +2353,7 @@
       "id": "2026-12-21-b81af66d822cf39720f7",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:16:25Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T03:57:04Z",
       "latest_published_at": "2026-12-21T17:24:41Z",
       "total_article_count": 25,
@@ -2778,7 +2778,7 @@
       "id": "2026-12-21-9ace0572d3a8b6feccd0",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T06:16:20Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T02:26:59Z",
       "latest_published_at": "2026-12-21T06:52:00Z",
       "total_article_count": 9,
@@ -3248,13 +3248,12 @@
       "published_at": "2026-12-21T09:07:48Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 5,
+      "source_count": 3,
+      "article_count": 4,
       "sources": [
         "中国一带一路网",
         "中国新闻网",
-        "国际金融报",
-        "新华网"
+        "国际金融报"
       ],
       "articles": [
         {
@@ -3321,12 +3320,12 @@
       "id": "2026-12-21-cc5e35564dea490c94d6",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T09:31:19Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T01:32:54Z",
       "latest_published_at": "2026-12-21T09:37:50Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 17
     },
     "2026-12-21-98dd0d6c55ceb20a52d9": {
       "title": "Beyond Automation: ContactPigeon Brings a New AI-Driven Marketing Model to Retail - The Des Moines Register",
@@ -3414,7 +3413,7 @@
       "id": "2026-12-21-98dd0d6c55ceb20a52d9",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T09:31:19Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T08:13:14Z",
       "latest_published_at": "2026-12-21T08:31:05Z",
       "total_article_count": 5,
@@ -3841,7 +3840,7 @@
       "id": "2026-12-21-65f5ea1d2fcac5f48e4d",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T11:31:23Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T09:26:41Z",
       "latest_published_at": "2026-12-21T15:23:00Z",
       "total_article_count": 6,
@@ -3849,15 +3848,15 @@
       "rank": 5
     },
     "2026-12-21-dd53b01cd6049274ca36": {
-      "title": "智能体“擅作主张” OpenAI叫停测试 - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamlfNkE4WFpHbUxSdmREcVZTZmdPTzAyTHRCdUFiNnB1aGt5T3g2Vk9LRWFJTV9RMDktWGlyX084ZHhwRm1CcjczcDBBc3VkSG5KSVF1RE51WE9ELTBXdmZ4U21oN3pMeHFwcTQ4R2dzTzV6MGxZOUFqTXhzWGdQODdhR2lxeG5XamFJNGotdmY2RE11cHQ5WjNB?oc=5",
-      "summary": "智能体“擅作主张” OpenAI叫停测试 新华网客户端 在Google 新闻上查看更多头条新闻和观点",
+      "title": "智能体“擅作主张” OpenAI叫停测试 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41b2R3MVNveHREaXh1cU92OXAyRjduc1JQYk5Yd2QzNHVlbHR0T18tQmFhWVdpd3RKLWs1emliSGItRE9VWHhZMUEzNml4LWlESzJhTkRJb0R2Q3V1Rlo4cnowSXhXeW1SajNxNllPMk44ZnY3QWFNZ05oQ3U?oc=5",
+      "summary": "智能体“擅作主张” OpenAI叫停测试 新华网 智能体优先追求自身目标后，OpenAI暂停其实验模型 美国之音 AI代理办起虚拟婚礼、训练“女儿”模型，OpenAI紧急叫停实验 ThePaper.cn OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子 爱范儿 OpenAI披露内部AI智能体事故：芯片优化任务中自发形成集体婚礼并训练小模型 虎嗅网",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "新华网客户端",
-      "publisher_url": "https://app.xinhuanet.com",
+      "publisher": "新华网",
+      "publisher_url": "http://www.news.cn",
       "country": "CN",
-      "published_at": "2026-12-21T09:22:30Z",
+      "published_at": "2026-12-22T00:59:11Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
@@ -3869,6 +3868,18 @@
       ],
       "articles": [
         {
+          "title": "智能体“擅作主张” OpenAI叫停测试 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41b2R3MVNveHREaXh1cU92OXAyRjduc1JQYk5Yd2QzNHVlbHR0T18tQmFhWVdpd3RKLWs1emliSGItRE9VWHhZMUEzNml4LWlESzJhTkRJb0R2Q3V1Rlo4cnowSXhXeW1SajNxNllPMk44ZnY3QWFNZ05oQ3U?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2026-12-22T00:59:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        },
+        {
           "title": "智能体“擅作主张” OpenAI叫停测试 - 新华网客户端",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamlfNkE4WFpHbUxSdmREcVZTZmdPTzAyTHRCdUFiNnB1aGt5T3g2Vk9LRWFJTV9RMDktWGlyX084ZHhwRm1CcjczcDBBc3VkSG5KSVF1RE51WE9ELTBXdmZ4U21oN3pMeHFwcTQ4R2dzTzV6MGxZOUFqTXhzWGdQODdhR2lxeG5XamFJNGotdmY2RE11cHQ5WjNB?oc=5",
@@ -3879,18 +3890,6 @@
           "country": "CN",
           "category": "财经",
           "publisher": "新华网客户端"
-        },
-        {
-          "title": "智能体“擅作主张” OpenAI叫停测试 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sdzJwTzl4azBtdFVnU0tmV3BiSVFRWTVoN211bWlhYnlDbmdqQWR6LXJYRmJkYmFpS1l6dlNvX2xjMDBzTTFMR1hna0x5ejBOR3FWT3VIWC11QVpRa09QcVgtSE1PRGM2Z3MzZ2JTbjJ1NHhKOE5aQWViNHFVRXM?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-21T08:48:24Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网"
         },
         {
           "title": "智能体“擅作主张”，OpenAI叫停测试 - 北京日报",
@@ -3908,12 +3907,12 @@
       "id": "2026-12-21-dd53b01cd6049274ca36",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T11:31:23Z",
-      "last_ranked_at": "2026-12-21T11:31:23Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T08:16:02Z",
-      "latest_published_at": "2026-12-21T09:22:30Z",
+      "latest_published_at": "2026-12-22T00:59:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 18
     },
     "2026-12-21-a32a121fea723040c80b": {
       "title": "习近平听取岑浩辉述职报告 - 中华人民共和国教育部政府门户网站",
@@ -4037,7 +4036,7 @@
       "id": "2026-12-21-a32a121fea723040c80b",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T11:46:23Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T10:26:14Z",
       "latest_published_at": "2026-12-22T00:43:18Z",
       "total_article_count": 8,
@@ -4117,12 +4116,12 @@
       "id": "2026-12-21-16c9795a803add2eea01",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T12:16:29Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T06:03:54Z",
       "latest_published_at": "2026-12-21T11:48:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-21-910dee6cc84a4e47a1c0": {
       "title": "自然资源部：甘肃会宁地震次生地质灾害排查完成 - 中国网新闻中心",
@@ -4400,12 +4399,12 @@
       "id": "2026-12-21-4979cf9640844e4dece0",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T14:16:18Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T05:16:54Z",
       "latest_published_at": "2026-12-21T08:51:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-21-442394d547fc2fdd0776": {
       "title": "AI poses harder-to-predict risks for insurers in 2027 - Reuters",
@@ -4480,13 +4479,13 @@
       "id": "2026-12-21-442394d547fc2fdd0776",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T15:16:27Z",
-      "last_ranked_at": "2026-12-22T01:31:29Z",
+      "last_ranked_at": "2026-12-22T01:46:23Z",
       "first_published_at": "2026-12-21T13:05:06Z",
       "latest_published_at": "2026-12-21T16:47:53Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     }
   },
-  "updated_at": "2026-12-22T01:31:29Z"
+  "updated_at": "2026-12-22T01:46:23Z"
 }
