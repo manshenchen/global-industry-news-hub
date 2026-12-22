@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T21:11:13Z",
       "total_article_count": 17,
@@ -404,12 +404,12 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:23:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 9
     },
     "2026-12-22-f9b0cf4791f106dc0c2c": {
       "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - WRAL",
@@ -484,12 +484,12 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 10
     },
     "2026-12-22-c6fbd6808a1971e3be82": {
       "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
@@ -693,27 +693,40 @@
       "rank": 20
     },
     "2026-12-22-0a5836739570944ec95e": {
-      "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收 - 央广网",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yR3lEOFZETTdmbkYwb0NOaUhvTUhfb29lNDhmQzVRX0l3VTBUSmdEM1BkZmpuV2ZUU1Etb3hFZFJKU0lYeUt5WmpmTUViRHhoY0NpV1I4bTlxa3lhUVBFcTcxY2lsZUlPV3ktZC1qZmdwWWwySWc?oc=5",
-      "summary": "美“星舰”V3版新型助推器首次被发射塔捕获回收 央广网 美“星舰”再次尝试发射塔捕获回收助推器和飞船 凤凰网 星舰第16次试飞：第三代超级重型助推器首次被捕获回收，明天将再次冲击“一塔双捕” ThePaper.cn SpaceX因天气和发射台故障推迟星舰飞行，马斯克称推迟是“明智之举” 新浪财经_金融信息服务商 发射台出现推进剂泄漏，美“星舰”第16次试飞推迟 观察者网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "央广网",
-      "publisher_url": "https://www.cnr.cn",
+      "title": "美“星舰”实施第16次试飞，新型助推器首次被发射塔捕获回收 - 观察者网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TdTJ4VHBsMjRIRGlwMkktUW1saG9lcEYyUW5zNVpHUnM2NWF5WVJXQTJLR2QzZk1STTc4bF95R1JHQjhpOWZ0MEZ4NDFzNzRaRVhONkI5YWJKdlpWRkNRdnIwU2l3RzVvTjhZRTBlb1UydW8?oc=5",
+      "summary": "美“星舰”实施第16次试飞，新型助推器首次被发射塔捕获回收 观察者网 美“星舰”再次尝试发射塔捕获回收助推器和飞船 凤凰网 倒计时停在21 分钟，星舰第16 飞因泄漏能否明早再战？|SpaceX|马斯克|星舰_新浪新闻 手机新浪网 SpaceX星舰再战“双回收” 搜狐网 发射台出现推进剂泄漏，美“星舰”第16次试飞推迟 观察者网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "观察者网",
+      "publisher_url": "https://www.guancha.cn",
       "country": "CN",
-      "published_at": "2026-12-22T00:26:30Z",
+      "published_at": "2026-12-22T00:45:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "人民网",
         "同花顺财经",
         "央广网",
         "新华网",
-        "新华网客户端"
+        "新华网客户端",
+        "观察者网"
       ],
       "articles": [
+        {
+          "title": "美“星舰”实施第16次试飞，新型助推器首次被发射塔捕获回收 - 观察者网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TdTJ4VHBsMjRIRGlwMkktUW1saG9lcEYyUW5zNVpHUnM2NWF5WVJXQTJLR2QzZk1STTc4bF95R1JHQjhpOWZ0MEZ4NDFzNzRaRVhONkI5YWJKdlpWRkNRdnIwU2l3RzVvTjhZRTBlb1UydW8?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.guancha.cn",
+          "published_at": "2026-12-22T00:45:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "观察者网"
+        },
         {
           "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收 - 央广网",
           "t": "",
@@ -778,12 +791,12 @@
       "id": "2026-12-22-0a5836739570944ec95e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T23:46:32Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T22:54:47Z",
-      "latest_published_at": "2026-12-22T00:26:30Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 7
+      "latest_published_at": "2026-12-22T00:45:00Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     "2026-12-22-93dcacc719133dff1314": {
       "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WGME",
@@ -1040,7 +1053,7 @@
       "id": "2026-12-22-93dcacc719133dff1314",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-22T00:23:14Z",
       "latest_published_at": "2026-12-22T01:46:39Z",
       "total_article_count": 18,
@@ -1107,12 +1120,12 @@
       "id": "2026-12-22-5c97d17b04c11c819d75",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T23:32:00Z",
       "latest_published_at": "2026-12-21T23:32:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-22-c76c6987103059e4324b": {
       "title": "习近平听取李家超述职报告 - 中国共产党新闻网",
@@ -1321,12 +1334,12 @@
       "id": "2026-12-22-d549001b8e81ada6886d",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T01:48:33Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T22:35:00Z",
       "latest_published_at": "2026-12-21T22:57:17Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-22-94960bf459ff26d9675f": {
       "title": "国际油价21日微涨 布油涨0.66% - 搜狐网",
@@ -1388,12 +1401,12 @@
       "id": "2026-12-22-94960bf459ff26d9675f",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T02:01:39Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T20:19:29Z",
       "latest_published_at": "2026-12-21T23:00:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-22-bcd750dcbe90d193f449": {
       "title": "我国消费品品种总量超2.6亿 - 中国共产党新闻网",
@@ -1455,12 +1468,12 @@
       "id": "2026-12-22-bcd750dcbe90d193f449",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T02:16:46Z",
-      "last_ranked_at": "2026-12-22T03:01:31Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T22:09:06Z",
       "latest_published_at": "2026-12-22T00:49:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-22-4d5a17d5939d13a24087": {
       "title": "王毅会见土库曼斯坦副外长库尔班诺夫 - 人民网",
@@ -1522,7 +1535,7 @@
       "id": "2026-12-22-4d5a17d5939d13a24087",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T02:31:17Z",
-      "last_ranked_at": "2026-12-22T02:31:17Z",
+      "last_ranked_at": "2026-12-22T03:16:09Z",
       "first_published_at": "2026-12-21T09:35:00Z",
       "latest_published_at": "2026-12-21T22:25:00Z",
       "total_article_count": 3,
@@ -1530,5 +1543,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-22T03:01:31Z"
+  "updated_at": "2026-12-22T03:16:09Z"
 }
