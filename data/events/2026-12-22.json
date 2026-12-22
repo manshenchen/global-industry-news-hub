@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T21:11:13Z",
       "total_article_count": 17,
@@ -404,12 +404,12 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:23:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-22-f9b0cf4791f106dc0c2c": {
       "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - WRAL",
@@ -484,12 +484,12 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-22-c6fbd6808a1971e3be82": {
       "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
@@ -644,7 +644,7 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T13:14:20Z",
       "latest_published_at": "2026-12-22T02:37:00Z",
       "total_article_count": 5,
@@ -830,7 +830,7 @@
       "id": "2026-12-22-0a5836739570944ec95e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T23:46:32Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T22:54:47Z",
       "latest_published_at": "2026-12-22T01:29:00Z",
       "total_article_count": 7,
@@ -1131,7 +1131,7 @@
       "id": "2026-12-22-93dcacc719133dff1314",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T00:23:14Z",
       "latest_published_at": "2026-12-22T07:59:29Z",
       "total_article_count": 21,
@@ -1423,8 +1423,8 @@
       "title": "国际油价12月21日微涨 - 中国能源新闻网",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85SGd2TnYwSFVyWkJEVkpNMU5fVU91eEZjU3RsV0VISW1ZUVR2OUxpR2ZwVkV3UHQ2ZFRIU25NdXUyUDVvOXRmQldPaF9JOGc3bnhWUHBVX3g3UEhRWHBMeExKQlNtRHRrUGpNNm1B?oc=5",
       "summary": "国际油价12月21日微涨 中国能源新闻网 金价、银价跌了，油价上涨 搜狐网 中东航运告急！伊朗加大袭击力度，布油突破90美元_期市动态 中金在线 布伦特原油期货开盘上涨0.7% 东方财富 国际油价集体收涨，美油主力合约涨1.39% 手机网易网",
-      "source": "Google News 财经",
-      "category": "财经",
+      "source": "Google News 中文",
+      "category": "头条",
       "publisher": "中国能源新闻网",
       "publisher_url": "https://www.cpnn.com.cn",
       "country": "CN",
@@ -1445,12 +1445,12 @@
           "title": "国际油价12月21日微涨 - 中国能源新闻网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85SGd2TnYwSFVyWkJEVkpNMU5fVU91eEZjU3RsV0VISW1ZUVR2OUxpR2ZwVkV3UHQ2ZFRIU25NdXUyUDVvOXRmQldPaF9JOGc3bnhWUHBVX3g3UEhRWHBMeExKQlNtRHRrUGpNNm1B?oc=5",
-          "source": "Google News 财经",
+          "source": "Google News 中文",
           "publisher_url": "https://www.cpnn.com.cn",
           "published_at": "2026-12-22T05:59:47Z",
           "lang": "zh",
           "country": "CN",
-          "category": "财经",
+          "category": "头条",
           "publisher": "中国能源新闻网"
         },
         {
@@ -1505,7 +1505,7 @@
       "id": "2026-12-22-94960bf459ff26d9675f",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T02:01:39Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T20:19:29Z",
       "latest_published_at": "2026-12-22T05:59:47Z",
       "total_article_count": 5,
@@ -1732,7 +1732,7 @@
       "id": "2026-12-22-1a3af44023655f5834ef",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T03:31:32Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T01:00:33Z",
       "latest_published_at": "2026-12-22T02:16:00Z",
       "total_article_count": 5,
@@ -1825,7 +1825,7 @@
       "id": "2026-12-22-8b71c9f02bd6454947ed",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T03:46:21Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T01:01:00Z",
       "latest_published_at": "2026-12-22T04:02:00Z",
       "total_article_count": 5,
@@ -1917,12 +1917,12 @@
       "id": "2026-12-22-2cd6f9099cdd79a0aab6",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T04:16:25Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T21:08:37Z",
       "latest_published_at": "2026-12-22T01:10:16Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     "2026-12-22-2aa1676c6d38ce749fe8": {
       "title": "苏丹西南部无人机袭击死亡人数升至43人 - 搜狐网",
@@ -2131,12 +2131,12 @@
       "id": "2026-12-22-40f0ce8af3bf4e19986e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T05:46:18Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T02:02:01Z",
       "latest_published_at": "2026-12-22T02:58:17Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-22-413a3f476adfff3342b3": {
       "title": "2027年产品质量国家监督抽查计划公开征求意见 - 求是",
@@ -2332,7 +2332,7 @@
       "id": "2026-12-22-b26244c59123a4928a0c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T07:31:35Z",
-      "last_ranked_at": "2026-12-22T10:31:26Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T13:33:45Z",
       "latest_published_at": "2026-12-22T07:20:12Z",
       "total_article_count": 3,
@@ -2412,12 +2412,12 @@
       "id": "2026-12-22-64bdf30c927563d05fb0",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T07:31:35Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T01:08:00Z",
       "latest_published_at": "2026-12-22T07:05:43Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-22-372e9b97308fe94ced42": {
       "title": "聚焦扩大优质铁水联运服务供给 多部门作出部署 - 中国一带一路网",
@@ -2584,7 +2584,7 @@
       "id": "2026-12-22-cfcd4875156245edb00b",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T08:16:26Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-21T09:37:50Z",
       "latest_published_at": "2026-12-22T07:05:00Z",
       "total_article_count": 6,
@@ -2664,12 +2664,12 @@
       "id": "2026-12-22-5ca23bbe45e1b3bddd7e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T09:46:21Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T00:24:39Z",
       "latest_published_at": "2026-12-22T02:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     "2026-12-22-44924ff6b68125db38ee": {
       "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress - WRAL",
@@ -2744,12 +2744,12 @@
       "id": "2026-12-22-44924ff6b68125db38ee",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T10:01:40Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T09:16:59Z",
       "latest_published_at": "2026-12-22T09:22:19Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-22-7885c86e8f3363aa3bb7": {
       "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题 - Joins.com",
@@ -2811,12 +2811,12 @@
       "id": "2026-12-22-7885c86e8f3363aa3bb7",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T10:16:25Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T00:47:07Z",
       "latest_published_at": "2026-12-22T07:47:40Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 18
     },
     "2026-12-22-da97468dc32095502472": {
       "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - AOL.com",
@@ -2878,13 +2878,80 @@
       "id": "2026-12-22-da97468dc32095502472",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T10:46:24Z",
-      "last_ranked_at": "2026-12-22T11:01:53Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
       "first_published_at": "2026-12-22T09:51:02Z",
       "latest_published_at": "2026-12-22T10:11:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
+    },
+    "2026-12-22-2585ee903b444d12de3f": {
+      "title": "中国—中亚外长第七次会晤，外交部介绍有关情况 - 北京日报",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2J6dHQwR2RtOWJud0JrUjlLcGFTaC1WTHNJaW9scXJ2amJIWG5tWlBKa050Mk5sVkY4ckRvZHJ0UmRjbzRsbVkwZWVkU2h6UGN3ZnNiMkVuemdhdGtWRzdnRS1VV0IzMEVrOHBBRlpVUllOVWxfbm5teGxjc29ka3JybVY5Z0RGQkRDcWNRSFV3Y040bzMtM2QwdDV3MVdkY1ZxbjFnLUxYM1hXd1E?oc=5",
+      "summary": "中国—中亚外长第七次会晤，外交部介绍有关情况 北京日报 外交部：中俄都支持对方同中亚国家开展友好互利合作 手机新浪网 王毅分别会见乌兹别克斯坦、哈萨克斯坦、吉尔吉斯斯坦外长 人民日报 全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶 搜狐网 中共中央政治局委员、外交部长王毅会见哈萨克斯坦外长，哈方：始终坚定不移恪守一个中国原则，坚定支持中方维护核心利益 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "北京日报",
+      "publisher_url": "https://mobile.bjd.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-22T07:39:23Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "北京日报",
+        "每日经济新闻",
+        "财联社"
+      ],
+      "articles": [
+        {
+          "title": "中国—中亚外长第七次会晤，外交部介绍有关情况 - 北京日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2J6dHQwR2RtOWJud0JrUjlLcGFTaC1WTHNJaW9scXJ2amJIWG5tWlBKa050Mk5sVkY4ckRvZHJ0UmRjbzRsbVkwZWVkU2h6UGN3ZnNiMkVuemdhdGtWRzdnRS1VV0IzMEVrOHBBRlpVUllOVWxfbm5teGxjc29ka3JybVY5Z0RGQkRDcWNRSFV3Y040bzMtM2QwdDV3MVdkY1ZxbjFnLUxYM1hXd1E?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://mobile.bjd.com.cn",
+          "published_at": "2026-12-22T07:39:23Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "北京日报"
+        },
+        {
+          "title": "中国—中亚外长第七次会晤 外交部介绍有关情况 - 每日经济新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lSlFjYXpWR0FxNE9hSy1GTXRPVmhBbU1CYWVqcm1jZEVzSW41ZU5UVWNNTURUQWFNZjIyWml5S2tEbVpfdldtRDJUSndUWDJfc0s4Y3pZUGNqMWlnTHp4MWpmTU1kZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.nbd.com.cn",
+          "published_at": "2026-12-22T07:34:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "每日经济新闻"
+        },
+        {
+          "title": "15:30:19【中国—中亚外长第七次会晤 外交部介绍有关情况】 - 财联社",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4Sk9ORTR1dmc4aU1IbW9TY05PTFRnektPb0pBR0J2R09OYjBWVTN1OFhlbFVMSGRxM0VZb1BYRWFOblg5eXVxdQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cls.cn",
+          "published_at": "2026-12-22T07:30:19Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "财联社"
+        }
+      ],
+      "id": "2026-12-22-2585ee903b444d12de3f",
+      "detail_path": "data/events/2026-12-22.json",
+      "first_seen_at": "2026-12-22T11:16:32Z",
+      "last_ranked_at": "2026-12-22T11:16:32Z",
+      "first_published_at": "2026-12-22T07:30:19Z",
+      "latest_published_at": "2026-12-22T07:39:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 19
     }
   },
-  "updated_at": "2026-12-22T11:01:53Z"
+  "updated_at": "2026-12-22T11:16:32Z"
 }
