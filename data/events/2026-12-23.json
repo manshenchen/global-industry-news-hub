@@ -142,7 +142,7 @@
       "id": "2026-12-23-2237bc5c0edf039a184a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:01:33Z",
-      "last_ranked_at": "2026-12-22T18:01:39Z",
+      "last_ranked_at": "2026-12-22T18:16:47Z",
       "first_published_at": "2026-12-22T14:39:11Z",
       "latest_published_at": "2026-12-22T14:51:07Z",
       "total_article_count": 4,
@@ -276,33 +276,46 @@
       "id": "2026-12-23-40a2cbcae2ec00ad57a7",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:46:41Z",
-      "last_ranked_at": "2026-12-22T18:01:39Z",
+      "last_ranked_at": "2026-12-22T18:16:47Z",
       "first_published_at": "2026-12-22T16:54:22Z",
       "latest_published_at": "2026-12-22T16:54:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-23-3d68feccc26110e62fe4": {
-      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - WTVG",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYVd5b3o3bzdDbDlUTVl3Tng1Sm1SUm9Ja2JQdDNjaGhEUkxHWGtLcFpTc3lzeXBSY0UtcE9kVDJ1c3lPdkllQUdWZEpUdkNwU2djUl9xUEhQdktMMlZDQTV1SXowY2tQZmphb2Fhck5mMmpNXzBNT1JhT0JPT094aXVCTHJLR1ZtVE5mTk9vbk9CZFlCNjlZWTVRUlRZdmRSMUlXLWdxYkxKNnp0T3d0bmwzdTRxQmYwX01xakFIWHM5dVJuMzl0R2FqMlVXekXSAc8BQVVfeXFMTWFXeW96N283Q2w5VE1Zd054NUptUlJvSWtiUHQzY2hoRFJMR1hrS3BaU3N5c3lwUmNFLXBPZFQydXN5T3ZJZUFHVmRKVHZDcFNnY1JfcVBIUHZLTDJWQ0E1dUl6MGNrUGZqYW9hYXJOZjJqTV8wTU9SYU9CT09PeGl1QkxyS0dWbVROZk5Pb25PQmRZQjY5WVk1UVJUWXZkUjFJVy1ncWJMSjZ6dE93dG5sM3U0cUJmMF9NcWpBSFhzOXVSbjM5dEdhajJVV3pF?oc=5",
-      "summary": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans WTVG",
+      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - PBS",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWFHUkhKX3A1eDZaWTgwb3FwcjJpTHR5bFdjcmlsVHM3eG5mMGdaa0lkLXA3TW84MUU1dzFwV3BiWFJVTnpBdTFFb2gyckJIYk9IYmtVMW45NnBNektzaU1LU083QXJxZ0VCZ2paQlNxaEZwa0NaUVpETU41ZkVBZnYweXUyTXV1b0poSHktRnJrVi03V3pyQ1ZyazVJeW1DTVI0Yk8tYjZpcmhoZUZKM0Y1SXhhV3QtVGViZGdqQW1oQl9peGtobQ?oc=5",
+      "summary": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans PBS",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WTVG",
-      "publisher_url": "https://www.13abc.com",
+      "publisher": "PBS",
+      "publisher_url": "https://www.pbs.org",
       "country": "US",
-      "published_at": "2026-12-22T16:22:00Z",
+      "published_at": "2026-12-22T16:38:06Z",
       "lang": "en",
-      "t": "面对AI的恐惧,特朗普专案组在新备忘录中表示将执行保护美国人的法律-WTVG.",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "面对AI的恐惧,特朗普专案组在新备忘录中表示,它将执行保护美国人的法律-PBS.",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Broadband Breakfast",
         "Daily Herald",
+        "PBS",
         "WTVG"
       ],
       "articles": [
+        {
+          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - PBS",
+          "t": "面对AI的恐惧,特朗普专案组在新备忘录中表示,它将执行保护美国人的法律-PBS.",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWFHUkhKX3A1eDZaWTgwb3FwcjJpTHR5bFdjcmlsVHM3eG5mMGdaa0lkLXA3TW84MUU1dzFwV3BiWFJVTnpBdTFFb2gyckJIYk9IYmtVMW45NnBNektzaU1LU083QXJxZ0VCZ2paQlNxaEZwa0NaUVpETU41ZkVBZnYweXUyTXV1b0poSHktRnJrVi03V3pyQ1ZyazVJeW1DTVI0Yk8tYjZpcmhoZUZKM0Y1SXhhV3QtVGViZGdqQW1oQl9peGtobQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pbs.org",
+          "published_at": "2026-12-22T16:38:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PBS"
+        },
         {
           "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - WTVG",
           "t": "面对AI的恐惧,特朗普专案组在新备忘录中表示将执行保护美国人的法律-WTVG.",
@@ -343,13 +356,13 @@
       "id": "2026-12-23-3d68feccc26110e62fe4",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T18:01:39Z",
-      "last_ranked_at": "2026-12-22T18:01:39Z",
+      "last_ranked_at": "2026-12-22T18:16:47Z",
       "first_published_at": "2026-12-22T12:32:11Z",
-      "latest_published_at": "2026-12-22T16:22:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "latest_published_at": "2026-12-22T16:38:06Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
     }
   },
-  "updated_at": "2026-12-22T18:01:39Z"
+  "updated_at": "2026-12-22T18:16:47Z"
 }
