@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
+      "last_ranked_at": "2026-12-22T01:16:16Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T15:20:24Z",
       "total_article_count": 17,
@@ -324,12 +324,12 @@
       "id": "2026-12-22-edb4e6f3adf09ff50ac8",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:16:41Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
+      "last_ranked_at": "2026-12-22T01:16:16Z",
       "first_published_at": "2026-12-21T02:23:26Z",
       "latest_published_at": "2026-12-21T18:01:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-22-98227b93a42b1e450082": {
       "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - The Globe and Mail",
@@ -404,12 +404,12 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
+      "last_ranked_at": "2026-12-22T01:16:16Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:23:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-22-f9b0cf4791f106dc0c2c": {
       "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - WRAL",
@@ -484,12 +484,12 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
+      "last_ranked_at": "2026-12-22T01:16:16Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-22-c6fbd6808a1971e3be82": {
       "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
@@ -618,7 +618,7 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
+      "last_ranked_at": "2026-12-22T01:16:16Z",
       "first_published_at": "2026-12-21T13:14:20Z",
       "latest_published_at": "2026-12-21T19:00:00Z",
       "total_article_count": 3,
@@ -778,7 +778,7 @@
       "id": "2026-12-22-0a5836739570944ec95e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T23:46:32Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
+      "last_ranked_at": "2026-12-22T01:16:16Z",
       "first_published_at": "2026-12-21T22:54:47Z",
       "latest_published_at": "2026-12-22T00:26:30Z",
       "total_article_count": 5,
@@ -786,27 +786,44 @@
       "rank": 6
     },
     "2026-12-22-93dcacc719133dff1314": {
-      "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WKRC",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZTdJRzhzV2ZTTjZXQUgwRGpaRThNMDVYVnhJb3lPa2o5U19PZ1lLRE9ialhadEJaMkVfanE1V2N2NThIRWNETHBac3RRLVBqMDZqR2V5SjFYZnU5WXZTaUZrVUg2dXJUcFp5RFJ2cEtXaU1OWGI0TnJMZW9qbTBBRGhWQlJlMHM1OUNtLUI5enZsNDlWZHhiUTFHdHh2WDRNTzU3Znh3MUxPMnd2RDJRR3N1OTVXamdtVXdxMW1xekIwWjJKZ0xQN0xBdDl6V212?oc=5",
-      "summary": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards WKRC",
+      "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - KTXS",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQejdFSXZoVHUyNEI5X2wtMS1aRkVVUVBMTlNra3p3dF9OLUFRYi1UUmJleFE5S1MxR3VmOUJUMnRnaTJ0d25qWmg5R3c3M1U2WW5WMVc5c1FLNlp3elRKWGVrQ2pQOVAyejJQNy1QVTA5M2R1anVnbFhmOW1EOWg1V3BUUDZTYWJxZzNMM3Y1R1Jwakd2Y3B4T0VDby1hWjRsNllCelVsRlFrbTJaR1hIMm9udDVXV0JpYnkwMEhKY29fTFAtYzdqc0xXMkY?oc=5",
+      "summary": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards KTXS",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WKRC",
-      "publisher_url": "https://local12.com",
+      "publisher": "KTXS",
+      "publisher_url": "https://ktxs.com",
       "country": "US",
-      "published_at": "2026-12-22T00:30:32Z",
+      "published_at": "2026-12-22T00:32:47Z",
       "lang": "en",
-      "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "随着研究人员、立法者要求采取保障措施,AI灾难的警告越来越多 -- -- KTXS",
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
+        "KATU",
         "KATV",
+        "KTXS",
         "WCTI",
+        "WGXA",
+        "WHP Harrisburg",
         "WKRC",
         "WSET",
-        "WSTM"
+        "WSTM",
+        "WXLV"
       ],
       "articles": [
+        {
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - KTXS",
+          "t": "随着研究人员、立法者要求采取保障措施,AI灾难的警告越来越多 -- -- KTXS",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQejdFSXZoVHUyNEI5X2wtMS1aRkVVUVBMTlNra3p3dF9OLUFRYi1UUmJleFE5S1MxR3VmOUJUMnRnaTJ0d25qWmg5R3c3M1U2WW5WMVc5c1FLNlp3elRKWGVrQ2pQOVAyejJQNy1QVTA5M2R1anVnbFhmOW1EOWg1V3BUUDZTYWJxZzNMM3Y1R1Jwakd2Y3B4T0VDby1hWjRsNllCelVsRlFrbTJaR1hIMm9udDVXV0JpYnkwMEhKY29fTFAtYzdqc0xXMkY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://ktxs.com",
+          "published_at": "2026-12-22T00:32:47Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KTXS"
+        },
         {
           "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WKRC",
           "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
@@ -844,6 +861,42 @@
           "publisher": "WSET"
         },
         {
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WHP Harrisburg",
+          "t": "随着研究人员、立法者呼吁采取保障措施,",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWXRibVhxUjdZZ0tkTUJMbU1fdGRUZ3hVMllEMnpWVS1Sb3pKdXRCRkRYOWZrTWxJWWZlM1FhZ0pUejZvb2FYTjNnV1NzM2FhNFREZDRUSDFoLVhJNW9CNFpqODhDWVVNLUIwZjZPRzJiVjV3UjRhbDZvT3JlSTRVcDJJOFVLT3MtMkVqYi00M2RPMVdUZWFBbFJlX2hrbk5iYk5XWVIyaTF5RHNESjVhelNVZ0w5RGJWN0Rxc29iWUtiMjhQNjFTZGpJQlFRZjA3UlNHaGZhelgxQldqQmhVTXJGUC1fZW1GN3Z4VFFMYWRxdzg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://local21news.com",
+          "published_at": "2026-12-22T00:27:17Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WHP Harrisburg"
+        },
+        {
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - KATU",
+          "t": "随着研究人员、立法者呼吁保障措施,",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN3VMOG9uVE11TEd6MTB1MzBQQU1LYllSOHBBSFRBY0VDYzR5YkpPblgxeW1lUDhnTGdZUFlFSWZPVDQzMjVjMzJMWVNzVThhMWJOSFZKZS1GSGFWcUxRUGRyLW8yZkNaa01PUDc3VmFiakM5Q3NDQkw4ekRtYnc5NWNzOWphcTRVbEVCWDQwbkFFVXRlc1c3U3lVeTM0NVlSbXdwQ05lOEdQSnE5a3lMcFVHYWFxLTRwOENRU2lqX3N6MnZlZmZ6WTNBSGdvU1dtOWdQOUdGRmllUkxONFdXVURzRWlTVHJJSnc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katu.com",
+          "published_at": "2026-12-22T00:26:29Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATU"
+        },
+        {
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WXLV",
+          "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多 -- -- WXLV",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXJNNHBEWmxLeTlKWFlfRnFqeFFhdnFNM3pnU1BISU9kdE9zLXZMYi00eGhEN1dndnVwdU40VzJMbjJlQ05ZRlpOa0NRRmw3WDFSSzdDZ05SVW1Jc2pjYXBLNzhyeDVKeGwyNWtkUkFCdVp5LVRaUFVFQ2VNcDlXVW5OTEdKWjJNd2tMclZJVXd4M0wxdTZRTjJHcTFBNG9oVnJ5M1IzeWx4c2lPZ3BXZHh4WDBRNUlGU0h3RUVlczc2d3Q1LWhJQ25JSm96QQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc45.com",
+          "published_at": "2026-12-22T00:26:13Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WXLV"
+        },
+        {
           "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WCTI",
           "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenE0UUdfRXR3STdTdnZ6VEJJV19nQWN5bm5jSlRfN3A4M2QzcGgyb2VsVURMY25ycVk4d1lidlVya2FrdHo3eWIwMkpJT3c2TFdMbE52U1NZVm9Hd3J4TjJMdWgxcHlhOExpNE9mWkVaV09TUGlZeDdCc0NGa3Z1alVpNHJNMWZKVUFIaENqVGdJTklwSFp2ZzRMNU9TMm1FTXFIeTdSV2dLZXoxajJOeHFXU3UzYTYybnMxQmJ6eDl1NVFtMERjbXFZb3dQWTg?oc=5",
@@ -866,17 +919,29 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KATV"
+        },
+        {
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WGXA",
+          "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdF9ESDJ3clQ5amF1clBZUXRKWDdPS3NzR3lsaXBtU1M2NFBJU3BGeUU3RThON20yMWFWSDlHWjBzVm9PTTVEVjNLbEJNWko5ZlZKbEVDZWxaTURsbTA5SWtNLTZIeU5XbVY3djI3empRYjZLRkkwRndycEVzVXJKaE1JaVMyaEkzbVFFVXBaRmp4V2NLYlU5elVDVXR4bjNHZFN4STgxaEVqWkM2ZWZialI3c1NZbEw0MmZCNHhkTVhiMXRNRXFFeENzYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wgxa.tv",
+          "published_at": "2026-12-22T00:23:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WGXA"
         }
       ],
       "id": "2026-12-22-93dcacc719133dff1314",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
-      "first_published_at": "2026-12-22T00:25:32Z",
-      "latest_published_at": "2026-12-22T00:30:32Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 5
+      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "first_published_at": "2026-12-22T00:23:14Z",
+      "latest_published_at": "2026-12-22T00:32:47Z",
+      "total_article_count": 10,
+      "total_source_count": 10,
+      "rank": 3
     },
     "2026-12-22-5c97d17b04c11c819d75": {
       "title": "DC-area credit union attacked 1.6 million times a day amid increase in AI-powered bank attacks - WLFI",
@@ -938,33 +1003,46 @@
       "id": "2026-12-22-5c97d17b04c11c819d75",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
+      "last_ranked_at": "2026-12-22T01:16:16Z",
       "first_published_at": "2026-12-21T23:32:00Z",
       "latest_published_at": "2026-12-21T23:32:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-22-c76c6987103059e4324b": {
-      "title": "习近平听取李家超述职报告 - 人民网",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmQnJsb05UNkt3MnR4SjdlU2ZwYTdXN1liazRMU3B6TGVoQ2EyV3M5XzhlYnBfUk54RlJOQUQ0NHNWcDdfRHdwSU9uYldJdmthS191bjNlM3FJU0pVOG84S2FocFllTU1Vbjg5eE5MZw?oc=5",
-      "summary": "习近平听取李家超述职报告 人民网 习近平听取李家超述职报告 李强蔡奇丁薛祥参加会见 光明网 戴庆成：香港特首年底述职的看点 联合早报 李家超将于12月20日至22日赴北京述职 凤凰网 习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 RFI",
+      "title": "习近平听取李家超述职报告 - 中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTFpLZEJJaFRITlVIQTk1SUFEVzhkSUZSank5YlMwUThvdU0xd0N3VVlkVWhiMlFOSXc4RU1GdDhMOFJqTkEwazFZMldDdXJVVmtpR1RQdng0eUVzb0VzbjNpZGxFN2FYNVlV?oc=5",
+      "summary": "习近平听取李家超述职报告 中国共产党新闻网 戴庆成：香港特首年底述职的看点 联合早报 李家超将于12月20日至22日赴北京述职 凤凰网 李家超、岑浩辉将来京述职 ThePaper.cn 习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 RFI",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "人民网",
-      "publisher_url": "http://politics.people.com.cn",
+      "publisher": "中国共产党新闻网",
+      "publisher_url": "https://cpc.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-21T22:25:00Z",
+      "published_at": "2026-12-22T00:49:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国共产党新闻网",
         "人民网",
+        "国家林业和草原局",
         "新华网"
       ],
       "articles": [
+        {
+          "title": "习近平听取李家超述职报告 - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTFpLZEJJaFRITlVIQTk1SUFEVzhkSUZSank5YlMwUThvdU0xd0N3VVlkVWhiMlFOSXc4RU1GdDhMOFJqTkEwazFZMldDdXJVVmtpR1RQdng0eUVzb0VzbjNpZGxFN2FYNVlV?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://cpc.people.com.cn",
+          "published_at": "2026-12-22T00:49:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国共产党新闻网"
+        },
         {
           "title": "习近平听取李家超述职报告 - 人民网",
           "t": "",
@@ -978,16 +1056,16 @@
           "publisher": "人民网"
         },
         {
-          "title": "习近平听取李家超述职报告 - 中国共产党新闻网",
+          "title": "习近平听取李家超、岑浩辉述职报告 - 国家林业和草原局",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tV1dqN2VfalhXWkN5N2FhNHRoNTRxTGRXSUlUWWdsa0JIVUpyQXl2YTNFVWlhQktFVXp6SGN6X1Y5U1ZwSWZKaWRCejUyTTJtanpYSlFaWG9QMWJ3OGNSVXUwb2hCYVhtZmc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lNUNIdHVKbU0xVGxPbjN2Wk14dmpmazhyanRka3lldVJCQWk3SjFEQXc3RjFXTFo1ZkgzV3lNVlJ4djdaMlJPeFVuZElqZFd0eE1ZNzRFTHpRNWxBd1J6MU5wVl84RnRVYUdj?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "http://cpc.people.com.cn",
-          "published_at": "2026-12-21T10:30:00Z",
+          "publisher_url": "https://www.forestry.gov.cn",
+          "published_at": "2026-12-21T11:19:45Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
-          "publisher": "中国共产党新闻网"
+          "publisher": "国家林业和草原局"
         },
         {
           "title": "习近平听取李家超述职报告 - 新华网",
@@ -1005,13 +1083,13 @@
       "id": "2026-12-22-c76c6987103059e4324b",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:01:31Z",
+      "last_ranked_at": "2026-12-22T01:16:16Z",
       "first_published_at": "2026-12-21T10:26:14Z",
-      "latest_published_at": "2026-12-21T22:25:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "latest_published_at": "2026-12-22T00:49:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-22T01:01:31Z"
+  "updated_at": "2026-12-22T01:16:16Z"
 }
