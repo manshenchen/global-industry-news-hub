@@ -2019,17 +2019,15 @@
       "published_at": "2026-12-21T17:24:41Z",
       "lang": "en",
       "t": "OpenAI说,它切断了一个实验性的AI模型,它优先考虑自选目标——NBC湾区.",
-      "source_count": 11,
-      "article_count": 11,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "12News",
         "13newsnow.com",
         "13WMAZ",
         "ABC10",
-        "Daily Herald",
         "kiiitv.com",
         "NBC Bay Area",
-        "Reading Eagle",
         "weareiowa.com",
         "WUSA9",
         "WWLTV.com"
@@ -2339,12 +2337,12 @@
       "id": "2026-12-21-b81af66d822cf39720f7",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:16:25Z",
-      "last_ranked_at": "2026-12-22T14:16:43Z",
+      "last_ranked_at": "2026-12-22T14:31:46Z",
       "first_published_at": "2026-12-21T03:57:04Z",
       "latest_published_at": "2026-12-21T17:24:41Z",
       "total_article_count": 25,
       "total_source_count": 25,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-21-d16116eb7dded4ff4737": {
       "title": "北京首个人工智能安全产业园开园 打造人工智能安全技术创新高地 - 国际科技创新中心",
@@ -4479,5 +4477,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-22T14:16:43Z"
+  "updated_at": "2026-12-22T14:31:46Z"
 }
