@@ -81,9 +81,10 @@
       "published_at": "2026-12-22T14:51:07Z",
       "lang": "en",
       "t": "从苹果第一电脑到AI的未来:丹尼尔·科特克加入卡切莫奈AI咨询委员会 - 诺克斯维尔新闻哨兵",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "IndyStar",
         "Knoxville News Sentinel",
         "Tallahassee Democrat",
         "The Tennessean"
@@ -100,6 +101,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Knoxville News Sentinel"
+        },
+        {
+          "title": "From Apple's First Computers to the Future of AI: Daniel Kottke Joins CacheMonai AI Advisory Board - IndyStar",
+          "t": "从Apple's First Computers到AI的未来:丹尼尔·克特克加入CacheMonai AI顾问委员会-IndyStar",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYzBRMEZRLTExTksyZFE4VVBNSFc0eldhdi1mZmgwSDNFTVNpV2EtUWV6NzQxcGRNQXpYUXd3ZGtkS0hrZGI4MlF3WEpiWHJqMWtvVTdpVjRyYURaaXRoWmRiRGtVMVBDX2c0WlRJZTBmcWxDVVk4OTV0N3R4OGM2dW8yNzc0NlBydGpaTV9hZEFHVEV0VWNxZFd0bXhWRjhGRUNlcEpWeWxSOFEwTzAxMkFaSk5ONjA5a280NVNvTURORVUzeHlkLUlfMmVTVTdFYnlzWVBEaTZMZEozdGxCZ3k5dw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.indystar.com",
+          "published_at": "2026-12-22T14:48:09Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IndyStar"
         },
         {
           "title": "From Apple's First Computers to the Future of AI: Daniel Kottke Joins CacheMonai AI Advisory Board - The Tennessean",
@@ -129,12 +142,12 @@
       "id": "2026-12-23-2237bc5c0edf039a184a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:01:33Z",
-      "last_ranked_at": "2026-12-22T17:31:36Z",
+      "last_ranked_at": "2026-12-22T18:01:39Z",
       "first_published_at": "2026-12-22T14:39:11Z",
       "latest_published_at": "2026-12-22T14:51:07Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
     },
     "2026-12-23-2b2f5083dedf5932621a": {
       "title": "Peer To Peer Network (OTC:PTOP) Expands Recurring Revenue Model with Launch of AI-Powered MOBICARD(TM) Premium at $9.99 Per Month - The Detroit News",
@@ -196,12 +209,12 @@
       "id": "2026-12-23-2b2f5083dedf5932621a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:16:28Z",
-      "last_ranked_at": "2026-12-22T17:46:41Z",
+      "last_ranked_at": "2026-12-22T18:01:39Z",
       "first_published_at": "2026-12-22T15:00:00Z",
       "latest_published_at": "2026-12-22T15:22:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-23-40a2cbcae2ec00ad57a7": {
       "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks - KTVH",
@@ -263,13 +276,80 @@
       "id": "2026-12-23-40a2cbcae2ec00ad57a7",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:46:41Z",
-      "last_ranked_at": "2026-12-22T17:46:41Z",
+      "last_ranked_at": "2026-12-22T18:01:39Z",
       "first_published_at": "2026-12-22T16:54:22Z",
       "latest_published_at": "2026-12-22T16:54:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
+    },
+    "2026-12-23-3d68feccc26110e62fe4": {
+      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - WTVG",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYVd5b3o3bzdDbDlUTVl3Tng1Sm1SUm9Ja2JQdDNjaGhEUkxHWGtLcFpTc3lzeXBSY0UtcE9kVDJ1c3lPdkllQUdWZEpUdkNwU2djUl9xUEhQdktMMlZDQTV1SXowY2tQZmphb2Fhck5mMmpNXzBNT1JhT0JPT094aXVCTHJLR1ZtVE5mTk9vbk9CZFlCNjlZWTVRUlRZdmRSMUlXLWdxYkxKNnp0T3d0bmwzdTRxQmYwX01xakFIWHM5dVJuMzl0R2FqMlVXekXSAc8BQVVfeXFMTWFXeW96N283Q2w5VE1Zd054NUptUlJvSWtiUHQzY2hoRFJMR1hrS3BaU3N5c3lwUmNFLXBPZFQydXN5T3ZJZUFHVmRKVHZDcFNnY1JfcVBIUHZLTDJWQ0E1dUl6MGNrUGZqYW9hYXJOZjJqTV8wTU9SYU9CT09PeGl1QkxyS0dWbVROZk5Pb25PQmRZQjY5WVk1UVJUWXZkUjFJVy1ncWJMSjZ6dE93dG5sM3U0cUJmMF9NcWpBSFhzOXVSbjM5dEdhajJVV3pF?oc=5",
+      "summary": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans WTVG",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WTVG",
+      "publisher_url": "https://www.13abc.com",
+      "country": "US",
+      "published_at": "2026-12-22T16:22:00Z",
+      "lang": "en",
+      "t": "面对AI的恐惧,特朗普专案组在新备忘录中表示将执行保护美国人的法律-WTVG.",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Broadband Breakfast",
+        "Daily Herald",
+        "WTVG"
+      ],
+      "articles": [
+        {
+          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - WTVG",
+          "t": "面对AI的恐惧,特朗普专案组在新备忘录中表示将执行保护美国人的法律-WTVG.",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYVd5b3o3bzdDbDlUTVl3Tng1Sm1SUm9Ja2JQdDNjaGhEUkxHWGtLcFpTc3lzeXBSY0UtcE9kVDJ1c3lPdkllQUdWZEpUdkNwU2djUl9xUEhQdktMMlZDQTV1SXowY2tQZmphb2Fhck5mMmpNXzBNT1JhT0JPT094aXVCTHJLR1ZtVE5mTk9vbk9CZFlCNjlZWTVRUlRZdmRSMUlXLWdxYkxKNnp0T3d0bmwzdTRxQmYwX01xakFIWHM5dVJuMzl0R2FqMlVXekXSAc8BQVVfeXFMTWFXeW96N283Q2w5VE1Zd054NUptUlJvSWtiUHQzY2hoRFJMR1hrS3BaU3N5c3lwUmNFLXBPZFQydXN5T3ZJZUFHVmRKVHZDcFNnY1JfcVBIUHZLTDJWQ0E1dUl6MGNrUGZqYW9hYXJOZjJqTV8wTU9SYU9CT09PeGl1QkxyS0dWbVROZk5Pb25PQmRZQjY5WVk1UVJUWXZkUjFJVy1ncWJMSjZ6dE93dG5sM3U0cUJmMF9NcWpBSFhzOXVSbjM5dEdhajJVV3pF?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.13abc.com",
+          "published_at": "2026-12-22T16:22:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTVG"
+        },
+        {
+          "title": "Facing AI Fears, Trump Task Force Says in New Memo It Will Enforce Laws to Protect Americans - Broadband Breakfast",
+          "t": "面对AI恐惧,特朗普专案组在新备忘录中表示,它将执行保护美国人的法律——宽带早餐",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYkhZV0QwdjIyRUQxSG54QUhvM0hzRW9teTdaVS1UeFY3R3p6UGpVVFRDZnJROVRDU3UzRVZ1VXF6a2xkZmI3SjQ2Y3pUcVVodVNILTVxMEZGOTEtZ0dFbDl4Vm9jSHpJSzh1Q2Vwd0lLNkppdF9OQXpsc2ZwRHFUVzYwaEt6UGV2T3NfN2pHNFVKQUh2eXJKNGdfdUVUNXBjS2RTUy1mUWZkUE5la2Zxc0U4SUgxeXhFVWVZRktadTg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://broadbandbreakfast.com",
+          "published_at": "2026-12-22T14:43:34Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Broadband Breakfast"
+        },
+        {
+          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - Daily Herald",
+          "t": "面对AI的恐惧,特朗普专案组在新备忘录中表示,它将执行保护美国人的法律——每日先驱报.",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IRzRsUDNZQlNXTXM4R3ZDR2lZMm0yQW9UVnd5RU9SVXkwdEZpdFJhT1BOSFk4MjlPNjhobmFiaVVqcWxKRzNtdDh2NU4tRzF0bDJMRW9DQm9tMTQ1NERqZjZYblhFNHFYMjRsZ1EtWGtkaXhOXzk1bQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dailyherald.com",
+          "published_at": "2026-12-22T12:32:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Daily Herald"
+        }
+      ],
+      "id": "2026-12-23-3d68feccc26110e62fe4",
+      "detail_path": "data/events/2026-12-23.json",
+      "first_seen_at": "2026-12-22T18:01:39Z",
+      "last_ranked_at": "2026-12-22T18:01:39Z",
+      "first_published_at": "2026-12-22T12:32:11Z",
+      "latest_published_at": "2026-12-22T16:22:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-22T17:46:41Z"
+  "updated_at": "2026-12-22T18:01:39Z"
 }
