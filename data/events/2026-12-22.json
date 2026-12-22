@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T15:20:24Z",
       "total_article_count": 17,
@@ -324,7 +324,7 @@
       "id": "2026-12-22-edb4e6f3adf09ff50ac8",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:16:41Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-21T02:23:26Z",
       "latest_published_at": "2026-12-21T18:01:27Z",
       "total_article_count": 4,
@@ -404,7 +404,7 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:23:59Z",
       "total_article_count": 4,
@@ -484,7 +484,7 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
@@ -618,7 +618,7 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-21T13:14:20Z",
       "latest_published_at": "2026-12-21T19:00:00Z",
       "total_article_count": 3,
@@ -766,24 +766,24 @@
           "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收 - 新华网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82NnRiZS1FMWVBSDlxdzk5WGJiSmdJZTlyaGhqTXg2eEREUC1mQUhzOF95U2FYN2xuaXIzcGI2ZmNQdjZWNHluWlRIZXFXU1d4VDN5dV9xd0tqZ0lJS2d0V2tHclhlOWgtMHEzel9kN2o3d3pqbHU1Ykx6bmJqdw?oc=5",
-          "source": "Google News 财经",
+          "source": "Google News 中文",
           "publisher_url": "http://www.news.cn",
           "published_at": "2026-12-21T22:54:47Z",
           "lang": "zh",
           "country": "CN",
-          "category": "财经",
+          "category": "头条",
           "publisher": "新华网"
         }
       ],
       "id": "2026-12-22-0a5836739570944ec95e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T23:46:32Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-21T22:54:47Z",
       "latest_published_at": "2026-12-22T00:26:30Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-22-93dcacc719133dff1314": {
       "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - KTXS",
@@ -797,8 +797,8 @@
       "published_at": "2026-12-22T00:32:47Z",
       "lang": "en",
       "t": "随着研究人员、立法者要求采取保障措施,AI灾难的警告越来越多 -- -- KTXS",
-      "source_count": 10,
-      "article_count": 10,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "KATU",
         "KATV",
@@ -809,6 +809,7 @@
         "WKRC",
         "WSET",
         "WSTM",
+        "WSYX",
         "WXLV"
       ],
       "articles": [
@@ -921,6 +922,18 @@
           "publisher": "KATV"
         },
         {
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WSYX",
+          "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多 -- -- WSYX",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY2lGS09IWDVpcE1GcHdGRGFvcVVGMWd0bm1XWmRoenlBbDBnRnNLaTdiUjBNeE5XUmhLSEhzQm85S1RCMjllcE1rekl3RXFPQS1pQ1I1RnNTUXlNMnhOaDV3QzlaWHN2aWJSMExlOW4tQXNEQnd1VUcza09XQi1yXzk0YV9YalVaMUVxZHEyNk5DWlJYUjlzbjV2Rkpob0J3bFB6ZWMwMDVVTnd2TkxkMF94RzgtSEszeUFsYmNxR3BLZUd4Vk9PNWJhLUF2dkNfUlJVVGJzSHprTUw4RXlablhqcEEwcmJlWDQ0RUNjY1U3b1VBdm1z?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc6onyourside.com",
+          "published_at": "2026-12-22T00:25:19Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSYX"
+        },
+        {
           "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WGXA",
           "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdF9ESDJ3clQ5amF1clBZUXRKWDdPS3NzR3lsaXBtU1M2NFBJU3BGeUU3RThON20yMWFWSDlHWjBzVm9PTTVEVjNLbEJNWko5ZlZKbEVDZWxaTURsbTA5SWtNLTZIeU5XbVY3djI3empRYjZLRkkwRndycEVzVXJKaE1JaVMyaEkzbVFFVXBaRmp4V2NLYlU5elVDVXR4bjNHZFN4STgxaEVqWkM2ZWZialI3c1NZbEw0MmZCNHhkTVhiMXRNRXFFeENzYw?oc=5",
@@ -936,11 +949,11 @@
       "id": "2026-12-22-93dcacc719133dff1314",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-22T00:23:14Z",
       "latest_published_at": "2026-12-22T00:32:47Z",
-      "total_article_count": 10,
-      "total_source_count": 10,
+      "total_article_count": 11,
+      "total_source_count": 11,
       "rank": 3
     },
     "2026-12-22-5c97d17b04c11c819d75": {
@@ -1003,7 +1016,7 @@
       "id": "2026-12-22-5c97d17b04c11c819d75",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-21T23:32:00Z",
       "latest_published_at": "2026-12-21T23:32:00Z",
       "total_article_count": 3,
@@ -1013,7 +1026,7 @@
     "2026-12-22-c76c6987103059e4324b": {
       "title": "习近平听取李家超述职报告 - 中国共产党新闻网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTFpLZEJJaFRITlVIQTk1SUFEVzhkSUZSank5YlMwUThvdU0xd0N3VVlkVWhiMlFOSXc4RU1GdDhMOFJqTkEwazFZMldDdXJVVmtpR1RQdng0eUVzb0VzbjNpZGxFN2FYNVlV?oc=5",
-      "summary": "习近平听取李家超述职报告 中国共产党新闻网 戴庆成：香港特首年底述职的看点 联合早报 李家超将于12月20日至22日赴北京述职 凤凰网 李家超、岑浩辉将来京述职 ThePaper.cn 习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 RFI",
+      "summary": "习近平听取李家超述职报告 中国共产党新闻网 习近平肯定李家超工作 要求保持香港大局稳定增强新动能 联合早报 李家超将于12月20日至22日赴北京述职 凤凰网 习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 RFI 李家超在北京述职：安定局面来之不易，会集中精力拼经济、谋发展、促改革、惠民生 搜狐网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国共产党新闻网",
@@ -1083,13 +1096,13 @@
       "id": "2026-12-22-c76c6987103059e4324b",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:16:16Z",
+      "last_ranked_at": "2026-12-22T01:31:29Z",
       "first_published_at": "2026-12-21T10:26:14Z",
       "latest_published_at": "2026-12-22T00:49:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     }
   },
-  "updated_at": "2026-12-22T01:16:16Z"
+  "updated_at": "2026-12-22T01:31:29Z"
 }
