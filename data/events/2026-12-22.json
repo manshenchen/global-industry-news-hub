@@ -244,12 +244,12 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T21:11:13Z",
       "total_article_count": 17,
       "total_source_count": 17,
-      "rank": 3
+      "rank": 2
     },
     "2026-12-22-edb4e6f3adf09ff50ac8": {
       "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - 6abc Philadelphia",
@@ -404,7 +404,7 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:23:59Z",
       "total_article_count": 4,
@@ -484,7 +484,7 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
@@ -631,7 +631,7 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T13:14:20Z",
       "latest_published_at": "2026-12-22T02:37:00Z",
       "total_article_count": 4,
@@ -804,7 +804,7 @@
       "id": "2026-12-22-0a5836739570944ec95e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T23:46:32Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T22:54:47Z",
       "latest_published_at": "2026-12-22T00:45:00Z",
       "total_article_count": 6,
@@ -812,19 +812,19 @@
       "rank": 5
     },
     "2026-12-22-93dcacc719133dff1314": {
-      "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WGME",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcHhwT0RUZGQtTEVZODMydlFBLVFEOUszcnFOdXZFQU5GQWctWmJiNnh1MHNRTk9MNTFnMlAtRFl4NEY1U1lwVXphQlFPcjlHTE9ON3gzdXlKbDg2cmVET3MtdnhwZmFvWmFNdFpTY3lkTjNCVzZHdkVlSFlZRWFWODV1cVp2YzI0V20zZm5rSUpadWF4bG1Fb1ZvYmhSbktqNXd2c1RTNjFFWjJXOG5rdnFLVFVPcXVlbm1nc3dyVmdnTDFyemlEYW5mb0s?oc=5",
-      "summary": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards WGME",
+      "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WPDE",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbnhXNVJSX1NNSUpEWmlJdWpTcUo5eVVQNm43MVk1TmRFVF9welFyZXZSWkRqTkJQa2RIQ1BaRnBFUFJXN1BsbHBRRGV4N2tRZnVQdWtyaGVmbGkycGtJMmZWZnRidW5CcEs5OXVqcm1WaFpmZnNkM0p5bFpGTjdzRG1UaUhvd2NaX1h1RW9TbDh2Tk9rRkVJcWg1OFVUSnF4WE5vRmUyX3owR0VsWXpBTExBSzEtend5SHVPazREUTlVWktCaEdqQnU2eEg?oc=5",
+      "summary": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards WPDE",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WGME",
-      "publisher_url": "https://wgme.com",
+      "publisher": "WPDE",
+      "publisher_url": "https://wpde.com",
       "country": "US",
-      "published_at": "2026-12-22T01:46:39Z",
+      "published_at": "2026-12-22T04:50:56Z",
       "lang": "en",
       "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
-      "source_count": 18,
-      "article_count": 18,
+      "source_count": 19,
+      "article_count": 19,
       "sources": [
         "KATU",
         "KATV",
@@ -839,6 +839,7 @@
         "WKEF",
         "WKRC",
         "WLUK",
+        "WPDE",
         "WSET",
         "WSMH",
         "WSTM",
@@ -846,6 +847,18 @@
         "WXLV"
       ],
       "articles": [
+        {
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WPDE",
+          "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbnhXNVJSX1NNSUpEWmlJdWpTcUo5eVVQNm43MVk1TmRFVF9welFyZXZSWkRqTkJQa2RIQ1BaRnBFUFJXN1BsbHBRRGV4N2tRZnVQdWtyaGVmbGkycGtJMmZWZnRidW5CcEs5OXVqcm1WaFpmZnNkM0p5bFpGTjdzRG1UaUhvd2NaX1h1RW9TbDh2Tk9rRkVJcWg1OFVUSnF4WE5vRmUyX3owR0VsWXpBTExBSzEtend5SHVPazREUTlVWktCaEdqQnU2eEg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wpde.com",
+          "published_at": "2026-12-22T04:50:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPDE"
+        },
         {
           "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WGME",
           "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
@@ -1066,11 +1079,11 @@
       "id": "2026-12-22-93dcacc719133dff1314",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-22T00:23:14Z",
-      "latest_published_at": "2026-12-22T01:46:39Z",
-      "total_article_count": 18,
-      "total_source_count": 18,
+      "latest_published_at": "2026-12-22T04:50:56Z",
+      "total_article_count": 19,
+      "total_source_count": 19,
       "rank": 1
     },
     "2026-12-22-5c97d17b04c11c819d75": {
@@ -1133,7 +1146,7 @@
       "id": "2026-12-22-5c97d17b04c11c819d75",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T04:31:35Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T23:32:00Z",
       "latest_published_at": "2026-12-21T23:32:00Z",
       "total_article_count": 3,
@@ -1440,7 +1453,7 @@
       "id": "2026-12-22-94960bf459ff26d9675f",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T02:01:39Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T20:19:29Z",
       "latest_published_at": "2026-12-22T04:45:11Z",
       "total_article_count": 5,
@@ -1507,12 +1520,12 @@
       "id": "2026-12-22-bcd750dcbe90d193f449",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T02:16:46Z",
-      "last_ranked_at": "2026-12-22T05:01:42Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T22:09:06Z",
       "latest_published_at": "2026-12-22T00:49:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-22-4d5a17d5939d13a24087": {
       "title": "王毅会见土库曼斯坦副外长库尔班诺夫 - 人民网",
@@ -1667,7 +1680,7 @@
       "id": "2026-12-22-1a3af44023655f5834ef",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T03:31:32Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-22T01:00:33Z",
       "latest_published_at": "2026-12-22T02:16:00Z",
       "total_article_count": 5,
@@ -1813,12 +1826,12 @@
       "id": "2026-12-22-2cd6f9099cdd79a0aab6",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T04:16:25Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T21:08:37Z",
       "latest_published_at": "2026-12-21T23:28:42Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-22-2aa1676c6d38ce749fe8": {
       "title": "苏丹西南部无人机袭击死亡人数升至43人 - 搜狐网",
@@ -1880,13 +1893,13 @@
       "id": "2026-12-22-2aa1676c6d38ce749fe8",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T05:16:24Z",
-      "last_ranked_at": "2026-12-22T05:16:24Z",
+      "last_ranked_at": "2026-12-22T05:31:26Z",
       "first_published_at": "2026-12-21T20:37:42Z",
       "latest_published_at": "2026-12-22T00:57:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-22T05:16:24Z"
+  "updated_at": "2026-12-22T05:31:26Z"
 }
