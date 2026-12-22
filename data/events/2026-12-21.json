@@ -2019,8 +2019,8 @@
       "published_at": "2026-12-21T17:24:41Z",
       "lang": "en",
       "t": "OpenAI说,它切断了一个实验性的AI模型,它优先考虑自选目标——NBC湾区.",
-      "source_count": 14,
-      "article_count": 14,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "12News",
         "13newsnow.com",
@@ -2028,14 +2028,11 @@
         "ABC10",
         "Daily Herald",
         "kiiitv.com",
-        "KSBW",
         "NBC Bay Area",
         "Reading Eagle",
         "weareiowa.com",
-        "WLWT",
         "WUSA9",
-        "WWLTV.com",
-        "WYFF"
+        "WWLTV.com"
       ],
       "articles": [
         {
@@ -2342,7 +2339,7 @@
       "id": "2026-12-21-b81af66d822cf39720f7",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:16:25Z",
-      "last_ranked_at": "2026-12-22T12:31:21Z",
+      "last_ranked_at": "2026-12-22T12:46:24Z",
       "first_published_at": "2026-12-21T03:57:04Z",
       "latest_published_at": "2026-12-21T17:24:41Z",
       "total_article_count": 25,
@@ -4482,5 +4479,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-22T12:31:21Z"
+  "updated_at": "2026-12-22T12:46:24Z"
 }
