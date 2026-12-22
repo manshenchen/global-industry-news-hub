@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T21:11:13Z",
       "total_article_count": 17,
@@ -404,7 +404,7 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:23:59Z",
       "total_article_count": 4,
@@ -484,7 +484,7 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
@@ -559,26 +559,39 @@
       "rank": 17
     },
     "2026-12-22-9dc1813bb7a535ee6351": {
-      "title": "AI regulations, consumer measures among new 2027 laws in Illinois - WPSD Local 6",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQVBLMWpJMXhiN2VhMGxDZjNkV3lTVDZpZF9rcmVyQnVWVWd3eUx5WFR5TkhVUlYtWF93Nmt0VHJ3OGkzT21vRzhXRU1XTW94S3k2ZXdOUGN0aXpFUjdVN0FBNDlzcVlGOTNtc1haYjJQSHRoWmRqbi1zdGV2NTV4UEZrTUllVlBzSEhWZllFVVdSOG50OWpQMVJLY052S2JPa2lJT1ZQRElsb3FNaTBGSHVlLUlfUGNpXzV5bkM1UzR0OG5jbkttdVM4dWlXcXV3czhqc2ZEUzYxbXc?oc=5",
-      "summary": "AI regulations, consumer measures among new 2027 laws in Illinois WPSD Local 6",
+      "title": "AI regulations, consumer measures among new 2027 laws - Mahomet Daily",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMFVNTUR0NnpiS3FxNTNlZl9yYnJoWjBWbEFuRFF6cHRUbExMMU5kOUt1Y1Y5cWFEczZRSmQ1bnM0NDFDdnp6U3BYbXN1VXRVcFNkTkJ5ZG5RT012ZjFhUDZORGl2aVBjNG5WaE0wQUdmQVl0eVBQXzNCanRtc1c2TVdQdzU?oc=5",
+      "summary": "AI regulations, consumer measures among new 2027 laws Mahomet Daily",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WPSD Local 6",
-      "publisher_url": "https://www.wpsdlocal6.com",
+      "publisher": "Mahomet Daily",
+      "publisher_url": "https://mahometdaily.com",
       "country": "US",
-      "published_at": "2026-12-22T02:37:00Z",
+      "published_at": "2026-12-22T12:37:52Z",
       "lang": "en",
-      "t": "大赦国际条例、伊利诺伊州2027年新法律中的消费者措施——WPSD地方6",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "大赦国际条例、2027年新法律中的消费者措施-马霍梅日报",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "IPM Newsroom",
         "KHQA",
         "KWQC",
+        "Mahomet Daily",
         "WPSD Local 6"
       ],
       "articles": [
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws - Mahomet Daily",
+          "t": "大赦国际条例、2027年新法律中的消费者措施-马霍梅日报",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMFVNTUR0NnpiS3FxNTNlZl9yYnJoWjBWbEFuRFF6cHRUbExMMU5kOUt1Y1Y5cWFEczZRSmQ1bnM0NDFDdnp6U3BYbXN1VXRVcFNkTkJ5ZG5RT012ZjFhUDZORGl2aVBjNG5WaE0wQUdmQVl0eVBQXzNCanRtc1c2TVdQdzU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://mahometdaily.com",
+          "published_at": "2026-12-22T12:37:52Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Mahomet Daily"
+        },
         {
           "title": "AI regulations, consumer measures among new 2027 laws in Illinois - WPSD Local 6",
           "t": "大赦国际条例、伊利诺伊州2027年新法律中的消费者措施——WPSD地方6",
@@ -643,12 +656,12 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-21T13:14:20Z",
-      "latest_published_at": "2026-12-22T02:37:00Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 15
+      "latest_published_at": "2026-12-22T12:37:52Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 6
     },
     "2026-12-22-db7c59c4a9ad83e277c3": {
       "title": "Cerebras Systems vs. Nebius: Here's the Artificial Intelligence Stock That's a Better Buy for 2027 - The Globe and Mail",
@@ -841,7 +854,7 @@
       "id": "2026-12-22-0a5836739570944ec95e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T23:46:32Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-21T22:54:47Z",
       "latest_published_at": "2026-12-22T06:44:10Z",
       "total_article_count": 8,
@@ -1142,7 +1155,7 @@
       "id": "2026-12-22-93dcacc719133dff1314",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T00:23:14Z",
       "latest_published_at": "2026-12-22T07:59:29Z",
       "total_article_count": 21,
@@ -1516,12 +1529,12 @@
       "id": "2026-12-22-94960bf459ff26d9675f",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T02:01:39Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-21T20:19:29Z",
       "latest_published_at": "2026-12-22T05:59:47Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-22-bcd750dcbe90d193f449": {
       "title": "我国消费品品种总量超2.6亿 - 中国共产党新闻网",
@@ -1743,17 +1756,17 @@
       "id": "2026-12-22-1a3af44023655f5834ef",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T03:31:32Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T01:00:33Z",
       "latest_published_at": "2026-12-22T02:16:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-22-8b71c9f02bd6454947ed": {
       "title": "顺丰承运！我国快递年业务量首次突破2000亿件 - 搜狐网",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVI4aDNQSG1VZmYzQkdwaHRfVG5KbmV3MkxBdjdzRXkwOWdjc2RhVWxRQ2hMZVhuU2toS3c5RTNDZ241a2NWUEg4MmpVQzc5VVhBb0Y2Mk1tcnVpLVBOcmttV0o4WjZLdXVhSlN3ZHNsOThKSS1JTmZrR0FFeXFoVHQ3Rmx2bm9HMEgtSQ?oc=5",
-      "summary": "顺丰承运！我国快递年业务量首次突破2000亿件 搜狐网 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "顺丰承运！我国快递年业务量首次突破2000亿件 搜狐网 我国快递年业务量创新高！第2000亿件快递从杭州发出 浙江新闻 2000亿件快件里的算力命题：物流网与算力网在乌兰察布交汇 搜狐网 我国快递年业务量首次突破2000亿件 中国日报网 2026年我国人均快递使用量将超145件 中华网财经",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "搜狐网",
@@ -1848,12 +1861,12 @@
       "id": "2026-12-22-8b71c9f02bd6454947ed",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T03:46:21Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T01:01:00Z",
       "latest_published_at": "2026-12-22T07:14:42Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-22-2cd6f9099cdd79a0aab6": {
       "title": "安理会向联大推荐联合国副秘书长波拉德为代理秘书长 - 光明网",
@@ -1940,12 +1953,12 @@
       "id": "2026-12-22-2cd6f9099cdd79a0aab6",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T04:16:25Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-21T21:08:37Z",
       "latest_published_at": "2026-12-22T01:10:16Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-22-2aa1676c6d38ce749fe8": {
       "title": "苏丹西南部无人机袭击死亡人数升至43人 - 搜狐网",
@@ -2154,12 +2167,12 @@
       "id": "2026-12-22-40f0ce8af3bf4e19986e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T05:46:18Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T02:02:01Z",
       "latest_published_at": "2026-12-22T02:58:17Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-22-413a3f476adfff3342b3": {
       "title": "2027年产品质量国家监督抽查计划公开征求意见 - 求是",
@@ -2435,12 +2448,12 @@
       "id": "2026-12-22-64bdf30c927563d05fb0",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T07:31:35Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T01:08:00Z",
       "latest_published_at": "2026-12-22T07:05:43Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-22-372e9b97308fe94ced42": {
       "title": "聚焦扩大优质铁水联运服务供给 多部门作出部署 - 中国一带一路网",
@@ -2607,12 +2620,12 @@
       "id": "2026-12-22-cfcd4875156245edb00b",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T08:16:26Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-21T09:37:50Z",
       "latest_published_at": "2026-12-22T07:05:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-22-5ca23bbe45e1b3bddd7e": {
       "title": "厄瓜多尔总统：许多家庭因厄尔尼诺“失去一切” - 京报网",
@@ -2687,38 +2700,51 @@
       "id": "2026-12-22-5ca23bbe45e1b3bddd7e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T09:46:21Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T00:24:39Z",
       "latest_published_at": "2026-12-22T02:47:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-22-44924ff6b68125db38ee": {
-      "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress - khbs",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZnhqTUJacEFjcy1kODFhT3h6NnZPcDBCV0ZQUzdBMUdFSzNvUlo4Z1hEMzJJVXU0cm5YX0ZiR2wxVUctVTZLMG0xbFpkZVo0M0VBUXAxRWlMb2Uzc0d5elRzTE84MXNTbWs3d09adElNUGJ6V3FXUmRrY0xJN3RGRGFzbklEQW9IZUluNzh1UngxS2JVZEE?oc=5",
-      "summary": "China warns of countermeasures if US proceeds with AI export controls passed by Congress khbs",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls - NPR",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3M3bENfVGhPaUp2WWZrbTVRcjNtOGZBa25kcE8xN0tuTVhhMm5NRXpsaXlKd3doelZOZ2FGWVB4VGVQWVlYbmRXZjJfWWVDV1pVRmlEczZiM3VBT0EwdHVrS0xkUkNXOUFJcXRnWXhYeXNiQkhFQ2N3R3pjOWNGQ3JmZ2FNME5jaGFNTUhDZHc5bFhUSjdEemRyR19XaWxlQzJQc2p2RjVCbW9QYVFmYzFrajZOZw?oc=5",
+      "summary": "China warns of countermeasures if U.S. enacts Congress' AI export controls NPR",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "khbs",
-      "publisher_url": "https://www.4029tv.com",
+      "publisher": "NPR",
+      "publisher_url": "https://www.npr.org",
       "country": "US",
-      "published_at": "2026-12-22T10:50:06Z",
+      "published_at": "2026-12-22T13:19:50Z",
       "lang": "en",
-      "t": "中国警告,如果美国实施国会通过的AI出口管制,将采取反措施。",
-      "source_count": 8,
-      "article_count": 8,
+      "t": "中国警告美国若颁布国会的AI出口管制 - NPR",
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "Bozeman Daily Chronicle",
         "Idaho State Journal",
         "khbs",
         "KSAT",
+        "NPR",
         "The Boston Globe",
         "WAPT",
         "WRAL",
         "WTOP News"
       ],
       "articles": [
+        {
+          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls - NPR",
+          "t": "中国警告美国若颁布国会的AI出口管制 - NPR",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3M3bENfVGhPaUp2WWZrbTVRcjNtOGZBa25kcE8xN0tuTVhhMm5NRXpsaXlKd3doelZOZ2FGWVB4VGVQWVlYbmRXZjJfWWVDV1pVRmlEczZiM3VBT0EwdHVrS0xkUkNXOUFJcXRnWXhYeXNiQkhFQ2N3R3pjOWNGQ3JmZ2FNME5jaGFNTUhDZHc5bFhUSjdEemRyR19XaWxlQzJQc2p2RjVCbW9QYVFmYzFrajZOZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.npr.org",
+          "published_at": "2026-12-22T13:19:50Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NPR"
+        },
         {
           "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress - khbs",
           "t": "中国警告,如果美国实施国会通过的AI出口管制,将采取反措施。",
@@ -2819,11 +2845,11 @@
       "id": "2026-12-22-44924ff6b68125db38ee",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T10:01:40Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T09:16:59Z",
-      "latest_published_at": "2026-12-22T10:50:06Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
+      "latest_published_at": "2026-12-22T13:19:50Z",
+      "total_article_count": 9,
+      "total_source_count": 9,
       "rank": 4
     },
     "2026-12-22-7885c86e8f3363aa3bb7": {
@@ -2966,12 +2992,12 @@
       "id": "2026-12-22-da97468dc32095502472",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T10:46:24Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T09:51:02Z",
       "latest_published_at": "2026-12-22T10:12:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-22-2585ee903b444d12de3f": {
       "title": "中国—中亚外长第七次会晤，外交部介绍有关情况 - 北京日报",
@@ -3100,7 +3126,7 @@
       "id": "2026-12-22-9990b22177592dac19c9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T12:31:21Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T09:52:16Z",
       "latest_published_at": "2026-12-22T12:16:45Z",
       "total_article_count": 3,
@@ -3167,7 +3193,7 @@
       "id": "2026-12-22-47fa7933834ed913ed16",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T12:31:21Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T11:30:02Z",
       "latest_published_at": "2026-12-22T11:50:02Z",
       "total_article_count": 3,
@@ -3235,7 +3261,7 @@
       "id": "2026-12-22-3bca7e5df3444756bd42",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T13:31:36Z",
-      "last_ranked_at": "2026-12-22T13:31:36Z",
+      "last_ranked_at": "2026-12-22T13:46:24Z",
       "first_published_at": "2026-12-22T10:54:11Z",
       "latest_published_at": "2026-12-22T12:47:13Z",
       "total_article_count": 3,
@@ -3243,5 +3269,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-22T13:31:36Z"
+  "updated_at": "2026-12-22T13:46:24Z"
 }
