@@ -244,7 +244,7 @@
       "id": "2026-12-22-af31eaf43214b73c80e9",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:01:37Z",
-      "last_ranked_at": "2026-12-22T01:46:23Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
       "first_published_at": "2026-12-21T15:09:06Z",
       "latest_published_at": "2026-12-21T15:20:24Z",
       "total_article_count": 17,
@@ -324,12 +324,12 @@
       "id": "2026-12-22-edb4e6f3adf09ff50ac8",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T16:16:41Z",
-      "last_ranked_at": "2026-12-22T01:46:23Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
       "first_published_at": "2026-12-21T02:23:26Z",
       "latest_published_at": "2026-12-21T18:01:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-22-98227b93a42b1e450082": {
       "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - The Globe and Mail",
@@ -404,12 +404,12 @@
       "id": "2026-12-22-98227b93a42b1e450082",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T01:46:23Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
       "first_published_at": "2026-12-21T18:00:02Z",
       "latest_published_at": "2026-12-21T18:23:59Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     "2026-12-22-f9b0cf4791f106dc0c2c": {
       "title": "A guide to understanding AI jargon, from 'alignment' to 'hallucinations' - WRAL",
@@ -484,12 +484,12 @@
       "id": "2026-12-22-f9b0cf4791f106dc0c2c",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T18:46:20Z",
-      "last_ranked_at": "2026-12-22T01:46:23Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
       "first_published_at": "2026-12-21T16:49:00Z",
       "latest_published_at": "2026-12-21T17:00:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-22-c6fbd6808a1971e3be82": {
       "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
@@ -778,7 +778,7 @@
       "id": "2026-12-22-0a5836739570944ec95e",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T23:46:32Z",
-      "last_ranked_at": "2026-12-22T01:46:23Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
       "first_published_at": "2026-12-21T22:54:47Z",
       "latest_published_at": "2026-12-22T00:26:30Z",
       "total_article_count": 5,
@@ -797,8 +797,8 @@
       "published_at": "2026-12-22T00:37:59Z",
       "lang": "en",
       "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
-      "source_count": 13,
-      "article_count": 13,
+      "source_count": 14,
+      "article_count": 14,
       "sources": [
         "KATU",
         "KATV",
@@ -807,6 +807,7 @@
         "WCTI",
         "WGXA",
         "WHP Harrisburg",
+        "WKEF",
         "WKRC",
         "WSET",
         "WSMH",
@@ -830,10 +831,10 @@
         {
           "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - KTXS",
           "t": "随着研究人员、立法者要求采取保障措施,AI灾难的警告越来越多 -- -- KTXS",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQejdFSXZoVHUyNEI5X2wtMS1aRkVVUVBMTlNra3p3dF9OLUFRYi1UUmJleFE5S1MxR3VmOUJUMnRnaTJ0d25qWmg5R3c3M1U2WW5WMVc5c1FLNlp3elRKWGVrQ2pQOVAyejJQNy1QVTA5M2R1anVnbFhmOW1EOWg1V3BUUDZTYWJxZzNMM3Y1R1Jwakd2Y3B4T0VDby1hWjRsNllCelVsRlFrbTJaR1hIMm9udDVXV0JpYnkwMEhKY29fTFAtYzdqc0xXMkY?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUkcyNl9IT1hfZ1ZTUm14UmdlNUJ3R3N0Wk4ycDI5VE1KU1Bnd1B2M0hYWXdtT1BhZ2pQRU1Xb0xsWFJneFVJU084amxHVk1UZEw1YXd2akRwc2t3RkR6bnVnemVSTkJHVzFwRVdEUnhYWGtPY0hTRzNZQXRLQmJieVYtZWV6RlRXQWNSU1M2bGpDeHpqcGROeVVfR0ozQ0lyU0tZUEJPUHF4QVdNQ05TTDVmNjZUQnBxMFljSS0zeFNXcXY5MVJuVTFiVWgyR1BnOWdrV0kyQmZvejROd0NWX04yRnZKb2xmVUE?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://ktxs.com",
-          "published_at": "2026-12-22T00:32:47Z",
+          "published_at": "2026-12-22T00:33:07Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
@@ -960,6 +961,18 @@
           "publisher": "WSYX"
         },
         {
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WKEF",
+          "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeHpfRTVkemoxakxJWVhFY21QY3hkRVpTbGNOblJsZi1fRk5BNTRGdWZlbUk4d3poSkNOdnBZWmVvLTk2TllvaUJXdVdpYV9NZFR4dG55UkhhdW42cUlkbUQxb3pXbmozYy14YWFDVFRnVTIzLXFJWnNCRGRSb2FjRmh0SHRaYTdKOU5iMzl0T1FTT2FuMU93SkJySGh3TFRlekxSWGYwWDFLbTBHbGs0Rjg4U3F6cDlBbGMwaWxBcm1XOGljMWlWemFmNENWS2l6YzRDbXZpbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://dayton247now.com",
+          "published_at": "2026-12-22T00:25:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKEF"
+        },
+        {
           "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards - WGXA",
           "t": "随着研究人员、立法者呼吁采取保障措施,AI灾难的警告越来越多。",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdF9ESDJ3clQ5amF1clBZUXRKWDdPS3NzR3lsaXBtU1M2NFBJU3BGeUU3RThON20yMWFWSDlHWjBzVm9PTTVEVjNLbEJNWko5ZlZKbEVDZWxaTURsbTA5SWtNLTZIeU5XbVY3djI3empRYjZLRkkwRndycEVzVXJKaE1JaVMyaEkzbVFFVXBaRmp4V2NLYlU5elVDVXR4bjNHZFN4STgxaEVqWkM2ZWZialI3c1NZbEw0MmZCNHhkTVhiMXRNRXFFeENzYw?oc=5",
@@ -975,11 +988,11 @@
       "id": "2026-12-22-93dcacc719133dff1314",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:46:23Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
       "first_published_at": "2026-12-22T00:23:14Z",
       "latest_published_at": "2026-12-22T00:37:59Z",
-      "total_article_count": 13,
-      "total_source_count": 13,
+      "total_article_count": 14,
+      "total_source_count": 14,
       "rank": 3
     },
     "2026-12-22-5c97d17b04c11c819d75": {
@@ -1042,31 +1055,30 @@
       "id": "2026-12-22-5c97d17b04c11c819d75",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:46:23Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
       "first_published_at": "2026-12-21T23:32:00Z",
       "latest_published_at": "2026-12-21T23:32:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-22-c76c6987103059e4324b": {
-      "title": "习近平听取李家超述职报告 - 中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNTFpLZEJJaFRITlVIQTk1SUFEVzhkSUZSank5YlMwUThvdU0xd0N3VVlkVWhiMlFOSXc4RU1GdDhMOFJqTkEwazFZMldDdXJVVmtpR1RQdng0eUVzb0VzbjNpZGxFN2FYNVlV?oc=5",
-      "summary": "习近平听取李家超述职报告 中国共产党新闻网 习近平肯定李家超工作 要求保持香港大局稳定增强新动能 联合早报 李家超将于12月20日至22日赴北京述职 凤凰网 习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 RFI 傅健慈：从述职看“一国两制”的制度韧性——中央支持是香港由治及兴的根本保障 www.hkong.cn",
+      "title": "习近平听取李家超述职报告 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmQnJsb05UNkt3MnR4SjdlU2ZwYTdXN1liazRMU3B6TGVoQ2EyV3M5XzhlYnBfUk54RlJOQUQ0NHNWcDdfRHdwSU9uYldJdmthS191bjNlM3FJU0pVOG84S2FocFllTU1Vbjg5eE5MZw?oc=5",
+      "summary": "习近平听取李家超述职报告 人民网 习近平听取李家超述职报告 李强蔡奇丁薛祥参加会见 光明网 戴庆成：香港特首年底述职的看点 联合早报 李家超将于12月20日至22日赴北京述职 凤凰网 习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 RFI",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国共产党新闻网",
-      "publisher_url": "https://cpc.people.com.cn",
+      "publisher": "人民网",
+      "publisher_url": "http://politics.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-22T00:49:00Z",
+      "published_at": "2026-12-21T22:25:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "中国共产党新闻网",
         "人民网",
-        "国家林业和草原局",
         "新华网"
       ],
       "articles": [
@@ -1122,12 +1134,12 @@
       "id": "2026-12-22-c76c6987103059e4324b",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T00:31:41Z",
-      "last_ranked_at": "2026-12-22T01:46:23Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
       "first_published_at": "2026-12-21T10:26:14Z",
       "latest_published_at": "2026-12-22T00:49:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 20
     },
     "2026-12-22-71d87e507e6217875576": {
       "title": "法国外长巴罗进入加沙地带 - 中国新闻网",
@@ -1195,7 +1207,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-22-d549001b8e81ada6886d": {
+      "title": "Google、開発環境「Antigravity」のスマホ版を公開 外出先からAIに指示、作業の承認も - 千葉テレビ放送株式会社",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQeVZGQktZMDNLb0JZNFVvSWxsNS1ZY01OQzdEXzJMTVhIZkZpZU9jbm5KbXNuUzBQb3RzMUVZQkNQaXpGLWNJRkF6bDFCaGRxWm93Y3NGc3JzWWtQOVpR?oc=5",
+      "summary": "Google、開発環境「Antigravity」のスマホ版を公開 外出先からAIに指示、作業の承認も 千葉テレビ放送株式会社 Google ニュースで見出しと意見をもっと見る",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "千葉テレビ放送株式会社",
+      "publisher_url": "https://www.chiba-tv.com",
+      "country": "JP",
+      "published_at": "2026-12-21T22:57:17Z",
+      "lang": "ja",
+      "t": "版权:千叶电视广播公司,所有权利都保留。",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "CNET Japan",
+        "Yahoo!ニュース",
+        "千葉テレビ放送株式会社"
+      ],
+      "articles": [
+        {
+          "title": "Google、開発環境「Antigravity」のスマホ版を公開 外出先からAIに指示、作業の承認も - 千葉テレビ放送株式会社",
+          "t": "版权:千叶电视广播公司,所有权利都保留。",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQeVZGQktZMDNLb0JZNFVvSWxsNS1ZY01OQzdEXzJMTVhIZkZpZU9jbm5KbXNuUzBQb3RzMUVZQkNQaXpGLWNJRkF6bDFCaGRxWm93Y3NGc3JzWWtQOVpR?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://www.chiba-tv.com",
+          "published_at": "2026-12-21T22:57:17Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "千葉テレビ放送株式会社"
+        },
+        {
+          "title": "Google、開発環境「Antigravity」のスマホ版を公開 外出先からAIに指示、作業の承認も - CNET Japan",
+          "t": "日本CNET版权,所有权利都保留。",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNM3luYnhKaWkyb1ZHQWU5dE44QWhsWklSc2hJc2djeDhUY2VNY2M0bzh6aDVZUVBOMkhHMG5sWUV2dlRjU09kSlVjY0FhS3JEakE?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://japan.cnet.com",
+          "published_at": "2026-12-21T22:35:00Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "CNET Japan"
+        },
+        {
+          "title": "Google、開発環境「Antigravity」のスマホ版を公開 外出先からAIに指示、作業の承認も - Yahoo!ニュース",
+          "t": "Google发布智能手机版本开发环境\"反引力\"-Yahoo!新闻",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fRThRdDIycWpDVzMyQi04dDFiUWtscUhWcmNMUnVOYXhUSDlfMW5DVHhqcGJPU0tNRHBadWtGRVB2MS01bXNkbUh3cmRGb1RULXdWenk1SVE0WTFBRDJDNXJGNGFEaE94bFF6YkdKMlI3RUw5LXk2bGE5OXZ3TE0?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://news.yahoo.co.jp",
+          "published_at": "2026-12-21T22:35:00Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "Yahoo!ニュース"
+        }
+      ],
+      "id": "2026-12-22-d549001b8e81ada6886d",
+      "detail_path": "data/events/2026-12-22.json",
+      "first_seen_at": "2026-12-22T01:48:33Z",
+      "last_ranked_at": "2026-12-22T01:48:33Z",
+      "first_published_at": "2026-12-21T22:35:00Z",
+      "latest_published_at": "2026-12-21T22:57:17Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-22T01:46:23Z"
+  "updated_at": "2026-12-22T01:48:33Z"
 }
