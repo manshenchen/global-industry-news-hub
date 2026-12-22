@@ -2343,7 +2343,7 @@
       "id": "2026-12-21-b81af66d822cf39720f7",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T05:16:25Z",
-      "last_ranked_at": "2026-12-22T09:16:29Z",
+      "last_ranked_at": "2026-12-22T09:31:31Z",
       "first_published_at": "2026-12-21T03:57:04Z",
       "latest_published_at": "2026-12-21T17:24:41Z",
       "total_article_count": 25,
@@ -3750,15 +3750,14 @@
       "published_at": "2026-12-21T15:23:00Z",
       "lang": "de",
       "t": "塞尔维亚前总理武切维奇被捕-斯皮格尔.",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Spiegel",
         "上观新闻",
         "中国新闻网",
         "央广网",
-        "搜狐网",
-        "第一财经"
+        "搜狐网"
       ],
       "articles": [
         {
@@ -3837,12 +3836,12 @@
       "id": "2026-12-21-65f5ea1d2fcac5f48e4d",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T11:31:23Z",
-      "last_ranked_at": "2026-12-22T09:16:29Z",
+      "last_ranked_at": "2026-12-22T09:31:31Z",
       "first_published_at": "2026-12-21T09:26:41Z",
       "latest_published_at": "2026-12-21T15:23:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 11
     },
     "2026-12-21-dd53b01cd6049274ca36": {
       "title": "智能体“擅作主张” OpenAI叫停测试 - 新华网",
@@ -4033,12 +4032,12 @@
       "id": "2026-12-21-a32a121fea723040c80b",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T11:46:23Z",
-      "last_ranked_at": "2026-12-22T09:16:29Z",
+      "last_ranked_at": "2026-12-22T09:31:31Z",
       "first_published_at": "2026-12-21T10:26:14Z",
       "latest_published_at": "2026-12-22T00:49:00Z",
       "total_article_count": 8,
       "total_source_count": 6,
-      "rank": 11
+      "rank": 10
     },
     "2026-12-21-16c9795a803add2eea01": {
       "title": "香港金管局成立量子金融专家小组 - 新华网",
@@ -4476,7 +4475,7 @@
       "id": "2026-12-21-442394d547fc2fdd0776",
       "detail_path": "data/events/2026-12-21.json",
       "first_seen_at": "2026-12-21T15:16:27Z",
-      "last_ranked_at": "2026-12-22T09:16:29Z",
+      "last_ranked_at": "2026-12-22T09:31:31Z",
       "first_published_at": "2026-12-21T13:05:06Z",
       "latest_published_at": "2026-12-21T16:47:53Z",
       "total_article_count": 4,
@@ -4484,5 +4483,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-22T09:16:29Z"
+  "updated_at": "2026-12-22T09:31:31Z"
 }
