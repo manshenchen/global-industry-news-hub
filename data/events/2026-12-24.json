@@ -62,12 +62,12 @@
       "id": "2026-12-24-cbd796c9f1d1974efcc2",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T16:16:25Z",
-      "last_ranked_at": "2026-12-23T17:31:22Z",
+      "last_ranked_at": "2026-12-23T17:46:20Z",
       "first_published_at": "2026-12-23T07:25:34Z",
       "latest_published_at": "2026-12-23T15:00:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-24-5b96afcb7495a4edce99": {
       "title": "特朗普会见以色列新总理称目前无对伊朗军事计划-欧时大参–欧时网 - 欧洲时报",
@@ -129,12 +129,12 @@
       "id": "2026-12-24-5b96afcb7495a4edce99",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T16:31:38Z",
-      "last_ranked_at": "2026-12-23T17:31:22Z",
+      "last_ranked_at": "2026-12-23T17:46:20Z",
       "first_published_at": "2026-12-23T02:21:11Z",
       "latest_published_at": "2026-12-23T14:04:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-24-564626352b8d17bd8d74": {
       "title": "巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡 - 自贡网",
@@ -196,12 +196,12 @@
       "id": "2026-12-24-564626352b8d17bd8d74",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T16:31:38Z",
-      "last_ranked_at": "2026-12-23T17:31:22Z",
+      "last_ranked_at": "2026-12-23T17:46:20Z",
       "first_published_at": "2026-12-23T09:33:27Z",
       "latest_published_at": "2026-12-23T13:56:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-24-bcf4538cbf5750849682": {
       "title": "习近平主席重要讲话为澳门发展指明方向 - 中国新闻网",
@@ -263,12 +263,12 @@
       "id": "2026-12-24-bcf4538cbf5750849682",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T16:31:38Z",
-      "last_ranked_at": "2026-12-23T17:31:22Z",
+      "last_ranked_at": "2026-12-23T17:46:20Z",
       "first_published_at": "2026-12-23T01:26:56Z",
       "latest_published_at": "2026-12-23T12:59:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-24-bd2540847588c626d115": {
       "title": "2026世界羽坛观察：变局已至，定局未成 - 湖南红网",
@@ -397,13 +397,80 @@
       "id": "2026-12-24-f4f42cf8c9cbf5214c12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:16:24Z",
-      "last_ranked_at": "2026-12-23T17:31:22Z",
+      "last_ranked_at": "2026-12-23T17:46:20Z",
       "first_published_at": "2026-12-23T11:00:00Z",
       "latest_published_at": "2026-12-23T16:16:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 12
+    },
+    "2026-12-24-6569b72fbf09d4be0341": {
+      "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd3lyZXJKazlhTW54RHRWNk1aMElNTkFwdTM4aDNHb05wWGpUdWw3dmoxZFVob2RkN1htM1VOcnR1dHB5U3BQd0xWLUJDOG5yckxoUjJvdnlxVnIyWFo4SFhzSTljMGo0bURES2YyakRoSkVxZWdEREswSEE3SngtYTJxTUliNEN4aWswamRKQVNGSkRQNUhFU05YR1UxcU9yUGRELUMwT1M2UG84SUQ4?oc=5",
+      "summary": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry Quantisnow",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Quantisnow",
+      "publisher_url": "https://www.quantisnow.com",
+      "country": "US",
+      "published_at": "2026-12-23T16:01:45Z",
+      "lang": "en",
+      "t": "SMX将人工智能超越数字世界,进入美国工业-Quantisnow",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Bay to Bay News",
+        "Quantisnow",
+        "TradingView"
+      ],
+      "articles": [
+        {
+          "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - Quantisnow",
+          "t": "SMX将人工智能超越数字世界,进入美国工业-Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd3lyZXJKazlhTW54RHRWNk1aMElNTkFwdTM4aDNHb05wWGpUdWw3dmoxZFVob2RkN1htM1VOcnR1dHB5U3BQd0xWLUJDOG5yckxoUjJvdnlxVnIyWFo4SFhzSTljMGo0bURES2YyakRoSkVxZWdEREswSEE3SngtYTJxTUliNEN4aWswamRKQVNGSkRQNUhFU05YR1UxcU9yUGRELUMwT1M2UG84SUQ4?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.quantisnow.com",
+          "published_at": "2026-12-23T16:01:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Quantisnow"
+        },
+        {
+          "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - Bay to Bay News",
+          "t": "SMX将人工智能带到数字世界之外 进入美国工业 - 湾到湾新闻",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRC1vMU5oMTdqY0JEWkt4b3BLSGFqS29pWklFZ3FtR1lMak9kMXNjOHhDOV9QemtWYXMyWWNlakxBN2RCeHQwZk9vQUg2QTVmVmo4czRrZVhrNWFtVVJmdmdOT1JSRXNyWmo5bHBPU3oxejllaDlWS2x3RHFtTGNEdXlCV0NZSGN3bHVlSXRncl9PMGk5YUQ3aWQ3dHNqdUt5VEkxU1oydi1iUWFaZTZPSHNKTlp1cnBuWmZkN3JYZFVUQ28?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://baytobaynews.com",
+          "published_at": "2026-12-23T16:01:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bay to Bay News"
+        },
+        {
+          "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - TradingView",
+          "t": "SMX将超越数字世界的人工智能和进入美国工业 - TradeView",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMk1COE55bFFDWWZ6UHB6WWk4c0tKelNoY21aZjlBSTBydkhVLXBZb3cwa1NCc3QxX2JhZExLV2NrSDNXYzNjTVRxNWxqMFdaTTFRejM5ZE0zWFl1YVFQQ2RfQ0R4aUlqRGRIcGh5MTBqaDdHSGVMZGNBRUUzOHIzUE5VbjRJTmJJaktjRHdhV1lxM0JMdlRoeFJibTdyVUNUeTh4bmVzQ3VyNFFuRkIwSWpWUHBxaFBiY1Uxdm1LOVZjLXN3ZlRhT2RmRU5Ja0hVU0xIWGZFaFpQbC1HSEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.tradingview.com",
+          "published_at": "2026-12-23T16:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "TradingView"
+        }
+      ],
+      "id": "2026-12-24-6569b72fbf09d4be0341",
+      "detail_path": "data/events/2026-12-24.json",
+      "first_seen_at": "2026-12-23T17:46:20Z",
+      "last_ranked_at": "2026-12-23T17:46:20Z",
+      "first_published_at": "2026-12-23T16:00:00Z",
+      "latest_published_at": "2026-12-23T16:01:45Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-23T17:31:22Z"
+  "updated_at": "2026-12-23T17:46:20Z"
 }
