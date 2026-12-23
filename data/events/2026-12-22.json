@@ -666,7 +666,7 @@
       "id": "2026-12-22-9dc1813bb7a535ee6351",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-21T20:01:30Z",
-      "last_ranked_at": "2026-12-23T05:31:54Z",
+      "last_ranked_at": "2026-12-23T05:46:34Z",
       "first_published_at": "2026-12-21T13:14:20Z",
       "latest_published_at": "2026-12-23T05:08:39Z",
       "total_article_count": 8,
@@ -2633,7 +2633,7 @@
       "id": "2026-12-22-cfcd4875156245edb00b",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T08:16:26Z",
-      "last_ranked_at": "2026-12-23T05:31:54Z",
+      "last_ranked_at": "2026-12-23T05:46:34Z",
       "first_published_at": "2026-12-21T09:37:50Z",
       "latest_published_at": "2026-12-22T07:05:00Z",
       "total_article_count": 6,
@@ -2884,7 +2884,7 @@
       "id": "2026-12-22-44924ff6b68125db38ee",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T10:01:40Z",
-      "last_ranked_at": "2026-12-23T05:31:54Z",
+      "last_ranked_at": "2026-12-23T05:46:34Z",
       "first_published_at": "2026-12-22T09:16:59Z",
       "latest_published_at": "2026-12-22T16:07:30Z",
       "total_article_count": 11,
@@ -3044,7 +3044,7 @@
       "id": "2026-12-22-da97468dc32095502472",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T10:46:24Z",
-      "last_ranked_at": "2026-12-23T05:31:54Z",
+      "last_ranked_at": "2026-12-23T05:46:34Z",
       "first_published_at": "2026-12-22T09:51:02Z",
       "latest_published_at": "2026-12-22T10:12:04Z",
       "total_article_count": 5,
@@ -3271,7 +3271,7 @@
       "id": "2026-12-22-47fa7933834ed913ed16",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T12:31:21Z",
-      "last_ranked_at": "2026-12-23T05:31:54Z",
+      "last_ranked_at": "2026-12-23T05:46:34Z",
       "first_published_at": "2026-12-22T11:30:02Z",
       "latest_published_at": "2026-12-22T11:50:23Z",
       "total_article_count": 5,
@@ -3414,17 +3414,17 @@
       "rank": 20
     },
     "2026-12-22-4f4d329b06fd87e412d6": {
-      "title": "White House AI task force says US already has laws to protect Americans - Lexington Herald Leader",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XOHJheVVWRVJJcGMzYXdYc25UYkdTUC1QTktrcGtyNHZUSVF0QnhVVkFCckZiSG5QWlV3Qy03SHdHSzhvQnY2Y01YM2htTVZPUHFHM2lVUnA4OHZic2VLU2g2NTR3RGlfWmNFX3lnLTBqMU13aEd3S3Vuam1aZw?oc=5",
-      "summary": "White House AI task force says US already has laws to protect Americans Lexington Herald Leader",
+      "title": "White House AI task force says US already has laws to protect Americans - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+      "summary": "White House AI task force says US already has laws to protect Americans Reuters",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Lexington Herald Leader",
-      "publisher_url": "https://www.kentucky.com",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
       "country": "US",
-      "published_at": "2026-12-22T14:27:19Z",
+      "published_at": "2026-12-22T22:27:57Z",
       "lang": "en",
-      "t": "白宫AI专案组说美国已经有保护美国人的法律——列克星敦先驱领袖",
+      "t": "白宫AI专案组说美国已经有保护美国人的法律 - 路透社",
       "source_count": 10,
       "article_count": 10,
       "sources": [
@@ -3440,6 +3440,18 @@
         "Yahoo Finance Singapore"
       ],
       "articles": [
+        {
+          "title": "White House AI task force says US already has laws to protect Americans - Reuters",
+          "t": "白宫AI专案组说美国已经有保护美国人的法律 - 路透社",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-22T22:27:57Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        },
         {
           "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
           "t": "白宫AI专案组称美国将执行现行法律保护美国人-现场直播.",
@@ -3537,18 +3549,6 @@
           "publisher": "Charlotte Observer"
         },
         {
-          "title": "White House AI task force says US already has laws to protect Americans - Reuters",
-          "t": "白宫AI专案组说美国已经有保护美国人的法律 - 路透社",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.reuters.com",
-          "published_at": "2026-12-22T14:13:43Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Reuters"
-        },
-        {
           "title": "White House AI task force says US already has laws to protect Americans - Yahoo Finance Singapore",
           "t": "白宫AI专案组说美国已经有保护美国人的法律——雅虎金融新加坡",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRWVKaThkUGdIczlmdEZGZDZtTUxuNUVNUEJyMkVPc1g3ejhVdS02bTVxVHdtVkNrMm05NjdFeE1PSko3RzVkMDdmVjZoSmtFYV82Nm9HNTExS2pKMDBpTWJnRE12TzlwUmxGY2ZWUHVueUxGQTc0cEVOMFVWOVk?oc=5",
@@ -3576,25 +3576,25 @@
       "id": "2026-12-22-4f4d329b06fd87e412d6",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T14:31:46Z",
-      "last_ranked_at": "2026-12-23T05:31:54Z",
+      "last_ranked_at": "2026-12-23T05:46:34Z",
       "first_published_at": "2026-12-22T13:58:00Z",
-      "latest_published_at": "2026-12-22T15:31:33Z",
+      "latest_published_at": "2026-12-22T22:27:57Z",
       "total_article_count": 11,
       "total_source_count": 11,
       "rank": 2
     },
     "2026-12-22-9e76197e968c7041e691": {
-      "title": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. - WEEX",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOYjVuNTdXVUJPYkhreWptSnNSRkZuYWtvQk9RTWFtdS0yS3pWaF9IWS1IZDhrdzNraENhVDdGTjgxUlhCTjgzdVRma0FQWW5IYm9XZ0VZMVJOMHc2cm1XdHZobzR2TS15RGZVelcxMVBjbW5rZ1pBTFpjYURjaEZHWTJMMmczbmNucDFtZ1BoX2wwM2lMZ29DUWo0Q01TNGgtVTVVeTNMTmNxWDdLVTA1cFhucC1pMndzMkpfdlU2bnNpUkhiakJjZDhVYmVlY0o1Q2d3V2VBM3hFMHhrNHI2ZEpYbkstQlZPSHA2V3p0TWhWbHdvb3JiUTU0QUxRQlRFbDhyU0kwWDdoUWRf?oc=5",
-      "summary": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. WEEX",
+      "title": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVnluTW0tOFFLUEdYWVR0ZHZfNF9lN3VvRE1vOTBnUGZDRFA2WVhKMEMyYmk5QThySHFIb1NjRndqdzF6OUFnSXZHS0d4M2JtQ0lHMEJ6YWNfY2JHRnBDWVF5ZlRUeF9kVE4zQ1VrbDR3c1ZKVXUwakVZZzdIN2JMWllHZnJTUE94dFZ3ZzltSmxzY3NweWJFd0s3SkR0QUM4ZlVxOE1nclRuS0tNd2c4ZXBuNXFmbGhqYzEzS2x3aUd3R3Y4ck1aWktDSTdjZldlN0lELUNpRERCU0JPclB3LUJZRmhaVWRfNURpejhydFdNV0xLUDhySWVPNUR3a0tVcjd0eU1TM0FRTnVaTzd6V1VGZFp4bEJoUUhTeTlrYzJjSFowRHlkSQ?oc=5",
+      "summary": "Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027. The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WEEX",
-      "publisher_url": "https://www.weex.com",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-22T14:24:17Z",
+      "published_at": "2026-12-22T14:50:03Z",
       "lang": "en",
-      "t": "亿万富翁比尔·阿克曼(Bill Ackman)说股票是\"愚蠢的便宜货\". 2 人工智能(AI)股票在2027年之前买下手握拳. - WEEX.",
+      "t": "亿万富翁比尔·阿克曼(Bill Ackman)说股票是\"愚蠢的便宜货\". 2人工智能(AI)股票在2027年之前买下手握拳. - 环球邮报.",
       "source_count": 5,
       "article_count": 5,
       "sources": [
@@ -3669,7 +3669,7 @@
       "id": "2026-12-22-9e76197e968c7041e691",
       "detail_path": "data/events/2026-12-22.json",
       "first_seen_at": "2026-12-22T14:46:25Z",
-      "last_ranked_at": "2026-12-23T05:31:54Z",
+      "last_ranked_at": "2026-12-23T05:46:34Z",
       "first_published_at": "2026-12-22T14:00:02Z",
       "latest_published_at": "2026-12-22T14:50:03Z",
       "total_article_count": 5,
@@ -3744,5 +3744,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-23T05:31:54Z"
+  "updated_at": "2026-12-23T05:46:34Z"
 }
