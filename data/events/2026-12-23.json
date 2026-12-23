@@ -75,7 +75,7 @@
       "id": "2026-12-23-e95b52b3c1250bdfa106",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T16:16:22Z",
-      "last_ranked_at": "2026-12-23T00:16:25Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
       "first_published_at": "2026-12-22T13:58:47Z",
       "latest_published_at": "2026-12-22T22:22:00Z",
       "total_article_count": 4,
@@ -155,7 +155,7 @@
       "id": "2026-12-23-2237bc5c0edf039a184a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:01:33Z",
-      "last_ranked_at": "2026-12-23T00:16:25Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
       "first_published_at": "2026-12-22T14:39:11Z",
       "latest_published_at": "2026-12-22T14:51:07Z",
       "total_article_count": 4,
@@ -222,12 +222,12 @@
       "id": "2026-12-23-2b2f5083dedf5932621a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:16:28Z",
-      "last_ranked_at": "2026-12-22T22:46:22Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
       "first_published_at": "2026-12-22T15:00:00Z",
       "latest_published_at": "2026-12-22T15:22:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-23-40a2cbcae2ec00ad57a7": {
       "title": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks - KTVH",
@@ -302,7 +302,7 @@
       "id": "2026-12-23-40a2cbcae2ec00ad57a7",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T17:46:41Z",
-      "last_ranked_at": "2026-12-23T00:16:25Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
       "first_published_at": "2026-12-22T16:54:22Z",
       "latest_published_at": "2026-12-22T16:54:22Z",
       "total_article_count": 4,
@@ -395,12 +395,12 @@
       "id": "2026-12-23-3d68feccc26110e62fe4",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T18:01:39Z",
-      "last_ranked_at": "2026-12-23T00:16:25Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
       "first_published_at": "2026-12-22T12:32:11Z",
       "latest_published_at": "2026-12-22T16:38:06Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
+      "rank": 3
     },
     "2026-12-23-345c3ace9999ec8e7cb3": {
       "title": "5次出访、接待50多国领导人：2026年中国元首外交的往来与定格 - 珠海网",
@@ -475,7 +475,7 @@
       "id": "2026-12-23-345c3ace9999ec8e7cb3",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T21:01:35Z",
-      "last_ranked_at": "2026-12-23T00:16:25Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
       "first_published_at": "2026-12-22T12:17:00Z",
       "latest_published_at": "2026-12-22T14:05:00Z",
       "total_article_count": 4,
@@ -542,12 +542,12 @@
       "id": "2026-12-23-4ab193f60bafe78f46ee",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T22:46:22Z",
-      "last_ranked_at": "2026-12-23T00:16:25Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
       "first_published_at": "2026-12-22T20:30:02Z",
       "latest_published_at": "2026-12-22T22:04:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 18
     },
     "2026-12-23-133602bef757efe2f551": {
       "title": "王沪宁对越南进行正式友好访问 - 人民网",
@@ -609,13 +609,80 @@
       "id": "2026-12-23-133602bef757efe2f551",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-22T23:01:39Z",
-      "last_ranked_at": "2026-12-23T00:16:25Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
       "first_published_at": "2026-12-22T02:01:18Z",
       "latest_published_at": "2026-12-22T22:23:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
+    },
+    "2026-12-23-ab962ab8da7db5de80e4": {
+      "title": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 - 光明网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wYk9fYzRuZXl5b0NwQzY4SWxmc2MwLVp3Q1JxQmMtV0t3X1ZVdV95MnhFQUMyQ0tZWFc0QS1nSTZYTUVESVRXMVVqclZwMmVxN1lzLVFsNWRlUWp0czh0RQ?oc=5",
+      "summary": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 光明网 不怕疲劳 一鼓作气（今日谈） 人民日报 直击震后一线 | 风雪之中上千警力日夜坚守 为抗震救灾保驾护航 光明网 大灾前显担当 风雪中见初心——会宁地震灾区党员干部抢险一线见闻 新浪新闻_手机新浪网 记者手记：安置点的烟火气中，藏着多少温暖的奔忙 新华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "光明网",
+      "publisher_url": "https://news.gmw.cn",
+      "country": "CN",
+      "published_at": "2026-12-22T18:05:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国食品药品网",
+        "光明网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 - 光明网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wYk9fYzRuZXl5b0NwQzY4SWxmc2MwLVp3Q1JxQmMtV0t3X1ZVdV95MnhFQUMyQ0tZWFc0QS1nSTZYTUVESVRXMVVqclZwMmVxN1lzLVFsNWRlUWp0czh0RQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.gmw.cn",
+          "published_at": "2026-12-22T18:05:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "光明网"
+        },
+        {
+          "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议 - 中国食品药品网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hbUxYbDB1TGktdXM3QmJYalFVbXh4eU82MVpSOTR4OC1SajctYjBVNlR5X29yc1l2ZmhqVzVpMVZLOHVtM29CRXpWUlotMUVhdTljOUQyblJIVTlPMnNF?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cnpharm.com",
+          "published_at": "2026-12-22T12:42:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国食品药品网"
+        },
+        {
+          "title": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmlHYjc0M3VSRDN5WEdiSmYwRVZYTEFXTWV3OVdnVWVoRE4xbnlISXJOMDZxRzhOZEJETmY4OEFieG1DNUEzeU50WE4ycmRHeDZlcGpkRG5KNlR1UzF5UkR5cVg1R1VXQ0hnNnJtLVdfWG1oU3RVb00tMEhWaUF2RFhPNXVRZWc1MjhfX0V3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-22T05:48:49Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-23-ab962ab8da7db5de80e4",
+      "detail_path": "data/events/2026-12-23.json",
+      "first_seen_at": "2026-12-23T00:31:33Z",
+      "last_ranked_at": "2026-12-23T00:31:33Z",
+      "first_published_at": "2026-12-22T05:48:49Z",
+      "latest_published_at": "2026-12-22T18:05:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 19
     }
   },
-  "updated_at": "2026-12-23T00:16:25Z"
+  "updated_at": "2026-12-23T00:31:33Z"
 }
