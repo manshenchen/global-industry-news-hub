@@ -62,12 +62,12 @@
       "id": "2026-12-24-cbd796c9f1d1974efcc2",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T16:16:25Z",
-      "last_ranked_at": "2026-12-23T19:16:33Z",
+      "last_ranked_at": "2026-12-23T19:31:37Z",
       "first_published_at": "2026-12-23T07:25:34Z",
       "latest_published_at": "2026-12-23T15:00:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-24-5b96afcb7495a4edce99": {
       "title": "特朗普会见以色列新总理称目前无对伊朗军事计划-欧时大参–欧时网 - 欧洲时报",
@@ -129,12 +129,12 @@
       "id": "2026-12-24-5b96afcb7495a4edce99",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T16:31:38Z",
-      "last_ranked_at": "2026-12-23T19:16:33Z",
+      "last_ranked_at": "2026-12-23T19:31:37Z",
       "first_published_at": "2026-12-23T02:21:11Z",
       "latest_published_at": "2026-12-23T14:04:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-24-564626352b8d17bd8d74": {
       "title": "巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡 - 自贡网",
@@ -196,12 +196,12 @@
       "id": "2026-12-24-564626352b8d17bd8d74",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T16:31:38Z",
-      "last_ranked_at": "2026-12-23T19:16:33Z",
+      "last_ranked_at": "2026-12-23T19:31:37Z",
       "first_published_at": "2026-12-23T09:33:27Z",
       "latest_published_at": "2026-12-23T13:56:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-24-bcf4538cbf5750849682": {
       "title": "习近平主席重要讲话为澳门发展指明方向 - 中国新闻网",
@@ -397,7 +397,7 @@
       "id": "2026-12-24-f4f42cf8c9cbf5214c12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:16:24Z",
-      "last_ranked_at": "2026-12-23T19:16:33Z",
+      "last_ranked_at": "2026-12-23T19:31:37Z",
       "first_published_at": "2026-12-23T11:00:00Z",
       "latest_published_at": "2026-12-23T16:16:02Z",
       "total_article_count": 3,
@@ -464,7 +464,7 @@
       "id": "2026-12-24-6569b72fbf09d4be0341",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:46:20Z",
-      "last_ranked_at": "2026-12-23T19:16:33Z",
+      "last_ranked_at": "2026-12-23T19:31:37Z",
       "first_published_at": "2026-12-23T16:00:00Z",
       "latest_published_at": "2026-12-23T16:01:45Z",
       "total_article_count": 3,
@@ -531,13 +531,80 @@
       "id": "2026-12-24-54b5a8f82813943d2501",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T18:46:30Z",
-      "last_ranked_at": "2026-12-23T19:16:33Z",
+      "last_ranked_at": "2026-12-23T19:31:37Z",
       "first_published_at": "2026-12-23T11:03:00Z",
       "latest_published_at": "2026-12-23T16:23:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 12
+    },
+    "2026-12-24-dc80d9174a21546d46ea": {
+      "title": "Apples Supportforum ist Geschichte - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVktiMmJ5QVNqa3NzXzg4TjAzS0s0NU5zOGNRdG9pbDdNVGRVYTFWTXRWdFBoNWZfeEgtcmFaM3YyUUJhbS15eE1hMU9kMG9BamdHRzhnVTlzMUphamVLM0xWY0pBOXc2cG5YWUtiM0RKTEhhYUZ0anZFc0lPTXJEQktxcWtjMU1lRV90dVNMVVVuZWo3?oc=5",
+      "summary": "Apples Supportforum ist Geschichte FAZ Apple macht auch deutsches Supportforum dicht heise online Apple Support Community: Apples deutsches Hilfeforum ist Geschichte Golem.de Keine Community-Hilfe mehr: Apples Supportforum ist Geschichte WirtschaftsWoche Apples Kundenforum: Deuts",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "FAZ",
+      "publisher_url": "https://www.faz.net",
+      "country": "DE",
+      "published_at": "2026-12-23T15:58:05Z",
+      "lang": "de",
+      "t": "苹果的支持论坛是历史 - FAZ",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "FAZ",
+        "Radio Leverkusen",
+        "Radio Rur"
+      ],
+      "articles": [
+        {
+          "title": "Apples Supportforum ist Geschichte - FAZ",
+          "t": "苹果的支持论坛是历史 - FAZ",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVktiMmJ5QVNqa3NzXzg4TjAzS0s0NU5zOGNRdG9pbDdNVGRVYTFWTXRWdFBoNWZfeEgtcmFaM3YyUUJhbS15eE1hMU9kMG9BamdHRzhnVTlzMUphamVLM0xWY0pBOXc2cG5YWUtiM0RKTEhhYUZ0anZFc0lPTXJEQktxcWtjMU1lRV90dVNMVVVuZWo3?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.faz.net",
+          "published_at": "2026-12-23T15:58:05Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "FAZ"
+        },
+        {
+          "title": "Apples Supportforum ist Geschichte - Radio Rur",
+          "t": "苹果的支持论坛是历史 - Radio Rur",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOM19kZ19xbGZmQ2R0NVladnN4djg0QjdpcHdObXF4ZEQ1djUwNTNYT2N4bWhIVHJKYWNuOGJRLUdVYWJYQVZvM3dlTmJFM3JNa0thR3N4UlZ1ZXRweEtKcno1c1ZobjBvT0ZlaUVhYllNWHdad3BYbHB3?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.radiorur.de",
+          "published_at": "2026-12-23T15:57:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "Radio Rur"
+        },
+        {
+          "title": "Apples Supportforum ist Geschichte - Radio Leverkusen",
+          "t": "苹果的支持论坛是历史 - 电台Leverkusen",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2M0WGJ0LVZBTUhIVDJSTl9odXdzX1RQMTZxRjZZeXlGbmRYSEMwWGdyRjYyNEttajJDeXctSllnT29kWVdfM2E3Y19FMTA3T2txVlhGNUQ5c3FqSWhwLWlmblVaeTNBSTY1a25CVlFXY3N5S0tjNFhqa3RLMTUtQzZrNA?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.radioleverkusen.de",
+          "published_at": "2026-12-23T15:57:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "Radio Leverkusen"
+        }
+      ],
+      "id": "2026-12-24-dc80d9174a21546d46ea",
+      "detail_path": "data/events/2026-12-24.json",
+      "first_seen_at": "2026-12-23T19:31:37Z",
+      "last_ranked_at": "2026-12-23T19:31:37Z",
+      "first_published_at": "2026-12-23T15:57:00Z",
+      "latest_published_at": "2026-12-23T15:58:05Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-23T19:16:33Z"
+  "updated_at": "2026-12-23T19:31:37Z"
 }
