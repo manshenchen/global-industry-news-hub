@@ -1466,7 +1466,7 @@
       "id": "2026-12-23-82a9c599147f44c49d59",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-23T07:31:32Z",
-      "last_ranked_at": "2026-12-24T02:31:23Z",
+      "last_ranked_at": "2026-12-24T02:46:30Z",
       "first_published_at": "2026-12-23T03:52:02Z",
       "latest_published_at": "2026-12-23T09:38:50Z",
       "total_article_count": 4,
@@ -1686,8 +1686,8 @@
       "published_at": "2026-12-23T12:01:05Z",
       "lang": "en",
       "t": "SMX 应用人工智能来解锁回收材料的工业潜力—— Clarion-Ledger",
-      "source_count": 9,
-      "article_count": 9,
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
         "Akron Beacon Journal",
         "Canton Repository",
@@ -1695,6 +1695,7 @@
         "Corsicana Daily Sun",
         "Milwaukee Journal Sentinel",
         "The Clarion-Ledger",
+        "The Courier-Journal",
         "The Journal News | lohud.com",
         "The Tennessean",
         "TradingView"
@@ -1735,6 +1736,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Tennessean"
+        },
+        {
+          "title": "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials - The Courier-Journal",
+          "t": "SMX应用人工智能来解锁回收材料的工业潜力-Courier-Journal",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZEI4ME1zd2U1U08tWC0xVGFhV2h6Zk9ONEhOV3NGYzBGWkJCMHB3WTltOUthRVh4X1NRQnNuUG9qSDRIRG1YbFBHbDk0ZmlOOGxoaFhXazd4NXNHa1pyeFRrdWV1N2t2bFlncUlVZ2ZXbmJmODJIR1ZMQnJOZ0tMS2JPMV9jTEpFUE5nMVhuc0prejRVcW5qUldFUjdwcExpWnh0Ul9fWUtYMGlYbTAzZnhSLTdXVm1lcUQ4NXl5TjRfcGlHaVUxcnRXbW9aNGk1cWJOZHlSeHBpbkNLT0tqaEcyai1WLWM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.courier-journal.com",
+          "published_at": "2026-12-23T11:37:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Courier-Journal"
         },
         {
           "title": "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials - The Journal News | lohud.com",
@@ -1812,11 +1825,11 @@
       "id": "2026-12-23-dbef8773f768a6bf373e",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-23T12:01:44Z",
-      "last_ranked_at": "2026-12-24T02:31:23Z",
+      "last_ranked_at": "2026-12-24T02:46:30Z",
       "first_published_at": "2026-12-23T10:30:00Z",
       "latest_published_at": "2026-12-23T12:01:05Z",
-      "total_article_count": 9,
-      "total_source_count": 9,
+      "total_article_count": 10,
+      "total_source_count": 10,
       "rank": 3
     },
     "2026-12-23-da3a25cb05eba7ea68e8": {
@@ -1892,7 +1905,7 @@
       "id": "2026-12-23-da3a25cb05eba7ea68e8",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-23T12:16:29Z",
-      "last_ranked_at": "2026-12-24T02:31:23Z",
+      "last_ranked_at": "2026-12-24T02:46:30Z",
       "first_published_at": "2026-12-23T09:02:35Z",
       "latest_published_at": "2026-12-23T11:05:00Z",
       "total_article_count": 4,
@@ -1972,7 +1985,7 @@
       "id": "2026-12-23-cb06e86208cdf00b08ef",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-23T12:31:38Z",
-      "last_ranked_at": "2026-12-24T02:31:23Z",
+      "last_ranked_at": "2026-12-24T02:46:30Z",
       "first_published_at": "2026-12-23T11:01:00Z",
       "latest_published_at": "2026-12-23T11:01:11Z",
       "total_article_count": 4,
@@ -2078,7 +2091,7 @@
       "id": "2026-12-23-3852f1fc6b34dfaae6ad",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-23T13:46:12Z",
-      "last_ranked_at": "2026-12-24T02:31:23Z",
+      "last_ranked_at": "2026-12-24T02:46:30Z",
       "first_published_at": "2026-12-23T03:31:58Z",
       "latest_published_at": "2026-12-23T22:02:00Z",
       "total_article_count": 6,
@@ -2305,7 +2318,7 @@
       "id": "2026-12-23-48e4963a084531e7791d",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-23T15:00:18Z",
-      "last_ranked_at": "2026-12-24T02:31:23Z",
+      "last_ranked_at": "2026-12-24T02:46:30Z",
       "first_published_at": "2026-12-23T12:00:00Z",
       "latest_published_at": "2026-12-23T12:14:54Z",
       "total_article_count": 5,
@@ -2502,7 +2515,7 @@
       "id": "2026-12-23-ccf3125e9b0c07ea567a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-23T15:16:14Z",
-      "last_ranked_at": "2026-12-24T02:31:23Z",
+      "last_ranked_at": "2026-12-24T02:46:30Z",
       "first_published_at": "2026-12-23T14:25:00Z",
       "latest_published_at": "2026-12-23T20:27:25Z",
       "total_article_count": 13,
@@ -2577,5 +2590,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-24T02:31:23Z"
+  "updated_at": "2026-12-24T02:46:30Z"
 }
