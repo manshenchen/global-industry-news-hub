@@ -410,12 +410,12 @@
       "id": "2026-12-24-f4f42cf8c9cbf5214c12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:16:24Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T11:00:00Z",
       "latest_published_at": "2026-12-23T16:16:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-24-6569b72fbf09d4be0341": {
       "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - Quantisnow",
@@ -490,28 +490,29 @@
       "id": "2026-12-24-6569b72fbf09d4be0341",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:46:20Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T16:00:00Z",
       "latest_published_at": "2026-12-23T16:01:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-24-54b5a8f82813943d2501": {
-      "title": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto - Cincinnati Enquirer",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSklTQ2RWMlBoOEgtc3ZUTDlNZTVnVmstVU1NbWNfT0ZNUXdjZEJ6dTZvd0p0Rzc3R0d2WGFTYlNPTUJpRkd6YWRqUEUzQVJ2NXFOUWoySHFJMUxWX05OcWNHN0pTdkdFSzl5cExkTmNQQmtTWkZzQ2FUcjFtTlhiQmJxQ1RzYkVTa05OTU1aM3hkYlpoeFlha0tIRzZ4M2t1cEdaQkpNdkppbkhMYmp0U0RzN1FFS1hEaTAwdFB0UEk?oc=5",
-      "summary": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto Cincinnati Enquirer",
+      "title": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto - AiThority",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTI5Q0Ztc2VWSnhVbWt3M29CaGg4M292dGhDOUgwT1VVM1N4eVd3Z21GWThTeFN0T3d1OEE1TWtIc0o1LXlPcW1NSEtPVHpJdFVnTm0wQzFHbjYyTlNrWjlHWnlTVzdMdVRxRERwUDFDT25zSzJfLUxnV2dQRHE3Q1RzVzZPZEZEN0ZvQ3ZUNXhCVk9OMnB2UHZ5Sm9EdC1JLXpubXF2ZHZYVkhM?oc=5",
+      "summary": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto AiThority",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Cincinnati Enquirer",
-      "publisher_url": "https://www.cincinnati.com",
+      "publisher": "AiThority",
+      "publisher_url": "https://aithority.com",
       "country": "US",
-      "published_at": "2026-12-23T16:23:02Z",
+      "published_at": "2026-12-24T10:16:58Z",
       "lang": "en",
-      "t": "decatron.ai 出版\"柏拉图人工智能宣言\"-辛辛那提问讯器.",
-      "source_count": 7,
-      "article_count": 7,
+      "t": "decatron.ai 出版\"柏拉图人工智能宣言\" - AiThority",
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
+        "AiThority",
         "Cincinnati Enquirer",
         "Daytona Beach News-Journal",
         "Detroit Free Press",
@@ -521,6 +522,18 @@
         "The Journal News | lohud.com"
       ],
       "articles": [
+        {
+          "title": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto - AiThority",
+          "t": "decatron.ai 出版\"柏拉图人工智能宣言\" - AiThority",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTI5Q0Ztc2VWSnhVbWt3M29CaGg4M292dGhDOUgwT1VVM1N4eVd3Z21GWThTeFN0T3d1OEE1TWtIc0o1LXlPcW1NSEtPVHpJdFVnTm0wQzFHbjYyTlNrWjlHWnlTVzdMdVRxRERwUDFDT25zSzJfLUxnV2dQRHE3Q1RzVzZPZEZEN0ZvQ3ZUNXhCVk9OMnB2UHZ5Sm9EdC1JLXpubXF2ZHZYVkhM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://aithority.com",
+          "published_at": "2026-12-24T10:16:58Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AiThority"
+        },
         {
           "title": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto - Cincinnati Enquirer",
           "t": "decatron.ai 出版\"柏拉图人工智能宣言\"-辛辛那提问讯器.",
@@ -609,12 +622,12 @@
       "id": "2026-12-24-54b5a8f82813943d2501",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T18:46:30Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T11:03:00Z",
-      "latest_published_at": "2026-12-23T16:23:02Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
-      "rank": 7
+      "latest_published_at": "2026-12-24T10:16:58Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 5
     },
     "2026-12-24-dc80d9174a21546d46ea": {
       "title": "Apples Supportforum ist Geschichte - FAZ",
@@ -833,6 +846,18 @@
           "publisher": "KDNL"
         },
         {
+          "title": "Fact Check Team: Can AI grow without draining our limited water supply? - WSYX",
+          "t": "事实调查组:AI能在不消耗我们有限的供水的情况下成长吗?",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcjVMMUpzOXVvbXIwQTBPeGFiOVhkWjFyaFVrVV9NSGZlM0UxcU5ZM0RXYkY4WTBBMHdRZExLcDVaQ2gzN2dmSnVJM0VpMWR2TXotanVCZzVKTm9OWW9vN3pUemFQTWw5eVptSWFUS09SMWp3T3pjVzl5NVZIWGNpTnUyVzBqTk1sQktjZl9KaHNlRDh3TEt4c3Y1TXlPRUFlLWZ5dENwdFF4OThBZ2dKUUgwWUMzSnFqNTVFVWhqdk5HNDFEZDlhZ0pXRk8ydnVoS1JyUlY4YVJwZFZqWU9SdTYxMA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc6onyourside.com",
+          "published_at": "2026-12-24T04:00:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSYX"
+        },
+        {
           "title": "Fact Check Team: Can AI grow without draining our limited water supply? - KTUL",
           "t": "事实调查组:AI能否在不消耗我们有限的供水的情况下成长?",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeHdnSC1zNWtVTHM2Z2FMOFNhN0w1dTNfdHBiV1pjYmgtSk1LVWZFSXpCVzF4N0lDdXJGZGt6MVVrcHprWTYtd2RlWWJwRHJsZkFnOTJTcEh5akU0ZUk1cm9nUzRSZm5CODVZUTM1U2NMekhBM3RTVDNQVzlDNG93S1MtaU1xY3FwbWlDTks3bGd6b0xvQlJVQnBkX0RuM3NuYmZLNG14cWRXSVhVOEw1WF9OM01JakdE?oc=5",
@@ -843,18 +868,6 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KTUL"
-        },
-        {
-          "title": "Fact Check Team: Can AI grow without draining our limited water supply? - WSYX",
-          "t": "事实调查组:AI能在不消耗我们有限的供水的情况下成长吗?",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTi1LTk1CVWxiT19RMGVYWllETmY4SnlrcnNud2RQT0c3cXZzdVcxbGFnazlEQzJGWVhwYWVWNW9RV3NlT1NyRHFkRWxKNFRBWVJJQTVxN0t6S1BLZi00cXc1WkF3T2QyM2pQNG5hU3ppTFdXMkFGZkdqS0xjNG93aEhjMlFZMzRLRUpvWGg4YWtlUzRrN01waEdTMW01TmtPWmdEMGIyVThFb0ROSnFUNE1kMkdpTmV0TC1jSC1qTmE0d1Zhb2c?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc6onyourside.com",
-          "published_at": "2026-12-24T00:05:41Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSYX"
         },
         {
           "title": "Fact Check Team: Can AI grow without draining our limited water supply? - KABB",
@@ -992,7 +1005,7 @@
       "id": "2026-12-24-e75c798a71eb225e1df2",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T20:34:43Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T19:35:49Z",
       "latest_published_at": "2026-12-24T10:07:57Z",
       "total_article_count": 17,
@@ -1256,7 +1269,7 @@
       "id": "2026-12-24-4ab36a28a766560b5616",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T21:31:50Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T20:39:05Z",
       "latest_published_at": "2026-12-24T02:37:30Z",
       "total_article_count": 13,
@@ -1574,7 +1587,7 @@
       "id": "2026-12-24-d96548501fe83ae4f0b3",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T23:46:18Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T23:00:02Z",
       "latest_published_at": "2026-12-24T03:21:27Z",
       "total_article_count": 12,
@@ -1772,12 +1785,12 @@
       "id": "2026-12-24-4ea4f3904ac2079c71a5",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:31:21Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T12:00:00Z",
       "latest_published_at": "2026-12-24T01:54:43Z",
       "total_article_count": 8,
       "total_source_count": 7,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-24-51fc8233c36c6dd4a21d": {
       "title": "李强将出席澜沧江—湄公河合作第五次领导人会议 - 搜狐网",
@@ -1918,7 +1931,7 @@
       "id": "2026-12-24-ed4ed386adbd9531d050",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T01:46:33Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T22:04:00Z",
       "latest_published_at": "2026-12-24T01:23:07Z",
       "total_article_count": 3,
@@ -2004,10 +2017,9 @@
       "published_at": "2026-12-24T04:50:47Z",
       "lang": "en",
       "t": "美国和中国同意将贸易停战延长六个月",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
-        "Al Jazeera English",
         "BBC",
         "DW.com",
         "The Guardian"
@@ -2065,12 +2077,12 @@
       "id": "2026-12-24-27821ba95a27ec9721a4",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T03:46:17Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T22:48:12Z",
       "latest_published_at": "2026-12-24T04:50:47Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 19
     },
     "2026-12-24-9b34334c73d1fa417370": {
       "title": "今年以来消费品以旧换新政策惠及超3亿人次 - 光明网",
@@ -2237,7 +2249,7 @@
       "id": "2026-12-24-b68bbb5eded8e2f59e46",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T05:46:24Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-24T04:50:09Z",
       "latest_published_at": "2026-12-24T05:47:38Z",
       "total_article_count": 5,
@@ -2317,12 +2329,12 @@
       "id": "2026-12-24-84f461a3ba68bb6280e1",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T06:49:22Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-24T01:03:00Z",
       "latest_published_at": "2026-12-24T03:44:32Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-24-e1c10b502046d6a6a19b": {
       "title": "中央企业资产总额首次突破百万亿元 - 央广网",
@@ -2396,12 +2408,12 @@
       "id": "2026-12-24-e1c10b502046d6a6a19b",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T08:16:36Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-24T06:01:06Z",
       "latest_published_at": "2026-12-24T07:38:17Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-24-65afa6a12643cddfffc8": {
       "title": "中美就吉隆坡经贸磋商联合安排延期达成共识 - 国际金融报",
@@ -2463,12 +2475,12 @@
       "id": "2026-12-24-65afa6a12643cddfffc8",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T08:16:36Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-24T04:34:42Z",
       "latest_published_at": "2026-12-24T06:33:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-24-5d5ebc8cdf26c7970d8e": {
       "title": "绍什基奇被提名为塞尔维亚总理候选人 - 中国新闻网",
@@ -2530,12 +2542,12 @@
       "id": "2026-12-24-5d5ebc8cdf26c7970d8e",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T08:31:31Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T23:46:37Z",
       "latest_published_at": "2026-12-24T07:07:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-24-f2e0742284b12754b0ec": {
       "title": "国际油价23日显著下跌 - 中华网",
@@ -2597,12 +2609,12 @@
       "id": "2026-12-24-f2e0742284b12754b0ec",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T09:16:28Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-23T20:34:10Z",
       "latest_published_at": "2026-12-24T06:41:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-24-c1f77a0a79724a309b52": {
       "title": "中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话 - 央视网",
@@ -2677,7 +2689,7 @@
       "id": "2026-12-24-c1f77a0a79724a309b52",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T09:31:36Z",
-      "last_ranked_at": "2026-12-24T10:31:43Z",
+      "last_ranked_at": "2026-12-24T10:46:27Z",
       "first_published_at": "2026-12-24T08:19:50Z",
       "latest_published_at": "2026-12-24T09:01:24Z",
       "total_article_count": 4,
@@ -2685,5 +2697,5 @@
       "rank": 10
     }
   },
-  "updated_at": "2026-12-24T10:31:43Z"
+  "updated_at": "2026-12-24T10:46:27Z"
 }
