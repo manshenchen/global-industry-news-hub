@@ -62,12 +62,12 @@
       "id": "2026-12-25-08c5ea325f9e0d04b3a6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T16:16:12Z",
-      "last_ranked_at": "2026-12-24T19:16:30Z",
+      "last_ranked_at": "2026-12-24T19:31:40Z",
       "first_published_at": "2026-12-24T14:00:02Z",
       "latest_published_at": "2026-12-24T14:24:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-25-e2a603a66321051b762b": {
       "title": "广东：到2028年底规上工业企业实现AI应用全覆盖 - 粤港澳大湾区门户网",
@@ -129,12 +129,12 @@
       "id": "2026-12-25-e2a603a66321051b762b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T17:16:23Z",
-      "last_ranked_at": "2026-12-24T19:16:30Z",
+      "last_ranked_at": "2026-12-24T19:31:40Z",
       "first_published_at": "2026-12-24T08:57:00Z",
       "latest_published_at": "2026-12-24T13:09:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-25-e5d30b0e33f4fcffd0af": {
       "title": "事关稳市！央行行长潘功胜与证监会主席吴清会谈 - 新浪财经",
@@ -204,25 +204,38 @@
       "rank": 20
     },
     "2026-12-25-adee8781883ecc66e5f2": {
-      "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGU1c0J5aDZrVFdQckxoM0JPeDRFNmpDS3EyN0FjbVhiRFdJS3V5bmlNbnYtQmxVeEd6OFUybzNLZ3NkWVF6SzFDbUVDSndzTWNwM0ZWZnQtVVl1TXA1cy1jZlJtQ2YwZ05aT1BRc1JZdnVXMDFDVmsyY2l4VGdjRFI2T3lvNWRmZm4zTXpMOWdkTFhmOTdIRFZFZnl0eU9UUFZZTmExeXU0N0ly?oc=5",
-      "summary": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. Yahoo Finance",
+      "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOX1NwQnlWcHhfZDRzQjRkLXJEWFdYNDFVVmxPeTJoendVQ3FmRi1TVnVUMGRIR0FqbWc0NFBhLTB0c3BTVU5RTzIwQk82cURJVi1Zbk1VaDAyZVdIS09XNnZsdm5qSXI5Q3VhWTFlS3ZRejdxS3RZZmVYblBEMzJGaWRxNGJkYVVZRFkwc0lYekNkRHNNcm5FYnZJVmhJaDFnY0tCSjR5OXVUUWxfa0xhYkdEX2hkX3NuV1BkQ0FhT1hVOTZBa0VHZy1CRkdNSGd0MkkxUXRmbWRmN09GVEZEWkFodTBjclpkU1Nac2kxQ3I2aTk5ck1DT1E1Z1A5RnpJaGQwaWh2N1B3LTd5SF9lUGFYelotVlBrUGNoenV5RmI3YW8zUXhsckh1MnZfSnozeHpuSzdmYXYtZw?oc=5",
+      "summary": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Yahoo Finance",
-      "publisher_url": "https://finance.yahoo.com",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-24T18:20:02Z",
+      "published_at": "2026-12-24T18:20:03Z",
       "lang": "en",
-      "t": "斯丹利·德拉肯米勒在人工智能(AI)革命中早些时候 倾倒了帕兰蒂尔股票,这就是他为什么刚刚买回来的原因",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "斯丹利·德克米尔(Stanley Druckenmiller)早先在人工智能革命中倾倒了帕兰蒂尔(Palantir)股票,这就是他为什么刚刚买回它。",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Nasdaq",
+        "The Globe and Mail",
         "The Motley Fool",
         "Yahoo Finance"
       ],
       "articles": [
+        {
+          "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - The Globe and Mail",
+          "t": "斯丹利·德克米尔(Stanley Druckenmiller)早先在人工智能革命中倾倒了帕兰蒂尔(Palantir)股票,这就是他为什么刚刚买回它。",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOX1NwQnlWcHhfZDRzQjRkLXJEWFdYNDFVVmxPeTJoendVQ3FmRi1TVnVUMGRIR0FqbWc0NFBhLTB0c3BTVU5RTzIwQk82cURJVi1Zbk1VaDAyZVdIS09XNnZsdm5qSXI5Q3VhWTFlS3ZRejdxS3RZZmVYblBEMzJGaWRxNGJkYVVZRFkwc0lYekNkRHNNcm5FYnZJVmhJaDFnY0tCSjR5OXVUUWxfa0xhYkdEX2hkX3NuV1BkQ0FhT1hVOTZBa0VHZy1CRkdNSGd0MkkxUXRmbWRmN09GVEZEWkFodTBjclpkU1Nac2kxQ3I2aTk5ck1DT1E1Z1A5RnpJaGQwaWh2N1B3LTd5SF9lUGFYelotVlBrUGNoenV5RmI3YW8zUXhsckh1MnZfSnozeHpuSzdmYXYtZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-24T18:20:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
         {
           "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - Yahoo Finance",
           "t": "斯丹利·德拉肯米勒在人工智能(AI)革命中早些时候 倾倒了帕兰蒂尔股票,这就是他为什么刚刚买回来的原因",
@@ -263,13 +276,80 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-24T19:16:30Z",
+      "last_ranked_at": "2026-12-24T19:31:40Z",
       "first_published_at": "2026-12-24T18:00:02Z",
-      "latest_published_at": "2026-12-24T18:20:02Z",
+      "latest_published_at": "2026-12-24T18:20:03Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
+    },
+    "2026-12-25-2a793382030229d28531": {
+      "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMl9NUFhkZ2dVQmZNUjhUQkFrdEJ5SXZycHA5T3g5X1FrS1V3QU1ieTEtdGtNQzhiUTBZOUFkSzk2N1FiV2xnZmJDQWNIN2t2ZEd4bGEtclEyZ0Z1ejZRNXJMX3JKb0pONWdhZzdJNnRrR1htcnB4bXhWbE1mM2dwZGpMWVU3YjY2WUVrTGVTZGROQ05DclhwZ2Z0NzJqbXp0ZHVVc2U3RmYyRDAzQk5HZTFnN0cwcllsbXg3TE9LY3Q3U2pXZEVLTGt1WDJIMS01WmpmdGJ4MjNvOVBJYjJEUng2OUl0TEh0ZEdzZWYxc2RLaUVvS1E?oc=5",
+      "summary": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America The Detroit News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Detroit News",
+      "publisher_url": "https://www.detroitnews.com",
+      "country": "US",
+      "published_at": "2026-12-24T18:47:03Z",
+      "lang": "en",
+      "t": "Small Towns, Big Technology: New Education Book 探索全美AI和数据中心的好处-底特律新闻",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Detroit Free Press",
+        "The Des Moines Register",
+        "The Detroit News"
+      ],
+      "articles": [
+        {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Detroit News",
+          "t": "Small Towns, Big Technology: New Education Book 探索全美AI和数据中心的好处-底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMl9NUFhkZ2dVQmZNUjhUQkFrdEJ5SXZycHA5T3g5X1FrS1V3QU1ieTEtdGtNQzhiUTBZOUFkSzk2N1FiV2xnZmJDQWNIN2t2ZEd4bGEtclEyZ0Z1ejZRNXJMX3JKb0pONWdhZzdJNnRrR1htcnB4bXhWbE1mM2dwZGpMWVU3YjY2WUVrTGVTZGROQ05DclhwZ2Z0NzJqbXp0ZHVVc2U3RmYyRDAzQk5HZTFnN0cwcllsbXg3TE9LY3Q3U2pXZEVLTGt1WDJIMS01WmpmdGJ4MjNvOVBJYjJEUng2OUl0TEh0ZEdzZWYxc2RLaUVvS1E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-24T18:47:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Des Moines Register",
+          "t": "Small Towns, Big Technology: New Education Book 探索全美AI和数据中心的效益 - 得梅因人登记册",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWGNweG9xOUpEQWw0TkpySHNrNjBSa0RGVGJwOHBHaUMxdEg2amZsZE9aNEZWLUl2XzZILUZ4cVRWNkQyOTlGYUo5YU54WlVjTWpSWTh5X1JLaXFxYUM0SDg0b0VVSkhEd3FoSG1PS2lmbjBka2dvTGZvV3ZjenRVb215Ykg4c015bXE3UWlwM1lJQWxTSUtHbi16X0o4ZlE1UUJ4VHZHTk9QeGthWWxxWmNkcDlVZ2o0Y0dZUS1vZng2VWprVGJIMmtPRUt1YkFSTFFsaTJlQ3JYR0VZbWVUdXZLV09peVRzek80aVNTR21wdnpqVG1KVVlIbHhUdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2026-12-24T18:41:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Des Moines Register"
+        },
+        {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Detroit Free Press",
+          "t": "Small Towns, Big Technology: New Education Book 探索AI和数据中心在全美的效益-底特律自由出版社",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ0xMQ3U1Y1hfYzNKclQzNklhUUxTWFA5V29vWFVoU0pXSTMtODdYcVI3NHdGZTZNbWVIYVM3dEtld2xlMWV2MFkxNThwMjFSNFR3UjVSZVRCQk1JU29HOHlqNkRsYnI3dHViaUlUZEk1c1NFYXJqRlVxcWswenB5ejhBUm9nUmtOZEZGMmJ4SGx4cF9SSDQ3a09ueE9JckdvUF9xODBFaGZBdDlaUGQ3U1kyOFBMNDd1REJTY2FNcWVFTDdyR1VZMGdrYUFVT3FUM19GaG15SkR4blpBRnQ0ZHB2VHlqR2pkak5neXZn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.freep.com",
+          "published_at": "2026-12-24T18:38:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Detroit Free Press"
+        }
+      ],
+      "id": "2026-12-25-2a793382030229d28531",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-24T19:31:40Z",
+      "last_ranked_at": "2026-12-24T19:31:40Z",
+      "first_published_at": "2026-12-24T18:38:03Z",
+      "latest_published_at": "2026-12-24T18:47:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-24T19:16:30Z"
+  "updated_at": "2026-12-24T19:31:40Z"
 }
