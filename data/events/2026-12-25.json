@@ -62,12 +62,12 @@
       "id": "2026-12-25-08c5ea325f9e0d04b3a6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T16:16:12Z",
-      "last_ranked_at": "2026-12-24T23:31:57Z",
+      "last_ranked_at": "2026-12-24T23:46:22Z",
       "first_published_at": "2026-12-24T14:00:02Z",
       "latest_published_at": "2026-12-24T14:24:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-25-e2a603a66321051b762b": {
       "title": "广东：到2028年底规上工业企业实现AI应用全覆盖 - 粤港澳大湾区门户网",
@@ -289,7 +289,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-24T23:31:57Z",
+      "last_ranked_at": "2026-12-24T23:46:22Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 5,
@@ -395,7 +395,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-24T23:31:57Z",
+      "last_ranked_at": "2026-12-24T23:46:22Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 6,
@@ -475,7 +475,7 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-24T23:31:57Z",
+      "last_ranked_at": "2026-12-24T23:46:22Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
@@ -542,12 +542,12 @@
       "id": "2026-12-25-3a766de542e264c8e04e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:01:38Z",
-      "last_ranked_at": "2026-12-24T23:31:57Z",
+      "last_ranked_at": "2026-12-24T23:46:22Z",
       "first_published_at": "2026-12-24T18:45:02Z",
       "latest_published_at": "2026-12-24T19:14:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-25-877eaabe505bd0377c77": {
       "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KABB",
@@ -674,13 +674,80 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-24T23:31:57Z",
+      "last_ranked_at": "2026-12-24T23:46:22Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-24T21:11:33Z",
       "total_article_count": 8,
       "total_source_count": 8,
       "rank": 2
+    },
+    "2026-12-25-f8211c0ee7883aeef98a": {
+      "title": "柬埔寨拓展国际航线推动旅游业复苏 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NLTJjVUo4bGktZFBwWGtXcFUzTlRmQzJzX0MxaXpJVnlyTHVKc0JoM013UjVYM1VBd2U5UkkxLU5FUUwzUDBkSHBMaDhOZWVjQ0dLOXYxN05hTlhRdkFjRQ?oc=5",
+      "summary": "柬埔寨拓展国际航线推动旅游业复苏 东方财富 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "东方财富",
+      "publisher_url": "https://wap.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-24T22:04:32Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东方财富",
+        "中国新闻网",
+        "搜狐网"
+      ],
+      "articles": [
+        {
+          "title": "柬埔寨拓展国际航线推动旅游业复苏 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NLTJjVUo4bGktZFBwWGtXcFUzTlRmQzJzX0MxaXpJVnlyTHVKc0JoM013UjVYM1VBd2U5UkkxLU5FUUwzUDBkSHBMaDhOZWVjQ0dLOXYxN05hTlhRdkFjRQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://wap.eastmoney.com",
+          "published_at": "2026-12-24T22:04:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "柬埔寨拓展国际航线推动旅游业复苏 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuRWM5bW9ReWM2MEFwNGg4NDNwb1F4YmNlYkRPQk11Q3doYnI3OVBYb0VMZm1pX2xxT3JWOVY2RmhLVVA0NjlNRXA2Q2N5Nm9SQTQzQjJ6dzRCeUJsM3ZKNFlfRlNPYjJw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-24T21:53:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "柬埔寨拓展国际航线推动旅游业复苏 - 搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTAySlNjR0NXV0o1aFdmRWd6SGd6YW00QUg5Z0otWVpmUDh4UmJYT3BGLTFVbFM4YllGVGxUUHdtaFJONTBDNjYyTFdpVG94a3BQVjBlckN1NTZUaDlYV1g1Z25iXzgwMnVfQTlRYWNEb2JKQmJPNjh3MWlzLXlaM1J6cEF6X1dP?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-24T21:53:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "搜狐网"
+        }
+      ],
+      "id": "2026-12-25-f8211c0ee7883aeef98a",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-24T23:46:22Z",
+      "last_ranked_at": "2026-12-24T23:46:22Z",
+      "first_published_at": "2026-12-24T21:53:12Z",
+      "latest_published_at": "2026-12-24T22:04:32Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-24T23:31:57Z"
+  "updated_at": "2026-12-24T23:46:22Z"
 }
