@@ -410,12 +410,12 @@
       "id": "2026-12-24-f4f42cf8c9cbf5214c12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:16:24Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T11:00:00Z",
       "latest_published_at": "2026-12-23T16:16:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-24-6569b72fbf09d4be0341": {
       "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - Quantisnow",
@@ -490,12 +490,12 @@
       "id": "2026-12-24-6569b72fbf09d4be0341",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:46:20Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T16:00:00Z",
       "latest_published_at": "2026-12-23T16:01:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-24-54b5a8f82813943d2501": {
       "title": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto - Cincinnati Enquirer",
@@ -596,7 +596,7 @@
       "id": "2026-12-24-54b5a8f82813943d2501",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T18:46:30Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T11:03:00Z",
       "latest_published_at": "2026-12-23T16:23:02Z",
       "total_article_count": 6,
@@ -738,22 +738,23 @@
       "rank": 20
     },
     "2026-12-24-e75c798a71eb225e1df2": {
-      "title": "Fact Check Team: Can AI grow without draining our limited water supply? - KTUL",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeHdnSC1zNWtVTHM2Z2FMOFNhN0w1dTNfdHBiV1pjYmgtSk1LVWZFSXpCVzF4N0lDdXJGZGt6MVVrcHprWTYtd2RlWWJwRHJsZkFnOTJTcEh5akU0ZUk1cm9nUzRSZm5CODVZUTM1U2NMekhBM3RTVDNQVzlDNG93S1MtaU1xY3FwbWlDTks3bGd6b0xvQlJVQnBkX0RuM3NuYmZLNG14cWRXSVhVOEw1WF9OM01JakdE?oc=5",
-      "summary": "Fact Check Team: Can AI grow without draining our limited water supply? KTUL",
+      "title": "Fact Check Team: Can AI grow without draining our limited water supply? - KDNL",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZW83X0RSYTNjOWpyeENTU3pKdFM3WnlNT2IxalQzaktRdW5pc2ZjTVBSVTdndjVVRW5WOTF2TVVPRUs0ZjdwM3B4QXBpMjBJVzRBNXFDaHV0M0VsRklMblU0RzQ1MjhucU9ocHNBQngwV0NlZVNPamE2Sk5wT2k4dC13RXNNXzMxV3JlSkl2X1BDdFBvOGtSMWgycnNNWlcyZE1fRnhEdlU4V2Q5Z3NfN1U0TWRnc0txeEhNZkExT0hEenRlV3ZBdEFBX2hDM2ZHN2tpeF9rMA?oc=5",
+      "summary": "Fact Check Team: Can AI grow without draining our limited water supply? KDNL",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KTUL",
-      "publisher_url": "https://ktul.com",
+      "publisher": "KDNL",
+      "publisher_url": "https://stl30.com",
       "country": "US",
-      "published_at": "2026-12-24T01:53:40Z",
+      "published_at": "2026-12-24T04:10:58Z",
       "lang": "en",
-      "t": "事实调查组:AI能否在不消耗我们有限的供水的情况下成长?",
-      "source_count": 13,
-      "article_count": 13,
+      "t": "事实调查组:AI能在不消耗我们有限的供水的情况下成长吗?",
+      "source_count": 14,
+      "article_count": 14,
       "sources": [
         "13wham.com",
         "KABB",
+        "KDNL",
         "KEYE",
         "KMPH Fox 26",
         "KTUL",
@@ -767,6 +768,18 @@
         "WWCP"
       ],
       "articles": [
+        {
+          "title": "Fact Check Team: Can AI grow without draining our limited water supply? - KDNL",
+          "t": "事实调查组:AI能在不消耗我们有限的供水的情况下成长吗?",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZW83X0RSYTNjOWpyeENTU3pKdFM3WnlNT2IxalQzaktRdW5pc2ZjTVBSVTdndjVVRW5WOTF2TVVPRUs0ZjdwM3B4QXBpMjBJVzRBNXFDaHV0M0VsRklMblU0RzQ1MjhucU9ocHNBQngwV0NlZVNPamE2Sk5wT2k4dC13RXNNXzMxV3JlSkl2X1BDdFBvOGtSMWgycnNNWlcyZE1fRnhEdlU4V2Q5Z3NfN1U0TWRnc0txeEhNZkExT0hEenRlV3ZBdEFBX2hDM2ZHN2tpeF9rMA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://stl30.com",
+          "published_at": "2026-12-24T04:10:58Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KDNL"
+        },
         {
           "title": "Fact Check Team: Can AI grow without draining our limited water supply? - KTUL",
           "t": "事实调查组:AI能否在不消耗我们有限的供水的情况下成长?",
@@ -927,12 +940,12 @@
       "id": "2026-12-24-e75c798a71eb225e1df2",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T20:34:43Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T19:35:49Z",
-      "latest_published_at": "2026-12-24T01:53:40Z",
-      "total_article_count": 13,
-      "total_source_count": 13,
-      "rank": 2
+      "latest_published_at": "2026-12-24T04:10:58Z",
+      "total_article_count": 14,
+      "total_source_count": 14,
+      "rank": 1
     },
     "2026-12-24-a7a6677a8649a5b71160": {
       "title": "Pope Leo's encyclical key catalyst, guide in global AI conversation during 2026 - Detroit Catholic",
@@ -1191,12 +1204,12 @@
       "id": "2026-12-24-4ab36a28a766560b5616",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T21:31:50Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T20:39:05Z",
       "latest_published_at": "2026-12-24T02:37:30Z",
       "total_article_count": 13,
       "total_source_count": 13,
-      "rank": 1
+      "rank": 2
     },
     "2026-12-24-3fd2b7e36a7457ad2e00": {
       "title": "Computer Solutions East Highlights Microsoft Solutions Partner for Data & AI Designation - The Des Moines Register",
@@ -1483,7 +1496,7 @@
       "id": "2026-12-24-d96548501fe83ae4f0b3",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T23:46:18Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T23:00:02Z",
       "latest_published_at": "2026-12-24T02:08:56Z",
       "total_article_count": 10,
@@ -1550,7 +1563,7 @@
       "id": "2026-12-24-1d0f040c02a7fe8db66a",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:16:37Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T22:00:00Z",
       "latest_published_at": "2026-12-23T22:00:00Z",
       "total_article_count": 3,
@@ -1668,7 +1681,7 @@
       "id": "2026-12-24-4ea4f3904ac2079c71a5",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:31:21Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T20:27:01Z",
       "latest_published_at": "2026-12-24T01:54:43Z",
       "total_article_count": 7,
@@ -1748,7 +1761,7 @@
       "id": "2026-12-24-51fc8233c36c6dd4a21d",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:44:48Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T06:27:00Z",
       "latest_published_at": "2026-12-24T00:47:00Z",
       "total_article_count": 4,
@@ -1815,12 +1828,12 @@
       "id": "2026-12-24-ed4ed386adbd9531d050",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T01:46:33Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T22:04:00Z",
       "latest_published_at": "2026-12-24T01:23:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-24-4ebd6266187e8ef30b12": {
       "title": "日曜劇場『Mr.MYSTERY?』“犯人役”を異例の先行発表 初回ゲストに大泉洋「こんなワクワクする光栄な仕事はありませんでした！」 - ｄメニューニュース",
@@ -1882,7 +1895,7 @@
       "id": "2026-12-24-4ebd6266187e8ef30b12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T03:31:44Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T20:00:00Z",
       "latest_published_at": "2026-12-23T20:24:03Z",
       "total_article_count": 3,
@@ -1949,12 +1962,12 @@
       "id": "2026-12-24-27821ba95a27ec9721a4",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T03:46:17Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T22:48:12Z",
       "latest_published_at": "2026-12-24T04:50:47Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-24-9b34334c73d1fa417370": {
       "title": "今年以来消费品以旧换新政策惠及超3亿人次 - 光明网",
@@ -2029,7 +2042,7 @@
       "id": "2026-12-24-9b34334c73d1fa417370",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T05:01:29Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-23T08:22:41Z",
       "latest_published_at": "2026-12-24T02:39:50Z",
       "total_article_count": 4,
@@ -2096,13 +2109,13 @@
       "id": "2026-12-24-b68bbb5eded8e2f59e46",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T05:46:24Z",
-      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T06:01:39Z",
       "first_published_at": "2026-12-24T04:50:09Z",
       "latest_published_at": "2026-12-24T05:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-24T05:46:24Z"
+  "updated_at": "2026-12-24T06:01:39Z"
 }
