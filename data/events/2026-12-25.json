@@ -289,7 +289,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-24T22:01:30Z",
+      "last_ranked_at": "2026-12-24T22:16:32Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 5,
@@ -356,7 +356,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-24T22:01:30Z",
+      "last_ranked_at": "2026-12-24T22:16:32Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T18:47:03Z",
       "total_article_count": 3,
@@ -436,7 +436,7 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-24T22:01:30Z",
+      "last_ranked_at": "2026-12-24T22:16:32Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
@@ -503,7 +503,7 @@
       "id": "2026-12-25-3a766de542e264c8e04e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:01:38Z",
-      "last_ranked_at": "2026-12-24T22:01:30Z",
+      "last_ranked_at": "2026-12-24T22:16:32Z",
       "first_published_at": "2026-12-24T18:45:02Z",
       "latest_published_at": "2026-12-24T19:14:11Z",
       "total_article_count": 3,
@@ -511,27 +511,40 @@
       "rank": 18
     },
     "2026-12-25-877eaabe505bd0377c77": {
-      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCIV",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeTByS1h5VXhlb1cwTEZrVUNKTkwzc1U5aDNScGd1aC1oVzVtaFl6ZGJIT2Nzd1lrUmkzX2lEb3EyeGNqWHRTLURmOHRBcUtlOEpUVW9KYW5veFh0ZVM4Mm5Rb2dNTG44eUFkRXY5VGV1S1RYbDdTbEg3YS1HNjdXU3NPM3dnX0ltOHlsdXo0RTR0M3U4RFhNZ2pSdDJ5TlR2VlJnR1VOUkxJWjFCSjVUUE4tQUdSVlNJWGptWlNHcVgySGFIalhNN1BvaklURkl6R0VtTEt5di1LVWJ3VU1Z?oc=5",
-      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence WCIV",
+      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WWCP",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDY2aEMxS0x0Szl5b2VDeVl5aDc4MHFUTS1sMGRrVXJtc2xxY0xtaDIxYjhUZWc0UnVBWEprWVd1MEFWaEF6MklXN3IwdTZ0UHBUQkhhZ3QzdTlsWTFrZVY4SEdIQkJBLTFadVJNSDlOWmpDb2lsb1YzMk1UQzlxdkd4YXQyV3pCalZJSnptLThtVjRWeFNvS2ExRXE3QXp0VkJweWdtaW95UHRDZVZoOGs0QTc5aHFZRkVCY04wYVAzbzF5NkRDRktfT3FKbjA1bzF6Q1l5QjFBbndB?oc=5",
+      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence WWCP",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WCIV",
-      "publisher_url": "https://abcnews4.com",
+      "publisher": "WWCP",
+      "publisher_url": "https://fox8tv.com",
       "country": "US",
-      "published_at": "2026-12-24T19:47:59Z",
+      "published_at": "2026-12-24T19:56:33Z",
       "lang": "en",
-      "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCIV",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "Sam Altman呼吁建立新的联邦人工智能机构-WWCP",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "KHGI",
         "The National Desk",
         "WCIV",
         "WCYB",
-        "WPEC"
+        "WPEC",
+        "WWCP"
       ],
       "articles": [
+        {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WWCP",
+          "t": "Sam Altman呼吁建立新的联邦人工智能机构-WWCP",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDY2aEMxS0x0Szl5b2VDeVl5aDc4MHFUTS1sMGRrVXJtc2xxY0xtaDIxYjhUZWc0UnVBWEprWVd1MEFWaEF6MklXN3IwdTZ0UHBUQkhhZ3QzdTlsWTFrZVY4SEdIQkJBLTFadVJNSDlOWmpDb2lsb1YzMk1UQzlxdkd4YXQyV3pCalZJSnptLThtVjRWeFNvS2ExRXE3QXp0VkJweWdtaW95UHRDZVZoOGs0QTc5aHFZRkVCY04wYVAzbzF5NkRDRktfT3FKbjA1bzF6Q1l5QjFBbndB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox8tv.com",
+          "published_at": "2026-12-24T19:56:33Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WWCP"
+        },
         {
           "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCIV",
           "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCIV",
@@ -596,13 +609,13 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-24T22:01:30Z",
+      "last_ranked_at": "2026-12-24T22:16:32Z",
       "first_published_at": "2026-12-24T19:42:22Z",
-      "latest_published_at": "2026-12-24T19:47:59Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
+      "latest_published_at": "2026-12-24T19:56:33Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 4
     }
   },
-  "updated_at": "2026-12-24T22:01:30Z"
+  "updated_at": "2026-12-24T22:16:32Z"
 }
