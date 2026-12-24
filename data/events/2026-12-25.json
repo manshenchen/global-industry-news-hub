@@ -289,33 +289,46 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-24T22:16:32Z",
+      "last_ranked_at": "2026-12-24T22:31:18Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     "2026-12-25-2a793382030229d28531": {
-      "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Detroit News",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMl9NUFhkZ2dVQmZNUjhUQkFrdEJ5SXZycHA5T3g5X1FrS1V3QU1ieTEtdGtNQzhiUTBZOUFkSzk2N1FiV2xnZmJDQWNIN2t2ZEd4bGEtclEyZ0Z1ejZRNXJMX3JKb0pONWdhZzdJNnRrR1htcnB4bXhWbE1mM2dwZGpMWVU3YjY2WUVrTGVTZGROQ05DclhwZ2Z0NzJqbXp0ZHVVc2U3RmYyRDAzQk5HZTFnN0cwcllsbXg3TE9LY3Q3U2pXZEVLTGt1WDJIMS01WmpmdGJ4MjNvOVBJYjJEUng2OUl0TEh0ZEdzZWYxc2RLaUVvS1E?oc=5",
-      "summary": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America The Detroit News",
+      "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Daytona Beach News-Journal",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVmRJc2RsZWgtRUEza3hXRnpzUzVtWEwteW5pd08tTWlPUHREWjMwRFVrNGVId2U2cWRYMkZqRUlaajNLM2NCN2Q0VzVvb1kyZWNfTlBfdXI0SGduRHhYU3E2TEJ0LVdvYWFfM1BWN3pRbVBEaGNSMDlqN3pKbUpDNko3TFlsakp4MWFvR1ExNmlXczI4enFRUDdoVmFNanVjcnNsZ3FDTmR5U2JGWjMxdkxqNkNQS25YekpNMnhDRnF4U25aY1BIYjI4TEhVN3FJQ0JXWExXTWN0bkNCVzlCSmFTODVnZC1ZVkU4bWtubmJRb25YY3lVcUN5emNha00?oc=5",
+      "summary": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America Daytona Beach News-Journal",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Detroit News",
-      "publisher_url": "https://www.detroitnews.com",
+      "publisher": "Daytona Beach News-Journal",
+      "publisher_url": "https://www.news-journalonline.com",
       "country": "US",
-      "published_at": "2026-12-24T18:47:03Z",
+      "published_at": "2026-12-24T19:09:03Z",
       "lang": "en",
-      "t": "Small Towns, Big Technology: New Education Book 探索全美AI和数据中心的好处-底特律新闻",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "Small Towns, Big Technology: New Education Book 探究美国各地AI和数据中心的好处-代托纳海滩新闻-杂志",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Daytona Beach News-Journal",
         "Detroit Free Press",
         "The Des Moines Register",
         "The Detroit News"
       ],
       "articles": [
+        {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Daytona Beach News-Journal",
+          "t": "Small Towns, Big Technology: New Education Book 探究美国各地AI和数据中心的好处-代托纳海滩新闻-杂志",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVmRJc2RsZWgtRUEza3hXRnpzUzVtWEwteW5pd08tTWlPUHREWjMwRFVrNGVId2U2cWRYMkZqRUlaajNLM2NCN2Q0VzVvb1kyZWNfTlBfdXI0SGduRHhYU3E2TEJ0LVdvYWFfM1BWN3pRbVBEaGNSMDlqN3pKbUpDNko3TFlsakp4MWFvR1ExNmlXczI4enFRUDdoVmFNanVjcnNsZ3FDTmR5U2JGWjMxdkxqNkNQS25YekpNMnhDRnF4U25aY1BIYjI4TEhVN3FJQ0JXWExXTWN0bkNCVzlCSmFTODVnZC1ZVkU4bWtubmJRb25YY3lVcUN5emNha00?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.news-journalonline.com",
+          "published_at": "2026-12-24T19:09:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Daytona Beach News-Journal"
+        },
         {
           "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Detroit News",
           "t": "Small Towns, Big Technology: New Education Book 探索全美AI和数据中心的好处-底特律新闻",
@@ -356,12 +369,12 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-24T22:16:32Z",
+      "last_ranked_at": "2026-12-24T22:31:18Z",
       "first_published_at": "2026-12-24T18:38:03Z",
-      "latest_published_at": "2026-12-24T18:47:03Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "latest_published_at": "2026-12-24T19:09:03Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 10
     },
     "2026-12-25-8543fb1992c1d8695a73": {
       "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC News - Breaking News, Latest News and Videos",
@@ -436,12 +449,12 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-24T22:16:32Z",
+      "last_ranked_at": "2026-12-24T22:31:18Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-25-3a766de542e264c8e04e": {
       "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -503,28 +516,29 @@
       "id": "2026-12-25-3a766de542e264c8e04e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:01:38Z",
-      "last_ranked_at": "2026-12-24T22:16:32Z",
+      "last_ranked_at": "2026-12-24T22:31:18Z",
       "first_published_at": "2026-12-24T18:45:02Z",
       "latest_published_at": "2026-12-24T19:14:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-25-877eaabe505bd0377c77": {
-      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WWCP",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDY2aEMxS0x0Szl5b2VDeVl5aDc4MHFUTS1sMGRrVXJtc2xxY0xtaDIxYjhUZWc0UnVBWEprWVd1MEFWaEF6MklXN3IwdTZ0UHBUQkhhZ3QzdTlsWTFrZVY4SEdIQkJBLTFadVJNSDlOWmpDb2lsb1YzMk1UQzlxdkd4YXQyV3pCalZJSnptLThtVjRWeFNvS2ExRXE3QXp0VkJweWdtaW95UHRDZVZoOGs0QTc5aHFZRkVCY04wYVAzbzF5NkRDRktfT3FKbjA1bzF6Q1l5QjFBbndB?oc=5",
-      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence WWCP",
+      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KABB",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONl9LUThyY2ZzME1aR1RPcjg3WlVqV01icnh3WXBOU05CQ3Q3Mi16X3p6V2RRQ3FDaFlYb0kxci1SQ0Vkd2l1NU5EbGpHdlk4U2l4WjVJMm9rWHhPSHdGelFHOFhmX2MzU1VGRWVQWHFmT2MxVUl0dEpSejNnOF9DVzFYWDlDb1ZmMnp5eU03VGhJWUhqRXJWb1A4TjE4UndKMW9BWHhYUzlZeW1zMWNXRDdGRXlFSHRuZF9UY3pxU2FzcXBSMEN5STNoTmh4OFVTTkhLUEg4MVdPODcxMTB6b2gxWkhSd0JVYzVIc0E1Smljb19pWHB5WTZEaw?oc=5",
+      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence KABB",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WWCP",
-      "publisher_url": "https://fox8tv.com",
+      "publisher": "KABB",
+      "publisher_url": "https://foxsanantonio.com",
       "country": "US",
-      "published_at": "2026-12-24T19:56:33Z",
+      "published_at": "2026-12-24T21:11:33Z",
       "lang": "en",
-      "t": "Sam Altman呼吁建立新的联邦人工智能机构-WWCP",
-      "source_count": 6,
-      "article_count": 6,
+      "t": "Sam Altman呼吁建立新的联邦人工智能机构-KABB",
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
+        "KABB",
         "KHGI",
         "The National Desk",
         "WCIV",
@@ -533,6 +547,18 @@
         "WWCP"
       ],
       "articles": [
+        {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KABB",
+          "t": "Sam Altman呼吁建立新的联邦人工智能机构-KABB",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONl9LUThyY2ZzME1aR1RPcjg3WlVqV01icnh3WXBOU05CQ3Q3Mi16X3p6V2RRQ3FDaFlYb0kxci1SQ0Vkd2l1NU5EbGpHdlk4U2l4WjVJMm9rWHhPSHdGelFHOFhmX2MzU1VGRWVQWHFmT2MxVUl0dEpSejNnOF9DVzFYWDlDb1ZmMnp5eU03VGhJWUhqRXJWb1A4TjE4UndKMW9BWHhYUzlZeW1zMWNXRDdGRXlFSHRuZF9UY3pxU2FzcXBSMEN5STNoTmh4OFVTTkhLUEg4MVdPODcxMTB6b2gxWkhSd0JVYzVIc0E1Smljb19pWHB5WTZEaw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://foxsanantonio.com",
+          "published_at": "2026-12-24T21:11:33Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KABB"
+        },
         {
           "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WWCP",
           "t": "Sam Altman呼吁建立新的联邦人工智能机构-WWCP",
@@ -609,13 +635,13 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-24T22:16:32Z",
+      "last_ranked_at": "2026-12-24T22:31:18Z",
       "first_published_at": "2026-12-24T19:42:22Z",
-      "latest_published_at": "2026-12-24T19:56:33Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 4
+      "latest_published_at": "2026-12-24T21:11:33Z",
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 3
     }
   },
-  "updated_at": "2026-12-24T22:16:32Z"
+  "updated_at": "2026-12-24T22:31:18Z"
 }
