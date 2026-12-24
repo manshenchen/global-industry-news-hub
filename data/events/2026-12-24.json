@@ -410,7 +410,7 @@
       "id": "2026-12-24-f4f42cf8c9cbf5214c12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:16:24Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T11:00:00Z",
       "latest_published_at": "2026-12-23T16:16:02Z",
       "total_article_count": 4,
@@ -477,12 +477,12 @@
       "id": "2026-12-24-6569b72fbf09d4be0341",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:46:20Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T16:00:00Z",
       "latest_published_at": "2026-12-23T16:01:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-24-54b5a8f82813943d2501": {
       "title": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto - Cincinnati Enquirer",
@@ -583,7 +583,7 @@
       "id": "2026-12-24-54b5a8f82813943d2501",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T18:46:30Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T11:03:00Z",
       "latest_published_at": "2026-12-23T16:23:02Z",
       "total_article_count": 6,
@@ -650,7 +650,7 @@
       "id": "2026-12-24-dc80d9174a21546d46ea",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T19:31:37Z",
-      "last_ranked_at": "2026-12-24T04:46:28Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T15:57:00Z",
       "latest_published_at": "2026-12-23T15:58:05Z",
       "total_article_count": 3,
@@ -914,7 +914,7 @@
       "id": "2026-12-24-e75c798a71eb225e1df2",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T20:34:43Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T19:35:49Z",
       "latest_published_at": "2026-12-24T01:53:40Z",
       "total_article_count": 13,
@@ -1165,7 +1165,7 @@
       "id": "2026-12-24-4ab36a28a766560b5616",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T21:31:50Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T20:39:05Z",
       "latest_published_at": "2026-12-24T02:37:30Z",
       "total_article_count": 12,
@@ -1307,30 +1307,44 @@
       "rank": 20
     },
     "2026-12-24-d96548501fe83ae4f0b3": {
-      "title": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' - KTUL",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUk9TdDlaSTZ2OHNPVjhXM2poUjVncTlkZ2xuMTI1QXQ1ZXk5Q2d4ZzB6d2JuS3I4SjFIWXBjUV84NXRPVjd1VDlxTVJCM3lPeFB6Vm9kSVlLTndGbk9maVFLTDgwTzI4Wl9yQnhPVE9HaDBGM3NkQVVERGdITXFfVjR4M2xUSHZNOC1GUEtzRFZGTFpCeE1RUS02SlFXMG5nSEVKYXp2MnhpclVEQ015UUZqUFR3bjFWWTdPZU1iM2hWbjhfTFRXamctZFQwTk93WUE?oc=5",
-      "summary": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' KTUL",
+      "title": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' - WCYB",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ2RTlPVi1aVy1Idy0xTld2bVJLWnFFMUptb3hHNFdOR3pmSlFmOUl2c0dxRTNiS3RiQzhDRldZTk4yU2pfMkhlV1VWMjFERklTbHpySUp2NnplRHZhTE1TWTBOZURrQVltY1JaSzBQTHNsRmRKbTFKamhzYkRTcjd1WUlpZElIRnctVVl0eW5kWFc4ZTBJWGF1aUpkeHFsUm5EdVVhZXlzdDB0ZDJYS2lSTmxvTmt2aUpMaExZdGxzTEM4VzZmRGVpWHJQbGxldGc?oc=5",
+      "summary": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' WCYB",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KTUL",
-      "publisher_url": "https://ktul.com",
+      "publisher": "WCYB",
+      "publisher_url": "https://wcyb.com",
       "country": "US",
-      "published_at": "2026-12-23T23:23:44Z",
+      "published_at": "2026-12-24T02:08:56Z",
       "lang": "en",
       "t": "AI毁了圣诞节的魔法吗?",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
+        "13wham.com",
         "KATV",
         "KEYE",
         "KSNV",
         "KTUL",
         "National News Desk",
         "WCIV",
+        "WCYB",
         "WLOS",
         "WPDE"
       ],
       "articles": [
+        {
+          "title": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' - WCYB",
+          "t": "AI毁了圣诞节的魔法吗?",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ2RTlPVi1aVy1Idy0xTld2bVJLWnFFMUptb3hHNFdOR3pmSlFmOUl2c0dxRTNiS3RiQzhDRldZTk4yU2pfMkhlV1VWMjFERklTbHpySUp2NnplRHZhTE1TWTBOZURrQVltY1JaSzBQTHNsRmRKbTFKamhzYkRTcjd1WUlpZElIRnctVVl0eW5kWFc4ZTBJWGF1aUpkeHFsUm5EdVVhZXlzdDB0ZDJYS2lSTmxvTmt2aUpMaExZdGxzTEM4VzZmRGVpWHJQbGxldGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wcyb.com",
+          "published_at": "2026-12-24T02:08:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCYB"
+        },
         {
           "title": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' - KTUL",
           "t": "AI毁了圣诞节的魔法吗?",
@@ -1378,6 +1392,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KEYE"
+        },
+        {
+          "title": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' - 13wham.com",
+          "t": "AI在破坏圣诞的魔力吗?",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbFZVcGN5aTNOVTZKNkV4a3V2X2tJRDMyeXFHOFBwY1dHcGNsajJDOGQwX1QtZ25oaHhDajdEU1kzT2RnZm1oVFVtU1BJZC1ieVF0ak9TeG12ZHBDTFdhWGFNU0hTTXlDQXZCOUNvTGIzTTg2SGdpTmFwZ05uWE5uSWcwaHhMa25mWmFLeGFTek5sWi1SYlNMUmNrQllrT2c1MGNWVlJwYkFVdkJXRkNlTklkWXBST0tyOHhVZURmOWJRWnlRSnNEV2JKOVNTdXU5cWFkZg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://13wham.com",
+          "published_at": "2026-12-23T23:03:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "13wham.com"
         },
         {
           "title": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' - WCIV",
@@ -1431,12 +1457,12 @@
       "id": "2026-12-24-d96548501fe83ae4f0b3",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T23:46:18Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T23:00:02Z",
-      "latest_published_at": "2026-12-23T23:23:44Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
-      "rank": 5
+      "latest_published_at": "2026-12-24T02:08:56Z",
+      "total_article_count": 10,
+      "total_source_count": 10,
+      "rank": 4
     },
     "2026-12-24-1d0f040c02a7fe8db66a": {
       "title": "ブローバの電子式音叉時計「アキュトロン」から新作3モデル - 往年のアルファ型ケースも復刻 - Infoseek",
@@ -1498,12 +1524,12 @@
       "id": "2026-12-24-1d0f040c02a7fe8db66a",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:16:37Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T22:00:00Z",
       "latest_published_at": "2026-12-23T22:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-24-4ea4f3904ac2079c71a5": {
       "title": "联合国大会任命联合国副秘书长波拉德为代理秘书长 - 求是",
@@ -1616,7 +1642,7 @@
       "id": "2026-12-24-4ea4f3904ac2079c71a5",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:31:21Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T20:27:01Z",
       "latest_published_at": "2026-12-24T01:54:43Z",
       "total_article_count": 7,
@@ -1696,7 +1722,7 @@
       "id": "2026-12-24-51fc8233c36c6dd4a21d",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:44:48Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T06:27:00Z",
       "latest_published_at": "2026-12-24T00:47:00Z",
       "total_article_count": 4,
@@ -1763,7 +1789,7 @@
       "id": "2026-12-24-ed4ed386adbd9531d050",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T01:46:33Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T22:04:00Z",
       "latest_published_at": "2026-12-24T01:23:07Z",
       "total_article_count": 3,
@@ -1830,12 +1856,12 @@
       "id": "2026-12-24-4ebd6266187e8ef30b12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T03:31:44Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T20:00:00Z",
       "latest_published_at": "2026-12-23T20:24:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-24-27821ba95a27ec9721a4": {
       "title": "US and China agree to extend trade truce by six months",
@@ -1897,7 +1923,7 @@
       "id": "2026-12-24-27821ba95a27ec9721a4",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T03:46:17Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T22:48:12Z",
       "latest_published_at": "2026-12-24T04:50:47Z",
       "total_article_count": 3,
@@ -1977,7 +2003,7 @@
       "id": "2026-12-24-9b34334c73d1fa417370",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T05:01:29Z",
-      "last_ranked_at": "2026-12-24T05:01:29Z",
+      "last_ranked_at": "2026-12-24T05:16:23Z",
       "first_published_at": "2026-12-23T08:22:41Z",
       "latest_published_at": "2026-12-24T02:39:50Z",
       "total_article_count": 4,
@@ -1985,5 +2011,5 @@
       "rank": 9
     }
   },
-  "updated_at": "2026-12-24T05:01:29Z"
+  "updated_at": "2026-12-24T05:16:23Z"
 }
