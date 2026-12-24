@@ -62,12 +62,12 @@
       "id": "2026-12-25-08c5ea325f9e0d04b3a6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T16:16:12Z",
-      "last_ranked_at": "2026-12-24T19:31:40Z",
+      "last_ranked_at": "2026-12-24T19:46:10Z",
       "first_published_at": "2026-12-24T14:00:02Z",
       "latest_published_at": "2026-12-24T14:24:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-25-e2a603a66321051b762b": {
       "title": "广东：到2028年底规上工业企业实现AI应用全覆盖 - 粤港澳大湾区门户网",
@@ -276,7 +276,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-24T19:31:40Z",
+      "last_ranked_at": "2026-12-24T19:46:10Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:20:03Z",
       "total_article_count": 4,
@@ -343,13 +343,80 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-24T19:31:40Z",
+      "last_ranked_at": "2026-12-24T19:46:10Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T18:47:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 16
+    },
+    "2026-12-25-8543fb1992c1d8695a73": {
+      "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ21jdE1xaEVaUklmR3V0c29QZDRtVEZWZGFBWGJQdFBOX1M3QVFabU1laUhrRXMyOEptV3BsbEtKLU9GMkxxN3NDZDB4emRoZEdSbXRJQS01alBhOTVPTGIyeGYwbnhMSm8xYUVZU1cxeUlIWWVqcm4yVjVfUWdtZUdZQVZ6X3gwbmhvczBqZDZON1dKaTlWWlhpeDBDcllQZVhjONIBqgFBVV95cUxQbXE2Y245bDJsazY5Q1dhQTBFUnR2bEZGSkVzSHNac0NJZld0ZVU4UWlYZjRlOV95eXNZTkNRdFBFVC1CN3NRLWJ6ckR6VWd2bXVJRWFydGZwbEZtNXdDeTNKYjF4M1JzNmdUMERPQ0xrT1U0V1lsZExXLVRiYWFNc3VBbk1UUEEwVThPWjBLOTFoZnBWbjN0VW9zNGZRNENsNHVfTkYyYkVjdw?oc=5",
+      "summary": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight ABC News - Breaking News, Latest News and Videos",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "publisher_url": "https://abcnews.com",
+      "country": "US",
+      "published_at": "2026-12-24T18:34:02Z",
+      "lang": "en",
+      "t": "OpenAI的Altman警告AI已经到了转折点,敦促加强联邦监督 - ABC新闻 - Breaking News,最新新闻和视频",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "Daily Herald",
+        "WKMG"
+      ],
+      "articles": [
+        {
+          "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC News - Breaking News, Latest News and Videos",
+          "t": "OpenAI的Altman警告AI已经到了转折点,敦促加强联邦监督 - ABC新闻 - Breaking News,最新新闻和视频",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ21jdE1xaEVaUklmR3V0c29QZDRtVEZWZGFBWGJQdFBOX1M3QVFabU1laUhrRXMyOEptV3BsbEtKLU9GMkxxN3NDZDB4emRoZEdSbXRJQS01alBhOTVPTGIyeGYwbnhMSm8xYUVZU1cxeUlIWWVqcm4yVjVfUWdtZUdZQVZ6X3gwbmhvczBqZDZON1dKaTlWWlhpeDBDcllQZVhjONIBqgFBVV95cUxQbXE2Y245bDJsazY5Q1dhQTBFUnR2bEZGSkVzSHNac0NJZld0ZVU4UWlYZjRlOV95eXNZTkNRdFBFVC1CN3NRLWJ6ckR6VWd2bXVJRWFydGZwbEZtNXdDeTNKYjF4M1JzNmdUMERPQ0xrT1U0V1lsZExXLVRiYWFNc3VBbk1UUEEwVThPWjBLOTFoZnBWbjN0VW9zNGZRNENsNHVfTkYyYkVjdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-24T18:34:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - Daily Herald",
+          "t": "OpenAI的Altman警告AI已经到了转折点,",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1taXlKREJzMVdjS3BPbTdUelNXX0xsLTRLZkdIMUFGaWx6cnpuTGI5SDBrc1hsb3dmMERrWWVORzFENm1DZWpoSWQtZzNfV05qS0t3a0NyaXp4OHRZWmtrVzJsd29qNDdHYml5RjEzZkNXUU55bGpxeS1lWTQ5dG8?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dailyherald.com",
+          "published_at": "2026-12-24T17:32:43Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Daily Herald"
+        },
+        {
+          "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - WKMG",
+          "t": "OpenAI的Altman警告AI已经到了转折点,敦促加强联邦监督——WKMG",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ0JucGg3YlZZZlBjUUl5LWdVRnFKV1dGSk9OSkFMT1JneXQza1RQZTEwTHRoYm9jc3lxb19FeDQ4Z2ZTNGhheDNBa2NtSWpCUzhfaXloZHhGVmxkc3ZtSGEzemNBenBQQlBBelpfZGNuc2liYlpMWDBHRFI1TkhXbkdNajJueXpMaTQ2a2s4SDBtTTZyTUhNdm9uS3hyQkpRNnlaQjY1YUY2Tk9wUElsei1vNTlaWHFHWUFDNV9WbkpXNVpNaGM0MGFOcjFScDA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.clickorlando.com",
+          "published_at": "2026-12-24T17:18:39Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKMG"
+        }
+      ],
+      "id": "2026-12-25-8543fb1992c1d8695a73",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-24T19:46:10Z",
+      "last_ranked_at": "2026-12-24T19:46:10Z",
+      "first_published_at": "2026-12-24T17:18:39Z",
+      "latest_published_at": "2026-12-24T18:34:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-24T19:31:40Z"
+  "updated_at": "2026-12-24T19:46:10Z"
 }
