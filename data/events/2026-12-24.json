@@ -410,7 +410,7 @@
       "id": "2026-12-24-f4f42cf8c9cbf5214c12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:16:24Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T11:00:00Z",
       "latest_published_at": "2026-12-23T16:16:02Z",
       "total_article_count": 4,
@@ -490,7 +490,7 @@
       "id": "2026-12-24-6569b72fbf09d4be0341",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:46:20Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T16:00:00Z",
       "latest_published_at": "2026-12-23T16:01:45Z",
       "total_article_count": 4,
@@ -596,7 +596,7 @@
       "id": "2026-12-24-54b5a8f82813943d2501",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T18:46:30Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T11:03:00Z",
       "latest_published_at": "2026-12-23T16:23:02Z",
       "total_article_count": 6,
@@ -927,12 +927,12 @@
       "id": "2026-12-24-e75c798a71eb225e1df2",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T20:34:43Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T19:35:49Z",
       "latest_published_at": "2026-12-24T01:53:40Z",
       "total_article_count": 13,
       "total_source_count": 13,
-      "rank": 1
+      "rank": 2
     },
     "2026-12-24-a7a6677a8649a5b71160": {
       "title": "Pope Leo's encyclical key catalyst, guide in global AI conversation during 2026 - Detroit Catholic",
@@ -1013,10 +1013,11 @@
       "published_at": "2026-12-24T02:37:30Z",
       "lang": "en",
       "t": "白宫强调执行现行法律,因为国会寻求大赦国际的保障——WEAR-TV",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "KABB",
+        "KMPH Fox 26",
         "KSNV",
         "KVII",
         "National News Desk",
@@ -1053,6 +1054,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WWMT"
+        },
+        {
+          "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards - KMPH Fox 26",
+          "t": "白宫强调执行现行法律,因为国会寻求大赦国际的保障措施-KMPH Fox 26",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmExVUJyZFlRWl9MRUk2V3RIOGU4QXpoWE1fQWNsNWl6X0ZHdnVvVzJUSTlxRzJOUWRzZFlWUm5GYnBDVlNJeXhjQktmY3owM3BPcVFrTXpZUV90Nkd6T3hFWU1XOXVlRnZLd3pNejBPX1RCYzlsenR6cF8yR0ZBYi1md05mZ3VBQV9lNEZBSlJRX0l4WXo4M3haejMyLVlhSHdXSWJtblRGdGFCTUYtRTV5YXZSbVE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kmph.com",
+          "published_at": "2026-12-24T02:10:23Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KMPH Fox 26"
         },
         {
           "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards - WPEC",
@@ -1178,12 +1191,12 @@
       "id": "2026-12-24-4ab36a28a766560b5616",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T21:31:50Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T20:39:05Z",
       "latest_published_at": "2026-12-24T02:37:30Z",
-      "total_article_count": 12,
-      "total_source_count": 12,
-      "rank": 3
+      "total_article_count": 13,
+      "total_source_count": 13,
+      "rank": 1
     },
     "2026-12-24-3fd2b7e36a7457ad2e00": {
       "title": "Computer Solutions East Highlights Microsoft Solutions Partner for Data & AI Designation - The Des Moines Register",
@@ -1470,7 +1483,7 @@
       "id": "2026-12-24-d96548501fe83ae4f0b3",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T23:46:18Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T23:00:02Z",
       "latest_published_at": "2026-12-24T02:08:56Z",
       "total_article_count": 10,
@@ -1537,12 +1550,12 @@
       "id": "2026-12-24-1d0f040c02a7fe8db66a",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:16:37Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T22:00:00Z",
       "latest_published_at": "2026-12-23T22:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-24-4ea4f3904ac2079c71a5": {
       "title": "联合国大会任命联合国副秘书长波拉德为代理秘书长 - 求是",
@@ -1655,7 +1668,7 @@
       "id": "2026-12-24-4ea4f3904ac2079c71a5",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:31:21Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T20:27:01Z",
       "latest_published_at": "2026-12-24T01:54:43Z",
       "total_article_count": 7,
@@ -1735,7 +1748,7 @@
       "id": "2026-12-24-51fc8233c36c6dd4a21d",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T00:44:48Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T06:27:00Z",
       "latest_published_at": "2026-12-24T00:47:00Z",
       "total_article_count": 4,
@@ -1802,12 +1815,12 @@
       "id": "2026-12-24-ed4ed386adbd9531d050",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T01:46:33Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T22:04:00Z",
       "latest_published_at": "2026-12-24T01:23:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-24-4ebd6266187e8ef30b12": {
       "title": "日曜劇場『Mr.MYSTERY?』“犯人役”を異例の先行発表 初回ゲストに大泉洋「こんなワクワクする光栄な仕事はありませんでした！」 - ｄメニューニュース",
@@ -1869,12 +1882,12 @@
       "id": "2026-12-24-4ebd6266187e8ef30b12",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T03:31:44Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T20:00:00Z",
       "latest_published_at": "2026-12-23T20:24:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-24-27821ba95a27ec9721a4": {
       "title": "US and China agree to extend trade truce by six months",
@@ -1936,17 +1949,17 @@
       "id": "2026-12-24-27821ba95a27ec9721a4",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T03:46:17Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T22:48:12Z",
       "latest_published_at": "2026-12-24T04:50:47Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-24-9b34334c73d1fa417370": {
       "title": "今年以来消费品以旧换新政策惠及超3亿人次 - 光明网",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14ZkIxdTFqUEFzcDV1TWJIdmE0VDROOXlMVEUteUZXYXk5VTFOeHN1cDRXem04QXQzU3ZWWnlOSXhGVEstaXpzQXB5dnBYR1NXdi1fcEV2WDl6a0pSUnltLTBoX3FiUQ?oc=5",
-      "summary": "今年以来消费品以旧换新政策惠及超3亿人次 光明网 【天眼时评】补是起点，通是功夫 搜狐网 153家企业参与、销售超19万台 通川区以旧换新撬动消费超6亿元 人民网－四川频道 直通部委｜今年消费品以旧换新惠及超3亿人次 重大气象灾害寒潮四级应急响应启动 Jiemian.com 【2026·秦安答卷】秦安：以旧换新政策落地见效 3.2万单补贴惠民生(图) 天水在线",
+      "summary": "今年以来消费品以旧换新政策惠及超3亿人次 光明网 153家企业参与、销售超19万台 通川区以旧换新撬动消费超6亿元 人民网－四川频道 直通部委｜今年消费品以旧换新惠及超3亿人次 重大气象灾害寒潮四级应急响应启动 Jiemian.com 【2026·秦安答卷】秦安：以旧换新政策落地见效 3.2万单补贴惠民生(图) 天水在线 以旧换新强劲释放消费新动能 政策落地见成效 中华网",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "光明网",
@@ -2016,13 +2029,80 @@
       "id": "2026-12-24-9b34334c73d1fa417370",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T05:01:29Z",
-      "last_ranked_at": "2026-12-24T05:31:33Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
       "first_published_at": "2026-12-23T08:22:41Z",
       "latest_published_at": "2026-12-24T02:39:50Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 9
+    },
+    "2026-12-24-b68bbb5eded8e2f59e46": {
+      "title": "住房城乡建设部：努力稳住房地产市场 - 人民网财经",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0d3U3d25NNUpOM1NMdDVtd1Nhd2xya08wWDVjSWp0OFNvSVJqZFNVOW1DV0tiSFl5T0NtOVZtS1BETS1tUm9Yb25JSVJfTkttYnZkQ1g2QW5wTi1zRmx0aEpVOUJ5TVFYckdZc0pn?oc=5",
+      "summary": "住房城乡建设部：努力稳住房地产市场 人民网财经 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "人民网财经",
+      "publisher_url": "http://finance.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-24T05:25:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "人民网财经",
+        "新华网",
+        "紫牛新闻"
+      ],
+      "articles": [
+        {
+          "title": "住房城乡建设部：努力稳住房地产市场 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0d3U3d25NNUpOM1NMdDVtd1Nhd2xya08wWDVjSWp0OFNvSVJqZFNVOW1DV0tiSFl5T0NtOVZtS1BETS1tUm9Yb25JSVJfTkttYnZkQ1g2QW5wTi1zRmx0aEpVOUJ5TVFYckdZc0pn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-24T05:25:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "住房城乡建设部：努力稳住房地产市场 - 紫牛新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GNDJyTEgzLWlDUnZwd05vVW1vdmp5T0c0WkRxMFA1Qkx5Y2J4aWg5RlZoNzlqTkZrTmc3aVZBVExNaTRWR1lmYmg2UThxdUE4Q3Q1WTd2Q2UzTHYxeEJhZS1sdDlVTVVE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.yzwb.net",
+          "published_at": "2026-12-24T05:03:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "紫牛新闻"
+        },
+        {
+          "title": "住房城乡建设部：努力稳住房地产市场 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd193TEczUGtUcm43V3haWHRUQnUzWlFOYm5zTFU3RGJxVGJBWWJPRXViSjVkQ0V1ZG5rWnhQNVU1RTlLV1lBcFdoaGR2ZlE0TUh6YXdmUXJ2a2tsVlZEM2JUMHowbXZ1aTNQeFQ3b1BXMVFXSHd1V2ZuRHFoeEFKU3JYVVktbDFa?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-24T04:50:09Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-24-b68bbb5eded8e2f59e46",
+      "detail_path": "data/events/2026-12-24.json",
+      "first_seen_at": "2026-12-24T05:46:24Z",
+      "last_ranked_at": "2026-12-24T05:46:24Z",
+      "first_published_at": "2026-12-24T04:50:09Z",
+      "latest_published_at": "2026-12-24T05:25:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-24T05:31:33Z"
+  "updated_at": "2026-12-24T05:46:24Z"
 }
