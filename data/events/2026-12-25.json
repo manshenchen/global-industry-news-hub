@@ -62,12 +62,12 @@
       "id": "2026-12-25-08c5ea325f9e0d04b3a6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T16:16:12Z",
-      "last_ranked_at": "2026-12-24T22:46:08Z",
+      "last_ranked_at": "2026-12-24T23:01:57Z",
       "first_published_at": "2026-12-24T14:00:02Z",
       "latest_published_at": "2026-12-24T14:24:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-25-e2a603a66321051b762b": {
       "title": "广东：到2028年底规上工业企业实现AI应用全覆盖 - 粤港澳大湾区门户网",
@@ -289,12 +289,12 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-24T22:46:08Z",
+      "last_ranked_at": "2026-12-24T23:01:57Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-25-2a793382030229d28531": {
       "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Daytona Beach News-Journal",
@@ -308,11 +308,12 @@
       "published_at": "2026-12-24T19:09:03Z",
       "lang": "en",
       "t": "Small Towns, Big Technology: New Education Book 探究美国各地AI和数据中心的好处-代托纳海滩新闻-杂志",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Daytona Beach News-Journal",
         "Detroit Free Press",
+        "Palm Beach Daily News",
         "The Des Moines Register",
         "The Detroit News"
       ],
@@ -342,6 +343,18 @@
           "publisher": "The Detroit News"
         },
         {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Palm Beach Daily News",
+          "t": "Small Towns, Big Technology: New Education Book 探索AI和数据中心在全美的效益-棕榈滩日报",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVGc2VGNrOEJNNkpXNndzeDNXWXJ0M0NCMmlsNmdSMmczSU11aDZDTHRNUktIckJwbS1wYzc3RlRQXzdwZ0VaQnNjaE9GWm9wZ0FyQmNzNURlOHczdDNmVkZUM0pOTDhHRXVFSG9FNi1KZWh4OVJmR1Rlc1F2cS1JYXVQUHdtNzk4TUNVZjdfNVpPUXR2V3NRVVZVWXhjeDdnZGd1b21FcHpET1lQanJlTzhxQUIyTDBpb1dFaHNPQklLZndMTE5tQlAxMEI4Z0hGQ2hpdkwteFRXVVNfLVlueW9YNDRPaXI0WThhWmJrUjVkRjI0eEVNLVNWWDBaMms?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.palmbeachdailynews.com",
+          "published_at": "2026-12-24T18:47:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Palm Beach Daily News"
+        },
+        {
           "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Des Moines Register",
           "t": "Small Towns, Big Technology: New Education Book 探索全美AI和数据中心的效益 - 得梅因人登记册",
           "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWGNweG9xOUpEQWw0TkpySHNrNjBSa0RGVGJwOHBHaUMxdEg2amZsZE9aNEZWLUl2XzZILUZ4cVRWNkQyOTlGYUo5YU54WlVjTWpSWTh5X1JLaXFxYUM0SDg0b0VVSkhEd3FoSG1PS2lmbjBka2dvTGZvV3ZjenRVb215Ykg4c015bXE3UWlwM1lJQWxTSUtHbi16X0o4ZlE1UUJ4VHZHTk9QeGthWWxxWmNkcDlVZ2o0Y0dZUS1vZng2VWprVGJIMmtPRUt1YkFSTFFsaTJlQ3JYR0VZbWVUdXZLV09peVRzek80aVNTR21wdnpqVG1KVVlIbHhUdw?oc=5",
@@ -369,12 +382,12 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-24T22:46:08Z",
+      "last_ranked_at": "2026-12-24T23:01:57Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T19:09:03Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 10
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 6
     },
     "2026-12-25-8543fb1992c1d8695a73": {
       "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC News - Breaking News, Latest News and Videos",
@@ -449,7 +462,7 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-24T22:46:08Z",
+      "last_ranked_at": "2026-12-24T23:01:57Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
@@ -516,7 +529,7 @@
       "id": "2026-12-25-3a766de542e264c8e04e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:01:38Z",
-      "last_ranked_at": "2026-12-24T22:46:08Z",
+      "last_ranked_at": "2026-12-24T23:01:57Z",
       "first_published_at": "2026-12-24T18:45:02Z",
       "latest_published_at": "2026-12-24T19:14:11Z",
       "total_article_count": 3,
@@ -648,7 +661,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-24T22:46:08Z",
+      "last_ranked_at": "2026-12-24T23:01:57Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-24T21:11:33Z",
       "total_article_count": 8,
@@ -656,5 +669,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2026-12-24T22:46:08Z"
+  "updated_at": "2026-12-24T23:01:57Z"
 }
