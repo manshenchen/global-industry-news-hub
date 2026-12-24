@@ -276,7 +276,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-24T20:31:35Z",
+      "last_ranked_at": "2026-12-24T20:46:22Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:20:03Z",
       "total_article_count": 4,
@@ -343,12 +343,12 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-24T20:31:35Z",
+      "last_ranked_at": "2026-12-24T20:46:22Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T18:47:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-25-8543fb1992c1d8695a73": {
       "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC News - Breaking News, Latest News and Videos",
@@ -423,7 +423,7 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-24T20:31:35Z",
+      "last_ranked_at": "2026-12-24T20:46:22Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
@@ -490,13 +490,80 @@
       "id": "2026-12-25-3a766de542e264c8e04e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:01:38Z",
-      "last_ranked_at": "2026-12-24T20:31:35Z",
+      "last_ranked_at": "2026-12-24T20:46:22Z",
       "first_published_at": "2026-12-24T18:45:02Z",
       "latest_published_at": "2026-12-24T19:14:11Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
+    },
+    "2026-12-25-877eaabe505bd0377c77": {
+      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCYB",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXRfN3B1bURQb1pLM2llVFVkNUhTczFLd29zMkRXTlBicU5EVzJVWG5MbmN6ZEdzX3JzLXlNdko5LXdXZ0RfRmVaYzVpNUs4elIxeFpqX3pueDdxNGZtVWFHLTI4TW1IeDQwQ3pLYXJyNk05cThjLUo5QmtmRG1NZWlqR3FzdHd3cEFUSlNES1NXRk51ZmY1Y195QlRtb2NqYU83MWdCXzRHcEdHV1kyazQwMGxXQ2FZVzI4b2JXQjNlWGRrYkktcUQ1SzdZUExDRjQ2aEFETzZiQQ?oc=5",
+      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence WCYB",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WCYB",
+      "publisher_url": "https://wcyb.com",
+      "country": "US",
+      "published_at": "2026-12-24T19:43:55Z",
+      "lang": "en",
+      "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCYB",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "The National Desk",
+        "WCYB",
+        "WPEC"
+      ],
+      "articles": [
+        {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCYB",
+          "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCYB",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXRfN3B1bURQb1pLM2llVFVkNUhTczFLd29zMkRXTlBicU5EVzJVWG5MbmN6ZEdzX3JzLXlNdko5LXdXZ0RfRmVaYzVpNUs4elIxeFpqX3pueDdxNGZtVWFHLTI4TW1IeDQwQ3pLYXJyNk05cThjLUo5QmtmRG1NZWlqR3FzdHd3cEFUSlNES1NXRk51ZmY1Y195QlRtb2NqYU83MWdCXzRHcEdHV1kyazQwMGxXQ2FZVzI4b2JXQjNlWGRrYkktcUQ1SzdZUExDRjQ2aEFETzZiQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wcyb.com",
+          "published_at": "2026-12-24T19:43:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCYB"
+        },
+        {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WPEC",
+          "t": "Sam Altman呼吁建立新的联邦人工智能机构-WPEC",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQUJJZUNyV2hpUXdycTQzdTlZN2JDbjhhaDZ1VjRKT2JJRVYxRHVjdXhPMjd0T3dKbjVKZkFwMnM2SVlCMW4xWVUzLXlrb21WV1BKcW9EYlM4UzY3SUwyYV9wdnBRaGxvMno4a0xqNnVFWEF6WUEyamhLbGJULVdNa29nMkdkcldDMXdQZnhmaWUxZkpXbzkyTVNzRFFiaVVIdFY5YmxIN0FudnhxRUpSMFc5eFh6VGRVQlpfY1lTZXBhWkxCOUo1cl81c3ZRQXgtRzU1SjBvMDFmRjQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cbs12.com",
+          "published_at": "2026-12-24T19:43:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPEC"
+        },
+        {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - The National Desk",
+          "t": "萨姆·阿尔特曼呼吁建立新的联邦人工智能机构——国家服务台",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVRwbjE5clU1SWE2cXlkNWdMS3NkWmtvY2loVnBoQWtXc1BtUi1vSkJ3djdCTG5MRlNxSmNUYUtxd0JqWWlGYTVJNENGaUVPRnZlMEhrdDNkclNkY0R0VndnUjRBR254SVNYZUE4Q2pHbVhUZW5fSjE0MUFUZld0TWttRHRTcm1COGJGMFJJeERzOVdTVEV4QmlTXzlPNHRsUFc5d1huX0xYU1pNcktZdm1ralMyRlN1MEp3LUc2NjNhMHFQQi1JT3RRZ0o2Y1JURHB2U0dDbDFtWjVUTmJGMGZpUWpla2xFVXprZ2VESQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://thenationaldesk.com",
+          "published_at": "2026-12-24T19:42:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The National Desk"
+        }
+      ],
+      "id": "2026-12-25-877eaabe505bd0377c77",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-24T20:46:22Z",
+      "last_ranked_at": "2026-12-24T20:46:22Z",
+      "first_published_at": "2026-12-24T19:42:22Z",
+      "latest_published_at": "2026-12-24T19:43:55Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 17
     }
   },
-  "updated_at": "2026-12-24T20:31:35Z"
+  "updated_at": "2026-12-24T20:46:22Z"
 }
