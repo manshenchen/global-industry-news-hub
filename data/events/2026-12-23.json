@@ -2329,14 +2329,13 @@
       "published_at": "2026-12-23T20:27:25Z",
       "lang": "en",
       "t": "人工智能:Anthropic内部的AI特工能够无所事事地叛逃,",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "6abc Philadelphia",
         "ABC11 News",
         "ABC7 Chicago",
-        "KCTV",
-        "WJHG"
+        "KCTV"
       ],
       "articles": [
         {
@@ -2499,12 +2498,12 @@
       "id": "2026-12-23-ccf3125e9b0c07ea567a",
       "detail_path": "data/events/2026-12-23.json",
       "first_seen_at": "2026-12-23T15:16:14Z",
-      "last_ranked_at": "2026-12-24T14:46:17Z",
+      "last_ranked_at": "2026-12-24T15:01:42Z",
       "first_published_at": "2026-12-23T14:25:00Z",
       "latest_published_at": "2026-12-23T20:27:25Z",
       "total_article_count": 13,
       "total_source_count": 13,
-      "rank": 8
+      "rank": 11
     },
     "2026-12-23-9673ce43661f615e8810": {
       "title": "SMX Takes AI Into the Molecular World, Opening a New Frontier for Industrial Innovation - The Detroit News",
@@ -2574,5 +2573,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-24T14:46:17Z"
+  "updated_at": "2026-12-24T15:01:42Z"
 }
