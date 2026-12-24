@@ -62,7 +62,7 @@
       "id": "2026-12-25-08c5ea325f9e0d04b3a6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T16:16:12Z",
-      "last_ranked_at": "2026-12-24T23:01:57Z",
+      "last_ranked_at": "2026-12-24T23:16:31Z",
       "first_published_at": "2026-12-24T14:00:02Z",
       "latest_published_at": "2026-12-24T14:24:05Z",
       "total_article_count": 3,
@@ -289,35 +289,48 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-24T23:01:57Z",
+      "last_ranked_at": "2026-12-24T23:16:31Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     "2026-12-25-2a793382030229d28531": {
-      "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Daytona Beach News-Journal",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVmRJc2RsZWgtRUEza3hXRnpzUzVtWEwteW5pd08tTWlPUHREWjMwRFVrNGVId2U2cWRYMkZqRUlaajNLM2NCN2Q0VzVvb1kyZWNfTlBfdXI0SGduRHhYU3E2TEJ0LVdvYWFfM1BWN3pRbVBEaGNSMDlqN3pKbUpDNko3TFlsakp4MWFvR1ExNmlXczI4enFRUDdoVmFNanVjcnNsZ3FDTmR5U2JGWjMxdkxqNkNQS25YekpNMnhDRnF4U25aY1BIYjI4TEhVN3FJQ0JXWExXTWN0bkNCVzlCSmFTODVnZC1ZVkU4bWtubmJRb25YY3lVcUN5emNha00?oc=5",
-      "summary": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America Daytona Beach News-Journal",
+      "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The National Law Review",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTZmQTQtRElYM0lCS1ZseDNyNVhFZ0NRRm5OeEFydVo3ZXh1WHAtTkFsYng3R2xXaWUtVEs0RDhUV1dSODJqQWhHWmdISzJqNHNDZWFjWjRHUEdFc01CVUdyUEhEa2M0aE5iWlR6T3NNcEM0aXhJQUJKMEFCN294ZHZWNkpLMEpqX2h2c25Bbmh3bWdTTUF2bHhXWmN1Z2FtTmJGZTFXWmFXcGJtX3hkc0h3?oc=5",
+      "summary": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America The National Law Review",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Daytona Beach News-Journal",
-      "publisher_url": "https://www.news-journalonline.com",
+      "publisher": "The National Law Review",
+      "publisher_url": "https://natlawreview.com",
       "country": "US",
-      "published_at": "2026-12-24T19:09:03Z",
+      "published_at": "2026-12-24T22:14:51Z",
       "lang": "en",
-      "t": "Small Towns, Big Technology: New Education Book 探究美国各地AI和数据中心的好处-代托纳海滩新闻-杂志",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "Smalltowns, Big Technology: New Education Book 探索全美AI和数据中心的效益 - 国家法律评论.",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "Daytona Beach News-Journal",
         "Detroit Free Press",
         "Palm Beach Daily News",
         "The Des Moines Register",
-        "The Detroit News"
+        "The Detroit News",
+        "The National Law Review"
       ],
       "articles": [
+        {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The National Law Review",
+          "t": "Smalltowns, Big Technology: New Education Book 探索全美AI和数据中心的效益 - 国家法律评论.",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTZmQTQtRElYM0lCS1ZseDNyNVhFZ0NRRm5OeEFydVo3ZXh1WHAtTkFsYng3R2xXaWUtVEs0RDhUV1dSODJqQWhHWmdISzJqNHNDZWFjWjRHUEdFc01CVUdyUEhEa2M0aE5iWlR6T3NNcEM0aXhJQUJKMEFCN294ZHZWNkpLMEpqX2h2c25Bbmh3bWdTTUF2bHhXWmN1Z2FtTmJGZTFXWmFXcGJtX3hkc0h3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://natlawreview.com",
+          "published_at": "2026-12-24T22:14:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The National Law Review"
+        },
         {
           "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Daytona Beach News-Journal",
           "t": "Small Towns, Big Technology: New Education Book 探究美国各地AI和数据中心的好处-代托纳海滩新闻-杂志",
@@ -382,12 +395,12 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-24T23:01:57Z",
+      "last_ranked_at": "2026-12-24T23:16:31Z",
       "first_published_at": "2026-12-24T18:38:03Z",
-      "latest_published_at": "2026-12-24T19:09:03Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
+      "latest_published_at": "2026-12-24T22:14:51Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 3
     },
     "2026-12-25-8543fb1992c1d8695a73": {
       "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC News - Breaking News, Latest News and Videos",
@@ -462,12 +475,12 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-24T23:01:57Z",
+      "last_ranked_at": "2026-12-24T23:16:31Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     "2026-12-25-3a766de542e264c8e04e": {
       "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -529,7 +542,7 @@
       "id": "2026-12-25-3a766de542e264c8e04e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:01:38Z",
-      "last_ranked_at": "2026-12-24T23:01:57Z",
+      "last_ranked_at": "2026-12-24T23:16:31Z",
       "first_published_at": "2026-12-24T18:45:02Z",
       "latest_published_at": "2026-12-24T19:14:11Z",
       "total_article_count": 3,
@@ -661,13 +674,13 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-24T23:01:57Z",
+      "last_ranked_at": "2026-12-24T23:16:31Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-24T21:11:33Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 3
+      "rank": 2
     }
   },
-  "updated_at": "2026-12-24T23:01:57Z"
+  "updated_at": "2026-12-24T23:16:31Z"
 }
