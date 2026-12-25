@@ -302,7 +302,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T03:01:37Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
@@ -447,7 +447,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T03:01:37Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 9,
@@ -455,26 +455,49 @@
       "rank": 4
     },
     "2026-12-25-8543fb1992c1d8695a73": {
-      "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ21jdE1xaEVaUklmR3V0c29QZDRtVEZWZGFBWGJQdFBOX1M3QVFabU1laUhrRXMyOEptV3BsbEtKLU9GMkxxN3NDZDB4emRoZEdSbXRJQS01alBhOTVPTGIyeGYwbnhMSm8xYUVZU1cxeUlIWWVqcm4yVjVfUWdtZUdZQVZ6X3gwbmhvczBqZDZON1dKaTlWWlhpeDBDcllQZVhjONIBqgFBVV95cUxQbXE2Y245bDJsazY5Q1dhQTBFUnR2bEZGSkVzSHNac0NJZld0ZVU4UWlYZjRlOV95eXNZTkNRdFBFVC1CN3NRLWJ6ckR6VWd2bXVJRWFydGZwbEZtNXdDeTNKYjF4M1JzNmdUMERPQ0xrT1U0V1lsZExXLVRiYWFNc3VBbk1UUEEwVThPWjBLOTFoZnBWbjN0VW9zNGZRNENsNHVfTkYyYkVjdw?oc=5",
-      "summary": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight ABC News - Breaking News, Latest News and Videos",
+      "title": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight - wtsp.com",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcVpsYmJDaUFWNmlyTnE3bmk1VERldnhjeXN2YzFJRFVkbmo3LVAxQzl2ZXBNZU9TV2xndzdJdnNfSW5iQ3A2WkVYSzRPNTR0Z2xZTkRTOFhoLWc1ZHNndnZ2Z25BT3RwbXl6eE9mQVVzSXJxWGxMRnFlZ0o0a2xUbjVwZUtHdm43d1BidWFlVF9JcmlFeXVuRGl4SEpnUXFSdm40OHBiN1RtU2dkeC15OVhZcnN3U3JqOWFzZDRsQk9oZ2pPaWRUVlU2enVtZjBSMldv?oc=5",
+      "summary": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight wtsp.com",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "publisher_url": "https://abcnews.com",
+      "publisher": "wtsp.com",
+      "publisher_url": "https://www.wtsp.com",
       "country": "US",
-      "published_at": "2026-12-24T18:34:02Z",
+      "published_at": "2026-12-25T01:42:00Z",
       "lang": "en",
-      "t": "OpenAI的Altman警告AI已经到了转折点,敦促加强联邦监督 - ABC新闻 - Breaking News,最新新闻和视频",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "OpenAI CEO警告AI已经到了转折点,敦促加强联邦监督-wtsp.com",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
-        "Bozeman Daily Chronicle",
-        "Daily Herald",
-        "WKMG"
+        "fox61.com",
+        "wtsp.com"
       ],
       "articles": [
+        {
+          "title": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight - wtsp.com",
+          "t": "OpenAI CEO警告AI已经到了转折点,敦促加强联邦监督-wtsp.com",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcVpsYmJDaUFWNmlyTnE3bmk1VERldnhjeXN2YzFJRFVkbmo3LVAxQzl2ZXBNZU9TV2xndzdJdnNfSW5iQ3A2WkVYSzRPNTR0Z2xZTkRTOFhoLWc1ZHNndnZ2Z25BT3RwbXl6eE9mQVVzSXJxWGxMRnFlZ0o0a2xUbjVwZUtHdm43d1BidWFlVF9JcmlFeXVuRGl4SEpnUXFSdm40OHBiN1RtU2dkeC15OVhZcnN3U3JqOWFzZDRsQk9oZ2pPaWRUVlU2enVtZjBSMldv?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wtsp.com",
+          "published_at": "2026-12-25T01:42:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "wtsp.com"
+        },
+        {
+          "title": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight - fox61.com",
+          "t": "OpenAI CEO警告AI已经到了转折点,敦促加强联邦监督-fox61.com.",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaDBVYXF4MTdnRTVEdVE2VVBwWjdIS0dqUHk3TFhBZFlncmxiVkl2N0trbGFzbU14MlQzMDhuQ3FlVUhXT3RrZWdCY1FOSzlXSUxKQlVMQjBsUmtCN1kybXdxa0JpeXBndjZxN2Z3QXpUZkdfSmQzaXBsbkhlVnB2ZVgwdnBNenJXQVo0TDBzRk16MVBNQlFUenFwZ1IwdC1zeE83SmJBS1Z2ZGNGTTRJVndsVUcySXVSbmVPYUR3MGE0TjlEa2ZvSDlUMjYxTV9zMm15ZA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fox61.com",
+          "published_at": "2026-12-25T01:42:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "fox61.com"
+        },
         {
           "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC News - Breaking News, Latest News and Videos",
           "t": "OpenAI的Altman警告AI已经到了转折点,敦促加强联邦监督 - ABC新闻 - Breaking News,最新新闻和视频",
@@ -527,12 +550,12 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-24T17:18:39Z",
-      "latest_published_at": "2026-12-24T18:34:02Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 12
+      "latest_published_at": "2026-12-25T01:42:00Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 19
     },
     "2026-12-25-3a766de542e264c8e04e": {
       "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -613,8 +636,8 @@
       "published_at": "2026-12-25T02:00:56Z",
       "lang": "en",
       "t": "Sam Altman呼吁建立新的联邦人工智能机构-KTUL",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "Fox 28",
         "KABB",
@@ -627,7 +650,8 @@
         "WCYB",
         "WOAI",
         "WPEC",
-        "WWCP"
+        "WWCP",
+        "WXLV"
       ],
       "articles": [
         {
@@ -677,6 +701,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KABB"
+        },
+        {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WXLV",
+          "t": "Sam Altman呼吁建立新的联邦人工智能机构-WXLV",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ0wyQVRrMENhMi1XSDJOLTVINlByVG5TSWI5dllpdzU0cUVXbHljTldmZVVfY2g5TXFocDBNMUdGN3VmNDBTNlI1VWpJNDR0MlF1NF9wZGJqdU9jQlE3WmFlNUh2a1lJS1EtZ2tvTTNLOXo5THZQcktXT1lyZDRxZFBDd1ZyRjV6ejFiay1aemNqNWd6WGx5N01FN2NZMlp3SkNkOXltNVRiRWhSckh0VTVEYV85alFPa1lTYmNYSEhtZkJzTlBqclU2aXlmZDd6Uy1Rdk9IZlZuRHM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc45.com",
+          "published_at": "2026-12-24T20:47:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WXLV"
         },
         {
           "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - Fox 28",
@@ -778,11 +814,11 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T03:01:37Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-25T02:00:56Z",
-      "total_article_count": 12,
-      "total_source_count": 12,
+      "total_article_count": 13,
+      "total_source_count": 13,
       "rank": 2
     },
     "2026-12-25-f8211c0ee7883aeef98a": {
@@ -925,7 +961,7 @@
       "id": "2026-12-25-a819ae415ee60da59e4b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:21:43Z",
-      "last_ranked_at": "2026-12-25T03:01:37Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-24T15:01:56Z",
       "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 4,
@@ -1004,7 +1040,7 @@
       "id": "2026-12-25-511d4f81e240e76a675d",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T03:01:37Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-24T06:31:00Z",
       "latest_published_at": "2026-12-25T00:12:18Z",
       "total_article_count": 4,
@@ -1012,26 +1048,39 @@
       "rank": 17
     },
     "2026-12-25-4fbdbc8e129292872a76": {
-      "title": "特朗普：将在几周内决定是否对古巴采取军事行动 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xXy1UTmVSbVlMWWxXbVhWMFVkQ3N6VENGbUNQRjg1ZXBsYUdYczFjT0djX2dGT09QZXdNZl8wYXdkM1htLXhWZXpSbTdHYk14UzdwWDlFekM1Q1hRWWQ0dUVtOHlpQnZ0?oc=5",
-      "summary": "特朗普：将在几周内决定是否对古巴采取军事行动 中国新闻网 志愿同行 共筑美好 新浪财经_金融信息服务商 特朗普称将在几周内决定是否对古巴采取军事行动 央视网 鲁比奥儿时就向外祖父吹嘘，自己会带领一支流亡者大军推翻卡斯特罗，成为古巴的总统 凤凰网 巴西外交部谴责美国威胁对古巴动武的言论 搜狐网",
+      "title": "特朗普称将在几周内决定是否对古巴采取军事行动--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NMERYSno2cWhXczlEWGZPQ3ZsOFU4NzVZdkVzakdvN092NlF5UkplelVaemJqTjB2YS02NUxLQmZQSjhJX3pVRWtwYXVQVHJnZnZUNkxTNFlEVUVMS2RwS0pna0pUUzZVSE1mTQ?oc=5",
+      "summary": "特朗普称将在几周内决定是否对古巴采取军事行动--国际 人民网 特朗普称将在几周内决定，是否对古巴采取军事行动 凤凰网 美国总统特朗普当地时......_7x24快讯_新浪财经 新浪网 巴西外交部谴责美国威胁对古巴动武的言论 搜狐网 梅阳：美国会对古巴动武吗？——基于特朗普战争决策模型的分析｜战略与安全 风闻",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国新闻网",
-      "publisher_url": "https://www.chinanews.com.cn",
+      "publisher": "人民网",
+      "publisher_url": "https://world.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-24T23:41:55Z",
+      "published_at": "2026-12-25T00:46:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 5,
+      "source_count": 5,
+      "article_count": 6,
       "sources": [
         "中国新闻网",
+        "人民网",
         "央广网",
         "央视网",
         "新华网"
       ],
       "articles": [
+        {
+          "title": "特朗普称将在几周内决定是否对古巴采取军事行动--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NMERYSno2cWhXczlEWGZPQ3ZsOFU4NzVZdkVzakdvN092NlF5UkplelVaemJqTjB2YS02NUxLQmZQSjhJX3pVRWtwYXVQVHJnZnZUNkxTNFlEVUVMS2RwS0pna0pUUzZVSE1mTQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://world.people.com.cn",
+          "published_at": "2026-12-25T00:46:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
         {
           "title": "特朗普：将在几周内决定是否对古巴采取军事行动 - 中国新闻网",
           "t": "",
@@ -1096,12 +1145,12 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T03:01:37Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-24T21:28:55Z",
-      "latest_published_at": "2026-12-24T23:41:55Z",
-      "total_article_count": 5,
-      "total_source_count": 4,
-      "rank": 9
+      "latest_published_at": "2026-12-25T00:46:00Z",
+      "total_article_count": 6,
+      "total_source_count": 5,
+      "rank": 8
     },
     "2026-12-25-ea72f4defdf906e33c2f": {
       "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - WXLV",
@@ -1267,7 +1316,7 @@
       "id": "2026-12-25-ea72f4defdf906e33c2f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T01:01:47Z",
-      "last_ranked_at": "2026-12-25T03:01:37Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-25T00:08:51Z",
       "latest_published_at": "2026-12-25T01:58:43Z",
       "total_article_count": 11,
@@ -1334,12 +1383,12 @@
       "id": "2026-12-25-9f2799d77d24d80d8e08",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:01:47Z",
-      "last_ranked_at": "2026-12-25T03:01:37Z",
+      "last_ranked_at": "2026-12-25T03:16:27Z",
       "first_published_at": "2026-12-24T22:10:51Z",
       "latest_published_at": "2026-12-25T00:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-25-e147471ba7f04d52ca8b": {
       "title": "刚果（金）首都洪灾致115人死亡 - 中华网",
@@ -1476,5 +1525,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-25T03:01:37Z"
+  "updated_at": "2026-12-25T03:16:27Z"
 }
