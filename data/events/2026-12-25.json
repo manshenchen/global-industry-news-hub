@@ -62,7 +62,7 @@
       "id": "2026-12-25-08c5ea325f9e0d04b3a6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T16:16:12Z",
-      "last_ranked_at": "2026-12-25T00:01:47Z",
+      "last_ranked_at": "2026-12-25T00:16:25Z",
       "first_published_at": "2026-12-24T14:00:02Z",
       "latest_published_at": "2026-12-24T14:24:05Z",
       "total_article_count": 3,
@@ -289,12 +289,12 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T00:01:47Z",
+      "last_ranked_at": "2026-12-25T00:16:25Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-25-2a793382030229d28531": {
       "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The National Law Review",
@@ -308,11 +308,12 @@
       "published_at": "2026-12-24T22:14:51Z",
       "lang": "en",
       "t": "Smalltowns, Big Technology: New Education Book 探索全美AI和数据中心的效益 - 国家法律评论.",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "Daytona Beach News-Journal",
         "Detroit Free Press",
+        "Knoxville News Sentinel",
         "Palm Beach Daily News",
         "The Des Moines Register",
         "The Detroit News",
@@ -380,6 +381,18 @@
           "publisher": "The Des Moines Register"
         },
         {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Knoxville News Sentinel",
+          "t": "Small Towns, Big Technology: New Education Book 探索全美AI和数据中心的好处-诺克斯维尔新闻哨兵",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTDBDZTBLUE1Dc1RPSmUxbG1PelowQzc5N2xHN01TS21TQlBPSVNvZjh2bm1iX1BZYlZNbWpIT3BiSklYWGpzanhlLVU0SWtxaFhiRlVKRjYtQ3VSSmhGSDcxQ3FIUFVDcnQ1WjAwcWJWcGc5anNjalNpU2xGY1hheU9rNnJvcEtXWFRSUDVKRG11T3VrejByYkRPUnNGY1lFTmtPdFh5ZEFJYnF4TGVEdzYzTlFJVEY2bExiLTJOVnZsaWRqV3VmMnA0aEtIdHIyb0lIYW1KeGNMOHRvU1k1UkFwb3FfZkVfRzVXUmpJWVhpdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.knoxnews.com",
+          "published_at": "2026-12-24T18:41:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Knoxville News Sentinel"
+        },
+        {
           "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Detroit Free Press",
           "t": "Small Towns, Big Technology: New Education Book 探索AI和数据中心在全美的效益-底特律自由出版社",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ0xMQ3U1Y1hfYzNKclQzNklhUUxTWFA5V29vWFVoU0pXSTMtODdYcVI3NHdGZTZNbWVIYVM3dEtld2xlMWV2MFkxNThwMjFSNFR3UjVSZVRCQk1JU29HOHlqNkRsYnI3dHViaUlUZEk1c1NFYXJqRlVxcWswenB5ejhBUm9nUmtOZEZGMmJ4SGx4cF9SSDQ3a09ueE9JckdvUF9xODBFaGZBdDlaUGQ3U1kyOFBMNDd1REJTY2FNcWVFTDdyR1VZMGdrYUFVT3FUM19GaG15SkR4blpBRnQ0ZHB2VHlqR2pkak5neXZn?oc=5",
@@ -395,11 +408,11 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T00:01:47Z",
+      "last_ranked_at": "2026-12-25T00:16:25Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
+      "total_article_count": 7,
+      "total_source_count": 7,
       "rank": 3
     },
     "2026-12-25-8543fb1992c1d8695a73": {
@@ -475,7 +488,7 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T00:01:47Z",
+      "last_ranked_at": "2026-12-25T00:16:25Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
@@ -542,7 +555,7 @@
       "id": "2026-12-25-3a766de542e264c8e04e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:01:38Z",
-      "last_ranked_at": "2026-12-25T00:01:47Z",
+      "last_ranked_at": "2026-12-25T00:16:25Z",
       "first_published_at": "2026-12-24T18:45:02Z",
       "latest_published_at": "2026-12-24T19:14:11Z",
       "total_article_count": 3,
@@ -550,17 +563,17 @@
       "rank": 19
     },
     "2026-12-25-877eaabe505bd0377c77": {
-      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KABB",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONl9LUThyY2ZzME1aR1RPcjg3WlVqV01icnh3WXBOU05CQ3Q3Mi16X3p6V2RRQ3FDaFlYb0kxci1SQ0Vkd2l1NU5EbGpHdlk4U2l4WjVJMm9rWHhPSHdGelFHOFhmX2MzU1VGRWVQWHFmT2MxVUl0dEpSejNnOF9DVzFYWDlDb1ZmMnp5eU03VGhJWUhqRXJWb1A4TjE4UndKMW9BWHhYUzlZeW1zMWNXRDdGRXlFSHRuZF9UY3pxU2FzcXBSMEN5STNoTmh4OFVTTkhLUEg4MVdPODcxMTB6b2gxWkhSd0JVYzVIc0E1Smljb19pWHB5WTZEaw?oc=5",
-      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence KABB",
+      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCYB",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaGljcV8yRlktdmU2bDZwZ2RNWjRrOG5saVMtdzVYM1lOQ0Y0VlE4RXhnaDlaUkNyamN1WXZnOGRLRDhJWnFSRzR3WDlLR21JdEhFazVHWFlxTDh6Y2tveTlvWGg2N1dEeXdKRENIUjlXR3ktZGlHdUNkcHpjZEw2TXVkYnppeVl5R1ZQTGpCbEJoeWJVci1XN09hQ3FmNlZab0ZJQ1lveHhJM1RnMlpVOTNKYndBQlk4NEwyd3B2c2xjYU5sazBxcHlxM3hBMzFGVFVFQVNBU1ZHa2VnMUd5TlU0OWpOOW0tampSVnBWYw?oc=5",
+      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence WCYB",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KABB",
-      "publisher_url": "https://foxsanantonio.com",
+      "publisher": "WCYB",
+      "publisher_url": "https://wcyb.com",
       "country": "US",
-      "published_at": "2026-12-24T21:11:33Z",
+      "published_at": "2026-12-24T23:25:23Z",
       "lang": "en",
-      "t": "Sam Altman呼吁建立新的联邦人工智能机构-KABB",
+      "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCYB",
       "source_count": 8,
       "article_count": 8,
       "sources": [
@@ -574,6 +587,18 @@
         "WWCP"
       ],
       "articles": [
+        {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCYB",
+          "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCYB",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaGljcV8yRlktdmU2bDZwZ2RNWjRrOG5saVMtdzVYM1lOQ0Y0VlE4RXhnaDlaUkNyamN1WXZnOGRLRDhJWnFSRzR3WDlLR21JdEhFazVHWFlxTDh6Y2tveTlvWGg2N1dEeXdKRENIUjlXR3ktZGlHdUNkcHpjZEw2TXVkYnppeVl5R1ZQTGpCbEJoeWJVci1XN09hQ3FmNlZab0ZJQ1lveHhJM1RnMlpVOTNKYndBQlk4NEwyd3B2c2xjYU5sazBxcHlxM3hBMzFGVFVFQVNBU1ZHa2VnMUd5TlU0OWpOOW0tampSVnBWYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wcyb.com",
+          "published_at": "2026-12-24T23:25:23Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCYB"
+        },
         {
           "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KABB",
           "t": "Sam Altman呼吁建立新的联邦人工智能机构-KABB",
@@ -635,18 +660,6 @@
           "publisher": "KHGI"
         },
         {
-          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCYB",
-          "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCYB",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXRfN3B1bURQb1pLM2llVFVkNUhTczFLd29zMkRXTlBicU5EVzJVWG5MbmN6ZEdzX3JzLXlNdko5LXdXZ0RfRmVaYzVpNUs4elIxeFpqX3pueDdxNGZtVWFHLTI4TW1IeDQwQ3pLYXJyNk05cThjLUo5QmtmRG1NZWlqR3FzdHd3cEFUSlNES1NXRk51ZmY1Y195QlRtb2NqYU83MWdCXzRHcEdHV1kyazQwMGxXQ2FZVzI4b2JXQjNlWGRrYkktcUQ1SzdZUExDRjQ2aEFETzZiQQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://wcyb.com",
-          "published_at": "2026-12-24T19:43:55Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WCYB"
-        },
-        {
           "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WPEC",
           "t": "Sam Altman呼吁建立新的联邦人工智能机构-WPEC",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQUJJZUNyV2hpUXdycTQzdTlZN2JDbjhhaDZ1VjRKT2JJRVYxRHVjdXhPMjd0T3dKbjVKZkFwMnM2SVlCMW4xWVUzLXlrb21WV1BKcW9EYlM4UzY3SUwyYV9wdnBRaGxvMno4a0xqNnVFWEF6WUEyamhLbGJULVdNa29nMkdkcldDMXdQZnhmaWUxZkpXbzkyTVNzRFFiaVVIdFY5YmxIN0FudnhxRUpSMFc5eFh6VGRVQlpfY1lTZXBhWkxCOUo1cl81c3ZRQXgtRzU1SjBvMDFmRjQ?oc=5",
@@ -674,9 +687,9 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T00:01:47Z",
+      "last_ranked_at": "2026-12-25T00:16:25Z",
       "first_published_at": "2026-12-24T19:42:22Z",
-      "latest_published_at": "2026-12-24T21:11:33Z",
+      "latest_published_at": "2026-12-24T23:25:23Z",
       "total_article_count": 8,
       "total_source_count": 8,
       "rank": 2
@@ -741,7 +754,7 @@
       "id": "2026-12-25-f8211c0ee7883aeef98a",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T23:46:22Z",
-      "last_ranked_at": "2026-12-25T00:01:47Z",
+      "last_ranked_at": "2026-12-25T00:16:25Z",
       "first_published_at": "2026-12-24T21:53:12Z",
       "latest_published_at": "2026-12-24T22:04:32Z",
       "total_article_count": 3,
@@ -749,5 +762,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-25T00:01:47Z"
+  "updated_at": "2026-12-25T00:16:25Z"
 }
