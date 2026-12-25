@@ -142,33 +142,46 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-25T19:46:19Z",
+      "last_ranked_at": "2026-12-25T19:57:08Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 11
     },
     "2026-12-26-5736fd289da3bfe86bd8": {
-      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - Effingham Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTm5fSEVBWE9UeU4yT0ZmQ0hfaEt5SGJOSURkZ051eVBLek5fbC1NbExhYlBpUHNJbUhaMkJ6SDY0OWQwZlR5eHZ0d3VKZWtjM3Q2UW5nV2NOVGtiSk1VZHVYbnRHVHc5d2kxTGVUS3VCelpUWmtEcTFSLTBKVHpGS2hweklXNWxxeFZhVTUyTFBtNlpfc1VkaWdqRTViakVacElLR0N0OF9Vc2RxOGNMQkxGUl9penkza3BnbVVNWHh6cFhVM0VlcENCVVYycUxNZmlzT3Z3Zk0wa2FqdkpUSUZ2eTlLNUNhdHB6UzJFdnlCRVpxQ0NRVnloSWN4ZDRmRUpJUGlTbkE?oc=5",
-      "summary": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes Effingham Daily News",
+      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOUl4YmRfcVlQdlUxTW56c3VMNTBNWmFweFBPaDctXy1lOFgwbTFJLTdzTWo2Nm12NjlrUG01Q3BaUUx3ckdjNmQzUjlCcEZqOHZZY2pVREp5Mkh0MURzbHBqak9SSVdsRGZxYmFoQ0RuV0dMbUFvZlI4OGF4U2F0TjFrOExtRExka2NMQjF2TVBhRkszUnlYNk5kMjhHRXVIaWhoUXJpUnpuTDNEZEJIbFBQNUxmZ3d2OFZITWtpT0ZOWldPMy1JMlJ3NmN1X0hMeWFsbnd4bS0xUkhUaklFYTRMSGR5aGFXQ1FBMmZWM2g?oc=5",
+      "summary": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes The Daily Independent",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Effingham Daily News",
-      "publisher_url": "https://www.effinghamdailynews.com",
+      "publisher": "The Daily Independent",
+      "publisher_url": "https://www.dailyindependent.com",
       "country": "US",
-      "published_at": "2026-12-25T16:30:00Z",
+      "published_at": "2026-12-25T19:52:00Z",
       "lang": "en",
-      "t": "AI QQA 第二部分:人工智能、安全、错误信息和深层假象----埃芬汉姆每日新闻",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "AI QQA 第二部分:人工智能、安全、错误信息和深层假象----独立日报",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Effingham Daily News",
         "New Castle News",
+        "The Daily Independent",
         "The Joplin Globe"
       ],
       "articles": [
+        {
+          "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
+          "t": "AI QQA 第二部分:人工智能、安全、错误信息和深层假象----独立日报",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOUl4YmRfcVlQdlUxTW56c3VMNTBNWmFweFBPaDctXy1lOFgwbTFJLTdzTWo2Nm12NjlrUG01Q3BaUUx3ckdjNmQzUjlCcEZqOHZZY2pVREp5Mkh0MURzbHBqak9SSVdsRGZxYmFoQ0RuV0dMbUFvZlI4OGF4U2F0TjFrOExtRExka2NMQjF2TVBhRkszUnlYNk5kMjhHRXVIaWhoUXJpUnpuTDNEZEJIbFBQNUxmZ3d2OFZITWtpT0ZOWldPMy1JMlJ3NmN1X0hMeWFsbnd4bS0xUkhUaklFYTRMSGR5aGFXQ1FBMmZWM2g?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dailyindependent.com",
+          "published_at": "2026-12-25T19:52:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Daily Independent"
+        },
         {
           "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - Effingham Daily News",
           "t": "AI QQA 第二部分:人工智能、安全、错误信息和深层假象----埃芬汉姆每日新闻",
@@ -209,13 +222,80 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-25T19:46:19Z",
+      "last_ranked_at": "2026-12-25T19:57:08Z",
       "first_published_at": "2026-12-25T13:00:00Z",
-      "latest_published_at": "2026-12-25T16:30:00Z",
+      "latest_published_at": "2026-12-25T19:52:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
+    },
+    "2026-12-26-1d175654002b4ebe3ac4": {
+      "title": "中国人民银行：推动货币政策操作框架改革完善 - 中国网新闻中心",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOVc5TWtaREhCMk5iblhWTng3WkFlSDJhanNBZ0YzMFdUcWM0VVVBYzRReVBJUE9iTGlPdGlNeXE1LTBYb3BQOWJnODZTOGRGOEM4bndhYWU5VkpLaG5jajZWUmp1SEVob1pr?oc=5",
+      "summary": "中国人民银行：推动货币政策操作框架改革完善 中国网新闻中心 央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障 财联社 央行：继续实施适度宽松的货币政策 凤凰网财经 中国人民银行：从宏观审慎的角度观察、评估债市运行情况，密切关注主要投资者的非理性交易行为 36Kr 事关股市，央行最新发声：完善资本市场稳市机制，提供充足流动性保障 新浪财经",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国网新闻中心",
+      "publisher_url": "http://news.china.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-25T17:41:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国网新闻中心",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "中国人民银行：推动货币政策操作框架改革完善 - 中国网新闻中心",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOVc5TWtaREhCMk5iblhWTng3WkFlSDJhanNBZ0YzMFdUcWM0VVVBYzRReVBJUE9iTGlPdGlNeXE1LTBYb3BQOWJnODZTOGRGOEM4bndhYWU5VkpLaG5jajZWUmp1SEVob1pr?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://news.china.com.cn",
+          "published_at": "2026-12-25T17:41:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国网新闻中心"
+        },
+        {
+          "title": "中国人民银行：推动货币政策操作框架改革完善 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzBkeHlpeTRWbVFSVTJzR1ZJMHA4MjI2QUFxRzFNZWVPenFremc4eURIMS1RamFNNkZRdXVIcXdlNFRRRURsUVBNRTZGVDZsNFBQRmh3MkFCMk1iZTlGd0hEYUF4Sng0Y19oNW5kRkFHWktqNDhhaEFrYkJPOXBOVmpQbXpWZnVkcEoyUzUzajNQc1lCdWRTVTZR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-25T13:43:23Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "中国人民银行：推动货币政策操作框架改革完善 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrQ0c4bWlKZUxUR2g5V3M2R0lscGFhemNzaF9XR296WUZvR2dVSEY5Qjc3aUpvQ0YzdmhkNWUzTHRGajk4V0ZXVjdMS3F2V3A5dXRHRUFoZDBMTlBNUnRRdDBYQmhLOGs2cTVwZ0pKQzBSTzlHa2Nr?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-25T13:03:01Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-26-1d175654002b4ebe3ac4",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-25T19:57:08Z",
+      "last_ranked_at": "2026-12-25T19:57:08Z",
+      "first_published_at": "2026-12-25T13:03:01Z",
+      "latest_published_at": "2026-12-25T17:41:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-25T19:46:19Z"
+  "updated_at": "2026-12-25T19:57:08Z"
 }
