@@ -142,7 +142,7 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-25T22:16:14Z",
+      "last_ranked_at": "2026-12-25T22:31:24Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
@@ -222,7 +222,7 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-25T22:16:14Z",
+      "last_ranked_at": "2026-12-25T22:31:24Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 4,
@@ -302,7 +302,7 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-25T22:16:14Z",
+      "last_ranked_at": "2026-12-25T22:31:24Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-25T19:29:34Z",
       "total_article_count": 4,
@@ -382,7 +382,7 @@
       "id": "2026-12-26-3edbfba8f6badadfdbc5",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T21:46:37Z",
-      "last_ranked_at": "2026-12-25T22:16:14Z",
+      "last_ranked_at": "2026-12-25T22:31:24Z",
       "first_published_at": "2026-12-25T11:22:01Z",
       "latest_published_at": "2026-12-25T11:42:33Z",
       "total_article_count": 4,
@@ -449,12 +449,12 @@
       "id": "2026-12-26-8d2ec3f68501932f68bd",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:16:14Z",
-      "last_ranked_at": "2026-12-25T22:16:14Z",
+      "last_ranked_at": "2026-12-25T22:31:24Z",
       "first_published_at": "2026-12-25T15:44:00Z",
       "latest_published_at": "2026-12-25T21:18:05Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-26-edb0155533eb47d21427": {
       "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes - WFIW",
@@ -522,7 +522,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-26-890491fa6ef33d871c67": {
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+      "summary": "Iran threatens US AI infrastructure if war resumes. What is at stake? Al Jazeera",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Al Jazeera",
+      "publisher_url": "https://www.aljazeera.com",
+      "country": "US",
+      "published_at": "2026-12-25T22:19:48Z",
+      "lang": "en",
+      "t": "伊朗威胁美国AI的基础设施,如果战争复发。",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "Al Jazeera English",
+        "Caspian Post"
+      ],
+      "articles": [
+        {
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake? - Al Jazeera",
+          "t": "伊朗威胁美国AI的基础设施,如果战争复发。",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aljazeera.com",
+          "published_at": "2026-12-25T22:19:48Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "t": "伊朗威胁美国AI的基础设施,如果战争复发的话。 什么是危险?",
+          "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-25T22:13:39Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        },
+        {
+          "title": "Iran Threatens to Destroy US AI Infrastructure If War Resumes - Caspian Post",
+          "t": "伊朗威胁摧毁美国AI基础设施 如果战争复发 - 里海邮报",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaC1SSzRfMWI4bnZ5MWQ5bklZX2I4MXMyWlJ0V2FfQy1Ya0t6RmFxZGw0VG1wUHRJeGw4cVpUNGFmM0hlYy1HWUhDcHVSRnlUTEpRdHZiOGdNQzVDOEUtUElpVjBuYjgwRF9xWk9pdzU5Ti0wWlE2M0RJNFVRUGhhMzdzaGtZT3NzeDBtZ25aWjFXSV9P?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://caspianpost.com",
+          "published_at": "2026-12-25T20:29:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Caspian Post"
+        }
+      ],
+      "id": "2026-12-26-890491fa6ef33d871c67",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-25T22:31:24Z",
+      "last_ranked_at": "2026-12-25T22:31:24Z",
+      "first_published_at": "2026-12-25T20:29:51Z",
+      "latest_published_at": "2026-12-25T22:19:48Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-25T22:16:14Z"
+  "updated_at": "2026-12-25T22:31:24Z"
 }
