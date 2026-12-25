@@ -289,12 +289,12 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T00:16:25Z",
+      "last_ranked_at": "2026-12-25T00:21:43Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-25-2a793382030229d28531": {
       "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The National Law Review",
@@ -408,7 +408,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T00:16:25Z",
+      "last_ranked_at": "2026-12-25T00:21:43Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 7,
@@ -488,7 +488,7 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T00:16:25Z",
+      "last_ranked_at": "2026-12-25T00:21:43Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
@@ -555,12 +555,12 @@
       "id": "2026-12-25-3a766de542e264c8e04e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:01:38Z",
-      "last_ranked_at": "2026-12-25T00:16:25Z",
+      "last_ranked_at": "2026-12-25T00:21:43Z",
       "first_published_at": "2026-12-24T18:45:02Z",
       "latest_published_at": "2026-12-24T19:14:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-25-877eaabe505bd0377c77": {
       "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCYB",
@@ -574,8 +574,8 @@
       "published_at": "2026-12-24T23:25:23Z",
       "lang": "en",
       "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCYB",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "KABB",
         "KHGI",
@@ -583,6 +583,7 @@
         "The National Desk",
         "WCIV",
         "WCYB",
+        "WOAI",
         "WPEC",
         "WWCP"
       ],
@@ -648,6 +649,18 @@
           "publisher": "WCIV"
         },
         {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WOAI",
+          "t": "Sam Altman呼吁建立新的联邦人工智能机构——WOAI",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ2tMeUJZc19FN21xVUJUM1YxX1VaTERGcVp4Yk52Qk14MUZLY3N2bEFRdUs5MHdHUG5PSFFIVnFLN1dTWUNiSU13c3ZqMEZGRmJOOVhFM05qYlJGS2hnc3NLV3o5WHN1SHNXblpjNVhJQ1d1TFlrMDRDZkVXV2tRYlAxRVNjeHJUQ3pJNWFVeXlkSk92aWNoaDBrM2hvMDRtbVZ6blE3RUxMNVc5dXpwdHd5VTZQU3FlWHFqU0IxLUxLbEw1aEFsa3NpQVM4dndWdzRTZl8tc3ZBVk5ZRG1qbkxYRVVSY0Ri?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://news4sanantonio.com",
+          "published_at": "2026-12-24T19:45:53Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WOAI"
+        },
+        {
           "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KHGI",
           "t": "Sam Altman呼吁建立新的联邦人工智能机构-KHGI",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYTlIQjJueGJaZzhFdGVfdFNnZGxPZmdzcjZZb3VpNGgtOEJ5SFVpTTI0ekFxOUZLa2M2dWNxaTNMam5IZEtwQU9aTGVfcTJYSGE1UXI5OWtjWkV1YW9WZ3Q3RU44cHhzeGNrYWtKRWM3VFF5a2dXdm9LaG10aFlIbmlzWkQ4UlRNQWN0M3FUa2NteTc3cjhoQXdNQ0RZbTgzZXgtcFFCdzRTWV8xMnRjUVJ6LVhCa3FjRk9GU1RhVEpualhuMVVJX3hnUUVDVzRtdmc4c0dDSlNXYk9WVWc?oc=5",
@@ -687,11 +700,11 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T00:16:25Z",
+      "last_ranked_at": "2026-12-25T00:21:43Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-24T23:25:23Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
+      "total_article_count": 9,
+      "total_source_count": 9,
       "rank": 2
     },
     "2026-12-25-f8211c0ee7883aeef98a": {
@@ -754,13 +767,80 @@
       "id": "2026-12-25-f8211c0ee7883aeef98a",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T23:46:22Z",
-      "last_ranked_at": "2026-12-25T00:16:25Z",
+      "last_ranked_at": "2026-12-25T00:21:43Z",
       "first_published_at": "2026-12-24T21:53:12Z",
       "latest_published_at": "2026-12-24T22:04:32Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-25-a819ae415ee60da59e4b": {
+      "title": "央行公布明年纪念币发行计划 - 国际金融报",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVnZ1TE9zTS1DSDJOVVdEejR5b29rd3k2Y0hrcVd6NldoRnl4ekl1V010VHRQVkc0Wm5xNG05VXRXS3BJZnhWb0xQU0Z3dGhVV1ZhZ0pick5tMko4ZnFJdF8tbw?oc=5",
+      "summary": "央行公布明年纪念币发行计划 国际金融报 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "国际金融报",
+      "publisher_url": "https://www.ifnews.com",
+      "country": "CN",
+      "published_at": "2026-12-24T23:23:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "人民网财经",
+        "国际金融报",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "央行公布明年纪念币发行计划 - 国际金融报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oVnZ1TE9zTS1DSDJOVVdEejR5b29rd3k2Y0hrcVd6NldoRnl4ekl1V010VHRQVkc0Wm5xNG05VXRXS3BJZnhWb0xQU0Z3dGhVV1ZhZ0pick5tMko4ZnFJdF8tbw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.ifnews.com",
+          "published_at": "2026-12-24T23:23:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "国际金融报"
+        },
+        {
+          "title": "央行公布明年纪念币发行计划 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VU3R5dm4wVENJQVYzZzRaeU1CT05RQ3lsNHNOTk0xakxhNTJ3N2RucHNPT081VG16TGw2dW9xX3R3OEYyNWRvMEJ4REZJZWJBVWJfRzAtWl83MmE3bkFRYkt6OG9oNVFmcEFGNV9B?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-24T21:49:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "央行公布明年纪念币发行计划 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzBkM2xyU1A3SGpBWllsbG1jYTFkN1FKSERRdDd6MENncVJ2VmpKeWQ5dXpVN0dzd1E3YXdGRFphRzk0VmFpRS01eGN5R00xT3VLZlhFbnR4c1hKTk5Tbm9vbHh0VmdweHlwVVBLdHVhQU9Hdm5OczhUUFA3NWFKdFBucnFYYVNB?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-24T15:01:53Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-25-a819ae415ee60da59e4b",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T00:21:43Z",
+      "last_ranked_at": "2026-12-25T00:21:43Z",
+      "first_published_at": "2026-12-24T15:01:53Z",
+      "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     }
   },
-  "updated_at": "2026-12-25T00:16:25Z"
+  "updated_at": "2026-12-25T00:21:43Z"
 }
