@@ -3389,29 +3389,14 @@
       "published_at": "2026-12-24T20:27:44Z",
       "lang": "en",
       "t": "你觉得人类会失去对AI的控制吗?",
-      "source_count": 20,
-      "article_count": 20,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
-        "13wham.com",
-        "abc23.com",
-        "KFDM",
         "KGAN",
         "KOMO",
-        "KSNV",
-        "KTUL",
         "WCIV",
-        "WCYB",
-        "WEAR-TV",
-        "WHP Harrisburg",
-        "WLUK",
-        "WOAI",
         "WPEC",
-        "WPMI Local 15 News",
-        "WSET",
-        "WSMH",
-        "WSYX",
-        "WTOV",
-        "WWMT"
+        "WSYX"
       ],
       "articles": [
         {
@@ -3670,12 +3655,12 @@
       "id": "2026-12-24-8bb33f33fd018225fb33",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T15:16:31Z",
-      "last_ranked_at": "2026-12-25T15:01:39Z",
+      "last_ranked_at": "2026-12-25T15:16:26Z",
       "first_published_at": "2026-12-24T14:59:11Z",
       "latest_published_at": "2026-12-24T20:27:44Z",
       "total_article_count": 21,
       "total_source_count": 21,
-      "rank": 2
+      "rank": 10
     },
     "2026-12-24-7cf39ad741ee21562473": {
       "title": "现场画面公布！中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员 - 京报网",
@@ -3797,5 +3782,5 @@
       "rank": 7
     }
   },
-  "updated_at": "2026-12-25T15:01:39Z"
+  "updated_at": "2026-12-25T15:16:26Z"
 }
