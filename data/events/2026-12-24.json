@@ -429,11 +429,12 @@
       "published_at": "2026-12-24T14:12:03Z",
       "lang": "en",
       "t": "SMX拿人造智能超越数字世界 进入美国工业 - 底特律新闻",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Akron Beacon Journal",
         "IndyStar",
+        "The Columbus Dispatch",
         "The Detroit News",
         "USA Today"
       ],
@@ -473,6 +474,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "USA Today"
+        },
+        {
+          "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - The Columbus Dispatch",
+          "t": "SMX将人工智能带过数字世界 进入美国工业 - 哥伦布调度",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbENVcUJib21LYm9QaFlUZThTdnlYYm5UdExsT1VKU01lNmp3SmRSb3VDdEoweHZrdUxSRm1jY2dPd0ZrbzBVdGEwNkwzZUZXeHh2cmY0WlJVNW16QnFJTlZyei12MTR1M2FzWnpiakM1bEkxaG9yV1k2ZzVxLTVnUVRrUURYajR2NWxPdDhmN05uSGc5MWdJdG5xMzhfUVhIZ3B3QWFxQ0pBMFpSRWl4bkxYX0lwMHA5Zk1ZS3hkSFNlSG0wT2VUQU1MVm9fZmpmdTVzbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dispatch.com",
+          "published_at": "2026-12-24T14:03:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Columbus Dispatch"
         },
         {
           "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - IndyStar",
@@ -538,12 +551,12 @@
       "id": "2026-12-24-6569b72fbf09d4be0341",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:46:20Z",
-      "last_ranked_at": "2026-12-25T09:01:44Z",
+      "last_ranked_at": "2026-12-25T09:16:22Z",
       "first_published_at": "2026-12-23T16:00:00Z",
       "latest_published_at": "2026-12-24T14:12:03Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
-      "rank": 19
+      "total_article_count": 9,
+      "total_source_count": 9,
+      "rank": 9
     },
     "2026-12-24-54b5a8f82813943d2501": {
       "title": "Decatron.ai Publishes the Platonic Artificial Intelligence Manifesto - AiThority",
@@ -3013,7 +3026,7 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-25T09:01:44Z",
+      "last_ranked_at": "2026-12-25T09:16:22Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-25T02:30:00Z",
       "total_article_count": 5,
@@ -3106,12 +3119,12 @@
       "id": "2026-12-24-4a734eb1cf062bf23d00",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T13:01:38Z",
-      "last_ranked_at": "2026-12-25T09:01:44Z",
+      "last_ranked_at": "2026-12-25T09:16:22Z",
       "first_published_at": "2026-12-24T10:00:27Z",
       "latest_published_at": "2026-12-24T13:11:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-24-9d78e1af5caae9695798": {
       "title": "两市融资余额减少88.12亿元 - 中证网",
@@ -3253,12 +3266,12 @@
       "id": "2026-12-24-f3e6d292dc3e47162434",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T14:28:27Z",
-      "last_ranked_at": "2026-12-25T09:01:44Z",
+      "last_ranked_at": "2026-12-25T09:16:22Z",
       "first_published_at": "2026-12-24T09:28:12Z",
       "latest_published_at": "2026-12-24T13:48:42Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-24-b5a893b2e728c773e9e8": {
       "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’ - Delco Times",
@@ -3359,7 +3372,7 @@
       "id": "2026-12-24-b5a893b2e728c773e9e8",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T15:01:42Z",
-      "last_ranked_at": "2026-12-25T09:01:44Z",
+      "last_ranked_at": "2026-12-25T09:16:22Z",
       "first_published_at": "2026-12-24T13:30:36Z",
       "latest_published_at": "2026-12-24T13:31:45Z",
       "total_article_count": 6,
@@ -3660,7 +3673,7 @@
       "id": "2026-12-24-8bb33f33fd018225fb33",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T15:16:31Z",
-      "last_ranked_at": "2026-12-25T09:01:44Z",
+      "last_ranked_at": "2026-12-25T09:16:22Z",
       "first_published_at": "2026-12-24T14:59:11Z",
       "latest_published_at": "2026-12-24T20:27:44Z",
       "total_article_count": 21,
@@ -3779,7 +3792,7 @@
       "id": "2026-12-24-7cf39ad741ee21562473",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T15:46:24Z",
-      "last_ranked_at": "2026-12-25T09:01:44Z",
+      "last_ranked_at": "2026-12-25T09:16:22Z",
       "first_published_at": "2026-12-24T14:02:09Z",
       "latest_published_at": "2026-12-25T01:46:22Z",
       "total_article_count": 7,
@@ -3787,5 +3800,5 @@
       "rank": 6
     }
   },
-  "updated_at": "2026-12-25T09:01:44Z"
+  "updated_at": "2026-12-25T09:16:22Z"
 }
