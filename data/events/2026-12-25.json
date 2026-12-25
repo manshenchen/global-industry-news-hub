@@ -302,7 +302,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
@@ -321,9 +321,10 @@
       "published_at": "2026-12-24T22:14:51Z",
       "lang": "en",
       "t": "Smalltowns, Big Technology: New Education Book 探索全美AI和数据中心的效益 - 国家法律评论.",
-      "source_count": 8,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
+        "Battle Creek Enquirer",
         "Daytona Beach News-Journal",
         "Detroit Free Press",
         "Knoxville News Sentinel",
@@ -357,6 +358,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Daytona Beach News-Journal"
+        },
+        {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - Battle Creek Enquirer",
+          "t": "Small Towns, Big Technology: New Education Book 探究全美AI和数据中心的效益- Battle Creek Equirer",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSWxGRmRoVEJUbFlFT3NLZXRxTWozMkctZWUxNkZCb0QybUs3R3ljV1VkYVB2alNVbFVXNGxnNjhrbUxiQVFuMVdwdHVTWUdWNGpFS2VORWh0Nm0xV21SbkM5TC1sNHJjYnB5ajZKeUpadG5ZS3Zlel9RZVpidU1LWEFSaWRIczFpRC1IdlUxYkdDdTdGdTZXUnFERFBqTF8yOXJTSDgxTHNIeFl3d2N2c011THpkZkVkRC1neHdyZUhpTDh0bWt4TlFtY1Z4dy1PQW03WTFLWXp4akdtaDlOdk1BdjRSMHM2djdralZrVGRtMHBpbEtpVEsxSm5DZHdk?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.battlecreekenquirer.com",
+          "published_at": "2026-12-24T18:54:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Battle Creek Enquirer"
         },
         {
           "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Destin Log",
@@ -434,11 +447,11 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
+      "total_article_count": 9,
+      "total_source_count": 9,
       "rank": 4
     },
     "2026-12-25-8543fb1992c1d8695a73": {
@@ -739,7 +752,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-24T23:25:23Z",
       "total_article_count": 10,
@@ -886,12 +899,12 @@
       "id": "2026-12-25-a819ae415ee60da59e4b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:21:43Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
       "first_published_at": "2026-12-24T15:01:56Z",
       "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     "2026-12-25-511d4f81e240e76a675d": {
       "title": "华谊兄弟重整期抛出“AI版狄仁杰” 华人文化已设算力及应用事业部 - 新浪财经_金融信息服务商",
@@ -965,12 +978,12 @@
       "id": "2026-12-25-511d4f81e240e76a675d",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
       "first_published_at": "2026-12-24T06:31:00Z",
       "latest_published_at": "2026-12-25T00:12:18Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 16
     },
     "2026-12-25-4fbdbc8e129292872a76": {
       "title": "特朗普：将在几周内决定是否对古巴采取军事行动 - 中国新闻网",
@@ -1057,7 +1070,7 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-24T23:41:55Z",
       "total_article_count": 5,
@@ -1215,7 +1228,7 @@
       "id": "2026-12-25-ea72f4defdf906e33c2f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T01:01:47Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
       "first_published_at": "2026-12-25T00:08:51Z",
       "latest_published_at": "2026-12-25T01:58:43Z",
       "total_article_count": 10,
@@ -1282,13 +1295,147 @@
       "id": "2026-12-25-9f2799d77d24d80d8e08",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:01:47Z",
-      "last_ranked_at": "2026-12-25T02:16:32Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
       "first_published_at": "2026-12-24T22:10:51Z",
       "latest_published_at": "2026-12-25T00:45:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
+    },
+    "2026-12-25-e147471ba7f04d52ca8b": {
+      "title": "刚果（金）首都洪灾致115人死亡 - 中华网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40eXdCOFJLWko4VjdpdzVwTDNRdE8xNVVtS2k2MHJidUY4U0JrWExNbmh4Wl8yS1BZRGM4UFA2cGdfSm8wTmczV05nYjh2b0FvUUNEb1FqSDduaGE0Q0RWSUJUZmFqRlpRekJONlNXaWx2QQ?oc=5",
+      "summary": "刚果（金）首都洪灾致115人死亡 中华网 刚果民主共和国暴雨成灾 至少115人死亡 香港01 刚果（金）首都强降雨致至少115人死亡 中国新闻网 民主刚果暴雨成灾酿115人死亡 TDM 德媒：金沙萨洪灾造成至少115 人死亡 UA.NEWS",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华网",
+      "publisher_url": "https://news.china.com",
+      "country": "CN",
+      "published_at": "2026-12-25T00:09:27Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中华网",
+        "新华网客户端",
+        "新蓝网"
+      ],
+      "articles": [
+        {
+          "title": "刚果（金）首都洪灾致115人死亡 - 中华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40eXdCOFJLWko4VjdpdzVwTDNRdE8xNVVtS2k2MHJidUY4U0JrWExNbmh4Wl8yS1BZRGM4UFA2cGdfSm8wTmczV05nYjh2b0FvUUNEb1FqSDduaGE0Q0RWSUJUZmFqRlpRekJONlNXaWx2QQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.china.com",
+          "published_at": "2026-12-25T00:09:27Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中华网"
+        },
+        {
+          "title": "刚果（金）首都洪灾致115人死亡 - 新蓝网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5leFJySWlCR2pIUmhCWl9rOExpbGlqT1YwZ0dkWWV5Q2diTGNkOXM5a1FZdV9tVHJWVWtsdVpMVEFkWm9NSmxRX0JpMVdBQVk?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cztv.com",
+          "published_at": "2026-12-24T22:15:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新蓝网"
+        },
+        {
+          "title": "刚果（金）首都洪灾致115人死亡 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEtwZE9JZ2JzdEctZ1RpVzUxWlNXN09QQndGQ3czREs3UDBGcW4wX2E0ZWt6bDFTbXBtVzFiQm1aY2d2bXZPVUdma0xvYjNOaEpXWEo5SkttakVicHN6cnVvOVZZaUdNNlB4ZUtWU3VWTXVJQWhSdXpIdjF6SFdpMkY1SnZWdTlDRW1QR3FZVmRHNlVPbUlXUGtR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-24T18:49:35Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-25-e147471ba7f04d52ca8b",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T02:31:29Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
+      "first_published_at": "2026-12-24T18:49:35Z",
+      "latest_published_at": "2026-12-25T00:09:27Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-25-c4f42491be98f0a9b5d6": {
+      "title": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise - Milwaukee Journal Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON0I2dnB2MFNFTThDeG5TWlltSjh1QWp0aVhtQ1lTZXZlS1RfVVEzdFJHT0dJMmlaa3NuUGZwMWJ5a20zZmdPS3JGWUhFSUh5aGFFTkJYMl9URldXUjZId0hWZkEzdjI0TGdOOFVUTkstWU1BRW43LXBXSXFpQjg3bGtOT3VTUWxWZDBQUHhERnBRNjgyOXFlSDF2Mmh5dEc1bnZ0a01oelVGMk1MVF83NkFYby1sR21yUnBuNmdWanFYekxvMDJMcVpaclAwS0dVa0xrWGpOclI3dXNoZWc?oc=5",
+      "summary": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise Milwaukee Journal Sentinel",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Milwaukee Journal Sentinel",
+      "publisher_url": "https://www.jsonline.com",
+      "country": "US",
+      "published_at": "2026-12-24T22:24:02Z",
+      "lang": "en",
+      "t": "暹罗法律国际突出网络复原力步骤作为AI-Driven攻击尝试崛起-密尔沃基日报 Sentinel",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Milwaukee Journal Sentinel",
+        "The Courier-Journal",
+        "The Detroit News"
+      ],
+      "articles": [
+        {
+          "title": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise - Milwaukee Journal Sentinel",
+          "t": "暹罗法律国际突出网络复原力步骤作为AI-Driven攻击尝试崛起-密尔沃基日报 Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON0I2dnB2MFNFTThDeG5TWlltSjh1QWp0aVhtQ1lTZXZlS1RfVVEzdFJHT0dJMmlaa3NuUGZwMWJ5a20zZmdPS3JGWUhFSUh5aGFFTkJYMl9URldXUjZId0hWZkEzdjI0TGdOOFVUTkstWU1BRW43LXBXSXFpQjg3bGtOT3VTUWxWZDBQUHhERnBRNjgyOXFlSDF2Mmh5dEc1bnZ0a01oelVGMk1MVF83NkFYby1sR21yUnBuNmdWanFYekxvMDJMcVpaclAwS0dVa0xrWGpOclI3dXNoZWc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.jsonline.com",
+          "published_at": "2026-12-24T22:24:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Milwaukee Journal Sentinel"
+        },
+        {
+          "title": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise - The Detroit News",
+          "t": "暹罗法律国际突出网络复原力步骤作为AI-Driven攻击尝试崛起 - 底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONncwNnNmWGJZN1FHeGlycEZWR2R3czVGLV8tUDFUVjJmWERPdklrU1lod0dkdDByTlU5cHhXNF9UaHpGdlZqc3dUZnJuSmRrRV9IMFFSU2lVaE5KVndjVXF1MTRXNG1MZFRkVm9aNHkxWHpUX1ZNVF9BenhvLW9jYm0xOExLOFZ2VFd3NEstZ1NLQWtka0ZDMU1iOXExYW1uNW9QX3NiSWpJd0M4VzVqZ0lyMnZSOVVyV3R0bFo2NlU0dGhJZUF2N3J2cW9GNm5PejFITl8tOXlMbXRMVjMxeV9B?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-24T22:17:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise - The Courier-Journal",
+          "t": "暹罗法律国际突出网络复原力步骤作为AI-Driven攻击尝试的崛起——Courier-Journal",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSWZRQ1B2TnFTZjJfc2N1UVZsVE5jYW1xSEFIRVVWbHZnUDdLUm01RVVESFdkeUl2NmpWMS0zdlV1VlNYamRYd3N3YXdIeWdxazY2Z2pMZ1dDTWZENGxBb3E5enIwNnZjMVFxVm93a09JUDdHSUE5bjRSaVRIUDU1OFdHeUs1TlNXbjJnZmV4U3NyOUFSeUR4VVBPVlRHdllfam8yTjRhVDJMdW1wRFoxZE5uMlRzTFhISnVXVHJTeHVfVF91MVlRdnBnNWJhdFdEeUxNTXZwa2J0R0FLZm1lOU41WTR6dDQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.courier-journal.com",
+          "published_at": "2026-12-24T22:12:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Courier-Journal"
+        }
+      ],
+      "id": "2026-12-25-c4f42491be98f0a9b5d6",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T02:31:29Z",
+      "last_ranked_at": "2026-12-25T02:31:29Z",
+      "first_published_at": "2026-12-24T22:12:02Z",
+      "latest_published_at": "2026-12-24T22:24:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
     }
   },
-  "updated_at": "2026-12-25T02:16:32Z"
+  "updated_at": "2026-12-25T02:31:29Z"
 }
