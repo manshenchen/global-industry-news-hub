@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:01:38Z",
+  "updated_at": "2026-12-25T07:16:24Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -297,7 +297,7 @@
       "id": "2026-12-24-8bb33f33fd018225fb33",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T15:16:31Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T14:59:11Z",
       "latest_published_at": "2026-12-24T20:27:44Z",
       "total_article_count": 21,
@@ -533,7 +533,7 @@
       "id": "2026-12-25-ea72f4defdf906e33c2f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T01:01:47Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-25T00:08:47Z",
       "latest_published_at": "2026-12-25T04:18:45Z",
       "total_article_count": 16,
@@ -730,7 +730,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-25T02:00:56Z",
       "total_article_count": 13,
@@ -888,7 +888,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T18:38:02Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 10,
@@ -1007,7 +1007,7 @@
       "id": "2026-12-24-7cf39ad741ee21562473",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T15:46:24Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T14:02:09Z",
       "latest_published_at": "2026-12-25T01:46:22Z",
       "total_article_count": 7,
@@ -1113,7 +1113,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
@@ -1219,7 +1219,7 @@
       "id": "2026-12-24-b5a893b2e728c773e9e8",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T15:01:42Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T13:30:36Z",
       "latest_published_at": "2026-12-24T13:31:45Z",
       "total_article_count": 6,
@@ -1324,7 +1324,7 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-25T00:46:00Z",
       "total_article_count": 6,
@@ -1417,7 +1417,7 @@
       "id": "2026-12-24-4a734eb1cf062bf23d00",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T13:01:38Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T10:00:27Z",
       "latest_published_at": "2026-12-24T13:11:00Z",
       "total_article_count": 5,
@@ -1497,12 +1497,92 @@
       "id": "2026-12-25-c4f42491be98f0a9b5d6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:31:29Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T22:12:02Z",
       "latest_published_at": "2026-12-25T05:27:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 10
+    },
+    {
+      "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - WBAY",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmd4NEJDZ21mQ1p5YTE3VVM5bWo2QnZ2b3E1WFI1Y1hmME5kZkEzcy1zSC1WU2FoU2VqWHpFTk5KS0pKdDIxWVh5dnEzWG5UQVVjQm9EWS1rV1FOVk4yU2F0YXFiRFJOMm96VjNKQ0R1VGoxT0RrUmJaVk51dGRZWnlJaU5hSExGZkc1R0V0cGdDd2lfUzVBWTJ0cVJfcEwtcDZQLThYWmc0RUFad2J3UtIBxAFBVV95cUxPSi0yTkhfTDhjeUtZZC1vMWZ1M055RVlFV21MZklXNGdqUW9oU0FTTW15UGI5RHRIc19xZnN4eHFydVNCVVd1Z04xSkVjWVZvZzBlc2xZWkJfWGVFem5HMGtMTDVaUV9MMlNWckR0U3RTSXlMZk91TVl5aHFKWDhweWtEeVVLSW9wbUlnMDN4R3U5M1dVSm5RbWluYzdfZXNYYXc1aF9vaDZUWllCTmliN3BxVVJzMDAyclBENEhLakNYVlNG?oc=5",
+      "summary": "Trump says he will sign bill curbing China’s access to advanced US computing chips WBAY",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WBAY",
+      "publisher_url": "https://www.wbay.com",
+      "country": "US",
+      "published_at": "2026-12-25T05:19:00Z",
+      "lang": "en",
+      "t": "特朗普表示,他将签署法案,限制中国获取先进的美国计算芯片-WBAY",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "KWCH",
+        "Spectrum News",
+        "WBAY",
+        "WLIO"
+      ],
+      "articles": [
+        {
+          "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - WBAY",
+          "t": "特朗普表示,他将签署法案,限制中国获取先进的美国计算芯片-WBAY",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmd4NEJDZ21mQ1p5YTE3VVM5bWo2QnZ2b3E1WFI1Y1hmME5kZkEzcy1zSC1WU2FoU2VqWHpFTk5KS0pKdDIxWVh5dnEzWG5UQVVjQm9EWS1rV1FOVk4yU2F0YXFiRFJOMm96VjNKQ0R1VGoxT0RrUmJaVk51dGRZWnlJaU5hSExGZkc1R0V0cGdDd2lfUzVBWTJ0cVJfcEwtcDZQLThYWmc0RUFad2J3UtIBxAFBVV95cUxPSi0yTkhfTDhjeUtZZC1vMWZ1M055RVlFV21MZklXNGdqUW9oU0FTTW15UGI5RHRIc19xZnN4eHFydVNCVVd1Z04xSkVjWVZvZzBlc2xZWkJfWGVFem5HMGtMTDVaUV9MMlNWckR0U3RTSXlMZk91TVl5aHFKWDhweWtEeVVLSW9wbUlnMDN4R3U5M1dVSm5RbWluYzdfZXNYYXc1aF9vaDZUWllCTmliN3BxVVJzMDAyclBENEhLakNYVlNG?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wbay.com",
+          "published_at": "2026-12-25T05:19:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBAY"
+        },
+        {
+          "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - KWCH",
+          "t": "特朗普表示将签署法案,限制中国获得先进的美国计算芯片——KWCH",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ2V4R2pWQkdZS0JZdDVBeEtsQ1lxaGdSaVJXS0ZkMnBQQmJUR1dzdlB6c1RTaklTY29SbFp4TE5iOVZlTlI3cUlESFIxQWJPMGptWE5HM3R2WjRKVVhOVDEtZW9IVkRrZUN6OGhQNUQwYlBoN0hBYnZFa3hnOHJVSnN1TTF1dDlhaFc4ZDdITmItalowQU83VDYxNmp6eE5JZHJzSXpLUXFqMGVKUFBBNNIBxAFBVV95cUxNejgwRmRPb05CRHNOaTdFSzBUcWlJanZkcVdkREVhdnNLcGZzZ2I3a2VZTDJsckgzV3NncFJ6MFdvSllRZnFPbThCWDY5M083MW9XVE5lYkxfYjJrN19KdnFhaXJMVUNvODhpRXRidHNTTzFuY1BYbmgyVzRRNWtTNWdBUHJOYjgwS2tEbnV0MmlwTVlDTTZMLWp3S1MyU3ByRlpHUmpzN2d1MTk3UWhrU2ltOGM1VUE1TS1FVTkzM1E3SEVQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kwch.com",
+          "published_at": "2026-12-25T05:19:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KWCH"
+        },
+        {
+          "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - WLIO",
+          "t": "特朗普表示将签署法案,遏制中国获取美国先进计算芯片-WLIO",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUdDMjg4RG5HclFSYUY0NHY2dE8tRjFxTXU0N3RRSjh5UWE2Z3VmeHd3c2RLamNGckNFY0s1cWJXc3J1czVxdHBjWndzbDQzZ3JHWUd2WVNxN3p4QS1OT2lld1BfN1BXUFJTT192Rzd4ejJWMGxNdEZUbFdoeVo5YmhWX05LZmJvcGZtM2hEbXJYMkNZS2JLM1JEbTFlbXdSUmxNaTgzSnFJaDY4LVBZV2djMWFsdldaZlBNQ3gwM1XSAdQBQVVfeXFMUDY2N1hPTWhNTHJ0eUxIV1A3X3BSWFhMcFVXMnF5LXNIVjlJZnVrMjFNVEt5ZUYyM3lWZ2x1aFQteXg4WVh0dzhBb3FkLVViaE1hblptVHhaTDc5WjhMbXBMbFprRzE2T0RXMlRDWVJ2UUJYZEVCc3pUX29od1h6XzRCNnZOWW9OUDV5Q3ZuWjNWQTdtdVNNMWUwN2RDWnBNMmlOUW1TbVVXTVJMaGxlYmdXaGh0STMyTUVSQ1dGd0gwQXRXVEdtY3BvbE1KXzU5Wlg2d28?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.hometownstations.com",
+          "published_at": "2026-12-25T05:19:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WLIO"
+        },
+        {
+          "title": "Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News",
+          "t": "特朗普表示将签署法案,限制中国获得美国AI计算芯片-相声新闻",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWl9BY2l1MXBIYmdzWjZtZ0tUNTk1dk5HUzRQTG8zN2U3dlNpMXFXaUVsT3ZpbnA4bDJnTHpzQ1lLQS1iNG5aR09CMjJaWnA3X25JWVlvc09zUU90QjRBWFNBU2VLWU9salQwRmRKQWstZHNBRHl6RGNYZm1ZYWk4YlZJUVZXc2FFZ29qWDJGTVhlUW02N1RhUGJzd1RJaXRmNUd4YzFkWVFSNC1ETDhzMmQ3a0ZxNl9hQ1JsQm82d05JMkJuc3dudVNmRDFMM0RfdFk2U0JFQ2Zzdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://spectrumlocalnews.com",
+          "published_at": "2026-12-24T21:57:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Spectrum News"
+        }
+      ],
+      "id": "2026-12-25-26a90528ee4d75806753",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T06:31:27Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
+      "first_published_at": "2026-12-24T21:57:00Z",
+      "latest_published_at": "2026-12-25T05:19:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     },
     {
       "title": "全国检察机关共办理公益诉讼案件136.8万件 - 中国网",
@@ -1577,12 +1657,12 @@
       "id": "2026-12-25-d57fb20f447636cd1bb4",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T05:31:39Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-25T03:34:15Z",
       "latest_published_at": "2026-12-25T04:14:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "搞好股市也是捂好千家万户的钱袋子 - 央视网",
@@ -1657,12 +1737,12 @@
       "id": "2026-12-25-9e50d568e08e96a9a558",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T06:46:23Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T23:33:46Z",
       "latest_published_at": "2026-12-25T03:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "AI Q&A: Artificial intelligence history, definitions and uses - Terre Haute Tribune-Star",
@@ -1749,12 +1829,12 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-25T02:30:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight - wtsp.com",
@@ -1865,12 +1945,12 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-25T01:42:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "平陆运河通航百日 货运量超500万吨 - 中国共产党新闻网",
@@ -1945,12 +2025,12 @@
       "id": "2026-12-25-9f2799d77d24d80d8e08",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:01:47Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T22:10:51Z",
       "latest_published_at": "2026-12-25T00:45:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "央行公布明年纪念币发行计划 - 国际金融报",
@@ -2025,12 +2105,12 @@
       "id": "2026-12-25-a819ae415ee60da59e4b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:21:43Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T15:01:56Z",
       "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "SMX Takes Artificial Intelligence Beyond the Digital World and Into American Industry - The Detroit News",
@@ -2153,12 +2233,12 @@
       "id": "2026-12-24-6569b72fbf09d4be0341",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-23T17:46:20Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-23T16:00:00Z",
       "latest_published_at": "2026-12-24T14:12:03Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "两部门：已有序完成困难群众一次性生活补助发放 - 法治网",
@@ -2233,12 +2313,12 @@
       "id": "2026-12-24-f3e6d292dc3e47162434",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T14:28:27Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T09:28:12Z",
       "latest_published_at": "2026-12-24T13:48:42Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话 - 央视网",
@@ -2313,78 +2393,11 @@
       "id": "2026-12-24-c1f77a0a79724a309b52",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T09:31:36Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
+      "last_ranked_at": "2026-12-25T07:16:24Z",
       "first_published_at": "2026-12-24T08:19:50Z",
       "latest_published_at": "2026-12-24T09:01:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 19
-    },
-    {
-      "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 - 央视网",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZaVlPcUZDZ3ZvNGFoMS1DbndmYmNJdmhqY29oaGwyd3dZNU5CMFFzVHNLNFVMTThPam5QNm1rbHVwTF9xemRoS2xHblRzcWZKT0dRWk9DOGZ5bGVydkhOVVA5UllmVllQcE0taXVfbUF6VkFrYm1KTQ?oc=5",
-      "summary": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 央视网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "央视网",
-      "publisher_url": "https://news.cctv.com",
-      "country": "CN",
-      "published_at": "2026-12-25T05:43:08Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国新闻网",
-        "央视网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 - 央视网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZaVlPcUZDZ3ZvNGFoMS1DbndmYmNJdmhqY29oaGwyd3dZNU5CMFFzVHNLNFVMTThPam5QNm1rbHVwTF9xemRoS2xHblRzcWZKT0dRWk9DOGZ5bGVydkhOVVA5UllmVllQcE0taXVfbUF6VkFrYm1KTQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.cctv.com",
-          "published_at": "2026-12-25T05:43:08Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "央视网"
-        },
-        {
-          "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 - 中国新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZQ0RfaTJ2Yk1YZ1pVRWNUMzdZRE8yZ1JKb212WFpURmhtd2tEQmhTQTc4d2djLVJSNUU2TW5qUllscXNmSjlyVmJxVy1hZ00td0hDb2VmYlZHN2Y3M0NMdU9mNjBSeEhq?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.chinanews.com.cn",
-          "published_at": "2026-12-25T03:27:07Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国新闻网"
-        },
-        {
-          "title": "特朗普说将通过北约向乌克兰提供“爱国者”拦截弹 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JVEM5QWpLVmQzNUlvNFFFQk0yaHpQTWhNZTFkY3R0REQ1S3VISG1YRDVUdHZCeF95bTBYcmdLdlBidEtyQWJJY0J0eEJTTmt3M2V4OTkzNXg1OEZqaFh5SXZKZzdXemlVSXREel9GTXBRTlJTazNub2NRV1hPQnc?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-25T03:17:15Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-25-952e97a4f27296bc831a",
-      "detail_path": "data/events/2026-12-25.json",
-      "first_seen_at": "2026-12-25T06:46:23Z",
-      "last_ranked_at": "2026-12-25T07:01:38Z",
-      "first_published_at": "2026-12-25T03:17:15Z",
-      "latest_published_at": "2026-12-25T05:43:08Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
       "rank": 20
     }
   ]
