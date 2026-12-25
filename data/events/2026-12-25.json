@@ -302,7 +302,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T03:16:27Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
@@ -447,7 +447,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T03:16:27Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 9,
@@ -466,12 +466,13 @@
       "published_at": "2026-12-25T01:42:00Z",
       "lang": "en",
       "t": "OpenAI CEO警告AI已经到了转折点,敦促加强联邦监督-wtsp.com",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "fox61.com",
-        "wtsp.com"
+        "wtsp.com",
+        "WUSA9"
       ],
       "articles": [
         {
@@ -485,6 +486,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "wtsp.com"
+        },
+        {
+          "title": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight - WUSA9",
+          "t": "OpenAI CEO警告AI已经到了转折点,敦促加强联邦监督-WUSA9",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTGhqa0M1MHhYZ0lsQXNFUC1ILXB1R1Z5TmFPZEg3QVdFeG5yZ2NLS3E1a0xQU1I2d3ZxdFgwRzYwbGJ6MmxCTk9yUmN0Q3dTSHpzRzBRdnRPYVFUaEVacm82NHdYVWVxTUk4Q3NYSlR6cUZ3eHpEd3JRaU5LLTVTaENwNUNITzlRalg2RkZXZk5DaUd5QzdfbHlMZDJZTzlVX0lCT0JnbTk1UUNlc2dYUTBqTmJEX194QXNWNUNFNHFyMmZFVm93WXVDZjFLbFRIcm9aaQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wusa9.com",
+          "published_at": "2026-12-25T01:42:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WUSA9"
         },
         {
           "title": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight - fox61.com",
@@ -550,12 +563,12 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T03:16:27Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-25T01:42:00Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 19
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 11
     },
     "2026-12-25-3a766de542e264c8e04e": {
       "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -814,7 +827,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T03:16:27Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-25T02:00:56Z",
       "total_article_count": 13,
@@ -961,12 +974,12 @@
       "id": "2026-12-25-a819ae415ee60da59e4b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:21:43Z",
-      "last_ranked_at": "2026-12-25T03:16:27Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
       "first_published_at": "2026-12-24T15:01:56Z",
       "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-25-511d4f81e240e76a675d": {
       "title": "华谊兄弟重整期抛出“AI版狄仁杰” 华人文化已设算力及应用事业部 - 新浪财经_金融信息服务商",
@@ -1040,12 +1053,12 @@
       "id": "2026-12-25-511d4f81e240e76a675d",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T03:16:27Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
       "first_published_at": "2026-12-24T06:31:00Z",
       "latest_published_at": "2026-12-25T00:12:18Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-25-4fbdbc8e129292872a76": {
       "title": "特朗普称将在几周内决定是否对古巴采取军事行动--国际 - 人民网",
@@ -1145,7 +1158,7 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T03:16:27Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-25T00:46:00Z",
       "total_article_count": 6,
@@ -1316,7 +1329,7 @@
       "id": "2026-12-25-ea72f4defdf906e33c2f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T01:01:47Z",
-      "last_ranked_at": "2026-12-25T03:16:27Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
       "first_published_at": "2026-12-25T00:08:51Z",
       "latest_published_at": "2026-12-25T01:58:43Z",
       "total_article_count": 11,
@@ -1523,7 +1536,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-25-d6eb5bc8bba01bd7401a": {
+      "title": "我国成功发射遥感五十一号01-03星 - 国家航天局",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qcElzSUJDS2ZMaHpGVGpjRzBudF81MVRKRW5hNFhaZ0hDUFdxOHhlN2lXcHdmQl9OOVpGb3plZW5CY2FkdTRrT214UWcxTXZ0U0NFZ0w1dWlwUFZNUkFHZ3ZsYWQxR1pIaVNNSW9jWjlpQQ?oc=5",
+      "summary": "我国成功发射遥感五十一号01-03星 国家航天局 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "国家航天局",
+      "publisher_url": "https://www.cnsa.gov.cn",
+      "country": "CN",
+      "published_at": "2026-12-25T01:28:15Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国科技网",
+        "国家航天局",
+        "财联社"
+      ],
+      "articles": [
+        {
+          "title": "我国成功发射遥感五十一号01-03星 - 国家航天局",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qcElzSUJDS2ZMaHpGVGpjRzBudF81MVRKRW5hNFhaZ0hDUFdxOHhlN2lXcHdmQl9OOVpGb3plZW5CY2FkdTRrT214UWcxTXZ0U0NFZ0w1dWlwUFZNUkFHZ3ZsYWQxR1pIaVNNSW9jWjlpQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cnsa.gov.cn",
+          "published_at": "2026-12-25T01:28:15Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "国家航天局"
+        },
+        {
+          "title": "长二丙火箭成功发射遥感五十一号01-03星 - 中国科技网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sejVLT3ZpYlQyR25xcHpPX2cwN1BhTXZyQnROc3VaX3AwYXd3ZTg2dUxodG95bUNTT2tqQ05EZzZmTXRadzhlQXlwTXB2emNwUUlxRVUtNmlRVjVRVFUxNHQ0blJmdHUteDBtajdPclE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.stdaily.com",
+          "published_at": "2026-12-25T01:08:57Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国科技网"
+        },
+        {
+          "title": "23:07:30【我国成功发射遥感五十一号01-03星】 - 财联社",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mbU9SZ3hXN09WVWhGWUhGSGpsMDAyd3dkTXJ3eVRvLU5PanZYNTBHdlpPWVNnTVlEZ05TOXdGdGpFOHNob2dmZQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cls.cn",
+          "published_at": "2026-12-24T15:09:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "财联社"
+        }
+      ],
+      "id": "2026-12-25-d6eb5bc8bba01bd7401a",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T03:31:40Z",
+      "last_ranked_at": "2026-12-25T03:31:40Z",
+      "first_published_at": "2026-12-24T15:09:32Z",
+      "latest_published_at": "2026-12-25T01:28:15Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-25T03:16:27Z"
+  "updated_at": "2026-12-25T03:31:40Z"
 }
