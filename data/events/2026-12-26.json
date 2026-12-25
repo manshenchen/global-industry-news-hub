@@ -62,7 +62,7 @@
       "id": "2026-12-26-c6899aa613a021bab16a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:31:40Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T18:31:40Z",
       "first_published_at": "2026-12-25T15:13:02Z",
       "latest_published_at": "2026-12-25T15:33:02Z",
       "total_article_count": 3,
@@ -142,13 +142,80 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-25T18:16:26Z",
+      "last_ranked_at": "2026-12-25T18:31:40Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 11
+    },
+    "2026-12-26-5736fd289da3bfe86bd8": {
+      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - Effingham Daily News",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTm5fSEVBWE9UeU4yT0ZmQ0hfaEt5SGJOSURkZ051eVBLek5fbC1NbExhYlBpUHNJbUhaMkJ6SDY0OWQwZlR5eHZ0d3VKZWtjM3Q2UW5nV2NOVGtiSk1VZHVYbnRHVHc5d2kxTGVUS3VCelpUWmtEcTFSLTBKVHpGS2hweklXNWxxeFZhVTUyTFBtNlpfc1VkaWdqRTViakVacElLR0N0OF9Vc2RxOGNMQkxGUl9penkza3BnbVVNWHh6cFhVM0VlcENCVVYycUxNZmlzT3Z3Zk0wa2FqdkpUSUZ2eTlLNUNhdHB6UzJFdnlCRVpxQ0NRVnloSWN4ZDRmRUpJUGlTbkE?oc=5",
+      "summary": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes Effingham Daily News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Effingham Daily News",
+      "publisher_url": "https://www.effinghamdailynews.com",
+      "country": "US",
+      "published_at": "2026-12-25T16:30:00Z",
+      "lang": "en",
+      "t": "AI QQA 第二部分:人工智能、安全、错误信息和深层假象----埃芬汉姆每日新闻",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Effingham Daily News",
+        "New Castle News",
+        "The Joplin Globe"
+      ],
+      "articles": [
+        {
+          "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - Effingham Daily News",
+          "t": "AI QQA 第二部分:人工智能、安全、错误信息和深层假象----埃芬汉姆每日新闻",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTm5fSEVBWE9UeU4yT0ZmQ0hfaEt5SGJOSURkZ051eVBLek5fbC1NbExhYlBpUHNJbUhaMkJ6SDY0OWQwZlR5eHZ0d3VKZWtjM3Q2UW5nV2NOVGtiSk1VZHVYbnRHVHc5d2kxTGVUS3VCelpUWmtEcTFSLTBKVHpGS2hweklXNWxxeFZhVTUyTFBtNlpfc1VkaWdqRTViakVacElLR0N0OF9Vc2RxOGNMQkxGUl9penkza3BnbVVNWHh6cFhVM0VlcENCVVYycUxNZmlzT3Z3Zk0wa2FqdkpUSUZ2eTlLNUNhdHB6UzJFdnlCRVpxQ0NRVnloSWN4ZDRmRUpJUGlTbkE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.effinghamdailynews.com",
+          "published_at": "2026-12-25T16:30:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Effingham Daily News"
+        },
+        {
+          "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Joplin Globe",
+          "t": "AI QQA 第二部分:人工智能,安全,错误信息与深层假象 - Joplin环球报.",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTHVGdm5faUpGNDhuX19naklqVkZTLTNpRm1hVnVHTXZNQmFxQTdweWI1WV94aUROa2NIMF90aFZHRS1FLWl6V1h6UkxYOXVXVFlzRzBkNmdGcWQ0ZkFlY24wSFNOUEZSaUp1QTNWcHlGYWQ0XzdhbU5nS0hadHFWYzFJMnhSRy0xbDhHdEN3dDQ0M2pNRDVYWVlOWER2WlVXb05oVzJLc3ZtTjBVZXJ2NHhaeXRuakpSNUdRUTJuWTROTjlhZ2dkWE1iU0hqM2lMM0JaWThabG1YLXdubW03R2lwbHhCTm5jdUZpVC1WYlE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.joplinglobe.com",
+          "published_at": "2026-12-25T14:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Joplin Globe"
+        },
+        {
+          "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - New Castle News",
+          "t": "AI QQA 第二部分:人工智能,安全,错误信息与深层假象 - 新城堡新闻.",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRGw5TWdUeklqaFlQVXFmTllVMXlCS0RoRTFXeWpDQjZHXy1zV0c5WTZRdWJmWVBadlBLVUwyZlQ5SE9VYUduTGg1eXlHbF83dDhKR05VMnF4N1lHNWE4Qkk1UUV0LTU2Ykh1YmRlNW9IM3NSQTYzdFZaOFFIZU02QVRXOExpWFdCai12N1hwV0hUNU9DdzFyWVN4c0JwNFBwSWRVUlI5ME1Wd0tBOUxEZVBYbEZYM1BiY3NUUHRLQnJtTnJlRS04dW5rV2lqYnN3ekIwX0pzVzRSVVBHYWF6WFJMWjRSQkhyLTlkc3NxbFRJeDFjemo0MU1hVDg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.ncnewsonline.com",
+          "published_at": "2026-12-25T13:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "New Castle News"
+        }
+      ],
+      "id": "2026-12-26-5736fd289da3bfe86bd8",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-25T18:31:40Z",
+      "last_ranked_at": "2026-12-25T18:31:40Z",
+      "first_published_at": "2026-12-25T13:00:00Z",
+      "latest_published_at": "2026-12-25T16:30:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-25T18:16:26Z"
+  "updated_at": "2026-12-25T18:31:40Z"
 }
