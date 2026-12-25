@@ -302,7 +302,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
@@ -460,7 +460,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T18:38:02Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 10,
@@ -576,12 +576,12 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-25T01:42:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 16
+      "rank": 18
     },
     "2026-12-25-3a766de542e264c8e04e": {
       "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -840,7 +840,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-25T02:00:56Z",
       "total_article_count": 13,
@@ -987,12 +987,12 @@
       "id": "2026-12-25-a819ae415ee60da59e4b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:21:43Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T15:01:56Z",
       "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-25-511d4f81e240e76a675d": {
       "title": "华谊兄弟重整期抛出“AI版狄仁杰” 华人文化已设算力及应用事业部 - 新浪财经_金融信息服务商",
@@ -1085,10 +1085,11 @@
       "published_at": "2026-12-25T01:59:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 6,
-      "article_count": 7,
+      "source_count": 7,
+      "article_count": 8,
       "sources": [
         "中国新闻网",
+        "中国经济网",
         "人民网",
         "央广网",
         "央视网",
@@ -1107,6 +1108,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "珠海网"
+        },
+        {
+          "title": "特朗普：将在几周内决定是否对古巴采取军事行动 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wMlJzcU12SUk1ZUUzS0tfR08yaDNMRkk1U3p5RFBwNzNMVjY4azdXYU1kOGw0aXpHNjkxZGpxYVlDY090QVdwV0Vzdm1mWmVwalppM3FVc1ZSZktPbXlqLXhPZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://intl.ce.cn",
+          "published_at": "2026-12-25T01:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国经济网"
         },
         {
           "title": "特朗普称将在几周内决定是否对古巴采取军事行动--国际 - 人民网",
@@ -1184,12 +1197,12 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-25T01:59:00Z",
-      "total_article_count": 7,
-      "total_source_count": 6,
-      "rank": 6
+      "total_article_count": 8,
+      "total_source_count": 7,
+      "rank": 5
     },
     "2026-12-25-ea72f4defdf906e33c2f": {
       "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - KGAN",
@@ -1203,8 +1216,8 @@
       "published_at": "2026-12-25T04:18:45Z",
       "lang": "en",
       "t": "AI领导人警告美国准备潜在网络攻击时风险越来越大-KGAN",
-      "source_count": 16,
-      "article_count": 16,
+      "source_count": 17,
+      "article_count": 17,
       "sources": [
         "KDNL",
         "KEYE",
@@ -1213,6 +1226,7 @@
         "KSNV",
         "KTUL",
         "KUTV",
+        "KVII",
         "NBC 15 WPMI",
         "WACH.com",
         "WBFF",
@@ -1405,6 +1419,18 @@
           "publisher": "WBFF"
         },
         {
+          "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - KVII",
+          "t": "AI领导人警告美国准备潜在网络攻击时风险会增加-KVII",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaXZtdFNhU3dTcnh4VXJzYmhxazlxbmVqZXJCa0hQeFBlNGh2QUgxYVRkVkRIeHp5UWNpNmgtekJNel9MRks2NVYtSnI5Vm01SGpVYi1Gb2JxbXhYdnFiRno2c1UyZzM5aXZ6OHRMRXl3LVh1STFZemxIMEk0Nm1Hc0x2YzE5OUpMSlhGaGJxRjZKNHpwUVllVENad1BmbFl0aHlxUDhNZGRzNkxmdHVabkxPSEw0WGk3V3ZqWFlQdnBxdlNVU3d0VWgxRHJXX2hDZUo4LUtROW4xdERXSWVnX0NmNjhpVmVrVmotM2RYTUNlTFV6?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7amarillo.com",
+          "published_at": "2026-12-25T00:08:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KVII"
+        },
+        {
           "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - NBC 15 WPMI",
           "t": "AI领导人警告美国准备潜在网络攻击时风险越来越大 - NBC 15 WPMI",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeDExdGRlcjE0cktTYjVraWw0Tmt5N0VTSlVUZktMUzItMXFXVWdRcUlacnUxdWdISlllVWUzVk4wdHVSaW9xTnRwdVBCOVNBb3VHWE9PS2RlQzZwUlE1VnFmakp4LUlFVGgyaDNNTGpWUFJpenFuZHhScGFGSGZyZEVQSV9Dc3VFcTZzS015SXR5YllNemdrb2FOYlhuMF81ejRiSk96bkd0SFlmOUVXUXJtTzRrTTZVY0Z5QzBGNG9KaUVvZm53MlVCNHdkd2FNYk5qaEJBX0FjUkNqLXNrX3NsSENRVV9iamhkSWFB?oc=5",
@@ -1420,11 +1446,11 @@
       "id": "2026-12-25-ea72f4defdf906e33c2f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T01:01:47Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-25T00:08:47Z",
       "latest_published_at": "2026-12-25T04:18:45Z",
-      "total_article_count": 16,
-      "total_source_count": 16,
+      "total_article_count": 17,
+      "total_source_count": 17,
       "rank": 2
     },
     "2026-12-25-9f2799d77d24d80d8e08": {
@@ -1500,12 +1526,12 @@
       "id": "2026-12-25-9f2799d77d24d80d8e08",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:01:47Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T22:10:51Z",
       "latest_published_at": "2026-12-25T00:45:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-25-e147471ba7f04d52ca8b": {
       "title": "刚果（金）首都洪灾致115人死亡 - 中华网",
@@ -1647,12 +1673,12 @@
       "id": "2026-12-25-c4f42491be98f0a9b5d6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:31:29Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T22:12:02Z",
       "latest_published_at": "2026-12-25T05:27:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 13
     },
     "2026-12-25-d6eb5bc8bba01bd7401a": {
       "title": "我国成功发射遥感五十一号01-03星 - 国家航天局",
@@ -1928,12 +1954,12 @@
       "id": "2026-12-25-d57fb20f447636cd1bb4",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T05:31:39Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-25T03:34:15Z",
       "latest_published_at": "2026-12-25T04:14:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 15
     },
     "2026-12-25-5211cb6c66a6fd43ce59": {
       "title": "美加宇航员未完成空间站故障模块更换任务 - 央视网",
@@ -2142,12 +2168,12 @@
       "id": "2026-12-25-26a90528ee4d75806753",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T06:31:27Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T21:57:00Z",
       "latest_published_at": "2026-12-25T05:19:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-25-9e50d568e08e96a9a558": {
       "title": "搞好股市也是捂好千家万户的钱袋子 - 央视网",
@@ -2222,12 +2248,12 @@
       "id": "2026-12-25-9e50d568e08e96a9a558",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T06:46:23Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T23:33:46Z",
       "latest_published_at": "2026-12-25T03:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 16
     },
     "2026-12-25-952e97a4f27296bc831a": {
       "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 - 央视网",
@@ -2369,13 +2395,185 @@
       "id": "2026-12-25-d902eb8a3fc4d32a8ae6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T08:01:35Z",
-      "last_ranked_at": "2026-12-25T08:16:22Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
       "first_published_at": "2026-12-24T08:38:41Z",
       "latest_published_at": "2026-12-25T07:29:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
+      "rank": 11
+    },
+    "2026-12-25-ce2981de982e5178cc8e": {
+      "title": "【速報】福島県立医科大学元教授の医師を書類送検 収賄容疑 医療機器の販売会社に便宜図る見返りに現金約1400万円受け取ったか 警視庁 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yRU1VekwzdEFNeERHUERwYTZrZmFlbFdrUEhTLURNY0NoY0s2SThWTVNGZC04cTczX0lGd3dyOXFqZXVqTHU2aHBnQ2dHQlNVVWJ0YmZBdw?oc=5",
+      "summary": "【速報】福島県立医科大学元教授の医師を書類送検 収賄容疑 医療機器の販売会社に便宜図る見返りに現金約1400万円受け取ったか 警視庁 TBS NEWS DIG 真相・ニュースの現場から：汚職に問われた医者一族の星 「高貴に恭しく」と説いた裏で 毎日新聞 収賄の疑いで福島県立医科大学元教授の医師(52)を書類送検･起訴 1400万円の賄賂…ラグビーW杯の観戦費用も 医療機器めぐる汚職相次ぐ（TBS NEWS DIG Powered by JNN） Yahoo!ニュース 収賄罪で福島医大元教授を在宅起訴 下野新聞社 医療機器をめぐる贈収賄事件 医師の男性ら2",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "TBS NEWS DIG",
+      "publisher_url": "https://newsdig.tbs.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-25T03:30:53Z",
+      "lang": "ja",
+      "t": "版权:TBS NEWS DIG 所有权利保留。",
+      "source_count": 4,
+      "article_count": 5,
+      "sources": [
+        "Excite エキサイト",
+        "TBS NEWS DIG",
+        "オリコンニュース",
+        "読売新聞"
+      ],
+      "articles": [
+        {
+          "title": "【速報】福島県立医科大学元教授の医師を書類送検 収賄容疑 医療機器の販売会社に便宜図る見返りに現金約1400万円受け取ったか 警視庁 - TBS NEWS DIG",
+          "t": "版权:TBS NEWS DIG 所有权利保留。",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yRU1VekwzdEFNeERHUERwYTZrZmFlbFdrUEhTLURNY0NoY0s2SThWTVNGZC04cTczX0lGd3dyOXFqZXVqTHU2aHBnQ2dHQlNVVWJ0YmZBdw?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://newsdig.tbs.co.jp",
+          "published_at": "2026-12-25T03:30:53Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "TBS NEWS DIG"
+        },
+        {
+          "title": "福島県立医大の元教授、収賄容疑で書類送検…付属病院で使う「人工関節」選定の見返りに現金１４００万円受け取った疑い - 読売新聞",
+          "t": "版权(C)Yomiuri Shimbun,所有权利保留。",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51SlExSEpQTlJBeC0xM0NRbmdlWVo5T3RJWTJmQ25fcGJYWXd1S3lIZndzSGs0Q0R1S3BDdGYxTnd0b2NFV1g2UEN0YzU4R1drZVgybGlVZEJ0UHhaVTJVZVk1bFlISTFuakxJWnhESHI5Zw?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://www.yomiuri.co.jp",
+          "published_at": "2026-12-25T03:30:00Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "読売新聞"
+        },
+        {
+          "title": "線路の合流ポイント通過直後に脱線か 京成電鉄の脱線事故 復旧作業は終了のめど立たず 井林国交大臣は全国の鉄道会社に注意喚起【現場中継】 - TBS NEWS DIG",
+          "t": "版权所有 TBS NEWS DIG 所有权利保留。",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SU2N2ei1ZZ3VNQW1qTnhpTGVmeWFpWnVuTTY0ZEZVc0R4VFZDRlEzenBBTVAyOFh2dGpQT2h4c1AwaUZYbFhLQjA2TEdFZHZPbTMwZGJRRQ?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://newsdig.tbs.co.jp",
+          "published_at": "2026-12-25T02:46:24Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "TBS NEWS DIG"
+        },
+        {
+          "title": "画像・写真 | 倉科カナ『ゴチ』クビ決定 惜別のコメントに白石麻衣・せいやが涙 7枚目 - オリコンニュース",
+          "t": "版权所有 ORICON NEWS 所有权利保留。",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZmVmUy04RUZET3lxc082dDA4dmw2RTRQbHcwcTk2Y1l0SHh6aE9TU1EzZm5DRU01VUZnRUFBd2ZtT1JoNTh4dndGU3lNb2cxVXA2VFlQRE1ZZw?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://www.oricon.co.jp",
+          "published_at": "2026-12-24T13:32:00Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "オリコンニュース"
+        },
+        {
+          "title": "【立命館】小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載 - Excite エキサイト",
+          "t": "版权:Excite Inc.所有权利保留。",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82RXJ5OFF4QlpjMWpjREZjdzlRR3QweGJKRVlBVE1xd0w1OU9zQkRVaml5Yy11QVNmQ09CdE5JQ1NMWTdzWFN5eWhoWGJ0R040TEdqUkRtT18wYlp1aFJYR0RNWHpsendKN0x5cXhWeGcyV3lo?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://www.excite.co.jp",
+          "published_at": "2026-12-24T12:10:00Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "Excite エキサイト"
+        }
+      ],
+      "id": "2026-12-25-ce2981de982e5178cc8e",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T08:31:34Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
+      "first_published_at": "2026-12-24T12:10:00Z",
+      "latest_published_at": "2026-12-25T03:30:53Z",
+      "total_article_count": 5,
+      "total_source_count": 4,
       "rank": 10
+    },
+    "2026-12-25-e9fabed0c267c94deb50": {
+      "title": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people - Miami Herald",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QYnk1bzd5SVJEZHNRQ1cwLV9DRW96dUt6VUxYUFVLclVQUGZwZTNJWW9qNDl2bVE0X213Y1hsdEZFajJSWlR5azR0OXNTY3NSYXlzOU55Q2RRTE1sRkUtVDBVOVh5QWtLTkFqOFFNRUJZa0tCS1dpc0dMYkN4dw?oc=5",
+      "summary": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people Miami Herald",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Miami Herald",
+      "publisher_url": "https://www.miamiherald.com",
+      "country": "US",
+      "published_at": "2026-12-25T06:26:04Z",
+      "lang": "en",
+      "t": "韩国海关称疑似AI黑客 曝光数据约86万人-迈阿密先驱报.",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Idaho Statesman",
+        "Miami Herald",
+        "Reuters",
+        "U.S. News & World Report"
+      ],
+      "articles": [
+        {
+          "title": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people - Miami Herald",
+          "t": "韩国海关称疑似AI黑客 曝光数据约86万人-迈阿密先驱报.",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QYnk1bzd5SVJEZHNRQ1cwLV9DRW96dUt6VUxYUFVLclVQUGZwZTNJWW9qNDl2bVE0X213Y1hsdEZFajJSWlR5azR0OXNTY3NSYXlzOU55Q2RRTE1sRkUtVDBVOVh5QWtLTkFqOFFNRUJZa0tCS1dpc0dMYkN4dw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.miamiherald.com",
+          "published_at": "2026-12-25T06:26:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Miami Herald"
+        },
+        {
+          "title": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people - Idaho Statesman",
+          "t": "韩国海关称疑似AI黑客 披露数据约86万人-爱达荷州人.",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY2VvN012YVFCVjRqaW4ySnZhazB2ZkcwY0JRZlFlTFFKdzh0T1JSdHlrR0JadmU3NjVfcDUtVUoyeUJyQnI3bk42YjZrQnBubnc5di1Sa1hCa0lYVFgwR0JpUGd1SnNhb2VRbUhzY2tpNF9PMUNXaTFTU3VsZmhQVnRn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.idahostatesman.com",
+          "published_at": "2026-12-25T06:26:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Idaho Statesman"
+        },
+        {
+          "title": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people - Reuters",
+          "t": "韩国海关称疑似AI黑客曝光数据约86万人-路透社.",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-25T06:03:43Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "South Korea Customs Agency Says Suspected AI Hack Exposed Data of About 860,000 People - U.S. News & World Report",
+          "t": "韩国海关署称疑似AI Hack曝光数据约86万人-美国新闻与世界报道.",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0ZGRlZPTXd6RnBCbkNLY2NPMldFbDliTHZ4XzBoR0VjZXpIeWlRNC0yZFF1Q0JRSkp3elRDYlIyS280U3B1ZGwzd0YwUnFhYU5tWnVZWVM3amZySnRER2FQZW1fNHAtYklOVkJINENDb3VLUjlxaGlXeFkzZDlaZ3dWVUxJektIMlNtYXp3RGxHWnJ0VU9XS3I4WVl0WUgyX3FKenNZc1BBWmxSUHVhNl9ScnF6VFVzR0lLTUhDNUdfRFF2M1RPVXJHTFp0bndHNnRiMFk4Yw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.usnews.com",
+          "published_at": "2026-12-25T06:02:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "U.S. News & World Report"
+        }
+      ],
+      "id": "2026-12-25-e9fabed0c267c94deb50",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T08:31:34Z",
+      "last_ranked_at": "2026-12-25T08:31:34Z",
+      "first_published_at": "2026-12-25T06:02:00Z",
+      "latest_published_at": "2026-12-25T06:26:04Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
     }
   },
-  "updated_at": "2026-12-25T08:16:22Z"
+  "updated_at": "2026-12-25T08:31:34Z"
 }
