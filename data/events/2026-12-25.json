@@ -302,12 +302,12 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-25-2a793382030229d28531": {
       "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The National Law Review",
@@ -460,7 +460,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T18:38:02Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 10,
@@ -468,26 +468,42 @@
       "rank": 4
     },
     "2026-12-25-8543fb1992c1d8695a73": {
-      "title": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight - wtsp.com",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcVpsYmJDaUFWNmlyTnE3bmk1VERldnhjeXN2YzFJRFVkbmo3LVAxQzl2ZXBNZU9TV2xndzdJdnNfSW5iQ3A2WkVYSzRPNTR0Z2xZTkRTOFhoLWc1ZHNndnZ2Z25BT3RwbXl6eE9mQVVzSXJxWGxMRnFlZ0o0a2xUbjVwZUtHdm43d1BidWFlVF9JcmlFeXVuRGl4SEpnUXFSdm40OHBiN1RtU2dkeC15OVhZcnN3U3JqOWFzZDRsQk9oZ2pPaWRUVlU2enVtZjBSMldv?oc=5",
-      "summary": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight wtsp.com",
+      "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - NBC4 Washington",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUDg1Vl9iUW1maGNPamhNMEdSc0R6REJuSWxlQmpqWTdBd05sX1ByM1JvdkR5NU9tVV9MSFg2QmVMMW9mM3c3cHR1clRTN1l4ZjlWOENrcm9YWkFKQVpxeGVPczJqY0o5OWVjcGxWSTdHNlpEX2hWTk13TVFJWkVJYjhJOWV5MTE1OUxjRmxDaVdJMUx5MWhpMzNqYUJTblllWkEyNUxPME8tV25LY3dfdjcwZDJoVWtHQllwZ3hvaGM2SXVCR0JBSEFXOFB1XzhuOVNHVi05WEw2WXFfanlhVTFvT3pHTXBYRm91TXd30gHuAUFVX3lxTE5QODVWX2JRbWZoY09qaE0wR1JzRHpEQm5JbGVCampZN0F3TmxfUHIzUm92RHk1T21VX0xIWDZCZUwxb2YzdzdwdHVyVFM3WXhmOVY4Q2tyb1haQUpBWnF4ZU9zMmpjSjk5ZWNwbFZJN0c2WkRfaFZOTXdNUUlaRUliOEk5ZXkxMTU5TGNGbENpV0kxTHkxaGkzM2phQlNuWWVaQTI1TE8wTy1Xbktjd192NzBkMmhVa0dCWXBneG9oYzZJdUJHQkFIQVc4UHVfOG45U0dWLTlYTDZZcV9qeWFVMW9PekdNcFhGb3VNd3c?oc=5",
+      "summary": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight NBC4 Washington",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "wtsp.com",
-      "publisher_url": "https://www.wtsp.com",
+      "publisher": "NBC4 Washington",
+      "publisher_url": "https://www.nbcwashington.com",
       "country": "US",
-      "published_at": "2026-12-25T01:42:00Z",
+      "published_at": "2026-12-25T12:50:15Z",
       "lang": "en",
-      "t": "OpenAI CEO警告AI已经到了转折点,敦促加强联邦监督-wtsp.com",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "OpenAI的Altman警告AI已经到了转折点,敦促加强联邦监督 - NBC4 Washington",
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
+        "Bozeman Daily Chronicle",
+        "Daily Herald",
         "fox61.com",
+        "NBC4 Washington",
+        "WKMG",
         "wtsp.com",
         "WUSA9"
       ],
       "articles": [
+        {
+          "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - NBC4 Washington",
+          "t": "OpenAI的Altman警告AI已经到了转折点,敦促加强联邦监督 - NBC4 Washington",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUDg1Vl9iUW1maGNPamhNMEdSc0R6REJuSWxlQmpqWTdBd05sX1ByM1JvdkR5NU9tVV9MSFg2QmVMMW9mM3c3cHR1clRTN1l4ZjlWOENrcm9YWkFKQVpxeGVPczJqY0o5OWVjcGxWSTdHNlpEX2hWTk13TVFJWkVJYjhJOWV5MTE1OUxjRmxDaVdJMUx5MWhpMzNqYUJTblllWkEyNUxPME8tV25LY3dfdjcwZDJoVWtHQllwZ3hvaGM2SXVCR0JBSEFXOFB1XzhuOVNHVi05WEw2WXFfanlhVTFvT3pHTXBYRm91TXd30gHuAUFVX3lxTE5QODVWX2JRbWZoY09qaE0wR1JzRHpEQm5JbGVCampZN0F3TmxfUHIzUm92RHk1T21VX0xIWDZCZUwxb2YzdzdwdHVyVFM3WXhmOVY4Q2tyb1haQUpBWnF4ZU9zMmpjSjk5ZWNwbFZJN0c2WkRfaFZOTXdNUUlaRUliOEk5ZXkxMTU5TGNGbENpV0kxTHkxaGkzM2phQlNuWWVaQTI1TE8wTy1Xbktjd192NzBkMmhVa0dCWXBneG9oYzZJdUJHQkFIQVc4UHVfOG45U0dWLTlYTDZZcV9qeWFVMW9PekdNcFhGb3VNd3c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nbcwashington.com",
+          "published_at": "2026-12-25T12:50:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NBC4 Washington"
+        },
         {
           "title": "OpenAI CEO warns AI has reached a turning point, urges stronger federal oversight - wtsp.com",
           "t": "OpenAI CEO警告AI已经到了转折点,敦促加强联邦监督-wtsp.com",
@@ -576,12 +592,12 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T17:18:39Z",
-      "latest_published_at": "2026-12-25T01:42:00Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
-      "rank": 16
+      "latest_published_at": "2026-12-25T12:50:15Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 5
     },
     "2026-12-25-3a766de542e264c8e04e": {
       "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -651,17 +667,17 @@
       "rank": 20
     },
     "2026-12-25-877eaabe505bd0377c77": {
-      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WXLV",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ0wyQVRrMENhMi1XSDJOLTVINlByVG5TSWI5dllpdzU0cUVXbHljTldmZVVfY2g5TXFocDBNMUdGN3VmNDBTNlI1VWpJNDR0MlF1NF9wZGJqdU9jQlE3WmFlNUh2a1lJS1EtZ2tvTTNLOXo5THZQcktXT1lyZDRxZFBDd1ZyRjV6ejFiay1aemNqNWd6WGx5N01FN2NZMlp3SkNkOXltNVRiRWhSckh0VTVEYV85alFPa1lTYmNYSEhtZkJzTlBqclU2aXlmZDd6Uy1Rdk9IZlZuRHM?oc=5",
-      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence WXLV",
+      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KTUL",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd0VKM1BLU0daWnNCb2FqNlUtbFVPZnE3dGRUS0x5UVd0eUdOeC04Tlk1Y3NMU25ldWwxZkF1Tjc3akpfWUFtSGxyV29XLWhrZlBHY2VzU0lUdElIVUxQMnZrVHpyUjJnOC1nS1g0ZGl3RTV0SkZiWmF4TUFMY1NNenR4TFY4eGZrWDFMUGVMaUE2akkzYzlzN21hZ3dDLUdVNzR1MU96OFJrdHVqa0RHMGprb0RZXy1fNnlyb0VWek02RTd2U3pOUGExVUt6aXNzcnZ1dVhuN1VYcUJiMElQUnhUU015RnpiekZzdk85bw?oc=5",
+      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence KTUL",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WXLV",
-      "publisher_url": "https://abc45.com",
+      "publisher": "KTUL",
+      "publisher_url": "https://ktul.com",
       "country": "US",
-      "published_at": "2026-12-25T02:42:58Z",
+      "published_at": "2026-12-25T02:00:56Z",
       "lang": "en",
-      "t": "Sam Altman呼吁建立新的联邦人工智能机构-WXLV",
+      "t": "Sam Altman呼吁建立新的联邦人工智能机构-KTUL",
       "source_count": 17,
       "article_count": 17,
       "sources": [
@@ -892,7 +908,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-25T02:42:58Z",
       "total_article_count": 17,
@@ -1039,7 +1055,7 @@
       "id": "2026-12-25-a819ae415ee60da59e4b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:21:43Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T15:01:56Z",
       "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 4,
@@ -1249,12 +1265,12 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-25T01:59:00Z",
       "total_article_count": 8,
       "total_source_count": 7,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-25-ea72f4defdf906e33c2f": {
       "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - KGAN",
@@ -1265,7 +1281,7 @@
       "publisher": "KGAN",
       "publisher_url": "https://cbs2iowa.com",
       "country": "US",
-      "published_at": "2026-12-25T11:52:34Z",
+      "published_at": "2026-12-25T04:18:45Z",
       "lang": "en",
       "t": "AI领导人警告美国准备潜在网络攻击时风险越来越大-KGAN",
       "source_count": 23,
@@ -1576,7 +1592,7 @@
       "id": "2026-12-25-ea72f4defdf906e33c2f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T01:01:47Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-25T00:08:47Z",
       "latest_published_at": "2026-12-25T11:52:34Z",
       "total_article_count": 23,
@@ -1656,7 +1672,7 @@
       "id": "2026-12-25-9f2799d77d24d80d8e08",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:01:47Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T22:10:51Z",
       "latest_published_at": "2026-12-25T00:45:00Z",
       "total_article_count": 4,
@@ -1803,12 +1819,12 @@
       "id": "2026-12-25-c4f42491be98f0a9b5d6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:31:29Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T22:12:02Z",
       "latest_published_at": "2026-12-25T05:27:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-25-d6eb5bc8bba01bd7401a": {
       "title": "我国成功发射遥感五十一号01-03星 - 国家航天局",
@@ -2084,12 +2100,12 @@
       "id": "2026-12-25-d57fb20f447636cd1bb4",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T05:31:39Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-25T03:34:15Z",
       "latest_published_at": "2026-12-25T04:14:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-25-5211cb6c66a6fd43ce59": {
       "title": "美加宇航员未完成空间站故障模块更换任务 - 央视网",
@@ -2298,12 +2314,12 @@
       "id": "2026-12-25-26a90528ee4d75806753",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T06:31:27Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T21:57:00Z",
       "latest_published_at": "2026-12-25T05:19:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-25-9e50d568e08e96a9a558": {
       "title": "搞好股市也是捂好千家万户的钱袋子 - 央视网",
@@ -2378,12 +2394,12 @@
       "id": "2026-12-25-9e50d568e08e96a9a558",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T06:46:23Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-24T23:33:46Z",
       "latest_published_at": "2026-12-25T03:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-25-952e97a4f27296bc831a": {
       "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 - 央视网",
@@ -2695,12 +2711,12 @@
       "id": "2026-12-25-e9fabed0c267c94deb50",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T08:31:34Z",
-      "last_ranked_at": "2026-12-25T13:16:23Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-25T06:02:00Z",
       "latest_published_at": "2026-12-25T06:26:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-25-2711ca7ee50bd74c56bd": {
       "title": "国资委划定中央企业2027年六大重点任务 - 新华网客户端",
@@ -2935,12 +2951,12 @@
       "id": "2026-12-25-70842b18fbcdad8ab41a",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T11:16:29Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-25T10:20:00Z",
       "latest_published_at": "2026-12-25T11:50:06Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-25-7865b0dad5118ab9556e": {
       "title": "Pope Leo sounds alarm about AI in Christmas sermon - Bradenton Herald",
@@ -3229,12 +3245,12 @@
       "id": "2026-12-25-03abd914640d64dd2d0c",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-25T01:05:51Z",
       "latest_published_at": "2026-12-25T08:18:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-25-8702bc0e100e2015c0bf": {
       "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI - Yahoo News UK",
@@ -3322,12 +3338,12 @@
       "id": "2026-12-25-8702bc0e100e2015c0bf",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-25T13:46:24Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
       "first_published_at": "2026-12-25T11:18:12Z",
       "latest_published_at": "2026-12-25T11:56:37Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-25-918a3fd40aebe755e320": {
       "title": "国家邮政局对中通快递开展行政约谈 - 新华网客户端",
@@ -3395,7 +3411,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 19
+    },
+    "2026-12-25-e5738d1dfe13577816d8": {
+      "title": "Pope Leo Warns Of Artificial Intelligence Risks In Christmas Sermon - Arise News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkpCd2dDbDNCRlo4TmQ0NmY0RnZ5WW5ja3RRM1JhYnpHNGFkZll5eDlNcjI5aDFZVUVyd1lTZWJURHpOQWdmcWtpbkxXYXJuU1ZwQnlxdXZSblZYN2lib1dSU1dhRlJKWUtiYWZnSFhRb0NiMXZEM0ZpZnh1MEJvVG9Gd3Y5Z2E1RnVNTDZva3lud1U?oc=5",
+      "summary": "Pope Leo Warns Of Artificial Intelligence Risks In Christmas Sermon Arise News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Arise News",
+      "publisher_url": "https://www.arise.tv",
+      "country": "US",
+      "published_at": "2026-12-25T13:47:59Z",
+      "lang": "en",
+      "t": "教宗利奥·沃恩斯(英语:Leo Warns of Armifical Intelligence risks in Christmas Sermon) - 崛起新闻",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Arise News",
+        "The Times of India",
+        "vijesti.me"
+      ],
+      "articles": [
+        {
+          "title": "Pope Leo Warns Of Artificial Intelligence Risks In Christmas Sermon - Arise News",
+          "t": "教宗利奥·沃恩斯(英语:Leo Warns of Armifical Intelligence risks in Christmas Sermon) - 崛起新闻",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkpCd2dDbDNCRlo4TmQ0NmY0RnZ5WW5ja3RRM1JhYnpHNGFkZll5eDlNcjI5aDFZVUVyd1lTZWJURHpOQWdmcWtpbkxXYXJuU1ZwQnlxdXZSblZYN2lib1dSU1dhRlJKWUtiYWZnSFhRb0NiMXZEM0ZpZnh1MEJvVG9Gd3Y5Z2E1RnVNTDZva3lud1U?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.arise.tv",
+          "published_at": "2026-12-25T13:47:59Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Arise News"
+        },
+        {
+          "title": "Pope Leo XIV warns of risks of artificial intelligence in Christmas message - vijesti.me",
+          "t": "Pope Leo XIV警告圣诞讯息中人工智能的风险-vijesti.me",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVTE3aV96SkhqYU4xYmtNYnNyak4tX2NHTnhvMHZKNkVKcmQzVVlocTIwN3BKVm53OEt5SGEzOXFSY3BaTEdtNDY1aXBZSEE3ZWNkaTBkczcxMHBUTktoajA0cU5PNzg3LXlPck56QzFkTnN2UVZEUUJUcDhPdXhMMDNObzdIMWZ3RDhkRWc4ZzVFNllkWHVvQXVHMFEwbWs5UVJXZl90Q1k1Vmc4RlkxcGVsSEhzR0J2d3RR0gGsAUFVX3lxTE9YWEFTeUZ0b3ZiMnlGNHZlSFYySWtNXzU3Nl9RY0EwWGhoN0UxQ1VfNks0akxOVm9QMjNheGgwOHc1S0g2bEVTdnZfUTF4YkZRNzZ4TzBTWkFxakNESDB4YkF6bkN6TGRJWk1mNFZGZjRId01FQjF3Y29Xbks3QzdOZDBTc3pjMjZXd0FiRlBqbWd3YVpsMUFHYkRBMl9lYWp3cGRvVWNZTnN3bXk?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://en.vijesti.me",
+          "published_at": "2026-12-25T11:30:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "vijesti.me"
+        },
+        {
+          "title": "Pope Leo warns against AI risks in Christmas sermon - The Times of India",
+          "t": "Pope Leo警告在圣诞节布道时,",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdk9IZnNyRmxsbnVRSlhHRTFJeWFGazJoZGJ1NUQ3UnhVSHFQVkpIR09GM1MwTGl5UzhmTTNJZW0zRExndU1qN0NBS1hKQklRRjJYbUJvUHJqeDVlQXg4MEtydGZZeG03aFkxMXQxYnRmX3hOMXljY0pyRGtjNmExUEItVlpXdzQ2RXFUWUlJdVA5TFdNV3IxRVpMNnhhZThlclZEc0FIRkpzMms3bzJDc2p6bzQtR2s0Yl8zSEhPY0RmazA50gHKAUFVX3lxTFB1a09PeXlMUzJ3NnR2NGJpT3h6Rk5NbUtmSkFLNWJyVDdoZURNN2I1Uk9ObjBRUEt1Q2JwU2Flak90ZUo4TXRDbkRPNzVGa1FaZlYtTzN2eE8zRTk4YVlkTURQdENQZk9sRWhpNS11bzlOb3ZzMVE0eW54bmNzVlg1T1dOMnZOUmFjSHdfUzdFNmE0TVlSVlNucnpaajFKYlMyWWI5ZEx5TW1XSnJXa0Z6eVZoVkVMdlgyV0RYbkNrQUxpenR1bjVzU2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "published_at": "2026-12-25T10:08:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Times of India"
+        }
+      ],
+      "id": "2026-12-25-e5738d1dfe13577816d8",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T14:01:34Z",
+      "last_ranked_at": "2026-12-25T14:01:34Z",
+      "first_published_at": "2026-12-25T10:08:00Z",
+      "latest_published_at": "2026-12-25T13:47:59Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-25T13:46:24Z"
+  "updated_at": "2026-12-25T14:01:34Z"
 }
