@@ -142,12 +142,12 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-25T20:31:31Z",
+      "last_ranked_at": "2026-12-25T20:46:23Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-26-5736fd289da3bfe86bd8": {
       "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
@@ -222,7 +222,7 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-25T20:31:31Z",
+      "last_ranked_at": "2026-12-25T20:46:23Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 4,
@@ -230,25 +230,38 @@
       "rank": 8
     },
     "2026-12-26-1d175654002b4ebe3ac4": {
-      "title": "中国人民银行：推动货币政策操作框架改革完善 - 中国网新闻中心",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOVc5TWtaREhCMk5iblhWTng3WkFlSDJhanNBZ0YzMFdUcWM0VVVBYzRReVBJUE9iTGlPdGlNeXE1LTBYb3BQOWJnODZTOGRGOEM4bndhYWU5VkpLaG5jajZWUmp1SEVob1pr?oc=5",
-      "summary": "中国人民银行：推动货币政策操作框架改革完善 中国网新闻中心 央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障 财联社 央行：继续实施适度宽松的货币政策 凤凰网财经 中国人民银行：从宏观审慎的角度观察、评估债市运行情况，密切关注主要投资者的非理性交易行为 36Kr 事关股市，央行最新发声：完善资本市场稳市机制，提供充足流动性保障 新浪财经",
+      "title": "中国人民银行：推动货币政策操作框架改革完善 - 央视网",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PZEN3YWpHR25jczVxaUhYQlRKZ201N2JUM2lXRzVBc0lMTllDd3Z6dkxJYl83aFZQRG9JejVuaW1EV3ppb3FWOEJBYldBNDFiSFNXUm1UV29IRWQxMzRuWDIwNVJYcXRFUkdzX2FLa2E0Qm82cnVKeA?oc=5",
+      "summary": "中国人民银行：推动货币政策操作框架改革完善 央视网 央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障 财联社 央行：继续实施适度宽松的货币政策 凤凰网财经 事关股市，央行最新发声：完善资本市场稳市机制，提供充足流动性保障 新浪财经 事关货币政策、人民币汇率等，央行这场例会释放多重信号 Jiemian.com",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "中国网新闻中心",
-      "publisher_url": "http://news.china.com.cn",
+      "publisher": "央视网",
+      "publisher_url": "https://news.cctv.com",
       "country": "CN",
-      "published_at": "2026-12-25T17:41:00Z",
+      "published_at": "2026-12-25T19:29:34Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国网新闻中心",
+        "央视网",
         "新华网",
         "新华网客户端"
       ],
       "articles": [
+        {
+          "title": "中国人民银行：推动货币政策操作框架改革完善 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PZEN3YWpHR25jczVxaUhYQlRKZ201N2JUM2lXRzVBc0lMTllDd3Z6dkxJYl83aFZQRG9JejVuaW1EV3ppb3FWOEJBYldBNDFiSFNXUm1UV29IRWQxMzRuWDIwNVJYcXRFUkdzX2FLa2E0Qm82cnVKeA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-25T19:29:34Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央视网"
+        },
         {
           "title": "中国人民银行：推动货币政策操作框架改革完善 - 中国网新闻中心",
           "t": "",
@@ -289,13 +302,13 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-25T20:31:31Z",
+      "last_ranked_at": "2026-12-25T20:46:23Z",
       "first_published_at": "2026-12-25T13:03:01Z",
-      "latest_published_at": "2026-12-25T17:41:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "latest_published_at": "2026-12-25T19:29:34Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
     }
   },
-  "updated_at": "2026-12-25T20:31:31Z"
+  "updated_at": "2026-12-25T20:46:23Z"
 }
