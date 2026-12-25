@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:31:40Z",
+  "updated_at": "2026-12-25T16:46:21Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -323,7 +323,7 @@
       "id": "2026-12-25-ea72f4defdf906e33c2f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T01:01:47Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T00:08:47Z",
       "latest_published_at": "2026-12-25T11:52:34Z",
       "total_article_count": 23,
@@ -598,7 +598,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-25T02:42:58Z",
       "total_article_count": 19,
@@ -756,7 +756,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T18:38:02Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 10,
@@ -888,7 +888,7 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-25T12:50:15Z",
       "total_article_count": 8,
@@ -1019,7 +1019,7 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-25T01:59:00Z",
       "total_article_count": 8,
@@ -1125,7 +1125,7 @@
       "id": "2026-12-25-70842b18fbcdad8ab41a",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T11:16:29Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T10:20:00Z",
       "latest_published_at": "2026-12-25T11:50:06Z",
       "total_article_count": 6,
@@ -1231,7 +1231,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
@@ -1324,7 +1324,7 @@
       "id": "2026-12-25-8702bc0e100e2015c0bf",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T11:18:12Z",
       "latest_published_at": "2026-12-25T11:56:37Z",
       "total_article_count": 5,
@@ -1417,7 +1417,7 @@
       "id": "2026-12-25-03abd914640d64dd2d0c",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T01:05:51Z",
       "latest_published_at": "2026-12-25T08:18:00Z",
       "total_article_count": 5,
@@ -1497,12 +1497,92 @@
       "id": "2026-12-25-918a3fd40aebe755e320",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T13:31:46Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T10:51:42Z",
       "latest_published_at": "2026-12-25T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 10
+    },
+    {
+      "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZ0VpNWk3YlR5MGk1RmJHZC1oMHhGVVpFejl5Z0pGNk9tWkhMS0l0cjZiak9wb2xuT0wzN25PRVczNU1CNkhKX1R1TWRGMGpyalRfa0ppSUo4MHAzUlVlam1Ga2l2Yl9HNmcyamdfLWZYR2hTU0ZGZHRHUUhUVGVrZTNEWTVJQmtXaFFjWmVGZmpCc0d3cDNoLTU2elJzRWUyMlFMSjdVYzhrZ0JpSkFoSWQtaGRaZ2xDQmt5dFNfV1l0VzJVajFlMmV2dXBWdGVhWkZ6SmREcmI0U2lKNERBOGp1NDYwYzZQUnNWZ1c5M2NSWG8zc0JReA?oc=5",
+      "summary": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-25T10:34:15Z",
+      "lang": "en",
+      "t": "2 人工智能(AI)的股票,超过50%,根据华尔街-环球邮报",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Nasdaq",
+        "The Globe and Mail",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail",
+          "t": "2 人工智能(AI)的股票,超过50%,根据华尔街-环球邮报",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZ0VpNWk3YlR5MGk1RmJHZC1oMHhGVVpFejl5Z0pGNk9tWkhMS0l0cjZiak9wb2xuT0wzN25PRVczNU1CNkhKX1R1TWRGMGpyalRfa0ppSUo4MHAzUlVlam1Ga2l2Yl9HNmcyamdfLWZYR2hTU0ZGZHRHUUhUVGVrZTNEWTVJQmtXaFFjWmVGZmpCc0d3cDNoLTU2elJzRWUyMlFMSjdVYzhrZ0JpSkFoSWQtaGRaZ2xDQmt5dFNfV1l0VzJVajFlMmV2dXBWdGVhWkZ6SmREcmI0U2lKNERBOGp1NDYwYzZQUnNWZ1c5M2NSWG8zc0JReA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-25T10:34:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Yahoo Finance",
+          "t": "根据华尔街 - 雅虎金融公司的资料,人工智能(AI)库存超过50%",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXy01SG94QTV6Rkw3cTBOVVpqQ1BHYU5zeVliZ3pLOEppNjhZT1VIemFXcm0ybTBIRTgxZVFoQ3RTUUNuSkFISFN4N04yd241d1QydnlDUE9NMWFXR1dUOUx5Z1owcHF6RHNhQW9CdS01U184c3kyWldkZkhIYzZZRV9HZ2o4aGx1NmlpR25sZVBfbHRidU1leVlJSEh4OEdYWWc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-25T10:29:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq",
+          "t": "根据Wall Street - Nasdaq的数据,人工智能(AI)库存超过50%。",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-25T10:29:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Motley Fool",
+          "t": "2 人工智能(AI)库存,超过50%,根据华尔街-莫特利傻瓜",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWs3RDBiTmpCU09qSzM2UVhKcEtoeWRydWRpVlZYTkt3VzJIdHM3c3BjRGNpUXBiMFJwYWV6a3VFcDVDNXpXVVNwLV9BXzV4bV9vQVY2MGNKSXdWTmdBb1NKQkh3VjFzY0xlUVduaV9Rb0MxRW52RVpLQUJUR3dSSjJlOTF4TWc3TWhSdEtsd0pxbEFVTVE0dDF0OC02ZDNRR3VqTFNkOElwTGRZY3VSQ2hMY3RIZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-25T10:09:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-26-87e00c87ef72efed23fb",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-25T16:46:21Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
+      "first_published_at": "2026-12-25T10:09:02Z",
+      "latest_published_at": "2026-12-25T10:34:15Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     },
     {
       "title": "Pope Leo sounds alarm about AI in Christmas sermon - Bradenton Herald",
@@ -1589,12 +1669,12 @@
       "id": "2026-12-25-7865b0dad5118ab9556e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T11:31:36Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T09:43:33Z",
       "latest_published_at": "2026-12-25T10:17:04Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - The Globe and Mail",
@@ -1669,12 +1749,12 @@
       "id": "2026-12-25-ff8a0ed0627c317c2e8f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:46:34Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T09:10:02Z",
       "latest_published_at": "2026-12-25T09:30:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people - Miami Herald",
@@ -1749,12 +1829,12 @@
       "id": "2026-12-25-e9fabed0c267c94deb50",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T08:31:34Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T06:02:00Z",
       "latest_published_at": "2026-12-25T06:26:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise - Kitsap Sun",
@@ -1829,12 +1909,12 @@
       "id": "2026-12-25-c4f42491be98f0a9b5d6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:31:29Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T22:12:02Z",
       "latest_published_at": "2026-12-25T05:27:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Trump says he will sign bill curbing China’s access to advanced US computing chips - WBAY",
@@ -1909,12 +1989,12 @@
       "id": "2026-12-25-26a90528ee4d75806753",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T06:31:27Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T21:57:00Z",
       "latest_published_at": "2026-12-25T05:19:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "全国检察机关共办理公益诉讼案件136.8万件 - 中国网",
@@ -1989,12 +2069,12 @@
       "id": "2026-12-25-d57fb20f447636cd1bb4",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T05:31:39Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-25T03:34:15Z",
       "latest_published_at": "2026-12-25T04:14:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "搞好股市也是捂好千家万户的钱袋子 - 央视网",
@@ -2069,12 +2149,12 @@
       "id": "2026-12-25-9e50d568e08e96a9a558",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T06:46:23Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T23:33:46Z",
       "latest_published_at": "2026-12-25T03:24:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "平陆运河通航百日 货运量超500万吨 - 中国共产党新闻网",
@@ -2149,12 +2229,12 @@
       "id": "2026-12-25-9f2799d77d24d80d8e08",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:01:47Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T22:10:51Z",
       "latest_published_at": "2026-12-25T00:45:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "VOTE: Do you think humans are losing control of AI? - KOMO",
@@ -2433,78 +2513,11 @@
       "id": "2026-12-24-8bb33f33fd018225fb33",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T15:16:31Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
+      "last_ranked_at": "2026-12-25T16:46:21Z",
       "first_published_at": "2026-12-24T14:59:11Z",
       "latest_published_at": "2026-12-24T20:27:44Z",
       "total_article_count": 21,
       "total_source_count": 21,
-      "rank": 19
-    },
-    {
-      "title": "I'm Buying This 1 AI Stock in 2027 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGdfX1I5YnJQZy13VUVZU0swTjF4TEtTWjU1S2Rqc3doTzFQNldWTkZ0VXFhQ1A5aDNMUVAzR3lHeDljUzVyY09Ua0FNd2lDV2Rwd3YxZ0ZZbmJsUWdyM0tvREt0NXJQZ2pubXdpX1NWc1NxTWhvdjM1c1YyYVIzQ0lrVmYyYUNncE5TZWF3?oc=5",
-      "summary": "I'm Buying This 1 AI Stock in 2027 Yahoo Finance",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Yahoo Finance",
-      "publisher_url": "https://finance.yahoo.com",
-      "country": "US",
-      "published_at": "2026-12-25T15:33:02Z",
-      "lang": "en",
-      "t": "2027年我买这1AI股票 雅虎金融",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Nasdaq",
-        "The Motley Fool",
-        "Yahoo Finance"
-      ],
-      "articles": [
-        {
-          "title": "I'm Buying This 1 AI Stock in 2027 - Yahoo Finance",
-          "t": "2027年我买这1AI股票 雅虎金融",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGdfX1I5YnJQZy13VUVZU0swTjF4TEtTWjU1S2Rqc3doTzFQNldWTkZ0VXFhQ1A5aDNMUVAzR3lHeDljUzVyY09Ua0FNd2lDV2Rwd3YxZ0ZZbmJsUWdyM0tvREt0NXJQZ2pubXdpX1NWc1NxTWhvdjM1c1YyYVIzQ0lrVmYyYUNncE5TZWF3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
-          "published_at": "2026-12-25T15:33:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "I'm Buying This 1 AI Stock in 2027 - Nasdaq",
-          "t": "2027年我买这一款AI股票 Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UVN5aVYwM3AyOGxTN3ZsLWFYckdkMXR4R21ENWxsZjR5V242b29uZ1o3VVRaazhEUHhYNVJWdjV0YmlDb09wUU05NE91NU1WR0JnTUw1MlU1U0M2VmY0ajhnZEtBMDZ0?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nasdaq.com",
-          "published_at": "2026-12-25T15:33:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Nasdaq"
-        },
-        {
-          "title": "I'm Buying This 1 AI Stock in 2027 - The Motley Fool",
-          "t": "我在2027年买下这家A股 - Motley傻瓜",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEoxV1F4M2RrUFdpaXZoTkE4Wkgwd25Ic1NJVkl3VktrRW9hSC1IdnRNQy1LWDN4NUZEX0VjUXFaMExIOENLVUNETlM4ejFiRTBHeGRhVnlpdW9TMDEyYW9CdmhpQ0JNOXNGZ3lBVV9hVHplS0RjeXRIX21qQTY5S3VkRQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.fool.com",
-          "published_at": "2026-12-25T15:13:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Motley Fool"
-        }
-      ],
-      "id": "2026-12-26-c6899aa613a021bab16a",
-      "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-25T16:31:40Z",
-      "last_ranked_at": "2026-12-25T16:31:40Z",
-      "first_published_at": "2026-12-25T15:13:02Z",
-      "latest_published_at": "2026-12-25T15:33:02Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
       "rank": 20
     }
   ]
