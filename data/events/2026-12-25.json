@@ -302,7 +302,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T02:46:43Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
@@ -447,7 +447,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T02:46:43Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 9,
@@ -613,9 +613,10 @@
       "published_at": "2026-12-25T02:00:56Z",
       "lang": "en",
       "t": "Sam Altman呼吁建立新的联邦人工智能机构-KTUL",
-      "source_count": 11,
-      "article_count": 11,
+      "source_count": 12,
+      "article_count": 12,
       "sources": [
+        "Fox 28",
         "KABB",
         "KHGI",
         "KOMO",
@@ -676,6 +677,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KABB"
+        },
+        {
+          "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - Fox 28",
+          "t": "萨姆·阿尔特曼呼吁建立新的联邦人工智能机构-福克斯28",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSlpDcld5ZHdscGl0U1NYeTcwcEVNUm9ibHY4bVJ3R3Rab01JVXFNY0NWUEQydGRMdU9iX2h3VXloTnFHOU12TmJKNmVRbTVLbTlVQTFhenI4YkViTTh6SG0yRTkwaFZ1ZTFhOXhBclJCQXA1WDdGX09oR2FWcnVVWE5sbTcxRzU3UndrUV9XOHo1cVpjNzRhczUtUzZlNEJKNThxMlNYVmlXRWhkVHBZdGZWNk11eDVHYlJrXzNaR29LYzB3X1BRUU1KdXlmc0Z4RWNGdkdPNHpCZ01xX2pnX2s4NkhUM3hM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://myfox28columbus.com",
+          "published_at": "2026-12-24T20:30:37Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Fox 28"
         },
         {
           "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WWCP",
@@ -765,11 +778,11 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T02:46:43Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-25T02:00:56Z",
-      "total_article_count": 11,
-      "total_source_count": 11,
+      "total_article_count": 12,
+      "total_source_count": 12,
       "rank": 2
     },
     "2026-12-25-f8211c0ee7883aeef98a": {
@@ -912,12 +925,12 @@
       "id": "2026-12-25-a819ae415ee60da59e4b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:21:43Z",
-      "last_ranked_at": "2026-12-25T02:46:43Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-24T15:01:56Z",
       "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-25-511d4f81e240e76a675d": {
       "title": "华谊兄弟重整期抛出“AI版狄仁杰” 华人文化已设算力及应用事业部 - 新浪财经_金融信息服务商",
@@ -991,12 +1004,12 @@
       "id": "2026-12-25-511d4f81e240e76a675d",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T02:46:43Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-24T06:31:00Z",
       "latest_published_at": "2026-12-25T00:12:18Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-25-4fbdbc8e129292872a76": {
       "title": "特朗普：将在几周内决定是否对古巴采取军事行动 - 中国新闻网",
@@ -1083,7 +1096,7 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T02:46:43Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-24T23:41:55Z",
       "total_article_count": 5,
@@ -1254,7 +1267,7 @@
       "id": "2026-12-25-ea72f4defdf906e33c2f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T01:01:47Z",
-      "last_ranked_at": "2026-12-25T02:46:43Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-25T00:08:51Z",
       "latest_published_at": "2026-12-25T01:58:43Z",
       "total_article_count": 11,
@@ -1321,12 +1334,12 @@
       "id": "2026-12-25-9f2799d77d24d80d8e08",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:01:47Z",
-      "last_ranked_at": "2026-12-25T02:46:43Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-24T22:10:51Z",
       "latest_published_at": "2026-12-25T00:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-25-e147471ba7f04d52ca8b": {
       "title": "刚果（金）首都洪灾致115人死亡 - 中华网",
@@ -1388,12 +1401,12 @@
       "id": "2026-12-25-e147471ba7f04d52ca8b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T02:31:29Z",
-      "last_ranked_at": "2026-12-25T02:31:29Z",
+      "last_ranked_at": "2026-12-25T03:01:37Z",
       "first_published_at": "2026-12-24T18:49:35Z",
       "latest_published_at": "2026-12-25T00:09:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-25-c4f42491be98f0a9b5d6": {
       "title": "Siam Legal International Highlights Cyber Resilience Steps as AI-Driven Attack Attempts Rise - Milwaukee Journal Sentinel",
@@ -1463,5 +1476,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-25T02:46:43Z"
+  "updated_at": "2026-12-25T03:01:37Z"
 }
