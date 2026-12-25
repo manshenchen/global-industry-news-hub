@@ -215,9 +215,10 @@
       "published_at": "2026-12-24T18:51:54Z",
       "lang": "en",
       "t": "之前在人工智能革命中 斯坦利·德拉肯米勒 甩掉帕兰蒂尔股票",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
+        "AOL.com",
         "Nasdaq",
         "The Globe and Mail",
         "The Motley Fool",
@@ -248,6 +249,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - AOL.com",
+          "t": "之前在人工智能革命中 斯坦利·德鲁肯米勒(Stanley Druckenmiller) 甩掉帕兰蒂尔(Palantir)股票,这就是为什么他刚刚买回来。 - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGJxZS1OVlFRZmFwNDJaNkxFYlZhRXBubXlneVBLN2NYT1YyMDZ3RE45MDV0UGU2N2JxRVFsaFF5N0dhRUNpUUl1NkNnUGFGSlRSaE1pM29lb0dIT1IxSlhUejBrYTU0cC1MemtwQjl4Z2E2ZV91ckcyNEpEajVzZEJiQmkyY0YydU1DVmxhR1Y?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-24T18:20:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
         },
         {
           "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. - Yahoo Finance",
@@ -289,12 +302,12 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T00:31:22Z",
+      "last_ranked_at": "2026-12-25T00:46:14Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 4
     },
     "2026-12-25-2a793382030229d28531": {
       "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The National Law Review",
@@ -308,14 +321,15 @@
       "published_at": "2026-12-24T22:14:51Z",
       "lang": "en",
       "t": "Smalltowns, Big Technology: New Education Book 探索全美AI和数据中心的效益 - 国家法律评论.",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "Daytona Beach News-Journal",
         "Detroit Free Press",
         "Knoxville News Sentinel",
         "Palm Beach Daily News",
         "The Des Moines Register",
+        "The Destin Log",
         "The Detroit News",
         "The National Law Review"
       ],
@@ -343,6 +357,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Daytona Beach News-Journal"
+        },
+        {
+          "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Destin Log",
+          "t": "Small Towns, Big Technology: New Education Book 探索AI和数据中心在美国各地的效益-命运日志",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUjdQb0NaTTBtdU5fZG0tSGlZZ3hleDVCdnRwenV3ZGdRZVdCZUM2WTFxVU5pNzlkM2RkRC1wcFJrUGtLbzUwUGpuaGhCdW1jVmhmRGdEYzdmSTV6cG51WWI0X3ZCekstX0J4MTBySVpYLThHV1hpSVF3REI4WFJvb3ZaemJIODR0VlRjYWhhbDdnQnVpeUl3R3R5dmtsSW5FSXRFRlZNdWdVWS1YZjk2bUFWYjY4WFpiUGR6dWItVkRBUVI5OFBHRTRsZEU1b2tHWnlOSnN1dXVBN0Fiekc5REZyejNXWVNXeDBOelE5aGJ5clA2MXhr?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.thedestinlog.com",
+          "published_at": "2026-12-24T18:49:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Destin Log"
         },
         {
           "title": "Small Towns, Big Technology: New Educational Book Explores the Benefits of AI and Data Centers Across America - The Detroit News",
@@ -408,11 +434,11 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T00:31:22Z",
+      "last_ranked_at": "2026-12-25T00:46:14Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 3
     },
     "2026-12-25-8543fb1992c1d8695a73": {
@@ -488,7 +514,7 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T00:31:22Z",
+      "last_ranked_at": "2026-12-25T00:46:14Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
@@ -563,17 +589,17 @@
       "rank": 20
     },
     "2026-12-25-877eaabe505bd0377c77": {
-      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - KOMO",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHQ4V0JwbkVmcHQ3aXQxbzRVcHRYT1ktZjhzaXdNc1JROVY3Mk1EUHNqSnFlQXA5ZmZDbTlGdHB4R1FiaFJOMUoxbEtmU3RVV2d4QVBvSjVCMzBCd2ZYQklVWFBzeng2c3VBbHhTdGhRUEJmbDlNYm9BNVB5NkxtenFPQzhGRlZhMEZMUlZOYWVBN2lQZEx3dFV5aWEtZUlubGtYLU1HNjFDZ1NWR2QtWDBFdkltejlzY1hVWlM5SW53UXRoX1ljU3VCVDhXdVpDNTRvdmdEZVhhY1hxcHo0?oc=5",
-      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence KOMO",
+      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence - WCYB",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaGljcV8yRlktdmU2bDZwZ2RNWjRrOG5saVMtdzVYM1lOQ0Y0VlE4RXhnaDlaUkNyamN1WXZnOGRLRDhJWnFSRzR3WDlLR21JdEhFazVHWFlxTDh6Y2tveTlvWGg2N1dEeXdKRENIUjlXR3ktZGlHdUNkcHpjZEw2TXVkYnppeVl5R1ZQTGpCbEJoeWJVci1XN09hQ3FmNlZab0ZJQ1lveHhJM1RnMlpVOTNKYndBQlk4NEwyd3B2c2xjYU5sazBxcHlxM3hBMzFGVFVFQVNBU1ZHa2VnMUd5TlU0OWpOOW0tampSVnBWYw?oc=5",
+      "summary": "Sam Altman calls for creation of new federal agency for artificial intelligence WCYB",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KOMO",
-      "publisher_url": "https://komonews.com",
+      "publisher": "WCYB",
+      "publisher_url": "https://wcyb.com",
       "country": "US",
-      "published_at": "2026-12-24T22:52:30Z",
+      "published_at": "2026-12-24T23:25:23Z",
       "lang": "en",
-      "t": "Sam Altman呼吁建立新的联邦人工智能机构-KOMO",
+      "t": "Sam Altman呼吁建立新的联邦人工智能机构-WCYB",
       "source_count": 10,
       "article_count": 10,
       "sources": [
@@ -713,7 +739,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T00:31:22Z",
+      "last_ranked_at": "2026-12-25T00:46:14Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-24T23:25:23Z",
       "total_article_count": 10,
@@ -847,7 +873,7 @@
       "id": "2026-12-25-a819ae415ee60da59e4b",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:21:43Z",
-      "last_ranked_at": "2026-12-25T00:31:22Z",
+      "last_ranked_at": "2026-12-25T00:46:14Z",
       "first_published_at": "2026-12-24T15:01:53Z",
       "latest_published_at": "2026-12-24T23:23:00Z",
       "total_article_count": 3,
@@ -926,7 +952,7 @@
       "id": "2026-12-25-511d4f81e240e76a675d",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T00:31:22Z",
+      "last_ranked_at": "2026-12-25T00:46:14Z",
       "first_published_at": "2026-12-24T06:31:00Z",
       "latest_published_at": "2026-12-25T00:12:18Z",
       "total_article_count": 4,
@@ -1005,7 +1031,7 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T00:31:22Z",
+      "last_ranked_at": "2026-12-25T00:46:14Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-24T23:41:55Z",
       "total_article_count": 4,
@@ -1013,5 +1039,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-25T00:31:22Z"
+  "updated_at": "2026-12-25T00:46:14Z"
 }
