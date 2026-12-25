@@ -142,12 +142,12 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-25T21:31:34Z",
+      "last_ranked_at": "2026-12-25T21:46:37Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-26-5736fd289da3bfe86bd8": {
       "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
@@ -222,7 +222,7 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-25T21:31:34Z",
+      "last_ranked_at": "2026-12-25T21:46:37Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 4,
@@ -302,13 +302,93 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-25T21:31:34Z",
+      "last_ranked_at": "2026-12-25T21:46:37Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-25T19:29:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 8
+    },
+    "2026-12-26-3edbfba8f6badadfdbc5": {
+      "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQazhTUWVDcUJzMWl3YTB3U2NEbXIwV0w1OUlkRVhLSmJRQ1Y1N3dURmNoMjhiZUVlNmV5b1Z6R0RtYWlfMmNmQS1wVE1MeVR3NkJmdEJNTm9Lc3lXYks4YXo2ZnJLNlZPMUhYcF9pNUZJeVZQZHptaVpQMUZqV25DVnlIeWtmcmtFQWJTQ19raHluNUg2UmY2eTR1Y2JaT0ZMbnhqWUtBMmxkU1VxbC1abmxIdVQ4RXJ0bC1CQ1B3a1E4dDFkTVNCdFpxSnhpOFNocmtINmRPcVdMcWo4OEp3LTdJQUhrallnSVliR284Q2xZSW5SOG5QZktuSFNzQjE5Wm55aVdBR2VTN2xPa0RrOTgxSWczNmlhVldndTRrQ3RUQm1BdmFaNUxXWXpoVTcxck9ib1FNMEo3S3J2YXdTeXMxNlppbV9IMkhRa0lNbzlOS2JvWlRpZFJUNkFadUxqOTh4LU4tdm5JcjJoVWhYNUl4Y1Z3eUlaSm1V?oc=5",
+      "summary": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-25T11:42:33Z",
+      "lang": "en",
+      "t": "Michael Burry知道华尔街所没有的东西吗? Evenemed Investors只看到“一个相当小的地方”,",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Nasdaq",
+        "The Globe and Mail",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Globe and Mail",
+          "t": "Michael Burry知道华尔街所没有的东西吗? Evenemed Investors只看到“一个相当小的地方”,",
+          "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQazhTUWVDcUJzMWl3YTB3U2NEbXIwV0w1OUlkRVhLSmJRQ1Y1N3dURmNoMjhiZUVlNmV5b1Z6R0RtYWlfMmNmQS1wVE1MeVR3NkJmdEJNTm9Lc3lXYks4YXo2ZnJLNlZPMUhYcF9pNUZJeVZQZHptaVpQMUZqV25DVnlIeWtmcmtFQWJTQ19raHluNUg2UmY2eTR1Y2JaT0ZMbnhqWUtBMmxkU1VxbC1abmxIdVQ4RXJ0bC1CQ1B3a1E4dDFkTVNCdFpxSnhpOFNocmtINmRPcVdMcWo4OEp3LTdJQUhrallnSVliR284Q2xZSW5SOG5QZktuSFNzQjE5Wm55aVdBR2VTN2xPa0RrOTgxSWczNmlhVldndTRrQ3RUQm1BdmFaNUxXWXpoVTcxck9ib1FNMEo3S3J2YXdTeXMxNlppbV9IMkhRa0lNbzlOS2JvWlRpZFJUNkFadUxqOTh4LU4tdm5JcjJoVWhYNUl4Y1Z3eUlaSm1V?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-25T11:42:33Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - Yahoo Finance",
+          "t": "Michael Burry知道华尔街所没有的东西吗? Evenemed Investors只看到“一个相当小的地方”, 用于5年后的边境人工智能(AI)模型——雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEZKbUNoRGhHUkN2ZDRsM1lzQUhwWlNXWnFpMUwyRkVWbENBdWd3M3kzOVpzbkJRREV0RXRBeU9JeW93S1NPeWdMSk1HSW9BWVkzM2JheDVnMVVlQUp3dlJrUndFSmE1eEkxM19EemhlMm92QVVta0pIRmVNS2xPU3ZmOXhVdnM1MkdpUXJsVWluY3FfWGNkNw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-25T11:42:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - Nasdaq",
+          "t": "\"大矮子\"迈克尔·布瑞知道华尔街所没有的东西吗? Esteremed Investors See only 'a First Artificial Intelligence (AI) Models in 5 years - Nasdaq 互联网档案馆的存檔,存档日期2013-12-04.",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRTNvY25FYWRydnZuMjN4YTBFTGpwMlc0OHUxSHdQcGZDcGxlNnhXeV91OTNlU2EyVjkwQk1HM2VKTFJzUGVRWk1OWkFRTmpOSkRHZ1I4MkZyeDJkSnJsdVdnaGpWV00wd0JzSmVMRTY5bHgxR3habGo2cXZHeElpVWVWTkQ4SGFQMXNiWFVXcGp6Wnp6ZThVdkQyMHVzcEJ0QXlNS1BRX3BxVm45dEJSa0lmanRNN0ZCcmc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-25T11:42:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Motley Fool",
+          "t": "Michael Burry知道华尔街所没有的东西吗? Esteremed Investors只看到5年后的边境人工智能(AI)模型的“一个相当小的地方”——Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONHZqbEpZZkhwNWpzbDZzOG9RRE1Id1pwMTNFVGQwRlFydTMyTFlvZlBqbXhKZDBVczhWeGxfZWNrNHJKdnMxcEhHWVpTUEFTYU41RDB5NngwQ3BBbkRJSkNMUVIzbVJnUkJrUWUzTEQ4TTIzLWNLSU9IRGVOT182NkVYY1pjVGk3bldlbzd4c25Ubml3WjRqZks3NHlUVEwzRXFZWllVdzRjV3gtNGdQR0gwdEppWTY4dmFTdFBLVGFhem4yZkV0T2NrM1ZLakhYNmpDTkhiZ3RYbTRXVXVjLTdBMTM5dExZTjYxS0hIM2ZKX2haYkVMbjFhYXJUVGJIY1hzbmFFWEp0T0xjR0tZOG1FWTZGYm9lUVM4MEZCUFI3MjlnVndjd0QtZnFDd00zTmJPR3pVLVdOYUUyY3I5Z1FiOEZQUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-25T11:22:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-26-3edbfba8f6badadfdbc5",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-25T21:46:37Z",
+      "last_ranked_at": "2026-12-25T21:46:37Z",
+      "first_published_at": "2026-12-25T11:22:01Z",
+      "latest_published_at": "2026-12-25T11:42:33Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     }
   },
-  "updated_at": "2026-12-25T21:31:34Z"
+  "updated_at": "2026-12-25T21:46:37Z"
 }
