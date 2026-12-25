@@ -302,7 +302,7 @@
       "id": "2026-12-25-adee8781883ecc66e5f2",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T18:46:29Z",
-      "last_ranked_at": "2026-12-25T00:46:14Z",
+      "last_ranked_at": "2026-12-25T01:01:47Z",
       "first_published_at": "2026-12-24T18:00:02Z",
       "latest_published_at": "2026-12-24T18:51:54Z",
       "total_article_count": 6,
@@ -434,7 +434,7 @@
       "id": "2026-12-25-2a793382030229d28531",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:31:40Z",
-      "last_ranked_at": "2026-12-25T00:46:14Z",
+      "last_ranked_at": "2026-12-25T01:01:47Z",
       "first_published_at": "2026-12-24T18:38:03Z",
       "latest_published_at": "2026-12-24T22:14:51Z",
       "total_article_count": 8,
@@ -514,12 +514,12 @@
       "id": "2026-12-25-8543fb1992c1d8695a73",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T19:46:10Z",
-      "last_ranked_at": "2026-12-25T00:46:14Z",
+      "last_ranked_at": "2026-12-25T01:01:47Z",
       "first_published_at": "2026-12-24T17:18:39Z",
       "latest_published_at": "2026-12-24T18:34:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-25-3a766de542e264c8e04e": {
       "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -739,7 +739,7 @@
       "id": "2026-12-25-877eaabe505bd0377c77",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-24T20:46:22Z",
-      "last_ranked_at": "2026-12-25T00:46:14Z",
+      "last_ranked_at": "2026-12-25T01:01:47Z",
       "first_published_at": "2026-12-24T19:42:22Z",
       "latest_published_at": "2026-12-24T23:25:23Z",
       "total_article_count": 10,
@@ -952,12 +952,12 @@
       "id": "2026-12-25-511d4f81e240e76a675d",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T00:46:14Z",
+      "last_ranked_at": "2026-12-25T01:01:47Z",
       "first_published_at": "2026-12-24T06:31:00Z",
       "latest_published_at": "2026-12-25T00:12:18Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-25-4fbdbc8e129292872a76": {
       "title": "特朗普：将在几周内决定是否对古巴采取军事行动 - 中国新闻网",
@@ -1031,13 +1031,93 @@
       "id": "2026-12-25-4fbdbc8e129292872a76",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T00:31:22Z",
-      "last_ranked_at": "2026-12-25T00:46:14Z",
+      "last_ranked_at": "2026-12-25T01:01:47Z",
       "first_published_at": "2026-12-24T21:28:55Z",
       "latest_published_at": "2026-12-24T23:41:55Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
+    },
+    "2026-12-25-ea72f4defdf906e33c2f": {
+      "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - KEYE",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUWw5bWowNWl1RnpxNmUtcXZxVmtHRTVsZ1NwQmRYRmdBMTlYZ3hpRGx4Mi1VbTQ0dHk5bi1nclBuRktZTUVEd0habVZoZC15NVpFT21JYW9KT2ZoamQtUkZUdHJzT0EwUEhLQ1N3UGNWWDNqajc0ZzlxQkNhNEJvN0Z5UjhOcWhXaFJ2OUc4OUdLYkE3OHZuV25rYkdjRXJCVV9MdUZ1UGx2a1JqelpQam9OQUdubmVPY2dGMWxfUXM0aW01aDdxOG9FTnNnTmRUdzRSVzhpZ1VQZHEwdU5IS18wZVVDaXY1TDZ1cU5Ebkw?oc=5",
+      "summary": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks KEYE",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KEYE",
+      "publisher_url": "https://cbsaustin.com",
+      "country": "US",
+      "published_at": "2026-12-25T00:12:16Z",
+      "lang": "en",
+      "t": "AI领导人警告美国准备潜在网络攻击时风险会增加 - 关键E",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "KEYE",
+        "KTUL",
+        "WBFF",
+        "WPDE"
+      ],
+      "articles": [
+        {
+          "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - KEYE",
+          "t": "AI领导人警告美国准备潜在网络攻击时风险会增加 - 关键E",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUWw5bWowNWl1RnpxNmUtcXZxVmtHRTVsZ1NwQmRYRmdBMTlYZ3hpRGx4Mi1VbTQ0dHk5bi1nclBuRktZTUVEd0habVZoZC15NVpFT21JYW9KT2ZoamQtUkZUdHJzT0EwUEhLQ1N3UGNWWDNqajc0ZzlxQkNhNEJvN0Z5UjhOcWhXaFJ2OUc4OUdLYkE3OHZuV25rYkdjRXJCVV9MdUZ1UGx2a1JqelpQam9OQUdubmVPY2dGMWxfUXM0aW01aDdxOG9FTnNnTmRUdzRSVzhpZ1VQZHEwdU5IS18wZVVDaXY1TDZ1cU5Ebkw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cbsaustin.com",
+          "published_at": "2026-12-25T00:12:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KEYE"
+        },
+        {
+          "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - WPDE",
+          "t": "AI领导人警告说,随着美国人为潜在的网络攻击做准备,风险会越来越大。",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUmJaWTR5NnJQV0VGejl0VGNsUGo4S3JXcDlhU1pJQ0VqMWJZbGF6NEF3c3EtcVQ5SzB1d3pIaWtJX0t6VWVGbDBLNTZjdF9aenJ6bV8xd21FT1YtNm1tcWRNdmwtMXRKcjdpUXEwMWZaN2UyNW5yQlVFbEwxcWNVNGNmcWx2YlEtSXNORzF1bHViUWRQV3d3SXJTZUI3Z2ZzcjdQNUc1SV91eEtWRmhHVEdmWm0xQ1YwdG9KR1IzRVFtSG5kcjhFUFNDaG5oYjlJVm4xQWNTeURTTFNtX3ZLbVBSeDNxeXpqYmc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wpde.com",
+          "published_at": "2026-12-25T00:11:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPDE"
+        },
+        {
+          "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - KTUL",
+          "t": "大赦国际领导人警告说,随着美国人为潜在的网络攻击做准备,风险将会增加——KTUL",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZllNQ3V6cmU4VkFvVTVadmFSZDM5ZVdFZXdvamVTM05aaU5HelZzeE1obEk1MnI1QVFZbURGZFpuU1V4UHd1NUYtUE4tM25NRGlqM0JfVlBocXVSRjE4QkE1M0h4Z0V4aTh1SGtqUXNndzRTRExBRmxsOTNSSEVzejg2U2tDNWtESnlSZld0Mks0Q3FiZklRNE1WcTdWUHVOaFpuYVFOc1lObUVFUHdBYXBoZU5WN1lQRXp4N2FTVDlnY3hCenM5SjJibm9qaDZwcjU0OV9tUHZ6dW13enR4RWM1YjIzYTJMclE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://ktul.com",
+          "published_at": "2026-12-25T00:09:18Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KTUL"
+        },
+        {
+          "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks - WBFF",
+          "t": "AI领导人警告说,随着美国人为潜在的网络攻击做准备,风险会越来越大——WBFF",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONHp2WmpoUVkwYlZRQnhwdF9oVHQ4cm1QN2hxWjNBS3RjaExldWl3MG9PMi1fNDVSOHczaldFaU90dWNXMWtITzZEZDNRWU1vdU5mWVN0LXUwemFPR05NblN6Uk9EUUZrd0tjME9DeDNreFZvNWVtekFJcFFaMWFHbThZejBCZ2ZRZkQ0NVpUZjZrZ1lBS1JrbnhmSjBYQko1NzBMNlEyOWRzSEYwOGszQUhWa3FnbjVwUWdEYnNMRXZzR2l6T3pzY2pwU3lfLWoyZlh1Tlc1cnpWZ0JNc1dJZUFEQ2k3S2Ffa0ZkeTBBcFJ5ajBY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://foxbaltimore.com",
+          "published_at": "2026-12-25T00:08:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBFF"
+        }
+      ],
+      "id": "2026-12-25-ea72f4defdf906e33c2f",
+      "detail_path": "data/events/2026-12-25.json",
+      "first_seen_at": "2026-12-25T01:01:47Z",
+      "last_ranked_at": "2026-12-25T01:01:47Z",
+      "first_published_at": "2026-12-25T00:08:51Z",
+      "latest_published_at": "2026-12-25T00:12:16Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
     }
   },
-  "updated_at": "2026-12-25T00:46:14Z"
+  "updated_at": "2026-12-25T01:01:47Z"
 }
