@@ -142,12 +142,12 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-26T01:31:51Z",
+      "last_ranked_at": "2026-12-26T01:46:23Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-26-5736fd289da3bfe86bd8": {
       "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
@@ -222,7 +222,7 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-26T01:31:51Z",
+      "last_ranked_at": "2026-12-26T01:46:23Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 4,
@@ -302,7 +302,7 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-26T01:31:51Z",
+      "last_ranked_at": "2026-12-26T01:46:23Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-25T19:29:34Z",
       "total_article_count": 4,
@@ -382,12 +382,12 @@
       "id": "2026-12-26-3edbfba8f6badadfdbc5",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T21:46:37Z",
-      "last_ranked_at": "2026-12-26T01:31:51Z",
+      "last_ranked_at": "2026-12-26T01:46:23Z",
       "first_published_at": "2026-12-25T11:22:01Z",
       "latest_published_at": "2026-12-25T11:42:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-26-8d2ec3f68501932f68bd": {
       "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
@@ -591,26 +591,39 @@
       "rank": 19
     },
     "2026-12-26-e79845e12319772b0534": {
-      "title": "多用途预付卡新规明年6月1日起施行 - 南方网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jQVJFSXIzLVRuMkt1cloxcEk4Rlg3cXBfREFNNlBqMHRZamJEUkZZN1c4NGFtRHl1Yi1GbVVuTzh5eVBYWmdtS2pfQ2FLMVBWcG9UTVhacUM4ZTNWNXh5bHRqQmhnMmth?oc=5",
-      "summary": "多用途预付卡新规明年6月1日起施行 南方网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "南方网",
-      "publisher_url": "https://news.southcn.com",
+      "title": "多用途预付卡新规明年6月1日起施行 - 求是",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93LTdHUnZLMldoZWNscENqcXV3al9RalhRbUFyN3BLU1V3WXZpSnJPM1lIWG5kN1FWTkpPcGFiLTE1SUxzMGZJNGhvWFBjdklLWkhDaTJ6Qk9lOEZvYlZsWmc1Vjc2OE56ZXdyMFJzdFBEUVVlMk9qNUk1aEs?oc=5",
+      "summary": "多用途预付卡新规明年6月1日起施行 求是 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "求是",
+      "publisher_url": "https://www.qstheory.cn",
       "country": "CN",
-      "published_at": "2026-12-25T23:54:58Z",
+      "published_at": "2026-12-26T01:36:18Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "上观",
         "南方网",
         "新华网",
-        "新华网客户端"
+        "新华网客户端",
+        "求是"
       ],
       "articles": [
+        {
+          "title": "多用途预付卡新规明年6月1日起施行 - 求是",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93LTdHUnZLMldoZWNscENqcXV3al9RalhRbUFyN3BLU1V3WXZpSnJPM1lIWG5kN1FWTkpPcGFiLTE1SUxzMGZJNGhvWFBjdklLWkhDaTJ6Qk9lOEZvYlZsWmc1Vjc2OE56ZXdyMFJzdFBEUVVlMk9qNUk1aEs?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.qstheory.cn",
+          "published_at": "2026-12-26T01:36:18Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "求是"
+        },
         {
           "title": "多用途预付卡新规明年6月1日起施行 - 南方网",
           "t": "",
@@ -663,12 +676,12 @@
       "id": "2026-12-26-e79845e12319772b0534",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:46:18Z",
-      "last_ranked_at": "2026-12-26T01:31:51Z",
+      "last_ranked_at": "2026-12-26T01:46:23Z",
       "first_published_at": "2026-12-25T13:26:21Z",
-      "latest_published_at": "2026-12-25T23:54:58Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 7
+      "latest_published_at": "2026-12-26T01:36:18Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 3
     },
     "2026-12-26-89798c2838c1aeec982a": {
       "title": "Gen Z’s love affair with AI is hitting a wall - The Hill",
@@ -756,12 +769,12 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-26T01:31:51Z",
+      "last_ranked_at": "2026-12-26T01:46:23Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-25T16:43:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-26-603ee26ce6118e0aa26d": {
       "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Rolling Stone Australia",
@@ -823,7 +836,7 @@
       "id": "2026-12-26-603ee26ce6118e0aa26d",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T01:31:51Z",
+      "last_ranked_at": "2026-12-26T01:46:23Z",
       "first_published_at": "2026-12-25T21:19:39Z",
       "latest_published_at": "2026-12-26T00:40:49Z",
       "total_article_count": 3,
@@ -896,7 +909,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-26-353d11ab79c596598522": {
+      "title": "中央企业资产总额首超百万亿元 - 中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95ZlpGT2NIeDZDYkF2YkhrUjJiMGdvUWJLMHFnempyYVJCYUktSVItS1FsUU82M1ZDaURwWUNLcDJjY1hCWGxKMjhDZHktY2xacG81R0ZUN3liR2pMUjd4TVAtSS1CZ3R4ZUE?oc=5",
+      "summary": "中央企业资产总额首超百万亿元 中国共产党新闻网 经济“稳定器”更稳、“压舱石”更硬--经济·科技 人民网财经 国务院国资委召开中央企业负责人会议 ThePaper.cn 2026中央企业硬实力发展报告 新浪财经_金融信息服务商 国务院国资委：2027年要实现新一轮国资国企改革任务完成过半 凤凰网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国共产党新闻网",
+      "publisher_url": "http://cpc.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-26T01:10:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国共产党新闻网",
+        "中工网",
+        "人民网财经"
+      ],
+      "articles": [
+        {
+          "title": "中央企业资产总额首超百万亿元 - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95ZlpGT2NIeDZDYkF2YkhrUjJiMGdvUWJLMHFnempyYVJCYUktSVItS1FsUU82M1ZDaURwWUNLcDJjY1hCWGxKMjhDZHktY2xacG81R0ZUN3liR2pMUjd4TVAtSS1CZ3R4ZUE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-26T01:10:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "中央企业资产总额首超百万亿元--经济·科技 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xVW0xNGNRWTJFU256RDJzTWxQRmxZcTdqeG54ejRsZTlHb2hUWndQWE9mdkhCbXltTHZ3QklEM0FBWk8zTWtpUWM4ZEFPY3pRUG5CMGhGVnVodWYxejc4T09vdFRuNHR4WGNTUURR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-25T21:46:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "中央企业资产总额首次突破百万亿元- 经济 - 中工网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqamV3ejU1d2RhZlNrbmNORmFKUGFDWTlVcWx2cjNyMVhDdzRISmYydDNMWFZKZlJnQ2llNGZjX3VhTV9MYTByQmNRS1FZYVJvbDQ5Y05RajNkUXJmQUNB?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.workercn.cn",
+          "published_at": "2026-12-25T02:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中工网"
+        }
+      ],
+      "id": "2026-12-26-353d11ab79c596598522",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-26T01:46:23Z",
+      "last_ranked_at": "2026-12-26T01:46:23Z",
+      "first_published_at": "2026-12-25T02:17:00Z",
+      "latest_published_at": "2026-12-26T01:10:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-26T01:31:51Z"
+  "updated_at": "2026-12-26T01:46:23Z"
 }
