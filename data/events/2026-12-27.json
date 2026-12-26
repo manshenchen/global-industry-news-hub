@@ -5,7 +5,7 @@
     "2026-12-27-394562d22f075a51410f": {
       "title": "四川泸州市泸县发生4.5级地震 - 余姚新闻网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4XzE1LU9tVHBwbnlEUDNnMUlBalgzR1daX01ZNnFMSUNlS0FGbnFpOU5lb2FLVWFzdVp3TVItRG5lRzJ6VWkzbTlIRWVTdU9hSU91NGN3eDNYX2tMbmxjVDd0WkN0ZDFzUVZR?oc=5",
-      "summary": "四川泸州市泸县发生4.5级地震 余姚新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "四川泸州市泸县发生4.5级地震 余姚新闻网 四川发生3.9级地震 新浪财经 四川泸州市泸县发生4.5级地震 震源深度10千米 央视网 四川泸州市泸县附近发生4.6级左右地震 搜狐网 四川瀘州一日兩次地震 成都、重慶震感強烈 新唐人電視台",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "余姚新闻网",
@@ -62,12 +62,12 @@
       "id": "2026-12-27-394562d22f075a51410f",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T16:31:46Z",
-      "last_ranked_at": "2026-12-26T17:31:41Z",
+      "last_ranked_at": "2026-12-26T17:46:19Z",
       "first_published_at": "2026-12-26T08:58:00Z",
       "latest_published_at": "2026-12-26T10:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-27-10a2cbbd72319ee151ed": {
       "title": "Artificial intelligence is catching hidden lung cancers in South Florida - AOL.com",
@@ -129,13 +129,80 @@
       "id": "2026-12-27-10a2cbbd72319ee151ed",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:31:41Z",
-      "last_ranked_at": "2026-12-26T17:31:41Z",
+      "last_ranked_at": "2026-12-26T17:46:19Z",
       "first_published_at": "2026-12-26T16:04:24Z",
       "latest_published_at": "2026-12-26T17:01:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 9
+    },
+    "2026-12-27-1bcf86398d066f101211": {
+      "title": "俄媒称约20架美国军机向佛罗里达州集结 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRm01czVzRmdaZmp0WVFiYkdtRU4zSmNPWldHS0phQmozdkdYSzFiOXlsVmFDM192cDFlU3lsYVZaSE1oZmNuT0llTGk0Y2Q1dFZtMnNvQTliT2h0QnJhMmdSWi11MWtyY3d2bWdmYzJnZGVkZHFwcWtZWGg0Mm1Wb2RCaC1xcTlNa1NQQVVvWlN6NGZlU1dtUUtR?oc=5",
+      "summary": "俄媒称约20架美国军机向佛罗里达州集结 新华网客户端 特朗普称将在一两周内决定是否对古巴动武 中方坚决反对 财新 要动武了？约20架美军多型飞机被曝集结佛州 凤凰网 美国空军十余架空中加油机飞抵佛罗里达州 新浪网 美联邦航空局对飞往迈阿密航班实施管制措施 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-26T14:29:29Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东方财富",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRm01czVzRmdaZmp0WVFiYkdtRU4zSmNPWldHS0phQmozdkdYSzFiOXlsVmFDM192cDFlU3lsYVZaSE1oZmNuT0llTGk0Y2Q1dFZtMnNvQTliT2h0QnJhMmdSWi11MWtyY3d2bWdmYzJnZGVkZHFwcWtZWGg0Mm1Wb2RCaC1xcTlNa1NQQVVvWlN6NGZlU1dtUUtR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-26T14:29:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sODB3eEVTX1pOaXFoUC1Yb2VhX3hBaDFHNWwzdVZBbTAwRmZXcGx2b3dWMW1FcHEtOUwybzBsSFFjVWZ0Y3B5dHhKS2tiQ3AzOXdoZmRNRzd0akFQRG4tQjJWc0tkZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-26T13:46:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16U3BIdTRoV3U5LUF0RG1RQ0FacWVabTZKdXpMOERBYUpSeDZyZkloR3JJXzZTMlljcC1taXhpNW9vamc4TFZKMk80TEVKT2NvbTlEeUlnaGNxSGpCZDVEblZxWGVXR0FSYm83X3dwOVpPYkp4M3JCNDdxVGVuODQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-26T13:38:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-27-1bcf86398d066f101211",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T17:46:19Z",
+      "last_ranked_at": "2026-12-26T17:46:19Z",
+      "first_published_at": "2026-12-26T13:38:32Z",
+      "latest_published_at": "2026-12-26T14:29:29Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-26T17:31:41Z"
+  "updated_at": "2026-12-26T17:46:19Z"
 }
