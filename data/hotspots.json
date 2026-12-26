@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:01:44Z",
+  "updated_at": "2026-12-26T03:16:27Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -115,7 +115,7 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-25T19:52:52Z",
       "total_article_count": 7,
@@ -221,7 +221,7 @@
       "id": "2026-12-25-077dd249a451c4ab61d6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:16:26Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T12:30:37Z",
       "latest_published_at": "2026-12-25T12:35:49Z",
       "total_article_count": 6,
@@ -327,7 +327,7 @@
       "id": "2026-12-25-70842b18fbcdad8ab41a",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T11:16:29Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T10:20:00Z",
       "latest_published_at": "2026-12-25T11:50:06Z",
       "total_article_count": 6,
@@ -335,9 +335,102 @@
       "rank": 3
     },
     {
+      "title": "Pope Leo XIV renews AI warning in Christmas Day message - - Happy Mag",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUxPMzVEQnh4Yk4xWGwtSW52RHAteDJndVZwVFRsUE9pX3piS3J6Y0ExTVNySjlWa1p6anZLdmxHU0FZbm1qclJvaHBMQjNKNmhJRnRrVzZtMzBvRlRDV3MyaEp5YVFnSTFZTXBEN0RDamN0WTRKTkUtWTVTVHVPaEdR?oc=5",
+      "summary": "Pope Leo XIV renews AI warning in Christmas Day message - Happy Mag",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Happy Mag",
+      "publisher_url": "https://happymag.tv",
+      "country": "US",
+      "published_at": "2026-12-26T03:02:34Z",
+      "lang": "en",
+      "t": "Pope Leo XIV 在圣诞日留言中更新AI警告 - 快乐马格",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "Happy Mag",
+        "Mashable",
+        "Rolling Stone",
+        "Rolling Stone Australia",
+        "Yahoo"
+      ],
+      "articles": [
+        {
+          "title": "Pope Leo XIV renews AI warning in Christmas Day message - - Happy Mag",
+          "t": "Pope Leo XIV 在圣诞日留言中更新AI警告 - 快乐马格",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUxPMzVEQnh4Yk4xWGwtSW52RHAteDJndVZwVFRsUE9pX3piS3J6Y0ExTVNySjlWa1p6anZLdmxHU0FZbm1qclJvaHBMQjNKNmhJRnRrVzZtMzBvRlRDV3MyaEp5YVFnSTFZTXBEN0RDamN0WTRKTkUtWTVTVHVPaEdR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://happymag.tv",
+          "published_at": "2026-12-26T03:02:34Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Happy Mag"
+        },
+        {
+          "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Rolling Stone Australia",
+          "t": "教宗利奥十四世在圣诞节的致辞中再次警告大赦国际 -- -- 滚石澳大利亚",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckM4RWZwNGhFVjdXRndOZWhfQUt5Z1ZsZHZ2WjJQSl9KUldzS0FtbDlWVlg0MjZyLWduRDBOMzYzX1dYekxYNmFzckxxNE5UOF9oT0FNb3cwLU5PbVpLckVNNGlVTldMRXJtSlUtWlpiT1dwOFJ6SjQwSDRfY05KYVZOUi13UXYzcW9zUEY3aXB5RERFRzlFVFRB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://au.rollingstone.com",
+          "published_at": "2026-12-26T00:40:49Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Rolling Stone Australia"
+        },
+        {
+          "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Yahoo",
+          "t": "教宗利奥十四世在圣诞节发文时再次警告大赦国际,",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbi1wbmhTS053M1luUjdXZl9YMmpIWUhaYmJYNTZQNXY2RGIwa2hWOF9Qd1VKTXBXWF9JOFRvV1J4MWlVekpQNDdnVGZGWlhQaWhYa1VoLU1YMFVnV01pUVJhTWhJZ1JCcEM1Q0tiYU1IZHlFNmtIbzRzUmYxQ1BNZjl2cGFXV0pXdVRuVw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.yahoo.com",
+          "published_at": "2026-12-25T21:19:39Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Rolling Stone",
+          "t": "教皇利奥十四世在圣诞日致辞中再次警告大赦国际——滚石",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEpZNkRkWlFVWk5oeko2V2dyenRaNUszOERIblJWckVEYXBCNGt3SkZ2N1NMcG5sLTByNFdKb1BMa0RzQUlLLV9yV2JrZGRaazBSQXM1cm1PSDR3T2o0d0duQlRLdkZvM3BMQXVJTkkxV1VrcmFOaVVUVi1kQ0R1bjBHRENXSkNPVE9Vd2dZTjh5bVpGLVIwemVia2U3THdSRE53YUdCVE1lNWM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.rollingstone.com",
+          "published_at": "2026-12-25T21:19:39Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Rolling Stone"
+        },
+        {
+          "title": "Pope Leo XIV warns of AI risks in Christmas Day message - Mashable",
+          "t": "Pope Leo XIV警告说,",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://mashable.com",
+          "published_at": "2026-12-25T19:52:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Mashable"
+        }
+      ],
+      "id": "2026-12-26-603ee26ce6118e0aa26d",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-26T00:46:28Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
+      "first_published_at": "2026-12-25T19:52:55Z",
+      "latest_published_at": "2026-12-26T03:02:34Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 4
+    },
+    {
       "title": "多用途预付卡新规明年6月1日起施行 - 求是",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93LTdHUnZLMldoZWNscENqcXV3al9RalhRbUFyN3BLU1V3WXZpSnJPM1lIWG5kN1FWTkpPcGFiLTE1SUxzMGZJNGhvWFBjdklLWkhDaTJ6Qk9lOEZvYlZsWmc1Vjc2OE56ZXdyMFJzdFBEUVVlMk9qNUk1aEs?oc=5",
-      "summary": "多用途预付卡新规明年6月1日起施行 求是 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "多用途预付卡新规明年6月1日起施行 求是 央行发布新规，明年6月1日起施行 凤凰网 央行制定《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》 自2027年6月1日起施行 新浪网 央行规范支付机构多用途预付卡发行与受理业务，适当允许储值账户运营Ⅱ类机构线上展业 ThePaper.cn 央行：储值账户运营Ⅱ类机构应当按日报送预付卡交易信息，主动甄别套现、洗钱等可疑交易 36Kr",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "求是",
@@ -420,12 +513,12 @@
       "id": "2026-12-26-e79845e12319772b0534",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:46:18Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T13:26:21Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "国家邮政局对中通快递开展行政约谈 - 新华网客户端",
@@ -436,7 +529,7 @@
       "publisher": "新华网客户端",
       "publisher_url": "https://app.xinhuanet.com",
       "country": "CN",
-      "published_at": "2026-12-25T12:00:00Z",
+      "published_at": "2026-12-25T12:02:40Z",
       "lang": "zh",
       "t": "",
       "source_count": 5,
@@ -513,12 +606,12 @@
       "id": "2026-12-25-918a3fd40aebe755e320",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T13:31:46Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T10:51:42Z",
       "latest_published_at": "2026-12-25T12:02:40Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI - Yahoo News UK",
@@ -606,12 +699,12 @@
       "id": "2026-12-25-8702bc0e100e2015c0bf",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T11:18:12Z",
       "latest_published_at": "2026-12-25T11:56:37Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "普京签署总统令，征兵28.6万人 - 国际金融报",
@@ -686,12 +779,12 @@
       "id": "2026-12-26-cf364b5883d2a251af16",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T02:31:29Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T22:05:00Z",
       "latest_published_at": "2026-12-26T01:14:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - thedailystar.com",
@@ -826,12 +919,12 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-25T23:00:00Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
@@ -906,12 +999,12 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "中国人民银行：推动货币政策操作框架改革完善 - 央视网",
@@ -986,12 +1079,12 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-25T19:29:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流 - 国际金融报",
@@ -1066,12 +1159,12 @@
       "id": "2026-12-25-71c69f3a52ceed3550d5",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T14:14:27Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T11:29:14Z",
       "latest_published_at": "2026-12-25T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Globe and Mail",
@@ -1146,12 +1239,12 @@
       "id": "2026-12-26-3edbfba8f6badadfdbc5",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T21:46:37Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T11:22:01Z",
       "latest_published_at": "2026-12-25T11:42:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail",
@@ -1226,12 +1319,12 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Pope Leo sounds alarm about AI in Christmas sermon - Bradenton Herald",
@@ -1318,12 +1411,12 @@
       "id": "2026-12-25-7865b0dad5118ab9556e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T11:31:36Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T09:43:33Z",
       "latest_published_at": "2026-12-25T10:17:04Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - The Globe and Mail",
@@ -1398,12 +1491,12 @@
       "id": "2026-12-25-ff8a0ed0627c317c2e8f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:46:34Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T09:10:02Z",
       "latest_published_at": "2026-12-25T09:30:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "聚焦群众急难愁盼 扎实办好民生实事 - 21财经",
@@ -1490,12 +1583,12 @@
       "id": "2026-12-25-03abd914640d64dd2d0c",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T01:05:51Z",
       "latest_published_at": "2026-12-25T08:18:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people - Miami Herald",
@@ -1570,12 +1663,12 @@
       "id": "2026-12-25-e9fabed0c267c94deb50",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T08:31:34Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T06:02:00Z",
       "latest_published_at": "2026-12-25T06:26:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "全国检察机关共办理公益诉讼案件136.8万件 - 中国网",
@@ -1650,143 +1743,76 @@
       "id": "2026-12-25-d57fb20f447636cd1bb4",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T05:31:39Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
       "first_published_at": "2026-12-25T03:34:15Z",
       "latest_published_at": "2026-12-25T04:14:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
-    },
-    {
-      "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Rolling Stone Australia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckM4RWZwNGhFVjdXRndOZWhfQUt5Z1ZsZHZ2WjJQSl9KUldzS0FtbDlWVlg0MjZyLWduRDBOMzYzX1dYekxYNmFzckxxNE5UOF9oT0FNb3cwLU5PbVpLckVNNGlVTldMRXJtSlUtWlpiT1dwOFJ6SjQwSDRfY05KYVZOUi13UXYzcW9zUEY3aXB5RERFRzlFVFRB?oc=5",
-      "summary": "Pope Leo XIV Again Warns of AI in Christmas Day Message Rolling Stone Australia",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Rolling Stone Australia",
-      "publisher_url": "https://au.rollingstone.com",
-      "country": "US",
-      "published_at": "2026-12-26T00:40:49Z",
-      "lang": "en",
-      "t": "教宗利奥十四世在圣诞节的致辞中再次警告大赦国际 -- -- 滚石澳大利亚",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Rolling Stone",
-        "Rolling Stone Australia",
-        "Yahoo"
-      ],
-      "articles": [
-        {
-          "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Rolling Stone Australia",
-          "t": "教宗利奥十四世在圣诞节的致辞中再次警告大赦国际 -- -- 滚石澳大利亚",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckM4RWZwNGhFVjdXRndOZWhfQUt5Z1ZsZHZ2WjJQSl9KUldzS0FtbDlWVlg0MjZyLWduRDBOMzYzX1dYekxYNmFzckxxNE5UOF9oT0FNb3cwLU5PbVpLckVNNGlVTldMRXJtSlUtWlpiT1dwOFJ6SjQwSDRfY05KYVZOUi13UXYzcW9zUEY3aXB5RERFRzlFVFRB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://au.rollingstone.com",
-          "published_at": "2026-12-26T00:40:49Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Rolling Stone Australia"
-        },
-        {
-          "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Yahoo",
-          "t": "教宗利奥十四世在圣诞节发文时再次警告大赦国际,",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbi1wbmhTS053M1luUjdXZl9YMmpIWUhaYmJYNTZQNXY2RGIwa2hWOF9Qd1VKTXBXWF9JOFRvV1J4MWlVekpQNDdnVGZGWlhQaWhYa1VoLU1YMFVnV01pUVJhTWhJZ1JCcEM1Q0tiYU1IZHlFNmtIbzRzUmYxQ1BNZjl2cGFXV0pXdVRuVw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.yahoo.com",
-          "published_at": "2026-12-25T21:19:39Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Pope Leo XIV Again Warns of AI in Christmas Day Message - Rolling Stone",
-          "t": "教皇利奥十四世在圣诞日致辞中再次警告大赦国际——滚石",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEpZNkRkWlFVWk5oeko2V2dyenRaNUszOERIblJWckVEYXBCNGt3SkZ2N1NMcG5sLTByNFdKb1BMa0RzQUlLLV9yV2JrZGRaazBSQXM1cm1PSDR3T2o0d0duQlRLdkZvM3BMQXVJTkkxV1VrcmFOaVVUVi1kQ0R1bjBHRENXSkNPVE9Vd2dZTjh5bVpGLVIwemVia2U3THdSRE53YUdCVE1lNWM?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.rollingstone.com",
-          "published_at": "2026-12-25T21:19:39Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Rolling Stone"
-        }
-      ],
-      "id": "2026-12-26-603ee26ce6118e0aa26d",
-      "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
-      "first_published_at": "2026-12-25T21:19:39Z",
-      "latest_published_at": "2026-12-26T00:40:49Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
       "rank": 19
     },
     {
-      "title": "中央气象台12月26日06时继续发布大风蓝色预警 - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejFLdzB5WGkzcGlEYlRFSWV4Mk1kVXlVaGEyUktEbUtiUHdLSlE2dG1NVU1QWmRER2hhYUJNMVVSb1ZKbkYwdS15eWcwb0taY21sYjlBUFBXRXpCV2xuT09YR1R1N1RIN2ZuY3NIZTk0Vi1YZlhuNU9rSl81eWFpODViQ3IwbEhqVFNnWklhZzNxNEtIdEQwNUpn?oc=5",
-      "summary": "中央气象台12月26日06时继续发布大风蓝色预警 新华网客户端 寒潮蓝色预警继续 为何预警级别低 体感却如此寒冷？ 央视网 南方气温将降至低点 新疆西藏局地有强降雪 新浪网 今明两天，山东中到大雪局部暴雪！2026年最后一场寒潮来了！两部门联合发布健康风险提示 ThePaper.cn 中央气象台12月26日06时继续发布寒潮蓝色预警 中国青年网",
+      "title": "秘鲁泥石流冲击公路死亡人数升至73人 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGs3cFdKeGF0bGVDVGYwQXdaS1FfYUg4M3VqNFk2VTJ4bGhYU00xWlIxaFJ0b0FwQmNyTWNtbW1FVm1HMmV4RmNUWno0ZFRjTDRtN21fenlhbEpjN3lISjE0a1lCc1pSNGpVSzgtY3hEcGpub05uWTY0eVU4aDdCSDFfY2p2Zw?oc=5",
+      "summary": "秘鲁泥石流冲击公路死亡人数升至73人 新华网 秘鲁泥石流冲击公路已致61人遇难，另有60人失踪 ThePaper.cn 秘鲁南部泥石流灾害已致64人死亡 逾万人与外界失联 凤凰网 厄尔尼诺持续肆虐，秘鲁泥石流已致64人死亡、逾万人失联 Jiemian.com 秘鲁发生严重山体滑坡 13人遇难救援紧急 中华网",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "新华网客户端",
-      "publisher_url": "https://app.xinhuanet.com",
+      "publisher": "新华网",
+      "publisher_url": "http://www.xinhuanet.com",
       "country": "CN",
-      "published_at": "2026-12-25T23:58:31Z",
+      "published_at": "2026-12-26T02:59:20Z",
       "lang": "zh",
       "t": "",
       "source_count": 3,
       "article_count": 3,
       "sources": [
-        "东方财富",
+        "上观",
         "新华网",
         "新华网客户端"
       ],
       "articles": [
         {
-          "title": "中央气象台12月26日06时继续发布大风蓝色预警 - 新华网客户端",
+          "title": "秘鲁泥石流冲击公路死亡人数升至73人 - 新华网",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejFLdzB5WGkzcGlEYlRFSWV4Mk1kVXlVaGEyUktEbUtiUHdLSlE2dG1NVU1QWmRER2hhYUJNMVVSb1ZKbkYwdS15eWcwb0taY21sYjlBUFBXRXpCV2xuT09YR1R1N1RIN2ZuY3NIZTk0Vi1YZlhuNU9rSl81eWFpODViQ3IwbEhqVFNnWklhZzNxNEtIdEQwNUpn?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGs3cFdKeGF0bGVDVGYwQXdaS1FfYUg4M3VqNFk2VTJ4bGhYU00xWlIxaFJ0b0FwQmNyTWNtbW1FVm1HMmV4RmNUWno0ZFRjTDRtN21fenlhbEpjN3lISjE0a1lCc1pSNGpVSzgtY3hEcGpub05uWTY0eVU4aDdCSDFfY2p2Zw?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-25T23:58:31Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "中央气象台12月26日06时继续发布大风蓝色预警 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3RHN3BTS2hPdV9OelFmYTlFaWFqemhQb2FNcWc2REU4Mk81QkNwS05PSlhidkRTT1FEb2pYM2xNVnlZeV96WVNDaTA4RXN1dmRqVmU2WTJiU3p5SVlfbWtxRl9mRFp0eFo4M0RVQndyLVlzZG1jOERmemhQUlB4NW4zZw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-25T23:48:41Z",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-26T02:59:20Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
           "publisher": "新华网"
         },
         {
-          "title": "中央气象台12月26日06时继续发布寒潮蓝色预警 - 东方财富",
+          "title": "秘鲁泥石流冲击公路死亡人数升至73人 - 上观",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QNHpqLTFYNkstTlBZWFJ0Z09lY3NvTXJXRkVnN0V6bGo2Z1B5Nzl1akxZT3NUdEpGM3JZdU5Bak5YOTVhcTEwZVp5OHNqdGNWRWprZzZtYkRqeEVNdlloYlp0cFZwUQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40OVZaaEtYUW4xX05SVkVGNUxlYkxZZHBvZTkzRlFwZy1UOHJlT2lGdUxITUY5a3BsOUZaUzdMQ25uN2RGcng4Z0pLNU5rZk5nYjN5QW0zaENOdw?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "https://finance.eastmoney.com",
-          "published_at": "2026-12-25T22:22:55Z",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-25T23:47:00Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
-          "publisher": "东方财富"
+          "publisher": "上观"
+        },
+        {
+          "title": "秘鲁泥石流冲击公路死亡人数升至73人 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDkyVU42S2dqMDA5RDB6MW5qNEg5RFR2Q2RZcFpld3JqUk9zWDlzYzBEZU0tSVppU0NQVFJZQU9pa2VUODgwTVpqTm9vMk50dnZYeTR0Zl9xbGlkVXFoSl9qRUY1UE1ZRHJ2MkVuN2p0eVpVbGRldTVLeHpsNV9vQ2xTX0pvNHNfV2JrN29UYXBRYUhydzRYZmtn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-25T22:48:25Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
         }
       ],
-      "id": "2026-12-26-a72d74417be8be1843bb",
+      "id": "2026-12-26-c096b527f3b847f4b806",
       "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T03:01:44Z",
-      "first_published_at": "2026-12-25T22:22:55Z",
-      "latest_published_at": "2026-12-25T23:58:31Z",
+      "first_seen_at": "2026-12-26T03:16:27Z",
+      "last_ranked_at": "2026-12-26T03:16:27Z",
+      "first_published_at": "2026-12-25T22:48:25Z",
+      "latest_published_at": "2026-12-26T02:59:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
