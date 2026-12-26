@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:16:19Z",
+  "updated_at": "2026-12-26T10:31:25Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -115,7 +115,7 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-25T19:52:52Z",
       "total_article_count": 7,
@@ -221,118 +221,12 @@
       "id": "2026-12-25-077dd249a451c4ab61d6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:16:26Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T12:30:37Z",
       "latest_published_at": "2026-12-25T12:35:49Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 2
-    },
-    {
-      "title": "Pope Leo Christmas homily: Pope Leo XIV highlights challenges of AI in Christmas 2026 appeal for human dignity - ABC11 News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUzZ5VUd0bzVBWHl0bUpKaTdGV0QzOTMtVzRzMlI2R3Jtd3o0MmRuTFBTMG1LVURGV2NlRUNnOEdNaWdkY2FUSGdRRXRGbFlMSDJrNXdxZm9mNHVuQUI0VjZISnp1UlhCaGVVRS00VnlmdUYzY0VRUHo1eTh1RVNHTnAtX1c0d1RBNGFaZHRuVmQ0YnJ5VUZGeDZ6OVZFclNKejNLcnZSQ05MVzZKMUdZUzdOY9IBuAFBVV95cUxOV2hkWGF2eU1sOF96ZjhwUUhIYWE2cUFIdWpCckRIUVlTYmQydjRkOVVYOUx0Ui1sb1RwaTFwRERFOEdXQWdBeTEyeGlhMWhIWmxFS2poOThLeHNMcWwwVGRTeXBSNkVndlk3WmpNWDdCZHJNTlNsNlFwSU94NHkycTFBWnRRVnFDQ0FIb25MQVVrLWQ5anNiWXBfdk9lMTdJYXEtMDNRcW45eGhaNXh6TjJmYV8zQ0lP?oc=5",
-      "summary": "Pope Leo Christmas homily: Pope Leo XIV highlights challenges of AI in Christmas 2026 appeal for human dignity ABC11 News",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "ABC11 News",
-      "publisher_url": "https://abc11.com",
-      "country": "US",
-      "published_at": "2026-12-25T11:50:06Z",
-      "lang": "en",
-      "t": "教宗李奥·圣诞荣耀:教宗李奥十四在2026年圣诞节强调AI挑战 人的尊严呼吁-ABC11新闻.",
-      "source_count": 6,
-      "article_count": 6,
-      "sources": [
-        "ABC11 News",
-        "ABC7 Chicago",
-        "Bozeman Daily Chronicle",
-        "The Seattle Times",
-        "U.S. News & World Report",
-        "WRAL"
-      ],
-      "articles": [
-        {
-          "title": "Pope Leo Christmas homily: Pope Leo XIV highlights challenges of AI in Christmas 2026 appeal for human dignity - ABC11 News",
-          "t": "教宗李奥·圣诞荣耀:教宗李奥十四在2026年圣诞节强调AI挑战 人的尊严呼吁-ABC11新闻.",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUzZ5VUd0bzVBWHl0bUpKaTdGV0QzOTMtVzRzMlI2R3Jtd3o0MmRuTFBTMG1LVURGV2NlRUNnOEdNaWdkY2FUSGdRRXRGbFlMSDJrNXdxZm9mNHVuQUI0VjZISnp1UlhCaGVVRS00VnlmdUYzY0VRUHo1eTh1RVNHTnAtX1c0d1RBNGFaZHRuVmQ0YnJ5VUZGeDZ6OVZFclNKejNLcnZSQ05MVzZKMUdZUzdOY9IBuAFBVV95cUxOV2hkWGF2eU1sOF96ZjhwUUhIYWE2cUFIdWpCckRIUVlTYmQydjRkOVVYOUx0Ui1sb1RwaTFwRERFOEdXQWdBeTEyeGlhMWhIWmxFS2poOThLeHNMcWwwVGRTeXBSNkVndlk3WmpNWDdCZHJNTlNsNlFwSU94NHkycTFBWnRRVnFDQ0FIb25MQVVrLWQ5anNiWXBfdk9lMTdJYXEtMDNRcW45eGhaNXh6TjJmYV8zQ0lP?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc11.com",
-          "published_at": "2026-12-25T11:50:06Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC11 News"
-        },
-        {
-          "title": "Pope Leo Christmas homily: Pope Leo XIV highlights challenges of AI in Christmas 2026 appeal for human dignity - ABC7 Chicago",
-          "t": "教宗李奥·圣诞荣耀:教宗李奥十四在2026年圣诞节强调AI挑战 人的尊严呼吁 - ABC7芝加哥",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUN4WXBKb283MEswTHRWeDhRRDRxTi00MHpETU56Tjh0MDBYUDRsZ0tuV1B6TWpaUTdBMFl0Z210NlZZVlRDRXVxdGNlQ09MdnRZSVhrTlJvYXViODZ1Tlo4OVpSOUtILWFDYU83bU14WU1uQS03QlRzYmF2RUVraE1mZ3JPXzVael92NWRjcXRhYTBLNnB2MDN6ZTRwMVF4c1Y5RmxfUXRlVGZMUzVwSm12UnM3ZG96Q0hZ0gHAAUFVX3lxTE83OU1TY2RPX1FTZ1lQVkttNWQ0UFByb0VxV3dDaDJmcTRCZ0hMVXFxbTRHakp6WU1xajRFbV9DYUZsNmlpNUJZS3hMUmV1TDZWbVNIYXI5ck5ZYmxENk5LXzd6aDl6YTlKU0Q2Z2lYUzQ0TlE0eWxJRzFvUnJvb1RiS1JIVHVMd3dpOVJIcTFhYy1oMlAxLVZtVU1KNEliSkZrLTdFY2FETl85WXpReWpDVmRqZjRCX2hDT19UbnB2Sg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abc7chicago.com",
-          "published_at": "2026-12-25T11:43:20Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC7 Chicago"
-        },
-        {
-          "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity - The Seattle Times",
-          "t": "教皇利奥十四世在圣诞节呼吁维护人类尊严时强调大赦国际的挑战-西雅图时报",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUm9WSGJ3bW5KbEhYbkJvb05ESWhOTm9tYkdTM05iZktOZDdKTE1wYjI3cEk2S0VsQ0FRSVN3MW5kbEJWWloyeUlZVlFENktRTkJnT285dXlVMlRPVUJCVV9KdTFCQTRCVjVDOEdKb1ZlcWd0dTROeWZqV0FXWjU0cG4yaUpBLS10Sk9rcHZYVXVQYmdoWWUwYTRMMFFXMERPaDhmYUljSUVsMVRIMjJSbVI4OTdOUW0z?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.seattletimes.com",
-          "published_at": "2026-12-25T11:41:13Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Seattle Times"
-        },
-        {
-          "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity - WRAL",
-          "t": "教皇利奥十四世在圣诞节呼吁维护人的尊严时强调了大赦国际的挑战----WRAL",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2xYdjVoMHZHSW5pcGdodnZKY2JsbW1TQTk0ZW53dE4wM2l3OWxkdndjTjlIem5BNWdQTWlhTmNuQVBpai1nckREWlMtNExxYXZxX0x4ZU1wTnJ3MXpwUFRnemoxd01yRUEzWFEzTXQyRUZNRllTajJ4ZVVfVW5oek15WndDLXpOWmpici1ZcFA4LUNMV0VYNVRqSnpDdDlSVHdDOEkxT1ptaFZ3X1RzTS1uTVY?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wral.com",
-          "published_at": "2026-12-25T10:27:23Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WRAL"
-        },
-        {
-          "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity - Bozeman Daily Chronicle",
-          "t": "教宗利奥十四在圣诞呼吁中强调AI的挑战,",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbGxUbnduX19CUDFLWXpWU2pMX1RQRWs3TmVZWVM1NGQyUlBBekplQ3gxWmNvdngzd25yc05XcDhSWktvV29OaDB1X1gtdWhRQnctQTdCMEFCNG5BQmdFQ0dKQWlFd255cHgyQ2lVQV9nUEs0V3VSYkpXSk0tUzN2eTlCZjhmUWN3NmRIaFk2d0lCWTBESURLSU1GR3RQQmhpYm9TeXFrdGdPdUNhVWw3SmFTUWdiemF1ejZabk1GWDZHSXlsT1NSQklnYTZVMHhjUmJxMkVYeFU5NnNZYmJteHhtcDJoS0tmcGVwME1BQW01UjQ3ZmlzQlBmU0JCUGE4bzRNZEdtZWE0SzF6?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bozemandailychronicle.com",
-          "published_at": "2026-12-25T10:20:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bozeman Daily Chronicle"
-        },
-        {
-          "title": "Pope Leo XIV Highlights Challenges of AI in Christmas Appeal for Human Dignity - U.S. News & World Report",
-          "t": "教宗利奥十四世在圣诞呼吁中强调大赦国际的挑战 -- -- 美国新闻和世界报告",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVhMZEpfd2VKN3lnT2VtdkxjcHBudUNFYklWR1d1NGRQN3VYVEh2bVd3aGVOTTZpekxzb2RSeHU5R2FIQTBYNTYwWjNlejNqY3FXZ3Rod2RpM3ZVRzFoTWtqVzlCUm9NTm5zSmdERngyeURlWW1MQnFRNFotUGJIU3RJYnZMUDNnY3NoR2I5eDRBTEprMlNIaVZJSGFyZzRnemtqS0N2RXBYQjY5ZjRIUXNvTWFLQks1dExhZ3p6WGY5NVlGb0lsOVhhck9zM0JRd3BB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.usnews.com",
-          "published_at": "2026-12-25T10:20:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "U.S. News & World Report"
-        }
-      ],
-      "id": "2026-12-25-70842b18fbcdad8ab41a",
-      "detail_path": "data/events/2026-12-25.json",
-      "first_seen_at": "2026-12-25T11:16:29Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
-      "first_published_at": "2026-12-25T10:20:00Z",
-      "latest_published_at": "2026-12-25T11:50:06Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 3
     },
     {
       "title": "普京签署总统令征兵28.6万人 - 京报网",
@@ -420,12 +314,12 @@
       "id": "2026-12-26-cf364b5883d2a251af16",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T02:31:29Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T22:05:00Z",
       "latest_published_at": "2026-12-26T03:35:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "Pope Leo XIV renews AI warning in Christmas Day message - - Happy Mag",
@@ -513,12 +407,12 @@
       "id": "2026-12-26-603ee26ce6118e0aa26d",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T19:52:55Z",
       "latest_published_at": "2026-12-26T03:02:34Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes - NewsCord",
@@ -606,12 +500,12 @@
       "id": "2026-12-26-edb0155533eb47d21427",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:16:14Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T19:15:48Z",
       "latest_published_at": "2026-12-26T02:47:01Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "南方气温将降至低点 新疆西藏局地有强降雪 - 央视网",
@@ -699,12 +593,12 @@
       "id": "2026-12-26-58b12ede7e860dbc8d23",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T03:46:23Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-26T00:43:40Z",
       "latest_published_at": "2026-12-26T02:14:33Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "多用途预付卡新规明年6月1日起施行 - 求是",
@@ -792,12 +686,12 @@
       "id": "2026-12-26-e79845e12319772b0534",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:46:18Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T13:26:21Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "中国人民银行：推动货币政策操作框架改革完善 - 求是",
@@ -885,12 +779,12 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
@@ -978,12 +872,12 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "国家邮政局对中通快递开展行政约谈 - 新华网客户端",
@@ -1071,12 +965,12 @@
       "id": "2026-12-25-918a3fd40aebe755e320",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T13:31:46Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T10:51:42Z",
       "latest_published_at": "2026-12-25T12:02:40Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI - Yahoo News UK",
@@ -1164,12 +1058,12 @@
       "id": "2026-12-25-8702bc0e100e2015c0bf",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T11:18:12Z",
       "latest_published_at": "2026-12-25T11:56:37Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "国家数据局：2027年将深入实施城市数字更新行动 - 第一财经",
@@ -1244,12 +1138,12 @@
       "id": "2026-12-26-3e3f261624ddf9091a6a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T08:46:20Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-26T02:17:00Z",
       "latest_published_at": "2026-12-26T02:27:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "Faith leaders warn AI personhood would harm society - WJSU",
@@ -1324,12 +1218,12 @@
       "id": "2026-12-26-156331d4ae74849b17b4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T06:31:20Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T22:23:00Z",
       "latest_published_at": "2026-12-25T23:10:07Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - thedailystar.com",
@@ -1464,12 +1358,12 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-25T23:00:00Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流 - 国际金融报",
@@ -1544,12 +1438,12 @@
       "id": "2026-12-25-71c69f3a52ceed3550d5",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T14:14:27Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T11:29:14Z",
       "latest_published_at": "2026-12-25T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Globe and Mail",
@@ -1624,11 +1518,78 @@
       "id": "2026-12-26-3edbfba8f6badadfdbc5",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T21:46:37Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T11:22:01Z",
       "latest_published_at": "2026-12-25T11:42:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
+      "rank": 16
+    },
+    {
+      "title": "Banks face surge in cyberattacks powered by artificial intelligence - NST Online",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2lIa29rc25JUUdxdkZvV29Lbl84RUZMT3ppaDZNcm83SEliQldiRnNhRVZrXzQ3MmVia0JiQlZoNHZZVzdLck81YWJZUDVIQWFvUzQxTkxIVUZ6UDJMdkhYTmhjeTU3cDd6TUlOQzJsWWRjLUVNeVpDNlhQcWFqV0JMdGhvUjQwbGJBbjcxVVVzUjAzS1pCYWkzYURJc0F2U3ZMcXl3TFZ5Z0FGakF1ZVNB0gG3AUFVX3lxTE1WOXBOTzhrNFZDM0J6elNoMG9rUVBPRkJybUFUdTg3VVdtN0dvbHhLUXRGYi13dTFuRUJaaXRhVkVmb2NUekgyaVRsUzgtMVlCdjJpbldzaG15azhtY0RyR2dLZFBjNnNqM1g1TExJVHFCQ2xhcTktZzN0elE0Mm9RY2F4OXNrV25fV2t1a0JZMDZueTJBVEJUVW4taXl6ekQ2WDNTTWV0a2VHX3hTMFVTbFNGX2NsNA?oc=5",
+      "summary": "Banks face surge in cyberattacks powered by artificial intelligence NST Online",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "NST Online",
+      "publisher_url": "https://www.nst.com.my",
+      "country": "US",
+      "published_at": "2026-12-26T09:54:58Z",
+      "lang": "en",
+      "t": "Banks面临人工智能发动的网络攻击激增-NST Online",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "A News",
+        "Anadolu Ajansı",
+        "NST Online"
+      ],
+      "articles": [
+        {
+          "title": "Banks face surge in cyberattacks powered by artificial intelligence - NST Online",
+          "t": "Banks面临人工智能发动的网络攻击激增-NST Online",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2lIa29rc25JUUdxdkZvV29Lbl84RUZMT3ppaDZNcm83SEliQldiRnNhRVZrXzQ3MmVia0JiQlZoNHZZVzdLck81YWJZUDVIQWFvUzQxTkxIVUZ6UDJMdkhYTmhjeTU3cDd6TUlOQzJsWWRjLUVNeVpDNlhQcWFqV0JMdGhvUjQwbGJBbjcxVVVzUjAzS1pCYWkzYURJc0F2U3ZMcXl3TFZ5Z0FGakF1ZVNB0gG3AUFVX3lxTE1WOXBOTzhrNFZDM0J6elNoMG9rUVBPRkJybUFUdTg3VVdtN0dvbHhLUXRGYi13dTFuRUJaaXRhVkVmb2NUekgyaVRsUzgtMVlCdjJpbldzaG15azhtY0RyR2dLZFBjNnNqM1g1TExJVHFCQ2xhcTktZzN0elE0Mm9RY2F4OXNrV25fV2t1a0JZMDZueTJBVEJUVW4taXl6ekQ2WDNTTWV0a2VHX3hTMFVTbFNGX2NsNA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nst.com.my",
+          "published_at": "2026-12-26T09:54:58Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NST Online"
+        },
+        {
+          "title": "Banks face surge in cyberattacks powered by artificial intelligence - A News",
+          "t": "银行面临人工智能发动的网络攻击猛增-一个新闻",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.anews.com.tr",
+          "published_at": "2026-12-26T03:00:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "A News"
+        },
+        {
+          "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report - Anadolu Ajansı",
+          "t": "银行面临人工智能发动的网络攻击激增:报告-Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU0NKUHdBOVdTejByTThVTEFjOFNKQUdEVjlqV2czVVNNNUhuUnBYRGcteHhjd3FjZ1pqUnd2Z0pyU3dva1JwalBySm00SFlIblhKZlY4SF8zOWNQTl9GVnY0WTh2eW9FZjRySm4wcmtFQURMQ0I1ZmJqd3JUWEF3OHRhd2ltbU4xMmdKY3Z2NVBxQWgyU09yTXVTdHE5em9TWkhfUkFndEpjLS1HR2FOWQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://aa.com.tr",
+          "published_at": "2026-12-26T00:39:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Anadolu Ajansı"
+        }
+      ],
+      "id": "2026-12-26-c34f304ab78daf204481",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-26T10:31:25Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
+      "first_published_at": "2026-12-26T00:39:15Z",
+      "latest_published_at": "2026-12-26T09:54:58Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
       "rank": 17
     },
     {
@@ -1692,7 +1653,7 @@
       "id": "2026-12-26-1ba82462bf80b1f0de51",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T08:01:33Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-26T05:23:39Z",
       "latest_published_at": "2026-12-26T07:30:35Z",
       "total_article_count": 3,
@@ -1759,7 +1720,7 @@
       "id": "2026-12-25-995785598a17e21b811d",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:46:34Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-25T14:00:02Z",
       "latest_published_at": "2026-12-26T07:30:28Z",
       "total_article_count": 3,
@@ -1826,7 +1787,7 @@
       "id": "2026-12-26-8fc69c218b3c278dabbd",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T09:46:40Z",
-      "last_ranked_at": "2026-12-26T10:16:19Z",
+      "last_ranked_at": "2026-12-26T10:31:25Z",
       "first_published_at": "2026-12-26T05:44:51Z",
       "latest_published_at": "2026-12-26T06:02:19Z",
       "total_article_count": 3,
