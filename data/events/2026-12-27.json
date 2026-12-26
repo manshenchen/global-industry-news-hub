@@ -62,12 +62,12 @@
       "id": "2026-12-27-394562d22f075a51410f",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T16:31:46Z",
-      "last_ranked_at": "2026-12-26T22:16:11Z",
+      "last_ranked_at": "2026-12-26T22:31:32Z",
       "first_published_at": "2026-12-26T08:58:00Z",
       "latest_published_at": "2026-12-26T10:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 11
     },
     "2026-12-27-10a2cbbd72319ee151ed": {
       "title": "Artificial intelligence is catching hidden lung cancers in South Florida - AOL.com",
@@ -209,12 +209,12 @@
       "id": "2026-12-27-1bcf86398d066f101211",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-26T22:16:11Z",
+      "last_ranked_at": "2026-12-26T22:31:32Z",
       "first_published_at": "2026-12-26T13:38:32Z",
       "latest_published_at": "2026-12-26T21:08:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 2
     },
     "2026-12-27-cd91c576c820eddfc6f1": {
       "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag",
@@ -276,12 +276,12 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-26T22:16:11Z",
+      "last_ranked_at": "2026-12-26T22:31:32Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 8
     },
     "2026-12-27-fbd2c60af1ae999f657b": {
       "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
@@ -330,12 +330,12 @@
       "id": "2026-12-27-fbd2c60af1ae999f657b",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T20:46:20Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T22:31:32Z",
       "first_published_at": "2026-12-26T08:46:41Z",
       "latest_published_at": "2026-12-26T19:58:04Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-27-f46fb7f132644f99f1db": {
       "title": "福建青年宣讲团走进平潭宣讲党的二十届五中全会精神 - 新浪财经",
@@ -438,13 +438,176 @@
       "id": "2026-12-27-a9b9f01bc554451d8ca3",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T21:46:20Z",
-      "last_ranked_at": "2026-12-26T22:16:11Z",
+      "last_ranked_at": "2026-12-26T22:31:32Z",
       "first_published_at": "2026-12-26T21:04:40Z",
       "latest_published_at": "2026-12-26T21:19:05Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 16
+    },
+    "2026-12-27-7b8a6f752157629538ad": {
+      "title": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdTlad19EdFhLY0pHYno4RWRvaEIzWS1MX0x3aWxOcXk2SlRDXzhqWlFfSnhSSTdVYjNpMnJiMWw4U29aUVlPMGoyQ21jOE1rc0xTTzVR?oc=5",
+      "summary": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon Fox News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Fox News",
+      "publisher_url": "https://www.foxnews.com",
+      "country": "US",
+      "published_at": "2026-12-26T21:16:07Z",
+      "lang": "en",
+      "t": "教皇利奥十四世在圣诞节布道时警告人工智能危险-福克斯新闻.",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "11Alive.com",
+        "Fox News"
+      ],
+      "articles": [
+        {
+          "title": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon - Fox News",
+          "t": "教皇利奥十四世在圣诞节布道时警告人工智能危险-福克斯新闻.",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdTlad19EdFhLY0pHYno4RWRvaEIzWS1MX0x3aWxOcXk2SlRDXzhqWlFfSnhSSTdVYjNpMnJiMWw4U29aUVlPMGoyQ21jOE1rc0xTTzVR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.foxnews.com",
+          "published_at": "2026-12-26T21:16:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Fox News"
+        },
+        {
+          "title": "Pope Leo warns about artificial intelligence in Christmas message - 11Alive.com",
+          "t": "教宗利奥在圣诞留言中警告人工智能 - 11Alive.com",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmh3SGxyNWtvVG1kY1J1R0h2Yzd0Tm4tWlZrOVRhWHRMSmNNZWFMa2FHMEFTS1hUN1JtYTloWXRzVDBTY2xPSDZSTU0ySTZUTWVOaEJUNVZZRmM0ZHlzT0N2VUNPMkxXMTQyZm05eEQ1dkJXMzZsQWt6dnk4SE5MeEptSUV1Tll0MG9YOWJuUTlWVWNDdzZ2VjRuTnBBdW5qVmtnMFhWNkpoWEZUN1hDaHAxcnowR1dDbUsxUVA5bC1jNHhUVVRSSkRDV3h6RU1kbkNCcHhjOVV5TzZKdWZDYzBOejFzQzE4VzZBMjBCck81b1BNLU1iUjlYSQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.11alive.com",
+          "published_at": "2026-12-26T09:20:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "11Alive.com"
+        }
+      ],
+      "id": "2026-12-27-7b8a6f752157629538ad",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T22:31:32Z",
+      "last_ranked_at": "2026-12-26T22:31:32Z",
+      "first_published_at": "2026-12-26T09:20:00Z",
+      "latest_published_at": "2026-12-26T21:16:07Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 17
+    },
+    "2026-12-27-23384c5682025035830f": {
+      "title": "美国大使馆受威胁 伊拉克加强首都安保 - 央视网",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUQ0h6ZExpZkduSU56QXF3Vm1MOTFBMlJiTTFLR3NJY04teW5hcDFzci04RmhnSVBaSm5YbW84SWs5SHVtVm5fQXg1RUZPU3V2U3lKT21Jd2tNQlBwUV9IN2hmcnllNGtBZGd5VmxaQlNIaHJLRG1pcQ?oc=5",
+      "summary": "美国大使馆受威胁 伊拉克加强首都安保 央视网 伊拉克与伊朗两国外长通话 强调避免局势升级 新浪网 伊拉克“真主旅”预警：18时起，远离美国使馆 观察者网 中国驻伊拉克大使馆提醒在伊中国公民密切关注当地安全形势及官方安全公告 ThePaper.cn 多名成员被捕后，伊拉克“真主旅”预警：远离美国使馆 凤凰网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "央视网",
+      "publisher_url": "https://news.cctv.com",
+      "country": "CN",
+      "published_at": "2026-12-26T21:09:59Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "央视网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "美国大使馆受威胁 伊拉克加强首都安保 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUQ0h6ZExpZkduSU56QXF3Vm1MOTFBMlJiTTFLR3NJY04teW5hcDFzci04RmhnSVBaSm5YbW84SWs5SHVtVm5fQXg1RUZPU3V2U3lKT21Jd2tNQlBwUV9IN2hmcnllNGtBZGd5VmxaQlNIaHJLRG1pcQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-26T21:09:59Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        },
+        {
+          "title": "美国大使馆受威胁 伊拉克加强首都安保 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0oyeDF4T1BDc21xZW41RWRJXzlhT2xCYmgxZWVSM1AwUW9OUG9IY2xQdUFwaTRZZ21HczFhSnJxYkhyX3VtanFBcHRoOC1TTW5qSUduLTVWaXZKTXBhbDFHR2xPVmRXMnVBQWhBYU9rc3d6b3RldUcyUDFvNXhWWXdUbmdCWHZGSW0wRkRfVGNUZHdERVJaRDdn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-26T14:29:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-27-23384c5682025035830f",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T22:31:32Z",
+      "last_ranked_at": "2026-12-26T22:31:32Z",
+      "first_published_at": "2026-12-26T14:29:29Z",
+      "latest_published_at": "2026-12-26T21:09:59Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 18
+    },
+    "2026-12-27-4b940025c0996322dec6": {
+      "title": "Israeli strikes on Gaza kill at least 11, including child",
+      "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "summary": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "© Hassan Salem, Middle East Images via AFP",
+      "coverage": "world",
+      "publisher_url": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
+      "country": "FR",
+      "published_at": "2026-12-26T18:17:40Z",
+      "lang": "en",
+      "t": "以色列对加沙的袭击造成至少11人死亡,其中包括儿童",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera English",
+        "© Hassan Salem, Middle East Images via AFP"
+      ],
+      "articles": [
+        {
+          "title": "Israeli strikes on Gaza kill at least 11, including child",
+          "t": "以色列对加沙的袭击造成至少11人死亡,其中包括儿童",
+          "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+          "source": "France 24 English",
+          "publisher_url": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
+          "published_at": "2026-12-26T18:17:40Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "© Hassan Salem, Middle East Images via AFP"
+        },
+        {
+          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+          "t": "",
+          "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-26T13:13:59Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        }
+      ],
+      "id": "2026-12-27-4b940025c0996322dec6",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T22:31:32Z",
+      "last_ranked_at": "2026-12-26T22:31:32Z",
+      "first_published_at": "2026-12-26T13:13:59Z",
+      "latest_published_at": "2026-12-26T18:17:40Z",
       "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
     }
   },
-  "updated_at": "2026-12-26T22:16:11Z"
+  "updated_at": "2026-12-26T22:31:32Z"
 }
