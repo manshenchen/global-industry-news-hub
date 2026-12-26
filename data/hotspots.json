@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:31:53Z",
+  "updated_at": "2026-12-26T21:46:20Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -102,7 +102,7 @@
       "id": "2026-12-26-58b12ede7e860dbc8d23",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T03:46:23Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T00:43:40Z",
       "latest_published_at": "2026-12-26T08:14:23Z",
       "total_article_count": 6,
@@ -208,7 +208,7 @@
       "id": "2026-12-26-156331d4ae74849b17b4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T06:31:20Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-25T22:23:00Z",
       "latest_published_at": "2026-12-26T00:27:02Z",
       "total_article_count": 6,
@@ -313,12 +313,92 @@
       "id": "2026-12-26-cf364b5883d2a251af16",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T02:31:29Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-25T22:05:00Z",
       "latest_published_at": "2026-12-26T12:55:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 3
+    },
+    {
+      "title": "俄媒称约20架美国军机向佛罗里达州集结--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWkhQZnhEenBYUlYwOS1XQUhZQmJNLXAxam9FLWladTQ0TzJnN3lnVnA3aEVnMjl3YmJ6bFVTRnJfUXRUaV80NGtNQk1yN3NQeDg3V1VVYlRHdmtLT0k3N180dVpTU3cxRV80?oc=5",
+      "summary": "俄媒称约20架美国军机向佛罗里达州集结--国际 人民网 美国国防官员向美国之音表示：古巴附近的军事调动属“例行”行动 美国之音 特朗普称将在一两周内决定是否对古巴动武 中方坚决反对 财新 要动武了？约20架美军多型飞机被曝集结佛州 观察者网 美国封锁，古巴许多家庭烧木炭做饭 ThePaper.cn",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网",
+      "publisher_url": "http://world.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-26T21:08:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "东方财富",
+        "人民网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "俄媒称约20架美国军机向佛罗里达州集结--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BWkhQZnhEenBYUlYwOS1XQUhZQmJNLXAxam9FLWladTQ0TzJnN3lnVnA3aEVnMjl3YmJ6bFVTRnJfUXRUaV80NGtNQk1yN3NQeDg3V1VVYlRHdmtLT0k3N180dVpTU3cxRV80?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-26T21:08:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRm01czVzRmdaZmp0WVFiYkdtRU4zSmNPWldHS0phQmozdkdYSzFiOXlsVmFDM192cDFlU3lsYVZaSE1oZmNuT0llTGk0Y2Q1dFZtMnNvQTliT2h0QnJhMmdSWi11MWtyY3d2bWdmYzJnZGVkZHFwcWtZWGg0Mm1Wb2RCaC1xcTlNa1NQQVVvWlN6NGZlU1dtUUtR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-26T14:29:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sODB3eEVTX1pOaXFoUC1Yb2VhX3hBaDFHNWwzdVZBbTAwRmZXcGx2b3dWMW1FcHEtOUwybzBsSFFjVWZ0Y3B5dHhKS2tiQ3AzOXdoZmRNRzd0akFQRG4tQjJWc0tkZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-26T13:46:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16U3BIdTRoV3U5LUF0RG1RQ0FacWVabTZKdXpMOERBYUpSeDZyZkloR3JJXzZTMlljcC1taXhpNW9vamc4TFZKMk80TEVKT2NvbTlEeUlnaGNxSGpCZDVEblZxWGVXR0FSYm83X3dwOVpPYkp4M3JCNDdxVGVuODQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-26T13:38:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-27-1bcf86398d066f101211",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T17:46:19Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
+      "first_published_at": "2026-12-26T13:38:32Z",
+      "latest_published_at": "2026-12-26T21:08:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     },
     {
       "title": "Gen Z’s love affair with AI is hitting a wall - FOX 2",
@@ -477,12 +557,12 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-26T12:52:44Z",
       "total_article_count": 11,
       "total_source_count": 11,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Banks face surge in cyberattacks powered by artificial intelligence, says report - The Star",
@@ -557,12 +637,12 @@
       "id": "2026-12-26-c34f304ab78daf204481",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T10:31:25Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T00:39:15Z",
       "latest_published_at": "2026-12-26T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "2026年我国人形机器人出货量占全球九成以上 - 新蓝网",
@@ -637,12 +717,12 @@
       "id": "2026-12-26-8fc69c218b3c278dabbd",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T09:46:40Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T05:44:51Z",
       "latest_published_at": "2026-12-26T07:41:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "国家数据局：2027年将深入实施城市数字更新行动 - 第一财经",
@@ -717,12 +797,12 @@
       "id": "2026-12-26-3e3f261624ddf9091a6a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T08:46:20Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T02:17:00Z",
       "latest_published_at": "2026-12-26T02:27:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag",
@@ -784,76 +864,9 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 8
-    },
-    {
-      "title": "俄媒称约20架美国军机向佛罗里达州集结 - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRm01czVzRmdaZmp0WVFiYkdtRU4zSmNPWldHS0phQmozdkdYSzFiOXlsVmFDM192cDFlU3lsYVZaSE1oZmNuT0llTGk0Y2Q1dFZtMnNvQTliT2h0QnJhMmdSWi11MWtyY3d2bWdmYzJnZGVkZHFwcWtZWGg0Mm1Wb2RCaC1xcTlNa1NQQVVvWlN6NGZlU1dtUUtR?oc=5",
-      "summary": "俄媒称约20架美国军机向佛罗里达州集结 新华网客户端 特朗普称将在一两周内决定是否对古巴动武 中方坚决反对 财新 要动武了？约20架美军多型飞机被曝集结佛州 凤凰网 美国空军十余架空中加油机飞抵佛罗里达州 新浪网 美联邦航空局对飞往迈阿密航班实施管制措施 ThePaper.cn",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新华网客户端",
-      "publisher_url": "https://app.xinhuanet.com",
-      "country": "CN",
-      "published_at": "2026-12-26T14:29:29Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "东方财富",
-        "新华网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRm01czVzRmdaZmp0WVFiYkdtRU4zSmNPWldHS0phQmozdkdYSzFiOXlsVmFDM192cDFlU3lsYVZaSE1oZmNuT0llTGk0Y2Q1dFZtMnNvQTliT2h0QnJhMmdSWi11MWtyY3d2bWdmYzJnZGVkZHFwcWtZWGg0Mm1Wb2RCaC1xcTlNa1NQQVVvWlN6NGZlU1dtUUtR?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-26T14:29:29Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 东方财富",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sODB3eEVTX1pOaXFoUC1Yb2VhX3hBaDFHNWwzdVZBbTAwRmZXcGx2b3dWMW1FcHEtOUwybzBsSFFjVWZ0Y3B5dHhKS2tiQ3AzOXdoZmRNRzd0akFQRG4tQjJWc0tkZw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://finance.eastmoney.com",
-          "published_at": "2026-12-26T13:46:12Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "东方财富"
-        },
-        {
-          "title": "俄媒称约20架美国军机向佛罗里达州集结 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16U3BIdTRoV3U5LUF0RG1RQ0FacWVabTZKdXpMOERBYUpSeDZyZkloR3JJXzZTMlljcC1taXhpNW9vamc4TFZKMk80TEVKT2NvbTlEeUlnaGNxSGpCZDVEblZxWGVXR0FSYm83X3dwOVpPYkp4M3JCNDdxVGVuODQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-26T13:38:32Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-27-1bcf86398d066f101211",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
-      "first_published_at": "2026-12-26T13:38:32Z",
-      "latest_published_at": "2026-12-26T14:29:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 9
@@ -918,7 +931,7 @@
       "id": "2026-12-26-446466bf44fbae04488f",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T15:46:15Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T12:07:00Z",
       "latest_published_at": "2026-12-26T12:36:00Z",
       "total_article_count": 3,
@@ -1081,79 +1094,12 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-26T11:00:00Z",
       "total_article_count": 11,
       "total_source_count": 10,
       "rank": 11
-    },
-    {
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5",
-      "summary": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return Al Jazeera Top news of the day: Hasina says death warrant doesn’t deter her return to Bangladesh; nine killed in avalanches, rockfall in Kashmir, Ladakh; and more The Hindu ‘I am returning to stand by your si",
-      "source": "Google News 印度",
-      "category": "头条",
-      "publisher": "Al Jazeera",
-      "publisher_url": "https://www.aljazeera.com",
-      "country": "IN",
-      "published_at": "2026-12-26T10:31:17Z",
-      "lang": "en",
-      "t": "孟加拉国数千人抗议推翻哈西娜总理,",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "Al Jazeera English",
-        "© Salahuddin Ahmed / AFP"
-      ],
-      "articles": [
-        {
-          "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return - Al Jazeera",
-          "t": "孟加拉国数千人抗议推翻哈西娜总理,",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.aljazeera.com",
-          "published_at": "2026-12-26T10:31:17Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-          "t": "孟加拉数千人抗议,",
-          "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "publisher_url": "",
-          "published_at": "2026-12-26T10:25:09Z",
-          "lang": "en",
-          "country": "QA",
-          "category": "国际",
-          "publisher": "Al Jazeera English"
-        },
-        {
-          "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-          "t": "孟加拉数千人抗议,",
-          "link": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
-          "source": "France 24 English",
-          "publisher_url": "https://s.france24.com/media/display/97198832-010e-11f2-8c8a-216aed18483f/w:1024/p:16x9/bd6bf03664c1326565a0e2af9bf0b5d23799d2fd.jpg",
-          "published_at": "2026-12-26T09:27:39Z",
-          "lang": "en",
-          "country": "FR",
-          "category": "国际",
-          "publisher": "© Salahuddin Ahmed / AFP"
-        }
-      ],
-      "id": "2026-12-26-781d20324331d9d60142",
-      "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-26T13:31:22Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
-      "first_published_at": "2026-12-26T09:27:39Z",
-      "latest_published_at": "2026-12-26T10:31:17Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 12
     },
     {
       "title": "四川泸州市泸县发生4.5级地震 - 余姚新闻网",
@@ -1215,12 +1161,12 @@
       "id": "2026-12-27-394562d22f075a51410f",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T16:31:46Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T08:58:00Z",
       "latest_published_at": "2026-12-26T10:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "伊朗议长：美国已无力实现军事目标 - 东方财富",
@@ -1282,12 +1228,12 @@
       "id": "2026-12-26-1b925a09b3ca74ac9854",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T13:31:22Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T06:00:11Z",
       "latest_published_at": "2026-12-26T07:53:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "商务部回应美拟签署《2026年出口管制现代化法案》：坚决反对 中方必将坚决反制 - 中国日报网",
@@ -1349,12 +1295,12 @@
       "id": "2026-12-26-618219c1dda004d420e0",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T06:16:21Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T01:25:00Z",
       "latest_published_at": "2026-12-26T01:58:43Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "多用途预付卡新规明年6月1日起施行 - 求是",
@@ -1440,12 +1386,12 @@
       "id": "2026-12-26-e79845e12319772b0534",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:46:18Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-25T13:26:21Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "中央气象台12月26日06时继续发布大风蓝色预警 - 新华网客户端",
@@ -1507,12 +1453,12 @@
       "id": "2026-12-26-a72d74417be8be1843bb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-25T22:22:55Z",
       "latest_published_at": "2026-12-25T23:58:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "秘鲁泥石流冲击公路死亡人数升至73人 - 上观",
@@ -1574,12 +1520,12 @@
       "id": "2026-12-26-c096b527f3b847f4b806",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T03:16:27Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-25T22:48:25Z",
       "latest_published_at": "2026-12-26T02:59:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
@@ -1641,63 +1587,117 @@
       "id": "2026-12-26-43f1746bf9c68aa5c090",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T15:32:00Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
       "first_published_at": "2026-12-26T00:58:44Z",
       "latest_published_at": "2026-12-26T14:39:23Z",
       "total_article_count": 3,
       "total_source_count": 2,
-      "rank": 19
+      "rank": 18
     },
     {
-      "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUxXbUt4dWVoRGxJYk5ubzNIX1hkUFhoVUE4US1ZTWMtcldTWXlQTWVPcGZWdkY3azcyWExha2puYkRrYlBSbGRrWVZZTEx1Zk5VaGhacU9PTnlwSi1UU0pVVUo0ekc3NlVpVjJsb1hsYjUxSU1JN1hQcWhKNHdzNndYbHRFeUZ3N3g2TVZTYlV3UXI5OXpWOFZWYmY0Y2JhZGNmNWhOa3hxRGNSdk1DbEZiZThaVjNqOTVmNV9WT2h0ZVRjVGNxb29Dd1hYeGpTcFNQSUh3?oc=5",
-      "summary": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide Scripps News",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Scripps News",
-      "publisher_url": "https://www.scrippsnews.com",
-      "country": "US",
-      "published_at": "2026-12-26T19:58:04Z",
-      "lang": "en",
-      "t": "荷兰法院禁止Meta智能眼镜,",
+      "title": "福建青年宣讲团走进平潭宣讲党的二十届五中全会精神 - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXBBcXlQeTNDbW5ydGxHWkRVM05BV3lQOEc2N2ZmUkVPYkc0bGhrWVdrcEllaXIwY0wzX3BWSW85MEVjSVUwVjg4dkNidEdNUENFTTRaZ3dmNFJYNFZ6YWJxOVlhSWFYYVlCVGd5clhOc2lQTUM3SmY1WVFkUFRtWlJONmpRZENhUUh2SXJLNHBxWG1hczE5VmwyNDBmM1g4VFh3NGpWZFBvcFk2dVRZcU9fYzBZMHhWUHEwMm16b3ByU2JsZDhpSzN1UU1EdENjTVlQbVVIcw?oc=5",
+      "summary": "福建青年宣讲团走进平潭宣讲党的二十届五中全会精神 新浪财经 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新浪财经",
+      "publisher_url": "http://finance.sina.cn",
+      "country": "CN",
+      "published_at": "2026-12-26T21:31:16Z",
+      "lang": "zh",
+      "t": "",
       "source_count": 2,
       "article_count": 2,
       "sources": [
-        "Al Jazeera English",
-        "Scripps News"
+        "新浪财经",
+        "新浪财经_金融信息服务商"
       ],
       "articles": [
         {
-          "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
-          "t": "荷兰法院禁止Meta智能眼镜,",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUxXbUt4dWVoRGxJYk5ubzNIX1hkUFhoVUE4US1ZTWMtcldTWXlQTWVPcGZWdkY3azcyWExha2puYkRrYlBSbGRrWVZZTEx1Zk5VaGhacU9PTnlwSi1UU0pVVUo0ekc3NlVpVjJsb1hsYjUxSU1JN1hQcWhKNHdzNndYbHRFeUZ3N3g2TVZTYlV3UXI5OXpWOFZWYmY0Y2JhZGNmNWhOa3hxRGNSdk1DbEZiZThaVjNqOTVmNV9WT2h0ZVRjVGNxb29Dd1hYeGpTcFNQSUh3?oc=5",
+          "title": "福建青年宣讲团走进平潭宣讲党的二十届五中全会精神 - 新浪财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXBBcXlQeTNDbW5ydGxHWkRVM05BV3lQOEc2N2ZmUkVPYkc0bGhrWVdrcEllaXIwY0wzX3BWSW85MEVjSVUwVjg4dkNidEdNUENFTTRaZ3dmNFJYNFZ6YWJxOVlhSWFYYVlCVGd5clhOc2lQTUM3SmY1WVFkUFRtWlJONmpRZENhUUh2SXJLNHBxWG1hczE5VmwyNDBmM1g4VFh3NGpWZFBvcFk2dVRZcU9fYzBZMHhWUHEwMm16b3ByU2JsZDhpSzN1UU1EdENjTVlQbVVIcw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://finance.sina.cn",
+          "published_at": "2026-12-26T21:31:16Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新浪财经"
+        },
+        {
+          "title": "福建青年宣讲团走进平潭宣讲党的二十届五中全会精神 - 新浪财经_金融信息服务商",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM29JVWdnbmMwdTJQeGF0aF9mZWtVTDNXbDhZVlhGLU1fSnRUeXctQkdib2N1NE5jNkh3VlZrQWQyR1hVMzJXVWlIM0dYeFJCWDR3QWFHay1LQmQ3Z0F4dlcwWDVZRGxmVndSNUVSb0k1ZXFBa3Zyd21vRldheUp3d0YwX09wMGxyNlpHbWR5eTBBOFQtV3cwQk5PdU4ySmpsYmNuR2JubGQ2T01sVnJqZ1NnQmo3dlJ6am0zTFJneXZxaFNBYUE0S28wM1FhZTd2ckM0QkJfSQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://finance.sina.cn",
+          "published_at": "2026-12-26T13:00:44Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新浪财经_金融信息服务商"
+        }
+      ],
+      "id": "2026-12-27-f46fb7f132644f99f1db",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T21:46:20Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
+      "first_published_at": "2026-12-26T13:00:44Z",
+      "latest_published_at": "2026-12-26T21:31:16Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 19
+    },
+    {
+      "title": "Beset by cyberattacks, ‘outgunned’ states brace for an AI crisis - JC Post",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fTXdCMWNkUmN3WXdhWWQ4T243ZXBHMDV1cEpzZ1dVUGQ1Nnp4SmpTNzFwbE1vcWwzWldVaUttenA1THZkenp3U0lQbkZnWkhQVXVoVW8wY0tUcVRkRFdSeWo1cXZpS2N6OFF2OWVB?oc=5",
+      "summary": "Beset by cyberattacks, ‘outgunned’ states brace for an AI crisis JC Post",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "JC Post",
+      "publisher_url": "https://jcpost.com",
+      "country": "US",
+      "published_at": "2026-12-26T21:19:05Z",
+      "lang": "en",
+      "t": "受网络攻击困扰,",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Hays Post",
+        "JC Post"
+      ],
+      "articles": [
+        {
+          "title": "Beset by cyberattacks, ‘outgunned’ states brace for an AI crisis - JC Post",
+          "t": "受网络攻击困扰,",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fTXdCMWNkUmN3WXdhWWQ4T243ZXBHMDV1cEpzZ1dVUGQ1Nnp4SmpTNzFwbE1vcWwzWldVaUttenA1THZkenp3U0lQbkZnWkhQVXVoVW8wY0tUcVRkRFdSeWo1cXZpS2N6OFF2OWVB?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.scrippsnews.com",
-          "published_at": "2026-12-26T19:58:04Z",
+          "publisher_url": "https://jcpost.com",
+          "published_at": "2026-12-26T21:19:05Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "Scripps News"
+          "publisher": "JC Post"
         },
         {
-          "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-          "t": "荷兰法院禁止出售Meta智能眼镜,",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "publisher_url": "",
-          "published_at": "2026-12-26T08:46:41Z",
+          "title": "Beset by cyberattacks, ‘outgunned’ states brace for an AI crisis - Hays Post",
+          "t": "受网络攻击困扰,",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IaVJJQXEyTzRTTWxCNWhOZEtZWlVJU2YyeDhuZkpoSjZSc0o0ZzFXNjJtUmtUSDNqSzMwWGdQOGc1Zmp4bUQtQk90Sl9adC1rWUMybVpValBpUHV6ZkJ2bS1xWXY5Qml2cUN6cWZkQjI?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://hayspost.com",
+          "published_at": "2026-12-26T21:04:40Z",
           "lang": "en",
-          "country": "QA",
-          "category": "国际",
-          "publisher": "Al Jazeera English"
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Hays Post"
         }
       ],
-      "id": "2026-12-27-fbd2c60af1ae999f657b",
+      "id": "2026-12-27-a9b9f01bc554451d8ca3",
       "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-26T20:46:20Z",
-      "last_ranked_at": "2026-12-26T21:31:53Z",
-      "first_published_at": "2026-12-26T08:46:41Z",
-      "latest_published_at": "2026-12-26T19:58:04Z",
+      "first_seen_at": "2026-12-26T21:46:20Z",
+      "last_ranked_at": "2026-12-26T21:46:20Z",
+      "first_published_at": "2026-12-26T21:04:40Z",
+      "latest_published_at": "2026-12-26T21:19:05Z",
       "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
