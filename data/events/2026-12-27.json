@@ -62,7 +62,7 @@
       "id": "2026-12-27-394562d22f075a51410f",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T16:31:46Z",
-      "last_ranked_at": "2026-12-26T23:31:38Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
       "first_published_at": "2026-12-26T08:58:00Z",
       "latest_published_at": "2026-12-26T10:21:00Z",
       "total_article_count": 3,
@@ -209,7 +209,7 @@
       "id": "2026-12-27-1bcf86398d066f101211",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-26T23:31:38Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
       "first_published_at": "2026-12-26T13:38:32Z",
       "latest_published_at": "2026-12-26T21:08:00Z",
       "total_article_count": 4,
@@ -276,7 +276,7 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-26T23:31:38Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
       "total_article_count": 3,
@@ -384,12 +384,12 @@
       "id": "2026-12-27-f46fb7f132644f99f1db",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T21:46:20Z",
-      "last_ranked_at": "2026-12-26T23:31:38Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
       "first_published_at": "2026-12-26T13:00:44Z",
       "latest_published_at": "2026-12-26T22:21:18Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-27-a9b9f01bc554451d8ca3": {
       "title": "Beset by cyberattacks, ‘outgunned’ states brace for an AI crisis - JC Post",
@@ -446,24 +446,36 @@
       "rank": 20
     },
     "2026-12-27-7b8a6f752157629538ad": {
-      "title": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TdTlad19EdFhLY0pHYno4RWRvaEIzWS1MX0x3aWxOcXk2SlRDXzhqWlFfSnhSSTdVYjNpMnJiMWw4U29aUVlPMGoyQ21jOE1rc0xTTzVR?oc=5",
-      "summary": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon Fox News",
+      "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message - 13newsnow.com",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5",
+      "summary": "Pope Leo sounds alarm on artificial intelligence during Christmas message 13newsnow.com",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Fox News",
-      "publisher_url": "https://www.foxnews.com",
+      "publisher": "13newsnow.com",
+      "publisher_url": "https://www.13newsnow.com",
       "country": "US",
-      "published_at": "2026-12-26T21:16:07Z",
+      "published_at": "2026-12-26T23:32:00Z",
       "lang": "en",
-      "t": "教皇利奥十四世在圣诞节布道时警告人工智能危险-福克斯新闻.",
+      "t": "Pope Leo在圣诞节时在人工智能上发出警报-13newsnow.com",
       "source_count": 2,
       "article_count": 2,
       "sources": [
         "11Alive.com",
-        "Fox News"
+        "13newsnow.com"
       ],
       "articles": [
+        {
+          "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message - 13newsnow.com",
+          "t": "Pope Leo在圣诞节时在人工智能上发出警报-13newsnow.com",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.13newsnow.com",
+          "published_at": "2026-12-26T23:32:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "13newsnow.com"
+        },
         {
           "title": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon - Fox News",
           "t": "教皇利奥十四世在圣诞节布道时警告人工智能危险-福克斯新闻.",
@@ -492,11 +504,11 @@
       "id": "2026-12-27-7b8a6f752157629538ad",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T22:31:32Z",
-      "last_ranked_at": "2026-12-26T23:16:19Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
       "first_published_at": "2026-12-26T09:20:00Z",
-      "latest_published_at": "2026-12-26T21:16:07Z",
-      "total_article_count": 2,
-      "total_source_count": 2,
+      "latest_published_at": "2026-12-26T23:32:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
       "rank": 18
     },
     "2026-12-27-23384c5682025035830f": {
@@ -668,7 +680,7 @@
       "id": "2026-12-27-da42e66b8b48ccf0a99d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T22:46:22Z",
-      "last_ranked_at": "2026-12-26T23:31:38Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
       "first_published_at": "2026-12-26T10:08:44Z",
       "latest_published_at": "2026-12-26T13:59:53Z",
       "total_article_count": 3,
@@ -735,7 +747,7 @@
       "id": "2026-12-27-bf6295b8ce17068f1b82",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T23:31:38Z",
-      "last_ranked_at": "2026-12-26T23:31:38Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
       "first_published_at": "2026-12-26T03:43:13Z",
       "latest_published_at": "2026-12-26T05:03:13Z",
       "total_article_count": 3,
@@ -789,12 +801,12 @@
       "id": "2026-12-27-2c83ccbe85ff004e3091",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T23:31:38Z",
-      "last_ranked_at": "2026-12-26T23:31:38Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
       "first_published_at": "2026-12-26T21:21:01Z",
       "latest_published_at": "2026-12-26T22:36:47Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-27-2d86fa439cfe18af74d0": {
       "title": "40 percent of Americans would prefer a presidential candidate who doesn’t use AI: Poll - The Hill",
@@ -849,7 +861,61 @@
       "total_article_count": 2,
       "total_source_count": 2,
       "rank": 19
+    },
+    "2026-12-27-41e6cc95d93d73ee5b0b": {
+      "title": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ29zM0FtaFQ5a25kQVdqTXJjUkdxbFlJOF9YTGtTbGNOTnJMUGxObjdESGJCMW4xb2VHZ25LaHNZb3p5UHJjSFdxS2h3Vm9HV1VQNE95Vld3aDhVNVNqZHVzY1FEaUZGUk9hN0J5dzBZYWFyS29PMTJmeWV5QU5KNkxTOUwyVU9fYV9QOFBFYUpUTkRrTFJZWk9Cd3ZQN0RvbDNOS1IwNUJNSjJmYWlvVlR2SWVZWmZUcVV2bGRJMkxGSmRlOGc?oc=5",
+      "summary": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out Notebookcheck",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Notebookcheck",
+      "publisher_url": "https://www.notebookcheck.net",
+      "country": "US",
+      "published_at": "2026-12-26T23:41:00Z",
+      "lang": "en",
+      "t": "新的 PlayStation 隐私政策让 Sony 列车 AI 在个人数据上, 没有选择退出 - Notebookch",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "MakeUseOf",
+        "Notebookcheck"
+      ],
+      "articles": [
+        {
+          "title": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out - Notebookcheck",
+          "t": "新的 PlayStation 隐私政策让 Sony 列车 AI 在个人数据上, 没有选择退出 - Notebookch",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ29zM0FtaFQ5a25kQVdqTXJjUkdxbFlJOF9YTGtTbGNOTnJMUGxObjdESGJCMW4xb2VHZ25LaHNZb3p5UHJjSFdxS2h3Vm9HV1VQNE95Vld3aDhVNVNqZHVzY1FEaUZGUk9hN0J5dzBZYWFyS29PMTJmeWV5QU5KNkxTOUwyVU9fYV9QOFBFYUpUTkRrTFJZWk9Cd3ZQN0RvbDNOS1IwNUJNSjJmYWlvVlR2SWVZWmZUcVV2bGRJMkxGSmRlOGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.notebookcheck.net",
+          "published_at": "2026-12-26T23:41:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Notebookcheck"
+        },
+        {
+          "title": "Sony’s PlayStation Privacy Policy uses your personal data for AI training, with no way to opt out - MakeUseOf",
+          "t": "索尼的PlayStation隐私政策使用您的个人数据进行AI培训, 无法选择退出 - MakeUseOf",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTThWY2cxMEt1ZDFJRS1vMVJfZ3BKMDEzUExUT19fd0FTUTNFZm16bXFEVUdqQjFQUEtmakVmLUlfNXRHQWNhb2V2XzRpUEFmWkIySTcycjc5ZDdMR3N1Mk9FWXE0QVoyV2U1TnJKWVoyVTVublZSa2FkQUYwWnJBRzVtdTdqd2I5SjFGdHg1Zl9hSXdUUWJfMElYSVpnVHc2WE5XbHpqTFZLN1cxV2djQ1Rhdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.makeuseof.com",
+          "published_at": "2026-12-26T14:43:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "MakeUseOf"
+        }
+      ],
+      "id": "2026-12-27-41e6cc95d93d73ee5b0b",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T23:46:21Z",
+      "last_ranked_at": "2026-12-26T23:46:21Z",
+      "first_published_at": "2026-12-26T14:43:20Z",
+      "latest_published_at": "2026-12-26T23:41:00Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-26T23:31:38Z"
+  "updated_at": "2026-12-26T23:46:21Z"
 }
