@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:16:27Z",
+  "updated_at": "2026-12-26T02:31:29Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,12 +15,13 @@
       "published_at": "2026-12-25T19:52:52Z",
       "lang": "en",
       "t": "Gen Z与AI的爱情恋情相撞-WAVY.",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "FourStatesHomepage.com",
         "Fox 59",
         "FOX40",
+        "FOX8 WGHP",
         "KTSM 9 News",
         "The Hill",
         "WAVY.com"
@@ -37,6 +38,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WAVY.com"
+        },
+        {
+          "title": "Gen Z’s love affair with AI is hitting a wall - FOX8 WGHP",
+          "t": "Gen Z与AI的爱情恋情打墙 - FOX8 WGHP",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05WTJHb1JmR3FxaE9aVTJhSGZNRmhYUzI5U1RfMGQ3Sk9vM182VlZDOXV4OUJveTRxbmRDZVdINTVGN2lwX1U0elF3b3kwb25NUFBtT2ZWczJIWVNCMmpPbmVlc0xSTWo1SUZteTRKbkVYcWRhUGFhcUtFekdkQdIBfkFVX3lxTE05WTJHb1JmR3FxaE9aVTJhSGZNRmhYUzI5U1RfMGQ3Sk9vM182VlZDOXV4OUJveTRxbmRDZVdINTVGN2lwX1U0elF3b3kwb25NUFBtT2ZWczJIWVNCMmpPbmVlc0xSTWo1SUZteTRKbkVYcWRhUGFhcUtFekdkQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://myfox8.com",
+          "published_at": "2026-12-25T19:42:44Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "FOX8 WGHP"
         },
         {
           "title": "Gen Z’s love affair with AI is hitting a wall - The Hill",
@@ -102,11 +115,11 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-25T19:52:52Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
+      "total_article_count": 7,
+      "total_source_count": 7,
       "rank": 1
     },
     {
@@ -208,7 +221,7 @@
       "id": "2026-12-25-077dd249a451c4ab61d6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:16:26Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T12:30:37Z",
       "latest_published_at": "2026-12-25T12:35:49Z",
       "total_article_count": 6,
@@ -314,7 +327,7 @@
       "id": "2026-12-25-70842b18fbcdad8ab41a",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T11:16:29Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T10:20:00Z",
       "latest_published_at": "2026-12-25T11:50:06Z",
       "total_article_count": 6,
@@ -407,7 +420,7 @@
       "id": "2026-12-26-e79845e12319772b0534",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:46:18Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T13:26:21Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
@@ -500,7 +513,7 @@
       "id": "2026-12-25-918a3fd40aebe755e320",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T13:31:46Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T10:51:42Z",
       "latest_published_at": "2026-12-25T12:02:40Z",
       "total_article_count": 5,
@@ -593,12 +606,92 @@
       "id": "2026-12-25-8702bc0e100e2015c0bf",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T11:18:12Z",
       "latest_published_at": "2026-12-25T11:56:37Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 6
+    },
+    {
+      "title": "普京签署总统令，征兵28.6万人 - 国际金融报",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBeXl5SnVIMkt2NVlxcTJMVVM0dU05X1pqWUlyRVpRekNVVkY4ZzlFNmhYcW84bTRZSUdXUW44NU54cTkwRnlsYTBhQ2RRRmVrX0MxV2lwUHpMNVNkNmtDU192QQ?oc=5",
+      "summary": "普京签署总统令，征兵28.6万人 国际金融报 普京签署总统令征兵28.6万人 凤凰网 普京签总统令 征召逾28万俄青年公民入伍 联合早报 2027 年俄军要28.6 万人，普京签令：18 至 30 岁公民入伍|俄罗斯|普京|义务兵|总统令_新浪新闻 新浪网 俄军四年扩编近54万人，如今只增2200人，普京是真的遇上大麻烦了吗？ QQ News",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "国际金融报",
+      "publisher_url": "https://www.ifnews.com",
+      "country": "CN",
+      "published_at": "2026-12-26T01:14:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "上观",
+        "中国新闻网",
+        "中国网新闻中心",
+        "国际金融报"
+      ],
+      "articles": [
+        {
+          "title": "普京签署总统令，征兵28.6万人 - 国际金融报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBeXl5SnVIMkt2NVlxcTJMVVM0dU05X1pqWUlyRVpRekNVVkY4ZzlFNmhYcW84bTRZSUdXUW44NU54cTkwRnlsYTBhQ2RRRmVrX0MxV2lwUHpMNVNkNmtDU192QQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.ifnews.com",
+          "published_at": "2026-12-26T01:14:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "国际金融报"
+        },
+        {
+          "title": "普京签署总统令征兵28.6万人 - 中国网新闻中心",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nbGEzcnJDa2lyLTV0X1cyZ3o3NUdGa2NtcmF3VUF3eEhZTG1mdlppbFZqTlR0d3hqNm1WRGc3UDUzOVhPRkZIYUhsanZobUNOTlJrSENYU2RtMjQ1bDRoYXUwNHkwVmFoM1FR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://news.china.com.cn",
+          "published_at": "2026-12-25T22:54:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国网新闻中心"
+        },
+        {
+          "title": "普京签署总统令征兵28.6万人 - 上观",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GUTdUZmFkUk1rWUsxN0lUNWVXX25Tdkk2cUlVdlVsdWZzaDNkaEhNSVplT2tkS1VnYmRBdXVoMHRHcXVhYjJ3MkhfX2k1cEtzalFwdzhnM3RPQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-25T22:24:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观"
+        },
+        {
+          "title": "普京签署总统令征召28.6万人入伍 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xWUkyT1JtcWFTTnZvX3VlcW5WMndHSnNiN2JabEVaXzMtRDMtWGNoUEVIWDVQNm5VcTJ1eDRlMUYxWVRpc0l3a01ScUNoX3RYVVFncGJfX1BhOHBMZjRZcWtCMFJjY1pp?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-25T22:05:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        }
+      ],
+      "id": "2026-12-26-cf364b5883d2a251af16",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-26T02:31:29Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
+      "first_published_at": "2026-12-25T22:05:00Z",
+      "latest_published_at": "2026-12-26T01:14:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     {
       "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - thedailystar.com",
@@ -613,7 +706,7 @@
       "lang": "en",
       "t": "AI QQA Part 1:人工智能历史,定义与使用 - thedailystar.com",
       "source_count": 4,
-      "article_count": 5,
+      "article_count": 4,
       "sources": [
         "Goshen News",
         "Lebanon Reporter",
@@ -733,12 +826,12 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-25T23:00:00Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
@@ -813,12 +906,12 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "中国人民银行：推动货币政策操作框架改革完善 - 央视网",
@@ -893,12 +986,12 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-25T19:29:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流 - 国际金融报",
@@ -973,12 +1066,12 @@
       "id": "2026-12-25-71c69f3a52ceed3550d5",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T14:14:27Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T11:29:14Z",
       "latest_published_at": "2026-12-25T12:00:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Globe and Mail",
@@ -1053,12 +1146,12 @@
       "id": "2026-12-26-3edbfba8f6badadfdbc5",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T21:46:37Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T11:22:01Z",
       "latest_published_at": "2026-12-25T11:42:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail",
@@ -1133,12 +1226,12 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Pope Leo sounds alarm about AI in Christmas sermon - Bradenton Herald",
@@ -1225,12 +1318,12 @@
       "id": "2026-12-25-7865b0dad5118ab9556e",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T11:31:36Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T09:43:33Z",
       "latest_published_at": "2026-12-25T10:17:04Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - The Globe and Mail",
@@ -1305,12 +1398,12 @@
       "id": "2026-12-25-ff8a0ed0627c317c2e8f",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:46:34Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T09:10:02Z",
       "latest_published_at": "2026-12-25T09:30:57Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "聚焦群众急难愁盼 扎实办好民生实事 - 21财经",
@@ -1397,12 +1490,12 @@
       "id": "2026-12-25-03abd914640d64dd2d0c",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T12:16:39Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T01:05:51Z",
       "latest_published_at": "2026-12-25T08:18:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "South Korea customs agency says suspected AI hack exposed data of about 860,000 people - Miami Herald",
@@ -1477,12 +1570,12 @@
       "id": "2026-12-25-e9fabed0c267c94deb50",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T08:31:34Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T06:02:00Z",
       "latest_published_at": "2026-12-25T06:26:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "全国检察机关共办理公益诉讼案件136.8万件 - 中国网",
@@ -1557,78 +1650,11 @@
       "id": "2026-12-25-d57fb20f447636cd1bb4",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T05:31:39Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T03:34:15Z",
       "latest_published_at": "2026-12-25T04:14:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
-    },
-    {
-      "title": "中央企业资产总额首超百万亿元 - 中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95ZlpGT2NIeDZDYkF2YkhrUjJiMGdvUWJLMHFnempyYVJCYUktSVItS1FsUU82M1ZDaURwWUNLcDJjY1hCWGxKMjhDZHktY2xacG81R0ZUN3liR2pMUjd4TVAtSS1CZ3R4ZUE?oc=5",
-      "summary": "中央企业资产总额首超百万亿元 中国共产党新闻网 经济“稳定器”更稳、“压舱石”更硬--经济·科技 人民网财经 国务院国资委召开中央企业负责人会议 ThePaper.cn 2026中央企业硬实力发展报告 新浪财经_金融信息服务商 国务院国资委：2027年要实现新一轮国资国企改革任务完成过半 凤凰网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "中国共产党新闻网",
-      "publisher_url": "http://cpc.people.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-26T01:10:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国共产党新闻网",
-        "中工网",
-        "人民网财经"
-      ],
-      "articles": [
-        {
-          "title": "中央企业资产总额首超百万亿元 - 中国共产党新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95ZlpGT2NIeDZDYkF2YkhrUjJiMGdvUWJLMHFnempyYVJCYUktSVItS1FsUU82M1ZDaURwWUNLcDJjY1hCWGxKMjhDZHktY2xacG81R0ZUN3liR2pMUjd4TVAtSS1CZ3R4ZUE?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://cpc.people.com.cn",
-          "published_at": "2026-12-26T01:10:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "中国共产党新闻网"
-        },
-        {
-          "title": "中央企业资产总额首超百万亿元--经济·科技 - 人民网财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xVW0xNGNRWTJFU256RDJzTWxQRmxZcTdqeG54ejRsZTlHb2hUWndQWE9mdkhCbXltTHZ3QklEM0FBWk8zTWtpUWM4ZEFPY3pRUG5CMGhGVnVodWYxejc4T09vdFRuNHR4WGNTUURR?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://finance.people.com.cn",
-          "published_at": "2026-12-25T21:46:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "人民网财经"
-        },
-        {
-          "title": "中央企业资产总额首次突破百万亿元- 经济 - 中工网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqamV3ejU1d2RhZlNrbmNORmFKUGFDWTlVcWx2cjNyMVhDdzRISmYydDNMWFZKZlJnQ2llNGZjX3VhTV9MYTByQmNRS1FZYVJvbDQ5Y05RajNkUXJmQUNB?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.workercn.cn",
-          "published_at": "2026-12-25T02:17:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "中工网"
-        }
-      ],
-      "id": "2026-12-26-353d11ab79c596598522",
-      "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-26T01:46:23Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
-      "first_published_at": "2026-12-25T02:17:00Z",
-      "latest_published_at": "2026-12-26T01:10:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
       "rank": 18
     },
     {
@@ -1691,7 +1717,7 @@
       "id": "2026-12-26-603ee26ce6118e0aa26d",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T21:19:39Z",
       "latest_published_at": "2026-12-26T00:40:49Z",
       "total_article_count": 3,
@@ -1758,7 +1784,7 @@
       "id": "2026-12-26-a72d74417be8be1843bb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T22:22:55Z",
       "latest_published_at": "2026-12-25T23:58:31Z",
       "total_article_count": 3,

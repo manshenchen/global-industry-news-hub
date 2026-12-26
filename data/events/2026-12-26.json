@@ -142,12 +142,12 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-26-5736fd289da3bfe86bd8": {
       "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
@@ -222,12 +222,12 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-26-1d175654002b4ebe3ac4": {
       "title": "中国人民银行：推动货币政策操作框架改革完善 - 央视网",
@@ -302,12 +302,12 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-25T19:29:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-26-3edbfba8f6badadfdbc5": {
       "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Globe and Mail",
@@ -382,12 +382,12 @@
       "id": "2026-12-26-3edbfba8f6badadfdbc5",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T21:46:37Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T11:22:01Z",
       "latest_published_at": "2026-12-25T11:42:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-26-8d2ec3f68501932f68bd": {
       "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
@@ -676,7 +676,7 @@
       "id": "2026-12-26-e79845e12319772b0534",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:46:18Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T13:26:21Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
@@ -695,12 +695,13 @@
       "published_at": "2026-12-25T19:52:52Z",
       "lang": "en",
       "t": "Gen Z与AI的爱情恋情相撞-WAVY.",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "FourStatesHomepage.com",
         "Fox 59",
         "FOX40",
+        "FOX8 WGHP",
         "KTSM 9 News",
         "The Hill",
         "WAVY.com"
@@ -717,6 +718,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WAVY.com"
+        },
+        {
+          "title": "Gen Z’s love affair with AI is hitting a wall - FOX8 WGHP",
+          "t": "Gen Z与AI的爱情恋情打墙 - FOX8 WGHP",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05WTJHb1JmR3FxaE9aVTJhSGZNRmhYUzI5U1RfMGQ3Sk9vM182VlZDOXV4OUJveTRxbmRDZVdINTVGN2lwX1U0elF3b3kwb25NUFBtT2ZWczJIWVNCMmpPbmVlc0xSTWo1SUZteTRKbkVYcWRhUGFhcUtFekdkQdIBfkFVX3lxTE05WTJHb1JmR3FxaE9aVTJhSGZNRmhYUzI5U1RfMGQ3Sk9vM182VlZDOXV4OUJveTRxbmRDZVdINTVGN2lwX1U0elF3b3kwb25NUFBtT2ZWczJIWVNCMmpPbmVlc0xSTWo1SUZteTRKbkVYcWRhUGFhcUtFekdkQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://myfox8.com",
+          "published_at": "2026-12-25T19:42:44Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "FOX8 WGHP"
         },
         {
           "title": "Gen Z’s love affair with AI is hitting a wall - The Hill",
@@ -782,11 +795,11 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-25T19:52:52Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
+      "total_article_count": 7,
+      "total_source_count": 7,
       "rank": 1
     },
     "2026-12-26-603ee26ce6118e0aa26d": {
@@ -849,7 +862,7 @@
       "id": "2026-12-26-603ee26ce6118e0aa26d",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T21:19:39Z",
       "latest_published_at": "2026-12-26T00:40:49Z",
       "total_article_count": 3,
@@ -916,7 +929,7 @@
       "id": "2026-12-26-a72d74417be8be1843bb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T02:16:27Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
       "first_published_at": "2026-12-25T22:22:55Z",
       "latest_published_at": "2026-12-25T23:58:31Z",
       "total_article_count": 3,
@@ -989,7 +1002,87 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
+    },
+    "2026-12-26-cf364b5883d2a251af16": {
+      "title": "普京签署总统令，征兵28.6万人 - 国际金融报",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBeXl5SnVIMkt2NVlxcTJMVVM0dU05X1pqWUlyRVpRekNVVkY4ZzlFNmhYcW84bTRZSUdXUW44NU54cTkwRnlsYTBhQ2RRRmVrX0MxV2lwUHpMNVNkNmtDU192QQ?oc=5",
+      "summary": "普京签署总统令，征兵28.6万人 国际金融报 普京签署总统令征兵28.6万人 凤凰网 普京签总统令 征召逾28万俄青年公民入伍 联合早报 2027 年俄军要28.6 万人，普京签令：18 至 30 岁公民入伍|俄罗斯|普京|义务兵|总统令_新浪新闻 新浪网 俄军四年扩编近54万人，如今只增2200人，普京是真的遇上大麻烦了吗？ QQ News",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "国际金融报",
+      "publisher_url": "https://www.ifnews.com",
+      "country": "CN",
+      "published_at": "2026-12-26T01:14:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "上观",
+        "中国新闻网",
+        "中国网新闻中心",
+        "国际金融报"
+      ],
+      "articles": [
+        {
+          "title": "普京签署总统令，征兵28.6万人 - 国际金融报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBeXl5SnVIMkt2NVlxcTJMVVM0dU05X1pqWUlyRVpRekNVVkY4ZzlFNmhYcW84bTRZSUdXUW44NU54cTkwRnlsYTBhQ2RRRmVrX0MxV2lwUHpMNVNkNmtDU192QQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.ifnews.com",
+          "published_at": "2026-12-26T01:14:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "国际金融报"
+        },
+        {
+          "title": "普京签署总统令征兵28.6万人 - 中国网新闻中心",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nbGEzcnJDa2lyLTV0X1cyZ3o3NUdGa2NtcmF3VUF3eEhZTG1mdlppbFZqTlR0d3hqNm1WRGc3UDUzOVhPRkZIYUhsanZobUNOTlJrSENYU2RtMjQ1bDRoYXUwNHkwVmFoM1FR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://news.china.com.cn",
+          "published_at": "2026-12-25T22:54:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国网新闻中心"
+        },
+        {
+          "title": "普京签署总统令征兵28.6万人 - 上观",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GUTdUZmFkUk1rWUsxN0lUNWVXX25Tdkk2cUlVdlVsdWZzaDNkaEhNSVplT2tkS1VnYmRBdXVoMHRHcXVhYjJ3MkhfX2k1cEtzalFwdzhnM3RPQQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-25T22:24:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观"
+        },
+        {
+          "title": "普京签署总统令征召28.6万人入伍 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xWUkyT1JtcWFTTnZvX3VlcW5WMndHSnNiN2JabEVaXzMtRDMtWGNoUEVIWDVQNm5VcTJ1eDRlMUYxWVRpc0l3a01ScUNoX3RYVVFncGJfX1BhOHBMZjRZcWtCMFJjY1pp?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-25T22:05:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        }
+      ],
+      "id": "2026-12-26-cf364b5883d2a251af16",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-26T02:31:29Z",
+      "last_ranked_at": "2026-12-26T02:31:29Z",
+      "first_published_at": "2026-12-25T22:05:00Z",
+      "latest_published_at": "2026-12-26T01:14:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     }
   },
-  "updated_at": "2026-12-26T02:16:27Z"
+  "updated_at": "2026-12-26T02:31:29Z"
 }
