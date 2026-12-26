@@ -62,25 +62,25 @@
       "id": "2026-12-27-394562d22f075a51410f",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T16:31:46Z",
-      "last_ranked_at": "2026-12-26T18:16:33Z",
+      "last_ranked_at": "2026-12-26T18:31:21Z",
       "first_published_at": "2026-12-26T08:58:00Z",
       "latest_published_at": "2026-12-26T10:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-27-10a2cbbd72319ee151ed": {
-      "title": "Artificial intelligence is catching hidden lung cancers in South Florida - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUjlsUDJTdGdjRG5TLWxKRXFzbG9hUFR5LXluUzZBS3VlWTh2V3VxdGdBdUxDTG9UZ3RSbUoyMldLSGpBeHBxZnpld2hfQjRjN1ZIUU96NkhiYTY2VUFNTE84VFQzVTlia1hpRGVkNURnNWdFd25WR1MweVlwVUpiUmE2djd6TWh3MnBQMWZPaGhfdw?oc=5",
-      "summary": "Artificial intelligence is catching hidden lung cancers in South Florida AOL.com",
+      "title": "Artificial intelligence is catching hidden lung cancers in South Florida - Tampa Bay Times",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5",
+      "summary": "Artificial intelligence is catching hidden lung cancers in South Florida Tampa Bay Times",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "AOL.com",
-      "publisher_url": "https://www.aol.com",
+      "publisher": "Tampa Bay Times",
+      "publisher_url": "https://www.tampabay.com",
       "country": "US",
-      "published_at": "2026-12-26T17:01:38Z",
+      "published_at": "2026-12-26T17:03:51Z",
       "lang": "en",
-      "t": "人工智能正在南佛罗里达州捕捉隐藏的肺癌 - AOL.com",
+      "t": "人工智能正在南佛罗里达州捕捉隐藏的肺癌 - 坦帕湾时报",
       "source_count": 3,
       "article_count": 3,
       "sources": [
@@ -89,6 +89,18 @@
         "Yahoo"
       ],
       "articles": [
+        {
+          "title": "Artificial intelligence is catching hidden lung cancers in South Florida - Tampa Bay Times",
+          "t": "人工智能正在南佛罗里达州捕捉隐藏的肺癌 - 坦帕湾时报",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.tampabay.com",
+          "published_at": "2026-12-26T17:03:51Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Tampa Bay Times"
+        },
         {
           "title": "Artificial intelligence is catching hidden lung cancers in South Florida - AOL.com",
           "t": "人工智能正在南佛罗里达州捕捉隐藏的肺癌 - AOL.com",
@@ -112,26 +124,14 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Yahoo"
-        },
-        {
-          "title": "Artificial intelligence is catching hidden lung cancers in South Florida - Tampa Bay Times",
-          "t": "人工智能正在南佛罗里达州捕捉隐藏的肺癌 - 坦帕湾时报",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDlZcTZOMjNsd3hZWTRyMXMxRWNxWWQtWlNYVUhERktPY0drMUpnSzFMZlFrcjVRNDAybElRcEkxVGx4T01CX2M0ZTk4aW51UXJsREVvRjdSN2NoUW15VVZqdzdKVXk2dXhHX0hBZWlEMDJCZFNKT19TbnJjeFpQTjlqSUt0R185T0IzMTRGVWhFZFZhMHM2dGtsN2ZCeXpvNXc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.tampabay.com",
-          "published_at": "2026-12-26T16:04:24Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Tampa Bay Times"
         }
       ],
       "id": "2026-12-27-10a2cbbd72319ee151ed",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:31:41Z",
-      "last_ranked_at": "2026-12-26T18:01:44Z",
-      "first_published_at": "2026-12-26T16:04:24Z",
-      "latest_published_at": "2026-12-26T17:01:38Z",
+      "last_ranked_at": "2026-12-26T18:31:21Z",
+      "first_published_at": "2026-12-26T17:00:00Z",
+      "latest_published_at": "2026-12-26T17:03:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 9
@@ -196,13 +196,80 @@
       "id": "2026-12-27-1bcf86398d066f101211",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-26T18:16:33Z",
+      "last_ranked_at": "2026-12-26T18:31:21Z",
       "first_published_at": "2026-12-26T13:38:32Z",
       "latest_published_at": "2026-12-26T14:29:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 11
+    },
+    "2026-12-27-cd91c576c820eddfc6f1": {
+      "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWm5zcUY4Q29UX3M0SWhKaVlBT3pfMHRnRlFTaWRtS1AwaEZaYkpuWEt4ZWE5TEJ4aWVqYVFPSjVSZ1lfUk9tZUlqdGZhWXQ0dGZHaFFuTG9wLTZTU1doSDBYMEVBTktBdUQtTUUyTDk5OFF6OTZva3RQSkdTcGtMZGpYTlpWZkZQdVM1TUVmYw?oc=5",
+      "summary": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent PCMag",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "PCMag",
+      "publisher_url": "https://www.pcmag.com",
+      "country": "US",
+      "published_at": "2026-12-26T15:37:09Z",
+      "lang": "en",
+      "t": "Pope Leo XIV:AI 挑战越来越紧迫----PCMag",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "PCMag",
+        "PCMag Australia",
+        "PCMag UK"
+      ],
+      "articles": [
+        {
+          "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag",
+          "t": "Pope Leo XIV:AI 挑战越来越紧迫----PCMag",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWm5zcUY4Q29UX3M0SWhKaVlBT3pfMHRnRlFTaWRtS1AwaEZaYkpuWEt4ZWE5TEJ4aWVqYVFPSjVSZ1lfUk9tZUlqdGZhWXQ0dGZHaFFuTG9wLTZTU1doSDBYMEVBTktBdUQtTUUyTDk5OFF6OTZva3RQSkdTcGtMZGpYTlpWZkZQdVM1TUVmYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pcmag.com",
+          "published_at": "2026-12-26T15:37:09Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PCMag"
+        },
+        {
+          "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag UK",
+          "t": "教宗利奥十四世:AI挑战日益紧迫----PCMag UK",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWU5SVnJmNzF3NnVuR0Y2WHpyb2VVV0phZzBjVDF0RDNVWm0tcmxBQWdfd0NubGlqVEdRLTNzRndiZldFc2paYjI5R05SM0c1UGtXOUpscG9XQjZseW9pTjVrcUpaX1NoY2pOZDZwS01La2ZBWWFtVzFQY09EdzRwcy0tX1FQYXJhUlpEblJSWkdYM1Bx?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://uk.pcmag.com",
+          "published_at": "2026-12-26T15:36:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PCMag UK"
+        },
+        {
+          "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag Australia",
+          "t": "Pope Leo XIV:AI 挑战日益紧迫----澳大利亚PCMag",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPam03bFI2X1Q0MFNIQ0EtWkJlaUhtQ2REQUxwUTVwX3BBb3BJU3doc2hXUTZqcEFZa1F5Q2NFRVdQVERzYXVSTEo4YnRYZ1RCblZqYURVQTJPTVFiU1h3YTRYdWhOc1ctOHRvV2N1ZHVsaDBBUl9nMWdSaDZQMmlXUnY1S01qcVhBVVd2SkZ6eWcyQUZs?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://au.pcmag.com",
+          "published_at": "2026-12-26T15:36:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PCMag Australia"
+        }
+      ],
+      "id": "2026-12-27-cd91c576c820eddfc6f1",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T18:31:21Z",
+      "last_ranked_at": "2026-12-26T18:31:21Z",
+      "first_published_at": "2026-12-26T15:36:41Z",
+      "latest_published_at": "2026-12-26T15:37:09Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-26T18:16:33Z"
+  "updated_at": "2026-12-26T18:31:21Z"
 }
