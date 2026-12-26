@@ -142,7 +142,7 @@
       "id": "2026-12-26-87e00c87ef72efed23fb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T16:46:21Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T10:09:02Z",
       "latest_published_at": "2026-12-25T10:34:15Z",
       "total_article_count": 4,
@@ -235,12 +235,12 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-26-1d175654002b4ebe3ac4": {
       "title": "中国人民银行：推动货币政策操作框架改革完善 - 央视网",
@@ -315,7 +315,7 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-25T19:29:34Z",
       "total_article_count": 4,
@@ -395,7 +395,7 @@
       "id": "2026-12-26-3edbfba8f6badadfdbc5",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T21:46:37Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T11:22:01Z",
       "latest_published_at": "2026-12-25T11:42:33Z",
       "total_article_count": 4,
@@ -481,9 +481,10 @@
       "published_at": "2026-12-26T02:47:01Z",
       "lang": "en",
       "t": "伊朗发誓要摧毁美国人工智能基础设施,",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "AOL.com",
         "Fox News",
         "NewsCord",
         "WFIW",
@@ -515,6 +516,18 @@
           "publisher": "WFIW"
         },
         {
+          "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes - AOL.com",
+          "t": "伊朗发誓,如果战争恢复,将摧毁美国人工智能基础设施——AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0drQ0tZVDBMTFYtUHU4R1FLa3djOU1uS1I3RV8xNFlRMGdMcEFxWi1sdWNrcGxjOS1NSUNUNERJWTMxZkFxanlJaDM2am1OWEVjTW9ndVdueURmbDctTm5qbUNMQXR2VnZaWUdTU1cwUGJUakpXRFNrbEI2VUdPXw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-25T19:15:48Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
+        },
+        {
           "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes - Yahoo",
           "t": "伊朗发誓,如果战争再起,将摧毁美国人工智能基础设施——雅虎",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUk0bFlLaldlWnZUazdWMlQ0OHRaQWx3TzNKaXRNQm9BVUI3dWtNRkJiUXh2UXlWWjhTV3A2NEZnR205ZjhsalRPWGFodGNGanYtam1YQXJQRm5RbldRSFY3NENMNjRheTBBaGtpM0otay0tS2dfMzJGZW9tQnE1ZEM4dmZZUS1NbGFOVXh3?oc=5",
@@ -542,12 +555,12 @@
       "id": "2026-12-26-edb0155533eb47d21427",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:16:14Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T19:15:48Z",
       "latest_published_at": "2026-12-26T02:47:01Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 9
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     "2026-12-26-890491fa6ef33d871c67": {
       "title": "Iran threatens US AI infrastructure if war resumes. What is at stake? - Al Jazeera",
@@ -702,12 +715,12 @@
       "id": "2026-12-26-e79845e12319772b0534",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:46:18Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T13:26:21Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-26-89798c2838c1aeec982a": {
       "title": "Gen Z’s love affair with AI is hitting a wall - WAVY.com",
@@ -821,7 +834,7 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-25T19:52:52Z",
       "total_article_count": 7,
@@ -914,7 +927,7 @@
       "id": "2026-12-26-603ee26ce6118e0aa26d",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T19:52:55Z",
       "latest_published_at": "2026-12-26T03:02:34Z",
       "total_article_count": 5,
@@ -1058,7 +1071,7 @@
     "2026-12-26-cf364b5883d2a251af16": {
       "title": "普京签署总统令，征兵28.6万人 - 国际金融报",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBeXl5SnVIMkt2NVlxcTJMVVM0dU05X1pqWUlyRVpRekNVVkY4ZzlFNmhYcW84bTRZSUdXUW44NU54cTkwRnlsYTBhQ2RRRmVrX0MxV2lwUHpMNVNkNmtDU192QQ?oc=5",
-      "summary": "普京签署总统令，征兵28.6万人 国际金融报 普京签总统令 征召逾28万俄青年公民入伍 联合早报 俄罗斯总统普京签署2027年征兵令，计划征召28.6万名义务兵 凤凰网 俄军四年扩编近54万人，如今只增2200人，普京是真的遇上大麻烦了吗？ QQ News 普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场 财联社",
+      "summary": "普京签署总统令，征兵28.6万人 国际金融报 普京签总统令 征召逾28万俄青年公民入伍 联合早报 普京签署总统令征兵28.6万人 新浪网 俄罗斯总统普京签署2027年征兵令，计划征召28.6万名义务兵 凤凰网 俄军四年扩编近54万人，如今只增2200人，普京是真的遇上大麻烦了吗？ QQ News",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "国际金融报",
@@ -1128,7 +1141,7 @@
       "id": "2026-12-26-cf364b5883d2a251af16",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T02:31:29Z",
-      "last_ranked_at": "2026-12-26T04:16:23Z",
+      "last_ranked_at": "2026-12-26T04:31:19Z",
       "first_published_at": "2026-12-25T22:05:00Z",
       "latest_published_at": "2026-12-26T01:14:00Z",
       "total_article_count": 4,
@@ -1270,5 +1283,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-26T04:16:23Z"
+  "updated_at": "2026-12-26T04:31:19Z"
 }
