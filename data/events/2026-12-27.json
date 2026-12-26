@@ -62,7 +62,7 @@
       "id": "2026-12-27-394562d22f075a51410f",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T16:31:46Z",
-      "last_ranked_at": "2026-12-26T20:31:33Z",
+      "last_ranked_at": "2026-12-26T20:46:20Z",
       "first_published_at": "2026-12-26T08:58:00Z",
       "latest_published_at": "2026-12-26T10:21:00Z",
       "total_article_count": 3,
@@ -196,7 +196,7 @@
       "id": "2026-12-27-1bcf86398d066f101211",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-26T20:31:33Z",
+      "last_ranked_at": "2026-12-26T20:46:20Z",
       "first_published_at": "2026-12-26T13:38:32Z",
       "latest_published_at": "2026-12-26T14:29:29Z",
       "total_article_count": 3,
@@ -263,13 +263,67 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-26T20:31:33Z",
+      "last_ranked_at": "2026-12-26T20:46:20Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 9
+    },
+    "2026-12-27-fbd2c60af1ae999f657b": {
+      "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUxXbUt4dWVoRGxJYk5ubzNIX1hkUFhoVUE4US1ZTWMtcldTWXlQTWVPcGZWdkY3azcyWExha2puYkRrYlBSbGRrWVZZTEx1Zk5VaGhacU9PTnlwSi1UU0pVVUo0ekc3NlVpVjJsb1hsYjUxSU1JN1hQcWhKNHdzNndYbHRFeUZ3N3g2TVZTYlV3UXI5OXpWOFZWYmY0Y2JhZGNmNWhOa3hxRGNSdk1DbEZiZThaVjNqOTVmNV9WT2h0ZVRjVGNxb29Dd1hYeGpTcFNQSUh3?oc=5",
+      "summary": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide Scripps News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Scripps News",
+      "publisher_url": "https://www.scrippsnews.com",
+      "country": "US",
+      "published_at": "2026-12-26T19:58:04Z",
+      "lang": "en",
+      "t": "荷兰法院禁止Meta智能眼镜,",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera English",
+        "Scripps News"
+      ],
+      "articles": [
+        {
+          "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
+          "t": "荷兰法院禁止Meta智能眼镜,",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUxXbUt4dWVoRGxJYk5ubzNIX1hkUFhoVUE4US1ZTWMtcldTWXlQTWVPcGZWdkY3azcyWExha2puYkRrYlBSbGRrWVZZTEx1Zk5VaGhacU9PTnlwSi1UU0pVVUo0ekc3NlVpVjJsb1hsYjUxSU1JN1hQcWhKNHdzNndYbHRFeUZ3N3g2TVZTYlV3UXI5OXpWOFZWYmY0Y2JhZGNmNWhOa3hxRGNSdk1DbEZiZThaVjNqOTVmNV9WT2h0ZVRjVGNxb29Dd1hYeGpTcFNQSUh3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.scrippsnews.com",
+          "published_at": "2026-12-26T19:58:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Scripps News"
+        },
+        {
+          "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+          "t": "荷兰法院禁止出售Meta智能眼镜,",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-26T08:46:41Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        }
+      ],
+      "id": "2026-12-27-fbd2c60af1ae999f657b",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T20:46:20Z",
+      "last_ranked_at": "2026-12-26T20:46:20Z",
+      "first_published_at": "2026-12-26T08:46:41Z",
+      "latest_published_at": "2026-12-26T19:58:04Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-26T20:31:33Z"
+  "updated_at": "2026-12-26T20:46:20Z"
 }
