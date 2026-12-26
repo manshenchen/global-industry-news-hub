@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:32:00Z",
+  "updated_at": "2026-12-26T15:46:15Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -162,7 +162,7 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-26T11:00:00Z",
       "total_article_count": 11,
@@ -268,12 +268,118 @@
       "id": "2026-12-26-58b12ede7e860dbc8d23",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T03:46:23Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-26T00:43:40Z",
       "latest_published_at": "2026-12-26T08:14:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 2
+    },
+    {
+      "title": "Faith leaders warn AI personhood would harm society - 91.5 KIOS-FM Omaha Public Radio",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDEzdlRoTlhtcGN2N0RZWG1wSnFBYk1FNWQwSEtLbFlWVXZYcVJQZU54ZDBnZ3Q1Tl95RUtLS2k5c2ZoNzM2aWhmb005QzdyWUtlbExUaU9rS1JyX2pHQi1SNm80VTVrZm9yMWFNLVFGTzdRWXZXNEVYT2VyNTdLcmVzaWtFU2U0X080?oc=5",
+      "summary": "Faith leaders warn AI personhood would harm society 91.5 KIOS-FM Omaha Public Radio",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "91.5 KIOS-FM Omaha Public Radio",
+      "publisher_url": "https://www.kios.org",
+      "country": "US",
+      "published_at": "2026-12-26T00:27:02Z",
+      "lang": "en",
+      "t": "信仰领袖警告AI人格会危害社会 - 91.5 KIOS-FM Omaha公共广播电台",
+      "source_count": 6,
+      "article_count": 6,
+      "sources": [
+        "91.5 KIOS-FM Omaha Public Radio",
+        "NPR",
+        "WJSU",
+        "WKU Public Radio",
+        "WSKG",
+        "www.kedm.org"
+      ],
+      "articles": [
+        {
+          "title": "Faith leaders warn AI personhood would harm society - 91.5 KIOS-FM Omaha Public Radio",
+          "t": "信仰领袖警告AI人格会危害社会 - 91.5 KIOS-FM Omaha公共广播电台",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDEzdlRoTlhtcGN2N0RZWG1wSnFBYk1FNWQwSEtLbFlWVXZYcVJQZU54ZDBnZ3Q1Tl95RUtLS2k5c2ZoNzM2aWhmb005QzdyWUtlbExUaU9rS1JyX2pHQi1SNm80VTVrZm9yMWFNLVFGTzdRWXZXNEVYT2VyNTdLcmVzaWtFU2U0X080?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kios.org",
+          "published_at": "2026-12-26T00:27:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "91.5 KIOS-FM Omaha Public Radio"
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society - WJSU",
+          "t": "信仰领袖警告AI人格会伤害社会-WJSU.",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajdWOXRoVmtmNVdwd3hoS0x0MmNtZXpmRHJOcVI1a01LTGlYc0prWGJaWERrYmxGNnNicExqTGtGSVVWRS1vUUZOcG1rTlkyUl9lbG81azIzazJuZ25tVXlvUlJtbFo0Z2dIb1NtSlJ3bUtwRHVFbWtKblZEQUpnTkV6bnExVDhIMGhRZVpBRkR5d1JDY3FHcDNlb3hBRTVYOUtzOXc0Zw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wjsu.org",
+          "published_at": "2026-12-25T23:10:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WJSU"
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society - WKU Public Radio",
+          "t": "信仰领袖警告AI人格会伤害社会-WKU公共电台",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXZwaUtFazU2VGN0UGVIaEZ1YVRHLVNGVHBjNURIdEpnaEtNZURsaWpkTGxkd25DeWtYdGFyYzNtN1RvNC12RUVRNXF6Wmh5S195cm9LNTc1a2syXzhXem1jMExlSXRwbzZTTmxqN0RzXzFfUlBza2U4Z3NzSUR2cWZYRlQxMThlTjFiNy1yVXQ2aExV?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wkyufm.org",
+          "published_at": "2026-12-25T22:27:57Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKU Public Radio"
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society - NPR",
+          "t": "信仰领袖警告AI人格会伤害社会 - NPR",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.npr.org",
+          "published_at": "2026-12-25T22:23:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NPR"
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society - www.kedm.org",
+          "t": "信仰领袖警告AI人格会伤害社会-www.kedm.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMzFIQ3U4U1dHTVNldmhmUFVsSU9PRXg2RTRxdEFOODJ0QmZDdHJCb18yTUtsV2pjZDlPbVpiMlotUWdSamVnQlZrWUpFNHk3NXJFQlRvX0lybURKQWhzcnFTNjc2aHAxYlFuWEdjdDM3cjItMWdpNi1YZTJHcTltQ1FnaHVLTm9EV3ZIVm9tMDVmRFQ0TF9J?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kedm.org",
+          "published_at": "2026-12-25T22:23:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "www.kedm.org"
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society - WSKG",
+          "t": "信仰领袖警告AI人格会伤害社会 - WSKG.",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazYyaVBTM2xQQzBtU2hCV0dzM0N3ZW9xUnd3WTRhR0pfd01PemtWVkRtaDNycnhONmtvcVItQ0paVlV6UUcxYnE4ZFFZamNYaEE3T3NxelFabXZIVzIwZGdIYlJTSzdQbERidkJyWXg1bW9ZemE4bXJVQ0xtUHhpTm40M3l0UzltUDY5TC1CUy1fWW1MekRV?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wskg.org",
+          "published_at": "2026-12-25T22:23:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSKG"
+        }
+      ],
+      "id": "2026-12-26-156331d4ae74849b17b4",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-26T06:31:20Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
+      "first_published_at": "2026-12-25T22:23:00Z",
+      "latest_published_at": "2026-12-26T00:27:02Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 3
     },
     {
       "title": "Gen Z’s love affair with AI is hitting a wall - FOX16.com",
@@ -287,10 +393,9 @@
       "published_at": "2026-12-26T07:45:26Z",
       "lang": "en",
       "t": "Gen Z与AI的爱情恋情相撞-FOX16.com",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
-        "FourStatesHomepage.com",
         "Fox 59",
         "FOX16.com",
         "FOX8 WGHP",
@@ -398,12 +503,12 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-26T07:45:26Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "普京签署总统令征兵28.6万人 - 京报网",
@@ -491,12 +596,12 @@
       "id": "2026-12-26-cf364b5883d2a251af16",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T02:31:29Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T22:05:00Z",
       "latest_published_at": "2026-12-26T03:35:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Pope Leo XIV renews AI warning in Christmas Day message - - Happy Mag",
@@ -584,12 +689,12 @@
       "id": "2026-12-26-603ee26ce6118e0aa26d",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T19:52:55Z",
       "latest_published_at": "2026-12-26T03:02:34Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes - NewsCord",
@@ -677,102 +782,9 @@
       "id": "2026-12-26-edb0155533eb47d21427",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:16:14Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T19:15:48Z",
       "latest_published_at": "2026-12-26T02:47:01Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
-    },
-    {
-      "title": "Faith leaders warn AI personhood would harm society - WJSU",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajdWOXRoVmtmNVdwd3hoS0x0MmNtZXpmRHJOcVI1a01LTGlYc0prWGJaWERrYmxGNnNicExqTGtGSVVWRS1vUUZOcG1rTlkyUl9lbG81azIzazJuZ25tVXlvUlJtbFo0Z2dIb1NtSlJ3bUtwRHVFbWtKblZEQUpnTkV6bnExVDhIMGhRZVpBRkR5d1JDY3FHcDNlb3hBRTVYOUtzOXc0Zw?oc=5",
-      "summary": "Faith leaders warn AI personhood would harm society WJSU",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "WJSU",
-      "publisher_url": "https://www.wjsu.org",
-      "country": "US",
-      "published_at": "2026-12-25T23:10:07Z",
-      "lang": "en",
-      "t": "信仰领袖警告AI人格会伤害社会-WJSU.",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "NPR",
-        "WJSU",
-        "WKU Public Radio",
-        "WSKG",
-        "www.kedm.org"
-      ],
-      "articles": [
-        {
-          "title": "Faith leaders warn AI personhood would harm society - WJSU",
-          "t": "信仰领袖警告AI人格会伤害社会-WJSU.",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajdWOXRoVmtmNVdwd3hoS0x0MmNtZXpmRHJOcVI1a01LTGlYc0prWGJaWERrYmxGNnNicExqTGtGSVVWRS1vUUZOcG1rTlkyUl9lbG81azIzazJuZ25tVXlvUlJtbFo0Z2dIb1NtSlJ3bUtwRHVFbWtKblZEQUpnTkV6bnExVDhIMGhRZVpBRkR5d1JDY3FHcDNlb3hBRTVYOUtzOXc0Zw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wjsu.org",
-          "published_at": "2026-12-25T23:10:07Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WJSU"
-        },
-        {
-          "title": "Faith leaders warn AI personhood would harm society - WKU Public Radio",
-          "t": "信仰领袖警告AI人格会伤害社会-WKU公共电台",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXZwaUtFazU2VGN0UGVIaEZ1YVRHLVNGVHBjNURIdEpnaEtNZURsaWpkTGxkd25DeWtYdGFyYzNtN1RvNC12RUVRNXF6Wmh5S195cm9LNTc1a2syXzhXem1jMExlSXRwbzZTTmxqN0RzXzFfUlBza2U4Z3NzSUR2cWZYRlQxMThlTjFiNy1yVXQ2aExV?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wkyufm.org",
-          "published_at": "2026-12-25T22:27:57Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WKU Public Radio"
-        },
-        {
-          "title": "Faith leaders warn AI personhood would harm society - NPR",
-          "t": "信仰领袖警告AI人格会伤害社会 - NPR",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.npr.org",
-          "published_at": "2026-12-25T22:23:20Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "NPR"
-        },
-        {
-          "title": "Faith leaders warn AI personhood would harm society - www.kedm.org",
-          "t": "信仰领袖警告AI人格会伤害社会-www.kedm.org",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMzFIQ3U4U1dHTVNldmhmUFVsSU9PRXg2RTRxdEFOODJ0QmZDdHJCb18yTUtsV2pjZDlPbVpiMlotUWdSamVnQlZrWUpFNHk3NXJFQlRvX0lybURKQWhzcnFTNjc2aHAxYlFuWEdjdDM3cjItMWdpNi1YZTJHcTltQ1FnaHVLTm9EV3ZIVm9tMDVmRFQ0TF9J?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kedm.org",
-          "published_at": "2026-12-25T22:23:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "www.kedm.org"
-        },
-        {
-          "title": "Faith leaders warn AI personhood would harm society - WSKG",
-          "t": "信仰领袖警告AI人格会伤害社会 - WSKG.",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazYyaVBTM2xQQzBtU2hCV0dzM0N3ZW9xUnd3WTRhR0pfd01PemtWVkRtaDNycnhONmtvcVItQ0paVlV6UUcxYnE4ZFFZamNYaEE3T3NxelFabXZIVzIwZGdIYlJTSzdQbERidkJyWXg1bW9ZemE4bXJVQ0xtUHhpTm40M3l0UzltUDY5TC1CUy1fWW1MekRV?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wskg.org",
-          "published_at": "2026-12-25T22:23:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSKG"
-        }
-      ],
-      "id": "2026-12-26-156331d4ae74849b17b4",
-      "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-26T06:31:20Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
-      "first_published_at": "2026-12-25T22:23:00Z",
-      "latest_published_at": "2026-12-25T23:10:07Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 7
@@ -850,7 +862,7 @@
       "id": "2026-12-26-8fc69c218b3c278dabbd",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T09:46:40Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-26T05:44:51Z",
       "latest_published_at": "2026-12-26T07:41:00Z",
       "total_article_count": 4,
@@ -930,12 +942,79 @@
       "id": "2026-12-26-3e3f261624ddf9091a6a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T08:46:20Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-26T02:17:00Z",
       "latest_published_at": "2026-12-26T02:27:14Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 9
+    },
+    {
+      "title": "微视频｜步履不停 民生为要 - 新华报业网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WS0tZTFBlVXhUdDZtdzh4RnJycHRSSEc0QnB0dmNPbTZwUjB1eExIdDZrMllqdUVHOU1UbTJGblM4YTNtTmtpS0k0ZW5iMzhndllkVXNqaTJSaFh0b201YW01YUNrQ0x1dGtB?oc=5",
+      "summary": "微视频｜步履不停 民生为要 新华报业网 微视频｜步履不停民生为要- 中国日报网 China Daily 时政微观察丨“老百姓的事就是大事” 央视网 习言道｜习近平：共产党就是为老百姓服务的 搜狐网 微视频｜步履不停民生为要_领袖关切 中国西藏网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华报业网",
+      "publisher_url": "https://www.xhby.net",
+      "country": "CN",
+      "published_at": "2026-12-26T12:36:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "https://www.hzsc.com.cn/",
+        "人民网",
+        "新华报业网"
+      ],
+      "articles": [
+        {
+          "title": "微视频｜步履不停 民生为要 - 新华报业网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WS0tZTFBlVXhUdDZtdzh4RnJycHRSSEc0QnB0dmNPbTZwUjB1eExIdDZrMllqdUVHOU1UbTJGblM4YTNtTmtpS0k0ZW5iMzhndllkVXNqaTJSaFh0b201YW01YUNrQ0x1dGtB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.xhby.net",
+          "published_at": "2026-12-26T12:36:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华报业网"
+        },
+        {
+          "title": "微视频｜步履不停 民生为要 - https://www.hzsc.com.cn/",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2Mm90N0RmVGV5ZGRPVmdQc2stdEgxRUx4OU5qNzA3T3hmUDdnZWxiV2J2TGRmYkxwMUtQc3JuQm5hVDltSGV4LXh2c013bGlHU0w2U2E2WGZkX0F2ZmtZTW13?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.hzsc.com.cn",
+          "published_at": "2026-12-26T12:14:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "https://www.hzsc.com.cn/"
+        },
+        {
+          "title": "微视频｜步履不停 民生为要 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZTnVKNUlGNlpWMmZ5Ml8xTDRVOGNwaVQya2FFNGJRSUJsS1FmNmUwM2s2Y3VFbUZTZk92bGxVbHFOOHFKbUNWZVJmNThFS1N5VlNISkVMYV9MRUVHeWk1aFRTMkJDbFRfSTlkV0tGSy1GZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-26T12:07:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        }
+      ],
+      "id": "2026-12-26-446466bf44fbae04488f",
+      "detail_path": "data/events/2026-12-26.json",
+      "first_seen_at": "2026-12-26T15:46:15Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
+      "first_published_at": "2026-12-26T12:07:00Z",
+      "latest_published_at": "2026-12-26T12:36:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     },
     {
       "title": "Banks face surge in cyberattacks powered by artificial intelligence - NST Online",
@@ -997,12 +1076,12 @@
       "id": "2026-12-26-c34f304ab78daf204481",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T10:31:25Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-26T00:39:15Z",
       "latest_published_at": "2026-12-26T09:54:58Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "伊朗议长：美国已无力实现军事目标 - 东方财富",
@@ -1064,12 +1143,12 @@
       "id": "2026-12-26-1b925a09b3ca74ac9854",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T13:31:22Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-26T06:00:11Z",
       "latest_published_at": "2026-12-26T07:53:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "商务部回应美拟签署《2026年出口管制现代化法案》：坚决反对 中方必将坚决反制 - 中国日报网",
@@ -1131,19 +1210,19 @@
       "id": "2026-12-26-618219c1dda004d420e0",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T06:16:21Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-26T01:25:00Z",
       "latest_published_at": "2026-12-26T01:58:43Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "多用途预付卡新规明年6月1日起施行 - 求是",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93LTdHUnZLMldoZWNscENqcXV3al9RalhRbUFyN3BLU1V3WXZpSnJPM1lIWG5kN1FWTkpPcGFiLTE1SUxzMGZJNGhvWFBjdklLWkhDaTJ6Qk9lOEZvYlZsWmc1Vjc2OE56ZXdyMFJzdFBEUVVlMk9qNUk1aEs?oc=5",
       "summary": "多用途预付卡新规明年6月1日起施行 求是 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 财经",
-      "category": "财经",
+      "source": "Google News 中文",
+      "category": "头条",
       "publisher": "求是",
       "publisher_url": "https://www.qstheory.cn",
       "country": "CN",
@@ -1162,12 +1241,12 @@
           "title": "多用途预付卡新规明年6月1日起施行 - 求是",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93LTdHUnZLMldoZWNscENqcXV3al9RalhRbUFyN3BLU1V3WXZpSnJPM1lIWG5kN1FWTkpPcGFiLTE1SUxzMGZJNGhvWFBjdklLWkhDaTJ6Qk9lOEZvYlZsWmc1Vjc2OE56ZXdyMFJzdFBEUVVlMk9qNUk1aEs?oc=5",
-          "source": "Google News 财经",
+          "source": "Google News 中文",
           "publisher_url": "https://www.qstheory.cn",
           "published_at": "2026-12-26T01:36:18Z",
           "lang": "zh",
           "country": "CN",
-          "category": "财经",
+          "category": "头条",
           "publisher": "求是"
         },
         {
@@ -1222,12 +1301,12 @@
       "id": "2026-12-26-e79845e12319772b0534",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:46:18Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T13:26:21Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "中国人民银行：推动货币政策操作框架改革完善 - 求是",
@@ -1313,12 +1392,12 @@
       "id": "2026-12-26-1d175654002b4ebe3ac4",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T19:57:08Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T13:03:01Z",
       "latest_published_at": "2026-12-26T01:36:18Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "中央气象台12月26日06时继续发布大风蓝色预警 - 新华网客户端",
@@ -1380,12 +1459,12 @@
       "id": "2026-12-26-a72d74417be8be1843bb",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T00:46:28Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T22:22:55Z",
       "latest_published_at": "2026-12-25T23:58:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "秘鲁泥石流冲击公路死亡人数升至73人 - 上观",
@@ -1447,12 +1526,12 @@
       "id": "2026-12-26-c096b527f3b847f4b806",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T03:16:27Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T22:48:25Z",
       "latest_published_at": "2026-12-26T02:59:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Iran threatens US AI infrastructure if war resumes. What is at stake? - Al Jazeera",
@@ -1514,12 +1593,12 @@
       "id": "2026-12-26-890491fa6ef33d871c67",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T22:31:24Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T20:29:51Z",
       "latest_published_at": "2026-12-25T22:19:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily Independent",
@@ -1605,12 +1684,12 @@
       "id": "2026-12-26-5736fd289da3bfe86bd8",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T18:31:40Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T13:00:00Z",
       "latest_published_at": "2026-12-25T19:52:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "Jens Spahn: Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück - DIE ZEIT",
@@ -1672,78 +1751,11 @@
       "id": "2026-12-26-7326e4c126791894800d",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T12:01:36Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
+      "last_ranked_at": "2026-12-26T15:46:15Z",
       "first_published_at": "2026-12-25T16:25:27Z",
       "latest_published_at": "2026-12-25T19:08:58Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-      "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to exten",
-      "source": "The Guardian World",
-      "category": "国际",
-      "publisher": "The Guardian World",
-      "coverage": "world",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-26T14:39:23Z",
-      "lang": "en",
-      "t": "在圣诞节停火结束后不久,",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "Reuters",
-        "The Guardian"
-      ],
-      "articles": [
-        {
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-          "t": "在圣诞节停火结束后不久,",
-          "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "source": "The Guardian World",
-          "publisher_url": "",
-          "published_at": "2026-12-26T14:39:23Z",
-          "lang": "en",
-          "country": "UK",
-          "category": "国际",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor - The Guardian",
-          "t": "基辅在圣诞节停火结束后不久,",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.theguardian.com",
-          "published_at": "2026-12-26T05:10:00Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters",
-          "t": "基辅市长说圣诞节停火后城市遭到导弹袭击-路透社",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.reuters.com",
-          "published_at": "2026-12-26T00:58:44Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "Reuters"
-        }
-      ],
-      "id": "2026-12-26-43f1746bf9c68aa5c090",
-      "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-26T15:32:00Z",
-      "last_ranked_at": "2026-12-26T15:32:00Z",
-      "first_published_at": "2026-12-26T00:58:44Z",
-      "latest_published_at": "2026-12-26T14:39:23Z",
-      "total_article_count": 3,
-      "total_source_count": 2,
       "rank": 20
     }
   ]
