@@ -3692,13 +3692,11 @@
       "published_at": "2026-12-25T12:35:49Z",
       "lang": "zh",
       "t": "",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "IT之家",
         "北京日报",
-        "新华网",
-        "新浪网",
         "新蓝网",
         "证券时报"
       ],
@@ -3779,12 +3777,12 @@
       "id": "2026-12-25-077dd249a451c4ab61d6",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:16:26Z",
-      "last_ranked_at": "2026-12-26T12:16:30Z",
+      "last_ranked_at": "2026-12-26T12:31:37Z",
       "first_published_at": "2026-12-25T12:30:37Z",
       "latest_published_at": "2026-12-25T12:35:49Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 12
     },
     "2026-12-25-ff8a0ed0627c317c2e8f": {
       "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - The Globe and Mail",
@@ -3926,7 +3924,7 @@
       "id": "2026-12-25-995785598a17e21b811d",
       "detail_path": "data/events/2026-12-25.json",
       "first_seen_at": "2026-12-25T15:46:34Z",
-      "last_ranked_at": "2026-12-26T12:16:30Z",
+      "last_ranked_at": "2026-12-26T12:31:37Z",
       "first_published_at": "2026-12-25T14:00:02Z",
       "latest_published_at": "2026-12-26T07:30:28Z",
       "total_article_count": 3,
@@ -3934,5 +3932,5 @@
       "rank": 14
     }
   },
-  "updated_at": "2026-12-26T12:16:30Z"
+  "updated_at": "2026-12-26T12:31:37Z"
 }
