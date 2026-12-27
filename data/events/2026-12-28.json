@@ -75,7 +75,7 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T22:16:20Z",
+      "last_ranked_at": "2026-12-27T22:31:42Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
@@ -181,12 +181,12 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T22:16:20Z",
+      "last_ranked_at": "2026-12-27T22:31:42Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 1
+      "rank": 2
     },
     "2026-12-28-41b3bd8368694b2cf2c8": {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -248,7 +248,7 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T22:16:20Z",
+      "last_ranked_at": "2026-12-27T22:31:42Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
@@ -315,7 +315,7 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T22:16:20Z",
+      "last_ranked_at": "2026-12-27T22:31:42Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
@@ -334,12 +334,13 @@
       "published_at": "2026-12-27T19:50:38Z",
       "lang": "en",
       "t": "Geoffrey Hinton 警告AI的风险,",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "5newsonline.com",
         "9News",
         "cbs8.com",
+        "WBIR",
         "WFAA",
         "WZZM13.com"
       ],
@@ -393,6 +394,18 @@
           "publisher": "WZZM13.com"
         },
         {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WBIR",
+          "t": "Geoffrey Hinton警告AI风险,",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSExGSGlQdjcyZktJeGFIMXdkUnduLXJ2eE5vTXJwOV85aGNLR2xBZHdJYVdMdG5yMXFYRHdQRHpnYzQtcUl3enM3bjV4a2lBVm04anZZYXM4anBWYmpGOTJzdVBXbU9Bel90OGxvVXJUYzY5b0I0aVRqSmNWNEtxSTBMNktLOHBLU0ZpMlJDa0taUnpZaTdsaHVadmR1Um9fdDYzWnBWQVlPV3E0bGhKMWEwMnB2SE9iZm9hSGtYR0JFTlRkV2YxMVJyZHR3bzQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wbir.com",
+          "published_at": "2026-12-27T19:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBIR"
+        },
+        {
           "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - cbs8.com",
           "t": "Geoffrey Hinton警告AI风险,",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlF1Mzd0aGp0OF9GSTdqTnRIakJ6WUJOUjVKODVqTERpZVpsSWRkMzAwWHQwTmFiVEZFMFdFWjQwa2VDeDR1Sjkxb01jQVpqeGVnaUluRzFrVnJRbFZvSlRmTW5wWnF6dDFCNXVuQy03LXY5TDJjRmN2RWZYd0tiVU55RlFBdkhHMGRENlVtTjltdFBDdWdkU0doWlI2QXVWTmJvVDg3MllkVFc5TldSbU16Z1J2YVVKTFlQNlMxRHRlNkNvREJGNEdqWkRkWDA?oc=5",
@@ -408,13 +421,13 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-27T22:16:20Z",
+      "last_ranked_at": "2026-12-27T22:31:42Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 2
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 1
     }
   },
-  "updated_at": "2026-12-27T22:16:20Z"
+  "updated_at": "2026-12-27T22:31:42Z"
 }
