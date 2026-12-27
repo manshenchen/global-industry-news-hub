@@ -75,7 +75,7 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T22:05:17Z",
+      "last_ranked_at": "2026-12-27T22:16:20Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
@@ -181,7 +181,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T22:05:17Z",
+      "last_ranked_at": "2026-12-27T22:16:20Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 6,
@@ -248,7 +248,7 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T22:05:17Z",
+      "last_ranked_at": "2026-12-27T22:16:20Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
@@ -315,7 +315,7 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T22:05:17Z",
+      "last_ranked_at": "2026-12-27T22:16:20Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
@@ -334,9 +334,10 @@
       "published_at": "2026-12-27T19:50:38Z",
       "lang": "en",
       "t": "Geoffrey Hinton 警告AI的风险,",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "5newsonline.com",
         "9News",
         "cbs8.com",
         "WFAA",
@@ -354,6 +355,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WFAA"
+        },
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - 5newsonline.com",
+          "t": "Geoffrey Hinton警告AI的风险,",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd2RFZjBfV3MzVUR4MkdDQ0dMNTZYeFNwTjUwa1l1TzZxWUEwdUVPNVBVaUNXTkRneU41Nkk0Vk1EZnZSNThHbkhvSzVXRkVkb0VBY0wxUWpvSlpMWHo3aUtTTm8ySDctaHFTQm4xZDlydEFuZjlYakFBT3hKa0pIem5rMTBVNEdpbXI0YnhBbFZIQ18tbmNHdnZqUF8zaGxYNHV5aVZUY2J5ckU2TGhQbVl6N2VxTHJ0Sm9RNFYtYXlNa0NJYkoxeWkwNFktaGlZbkNVeDVpcUg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.5newsonline.com",
+          "published_at": "2026-12-27T19:49:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "5newsonline.com"
         },
         {
           "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - 9News",
@@ -395,13 +408,13 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-27T22:05:17Z",
+      "last_ranked_at": "2026-12-27T22:16:20Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 3
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 2
     }
   },
-  "updated_at": "2026-12-27T22:05:17Z"
+  "updated_at": "2026-12-27T22:16:20Z"
 }
