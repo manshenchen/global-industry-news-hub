@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:01:40Z",
+  "updated_at": "2026-12-27T23:16:31Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -102,7 +102,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 6,
@@ -208,7 +208,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 6,
@@ -301,12 +301,92 @@
       "id": "2026-12-27-f5576f477fd802ea9ce0",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:01:32Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T01:17:54Z",
       "latest_published_at": "2026-12-27T13:06:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 3
+    },
+    {
+      "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkdWMHRXWV9peW5jeEdGVjlRZ2JERWJ6QWp2MUZXcXlEbWF2VXZnWDVyTGtKbi1YSHJCMzJBVnJSanRob1NhSXFQUXNLVkdTaERUSXdVX2xzalI0MjBMd0VUdU5XcHBwb2FubFlNVWE1ODVRTGExQ3J1dkxsYnUyV2xCVzY1ZEVHS1BkQ1o4eW02VG5OTWFKbkphajRFamFHd3pmNktwRUhfMWVV0gG0AUFVX3lxTE9QcW5vemxYTG5sa0t6cjhXWGZISGFpWVduTnZEdnJjTDNPZDRKQ1BVanlwSlFrQnlUd3hWXzAyLWhfRGg4bXFmR252T0RTaEVmU1NNckFRaDVEOEMzN3lwcDZyZFB3aTJhUGhtWXhnQmJaZjVNNWxOTi1XWEpvQzNfUEhCZ1ZZcnV3MEtPV0FYVmpTbXlwN3p6aWFSWTdKOVdJS1V0MFptV0RPdHltT0RCSXNfRg?oc=5",
+      "summary": "Bernie Sanders Calls For AI Regulation And Cooperation With China iHeart",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "iHeart",
+      "publisher_url": "https://www.iheart.com",
+      "country": "US",
+      "published_at": "2026-12-27T18:29:20Z",
+      "lang": "en",
+      "t": "Bernie Sanders呼吁AI监管与中国合作-iHeart",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "iHeart",
+        "KFI AM 640",
+        "Newsradio WOOD 1300 and 106.9 FM",
+        "WiLD 94.9"
+      ],
+      "articles": [
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
+          "t": "Bernie Sanders呼吁AI监管与中国合作-iHeart",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkdWMHRXWV9peW5jeEdGVjlRZ2JERWJ6QWp2MUZXcXlEbWF2VXZnWDVyTGtKbi1YSHJCMzJBVnJSanRob1NhSXFQUXNLVkdTaERUSXdVX2xzalI0MjBMd0VUdU5XcHBwb2FubFlNVWE1ODVRTGExQ3J1dkxsYnUyV2xCVzY1ZEVHS1BkQ1o4eW02VG5OTWFKbkphajRFamFHd3pmNktwRUhfMWVV0gG0AUFVX3lxTE9QcW5vemxYTG5sa0t6cjhXWGZISGFpWVduTnZEdnJjTDNPZDRKQ1BVanlwSlFrQnlUd3hWXzAyLWhfRGg4bXFmR252T0RTaEVmU1NNckFRaDVEOEMzN3lwcDZyZFB3aTJhUGhtWXhnQmJaZjVNNWxOTi1XWEpvQzNfUEhCZ1ZZcnV3MEtPV0FYVmpTbXlwN3p6aWFSWTdKOVdJS1V0MFptV0RPdHltT0RCSXNfRg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.iheart.com",
+          "published_at": "2026-12-27T18:29:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "iHeart"
+        },
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - WiLD 94.9",
+          "t": "Bernie Sanders呼吁AI 监管和与中国的合作 -- -- WiLD 94.9",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjhkQmZDZ2hXSGxWYWdmLVVFMEVOREdJSzBlZlowVm5ubHd0bVlRRVRsRGVNVGJuOE5KdnJ0M2pNMHJ4Y05zb0g2dHdrdHpmbFhpRzJBQTNrSElUNVJiQTFLbEFFUFgzSlNlQ09TM0dmaUdBRWtLcGVOTlBKOWF2dGFVZmVXQktLdDZqZFk2VUFJbjhsWmVnWkFMajlkSzMwR1Ixd1hsZndzS3dwaGc3UlR3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wild949.iheart.com",
+          "published_at": "2026-12-27T18:17:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WiLD 94.9"
+        },
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - KFI AM 640",
+          "t": "Bernie Sanders呼吁大赦国际监管和与中国的合作-KFI AM 640",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa3BhYkNRajRsUWN4dXNrZ29kTkc5OGRLVHY3UVp6U0JQWXAxVTVCMGVYVWNDdGNGSnhyTG1YN2paMGlUZ2hpYVZLa09KaktpbGhyRm9PYlcyYld4eGxKUmhGRVlLc3RSVFZub1BjNVkycDUyenpkTU85ejNqd0F5ZUFjdkdlcVVGak1KMGJ0YUtlSWFCM0Jjak1WaGdBQTFVLW1yTW12bjl2aTNfLVdWZFhRbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kfiam640.iheart.com",
+          "published_at": "2026-12-27T18:17:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KFI AM 640"
+        },
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - Newsradio WOOD 1300 and 106.9 FM",
+          "t": "Bernie Sanders呼吁AI监管和与中国的合作-Newsradio WOOD 1300和106.9 FM",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3UtX0ZmYmpTTWtaZFJzQjRxZmhxajFDbm5yZDF4R3pjeDZjWnFSOVlTUFU1T2g5UjZ3Wlk0MjNDaFFraUxUZHR6RngzbXlTOFJibVFHaVAzTzJMX0Itcnd5eVdLa1Rka2k1Y0paQU9YZkpPb0NiR0tSTmJtYXBBdHRyT0JZUF9VSnhPMUpBdHJMZEVuS1Z6V2x2RFF0WXRjbmVqald5dFA5V25QdTVJNl9yZU8?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://woodradio.iheart.com",
+          "published_at": "2026-12-27T18:17:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Newsradio WOOD 1300 and 106.9 FM"
+        }
+      ],
+      "id": "2026-12-28-41b3bd8368694b2cf2c8",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
+      "first_published_at": "2026-12-27T18:17:00Z",
+      "latest_published_at": "2026-12-27T18:29:20Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     },
     {
       "title": "酝酿对古巴开战？美军向佛州调遣大批加油机 - 新蓝网",
@@ -381,12 +461,12 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T12:32:51Z",
       "latest_published_at": "2026-12-27T13:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - Spiegel",
@@ -473,12 +553,12 @@
       "id": "2026-12-27-fd2dfd33d241dbd60302",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:01:54Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T04:30:13Z",
       "latest_published_at": "2026-12-27T12:56:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国新闻网",
@@ -553,12 +633,12 @@
       "id": "2026-12-27-3e3c5815b577973988d3",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:16:24Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T01:46:16Z",
       "latest_published_at": "2026-12-27T12:39:06Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "旅行先のSNS投稿で「身バレ」の恐れ…意外と見落としがちな注意点とは - Infoseek",
@@ -633,12 +713,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 中国青年网",
@@ -713,12 +793,12 @@
       "id": "2026-12-27-afd41d971fa3a7dc18ed",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:46:27Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T01:30:00Z",
       "latest_published_at": "2026-12-27T09:28:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 东方财富",
@@ -793,17 +873,17 @@
       "id": "2026-12-27-4555f2d553b7100d5ffa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T03:38:33Z",
       "latest_published_at": "2026-12-27T05:50:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "权威数读·观中国【12月20日-12月26日】 - 东方财富",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOSUw3NlBPTUhVM0dZb2NWLUJCNzBZN0hzYjZNZVdSLWpWdTlzSDRWeXNDUERhQm9qSER1eXpsOHY3dmtHclRsWFk4Z2FJZ0licW9CZmpiTTFZZEdscEVscUVoVXRGZw?oc=5",
-      "summary": "权威数读·观中国【12月20日-12月26日】 东方财富 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "权威数读·观中国【12月20日-12月26日】 东方财富 截至今年9月中国网民规模达11.34亿人 人民日报 11.34亿！你是其中之一🤗 ThePaper.cn 我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费 上海热线 全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众 搜狐网",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "东方财富",
@@ -873,12 +953,12 @@
       "id": "2026-12-27-9e502329b8dad283c70c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:46:36Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T01:11:35Z",
       "latest_published_at": "2026-12-27T04:21:46Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "大批日本民众集会批评自卫队乱象 反对扩军修宪 - 中国新闻网",
@@ -953,12 +1033,12 @@
       "id": "2026-12-27-2f61b528d369eb7c210e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T05:29:49Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T01:01:00Z",
       "latest_published_at": "2026-12-27T03:03:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
@@ -1033,12 +1113,12 @@
       "id": "2026-12-27-2abfb6942b095a9078ad",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-26T23:42:00Z",
       "latest_published_at": "2026-12-27T01:16:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Sony's new privacy policy lets it train AI on your PlayStation data - TechSpot",
@@ -1112,78 +1192,11 @@
       "id": "2026-12-27-41e6cc95d93d73ee5b0b",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T23:46:21Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-26T14:43:20Z",
       "latest_published_at": "2026-12-27T18:57:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
-    },
-    {
-      "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkdWMHRXWV9peW5jeEdGVjlRZ2JERWJ6QWp2MUZXcXlEbWF2VXZnWDVyTGtKbi1YSHJCMzJBVnJSanRob1NhSXFQUXNLVkdTaERUSXdVX2xzalI0MjBMd0VUdU5XcHBwb2FubFlNVWE1ODVRTGExQ3J1dkxsYnUyV2xCVzY1ZEVHS1BkQ1o4eW02VG5OTWFKbkphajRFamFHd3pmNktwRUhfMWVV0gG0AUFVX3lxTE9QcW5vemxYTG5sa0t6cjhXWGZISGFpWVduTnZEdnJjTDNPZDRKQ1BVanlwSlFrQnlUd3hWXzAyLWhfRGg4bXFmR252T0RTaEVmU1NNckFRaDVEOEMzN3lwcDZyZFB3aTJhUGhtWXhnQmJaZjVNNWxOTi1XWEpvQzNfUEhCZ1ZZcnV3MEtPV0FYVmpTbXlwN3p6aWFSWTdKOVdJS1V0MFptV0RPdHltT0RCSXNfRg?oc=5",
-      "summary": "Bernie Sanders Calls For AI Regulation And Cooperation With China iHeart",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "iHeart",
-      "publisher_url": "https://www.iheart.com",
-      "country": "US",
-      "published_at": "2026-12-27T18:29:20Z",
-      "lang": "en",
-      "t": "Bernie Sanders呼吁AI监管与中国合作-iHeart",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "iHeart",
-        "KFI AM 640",
-        "Newsradio WOOD 1300 and 106.9 FM"
-      ],
-      "articles": [
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
-          "t": "Bernie Sanders呼吁AI监管与中国合作-iHeart",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkdWMHRXWV9peW5jeEdGVjlRZ2JERWJ6QWp2MUZXcXlEbWF2VXZnWDVyTGtKbi1YSHJCMzJBVnJSanRob1NhSXFQUXNLVkdTaERUSXdVX2xzalI0MjBMd0VUdU5XcHBwb2FubFlNVWE1ODVRTGExQ3J1dkxsYnUyV2xCVzY1ZEVHS1BkQ1o4eW02VG5OTWFKbkphajRFamFHd3pmNktwRUhfMWVV0gG0AUFVX3lxTE9QcW5vemxYTG5sa0t6cjhXWGZISGFpWVduTnZEdnJjTDNPZDRKQ1BVanlwSlFrQnlUd3hWXzAyLWhfRGg4bXFmR252T0RTaEVmU1NNckFRaDVEOEMzN3lwcDZyZFB3aTJhUGhtWXhnQmJaZjVNNWxOTi1XWEpvQzNfUEhCZ1ZZcnV3MEtPV0FYVmpTbXlwN3p6aWFSWTdKOVdJS1V0MFptV0RPdHltT0RCSXNfRg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.iheart.com",
-          "published_at": "2026-12-27T18:29:20Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "iHeart"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - KFI AM 640",
-          "t": "Bernie Sanders呼吁大赦国际监管和与中国的合作-KFI AM 640",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa3BhYkNRajRsUWN4dXNrZ29kTkc5OGRLVHY3UVp6U0JQWXAxVTVCMGVYVWNDdGNGSnhyTG1YN2paMGlUZ2hpYVZLa09KaktpbGhyRm9PYlcyYld4eGxKUmhGRVlLc3RSVFZub1BjNVkycDUyenpkTU85ejNqd0F5ZUFjdkdlcVVGak1KMGJ0YUtlSWFCM0Jjak1WaGdBQTFVLW1yTW12bjl2aTNfLVdWZFhRbw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://kfiam640.iheart.com",
-          "published_at": "2026-12-27T18:17:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KFI AM 640"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - Newsradio WOOD 1300 and 106.9 FM",
-          "t": "Bernie Sanders呼吁AI监管和与中国的合作-Newsradio WOOD 1300和106.9 FM",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3UtX0ZmYmpTTWtaZFJzQjRxZmhxajFDbm5yZDF4R3pjeDZjWnFSOVlTUFU1T2g5UjZ3Wlk0MjNDaFFraUxUZHR6RngzbXlTOFJibVFHaVAzTzJMX0Itcnd5eVdLa1Rka2k1Y0paQU9YZkpPb0NiR0tSTmJtYXBBdHRyT0JZUF9VSnhPMUpBdHJMZEVuS1Z6V2x2RFF0WXRjbmVqald5dFA5V25QdTVJNl9yZU8?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://woodradio.iheart.com",
-          "published_at": "2026-12-27T18:17:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Newsradio WOOD 1300 and 106.9 FM"
-        }
-      ],
-      "id": "2026-12-28-41b3bd8368694b2cf2c8",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
-      "first_published_at": "2026-12-27T18:17:00Z",
-      "latest_published_at": "2026-12-27T18:29:20Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
       "rank": 14
     },
     {
@@ -1246,7 +1259,7 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
@@ -1313,7 +1326,7 @@
       "id": "2026-12-27-3167b9372ad9dc19911d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T12:46:22Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T12:00:02Z",
       "latest_published_at": "2026-12-27T14:15:10Z",
       "total_article_count": 3,
@@ -1380,7 +1393,7 @@
       "id": "2026-12-27-e4555f3215406bdf7c9c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T14:16:25Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T13:25:00Z",
       "latest_published_at": "2026-12-27T13:25:00Z",
       "total_article_count": 3,
@@ -1447,7 +1460,7 @@
       "id": "2026-12-27-b11a3e025bd07ea194b4",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:46:30Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T13:02:01Z",
       "latest_published_at": "2026-12-27T13:22:01Z",
       "total_article_count": 3,
@@ -1514,7 +1527,7 @@
       "id": "2026-12-27-1d28fc809495a3890954",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T14:31:42Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T09:20:29Z",
       "latest_published_at": "2026-12-27T13:21:26Z",
       "total_article_count": 3,
@@ -1581,7 +1594,7 @@
       "id": "2026-12-27-1b6d31a5713336eadc67",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:46:27Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T03:02:27Z",
       "latest_published_at": "2026-12-27T11:22:27Z",
       "total_article_count": 3,

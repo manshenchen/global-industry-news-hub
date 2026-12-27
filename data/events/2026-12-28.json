@@ -75,12 +75,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-28-8b00180ba15486f5b4a3": {
       "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - El Paso Times",
@@ -181,7 +181,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 6,
@@ -200,12 +200,13 @@
       "published_at": "2026-12-27T18:29:20Z",
       "lang": "en",
       "t": "Bernie Sanders呼吁AI监管与中国合作-iHeart",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "iHeart",
         "KFI AM 640",
-        "Newsradio WOOD 1300 and 106.9 FM"
+        "Newsradio WOOD 1300 and 106.9 FM",
+        "WiLD 94.9"
       ],
       "articles": [
         {
@@ -219,6 +220,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "iHeart"
+        },
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - WiLD 94.9",
+          "t": "Bernie Sanders呼吁AI 监管和与中国的合作 -- -- WiLD 94.9",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjhkQmZDZ2hXSGxWYWdmLVVFMEVOREdJSzBlZlowVm5ubHd0bVlRRVRsRGVNVGJuOE5KdnJ0M2pNMHJ4Y05zb0g2dHdrdHpmbFhpRzJBQTNrSElUNVJiQTFLbEFFUFgzSlNlQ09TM0dmaUdBRWtLcGVOTlBKOWF2dGFVZmVXQktLdDZqZFk2VUFJbjhsWmVnWkFMajlkSzMwR1Ixd1hsZndzS3dwaGc3UlR3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wild949.iheart.com",
+          "published_at": "2026-12-27T18:17:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WiLD 94.9"
         },
         {
           "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - KFI AM 640",
@@ -248,12 +261,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 14
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     },
     "2026-12-28-22d85eba794a4f0a39af": {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -315,7 +328,7 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
@@ -421,7 +434,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-27T23:01:40Z",
+      "last_ranked_at": "2026-12-27T23:16:31Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 6,
@@ -429,5 +442,5 @@
       "rank": 1
     }
   },
-  "updated_at": "2026-12-27T23:01:40Z"
+  "updated_at": "2026-12-27T23:16:31Z"
 }
