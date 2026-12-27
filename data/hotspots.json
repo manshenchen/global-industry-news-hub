@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:01:41Z",
+  "updated_at": "2026-12-27T19:16:24Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,12 +89,92 @@
       "id": "2026-12-27-f5576f477fd802ea9ce0",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:01:32Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T01:17:54Z",
       "latest_published_at": "2026-12-27T13:06:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 1
+    },
+    {
+      "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUNBakFreE43RXhLUGhkeDZ0YlB0WmMzYnFjWU9DTmxpT1lJMHpNS3E4RmZjNVZER3ptby1hYnlwWXBYWGduQnJpTjhaWFNPZVI5MmFkd3kxME0zNnRtSHZOdi1LT21lR1BzRElzTTRCaG9uWm1nRXZFM2dBVXc1b1B3NWJNYWZ5NHI1ZEZyYnB6LXoxZnFrdnBKeGJsQ05lYUN4VDhsZmd5c25BMzRwVlF1bi1oWlhISFdmd2xJdE45SkI3cFQ1Wml0MnQ2V3NMYlZB?oc=5",
+      "summary": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds The Tennessean",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Tennessean",
+      "publisher_url": "https://www.tennessean.com",
+      "country": "US",
+      "published_at": "2026-12-27T16:23:03Z",
+      "lang": "en",
+      "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Florida Today",
+        "The Des Moines Register",
+        "The Detroit News",
+        "The Tennessean"
+      ],
+      "articles": [
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
+          "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUNBakFreE43RXhLUGhkeDZ0YlB0WmMzYnFjWU9DTmxpT1lJMHpNS3E4RmZjNVZER3ptby1hYnlwWXBYWGduQnJpTjhaWFNPZVI5MmFkd3kxME0zNnRtSHZOdi1LT21lR1BzRElzTTRCaG9uWm1nRXZFM2dBVXc1b1B3NWJNYWZ5NHI1ZEZyYnB6LXoxZnFrdnBKeGJsQ05lYUN4VDhsZmd5c25BMzRwVlF1bi1oWlhISFdmd2xJdE45SkI3cFQ1Wml0MnQ2V3NMYlZB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.tennessean.com",
+          "published_at": "2026-12-27T16:23:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Tennessean"
+        },
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Detroit News",
+          "t": "德国启动Scanlane发布会AI Concierge 酒店可在30秒内设置 - 底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFhxSDUtX0kxMXAtVFRhektjWkFoTERZSmhVWkIzNlU4WE1sNnBjLUtQY0JGSXlHTkNlRVRCM21YT2dmSTExNVF1c1MtSlBrcklHOWhKUE5BbmlJYlhUM0psSFdWMkVSdkoyQ0tQR1U5aFVndWR4VjllRHBaeDlMVElPbHk2R3BTN243LVU0MnhWTTJBX1J4T0hqYk1USUs3TThwX2tDMGQ0WkZLcXN4UFFwcGphaXJKY25IRFJoVkV1SU5HcTNDeURXbHhmUzdsRF9OTg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-27T16:22:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Des Moines Register",
+          "t": "德国启动Scanlane 启动 AI Concierge 酒店可在30秒内设置 - 德摩因人登记册",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXl2UFI1TFRMcWVpSzgxTmxFbE9OdlJJUXlUZjJkb2VYRUpaNE16aXJabHhGSDlpa0FVRkJJVFJlRWRfWDR6aFB1akliT1pOdmdhN2FhRy1YTm9jeC1oR0lraHk3aU11MnI3bzZtY0ltbXprTGpWYnQ1eEYxaWRaT1VaQ3RPRFhDOHZVLWRZbEtNZ1VuUXNYekRGVDFPc3VhbXE4cVMwM3BhSVdidkFqczlZTnU3anVmWkY0WnNQdEZuR3dSbkF3SXZvaFVxck9sM01TSEVXNml3Y0li?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2026-12-27T16:21:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Des Moines Register"
+        },
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - Florida Today",
+          "t": "德国启动Scanlane发布会AI Concierge 酒店30秒后可以设置 - 佛罗里达今天",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUi1QNk96Wi1IT0kyN1JPRnpfbTBwSTBLUnFFRlEwLTdmdXVvcTdzeEtXbzRhbjdxakRBVFh1NnA0cGczOTNhVjVucVVNcENGX1lxeld6VmNfSjR4aUFERlNzNFlvWFlCcl81MS16V2RJN051c2xFOWotMmZxbFFENXFhTGZ1clpCUVN6bHdWbkNVQnltZmo2SERBRGxSS0wzZ3FPdHduU3lxT05CSUdwcUpuaHgtdVc1M1R4cXFIU0xyNlpPQVRfQUN0cVZMR1JhaG5KOEdB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.floridatoday.com",
+          "published_at": "2026-12-27T16:20:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Florida Today"
+        }
+      ],
+      "id": "2026-12-28-8b00180ba15486f5b4a3",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T18:46:36Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "first_published_at": "2026-12-27T16:20:03Z",
+      "latest_published_at": "2026-12-27T16:23:03Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 2
     },
     {
       "title": "酝酿对古巴开战？美军向佛州调遣大批加油机 - 新蓝网",
@@ -169,12 +249,12 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T12:32:51Z",
       "latest_published_at": "2026-12-27T13:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - Spiegel",
@@ -261,12 +341,92 @@
       "id": "2026-12-27-fd2dfd33d241dbd60302",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:01:54Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T04:30:13Z",
       "latest_published_at": "2026-12-27T12:56:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xZ1hiVVNPSkhoTXpUWmxTTW4xTVl3SkQwZWpPYXVRY3FZMHFIZXg5blVaWGxjdE1OdEhJeXc2am9HR29sLUh0TlpoV0FzRndMMXdERXIzSkFlNHZoRVNiVkhwUFpmYjQz?oc=5",
+      "summary": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-27T12:39:06Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "中国文明网",
+        "中国新闻网",
+        "中国日报网",
+        "人民网"
+      ],
+      "articles": [
+        {
+          "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xZ1hiVVNPSkhoTXpUWmxTTW4xTVl3SkQwZWpPYXVRY3FZMHFIZXg5blVaWGxjdE1OdEhJeXc2am9HR29sLUh0TlpoV0FzRndMMXdERXIzSkFlNHZoRVNiVkhwUFpmYjQz?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-27T12:39:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国日报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PdHEyM2djX0o4QlYwVTJiVEpvdlRiNmljOUh1cTAzZ3p2eGxUX2VuRXRob0h2ek1WX2t6blVtdHZWWGphOVhwTWp6WENwcmJFT0pTamNqS1NiZ2Nzbm5qakROalFuOFMtT2pCcEJCTjA5aUlXUFZTOXNCZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cn.chinadaily.com.cn",
+          "published_at": "2026-12-27T12:29:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国日报网"
+        },
+        {
+          "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iMmxWVlVySXhpNzFJQ3dYWnMxc1Y3NzFEaUxHaWlNSDlnWG9iWVpTRWNXeXdxVUFFc1Q3WTY5MWpLZFRjc08wNC1faDRCckE5T0VjY21Ud0cyejBEczljR2NEYlhueEV0Z083SXM2Z0ItZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-27T12:06:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "好好学习 | 修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国文明网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0xvNk1oWGN0UlRDUExBS2x3aXNjSXFPcVFMRVI1Ym1PZkdlOHp0ckRMemdCVkFjdC1MN21yckczSEhJLUhVeHRZZHBoQkxYOW15SkdodXFsUzloMTNSdFcxM1V5WE1nQ1J6VU1yS19tZmxtSFo0dGlGTTZzeGFsbA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.wenming.cn",
+          "published_at": "2026-12-27T01:46:16Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国文明网"
+        }
+      ],
+      "id": "2026-12-27-3e3c5815b577973988d3",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T13:16:24Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "first_published_at": "2026-12-27T01:46:16Z",
+      "latest_published_at": "2026-12-27T12:39:06Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 5
     },
     {
       "title": "旅行先のSNS投稿で「身バレ」の恐れ…意外と見落としがちな注意点とは - Infoseek",
@@ -341,12 +501,92 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 6
+    },
+    {
+      "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 中国青年网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tVm9mRTdzV0JRTEpEYk1CS1VVQjhIbE9udC1KRlRGX2NSa0VkWlVzRGV3M3RCMmhMYTNKVDA5dXV4dkxVcnByczRIVHNBOGdNajVJWGF2MzB6ckVxaXBYTmJqcEE?oc=5",
+      "summary": "2026年1—11月份全国规模以上工业企业利润增长14.8% 中国青年网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国青年网",
+      "publisher_url": "https://news.youth.cn",
+      "country": "CN",
+      "published_at": "2026-12-27T09:28:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "上观",
+        "中国青年网",
+        "国家统计局",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tVm9mRTdzV0JRTEpEYk1CS1VVQjhIbE9udC1KRlRGX2NSa0VkWlVzRGV3M3RCMmhMYTNKVDA5dXV4dkxVcnByczRIVHNBOGdNajVJWGF2MzB6ckVxaXBYTmJqcEE?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-27T09:28:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国青年网"
+        },
+        {
+          "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 上观",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NSnpzWmcwTkF5dmI5TndfcWhpZk5yUlNXbGgwZ3lGbkpyYnIzeEp0S09XYXJsWTFuSEx6ZEliSlkydHNCM1hmbEFUcDN0dFpDQ1RZMldhNmJvUQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-27T05:43:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "上观"
+        },
+        {
+          "title": "前11个月全国规模以上工业企业利润增长14.8% - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ILURWa3UxRG0yYld3OHB0cWt5dzdQYkdXRmJGNWRlcXY0OWM1MVJ0RUs5ck5jYmVWdlZ2VWIzMXdUNWo2dml5U2g1dHJTMG4zWkNabldudERCRzJ1d1gtZzBUMHFwU1VxWEt3cEZvMGNMdXZFRndv?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-27T02:40:42Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 国家统计局",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTElLVTZ1a3RZVGpuZHJrUzhmQjBQMXJkWUVVLV90eDNVZzlOS1RZbXViTXdwUkUwMUZHM1Zka3JVM3BBeldWaG1sX3pGRTZaamgyV2pXQkp2a1RUSU1UbTNyR2l5cFZBRG9TWm5PWQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.stats.gov.cn",
+          "published_at": "2026-12-27T01:30:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "国家统计局"
+        }
+      ],
+      "id": "2026-12-27-afd41d971fa3a7dc18ed",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T03:46:27Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "first_published_at": "2026-12-27T01:30:00Z",
+      "latest_published_at": "2026-12-27T09:28:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     {
       "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 东方财富",
@@ -421,12 +661,12 @@
       "id": "2026-12-27-4555f2d553b7100d5ffa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T03:38:33Z",
       "latest_published_at": "2026-12-27T05:50:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "权威数读·观中国【12月20日-12月26日】 - 东方财富",
@@ -501,12 +741,12 @@
       "id": "2026-12-27-9e502329b8dad283c70c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:46:36Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T01:11:35Z",
       "latest_published_at": "2026-12-27T04:21:46Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 9
     },
     {
       "title": "大批日本民众集会批评自卫队乱象 反对扩军修宪 - 中国新闻网",
@@ -581,12 +821,12 @@
       "id": "2026-12-27-2f61b528d369eb7c210e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T05:29:49Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T01:01:00Z",
       "latest_published_at": "2026-12-27T03:03:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 10
     },
     {
       "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
@@ -661,103 +901,12 @@
       "id": "2026-12-27-2abfb6942b095a9078ad",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-26T23:42:00Z",
       "latest_published_at": "2026-12-27T01:16:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
-    },
-    {
-      "title": "联播 | 我国日均词元调用量超1200万亿 - 国家数据局",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ybW1LTl9RNWNJdENGZnVja0gyYlJsMS1LYVBmVm9hOWs5U3Y0d2tIRF9kdzNvWVYxdHNZRllHbllTaV96TFV3cG5Cczh6ejdvbkRoRFJJOHc2S1RKbEpfMDhEOHVfelJvN0xXcFpFYnVVUl9WLXJ3VTJ0dS1jQQ?oc=5",
-      "summary": "联播 | 我国日均词元调用量超1200万亿 国家数据局 AI算不出现实的质感｜显影2026年度回顾 财新周刊 我国日均词元调用量超1200万亿 人民日报 不到3年暴涨至12000倍！全国日均Token调用量突破1200万亿 驱动之家 当智力以词元计算——2026年值得一读的人工智能图书 搜狐网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "国家数据局",
-      "publisher_url": "https://www.nda.gov.cn",
-      "country": "CN",
-      "published_at": "2026-12-27T13:13:07Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 5,
-      "sources": [
-        "人民网财经",
-        "国家数据局",
-        "央视网"
-      ],
-      "articles": [
-        {
-          "title": "联播 | 我国日均词元调用量超1200万亿 - 国家数据局",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ybW1LTl9RNWNJdENGZnVja0gyYlJsMS1LYVBmVm9hOWs5U3Y0d2tIRF9kdzNvWVYxdHNZRllHbllTaV96TFV3cG5Cczh6ejdvbkRoRFJJOHc2S1RKbEpfMDhEOHVfelJvN0xXcFpFYnVVUl9WLXJ3VTJ0dS1jQQ?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.nda.gov.cn",
-          "published_at": "2026-12-27T13:13:07Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "国家数据局"
-        },
-        {
-          "title": "人民日报 | 我国日均词元调用量超1200万亿 - 国家数据局",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TFdHMzh3V1NvVnJyQkZFYmJRaV9QcTltTGpidEEwMG5wRm13YWZrNm93QWJ6T2E0bkFXS3VHV0lKNDZJSkJMSlZTUG1wOHNkMDNncmN1bUdfRXBHcmFLOG5PNUZnakNsRzJZS2ozX2pXTUpfVUt4MEJETmpjQQ?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.nda.gov.cn",
-          "published_at": "2026-12-27T03:15:33Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "国家数据局"
-        },
-        {
-          "title": "我国日均词元调用量超1200万亿 - 人民网财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV1R0c25kMDdvSnZ5TzhySE9qZ1VHS2V4ZW44SWoza3V2ZzdWckQxbGo3OGZUOGxhM2VXVGJ6S2kxTC1GQ2FHTnZ2dmFsU0pfVTBYSkpreXMwYVBELVR1UWlLT1Y3SDJLTjZ4dG9n?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://finance.people.com.cn",
-          "published_at": "2026-12-26T23:59:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "人民网财经"
-        },
-        {
-          "title": "我国日均词元调用量超1200万亿--经济·科技 - 人民网财经",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhYll3c1NWMXVQcW5xQUg2VmtDWG9MQXFDNGpreWlMSEtDVVdxSHlPRFJQM0NiRUFya1hrNlhDVllPcmx3QUpBS1c2MVJMa25PcUNJSHRQeXRLNDdURThYbF9fOU8zeDNmemdRTWVR?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://finance.people.com.cn",
-          "published_at": "2026-12-26T21:47:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "人民网财经"
-        },
-        {
-          "title": "我国日均词元调用量超1200万亿 - 央视网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XamdQY2ZfM3A1WEpKNHhXbGpnTzRpN3F0SUU1SHBYUWtnRnUtd2hoSjl1aDJTZTZuZFNkcjVKbjB6TU1wOFMtTEl0X1lEUWdES2pEdXFhLXhPcGhRcml2ODhJTjlJamJFUWlhcGJMdE9wVFBmUnhGUg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.cctv.com",
-          "published_at": "2026-12-26T19:09:08Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "央视网"
-        }
-      ],
-      "id": "2026-12-27-f5037b79ff1c48ac7b02",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T00:31:24Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
-      "first_published_at": "2026-12-26T19:09:08Z",
-      "latest_published_at": "2026-12-27T13:13:07Z",
-      "total_article_count": 5,
-      "total_source_count": 3,
-      "rank": 9
+      "rank": 11
     },
     {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -819,79 +968,79 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 12
     },
     {
-      "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUNBakFreE43RXhLUGhkeDZ0YlB0WmMzYnFjWU9DTmxpT1lJMHpNS3E4RmZjNVZER3ptby1hYnlwWXBYWGduQnJpTjhaWFNPZVI5MmFkd3kxME0zNnRtSHZOdi1LT21lR1BzRElzTTRCaG9uWm1nRXZFM2dBVXc1b1B3NWJNYWZ5NHI1ZEZyYnB6LXoxZnFrdnBKeGJsQ05lYUN4VDhsZmd5c25BMzRwVlF1bi1oWlhISFdmd2xJdE45SkI3cFQ1Wml0MnQ2V3NMYlZB?oc=5",
-      "summary": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds The Tennessean",
+      "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjFZVTJXaTJVZkJMTmY2aE5QcEhmOHVrNWM4Nm9WWllXTXppOFNHeVZaU2Q1Y0JqY1paN2xZZndyckFrY3ZHZHNWeUZjTlVSeDZaaHZtOXp1TEZCMDliNkxTQlhjQVVmNjRuRlBobUlLMVhBRXZmdHNwazVHMTYzMkxwVkstbDRhaExQbXVMVTFQTlVzSmRsQWJXUWpCOHpsY0ZIYXJ4bUZWVTBENkZPZkMxYzh3aFFxeTk5cC1XSmR0czhqNXFoTmgzWWFmd0NzQ25xZzBEVUJEODZaZlpYSw?oc=5",
+      "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Globe and Mail",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Tennessean",
-      "publisher_url": "https://www.tennessean.com",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
       "country": "US",
-      "published_at": "2026-12-27T16:23:03Z",
+      "published_at": "2026-12-27T16:44:22Z",
       "lang": "en",
-      "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
+      "t": "Beyond Nvidia and Amazon: 3 I'd Love to buy in 2027. - 环球邮报.",
       "source_count": 3,
       "article_count": 3,
       "sources": [
-        "The Des Moines Register",
-        "The Detroit News",
-        "The Tennessean"
+        "Nasdaq",
+        "The Globe and Mail",
+        "The Motley Fool"
       ],
       "articles": [
         {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
-          "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUNBakFreE43RXhLUGhkeDZ0YlB0WmMzYnFjWU9DTmxpT1lJMHpNS3E4RmZjNVZER3ptby1hYnlwWXBYWGduQnJpTjhaWFNPZVI5MmFkd3kxME0zNnRtSHZOdi1LT21lR1BzRElzTTRCaG9uWm1nRXZFM2dBVXc1b1B3NWJNYWZ5NHI1ZEZyYnB6LXoxZnFrdnBKeGJsQ05lYUN4VDhsZmd5c25BMzRwVlF1bi1oWlhISFdmd2xJdE45SkI3cFQ1Wml0MnQ2V3NMYlZB?oc=5",
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+          "t": "Beyond Nvidia and Amazon: 3 I'd Love to buy in 2027. - 环球邮报.",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjFZVTJXaTJVZkJMTmY2aE5QcEhmOHVrNWM4Nm9WWllXTXppOFNHeVZaU2Q1Y0JqY1paN2xZZndyckFrY3ZHZHNWeUZjTlVSeDZaaHZtOXp1TEZCMDliNkxTQlhjQVVmNjRuRlBobUlLMVhBRXZmdHNwazVHMTYzMkxwVkstbDRhaExQbXVMVTFQTlVzSmRsQWJXUWpCOHpsY0ZIYXJ4bUZWVTBENkZPZkMxYzh3aFFxeTk5cC1XSmR0czhqNXFoTmgzWWFmd0NzQ25xZzBEVUJEODZaZlpYSw?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.tennessean.com",
-          "published_at": "2026-12-27T16:23:03Z",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-27T16:44:22Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "The Tennessean"
+          "publisher": "The Globe and Mail"
         },
         {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Detroit News",
-          "t": "德国启动Scanlane发布会AI Concierge 酒店可在30秒内设置 - 底特律新闻",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFhxSDUtX0kxMXAtVFRhektjWkFoTERZSmhVWkIzNlU4WE1sNnBjLUtQY0JGSXlHTkNlRVRCM21YT2dmSTExNVF1c1MtSlBrcklHOWhKUE5BbmlJYlhUM0psSFdWMkVSdkoyQ0tQR1U5aFVndWR4VjllRHBaeDlMVElPbHk2R3BTN243LVU0MnhWTTJBX1J4T0hqYk1USUs3TThwX2tDMGQ0WkZLcXN4UFFwcGphaXJKY25IRFJoVkV1SU5HcTNDeURXbHhmUzdsRF9OTg?oc=5",
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - Nasdaq",
+          "t": "超越Nvidia和Amazon:3AI股票我爱在2027年买. - Nasdaq.",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzl5T0ZXaXR1TXpoYmZPMmRsRVVIS051enZBeUVqTHZHdDFTOHpuaUdkTlh4QjlZM09hNnp6Rkx6TTY2VENSMUwxbzZUbEFFamotVXd1ZzV4a2N2Y2pxb19EeEtBNzFpRWNwTnJ3QmVic2JxUEhJdjMwX2NEYkNURU1Dc3FyVEo2SG0wcWpB?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.detroitnews.com",
-          "published_at": "2026-12-27T16:22:03Z",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-27T16:38:00Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "The Detroit News"
+          "publisher": "Nasdaq"
         },
         {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Des Moines Register",
-          "t": "德国启动Scanlane 启动 AI Concierge 酒店可在30秒内设置 - 德摩因人登记册",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXl2UFI1TFRMcWVpSzgxTmxFbE9OdlJJUXlUZjJkb2VYRUpaNE16aXJabHhGSDlpa0FVRkJJVFJlRWRfWDR6aFB1akliT1pOdmdhN2FhRy1YTm9jeC1oR0lraHk3aU11MnI3bzZtY0ltbXprTGpWYnQ1eEYxaWRaT1VaQ3RPRFhDOHZVLWRZbEtNZ1VuUXNYekRGVDFPc3VhbXE4cVMwM3BhSVdidkFqczlZTnU3anVmWkY0WnNQdEZuR3dSbkF3SXZvaFVxck9sM01TSEVXNml3Y0li?oc=5",
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Motley Fool",
+          "t": "超越Nvidia和Amazon:3 AI股票,我爱在2027年买。",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGphYWlldkhSVHdfTi1DcVZFd21ua0V6SnB2aWxZamZVMlVLWHlQU0xrQlNSQXg3VnZvbUJYNHRtZkMzQUI4aDN3Ymw3ajVoNDdsbXhGV1kxWmN6UTFDWmg5MWZkUm1PWmRnVV8xMjF6czdVTEs4MWU1TkdxcWFwNXNYMTA1LXU2WjJwZ0NwUDM1R3c0eFVHZzFBRjZDN0xlMlh0SjR3?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.desmoinesregister.com",
-          "published_at": "2026-12-27T16:21:03Z",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-27T16:18:01Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "The Des Moines Register"
+          "publisher": "The Motley Fool"
         }
       ],
-      "id": "2026-12-28-8b00180ba15486f5b4a3",
+      "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
-      "first_published_at": "2026-12-27T16:21:03Z",
-      "latest_published_at": "2026-12-27T16:23:03Z",
+      "first_seen_at": "2026-12-27T19:16:24Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "first_published_at": "2026-12-27T16:18:01Z",
+      "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 13
     },
     {
       "title": "What is the best AI segment to invest in for 2027: chips, cloud computing, AI models, or AI apps? - MSN",
@@ -953,12 +1102,12 @@
       "id": "2026-12-27-3167b9372ad9dc19911d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T12:46:22Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T12:00:02Z",
       "latest_published_at": "2026-12-27T14:15:10Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion - Wichita Eagle",
@@ -1020,12 +1169,12 @@
       "id": "2026-12-27-e4555f3215406bdf7c9c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T14:16:25Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T13:25:00Z",
       "latest_published_at": "2026-12-27T13:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "商务部：对美两起贸易壁垒调查结论将适时公布 - 观察者网",
@@ -1087,79 +1236,12 @@
       "id": "2026-12-27-1d28fc809495a3890954",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T14:31:42Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T09:20:29Z",
       "latest_published_at": "2026-12-27T13:21:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
-    },
-    {
-      "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国日报网",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PdHEyM2djX0o4QlYwVTJiVEpvdlRiNmljOUh1cTAzZ3p2eGxUX2VuRXRob0h2ek1WX2t6blVtdHZWWGphOVhwTWp6WENwcmJFT0pTamNqS1NiZ2Nzbm5qakROalFuOFMtT2pCcEJCTjA5aUlXUFZTOXNCZw?oc=5",
-      "summary": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 中国日报网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中国日报网",
-      "publisher_url": "http://cn.chinadaily.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-27T12:29:20Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国文明网",
-        "中国日报网",
-        "人民网"
-      ],
-      "articles": [
-        {
-          "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国日报网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PdHEyM2djX0o4QlYwVTJiVEpvdlRiNmljOUh1cTAzZ3p2eGxUX2VuRXRob0h2ek1WX2t6blVtdHZWWGphOVhwTWp6WENwcmJFT0pTamNqS1NiZ2Nzbm5qakROalFuOFMtT2pCcEJCTjA5aUlXUFZTOXNCZw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://cn.chinadaily.com.cn",
-          "published_at": "2026-12-27T12:29:20Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国日报网"
-        },
-        {
-          "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iMmxWVlVySXhpNzFJQ3dYWnMxc1Y3NzFEaUxHaWlNSDlnWG9iWVpTRWNXeXdxVUFFc1Q3WTY5MWpLZFRjc08wNC1faDRCckE5T0VjY21Ud0cyejBEczljR2NEYlhueEV0Z083SXM2Z0ItZw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://politics.people.com.cn",
-          "published_at": "2026-12-27T12:06:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
-        },
-        {
-          "title": "好好学习 | 修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国文明网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0xvNk1oWGN0UlRDUExBS2x3aXNjSXFPcVFMRVI1Ym1PZkdlOHp0ckRMemdCVkFjdC1MN21yckczSEhJLUhVeHRZZHBoQkxYOW15SkdodXFsUzloMTNSdFcxM1V5WE1nQ1J6VU1yS19tZmxtSFo0dGlGTTZzeGFsbA?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.wenming.cn",
-          "published_at": "2026-12-27T01:46:16Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国文明网"
-        }
-      ],
-      "id": "2026-12-27-3e3c5815b577973988d3",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T13:16:24Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
-      "first_published_at": "2026-12-27T01:46:16Z",
-      "latest_published_at": "2026-12-27T12:29:20Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "菲律宾西达沃省附近海域发生5.5级地震 - 中国新闻网",
@@ -1221,12 +1303,12 @@
       "id": "2026-12-27-1b6d31a5713336eadc67",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:46:27Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T03:02:27Z",
       "latest_published_at": "2026-12-27T11:22:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 中华网新闻",
@@ -1288,12 +1370,12 @@
       "id": "2026-12-27-6a8f4b32fd65b23c82f2",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T14:31:42Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-26T22:47:47Z",
       "latest_published_at": "2026-12-27T07:33:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "法国雷诺因起火风险要求逾千辆电动汽车停驶--国际 - 人民网",
@@ -1355,76 +1437,9 @@
       "id": "2026-12-27-e6908a3727d9e6b54489",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:01:40Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T03:45:34Z",
       "latest_published_at": "2026-12-27T06:06:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
-    },
-    {
-      "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 上观",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NSnpzWmcwTkF5dmI5TndfcWhpZk5yUlNXbGgwZ3lGbkpyYnIzeEp0S09XYXJsWTFuSEx6ZEliSlkydHNCM1hmbEFUcDN0dFpDQ1RZMldhNmJvUQ?oc=5",
-      "summary": "2026年1—11月份全国规模以上工业企业利润增长14.8% 上观 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "上观",
-      "publisher_url": "https://www.jfdaily.com",
-      "country": "CN",
-      "published_at": "2026-12-27T05:43:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "上观",
-        "国家统计局",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 上观",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NSnpzWmcwTkF5dmI5TndfcWhpZk5yUlNXbGgwZ3lGbkpyYnIzeEp0S09XYXJsWTFuSEx6ZEliSlkydHNCM1hmbEFUcDN0dFpDQ1RZMldhNmJvUQ?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.jfdaily.com",
-          "published_at": "2026-12-27T05:43:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "上观"
-        },
-        {
-          "title": "前11个月全国规模以上工业企业利润增长14.8% - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ILURWa3UxRG0yYld3OHB0cWt5dzdQYkdXRmJGNWRlcXY0OWM1MVJ0RUs5ck5jYmVWdlZ2VWIzMXdUNWo2dml5U2g1dHJTMG4zWkNabldudERCRzJ1d1gtZzBUMHFwU1VxWEt3cEZvMGNMdXZFRndv?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-27T02:40:42Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 国家统计局",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTElLVTZ1a3RZVGpuZHJrUzhmQjBQMXJkWUVVLV90eDNVZzlOS1RZbXViTXdwUkUwMUZHM1Zka3JVM3BBeldWaG1sX3pGRTZaamgyV2pXQkp2a1RUSU1UbTNyR2l5cFZBRG9TWm5PWQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.stats.gov.cn",
-          "published_at": "2026-12-27T01:30:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "国家统计局"
-        }
-      ],
-      "id": "2026-12-27-afd41d971fa3a7dc18ed",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T03:46:27Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
-      "first_published_at": "2026-12-27T01:30:00Z",
-      "latest_published_at": "2026-12-27T05:43:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 19
@@ -1489,7 +1504,7 @@
       "id": "2026-12-27-36fd16ddd9987e7ba7aa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T02:23:18Z",
       "latest_published_at": "2026-12-27T04:59:57Z",
       "total_article_count": 3,

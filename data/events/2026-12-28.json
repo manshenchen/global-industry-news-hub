@@ -75,12 +75,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 6
     },
     "2026-12-28-8b00180ba15486f5b4a3": {
       "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
@@ -94,9 +94,10 @@
       "published_at": "2026-12-27T16:23:03Z",
       "lang": "en",
       "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Florida Today",
         "The Des Moines Register",
         "The Detroit News",
         "The Tennessean"
@@ -137,17 +138,29 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Des Moines Register"
+        },
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - Florida Today",
+          "t": "德国启动Scanlane发布会AI Concierge 酒店30秒后可以设置 - 佛罗里达今天",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUi1QNk96Wi1IT0kyN1JPRnpfbTBwSTBLUnFFRlEwLTdmdXVvcTdzeEtXbzRhbjdxakRBVFh1NnA0cGczOTNhVjVucVVNcENGX1lxeld6VmNfSjR4aUFERlNzNFlvWFlCcl81MS16V2RJN051c2xFOWotMmZxbFFENXFhTGZ1clpCUVN6bHdWbkNVQnltZmo2SERBRGxSS0wzZ3FPdHduU3lxT05CSUdwcUpuaHgtdVc1M1R4cXFIU0xyNlpPQVRfQUN0cVZMR1JhaG5KOEdB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.floridatoday.com",
+          "published_at": "2026-12-27T16:20:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Florida Today"
         }
       ],
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
-      "first_published_at": "2026-12-27T16:21:03Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "first_published_at": "2026-12-27T16:20:03Z",
       "latest_published_at": "2026-12-27T16:23:03Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 11
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 2
     },
     "2026-12-28-41b3bd8368694b2cf2c8": {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -209,13 +222,80 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 12
+    },
+    "2026-12-28-22d85eba794a4f0a39af": {
+      "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjFZVTJXaTJVZkJMTmY2aE5QcEhmOHVrNWM4Nm9WWllXTXppOFNHeVZaU2Q1Y0JqY1paN2xZZndyckFrY3ZHZHNWeUZjTlVSeDZaaHZtOXp1TEZCMDliNkxTQlhjQVVmNjRuRlBobUlLMVhBRXZmdHNwazVHMTYzMkxwVkstbDRhaExQbXVMVTFQTlVzSmRsQWJXUWpCOHpsY0ZIYXJ4bUZWVTBENkZPZkMxYzh3aFFxeTk5cC1XSmR0czhqNXFoTmgzWWFmd0NzQ25xZzBEVUJEODZaZlpYSw?oc=5",
+      "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-27T16:44:22Z",
+      "lang": "en",
+      "t": "Beyond Nvidia and Amazon: 3 I'd Love to buy in 2027. - 环球邮报.",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Nasdaq",
+        "The Globe and Mail",
+        "The Motley Fool"
+      ],
+      "articles": [
+        {
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+          "t": "Beyond Nvidia and Amazon: 3 I'd Love to buy in 2027. - 环球邮报.",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjFZVTJXaTJVZkJMTmY2aE5QcEhmOHVrNWM4Nm9WWllXTXppOFNHeVZaU2Q1Y0JqY1paN2xZZndyckFrY3ZHZHNWeUZjTlVSeDZaaHZtOXp1TEZCMDliNkxTQlhjQVVmNjRuRlBobUlLMVhBRXZmdHNwazVHMTYzMkxwVkstbDRhaExQbXVMVTFQTlVzSmRsQWJXUWpCOHpsY0ZIYXJ4bUZWVTBENkZPZkMxYzh3aFFxeTk5cC1XSmR0czhqNXFoTmgzWWFmd0NzQ25xZzBEVUJEODZaZlpYSw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-27T16:44:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - Nasdaq",
+          "t": "超越Nvidia和Amazon:3AI股票我爱在2027年买. - Nasdaq.",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzl5T0ZXaXR1TXpoYmZPMmRsRVVIS051enZBeUVqTHZHdDFTOHpuaUdkTlh4QjlZM09hNnp6Rkx6TTY2VENSMUwxbzZUbEFFamotVXd1ZzV4a2N2Y2pxb19EeEtBNzFpRWNwTnJ3QmVic2JxUEhJdjMwX2NEYkNURU1Dc3FyVEo2SG0wcWpB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-27T16:38:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Motley Fool",
+          "t": "超越Nvidia和Amazon:3 AI股票,我爱在2027年买。",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGphYWlldkhSVHdfTi1DcVZFd21ua0V6SnB2aWxZamZVMlVLWHlQU0xrQlNSQXg3VnZvbUJYNHRtZkMzQUI4aDN3Ymw3ajVoNDdsbXhGV1kxWmN6UTFDWmg5MWZkUm1PWmRnVV8xMjF6czdVTEs4MWU1TkdxcWFwNXNYMTA1LXU2WjJwZ0NwUDM1R3c0eFVHZzFBRjZDN0xlMlh0SjR3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-27T16:18:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-28-22d85eba794a4f0a39af",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T19:16:24Z",
+      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "first_published_at": "2026-12-27T16:18:01Z",
+      "latest_published_at": "2026-12-27T16:44:22Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
     }
   },
-  "updated_at": "2026-12-27T19:01:41Z"
+  "updated_at": "2026-12-27T19:16:24Z"
 }
