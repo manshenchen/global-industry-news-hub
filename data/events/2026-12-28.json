@@ -75,7 +75,7 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T22:01:42Z",
+      "last_ranked_at": "2026-12-27T22:05:17Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
@@ -83,20 +83,21 @@
       "rank": 7
     },
     "2026-12-28-8b00180ba15486f5b4a3": {
-      "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUNBakFreE43RXhLUGhkeDZ0YlB0WmMzYnFjWU9DTmxpT1lJMHpNS3E4RmZjNVZER3ptby1hYnlwWXBYWGduQnJpTjhaWFNPZVI5MmFkd3kxME0zNnRtSHZOdi1LT21lR1BzRElzTTRCaG9uWm1nRXZFM2dBVXc1b1B3NWJNYWZ5NHI1ZEZyYnB6LXoxZnFrdnBKeGJsQ05lYUN4VDhsZmd5c25BMzRwVlF1bi1oWlhISFdmd2xJdE45SkI3cFQ1Wml0MnQ2V3NMYlZB?oc=5",
-      "summary": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds The Tennessean",
+      "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - El Paso Times",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc2w5Q2RBVVRmRGhtdkxwcFpBazl1N3BZdlNBakg1a19JRDNPM01YamVfaWd4UmIzeUFxdmpvVm5HUGd2OXFTVXFONk1NdzBXVmx4X1I3MHY0Y1BobHNzQk5IcElaVHRHb25CWUl3dW5QUHJUaGlEX1V0TUgtOUVYX2xoSzBKaWpnc0dkQlNQVmdNNjVxTVZuZ3ZENzgxNkFpamhTd0paVm9xb2puQ2ZpMVlEUXl6OFhsdzFEUHpZdjJyNmJha05qMmVDLWpVbnVOQWFKYQ?oc=5",
+      "summary": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds El Paso Times",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Tennessean",
-      "publisher_url": "https://www.tennessean.com",
+      "publisher": "El Paso Times",
+      "publisher_url": "https://www.elpasotimes.com",
       "country": "US",
-      "published_at": "2026-12-27T16:23:03Z",
+      "published_at": "2026-12-27T16:28:03Z",
       "lang": "en",
-      "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "德国启动 Scanlane 启动 AI Concierge 30秒后酒店可以设置 - El Paso Times",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
+        "El Paso Times",
         "Florida Today",
         "The Columbus Dispatch",
         "The Des Moines Register",
@@ -104,6 +105,18 @@
         "The Tennessean"
       ],
       "articles": [
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - El Paso Times",
+          "t": "德国启动 Scanlane 启动 AI Concierge 30秒后酒店可以设置 - El Paso Times",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc2w5Q2RBVVRmRGhtdkxwcFpBazl1N3BZdlNBakg1a19JRDNPM01YamVfaWd4UmIzeUFxdmpvVm5HUGd2OXFTVXFONk1NdzBXVmx4X1I3MHY0Y1BobHNzQk5IcElaVHRHb25CWUl3dW5QUHJUaGlEX1V0TUgtOUVYX2xoSzBKaWpnc0dkQlNQVmdNNjVxTVZuZ3ZENzgxNkFpamhTd0paVm9xb2puQ2ZpMVlEUXl6OFhsdzFEUHpZdjJyNmJha05qMmVDLWpVbnVOQWFKYQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.elpasotimes.com",
+          "published_at": "2026-12-27T16:28:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "El Paso Times"
+        },
         {
           "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
           "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
@@ -168,11 +181,11 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T22:01:42Z",
+      "last_ranked_at": "2026-12-27T22:05:17Z",
       "first_published_at": "2026-12-27T16:13:04Z",
-      "latest_published_at": "2026-12-27T16:23:03Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
+      "latest_published_at": "2026-12-27T16:28:03Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
       "rank": 1
     },
     "2026-12-28-41b3bd8368694b2cf2c8": {
@@ -235,7 +248,7 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T22:01:42Z",
+      "last_ranked_at": "2026-12-27T22:05:17Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
@@ -302,7 +315,7 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T22:01:42Z",
+      "last_ranked_at": "2026-12-27T22:05:17Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
@@ -382,7 +395,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-27T22:01:42Z",
+      "last_ranked_at": "2026-12-27T22:05:17Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 4,
@@ -390,5 +403,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2026-12-27T22:01:42Z"
+  "updated_at": "2026-12-27T22:05:17Z"
 }
