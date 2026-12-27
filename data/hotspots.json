@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:16:31Z",
+  "updated_at": "2026-12-27T01:31:30Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -76,7 +76,7 @@
       "id": "2026-12-27-1bcf86398d066f101211",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T13:38:32Z",
       "latest_published_at": "2026-12-26T21:08:00Z",
       "total_article_count": 4,
@@ -240,7 +240,7 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-26T12:52:44Z",
       "total_article_count": 11,
@@ -416,7 +416,7 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-26T11:00:00Z",
       "total_article_count": 12,
@@ -496,7 +496,7 @@
       "id": "2026-12-26-8fc69c218b3c278dabbd",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T09:46:40Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T05:44:51Z",
       "latest_published_at": "2026-12-26T07:41:00Z",
       "total_article_count": 4,
@@ -576,7 +576,7 @@
       "id": "2026-12-26-3e3f261624ddf9091a6a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T08:46:20Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T02:17:00Z",
       "latest_published_at": "2026-12-26T02:27:14Z",
       "total_article_count": 4,
@@ -643,12 +643,79 @@
       "id": "2026-12-27-a33a56267cd6a330c4f2",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T08:59:03Z",
       "latest_published_at": "2026-12-27T01:04:41Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 6
+    },
+    {
+      "title": "防卫预算激增 日本扩军路线愈加清晰 - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KX1BIQk9pdGNFU0JibWFoOC14T3VqWmtLb2cxeDdvVGJGMDB3ampkYVpKQ01MaUl1N2JXU3htelAxQnVvd3NyYjc4ZnhoRENpVDdkM1J5aWhXUFlFRWd1cQ?oc=5",
+      "summary": "防卫预算激增 日本扩军路线愈加清晰 中国经济网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国经济网",
+      "publisher_url": "http://m.ce.cn",
+      "country": "CN",
+      "published_at": "2026-12-26T23:31:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国经济网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "防卫预算激增 日本扩军路线愈加清晰 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KX1BIQk9pdGNFU0JibWFoOC14T3VqWmtLb2cxeDdvVGJGMDB3ampkYVpKQ01MaUl1N2JXU3htelAxQnVvd3NyYjc4ZnhoRENpVDdkM1J5aWhXUFlFRWd1cQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://m.ce.cn",
+          "published_at": "2026-12-26T23:31:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国经济网"
+        },
+        {
+          "title": "防卫预算激增 日本扩军路线愈加清晰 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3hCOUZBTG00Q2Y1U080NU1yVmxhUG1OR0hpWWs1d040eElMQ1h0cEZYUlVvRkRQWW1CZEhMdWVzWFRZVGF1REc4enpDbHpCVGxYS3ZGbWVWck13QnFCWHh5RmlWZEt1TUFRUWRjeEVpUGxjdjZraGpfRTBwUmloLV8tVkFGSGNZbFhrN1JxUGxnN1F3VEJNdmRB?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-26T10:33:51Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "防卫预算激增 日本扩军路线愈加清晰 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3emltc1JVM3IwRVZUUzByYTVSQ21Qd2pmXzIxN1F6NTh6WVJJRl9ydHRDTnNEUjNKbF9WMDVFYUwyNl9QQlFrcXJwQk1qcGlUSVQ0Q2dSemtmcmthTzltVXg3SFFfZ2RpbUEwT3hHM3luMDZmN3hQOVZIc3JFQUU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-26T10:26:19Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-27-e2262ca6c35b13d41872",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T01:31:30Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
+      "first_published_at": "2026-12-26T10:26:19Z",
+      "latest_published_at": "2026-12-26T23:31:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 7
     },
     {
       "title": "２８日の天気（西日本） - 沖縄タイムス社",
@@ -710,12 +777,12 @@
       "id": "2026-12-27-b77f781d1f440625864a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T22:00:07Z",
       "latest_published_at": "2026-12-26T22:00:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag",
@@ -777,12 +844,12 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "中央气象台12月26日18时继续发布大风蓝色预警 - 21财经",
@@ -844,12 +911,12 @@
       "id": "2026-12-27-da42e66b8b48ccf0a99d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T22:46:22Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T10:08:44Z",
       "latest_published_at": "2026-12-26T13:59:53Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "微视频｜步履不停 民生为要 - 新华报业网",
@@ -911,12 +978,12 @@
       "id": "2026-12-26-446466bf44fbae04488f",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T15:46:15Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T12:07:00Z",
       "latest_published_at": "2026-12-26T12:36:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "四川泸州市泸县发生4.5级地震 - 余姚新闻网",
@@ -978,12 +1045,12 @@
       "id": "2026-12-27-394562d22f075a51410f",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T16:31:46Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T08:58:00Z",
       "latest_published_at": "2026-12-26T10:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Banks face surge in cyberattacks powered by artificial intelligence, says report - The Star",
@@ -1057,12 +1124,12 @@
       "id": "2026-12-26-c34f304ab78daf204481",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T10:31:25Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T00:39:15Z",
       "latest_published_at": "2026-12-26T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "伊朗议长：美国已无力实现军事目标 - 东方财富",
@@ -1124,12 +1191,12 @@
       "id": "2026-12-26-1b925a09b3ca74ac9854",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T13:31:22Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T06:00:11Z",
       "latest_published_at": "2026-12-26T07:53:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "民企热议八部门新政：渴望大空间，抢抓大机遇 - 东方财富",
@@ -1191,79 +1258,66 @@
       "id": "2026-12-27-bf6295b8ce17068f1b82",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T23:31:38Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T03:43:13Z",
       "latest_published_at": "2026-12-26T05:03:13Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
-      "title": "商务部回应美拟签署《2026年出口管制现代化法案》：坚决反对 中方必将坚决反制 - 中国日报网",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XcFBWa1E1OXAteUdnR19ENmdLNzRFdVpDOURDM3o1UUFwU1pTd3I1N3RORmlveWdKZGNvQVI4dW15RHRoemlzVWJqTi1pOE95ZElOdlJxaENqNGFWZlZSRlpBbHdqbXdUT0xRb2gyaVJ3OXlxVkcycHJLT0o?oc=5",
-      "summary": "商务部回应美拟签署《2026年出口管制现代化法案》：坚决反对 中方必将坚决反制 中国日报网 美芯片“卡脖子”，中国拿什么反制？专家：恐有心无力，难有底气 美国之音 靠一部出口管制法，美国拼得出“AI北约”吗？ 凤凰网 美拟签署《2026年出口管制现代化法案》 商务部：中方必将坚决反制 中国日报网 外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制 ThePaper.cn",
+      "title": "日本多地大雪致大量航班取消和列车停运--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05em5SUGQ4V0IwUUJTNm1NX0h0c2hjdW1oalhwQnJIN2tyQmNyU2I0X3ExemRiTmVGNjM1aldHRzBnUy14MHhscWh5ZjB1LUZiakVwMG85c25YNzJHQWNPRkt6MHlqVDMxXy13?oc=5",
+      "summary": "日本多地大雪致大量航班取消和列车停运--国际 人民网 我驻札幌总领馆提醒领区中国公民注意防范暴雪等恶劣天气 新浪财经 日本多地大雪致大量航班取消和列车停运 搜狐网 北海道暴雪 香港数十个旅行团在当地暂未受影响 www.hkcna.hk 日本冬季型气压分布增强 需警惕大雪影响交通 共同网",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "中国日报网",
-      "publisher_url": "https://cn.chinadaily.com.cn",
+      "publisher": "人民网",
+      "publisher_url": "http://world.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-26T01:58:43Z",
+      "published_at": "2026-12-27T01:14:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "上观",
-        "中国日报网",
-        "习近平外交思想和新时代中国外交"
+        "人民网",
+        "新蓝网"
       ],
       "articles": [
         {
-          "title": "商务部回应美拟签署《2026年出口管制现代化法案》：坚决反对 中方必将坚决反制 - 中国日报网",
+          "title": "日本多地大雪致大量航班取消和列车停运--国际 - 人民网",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XcFBWa1E1OXAteUdnR19ENmdLNzRFdVpDOURDM3o1UUFwU1pTd3I1N3RORmlveWdKZGNvQVI4dW15RHRoemlzVWJqTi1pOE95ZElOdlJxaENqNGFWZlZSRlpBbHdqbXdUT0xRb2gyaVJ3OXlxVkcycHJLT0o?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05em5SUGQ4V0IwUUJTNm1NX0h0c2hjdW1oalhwQnJIN2tyQmNyU2I0X3ExemRiTmVGNjM1aldHRzBnUy14MHhscWh5ZjB1LUZiakVwMG85c25YNzJHQWNPRkt6MHlqVDMxXy13?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "https://cn.chinadaily.com.cn",
-          "published_at": "2026-12-26T01:58:43Z",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-27T01:14:00Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
-          "publisher": "中国日报网"
+          "publisher": "人民网"
         },
         {
-          "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制 - 习近平外交思想和新时代中国外交",
+          "title": "日本多地大雪致大量航班取消和列车停运 - 新蓝网",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JS1pkVXBYNEo1LUtvUGM2N0tmY2VXQTJuYUd6YUJydnFIWFJfbDQyNlJiNjhXeDB1YlQ2TjlVdDlsR3cyZFNqU3lFSUZpRi1ZTERUZm01NXVvWWNCTi13clFnamd6R2JMbW05UXBiRFBZdUZvQmc?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://cn.chinadiplomacy.org.cn",
-          "published_at": "2026-12-26T01:37:45Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "习近平外交思想和新时代中国外交"
-        },
-        {
-          "title": "商务部回应美拟签署《2026年出口管制现代化法案》：坚决反对 中方必将坚决反制 - 上观",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81QTdFRDY2dlVMbnFCLVdjNTVUTkpMRTc2UkdNWTFPb19sNVFpb3RMcVZxYjhOS1JOZmR6VUcweENrbzZRUDJoV2FCRkhvQUJ5Zll6NjZwd05OUQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zaHp1eW5BSmpfNkluREFKeVRXT1ozeGdOOE56NEUzLVVyb2RuOFlmVmNTTHMtNWF2ZlVhUU1qLUpfdjNOcl81Rjd3VG5FTkk?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "https://www.jfdaily.com",
-          "published_at": "2026-12-26T01:25:00Z",
+          "publisher_url": "https://www.cztv.com",
+          "published_at": "2026-12-26T23:09:00Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
-          "publisher": "上观"
+          "publisher": "新蓝网"
         }
       ],
-      "id": "2026-12-26-618219c1dda004d420e0",
-      "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-26T06:16:21Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
-      "first_published_at": "2026-12-26T01:25:00Z",
-      "latest_published_at": "2026-12-26T01:58:43Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 15
+      "id": "2026-12-27-8596c5406f5741f722ee",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T01:31:30Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
+      "first_published_at": "2026-12-26T23:09:00Z",
+      "latest_published_at": "2026-12-27T01:14:00Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 16
     },
     {
       "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 新华网",
@@ -1312,12 +1366,12 @@
       "id": "2026-12-27-9a55b40c16b156d47a9e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:01:44Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T14:14:51Z",
       "latest_published_at": "2026-12-27T00:52:01Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "今年北京最后一期油车摇号结果公布 近六成指标被无车家庭摇中 - 央广网",
@@ -1366,12 +1420,12 @@
       "id": "2026-12-27-75ee51250658c3d3255a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T02:28:52Z",
       "latest_published_at": "2026-12-27T00:31:18Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "四川加力夯实农业农村现代化基础 - 中国共产党新闻网",
@@ -1420,19 +1474,19 @@
       "id": "2026-12-27-45a5f038d6bd408a8521",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T21:47:00Z",
       "latest_published_at": "2026-12-27T00:05:00Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "我国日均词元调用量超1200万亿 - 人民网财经",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV1R0c25kMDdvSnZ5TzhySE9qZ1VHS2V4ZW44SWoza3V2ZzdWckQxbGo3OGZUOGxhM2VXVGJ6S2kxTC1GQ2FHTnZ2dmFsU0pfVTBYSkpreXMwYVBELVR1UWlLT1Y3SDJLTjZ4dG9n?oc=5",
       "summary": "我国日均词元调用量超1200万亿 人民网财经 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
+      "source": "Google News 财经",
+      "category": "财经",
       "publisher": "人民网财经",
       "publisher_url": "http://finance.people.com.cn",
       "country": "CN",
@@ -1450,12 +1504,12 @@
           "title": "我国日均词元调用量超1200万亿 - 人民网财经",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV1R0c25kMDdvSnZ5TzhySE9qZ1VHS2V4ZW44SWoza3V2ZzdWckQxbGo3OGZUOGxhM2VXVGJ6S2kxTC1GQ2FHTnZ2dmFsU0pfVTBYSkpreXMwYVBELVR1UWlLT1Y3SDJLTjZ4dG9n?oc=5",
-          "source": "Google News 中文",
+          "source": "Google News 财经",
           "publisher_url": "http://finance.people.com.cn",
           "published_at": "2026-12-26T23:59:00Z",
           "lang": "zh",
           "country": "CN",
-          "category": "头条",
+          "category": "财经",
           "publisher": "人民网财经"
         },
         {
@@ -1474,63 +1528,9 @@
       "id": "2026-12-27-f5037b79ff1c48ac7b02",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T00:31:24Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
+      "last_ranked_at": "2026-12-27T01:31:30Z",
       "first_published_at": "2026-12-26T19:09:08Z",
       "latest_published_at": "2026-12-26T23:59:00Z",
-      "total_article_count": 2,
-      "total_source_count": 2,
-      "rank": 19
-    },
-    {
-      "title": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out - Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ29zM0FtaFQ5a25kQVdqTXJjUkdxbFlJOF9YTGtTbGNOTnJMUGxObjdESGJCMW4xb2VHZ25LaHNZb3p5UHJjSFdxS2h3Vm9HV1VQNE95Vld3aDhVNVNqZHVzY1FEaUZGUk9hN0J5dzBZYWFyS29PMTJmeWV5QU5KNkxTOUwyVU9fYV9QOFBFYUpUTkRrTFJZWk9Cd3ZQN0RvbDNOS1IwNUJNSjJmYWlvVlR2SWVZWmZUcVV2bGRJMkxGSmRlOGc?oc=5",
-      "summary": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out Notebookcheck",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Notebookcheck",
-      "publisher_url": "https://www.notebookcheck.net",
-      "country": "US",
-      "published_at": "2026-12-26T23:41:00Z",
-      "lang": "en",
-      "t": "新的 PlayStation 隐私政策让 Sony 列车 AI 在个人数据上, 没有选择退出 - Notebookch",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "MakeUseOf",
-        "Notebookcheck"
-      ],
-      "articles": [
-        {
-          "title": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out - Notebookcheck",
-          "t": "新的 PlayStation 隐私政策让 Sony 列车 AI 在个人数据上, 没有选择退出 - Notebookch",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ29zM0FtaFQ5a25kQVdqTXJjUkdxbFlJOF9YTGtTbGNOTnJMUGxObjdESGJCMW4xb2VHZ25LaHNZb3p5UHJjSFdxS2h3Vm9HV1VQNE95Vld3aDhVNVNqZHVzY1FEaUZGUk9hN0J5dzBZYWFyS29PMTJmeWV5QU5KNkxTOUwyVU9fYV9QOFBFYUpUTkRrTFJZWk9Cd3ZQN0RvbDNOS1IwNUJNSjJmYWlvVlR2SWVZWmZUcVV2bGRJMkxGSmRlOGc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.notebookcheck.net",
-          "published_at": "2026-12-26T23:41:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Notebookcheck"
-        },
-        {
-          "title": "Sony’s PlayStation Privacy Policy uses your personal data for AI training, with no way to opt out - MakeUseOf",
-          "t": "索尼的PlayStation隐私政策使用您的个人数据进行AI培训, 无法选择退出 - MakeUseOf",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTThWY2cxMEt1ZDFJRS1vMVJfZ3BKMDEzUExUT19fd0FTUTNFZm16bXFEVUdqQjFQUEtmakVmLUlfNXRHQWNhb2V2XzRpUEFmWkIySTcycjc5ZDdMR3N1Mk9FWXE0QVoyV2U1TnJKWVoyVTVublZSa2FkQUYwWnJBRzVtdTdqd2I5SjFGdHg1Zl9hSXdUUWJfMElYSVpnVHc2WE5XbHpqTFZLN1cxV2djQ1Rhdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.makeuseof.com",
-          "published_at": "2026-12-26T14:43:20Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "MakeUseOf"
-        }
-      ],
-      "id": "2026-12-27-41e6cc95d93d73ee5b0b",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-26T23:46:21Z",
-      "last_ranked_at": "2026-12-27T01:16:31Z",
-      "first_published_at": "2026-12-26T14:43:20Z",
-      "latest_published_at": "2026-12-26T23:41:00Z",
       "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
