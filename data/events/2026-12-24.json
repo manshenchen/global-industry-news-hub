@@ -2952,11 +2952,12 @@
       "published_at": "2026-12-26T11:00:00Z",
       "lang": "en",
       "t": "AI QQA 第一部分:人工智能历史、定义和使用-Terre Haute Tribune-Star",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "cnhinews.com",
         "Enidnews.com",
+        "newsandtribune.com",
         "Terre Haute Tribune-Star"
       ],
       "articles": [
@@ -2971,6 +2972,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Terre Haute Tribune-Star"
+        },
+        {
+          "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - newsandtribune.com",
+          "t": "AI QQA 第1部分:人工智能历史,定义和使用 - newsandtribune.com",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPLUt0STF1SUFZaXllMnlXb29fQWRvMVFmVTZ6TVNOQy1ncGpwMEF5bV9nUDRqaVhjTnZkdTV2OUdFVHZ0YzgxM0F4M2JKbDBmVFcwUnFYUGlabVBweXZBeExKQWE5T04tSzhZOE9BTkFhcXNLZHRDUFducmszbEZ0M0dSVnRZakJLV1hzN0ZhaEVPaEhFM1VHSVNnWWk2aHRKV3RkUExrdjNMMC12cG1ndVBWZUlaVkJzaFNpcGpaQ0R6a2c2SWNZMm52ZkVuM3pBaERyOHNjSXdjbjVvOWtXaG9KUmVwb2M?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.newsandtribune.com",
+          "published_at": "2026-12-26T11:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "newsandtribune.com"
         },
         {
           "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - cnhinews.com",
@@ -3096,12 +3109,12 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-27T00:31:24Z",
+      "last_ranked_at": "2026-12-27T00:46:12Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-26T11:00:00Z",
-      "total_article_count": 11,
-      "total_source_count": 10,
-      "rank": 11
+      "total_article_count": 12,
+      "total_source_count": 11,
+      "rank": 4
     },
     "2026-12-24-4a734eb1cf062bf23d00": {
       "title": "青海省人大常委会原党组成员、副主任鸟成云被查 - 珠海网",
@@ -3852,5 +3865,5 @@
       "rank": 7
     }
   },
-  "updated_at": "2026-12-27T00:31:24Z"
+  "updated_at": "2026-12-27T00:46:12Z"
 }
