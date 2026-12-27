@@ -75,7 +75,7 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "last_ranked_at": "2026-12-27T19:31:25Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
@@ -94,10 +94,11 @@
       "published_at": "2026-12-27T16:23:03Z",
       "lang": "en",
       "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Florida Today",
+        "The Columbus Dispatch",
         "The Des Moines Register",
         "The Detroit News",
         "The Tennessean"
@@ -150,17 +151,29 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Florida Today"
+        },
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Columbus Dispatch",
+          "t": "德国启动Scanlane发布会 AI Concierge 该酒店可以设置 在30秒 - 哥伦布调度",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnk2dVJzYWRwUW02c28tSlVVLWlJVUItTldkUHVrYWRaMXRjMkhGdVc2aWdaOGlTVzRNcXFaeVlRTFVfaERaV21mcGd3bDRkbzRlTENlMW5HclNyYmpuMnQ4WjVHMTNRZ3ZhQkRTakFHdkctTlFyUXNkWFJTZERhY0o2U3BReG4wTS1abjAxUTBlODVYSGFPQVl2T0NFWHI4N05VeGtfUkxxQWYtOUFLdHhld2dwaGV1Q0VtdDV5TnVYX0ZsWmcweW5GRjZvdWRD?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dispatch.com",
+          "published_at": "2026-12-27T16:13:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Columbus Dispatch"
         }
       ],
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T19:16:24Z",
-      "first_published_at": "2026-12-27T16:20:03Z",
+      "last_ranked_at": "2026-12-27T19:31:25Z",
+      "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:23:03Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 2
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 1
     },
     "2026-12-28-41b3bd8368694b2cf2c8": {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -222,12 +235,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "last_ranked_at": "2026-12-27T19:31:25Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-28-22d85eba794a4f0a39af": {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -289,13 +302,13 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T19:16:24Z",
+      "last_ranked_at": "2026-12-27T19:31:25Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     }
   },
-  "updated_at": "2026-12-27T19:16:24Z"
+  "updated_at": "2026-12-27T19:31:25Z"
 }
