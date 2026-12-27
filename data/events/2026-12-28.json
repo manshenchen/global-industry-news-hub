@@ -75,7 +75,7 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T23:31:41Z",
+      "last_ranked_at": "2026-12-27T23:46:22Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
@@ -94,11 +94,12 @@
       "published_at": "2026-12-27T16:28:03Z",
       "lang": "en",
       "t": "德国启动 Scanlane 启动 AI Concierge 30秒后酒店可以设置 - El Paso Times",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "El Paso Times",
         "Florida Today",
+        "Kitsap Sun",
         "The Columbus Dispatch",
         "The Des Moines Register",
         "The Detroit News",
@@ -154,6 +155,18 @@
           "publisher": "The Des Moines Register"
         },
         {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - Kitsap Sun",
+          "t": "德国Scanlane启动器 AI Concierge 30秒后酒店可以设置 - Kitsap Sun",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNU1wTFVkaHNZaWQ3VzdQMnMyZVRvMzJyeEFhVnlra1RRTnNDMUJGU3h6SlBQM1VlNG00ZkhOWFRHdmdyaDdlSnR0ZkgyaHlKcXNSTWg5ZFRQQnMxcmgtM1oyOHY5YUttZVRaT1M0cVQ0NnQxUXlZblJJaDRGSkpyZnItODFnNDhINFAyTGFUenB5eXlBWDQ0M3NYT1VsQ3FOQjBnMTlRdllZeGVmQ2hWM0lxWEhWbkFzVjZ4aHFlZVJURWU1RFZxdFdSbWkxSU9WUEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kitsapsun.com",
+          "published_at": "2026-12-27T16:20:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Kitsap Sun"
+        },
+        {
           "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - Florida Today",
           "t": "德国启动Scanlane发布会AI Concierge 酒店30秒后可以设置 - 佛罗里达今天",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUi1QNk96Wi1IT0kyN1JPRnpfbTBwSTBLUnFFRlEwLTdmdXVvcTdzeEtXbzRhbjdxakRBVFh1NnA0cGczOTNhVjVucVVNcENGX1lxeld6VmNfSjR4aUFERlNzNFlvWFlCcl81MS16V2RJN051c2xFOWotMmZxbFFENXFhTGZ1clpCUVN6bHdWbkNVQnltZmo2SERBRGxSS0wzZ3FPdHduU3lxT05CSUdwcUpuaHgtdVc1M1R4cXFIU0xyNlpPQVRfQUN0cVZMR1JhaG5KOEdB?oc=5",
@@ -181,12 +194,12 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T23:31:41Z",
+      "last_ranked_at": "2026-12-27T23:46:22Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 2
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 1
     },
     "2026-12-28-41b3bd8368694b2cf2c8": {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -200,9 +213,10 @@
       "published_at": "2026-12-27T18:29:20Z",
       "lang": "en",
       "t": "Bernie Sanders呼吁AI监管与中国合作-iHeart",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "106.7 Lite FM",
         "iHeart",
         "KFI AM 640",
         "Newsradio WOOD 1300 and 106.9 FM",
@@ -220,6 +234,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "iHeart"
+        },
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - 106.7 Lite FM",
+          "t": "Bernie Sanders呼吁AI监管及与中国的合作 - 106.7 Lite FM",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG11bHlBeVdpUnVBU2R5Z0NoZi1lWGtJOVh0RkpfRkhqOFNSV0ZzZElhYnF3b1VRR3lfb3hJMXF1OWhBakQ0eHZYdlp6VC12Y0tQUGVPZy1VWjNnMkg2eHZ1VFFzSl9BbktUWWM3cU5ZVHhrNG9ZOS1tMVFhTC1pQVdqcEZaeVlkSkxtaldwT1FZN2o5VW0wUGVYZjBuM2xYR0s3N2hGaWlKbzdSZGw2eQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://litefm.iheart.com",
+          "published_at": "2026-12-27T18:17:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "106.7 Lite FM"
         },
         {
           "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - WiLD 94.9",
@@ -261,12 +287,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T23:31:41Z",
+      "last_ranked_at": "2026-12-27T23:46:22Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 4
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 3
     },
     "2026-12-28-22d85eba794a4f0a39af": {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -328,7 +354,7 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T23:31:41Z",
+      "last_ranked_at": "2026-12-27T23:46:22Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
@@ -434,13 +460,148 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-27T23:31:41Z",
+      "last_ranked_at": "2026-12-27T23:46:22Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 1
+      "rank": 2
+    },
+    "2026-12-28-5e59c4aff537b0c33f4f": {
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "link": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "summary": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged suppo",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "© Zabed Hasnain Chowdhury, AFP",
+      "coverage": "world",
+      "publisher_url": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
+      "country": "FR",
+      "published_at": "2026-12-27T23:43:00Z",
+      "lang": "en",
+      "t": "总统谢赫·哈西娜(Sheikh Hasina)虽被判死刑,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "Al Jazeera English",
+        "© Zabed Hasnain Chowdhury, AFP"
+      ],
+      "articles": [
+        {
+          "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+          "t": "总统谢赫·哈西娜(Sheikh Hasina)虽被判死刑,",
+          "link": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+          "source": "France 24 English",
+          "publisher_url": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
+          "published_at": "2026-12-27T23:43:00Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "© Zabed Hasnain Chowdhury, AFP"
+        },
+        {
+          "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence - Al Jazeera",
+          "t": "为何Sheikh Hasina要返回孟加拉国,",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaS1FZ2dCRVktYXctRTZ5VF9QNDJpMjJsdVpubDZZQ2tYUGFxdVFhTXZhS2NfUHhFcjg0OGlfUUsyY0VZR3pTT3RUNDVVWGRXYmxXeTczTEFxcWF5aEI3djJWQkdTMVc5Vk5lbm1Gb2pfLU5zRFhuNjBhb1BWeENzZHR6NTg2dThLTU5SLU5fTGpYdzNjSXh2Q25oUVF4ZU1SbkxYQzY3WTlISDlYa3d1NlRkT03SAboBQVVfeXFMT3lCUUprNWtMXzN5OThyZFUzdzBpbEhOTHVTZW1EWVlOR2tyM2VQd0QzVVBRcHVtNHNTS2VwQTVwMGR3ZmJGa3Y4OWE2Q3V4amhoNXpFem1JYWR2RE43djFhNjlXWlV5RGhvbUFSLWdNbXlLS2x4TXd4ek55eWIxOVc5Wno4ZTNMQll2X3J0aEF1NmRMcFI1TFZXMHgySUFqaWF3Y1pZSWdtXzNJNDZvYXp3V3pnMzZsNVl3?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://www.aljazeera.com",
+          "published_at": "2026-12-27T07:31:48Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+          "t": "为什么Sheikh Hasina想回到孟加拉国 尽管死刑判决",
+          "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-27T07:17:03Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        }
+      ],
+      "id": "2026-12-28-5e59c4aff537b0c33f4f",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T23:46:22Z",
+      "last_ranked_at": "2026-12-27T23:46:22Z",
+      "first_published_at": "2026-12-27T07:17:03Z",
+      "latest_published_at": "2026-12-27T23:43:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
+    },
+    "2026-12-28-cb0f5605acb9506e645a": {
+      "title": "前11月规上工业企业利润同比增14.8% - 中国青年网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2VDhnUDZvcm5aZ1l1ZnF2TzlDWEVlTmpsWnEtZEsyc3hoem5qZWJrb0hkUC1SRS1jZ0NNZTBHRV9JWHlpYTN4VldQZVM4OEJoRXJ1NGlfT1daWnhBUU1ialFpT3M?oc=5",
+      "summary": "前11月规上工业企业利润同比增14.8% 中国青年网 2026年1—11月份全国规模以上工业企业利润增长14.8% 国家统计局 规上工业企业利润同比增14.8% 人民日报 国家统计局：前11月汽车制造业利润同比降28.5% 新浪财经 一财社论：当务之急是畅通经营活动流动性 搜狐网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国青年网",
+      "publisher_url": "https://news.youth.cn",
+      "country": "CN",
+      "published_at": "2026-12-27T23:06:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国青年网",
+        "人民日报",
+        "新京报"
+      ],
+      "articles": [
+        {
+          "title": "前11月规上工业企业利润同比增14.8% - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2VDhnUDZvcm5aZ1l1ZnF2TzlDWEVlTmpsWnEtZEsyc3hoem5qZWJrb0hkUC1SRS1jZ0NNZTBHRV9JWHlpYTN4VldQZVM4OEJoRXJ1NGlfT1daWnhBUU1ialFpT3M?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-27T23:06:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国青年网"
+        },
+        {
+          "title": "规上工业企业利润同比增14.8% - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iMVFudkpCUUVuV1A0Sl9SX014NlIwQ3VlVlhYSG14aWJfallsclhJaFBoalZRZzFCTXIzanZVWVhKX0FxWEh5b083d3lGWFV4OHFKUl9QOVZ5WWtDdVk4MmZORXNpWU9nZDBxRnZpR29rc01aaXhOQnZDbUZSMzA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-27T21:56:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民日报"
+        },
+        {
+          "title": "前11月规上工业企业利润同比增长14.8%，电子行业撑起大头 - 新京报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYjVjSTVQcHMtT2E2WFhPSmVZbzJ0Z2xEb19DRVBUZGY3XzZDTE1xYnA4NXBMQm1YdEo1V2F0SFNzTm82Z1NLT19YUElxX3FJUk9mN3dVUHZuYi14THpfdnV3QXY?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.bjnews.com.cn",
+          "published_at": "2026-12-27T12:02:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新京报"
+        }
+      ],
+      "id": "2026-12-28-cb0f5605acb9506e645a",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T23:46:22Z",
+      "last_ranked_at": "2026-12-27T23:46:22Z",
+      "first_published_at": "2026-12-27T12:02:00Z",
+      "latest_published_at": "2026-12-27T23:06:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
     }
   },
-  "updated_at": "2026-12-27T23:31:41Z"
+  "updated_at": "2026-12-27T23:46:22Z"
 }
