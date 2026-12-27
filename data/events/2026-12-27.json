@@ -62,12 +62,12 @@
       "id": "2026-12-27-394562d22f075a51410f",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T16:31:46Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T08:58:00Z",
       "latest_published_at": "2026-12-26T10:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-27-10a2cbbd72319ee151ed": {
       "title": "Artificial intelligence is catching hidden lung cancers in South Florida - AOL.com",
@@ -209,7 +209,7 @@
       "id": "2026-12-27-1bcf86398d066f101211",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T13:38:32Z",
       "latest_published_at": "2026-12-26T21:08:00Z",
       "total_article_count": 4,
@@ -276,12 +276,12 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 7
     },
     "2026-12-27-fbd2c60af1ae999f657b": {
       "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
@@ -680,12 +680,12 @@
       "id": "2026-12-27-da42e66b8b48ccf0a99d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T22:46:22Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T10:08:44Z",
       "latest_published_at": "2026-12-26T13:59:53Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-27-bf6295b8ce17068f1b82": {
       "title": "民企热议八部门新政：渴望大空间，抢抓大机遇 - 东方财富",
@@ -747,12 +747,12 @@
       "id": "2026-12-27-bf6295b8ce17068f1b82",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T23:31:38Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T03:43:13Z",
       "latest_published_at": "2026-12-26T05:03:13Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-27-2c83ccbe85ff004e3091": {
       "title": "以军称打死黎真主党武装总参谋长 - 中国新闻网",
@@ -929,7 +929,7 @@
       "lang": "zh",
       "t": "",
       "source_count": 2,
-      "article_count": 2,
+      "article_count": 3,
       "sources": [
         "人民网财经",
         "央视网"
@@ -942,6 +942,18 @@
           "source": "Google News 财经",
           "publisher_url": "http://finance.people.com.cn",
           "published_at": "2026-12-26T23:59:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "我国日均词元调用量超1200万亿--经济·科技 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhYll3c1NWMXVQcW5xQUg2VmtDWG9MQXFDNGpreWlMSEtDVVdxSHlPRFJQM0NiRUFya1hrNlhDVllPcmx3QUpBS1c2MVJMa25PcUNJSHRQeXRLNDdURThYbF9fOU8zeDNmemdRTWVR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-26T21:47:00Z",
           "lang": "zh",
           "country": "CN",
           "category": "财经",
@@ -963,12 +975,12 @@
       "id": "2026-12-27-f5037b79ff1c48ac7b02",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T00:31:24Z",
-      "last_ranked_at": "2026-12-27T01:31:30Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T19:09:08Z",
       "latest_published_at": "2026-12-26T23:59:00Z",
-      "total_article_count": 2,
+      "total_article_count": 3,
       "total_source_count": 2,
-      "rank": 20
+      "rank": 17
     },
     "2026-12-27-9a55b40c16b156d47a9e": {
       "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 东方财富",
@@ -1029,12 +1041,12 @@
       "id": "2026-12-27-9a55b40c16b156d47a9e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:01:44Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T14:14:51Z",
       "latest_published_at": "2026-12-27T01:23:49Z",
       "total_article_count": 3,
       "total_source_count": 2,
-      "rank": 17
+      "rank": 16
     },
     "2026-12-27-a33a56267cd6a330c4f2": {
       "title": "全球媒体聚焦 | 外媒热议：中国正掌握全球机器人竞赛的“钥匙” - 东方财富",
@@ -1096,12 +1108,12 @@
       "id": "2026-12-27-a33a56267cd6a330c4f2",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T08:59:03Z",
       "latest_published_at": "2026-12-27T01:04:41Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-27-b77f781d1f440625864a": {
       "title": "２８日の天気（西日本） - 沖縄タイムス社",
@@ -1163,12 +1175,12 @@
       "id": "2026-12-27-b77f781d1f440625864a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T22:00:07Z",
       "latest_published_at": "2026-12-26T22:00:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 6
     },
     "2026-12-27-75ee51250658c3d3255a": {
       "title": "今年北京最后一期油车摇号结果公布 近六成指标被无车家庭摇中 - 央广网",
@@ -1271,7 +1283,7 @@
       "id": "2026-12-27-45a5f038d6bd408a8521",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T01:46:36Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T21:47:00Z",
       "latest_published_at": "2026-12-27T00:05:00Z",
       "total_article_count": 2,
@@ -1351,7 +1363,7 @@
       "id": "2026-12-27-e2262ca6c35b13d41872",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:31:30Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T10:26:19Z",
       "latest_published_at": "2026-12-26T23:31:00Z",
       "total_article_count": 4,
@@ -1405,7 +1417,7 @@
       "id": "2026-12-27-8596c5406f5741f722ee",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:31:30Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-26T23:09:00Z",
       "latest_published_at": "2026-12-27T01:14:00Z",
       "total_article_count": 2,
@@ -1459,7 +1471,7 @@
       "id": "2026-12-27-9e502329b8dad283c70c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:46:36Z",
-      "last_ranked_at": "2026-12-27T02:16:18Z",
+      "last_ranked_at": "2026-12-27T02:31:35Z",
       "first_published_at": "2026-12-27T01:11:35Z",
       "latest_published_at": "2026-12-27T01:30:33Z",
       "total_article_count": 2,
@@ -1467,5 +1479,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-27T02:16:18Z"
+  "updated_at": "2026-12-27T02:31:35Z"
 }
