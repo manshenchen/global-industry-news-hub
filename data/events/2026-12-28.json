@@ -75,7 +75,7 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T20:16:14Z",
+      "last_ranked_at": "2026-12-27T20:31:41Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
@@ -168,7 +168,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T20:16:14Z",
+      "last_ranked_at": "2026-12-27T20:31:41Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:23:03Z",
       "total_article_count": 5,
@@ -235,12 +235,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T20:16:14Z",
+      "last_ranked_at": "2026-12-27T20:31:41Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 13
     },
     "2026-12-28-22d85eba794a4f0a39af": {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -302,13 +302,80 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T20:16:14Z",
+      "last_ranked_at": "2026-12-27T20:31:41Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
+    },
+    "2026-12-28-1b282961332e131d07f4": {
+      "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVl9FVlNES0ZHWnowcmcyMzFXREl0cDZrd0FESzlFZ0NwcDJGU0c4TnhmQ0ZOQ0lEdTFIeFNFb3A2T3NjSjJFSGdPWk9pSFNHZTdoMjFTNWNOVXNBT3QxMW11TW1kejFoeWZUTC1GaXo2T3NBN3VfZ2l6NEF5eEdaMjU4ODhpZDg0c1lFVGVNYlRoVVhIWWcwd0xQMERkcG1ZV1hrMmJVRlcxUFpxdFUybzhaV1ptZVItOE5yTzhTYURZb0hWMXE1elYxeGJZZ3c?oc=5",
+      "summary": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances WFAA",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WFAA",
+      "publisher_url": "https://www.wfaa.com",
+      "country": "US",
+      "published_at": "2026-12-27T19:50:38Z",
+      "lang": "en",
+      "t": "Geoffrey Hinton 警告AI的风险,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "cbs8.com",
+        "WFAA",
+        "WZZM13.com"
+      ],
+      "articles": [
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WFAA",
+          "t": "Geoffrey Hinton 警告AI的风险,",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVl9FVlNES0ZHWnowcmcyMzFXREl0cDZrd0FESzlFZ0NwcDJGU0c4TnhmQ0ZOQ0lEdTFIeFNFb3A2T3NjSjJFSGdPWk9pSFNHZTdoMjFTNWNOVXNBT3QxMW11TW1kejFoeWZUTC1GaXo2T3NBN3VfZ2l6NEF5eEdaMjU4ODhpZDg0c1lFVGVNYlRoVVhIWWcwd0xQMERkcG1ZV1hrMmJVRlcxUFpxdFUybzhaV1ptZVItOE5yTzhTYURZb0hWMXE1elYxeGJZZ3c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wfaa.com",
+          "published_at": "2026-12-27T19:50:38Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WFAA"
+        },
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WZZM13.com",
+          "t": "Geoffrey Hinton警告AI风险,",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzQyeE9UM1lnbFVjYkMzaDUzN3MxaHFnaHRRazluZzZaRkdXQUZ1Tm5sdTg0Nk02NmNGWWo3OEFDVXBvOUVlc0RZSUZ5cW43MVpET0VQbndaZE1EYzZMQWxvR3ZLZ0o4cG5xVHpzOHNzR2VHYVk1LWloMzJURFMtenpwbUJCeURsUmxLLWxEcW04N09XeDkyXzh3SkZxN1l4RllGVnZhbkJOQ1ZsUnpMX09KSlNIYXJPRElwQVdRcTZsVTFYX001NnRUdEJiTFFaUVE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wzzm13.com",
+          "published_at": "2026-12-27T19:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WZZM13.com"
+        },
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - cbs8.com",
+          "t": "Geoffrey Hinton警告AI风险,",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlF1Mzd0aGp0OF9GSTdqTnRIakJ6WUJOUjVKODVqTERpZVpsSWRkMzAwWHQwTmFiVEZFMFdFWjQwa2VDeDR1Sjkxb01jQVpqeGVnaUluRzFrVnJRbFZvSlRmTW5wWnF6dDFCNXVuQy03LXY5TDJjRmN2RWZYd0tiVU55RlFBdkhHMGRENlVtTjltdFBDdWdkU0doWlI2QXVWTmJvVDg3MllkVFc5TldSbU16Z1J2YVVKTFlQNlMxRHRlNkNvREJGNEdqWkRkWDA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cbs8.com",
+          "published_at": "2026-12-27T19:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "cbs8.com"
+        }
+      ],
+      "id": "2026-12-28-1b282961332e131d07f4",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T20:31:41Z",
+      "last_ranked_at": "2026-12-27T20:31:41Z",
+      "first_published_at": "2026-12-27T19:45:00Z",
+      "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 12
     }
   },
-  "updated_at": "2026-12-27T20:16:14Z"
+  "updated_at": "2026-12-27T20:31:41Z"
 }
