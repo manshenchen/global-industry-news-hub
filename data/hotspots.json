@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:16:25Z",
+  "updated_at": "2026-12-27T14:31:42Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -88,7 +88,7 @@
       "id": "2026-12-27-fd2dfd33d241dbd60302",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:01:54Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T04:30:13Z",
       "latest_published_at": "2026-12-27T12:56:00Z",
       "total_article_count": 5,
@@ -168,7 +168,7 @@
       "id": "2026-12-27-4555f2d553b7100d5ffa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T03:38:33Z",
       "latest_published_at": "2026-12-27T05:50:45Z",
       "total_article_count": 4,
@@ -248,7 +248,7 @@
       "id": "2026-12-27-9e502329b8dad283c70c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:46:36Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T01:11:35Z",
       "latest_published_at": "2026-12-27T04:21:46Z",
       "total_article_count": 4,
@@ -328,7 +328,7 @@
       "id": "2026-12-27-f5576f477fd802ea9ce0",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:01:32Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T01:17:54Z",
       "latest_published_at": "2026-12-27T03:11:20Z",
       "total_article_count": 4,
@@ -408,7 +408,7 @@
       "id": "2026-12-27-2f61b528d369eb7c210e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T05:29:49Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T01:01:00Z",
       "latest_published_at": "2026-12-27T03:03:27Z",
       "total_article_count": 4,
@@ -500,12 +500,92 @@
       "id": "2026-12-27-3d9290768fb5aa158458",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T02:46:37Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-26T14:10:29Z",
       "latest_published_at": "2026-12-27T01:47:51Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 6
+    },
+    {
+      "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKRmZrRVpHbFJYRi02Q2hwNWxmOHdkZVlIUmM2cFBiWldHcXU1ck1Gdl9LS1dCUVpidXotejdaaE9DQTdEckhvSUQ1eUJzWXYxX0x4SHY3OC04bVhrNXc?oc=5",
+      "summary": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 36Kr 高盛：今年存储芯片价格暴涨300%，预计2028年转跌 ThePaper.cn AI通胀来袭，高盛预警：明年消费电子还要涨价 内存是主要推手 凤凰网 等等党要失望了！手机电脑还要涨价 AI需求推高存储芯片价格 中华网新闻 存储芯片冰火两重天：别等硬件降价，先记录雪山的风|高盛|存储芯片|NAND|HBM|AI 服务器_新浪新闻 新浪网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "36Kr",
+      "publisher_url": "https://www.36kr.com",
+      "country": "CN",
+      "published_at": "2026-12-27T01:16:04Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "36Kr",
+        "ThePaper.cn",
+        "京报网",
+        "新京报"
+      ],
+      "articles": [
+        {
+          "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKRmZrRVpHbFJYRi02Q2hwNWxmOHdkZVlIUmM2cFBiWldHcXU1ck1Gdl9LS1dCUVpidXotejdaaE9DQTdEckhvSUQ1eUJzWXYxX0x4SHY3OC04bVhrNXc?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.36kr.com",
+          "published_at": "2026-12-27T01:16:04Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "36Kr"
+        },
+        {
+          "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 京报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBia2RITGxQYThFV0tDZ0NnSGk3TXFucy1NcURySzdRUS1scDI1YzJxR1pRZUpmZy0tanBwWERaOTRhaERYdXZLTjBBcDI5TG5TWlRMdFV3MG5OaTBUcXNLcDQ1eEptYUZDeFlwNGZSTTFYQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://xinwen.bjd.com.cn",
+          "published_at": "2026-12-27T00:28:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "京报网"
+        },
+        {
+          "title": "高盛：今年存储芯片价格已暴涨300% 预计2028年转跌 - 新京报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOMGM1WWFYbGFsc3J1R2lYeV9HRGxoRlFLc2hWZ0EtRkhMV004cURoS2NjY0pES2JEdTZXMzZJUURFTm01ZW4zZkpGTjFyNkZYZzdCT2VNQ1pmVGw2Nmp5TFowWmw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.bjnews.com.cn",
+          "published_at": "2026-12-27T00:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新京报"
+        },
+        {
+          "title": "高盛：今年存储芯片价格暴涨300%，预计2028年转跌 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44X2FsOXlSM3lETEQtLUQtVTZsQVZzeTVRb1Y4aDVRS3hfWENVRUJCQURmaDVLRkc1MUpHVWdUaEdUYy1FNzhvWUVOVjZrYUs1bFU3Rm56UGRMY2Y1RVFTUA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-26T23:42:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-27-2abfb6942b095a9078ad",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T09:16:22Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
+      "first_published_at": "2026-12-26T23:42:00Z",
+      "latest_published_at": "2026-12-27T01:16:04Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     {
       "title": "联播 | 我国日均词元调用量超1200万亿 - 国家数据局",
@@ -579,12 +659,79 @@
       "id": "2026-12-27-f5037b79ff1c48ac7b02",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T00:31:24Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-26T19:09:08Z",
       "latest_published_at": "2026-12-27T13:13:07Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 7
+      "rank": 8
+    },
+    {
+      "title": "商务部：对美两起贸易壁垒调查结论将适时公布 - 观察者网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vblZudWpYZkNjUVZONmdVVU00ZXkzaEJoc0lRU0F5MjE4V3pXdHRobGpfWDdZQXh2WGZjTkg3VXVaVG5HSFRYRlpwbE9CWUZfS1J2M0RQOElTLWtlYlhuNURySThMZU1NN3VtZkpsMHljdTQ?oc=5",
+      "summary": "商务部：对美两起贸易壁垒调查结论将适时公布 观察者网 中国完成对美两起贸易壁垒调查 将适时公布结论 联合早报 商务部新闻发言人：商务部于今年3月27日宣布对等发起两起贸易壁垒调查，并于9月27日延期3 富途牛牛 商务部：将适时公布针对美国两宗贸易壁垒调查的最终结论 香港電台 中方对美两起贸易壁垒调查已得出最终结论 将适时公布 www.hkcna.hk",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "观察者网",
+      "publisher_url": "https://www.guancha.cn",
+      "country": "CN",
+      "published_at": "2026-12-27T13:21:26Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "新华网",
+        "联合早报",
+        "观察者网"
+      ],
+      "articles": [
+        {
+          "title": "商务部：对美两起贸易壁垒调查结论将适时公布 - 观察者网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vblZudWpYZkNjUVZONmdVVU00ZXkzaEJoc0lRU0F5MjE4V3pXdHRobGpfWDdZQXh2WGZjTkg3VXVaVG5HSFRYRlpwbE9CWUZfS1J2M0RQOElTLWtlYlhuNURySThMZU1NN3VtZkpsMHljdTQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.guancha.cn",
+          "published_at": "2026-12-27T13:21:26Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "观察者网"
+        },
+        {
+          "title": "商务部：对美两起贸易壁垒调查已完成 将适时公布结论 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMkRhcHRMMlhramNySTJ1aEY5RGxhRE5jaVQxTm92ZFZKUGIySEFOc2hMMy1qcnhudTkwdlNUQ0V2Sk1DZUVtYVBSay1GejZZQjJiaU53OWtVMU55aXlaQWUxOFhQTGxUZmQ4VGVPVmZseWNKWHVJTHQ2NkI5ZGc?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-27T11:10:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "中国完成对美两起贸易壁垒调查 将适时公布结论 - 联合早报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56NmtHX0tPTlJIckRiV2VIY20wYkFyQ3FabW1OZVRid1k2RWRHVXVDTEYzTFVZSW5vUFk3dnB4eGtFTTNuakJfb0l5V21CODVnZXhhWS1wdlFBSTc3a3ZId2FtblhPVFl6QTBz?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.zaobao.com.sg",
+          "published_at": "2026-12-27T09:20:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "联合早报"
+        }
+      ],
+      "id": "2026-12-27-1d28fc809495a3890954",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T14:31:42Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
+      "first_published_at": "2026-12-27T09:20:29Z",
+      "latest_published_at": "2026-12-27T13:21:26Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 9
     },
     {
       "title": "菲律宾西达沃省附近海域发生5.5级地震 - 中国新闻网",
@@ -646,12 +793,79 @@
       "id": "2026-12-27-1b6d31a5713336eadc67",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:46:27Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T03:02:27Z",
       "latest_published_at": "2026-12-27T11:22:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 10
+    },
+    {
+      "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 中华网新闻",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yblZfdGRRampNZzRPb3FtMTJSWUxILWFLODM0ejJjQTh6bzF4b0ttVGp5Q1FwUllURUp4NDQ0ZnlDbm03QjlKT1lHZ2M1dzU0RGtCYU1kTkdRQWpwU3dHWkNUUEsteWdLdVA3aHUzOThMdw?oc=5",
+      "summary": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 中华网新闻 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华网新闻",
+      "publisher_url": "https://news.china.com",
+      "country": "CN",
+      "published_at": "2026-12-27T07:33:04Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中华网新闻",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 中华网新闻",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yblZfdGRRampNZzRPb3FtMTJSWUxILWFLODM0ejJjQTh6bzF4b0ttVGp5Q1FwUllURUp4NDQ0ZnlDbm03QjlKT1lHZ2M1dzU0RGtCYU1kTkdRQWpwU3dHWkNUUEsteWdLdVA3aHUzOThMdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.china.com",
+          "published_at": "2026-12-27T07:33:04Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中华网新闻"
+        },
+        {
+          "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQelRoVlB2dHZnMm9SbkZKbkFYZS1MeENyLXFfUjMtemZSazdQYWViR3BPMlh4ZldSTWVVZnpnemo2WTFqekMxRmt3OVktQ1UtRkczVXhiVnhLVHhJanUzaHlKYW9QcFFzc3VnUlBmTTljc1haRk90R2k1ZGc0aXlCd2dTb1pQWUM5YkxSTXVxM2Jkdzg4enFTN0NB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-26T22:55:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84dW4yYkhtdldEUnNwZmx5TlgtaGp5bVZoLTU4cjZZendDZ2tmUFVWcXRReWpaTWR6dlRlV3R6RHJrQmhsVXhZenF1UmpTRXNQTml6V0JabmtYN1o4MVRGNjFUS1ZMcmVjdkRuSDhCcXhHM3J0LWVWN0ZzVXdYbk0?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-26T22:47:47Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-27-6a8f4b32fd65b23c82f2",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T14:31:42Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
+      "first_published_at": "2026-12-26T22:47:47Z",
+      "latest_published_at": "2026-12-27T07:33:04Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     },
     {
       "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 上观",
@@ -713,12 +927,12 @@
       "id": "2026-12-27-afd41d971fa3a7dc18ed",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:46:27Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T01:30:00Z",
       "latest_published_at": "2026-12-27T05:43:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 12
     },
     {
       "title": "多项政策“组合拳”持续推动场景培育开放 激发民营企业创新活力 - 搜狐网",
@@ -780,12 +994,12 @@
       "id": "2026-12-27-36fd16ddd9987e7ba7aa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T02:23:18Z",
       "latest_published_at": "2026-12-27T04:59:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 13
     },
     {
       "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 东方财富",
@@ -859,91 +1073,12 @@
       "id": "2026-12-27-9a55b40c16b156d47a9e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:01:44Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-26T14:14:51Z",
       "latest_published_at": "2026-12-27T01:23:49Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 11
-    },
-    {
-      "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKRmZrRVpHbFJYRi02Q2hwNWxmOHdkZVlIUmM2cFBiWldHcXU1ck1Gdl9LS1dCUVpidXotejdaaE9DQTdEckhvSUQ1eUJzWXYxX0x4SHY3OC04bVhrNXc?oc=5",
-      "summary": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 36Kr 高盛：今年存储芯片价格暴涨300%，预计2028年转跌 ThePaper.cn AI通胀来袭，高盛预警：明年消费电子还要涨价 内存是主要推手 凤凰网 等等党要失望了！手机电脑还要涨价 AI需求推高存储芯片价格 中华网新闻 存储芯片冰火两重天：别等硬件降价，先记录雪山的风|高盛|存储芯片|NAND|HBM|AI 服务器_新浪新闻 新浪网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "36Kr",
-      "publisher_url": "https://www.36kr.com",
-      "country": "CN",
-      "published_at": "2026-12-27T01:16:04Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "36Kr",
-        "京报网",
-        "新京报"
-      ],
-      "articles": [
-        {
-          "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKRmZrRVpHbFJYRi02Q2hwNWxmOHdkZVlIUmM2cFBiWldHcXU1ck1Gdl9LS1dCUVpidXotejdaaE9DQTdEckhvSUQ1eUJzWXYxX0x4SHY3OC04bVhrNXc?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.36kr.com",
-          "published_at": "2026-12-27T01:16:04Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "36Kr"
-        },
-        {
-          "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 京报网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBia2RITGxQYThFV0tDZ0NnSGk3TXFucy1NcURySzdRUS1scDI1YzJxR1pRZUpmZy0tanBwWERaOTRhaERYdXZLTjBBcDI5TG5TWlRMdFV3MG5OaTBUcXNLcDQ1eEptYUZDeFlwNGZSTTFYQQ?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://xinwen.bjd.com.cn",
-          "published_at": "2026-12-27T00:28:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "京报网"
-        },
-        {
-          "title": "高盛：今年存储芯片价格已暴涨300% 预计2028年转跌 - 新京报",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOMGM1WWFYbGFsc3J1R2lYeV9HRGxoRlFLc2hWZ0EtRkhMV004cURoS2NjY0pES2JEdTZXMzZJUURFTm01ZW4zZkpGTjFyNkZYZzdCT2VNQ1pmVGw2Nmp5TFowWmw?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.bjnews.com.cn",
-          "published_at": "2026-12-27T00:17:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新京报"
-        },
-        {
-          "title": "高盛：今年存储芯片价格暴涨300%，预计2028年转跌 - ThePaper.cn",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44X2FsOXlSM3lETEQtLUQtVTZsQVZzeTVRb1Y4aDVRS3hfWENVRUJCQURmaDVLRkc1MUpHVWdUaEdUYy1FNzhvWUVOVjZrYUs1bFU3Rm56UGRMY2Y1RVFTUA?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.thepaper.cn",
-          "published_at": "2026-12-26T23:42:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "ThePaper.cn"
-        }
-      ],
-      "id": "2026-12-27-2abfb6942b095a9078ad",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
-      "first_published_at": "2026-12-26T23:42:00Z",
-      "latest_published_at": "2026-12-27T01:16:04Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "北京地铁22号线试运行 轨道跨域互通如何推动“同城一体”发展 - 新京报",
@@ -1005,12 +1140,12 @@
       "id": "2026-12-27-cef22548183e4fe3717a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T02:46:37Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-26T22:48:00Z",
       "latest_published_at": "2026-12-26T23:51:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "２８日の天気（西日本） - 沖縄タイムス社",
@@ -1072,12 +1207,12 @@
       "id": "2026-12-27-b77f781d1f440625864a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-26T22:00:07Z",
       "latest_published_at": "2026-12-26T22:00:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 16
     },
     {
       "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag",
@@ -1139,78 +1274,12 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
-    },
-    {
-      "title": "エースが決め切ったアストン・ヴィラ、田中碧フル出場のリーズを撃破し3連勝！ 鈴木彩艶は3試合連続クリーンシート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvaENYVEtBbUY4NVUyVHI3cnpuWGFHWUR6MXBaV2g4OUNyMVhmVVIxdmswVGRWWFpITlVKWmN6VGNVazl3cldTX1JYRW9MMG5qaE5sOFlkY0ltcndRRktCcUd2MGVKVVlIcWFwWDBFa05BWXVUUDlraXhrOE5TeUE?oc=5",
-      "summary": "エースが決め切ったアストン・ヴィラ、田中碧フル出場のリーズを撃破し3連勝！ 鈴木彩艶は3試合連続クリーンシート Yahoo!ニュース 鈴木彩艶がプレミア３試合連続のクリーンシートを達成！ アストン・ビラは田中碧が先発のリーズに２－０快勝、リーグ戦３連勝 Yahoo!ニュース 【12月26日】アストン・ヴィラvsリーズ・ユナイテッドのテレビ放送・ネット配信予定・視聴方法｜プレミアリーグ第17節 DAZN 鈴木彩艶が3戦連続完封！田中碧との日本人対決を制し、アストン・ヴィラ13戦連続無敗【プレミアリーグ】 TBS NEWS DIG アストン・ビラ鈴木彩艶が3",
-      "source": "Google News 日本",
-      "category": "头条",
-      "publisher": "Yahoo!ニュース",
-      "publisher_url": "https://news.yahoo.co.jp",
-      "country": "JP",
-      "published_at": "2026-12-26T14:33:00Z",
-      "lang": "ja",
-      "t": "阿斯顿·维拉(Aston Villa),ACE决定击败田中全场出场的利兹人! 铃木佐月是三连冠连续清场-雅虎! 新闻",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "Yahoo!ニュース",
-        "ゲキサカ"
-      ],
-      "articles": [
-        {
-          "title": "エースが決め切ったアストン・ヴィラ、田中碧フル出場のリーズを撃破し3連勝！ 鈴木彩艶は3試合連続クリーンシート - Yahoo!ニュース",
-          "t": "阿斯顿·维拉(Aston Villa),ACE决定击败田中全场出场的利兹人! 铃木佐月是三连冠连续清场-雅虎! 新闻",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvaENYVEtBbUY4NVUyVHI3cnpuWGFHWUR6MXBaV2g4OUNyMVhmVVIxdmswVGRWWFpITlVKWmN6VGNVazl3cldTX1JYRW9MMG5qaE5sOFlkY0ltcndRRktCcUd2MGVKVVlIcWFwWDBFa05BWXVUUDlraXhrOE5TeUE?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://news.yahoo.co.jp",
-          "published_at": "2026-12-26T14:33:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "Yahoo!ニュース"
-        },
-        {
-          "title": "アストン・ビラ鈴木彩艶が3試合連続クリーンシート!! リーズは田中碧が今季プレミア初フル出場も黒星（ゲキサカ） - Yahoo!ニュース",
-          "t": "Aston Shinsaibashi铃木连续3个干净的席位! Reeds是田中秋草的总理第一全程黑星-雅虎新闻!",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YWDhwWEdMQ3RXQWVqU0o4WjA0OWkyUVJzOGEwSU1wYmRqTGdlQXpwWERWWk1YQTAtTHpIUVBMZzltYk5MQVlDeGlyN1Q1eDk2Q1hUaDJkbWVlaTVrb2h3Q2tXV1JNaUZ3dUdMWVNtc0hGT1N3VkVkT20wSWhJZVU?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://news.yahoo.co.jp",
-          "published_at": "2026-12-26T14:22:01Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "Yahoo!ニュース"
-        },
-        {
-          "title": "アストン・ビラ鈴木彩艶が3試合連続クリーンシート!! リーズは田中碧が今季プレミア初フル出場も黒星 - ゲキサカ",
-          "t": "Aston Shinsaibashi Suzuki Ayaku是三连冠的连续清洁布!! 利兹是本季田中秋郎 首届全明星-GEKI SAKA",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EQTFOU3VwYnFEUDExLTB4N3ZYV2tQRE9ybXhKb0ZYckw1OXBHWXlZUDVWLVhqcHZhd29RdUFmZlN2cjNPT2ROMDJna2JKNnhtLWlFNXYwSURqNEtNN3duZzNiMy1lRGw5Zmg0?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://web.gekisaka.jp",
-          "published_at": "2026-12-26T14:22:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "ゲキサカ"
-        }
-      ],
-      "id": "2026-12-27-7754f1b3577e1763f421",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T06:01:38Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
-      "first_published_at": "2026-12-26T14:22:00Z",
-      "latest_published_at": "2026-12-26T14:33:00Z",
-      "total_article_count": 3,
-      "total_source_count": 2,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Hezbollah commander killed near Beirut",
@@ -1284,12 +1353,12 @@
       "id": "2026-12-27-86f8eaeee306e3a494ac",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T07:46:15Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T05:40:00Z",
       "latest_published_at": "2026-12-27T13:36:18Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion - Wichita Eagle",
@@ -1338,12 +1407,12 @@
       "id": "2026-12-27-e4555f3215406bdf7c9c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T14:16:25Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T13:25:00Z",
       "latest_published_at": "2026-12-27T13:25:00Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - Yahoo Finance",
@@ -1392,89 +1461,11 @@
       "id": "2026-12-27-b11a3e025bd07ea194b4",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:46:30Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
+      "last_ranked_at": "2026-12-27T14:31:42Z",
       "first_published_at": "2026-12-27T13:02:01Z",
       "latest_published_at": "2026-12-27T13:22:01Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 19
-    },
-    {
-      "title": "SK hynix launches mass production of 32GB HBM4E memory - UkrMedia News",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PeW9UX0dodW9HcGtWdXpGQlI2b2Q0SWFjNUxrMFI5ZWUyUWhDM3k1R0hhMDVBclVvLWkwM2cwVGhrVTFZWVlOZ21keGU4NHNMcUJ6Qmx3cjF4eTAtdGVCZWV2TzVGYkpzVExhMHNDaFpqWnUyVHMtZzhBMTNDVU0?oc=5",
-      "summary": "SK hynix launches mass production of 32GB HBM4E memory UkrMedia News",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "UkrMedia News",
-      "publisher_url": "https://ukrmedia.news",
-      "country": "US",
-      "published_at": "2026-12-27T12:39:50Z",
-      "lang": "en",
-      "t": "SK hynix 启动32GB HBM4E内存的大规模出品 - UkrMedia News",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "UkrMedia News",
-        "Unite.AI"
-      ],
-      "articles": [
-        {
-          "title": "SK hynix launches mass production of 32GB HBM4E memory - UkrMedia News",
-          "t": "SK hynix 启动32GB HBM4E内存的大规模出品 - UkrMedia News",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PeW9UX0dodW9HcGtWdXpGQlI2b2Q0SWFjNUxrMFI5ZWUyUWhDM3k1R0hhMDVBclVvLWkwM2cwVGhrVTFZWVlOZ21keGU4NHNMcUJ6Qmx3cjF4eTAtdGVCZWV2TzVGYkpzVExhMHNDaFpqWnUyVHMtZzhBMTNDVU0?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://ukrmedia.news",
-          "published_at": "2026-12-27T12:39:50Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "UkrMedia News"
-        },
-        {
-          "title": "SK Hynix Starts Early Mass Production of 32GB HBM4E for AI Systems - Unite.AI",
-          "t": "SK Hynix为AI系统启动32GB HBM4E早期质量生产 - Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdmpzRGhsVDNuVlJDU0xKcWlMTXlIdGM2UzRmQlZXdFQ4V3RKc3FGdkdXc2N4RlcxRjFTeWk2ZEkwMDJ1S0p4bjVGZm1KTi10bWxTNkNDd0FwcXdrZUlvcVJoRFRRcWZkN0NIV3hyX25HbTVqblBYOEV6YVdFYUNKcXN3dUR6Ny1WdnhDRGtNeG82Zw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.unite.ai",
-          "published_at": "2026-12-27T09:30:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Unite.AI"
-        },
-        {
-          "title": "SK hynix starts HBM4E mass production early in race with Samsung - The Korea Herald",
-          "t": "SK hynix与三星比赛初期开始HBM4E大规模生产 - 韩国先驱报.",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nNTBjNVNTa296NkdCUU1uYWxITDltMVhkeG02NkZ4SHJkVlpzeG5hZFR5X1EwVzhFRjBIM3Jpa2RBM0RFc0FxMHhhQkdvVm1QV2NjaEhlRQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.koreaherald.com",
-          "published_at": "2026-12-27T05:29:04Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Korea Herald"
-        },
-        {
-          "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry - Bloomberg.com",
-          "t": "SK Hynix 启动 HBM4E Early Amid Samsung Rivalry 的质量输出 - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnozbmtRTkRKZ1I4YXE2bTVtNlU4Yi1xal9mV2drSFpqYkhxSVdud1BDb3dFQnFhQjN3ejR6OUo2OTRnNmtKRjZQaEt2WE9rRnN3a2JDNmkzS0RQZVdSbW9BbGFFYk9qSThDSDJ4cjVMSVZLQmg1TTFUSDdtLWRfT1ZpZVpDTXkydlFvd2gxSTdMUDUyckhLS2wzVzdCazVzT0ZPa3lMcXh4aTRxSVR0TDJZU28?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.bloomberg.com",
-          "published_at": "2026-12-27T02:16:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bloomberg.com"
-        }
-      ],
-      "id": "2026-12-27-b02ff32699e4eeff3d9d",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T08:16:17Z",
-      "last_ranked_at": "2026-12-27T14:16:25Z",
-      "first_published_at": "2026-12-27T02:16:00Z",
-      "latest_published_at": "2026-12-27T12:39:50Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
       "rank": 20
     }
   ]
