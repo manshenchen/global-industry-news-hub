@@ -885,7 +885,7 @@
       "id": "2026-12-26-89798c2838c1aeec982a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-25T23:46:21Z",
-      "last_ranked_at": "2026-12-27T01:46:36Z",
+      "last_ranked_at": "2026-12-27T02:01:42Z",
       "first_published_at": "2026-12-25T13:32:45Z",
       "latest_published_at": "2026-12-26T12:52:44Z",
       "total_article_count": 11,
@@ -1772,7 +1772,7 @@
       "id": "2026-12-26-3e3f261624ddf9091a6a",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T08:46:20Z",
-      "last_ranked_at": "2026-12-27T01:46:36Z",
+      "last_ranked_at": "2026-12-27T02:01:42Z",
       "first_published_at": "2026-12-26T02:17:00Z",
       "latest_published_at": "2026-12-26T02:27:14Z",
       "total_article_count": 4,
@@ -1780,26 +1780,39 @@
       "rank": 5
     },
     "2026-12-26-8fc69c218b3c278dabbd": {
-      "title": "2026年我国人形机器人出货量占全球九成以上 - 新蓝网",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wQkxLZFhTV2kzczM3R3pjOWh0aXkyVXFCdkFhYzFkR1JEMlJxM2RIZEFRVUd3NkFfNjlxWTJySXJ4dXplRzNSNklhOFd3RFE?oc=5",
-      "summary": "2026年我国人形机器人出货量占全球九成以上 新蓝网 今年我国人形机器人出货量占全球九成以上 ThePaper.cn 机器人进厂实训，考勤看成功率和节拍 汽车之家 日本智库实探深圳机器人产业链：一小时车程内配套齐全 搜狐网 人形机器人概念涨势扩大 同花顺财经",
+      "title": "2026年我国人形机器人出货量占全球九成以上 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4cG1TOUd2SXgzWTBzMlhwa19YOEJ0NzEwR09Pa3RjYXlyZy1xRkhyMmVBOU1XMnNGaXlTYUw5VjVoUTJoV211dlhlQmVmcnNyMTFMaXFqUWJUVHpBbTd2TzUtRFNDeFNmMmhIZW5aamJ5NDBGbWMyZ2NjcE1tdw?oc=5",
+      "summary": "2026年我国人形机器人出货量占全球九成以上 新华网 日本智库实探深圳：造机器人，一小时车程找齐配套 观察者网 机器人进厂实训，考勤看成功率和节拍 汽车之家 人形机器人有了全国标准化技术组织 光明网 人形机器人概念涨势扩大 同花顺财经",
       "source": "Google News 财经",
       "category": "财经",
-      "publisher": "新蓝网",
-      "publisher_url": "https://www.cztv.com",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
       "country": "CN",
-      "published_at": "2026-12-26T07:41:00Z",
+      "published_at": "2026-12-27T01:35:03Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "IT之家",
         "ThePaper.cn",
         "东方财富",
+        "新华网",
         "新蓝网"
       ],
       "articles": [
+        {
+          "title": "2026年我国人形机器人出货量占全球九成以上 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4cG1TOUd2SXgzWTBzMlhwa19YOEJ0NzEwR09Pa3RjYXlyZy1xRkhyMmVBOU1XMnNGaXlTYUw5VjVoUTJoV211dlhlQmVmcnNyMTFMaXFqUWJUVHpBbTd2TzUtRFNDeFNmMmhIZW5aamJ5NDBGbWMyZ2NjcE1tdw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-27T01:35:03Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        },
         {
           "title": "2026年我国人形机器人出货量占全球九成以上 - 新蓝网",
           "t": "",
@@ -1852,12 +1865,12 @@
       "id": "2026-12-26-8fc69c218b3c278dabbd",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T09:46:40Z",
-      "last_ranked_at": "2026-12-27T01:46:36Z",
+      "last_ranked_at": "2026-12-27T02:01:42Z",
       "first_published_at": "2026-12-26T05:44:51Z",
-      "latest_published_at": "2026-12-26T07:41:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 4
+      "latest_published_at": "2026-12-27T01:35:03Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 1
     },
     "2026-12-26-c34f304ab78daf204481": {
       "title": "Banks face surge in cyberattacks powered by artificial intelligence, says report - The Star",
@@ -1931,12 +1944,12 @@
       "id": "2026-12-26-c34f304ab78daf204481",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T10:31:25Z",
-      "last_ranked_at": "2026-12-27T01:46:36Z",
+      "last_ranked_at": "2026-12-27T02:01:42Z",
       "first_published_at": "2026-12-26T00:39:15Z",
       "latest_published_at": "2026-12-26T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-26-7326e4c126791894800d": {
       "title": "Jens Spahn: Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück - DIE ZEIT",
@@ -2065,12 +2078,12 @@
       "id": "2026-12-26-781d20324331d9d60142",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T13:31:22Z",
-      "last_ranked_at": "2026-12-27T01:01:44Z",
+      "last_ranked_at": "2026-12-27T02:01:42Z",
       "first_published_at": "2026-12-26T09:27:39Z",
       "latest_published_at": "2026-12-26T10:31:17Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 12
     },
     "2026-12-26-1b925a09b3ca74ac9854": {
       "title": "伊朗议长：美国已无力实现军事目标 - 东方财富",
@@ -2132,12 +2145,12 @@
       "id": "2026-12-26-1b925a09b3ca74ac9854",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T13:31:22Z",
-      "last_ranked_at": "2026-12-27T01:46:36Z",
+      "last_ranked_at": "2026-12-27T02:01:42Z",
       "first_published_at": "2026-12-26T06:00:11Z",
       "latest_published_at": "2026-12-26T07:53:54Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-26-43f1746bf9c68aa5c090": {
       "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
@@ -2266,7 +2279,7 @@
       "id": "2026-12-26-446466bf44fbae04488f",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T15:46:15Z",
-      "last_ranked_at": "2026-12-27T01:46:36Z",
+      "last_ranked_at": "2026-12-27T02:01:42Z",
       "first_published_at": "2026-12-26T12:07:00Z",
       "latest_published_at": "2026-12-26T12:36:00Z",
       "total_article_count": 3,
@@ -2274,5 +2287,5 @@
       "rank": 11
     }
   },
-  "updated_at": "2026-12-27T01:46:36Z"
+  "updated_at": "2026-12-27T02:01:42Z"
 }
