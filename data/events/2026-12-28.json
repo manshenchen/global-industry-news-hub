@@ -75,7 +75,7 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T18:46:36Z",
+      "last_ranked_at": "2026-12-27T19:01:41Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
@@ -142,13 +142,80 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T18:46:36Z",
+      "last_ranked_at": "2026-12-27T19:01:41Z",
       "first_published_at": "2026-12-27T16:21:03Z",
       "latest_published_at": "2026-12-27T16:23:03Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
+    },
+    "2026-12-28-41b3bd8368694b2cf2c8": {
+      "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkdWMHRXWV9peW5jeEdGVjlRZ2JERWJ6QWp2MUZXcXlEbWF2VXZnWDVyTGtKbi1YSHJCMzJBVnJSanRob1NhSXFQUXNLVkdTaERUSXdVX2xzalI0MjBMd0VUdU5XcHBwb2FubFlNVWE1ODVRTGExQ3J1dkxsYnUyV2xCVzY1ZEVHS1BkQ1o4eW02VG5OTWFKbkphajRFamFHd3pmNktwRUhfMWVV0gG0AUFVX3lxTE9QcW5vemxYTG5sa0t6cjhXWGZISGFpWVduTnZEdnJjTDNPZDRKQ1BVanlwSlFrQnlUd3hWXzAyLWhfRGg4bXFmR252T0RTaEVmU1NNckFRaDVEOEMzN3lwcDZyZFB3aTJhUGhtWXhnQmJaZjVNNWxOTi1XWEpvQzNfUEhCZ1ZZcnV3MEtPV0FYVmpTbXlwN3p6aWFSWTdKOVdJS1V0MFptV0RPdHltT0RCSXNfRg?oc=5",
+      "summary": "Bernie Sanders Calls For AI Regulation And Cooperation With China iHeart",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "iHeart",
+      "publisher_url": "https://www.iheart.com",
+      "country": "US",
+      "published_at": "2026-12-27T18:29:20Z",
+      "lang": "en",
+      "t": "Bernie Sanders呼吁AI监管与中国合作-iHeart",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "iHeart",
+        "KFI AM 640",
+        "Newsradio WOOD 1300 and 106.9 FM"
+      ],
+      "articles": [
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
+          "t": "Bernie Sanders呼吁AI监管与中国合作-iHeart",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQkdWMHRXWV9peW5jeEdGVjlRZ2JERWJ6QWp2MUZXcXlEbWF2VXZnWDVyTGtKbi1YSHJCMzJBVnJSanRob1NhSXFQUXNLVkdTaERUSXdVX2xzalI0MjBMd0VUdU5XcHBwb2FubFlNVWE1ODVRTGExQ3J1dkxsYnUyV2xCVzY1ZEVHS1BkQ1o4eW02VG5OTWFKbkphajRFamFHd3pmNktwRUhfMWVV0gG0AUFVX3lxTE9QcW5vemxYTG5sa0t6cjhXWGZISGFpWVduTnZEdnJjTDNPZDRKQ1BVanlwSlFrQnlUd3hWXzAyLWhfRGg4bXFmR252T0RTaEVmU1NNckFRaDVEOEMzN3lwcDZyZFB3aTJhUGhtWXhnQmJaZjVNNWxOTi1XWEpvQzNfUEhCZ1ZZcnV3MEtPV0FYVmpTbXlwN3p6aWFSWTdKOVdJS1V0MFptV0RPdHltT0RCSXNfRg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.iheart.com",
+          "published_at": "2026-12-27T18:29:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "iHeart"
+        },
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - KFI AM 640",
+          "t": "Bernie Sanders呼吁大赦国际监管和与中国的合作-KFI AM 640",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa3BhYkNRajRsUWN4dXNrZ29kTkc5OGRLVHY3UVp6U0JQWXAxVTVCMGVYVWNDdGNGSnhyTG1YN2paMGlUZ2hpYVZLa09KaktpbGhyRm9PYlcyYld4eGxKUmhGRVlLc3RSVFZub1BjNVkycDUyenpkTU85ejNqd0F5ZUFjdkdlcVVGak1KMGJ0YUtlSWFCM0Jjak1WaGdBQTFVLW1yTW12bjl2aTNfLVdWZFhRbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kfiam640.iheart.com",
+          "published_at": "2026-12-27T18:17:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KFI AM 640"
+        },
+        {
+          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - Newsradio WOOD 1300 and 106.9 FM",
+          "t": "Bernie Sanders呼吁AI监管和与中国的合作-Newsradio WOOD 1300和106.9 FM",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3UtX0ZmYmpTTWtaZFJzQjRxZmhxajFDbm5yZDF4R3pjeDZjWnFSOVlTUFU1T2g5UjZ3Wlk0MjNDaFFraUxUZHR6RngzbXlTOFJibVFHaVAzTzJMX0Itcnd5eVdLa1Rka2k1Y0paQU9YZkpPb0NiR0tSTmJtYXBBdHRyT0JZUF9VSnhPMUpBdHJMZEVuS1Z6V2x2RFF0WXRjbmVqald5dFA5V25QdTVJNl9yZU8?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://woodradio.iheart.com",
+          "published_at": "2026-12-27T18:17:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Newsradio WOOD 1300 and 106.9 FM"
+        }
+      ],
+      "id": "2026-12-28-41b3bd8368694b2cf2c8",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T19:01:41Z",
+      "last_ranked_at": "2026-12-27T19:01:41Z",
+      "first_published_at": "2026-12-27T18:17:00Z",
+      "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 10
     }
   },
-  "updated_at": "2026-12-27T18:46:36Z"
+  "updated_at": "2026-12-27T19:01:41Z"
 }
