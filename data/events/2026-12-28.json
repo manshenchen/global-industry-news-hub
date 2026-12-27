@@ -75,13 +75,80 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T18:31:29Z",
+      "last_ranked_at": "2026-12-27T18:46:36Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 4
+    },
+    "2026-12-28-8b00180ba15486f5b4a3": {
+      "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUNBakFreE43RXhLUGhkeDZ0YlB0WmMzYnFjWU9DTmxpT1lJMHpNS3E4RmZjNVZER3ptby1hYnlwWXBYWGduQnJpTjhaWFNPZVI5MmFkd3kxME0zNnRtSHZOdi1LT21lR1BzRElzTTRCaG9uWm1nRXZFM2dBVXc1b1B3NWJNYWZ5NHI1ZEZyYnB6LXoxZnFrdnBKeGJsQ05lYUN4VDhsZmd5c25BMzRwVlF1bi1oWlhISFdmd2xJdE45SkI3cFQ1Wml0MnQ2V3NMYlZB?oc=5",
+      "summary": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds The Tennessean",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Tennessean",
+      "publisher_url": "https://www.tennessean.com",
+      "country": "US",
+      "published_at": "2026-12-27T16:23:03Z",
+      "lang": "en",
+      "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "The Des Moines Register",
+        "The Detroit News",
+        "The Tennessean"
+      ],
+      "articles": [
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
+          "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUNBakFreE43RXhLUGhkeDZ0YlB0WmMzYnFjWU9DTmxpT1lJMHpNS3E4RmZjNVZER3ptby1hYnlwWXBYWGduQnJpTjhaWFNPZVI5MmFkd3kxME0zNnRtSHZOdi1LT21lR1BzRElzTTRCaG9uWm1nRXZFM2dBVXc1b1B3NWJNYWZ5NHI1ZEZyYnB6LXoxZnFrdnBKeGJsQ05lYUN4VDhsZmd5c25BMzRwVlF1bi1oWlhISFdmd2xJdE45SkI3cFQ1Wml0MnQ2V3NMYlZB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.tennessean.com",
+          "published_at": "2026-12-27T16:23:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Tennessean"
+        },
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Detroit News",
+          "t": "德国启动Scanlane发布会AI Concierge 酒店可在30秒内设置 - 底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFhxSDUtX0kxMXAtVFRhektjWkFoTERZSmhVWkIzNlU4WE1sNnBjLUtQY0JGSXlHTkNlRVRCM21YT2dmSTExNVF1c1MtSlBrcklHOWhKUE5BbmlJYlhUM0psSFdWMkVSdkoyQ0tQR1U5aFVndWR4VjllRHBaeDlMVElPbHk2R3BTN243LVU0MnhWTTJBX1J4T0hqYk1USUs3TThwX2tDMGQ0WkZLcXN4UFFwcGphaXJKY25IRFJoVkV1SU5HcTNDeURXbHhmUzdsRF9OTg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-27T16:22:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Des Moines Register",
+          "t": "德国启动Scanlane 启动 AI Concierge 酒店可在30秒内设置 - 德摩因人登记册",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXl2UFI1TFRMcWVpSzgxTmxFbE9OdlJJUXlUZjJkb2VYRUpaNE16aXJabHhGSDlpa0FVRkJJVFJlRWRfWDR6aFB1akliT1pOdmdhN2FhRy1YTm9jeC1oR0lraHk3aU11MnI3bzZtY0ltbXprTGpWYnQ1eEYxaWRaT1VaQ3RPRFhDOHZVLWRZbEtNZ1VuUXNYekRGVDFPc3VhbXE4cVMwM3BhSVdidkFqczlZTnU3anVmWkY0WnNQdEZuR3dSbkF3SXZvaFVxck9sM01TSEVXNml3Y0li?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2026-12-27T16:21:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Des Moines Register"
+        }
+      ],
+      "id": "2026-12-28-8b00180ba15486f5b4a3",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T18:46:36Z",
+      "last_ranked_at": "2026-12-27T18:46:36Z",
+      "first_published_at": "2026-12-27T16:21:03Z",
+      "latest_published_at": "2026-12-27T16:23:03Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-27T18:31:29Z"
+  "updated_at": "2026-12-27T18:46:36Z"
 }
