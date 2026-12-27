@@ -2952,12 +2952,13 @@
       "published_at": "2026-12-26T13:40:00Z",
       "lang": "en",
       "t": "AI QQA 第1部分:人工智能历史,定义和使用 - 坎伯兰时报-新闻",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "cnhinews.com",
         "Enidnews.com",
         "newsandtribune.com",
+        "Terre Haute Tribune-Star",
         "The Cumberland Times-News"
       ],
       "articles": [
@@ -3121,12 +3122,12 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-26T13:40:00Z",
       "total_article_count": 13,
       "total_source_count": 12,
-      "rank": 7
+      "rank": 2
     },
     "2026-12-24-4a734eb1cf062bf23d00": {
       "title": "青海省人大常委会原党组成员、副主任鸟成云被查 - 珠海网",
@@ -3877,5 +3878,5 @@
       "rank": 7
     }
   },
-  "updated_at": "2026-12-27T10:16:22Z"
+  "updated_at": "2026-12-27T10:31:31Z"
 }

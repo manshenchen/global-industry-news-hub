@@ -209,7 +209,7 @@
       "id": "2026-12-27-1bcf86398d066f101211",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T13:38:32Z",
       "latest_published_at": "2026-12-26T21:08:00Z",
       "total_article_count": 4,
@@ -276,7 +276,7 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
       "total_article_count": 3,
@@ -975,7 +975,7 @@
       "id": "2026-12-27-f5037b79ff1c48ac7b02",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T00:31:24Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T19:09:08Z",
       "latest_published_at": "2026-12-26T23:59:00Z",
       "total_article_count": 3,
@@ -1041,7 +1041,7 @@
       "id": "2026-12-27-9a55b40c16b156d47a9e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:01:44Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T14:14:51Z",
       "latest_published_at": "2026-12-27T01:23:49Z",
       "total_article_count": 3,
@@ -1175,7 +1175,7 @@
       "id": "2026-12-27-b77f781d1f440625864a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T22:00:07Z",
       "latest_published_at": "2026-12-26T22:00:07Z",
       "total_article_count": 3,
@@ -1302,12 +1302,11 @@
       "published_at": "2026-12-26T23:31:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "中国经济网",
         "央广网",
-        "新华网",
         "新华网客户端"
       ],
       "articles": [
@@ -1363,12 +1362,12 @@
       "id": "2026-12-27-e2262ca6c35b13d41872",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:31:30Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T10:26:19Z",
       "latest_published_at": "2026-12-26T23:31:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 13
     },
     "2026-12-27-8596c5406f5741f722ee": {
       "title": "日本多地大雪致大量航班取消和列车停运--国际 - 人民网",
@@ -1564,7 +1563,7 @@
       "id": "2026-12-27-3d9290768fb5aa158458",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T02:46:37Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T14:10:29Z",
       "latest_published_at": "2026-12-27T01:47:51Z",
       "total_article_count": 5,
@@ -1631,12 +1630,12 @@
       "id": "2026-12-27-cef22548183e4fe3717a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T02:46:37Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T22:48:00Z",
       "latest_published_at": "2026-12-26T23:51:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-27-f5576f477fd802ea9ce0": {
       "title": "我国成功发射吉利星座07组卫星 - ThePaper.cn",
@@ -1711,12 +1710,12 @@
       "id": "2026-12-27-f5576f477fd802ea9ce0",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:01:32Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-27T01:17:54Z",
       "latest_published_at": "2026-12-27T03:11:20Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-27-4f32a04961804ca10918": {
       "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv - Al Jazeera",
@@ -1886,12 +1885,12 @@
       "id": "2026-12-27-afd41d971fa3a7dc18ed",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:46:27Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-27T01:30:00Z",
       "latest_published_at": "2026-12-27T05:43:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 8
     },
     "2026-12-27-2c07bbd5d70ba447c2b8": {
       "title": "以军称打死负责约旦河西岸事务的哈马斯高官 - 新华网客户端",
@@ -2128,12 +2127,12 @@
       "id": "2026-12-27-2f61b528d369eb7c210e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T05:29:49Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-27T01:01:00Z",
       "latest_published_at": "2026-12-27T03:03:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-27-acb7c6ac14cf5dc6ab8b": {
       "title": "美军军舰被拍摄到出现在古巴近海--国际 - 人民网",
@@ -2261,7 +2260,7 @@
       "id": "2026-12-27-7754f1b3577e1763f421",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T06:01:38Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T14:22:00Z",
       "latest_published_at": "2026-12-26T14:33:00Z",
       "total_article_count": 3,
@@ -2382,7 +2381,7 @@
       "id": "2026-12-27-b02ff32699e4eeff3d9d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T08:16:17Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-27T02:16:00Z",
       "latest_published_at": "2026-12-27T09:30:02Z",
       "total_article_count": 3,
@@ -2665,12 +2664,12 @@
       "id": "2026-12-27-36fd16ddd9987e7ba7aa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-27T02:23:18Z",
       "latest_published_at": "2026-12-27T04:59:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 9
     },
     "2026-12-27-2abfb6942b095a9078ad": {
       "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
@@ -2732,12 +2731,12 @@
       "id": "2026-12-27-2abfb6942b095a9078ad",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-26T23:42:00Z",
       "latest_published_at": "2026-12-27T01:16:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     "2026-12-27-4555f2d553b7100d5ffa": {
       "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 东方财富",
@@ -2812,12 +2811,12 @@
       "id": "2026-12-27-4555f2d553b7100d5ffa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-27T03:38:33Z",
       "latest_published_at": "2026-12-27T05:50:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 2
+      "rank": 3
     },
     "2026-12-27-bc31567c60857b1f021f": {
       "title": "$200M Nvidia chip heist reveals vulnerability in AI supply chain - Northwest Arkansas Democrat-Gazette",
@@ -2933,13 +2932,13 @@
       "id": "2026-12-27-1b6d31a5713336eadc67",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:46:27Z",
-      "last_ranked_at": "2026-12-27T10:16:22Z",
+      "last_ranked_at": "2026-12-27T10:31:31Z",
       "first_published_at": "2026-12-27T03:02:27Z",
       "latest_published_at": "2026-12-27T07:47:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 8
+      "rank": 7
     }
   },
-  "updated_at": "2026-12-27T10:16:22Z"
+  "updated_at": "2026-12-27T10:31:31Z"
 }
