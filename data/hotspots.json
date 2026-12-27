@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:31:32Z",
+  "updated_at": "2026-12-27T09:46:27Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,12 +89,92 @@
       "id": "2026-12-27-3d9290768fb5aa158458",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T02:46:37Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T14:10:29Z",
       "latest_published_at": "2026-12-27T01:47:51Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 1
+    },
+    {
+      "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42LTg1bW1RTXpmMzNZWjJBNXVHbF9fSkJtY21rR2tndllSRUtTd05TZ0RaaVptX1JUMk1mR3lzVjVTQTl0dEhnaXB6Qk40amJNbTJabFFpZWV4djhGQWhpRw?oc=5",
+      "summary": "美媒：多名议员警告特朗普政府勿对古巴发动打击 东方财富 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "东方财富",
+      "publisher_url": "https://wap.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-27T05:50:45Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "东方财富",
+        "搜狐网",
+        "新华网",
+        "新蓝网"
+      ],
+      "articles": [
+        {
+          "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42LTg1bW1RTXpmMzNZWjJBNXVHbF9fSkJtY21rR2tndllSRUtTd05TZ0RaaVptX1JUMk1mR3lzVjVTQTl0dEhnaXB6Qk40amJNbTJabFFpZWV4djhGQWhpRw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://wap.eastmoney.com",
+          "published_at": "2026-12-27T05:50:45Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "多名美议员警告特朗普政府勿对古巴发动打击 - 搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnZfNzRrUGY2aXBKV1p3OXlzYm9XWkMta1RmbnJsUGFQdngxSHlrakMtMC1NS3FJWmRSWnRlem9iZWFBOWlBU0E1SUZEdXpTNXlNT3E1d2ItSjVseldjTmNwZ21VMUxiZ0NuV2RGNHNqVkJLMkdWelI0eWtBTG1xV19hNmY2NllSR0Zzcg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-27T05:03:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "搜狐网"
+        },
+        {
+          "title": "多名美议员警告特朗普政府勿对古巴发动打击 - 新蓝网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xQzFEdDV5OVhPNkRyMDliZXJiejBVLUNKaTV3aVgyVW5Ickh2UkdkM2ctOEQ4NFB4R1YwSmdoOGhZcF92WnpZbC1WS2pnRlU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cztv.com",
+          "published_at": "2026-12-27T04:22:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新蓝网"
+        },
+        {
+          "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50WFRkd3J0UWlZZXVHYTVMcU9nZlhJUDZfcDhfTmYtQmxsQmhsVjVCcThRNk1PemxZOHRzbEhYSzR5NlVVelloY0NTeUUyc05tMG1GU1FrcV9YZGlaY0RXd1JQNnluOERPSXBmaHdtekUxZlZWUzY0ODM4NTBvNVk?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-27T03:38:33Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-27-4555f2d553b7100d5ffa",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
+      "first_published_at": "2026-12-27T03:38:33Z",
+      "latest_published_at": "2026-12-27T05:50:45Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 2
     },
     {
       "title": "我国成功发射吉利星座07组卫星 - ThePaper.cn",
@@ -169,12 +249,12 @@
       "id": "2026-12-27-f5576f477fd802ea9ce0",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:01:32Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-27T01:17:54Z",
       "latest_published_at": "2026-12-27T03:11:20Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "大批日本民众集会批评自卫队乱象 反对扩军修宪 - 中国新闻网",
@@ -249,12 +329,12 @@
       "id": "2026-12-27-2f61b528d369eb7c210e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T05:29:49Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-27T01:01:00Z",
       "latest_published_at": "2026-12-27T03:03:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "防卫预算激增 日本扩军路线愈加清晰 - 中国经济网",
@@ -329,12 +409,12 @@
       "id": "2026-12-27-e2262ca6c35b13d41872",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:31:30Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T10:26:19Z",
       "latest_published_at": "2026-12-26T23:31:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "俄媒称约20架美国军机向佛罗里达州集结--国际 - 人民网",
@@ -409,12 +489,12 @@
       "id": "2026-12-27-1bcf86398d066f101211",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T17:46:19Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T13:38:32Z",
       "latest_published_at": "2026-12-26T21:08:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses - The Cumberland Times-News",
@@ -597,12 +677,79 @@
       "id": "2026-12-24-f2d1c36321737a7aaca9",
       "detail_path": "data/events/2026-12-24.json",
       "first_seen_at": "2026-12-24T12:16:35Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-23T18:00:00Z",
       "latest_published_at": "2026-12-26T13:40:00Z",
       "total_article_count": 13,
       "total_source_count": 12,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "title": "菲律宾西达沃省附近海域发生5.5级地震 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HbC16NGd3NFJrRDFidjlleUJCV2R1TWJZdUxZNkdDUEU1V0JlVzNWc3QtRVhWMjJMU2Q4MnBsZ1NTdnVrOUdNQXMxMVBUV0ZCa1FnalYyVS1TUHlnR01Vc01vNkpTS1dM?oc=5",
+      "summary": "菲律宾西达沃省附近海域发生5.5级地震 中国新闻网 菲律宾以南海域发生6.0级地震 新浪网 平安夜不平安！地震、枪杀...一夜连续发生！ 搜狐网 菲律宾南部海域发生5.3级地震 多地有震感 东盟头条 印菲昨晚接连发生地震 幸未构海啸威胁 Newswav",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-27T07:47:51Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东方财富",
+        "中国新闻网",
+        "证券时报"
+      ],
+      "articles": [
+        {
+          "title": "菲律宾西达沃省附近海域发生5.5级地震 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HbC16NGd3NFJrRDFidjlleUJCV2R1TWJZdUxZNkdDUEU1V0JlVzNWc3QtRVhWMjJMU2Q4MnBsZ1NTdnVrOUdNQXMxMVBUV0ZCa1FnalYyVS1TUHlnR01Vc01vNkpTS1dM?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-27T07:47:51Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "菲律宾西达沃省附近海域发生5.5级地震 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FUjZxVEZGekpCTFZSWUloeFJ2eG5aclJBeXRBUTNxZmNhUDl3d29vNTIzaXpKMkN1aG5ZYmpCMklhVGVGNjFSa0ZRSDRvSFRwdWpWdEY5SXZac0dNbzgtUA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://wap.eastmoney.com",
+          "published_at": "2026-12-27T03:09:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "菲律宾西达沃省附近海域发生5.5级地震 - 证券时报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PSVZncjlFcWtpSmtrOV92VGZNM0lGdlFUVkpCdy1uM01fNENSTFJYZ3FpSTdPWmUyY1BzeVU0ZXpPY05aQjVsajJ2NjVsd1daNk1XN0VhY0F4RzdW?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.stcn.com",
+          "published_at": "2026-12-27T03:02:27Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "证券时报"
+        }
+      ],
+      "id": "2026-12-27-1b6d31a5713336eadc67",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T09:46:27Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
+      "first_published_at": "2026-12-27T03:02:27Z",
+      "latest_published_at": "2026-12-27T07:47:51Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 8
     },
     {
       "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 上观",
@@ -664,79 +811,12 @@
       "id": "2026-12-27-afd41d971fa3a7dc18ed",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:46:27Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-27T01:30:00Z",
       "latest_published_at": "2026-12-27T05:43:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 7
-    },
-    {
-      "title": "多名美议员警告特朗普政府勿对古巴发动打击 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnZfNzRrUGY2aXBKV1p3OXlzYm9XWkMta1RmbnJsUGFQdngxSHlrakMtMC1NS3FJWmRSWnRlem9iZWFBOWlBU0E1SUZEdXpTNXlNT3E1d2ItSjVseldjTmNwZ21VMUxiZ0NuV2RGNHNqVkJLMkdWelI0eWtBTG1xV19hNmY2NllSR0Zzcg?oc=5",
-      "summary": "多名美议员警告特朗普政府勿对古巴发动打击 搜狐网 要动武了？约20架美军多型飞机被曝集结佛州 观察者网 美国国防官员向美国之音表示：古巴附近的军事调动属“例行”行动 美国之音 美媒：多名议员警告特朗普政府勿对古巴发动打击 China Daily 古巴国家主席：古巴不会投降，也不会措手不及 新浪财经_金融信息服务商",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "搜狐网",
-      "publisher_url": "https://m.sohu.com",
-      "country": "CN",
-      "published_at": "2026-12-27T05:03:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "搜狐网",
-        "新华网",
-        "新蓝网"
-      ],
-      "articles": [
-        {
-          "title": "多名美议员警告特朗普政府勿对古巴发动打击 - 搜狐网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnZfNzRrUGY2aXBKV1p3OXlzYm9XWkMta1RmbnJsUGFQdngxSHlrakMtMC1NS3FJWmRSWnRlem9iZWFBOWlBU0E1SUZEdXpTNXlNT3E1d2ItSjVseldjTmNwZ21VMUxiZ0NuV2RGNHNqVkJLMkdWelI0eWtBTG1xV19hNmY2NllSR0Zzcg?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-27T05:03:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "搜狐网"
-        },
-        {
-          "title": "多名美议员警告特朗普政府勿对古巴发动打击 - 新蓝网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xQzFEdDV5OVhPNkRyMDliZXJiejBVLUNKaTV3aVgyVW5Ickh2UkdkM2ctOEQ4NFB4R1YwSmdoOGhZcF92WnpZbC1WS2pnRlU?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.cztv.com",
-          "published_at": "2026-12-27T04:22:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新蓝网"
-        },
-        {
-          "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50WFRkd3J0UWlZZXVHYTVMcU9nZlhJUDZfcDhfTmYtQmxsQmhsVjVCcThRNk1PemxZOHRzbEhYSzR5NlVVelloY0NTeUUyc05tMG1GU1FrcV9YZGlaY0RXd1JQNnluOERPSXBmaHdtekUxZlZWUzY0ODM4NTBvNVk?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-27T03:38:33Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-27-4555f2d553b7100d5ffa",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
-      "first_published_at": "2026-12-27T03:38:33Z",
-      "latest_published_at": "2026-12-27T05:03:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "多项政策“组合拳”持续推动场景培育开放 激发民营企业创新活力 - 搜狐网",
@@ -798,12 +878,12 @@
       "id": "2026-12-27-36fd16ddd9987e7ba7aa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-27T02:23:18Z",
       "latest_published_at": "2026-12-27T04:59:57Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "普京签署总统令，征兵28.6万人 - 极目新闻",
@@ -925,12 +1005,12 @@
       "id": "2026-12-26-cf364b5883d2a251af16",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T02:31:29Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-25T22:05:00Z",
       "latest_published_at": "2026-12-27T01:17:13Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
@@ -992,12 +1072,12 @@
       "id": "2026-12-27-2abfb6942b095a9078ad",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T23:42:00Z",
       "latest_published_at": "2026-12-27T01:16:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "北京地铁22号线试运行 轨道跨域互通如何推动“同城一体”发展 - 新京报",
@@ -1059,12 +1139,12 @@
       "id": "2026-12-27-cef22548183e4fe3717a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T02:46:37Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T22:48:00Z",
       "latest_published_at": "2026-12-26T23:51:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "２８日の天気（西日本） - 沖縄タイムス社",
@@ -1126,12 +1206,12 @@
       "id": "2026-12-27-b77f781d1f440625864a",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:16:31Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T22:00:07Z",
       "latest_published_at": "2026-12-26T22:00:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent - PCMag",
@@ -1193,12 +1273,12 @@
       "id": "2026-12-27-cd91c576c820eddfc6f1",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T18:31:21Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T15:36:41Z",
       "latest_published_at": "2026-12-26T15:37:09Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "中央气象台12月26日18时继续发布大风蓝色预警 - 21财经",
@@ -1260,17 +1340,17 @@
       "id": "2026-12-27-da42e66b8b48ccf0a99d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-26T22:46:22Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T10:08:44Z",
       "latest_published_at": "2026-12-26T13:59:53Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "微视频｜步履不停 民生为要 - 新华报业网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WS0tZTFBlVXhUdDZtdzh4RnJycHRSSEc0QnB0dmNPbTZwUjB1eExIdDZrMllqdUVHOU1UbTJGblM4YTNtTmtpS0k0ZW5iMzhndllkVXNqaTJSaFh0b201YW01YUNrQ0x1dGtB?oc=5",
-      "summary": "微视频｜步履不停 民生为要 新华报业网 微视频｜步履不停民生为要- 中国日报网 China Daily 时政微观察丨“老百姓的事就是大事” 央视网 习言道｜习近平：共产党就是为老百姓服务的 搜狐网 微视频｜步履不停民生为要_领袖关切 中国西藏网",
+      "summary": "微视频｜步履不停 民生为要 新华报业网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新华报业网",
@@ -1327,12 +1407,12 @@
       "id": "2026-12-26-446466bf44fbae04488f",
       "detail_path": "data/events/2026-12-26.json",
       "first_seen_at": "2026-12-26T15:46:15Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T12:07:00Z",
       "latest_published_at": "2026-12-26T12:36:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 东方财富",
@@ -1393,12 +1473,12 @@
       "id": "2026-12-27-9a55b40c16b156d47a9e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:01:44Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T14:14:51Z",
       "latest_published_at": "2026-12-27T01:23:49Z",
       "total_article_count": 3,
       "total_source_count": 2,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "我国日均词元调用量超1200万亿 - 人民网财经",
@@ -1459,12 +1539,12 @@
       "id": "2026-12-27-f5037b79ff1c48ac7b02",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T00:31:24Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T19:09:08Z",
       "latest_published_at": "2026-12-26T23:59:00Z",
       "total_article_count": 3,
       "total_source_count": 2,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "エースが決め切ったアストン・ヴィラ、田中碧フル出場のリーズを撃破し3連勝！ 鈴木彩艶は3試合連続クリーンシート - Yahoo!ニュース",
@@ -1525,64 +1605,10 @@
       "id": "2026-12-27-7754f1b3577e1763f421",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T06:01:38Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
+      "last_ranked_at": "2026-12-27T09:46:27Z",
       "first_published_at": "2026-12-26T14:22:00Z",
       "latest_published_at": "2026-12-26T14:33:00Z",
       "total_article_count": 3,
-      "total_source_count": 2,
-      "rank": 19
-    },
-    {
-      "title": "$200M Nvidia chip heist reveals vulnerability in AI supply chain - Northwest Arkansas Democrat-Gazette",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3RSbjlzbTBQSW1NbFJtSV93cC1WTldMeVd3enFCeUJfc2FNR0h6YW83Rk1Qdkl5WWR3dS15SlVKcXduWFk2Z3I3Z05zMDNTVmlqLTNzcGVQS1dUWEdrQVl3UDNkYzU0c2ZBR0kwRm1ZWkJwempFZUxBbDdKdFNIM0JqOTNCUWdYZk9jVmRsVzRDcUJKTWc?oc=5",
-      "summary": "$200M Nvidia chip heist reveals vulnerability in AI supply chain Northwest Arkansas Democrat-Gazette",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Northwest Arkansas Democrat-Gazette",
-      "publisher_url": "https://www.nwaonline.com",
-      "country": "US",
-      "published_at": "2026-12-27T09:10:00Z",
-      "lang": "en",
-      "t": "200M Nvidia芯片被抢案暴露出AI供应链中的弱点 - 西北阿肯色州民主党-Gazette",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Northwest Arkansas Democrat-Gazette",
-        "The Arkansas Democrat-Gazette"
-      ],
-      "articles": [
-        {
-          "title": "$200M Nvidia chip heist reveals vulnerability in AI supply chain - Northwest Arkansas Democrat-Gazette",
-          "t": "200M Nvidia芯片被抢案暴露出AI供应链中的弱点 - 西北阿肯色州民主党-Gazette",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3RSbjlzbTBQSW1NbFJtSV93cC1WTldMeVd3enFCeUJfc2FNR0h6YW83Rk1Qdkl5WWR3dS15SlVKcXduWFk2Z3I3Z05zMDNTVmlqLTNzcGVQS1dUWEdrQVl3UDNkYzU0c2ZBR0kwRm1ZWkJwempFZUxBbDdKdFNIM0JqOTNCUWdYZk9jVmRsVzRDcUJKTWc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nwaonline.com",
-          "published_at": "2026-12-27T09:10:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Northwest Arkansas Democrat-Gazette"
-        },
-        {
-          "title": "$200M Nvidia chip heist reveals vulnerability in AI supply chain - The Arkansas Democrat-Gazette",
-          "t": "200M Nvidia 芯片被抢 在AI供应链中暴露出弱点 - Arkansas Democratic-Gazette",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmZlQzNyOXVoa2FJWWZGMGNuOUE3R2l6M1ZGV05uZnJLYXRoMEVob1pSbVhvZjRib2V6SEpmUkZwNXN1Vml3djVLeWtuX3JEWUhJeTJpWEdlN1l2eGI1VVhnZWtrSmIyVGRMWk81NzdhTnNtTFloMGE2b1RiVjYtZzFFeFNUQlVTY2pJc1kwNFZqa2liYWVWSVlBMHg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.arkansasonline.com",
-          "published_at": "2026-12-27T09:10:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Arkansas Democrat-Gazette"
-        }
-      ],
-      "id": "2026-12-27-bc31567c60857b1f021f",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-27T09:31:32Z",
-      "first_published_at": "2026-12-27T09:10:00Z",
-      "latest_published_at": "2026-12-27T09:10:00Z",
-      "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
     }
