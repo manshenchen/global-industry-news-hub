@@ -75,12 +75,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-28-8b00180ba15486f5b4a3": {
       "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
@@ -168,7 +168,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:23:03Z",
       "total_article_count": 5,
@@ -235,12 +235,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-28-22d85eba794a4f0a39af": {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -302,12 +302,12 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-28-1b282961332e131d07f4": {
       "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WFAA",
@@ -321,9 +321,10 @@
       "published_at": "2026-12-27T19:50:38Z",
       "lang": "en",
       "t": "Geoffrey Hinton 警告AI的风险,",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "9News",
         "cbs8.com",
         "WFAA",
         "WZZM13.com"
@@ -340,6 +341,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WFAA"
+        },
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - 9News",
+          "t": "Geoffrey Hinton警告AI的风险,",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObkMzOUp3ZG1DNk4ycEpGTGdoTzBOUnNoeXNWX0RHeEIwMzctbmUyQ1JQNFZvc3ZGQnJWVXpzMF95WElHSnljaHBqaXBZaWhzWDBIVnJSU3EtSEZOSVlnaFRyd1ZJSGFrZmNXc0tSQWhqY3JKb0hqd0tIQ3Nrc1VzRzFfT2JfTmNqemZuS3JxU3lXWFZiRWxuZjU0R0hxWVJhbDBZcHJsQXlfTEpJRWVtaGZwODUwRGZTQUlhckxDSHVOX0V2cng0cHpuN3RKRTdx?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.9news.com",
+          "published_at": "2026-12-27T19:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "9News"
         },
         {
           "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WZZM13.com",
@@ -369,13 +382,13 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 12
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 3
     }
   },
-  "updated_at": "2026-12-27T21:01:29Z"
+  "updated_at": "2026-12-27T21:16:30Z"
 }

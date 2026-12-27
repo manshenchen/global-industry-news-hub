@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:01:29Z",
+  "updated_at": "2026-12-27T21:16:30Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -89,7 +89,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:23:03Z",
       "total_article_count": 5,
@@ -182,12 +182,92 @@
       "id": "2026-12-27-f5576f477fd802ea9ce0",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:01:32Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T01:17:54Z",
       "latest_published_at": "2026-12-27T13:06:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 2
+    },
+    {
+      "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVl9FVlNES0ZHWnowcmcyMzFXREl0cDZrd0FESzlFZ0NwcDJGU0c4TnhmQ0ZOQ0lEdTFIeFNFb3A2T3NjSjJFSGdPWk9pSFNHZTdoMjFTNWNOVXNBT3QxMW11TW1kejFoeWZUTC1GaXo2T3NBN3VfZ2l6NEF5eEdaMjU4ODhpZDg0c1lFVGVNYlRoVVhIWWcwd0xQMERkcG1ZV1hrMmJVRlcxUFpxdFUybzhaV1ptZVItOE5yTzhTYURZb0hWMXE1elYxeGJZZ3c?oc=5",
+      "summary": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances WFAA",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WFAA",
+      "publisher_url": "https://www.wfaa.com",
+      "country": "US",
+      "published_at": "2026-12-27T19:50:38Z",
+      "lang": "en",
+      "t": "Geoffrey Hinton 警告AI的风险,",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "9News",
+        "cbs8.com",
+        "WFAA",
+        "WZZM13.com"
+      ],
+      "articles": [
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WFAA",
+          "t": "Geoffrey Hinton 警告AI的风险,",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVl9FVlNES0ZHWnowcmcyMzFXREl0cDZrd0FESzlFZ0NwcDJGU0c4TnhmQ0ZOQ0lEdTFIeFNFb3A2T3NjSjJFSGdPWk9pSFNHZTdoMjFTNWNOVXNBT3QxMW11TW1kejFoeWZUTC1GaXo2T3NBN3VfZ2l6NEF5eEdaMjU4ODhpZDg0c1lFVGVNYlRoVVhIWWcwd0xQMERkcG1ZV1hrMmJVRlcxUFpxdFUybzhaV1ptZVItOE5yTzhTYURZb0hWMXE1elYxeGJZZ3c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wfaa.com",
+          "published_at": "2026-12-27T19:50:38Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WFAA"
+        },
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - 9News",
+          "t": "Geoffrey Hinton警告AI的风险,",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObkMzOUp3ZG1DNk4ycEpGTGdoTzBOUnNoeXNWX0RHeEIwMzctbmUyQ1JQNFZvc3ZGQnJWVXpzMF95WElHSnljaHBqaXBZaWhzWDBIVnJSU3EtSEZOSVlnaFRyd1ZJSGFrZmNXc0tSQWhqY3JKb0hqd0tIQ3Nrc1VzRzFfT2JfTmNqemZuS3JxU3lXWFZiRWxuZjU0R0hxWVJhbDBZcHJsQXlfTEpJRWVtaGZwODUwRGZTQUlhckxDSHVOX0V2cng0cHpuN3RKRTdx?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.9news.com",
+          "published_at": "2026-12-27T19:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "9News"
+        },
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WZZM13.com",
+          "t": "Geoffrey Hinton警告AI风险,",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzQyeE9UM1lnbFVjYkMzaDUzN3MxaHFnaHRRazluZzZaRkdXQUZ1Tm5sdTg0Nk02NmNGWWo3OEFDVXBvOUVlc0RZSUZ5cW43MVpET0VQbndaZE1EYzZMQWxvR3ZLZ0o4cG5xVHpzOHNzR2VHYVk1LWloMzJURFMtenpwbUJCeURsUmxLLWxEcW04N09XeDkyXzh3SkZxN1l4RllGVnZhbkJOQ1ZsUnpMX09KSlNIYXJPRElwQVdRcTZsVTFYX001NnRUdEJiTFFaUVE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wzzm13.com",
+          "published_at": "2026-12-27T19:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WZZM13.com"
+        },
+        {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - cbs8.com",
+          "t": "Geoffrey Hinton警告AI风险,",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlF1Mzd0aGp0OF9GSTdqTnRIakJ6WUJOUjVKODVqTERpZVpsSWRkMzAwWHQwTmFiVEZFMFdFWjQwa2VDeDR1Sjkxb01jQVpqeGVnaUluRzFrVnJRbFZvSlRmTW5wWnF6dDFCNXVuQy03LXY5TDJjRmN2RWZYd0tiVU55RlFBdkhHMGRENlVtTjltdFBDdWdkU0doWlI2QXVWTmJvVDg3MllkVFc5TldSbU16Z1J2YVVKTFlQNlMxRHRlNkNvREJGNEdqWkRkWDA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cbs8.com",
+          "published_at": "2026-12-27T19:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "cbs8.com"
+        }
+      ],
+      "id": "2026-12-28-1b282961332e131d07f4",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T20:31:41Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
+      "first_published_at": "2026-12-27T19:45:00Z",
+      "latest_published_at": "2026-12-27T19:50:38Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 3
     },
     {
       "title": "酝酿对古巴开战？美军向佛州调遣大批加油机 - 新蓝网",
@@ -262,12 +342,12 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T12:32:51Z",
       "latest_published_at": "2026-12-27T13:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - Spiegel",
@@ -354,12 +434,12 @@
       "id": "2026-12-27-fd2dfd33d241dbd60302",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:01:54Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T04:30:13Z",
       "latest_published_at": "2026-12-27T12:56:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国新闻网",
@@ -434,12 +514,12 @@
       "id": "2026-12-27-3e3c5815b577973988d3",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:16:24Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T01:46:16Z",
       "latest_published_at": "2026-12-27T12:39:06Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "旅行先のSNS投稿で「身バレ」の恐れ…意外と見落としがちな注意点とは - Infoseek",
@@ -514,12 +594,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 中国青年网",
@@ -594,12 +674,12 @@
       "id": "2026-12-27-afd41d971fa3a7dc18ed",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:46:27Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T01:30:00Z",
       "latest_published_at": "2026-12-27T09:28:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 东方财富",
@@ -674,12 +754,12 @@
       "id": "2026-12-27-4555f2d553b7100d5ffa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T03:38:33Z",
       "latest_published_at": "2026-12-27T05:50:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "权威数读·观中国【12月20日-12月26日】 - 东方财富",
@@ -754,12 +834,12 @@
       "id": "2026-12-27-9e502329b8dad283c70c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:46:36Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T01:11:35Z",
       "latest_published_at": "2026-12-27T04:21:46Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "大批日本民众集会批评自卫队乱象 反对扩军修宪 - 中国新闻网",
@@ -834,12 +914,12 @@
       "id": "2026-12-27-2f61b528d369eb7c210e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T05:29:49Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T01:01:00Z",
       "latest_published_at": "2026-12-27T03:03:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 - 36Kr",
@@ -914,79 +994,91 @@
       "id": "2026-12-27-2abfb6942b095a9078ad",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:16:22Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-26T23:42:00Z",
       "latest_published_at": "2026-12-27T01:16:04Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
-      "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVl9FVlNES0ZHWnowcmcyMzFXREl0cDZrd0FESzlFZ0NwcDJGU0c4TnhmQ0ZOQ0lEdTFIeFNFb3A2T3NjSjJFSGdPWk9pSFNHZTdoMjFTNWNOVXNBT3QxMW11TW1kejFoeWZUTC1GaXo2T3NBN3VfZ2l6NEF5eEdaMjU4ODhpZDg0c1lFVGVNYlRoVVhIWWcwd0xQMERkcG1ZV1hrMmJVRlcxUFpxdFUybzhaV1ptZVItOE5yTzhTYURZb0hWMXE1elYxeGJZZ3c?oc=5",
-      "summary": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances WFAA",
+      "title": "Sony's new privacy policy lets it train AI on your PlayStation data - TechSpot",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFRUa2IydUdSTzk4RlVSSFVCX01Vb0Y1YW9QZ1BBZkswam15dHNNdjV2dnJOYjJCNHpJU2h4dlJTOWphSTAyZ3Flbm1ucVo0RlVpaFZSMWVnSC1sZ0g3QUQ0QXdYS0QxcXZhYThzbEdzYU1jSHNnMF9Tckh5N1FLRW5fRGxqajVrLTFFelNGcm8wVW13OVE?oc=5",
+      "summary": "Sony's new privacy policy lets it train AI on your PlayStation data TechSpot",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WFAA",
-      "publisher_url": "https://www.wfaa.com",
+      "publisher": "TechSpot",
+      "publisher_url": "https://www.techspot.com",
       "country": "US",
-      "published_at": "2026-12-27T19:50:38Z",
+      "published_at": "2026-12-27T18:57:00Z",
       "lang": "en",
-      "t": "Geoffrey Hinton 警告AI的风险,",
+      "t": "索尼的新隐私政策允许它在您的PlayStation数据上培训AI - TechSpot",
       "source_count": 3,
       "article_count": 3,
       "sources": [
-        "cbs8.com",
-        "WFAA",
-        "WZZM13.com"
+        "Arageek",
+        "Notebookcheck",
+        "TechSpot"
       ],
       "articles": [
         {
-          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WFAA",
-          "t": "Geoffrey Hinton 警告AI的风险,",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVl9FVlNES0ZHWnowcmcyMzFXREl0cDZrd0FESzlFZ0NwcDJGU0c4TnhmQ0ZOQ0lEdTFIeFNFb3A2T3NjSjJFSGdPWk9pSFNHZTdoMjFTNWNOVXNBT3QxMW11TW1kejFoeWZUTC1GaXo2T3NBN3VfZ2l6NEF5eEdaMjU4ODhpZDg0c1lFVGVNYlRoVVhIWWcwd0xQMERkcG1ZV1hrMmJVRlcxUFpxdFUybzhaV1ptZVItOE5yTzhTYURZb0hWMXE1elYxeGJZZ3c?oc=5",
+          "title": "Sony's new privacy policy lets it train AI on your PlayStation data - TechSpot",
+          "t": "索尼的新隐私政策允许它在您的PlayStation数据上培训AI - TechSpot",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFRUa2IydUdSTzk4RlVSSFVCX01Vb0Y1YW9QZ1BBZkswam15dHNNdjV2dnJOYjJCNHpJU2h4dlJTOWphSTAyZ3Flbm1ucVo0RlVpaFZSMWVnSC1sZ0g3QUQ0QXdYS0QxcXZhYThzbEdzYU1jSHNnMF9Tckh5N1FLRW5fRGxqajVrLTFFelNGcm8wVW13OVE?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.wfaa.com",
-          "published_at": "2026-12-27T19:50:38Z",
+          "publisher_url": "https://www.techspot.com",
+          "published_at": "2026-12-27T18:57:00Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "WFAA"
+          "publisher": "TechSpot"
         },
         {
-          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WZZM13.com",
-          "t": "Geoffrey Hinton警告AI风险,",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYzQyeE9UM1lnbFVjYkMzaDUzN3MxaHFnaHRRazluZzZaRkdXQUZ1Tm5sdTg0Nk02NmNGWWo3OEFDVXBvOUVlc0RZSUZ5cW43MVpET0VQbndaZE1EYzZMQWxvR3ZLZ0o4cG5xVHpzOHNzR2VHYVk1LWloMzJURFMtenpwbUJCeURsUmxLLWxEcW04N09XeDkyXzh3SkZxN1l4RllGVnZhbkJOQ1ZsUnpMX09KSlNIYXJPRElwQVdRcTZsVTFYX001NnRUdEJiTFFaUVE?oc=5",
+          "title": "PlayStation’s new privacy policy lets Sony train AI on player data, with no opt-out - Arageek",
+          "t": "PlayStation 的新隐私政策让索尼在玩家数据上训练AI,没有选择退出 - Arageek",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHYzc3dzb1dIblBjMTR4WHJqa3FqU1FUOFVHYlB4RWI1Sm9XZ0pvVy1jRVd1ZnU2dkI3bTlhSXhDLVZlZ0lpcjVJUWgyZl9rMGN5RDNDd3BodHAwc3k0U21OSlNZSENYcW9ZNFRDNGNxRzVLV0VCTXRyZDBVcC1YZXI3dUVmWktmTTRZWjg4NGthZzNfRngwQzNxdHVDT1pjcDUxUVZmMF9ZWkdN?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.wzzm13.com",
-          "published_at": "2026-12-27T19:45:00Z",
+          "publisher_url": "https://www.arageek.com",
+          "published_at": "2026-12-27T09:17:29Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "WZZM13.com"
+          "publisher": "Arageek"
         },
         {
-          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - cbs8.com",
-          "t": "Geoffrey Hinton警告AI风险,",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlF1Mzd0aGp0OF9GSTdqTnRIakJ6WUJOUjVKODVqTERpZVpsSWRkMzAwWHQwTmFiVEZFMFdFWjQwa2VDeDR1Sjkxb01jQVpqeGVnaUluRzFrVnJRbFZvSlRmTW5wWnF6dDFCNXVuQy03LXY5TDJjRmN2RWZYd0tiVU55RlFBdkhHMGRENlVtTjltdFBDdWdkU0doWlI2QXVWTmJvVDg3MllkVFc5TldSbU16Z1J2YVVKTFlQNlMxRHRlNkNvREJGNEdqWkRkWDA?oc=5",
+          "title": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out - Notebookcheck",
+          "t": "新的 PlayStation 隐私政策让 Sony 列车 AI 在个人数据上, 没有选择退出 - Notebookch",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ29zM0FtaFQ5a25kQVdqTXJjUkdxbFlJOF9YTGtTbGNOTnJMUGxObjdESGJCMW4xb2VHZ25LaHNZb3p5UHJjSFdxS2h3Vm9HV1VQNE95Vld3aDhVNVNqZHVzY1FEaUZGUk9hN0J5dzBZYWFyS29PMTJmeWV5QU5KNkxTOUwyVU9fYV9QOFBFYUpUTkRrTFJZWk9Cd3ZQN0RvbDNOS1IwNUJNSjJmYWlvVlR2SWVZWmZUcVV2bGRJMkxGSmRlOGc?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.cbs8.com",
-          "published_at": "2026-12-27T19:45:00Z",
+          "publisher_url": "https://www.notebookcheck.net",
+          "published_at": "2026-12-26T23:41:00Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "cbs8.com"
+          "publisher": "Notebookcheck"
+        },
+        {
+          "title": "Sony’s PlayStation Privacy Policy uses your personal data for AI training, with no way to opt out - MakeUseOf",
+          "t": "索尼的PlayStation隐私政策使用您的个人数据进行AI培训, 无法选择退出 - MakeUseOf",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTThWY2cxMEt1ZDFJRS1vMVJfZ3BKMDEzUExUT19fd0FTUTNFZm16bXFEVUdqQjFQUEtmakVmLUlfNXRHQWNhb2V2XzRpUEFmWkIySTcycjc5ZDdMR3N1Mk9FWXE0QVoyV2U1TnJKWVoyVTVublZSa2FkQUYwWnJBRzVtdTdqd2I5SjFGdHg1Zl9hSXdUUWJfMElYSVpnVHc2WE5XbHpqTFZLN1cxV2djQ1Rhdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.makeuseof.com",
+          "published_at": "2026-12-26T14:43:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "MakeUseOf"
         }
       ],
-      "id": "2026-12-28-1b282961332e131d07f4",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
-      "first_published_at": "2026-12-27T19:45:00Z",
-      "latest_published_at": "2026-12-27T19:50:38Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 12
+      "id": "2026-12-27-41e6cc95d93d73ee5b0b",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-26T23:46:21Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
+      "first_published_at": "2026-12-26T14:43:20Z",
+      "latest_published_at": "2026-12-27T18:57:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
     },
     {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -1048,12 +1140,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -1115,12 +1207,12 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "What is the best AI segment to invest in for 2027: chips, cloud computing, AI models, or AI apps? - MSN",
@@ -1182,12 +1274,12 @@
       "id": "2026-12-27-3167b9372ad9dc19911d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T12:46:22Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T12:00:02Z",
       "latest_published_at": "2026-12-27T14:15:10Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion - Wichita Eagle",
@@ -1249,12 +1341,79 @@
       "id": "2026-12-27-e4555f3215406bdf7c9c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T14:16:25Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T13:25:00Z",
       "latest_published_at": "2026-12-27T13:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
+    },
+    {
+      "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEhqQzJzN3NjVmRiekxiVkFZTXNfQ19ITFNMd2FHNWNYR0k3RlhGY2NTVWJxWWlLSW8wbm9GUms3UlNLdncyTVc0OEFkSXJ2Unl0aXZoWk4tVVV5NjVmbHNYYzNpQU45dlVnTjhXQlFyc3FPbE15SnpJTTJIc0dSS29kZzNOUVh6RWU4b3JXQTBTSGNlZUFnMzR1SkwtN1Ix?oc=5",
+      "summary": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now Yahoo Finance",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Yahoo Finance",
+      "publisher_url": "https://finance.yahoo.com",
+      "country": "US",
+      "published_at": "2026-12-27T13:22:01Z",
+      "lang": "en",
+      "t": "1 人工智能(AI) 可能比Nvidia更值钱的股票 5 年后——雅虎金融",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Nasdaq",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - Yahoo Finance",
+          "t": "1 人工智能(AI) 可能比Nvidia更值钱的股票 5 年后——雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEhqQzJzN3NjVmRiekxiVkFZTXNfQ19ITFNMd2FHNWNYR0k3RlhGY2NTVWJxWWlLSW8wbm9GUms3UlNLdncyTVc0OEFkSXJ2Unl0aXZoWk4tVVV5NjVmbHNYYzNpQU45dlVnTjhXQlFyc3FPbE15SnpJTTJIc0dSS29kZzNOUVh6RWU4b3JXQTBTSGNlZUFnMzR1SkwtN1Ix?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-27T13:22:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - Nasdaq",
+          "t": "1 人工智能(AI)股票 可能比Nvidia更值钱 5 从现在开始 - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG5Db0Y3cnprSGZQMFNycG1TVmxJMkF4R1Njb3R2b09uUzF4M1FrM2c3dDJLUG1DU0ZTWjdJUXlkTDhuOEd1V2MzRFFuQ0xNdmRaUFFtZDJ4NW0wYWxIdVcyV19UenA0MFMyQjJaT3BheTNPWHlvd2V6QmJPTDJEREczbkRHSHRVVk4waUhIdEFocWVSOS1lMXlyTTZPSWozZUtuRUZWeXY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-27T13:22:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - The Motley Fool",
+          "t": "1 人工智能(AI)股票 可能比Nvidia更值钱 5 从现在开始 - Motley愚弄",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzY4VjN6a2RiUmhFd3lEMkdlWVltb2Z4Rk90VVpveWd3MnIyakIwcGtvWS1nVEF0SE81NEYtUHQ4TEtCa2JxTnFLRk1vYTRGRGhJaktlREh0ZHBYZkdJeEhwWEZEdTkwVWZPT2w3a0dvWmVnd3RCaXFsNjZWeDFURDRjYmd6NkNjcEtTQ0JHNXVHQ0p4clVJX2VYaVhxaGk4SGFrLTFiUjR5ck5xNWxEWjg0UkVmUlZRSDBtdlJ6ZkY5VEVITDJFRVlDYw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-27T13:02:01Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-27-b11a3e025bd07ea194b4",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T13:46:30Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
+      "first_published_at": "2026-12-27T13:02:01Z",
+      "latest_published_at": "2026-12-27T13:22:01Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     },
     {
       "title": "商务部：对美两起贸易壁垒调查结论将适时公布 - 观察者网",
@@ -1316,12 +1475,12 @@
       "id": "2026-12-27-1d28fc809495a3890954",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T14:31:42Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T09:20:29Z",
       "latest_published_at": "2026-12-27T13:21:26Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     {
       "title": "菲律宾西达沃省附近海域发生5.5级地震 - 中国新闻网",
@@ -1383,193 +1542,11 @@
       "id": "2026-12-27-1b6d31a5713336eadc67",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:46:27Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
+      "last_ranked_at": "2026-12-27T21:16:30Z",
       "first_published_at": "2026-12-27T03:02:27Z",
       "latest_published_at": "2026-12-27T11:22:27Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
-    },
-    {
-      "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 中华网新闻",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yblZfdGRRampNZzRPb3FtMTJSWUxILWFLODM0ejJjQTh6bzF4b0ttVGp5Q1FwUllURUp4NDQ0ZnlDbm03QjlKT1lHZ2M1dzU0RGtCYU1kTkdRQWpwU3dHWkNUUEsteWdLdVA3aHUzOThMdw?oc=5",
-      "summary": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 中华网新闻 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中华网新闻",
-      "publisher_url": "https://news.china.com",
-      "country": "CN",
-      "published_at": "2026-12-27T07:33:04Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中华网新闻",
-        "新华网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 中华网新闻",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yblZfdGRRampNZzRPb3FtMTJSWUxILWFLODM0ejJjQTh6bzF4b0ttVGp5Q1FwUllURUp4NDQ0ZnlDbm03QjlKT1lHZ2M1dzU0RGtCYU1kTkdRQWpwU3dHWkNUUEsteWdLdVA3aHUzOThMdw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.china.com",
-          "published_at": "2026-12-27T07:33:04Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中华网新闻"
-        },
-        {
-          "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQelRoVlB2dHZnMm9SbkZKbkFYZS1MeENyLXFfUjMtemZSazdQYWViR3BPMlh4ZldSTWVVZnpnemo2WTFqekMxRmt3OVktQ1UtRkczVXhiVnhLVHhJanUzaHlKYW9QcFFzc3VnUlBmTTljc1haRk90R2k1ZGc0aXlCd2dTb1pQWUM5YkxSTXVxM2Jkdzg4enFTN0NB?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-26T22:55:11Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84dW4yYkhtdldEUnNwZmx5TlgtaGp5bVZoLTU4cjZZendDZ2tmUFVWcXRReWpaTWR6dlRlV3R6RHJrQmhsVXhZenF1UmpTRXNQTml6V0JabmtYN1o4MVRGNjFUS1ZMcmVjdkRuSDhCcXhHM3J0LWVWN0ZzVXdYbk0?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-26T22:47:47Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-27-6a8f4b32fd65b23c82f2",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T14:31:42Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
-      "first_published_at": "2026-12-26T22:47:47Z",
-      "latest_published_at": "2026-12-27T07:33:04Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "2026年我国人形机器人出货量占全球九成以上 - 泉州网",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lUTAwZlk1Rnc5eVFvN0lva05lenFESk5wLVlMcW85VlpEWldLX0JNNURIMTdhMXNYMDZPY2paeEJBRGc2R2xFdlZFc1dyWEZOX1pPd0Y3TlV1WFc5dWxFdk5EMnJVRnBIWHJLSU90Zw?oc=5",
-      "summary": "2026年我国人形机器人出货量占全球九成以上 泉州网 日本智库实探深圳：造机器人，一小时车程找齐配套 观察者网 人形机器人迎量产爬坡前的最后一段路，数据与大脑成胜负手 凤凰网 深圳人形机器人加速跑 新浪财经 机器人进厂实训，考勤看成功率和节拍 汽车之家",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "泉州网",
-      "publisher_url": "https://www.qzwb.com",
-      "country": "CN",
-      "published_at": "2026-12-27T06:12:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "新华网",
-        "新华网客户端",
-        "泉州网"
-      ],
-      "articles": [
-        {
-          "title": "2026年我国人形机器人出货量占全球九成以上 - 泉州网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lUTAwZlk1Rnc5eVFvN0lva05lenFESk5wLVlMcW85VlpEWldLX0JNNURIMTdhMXNYMDZPY2paeEJBRGc2R2xFdlZFc1dyWEZOX1pPd0Y3TlV1WFc5dWxFdk5EMnJVRnBIWHJLSU90Zw?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.qzwb.com",
-          "published_at": "2026-12-27T06:12:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "泉州网"
-        },
-        {
-          "title": "2026年我国人形机器人出货量占全球九成以上 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWNIc1daOV9EVkRJeDl6OV9hQUIyakhudFAwUWxwMVpiQ2d3NmhzQjNUQm81SDQzNHRVUzIwR0gtZUt6M2lxR2pMNkxqUnpfU1A5ZDVBTEVoT3NRRUdBQll2eXRveHhFcTViRTdydllGZ3pDTURpREFSUnFFV1FaTEZyckY3NUFGRV9tTHhhU3lJTkpuS1lrT09n?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-27T02:10:36Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "2026年我国人形机器人出货量占全球九成以上 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4cG1TOUd2SXgzWTBzMlhwa19YOEJ0NzEwR09Pa3RjYXlyZy1xRkhyMmVBOU1XMnNGaXlTYUw5VjVoUTJoV211dlhlQmVmcnNyMTFMaXFqUWJUVHpBbTd2TzUtRFNDeFNmMmhIZW5aamJ5NDBGbWMyZ2NjcE1tdw?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-27T01:35:03Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新华网"
-        },
-        {
-          "title": "2026年我国人形机器人出货量占全球九成以上 - 新蓝网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wQkxLZFhTV2kzczM3R3pjOWh0aXkyVXFCdkFhYzFkR1JEMlJxM2RIZEFRVUd3NkFfNjlxWTJySXJ4dXplRzNSNklhOFd3RFE?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.cztv.com",
-          "published_at": "2026-12-26T07:41:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新蓝网"
-        },
-        {
-          "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高 - IT之家",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00UWt5TUxqUWtZbVBPSHJSM0V0TVRQa0dvR01xOWMyX1ZPX0d0cEg2Um0yOGo0eHByTU81anotV0xnMUNxOFB0T1FHcTI?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.ithome.com",
-          "published_at": "2026-12-26T06:02:19Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "IT之家"
-        },
-        {
-          "title": "2026年我国人形机器人出货量占全球九成以上 - 东方财富",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RejdyUzg5UVEzY2RaZXhnVXVnSFlFNzVUamRQLTNBa1JBTkQxOWtmaVhKcmtPaEhVWUFOZUJIbmFSSC1lbnJKd3hzOWxxaFZkakNKcWtGZFkwbWlncjg4MWkxa09UUQ?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://finance.eastmoney.com",
-          "published_at": "2026-12-26T05:48:50Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "东方财富"
-        },
-        {
-          "title": "2026年我国人形机器人出货量占全球九成以上 - ThePaper.cn",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WMmE1ejUzY2JTc0hxaGVreVlzNFQ3dGdFRG9WcmM4WERxd1p2MmlZRGt6NDhPdDN1bnA2SDdtS0tNTjJTZkRwQ3hxOUdLZG9rSWxvQXpVWmZaUm9UeVRxcg?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.thepaper.cn",
-          "published_at": "2026-12-26T05:44:51Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "ThePaper.cn"
-        }
-      ],
-      "id": "2026-12-26-8fc69c218b3c278dabbd",
-      "detail_path": "data/events/2026-12-26.json",
-      "first_seen_at": "2026-12-26T09:46:40Z",
-      "last_ranked_at": "2026-12-27T21:01:29Z",
-      "first_published_at": "2026-12-26T05:44:51Z",
-      "latest_published_at": "2026-12-27T06:12:00Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
       "rank": 20
     }
   ]
