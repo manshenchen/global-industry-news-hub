@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:16:32Z",
+  "updated_at": "2026-12-28T16:31:24Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -154,7 +154,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 10,
@@ -286,7 +286,7 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T16:08:41Z",
       "total_article_count": 8,
@@ -430,7 +430,7 @@
       "id": "2026-12-28-0edbfb9075dc54c902e0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T02:27:00Z",
       "latest_published_at": "2026-12-28T04:36:12Z",
       "total_article_count": 9,
@@ -549,7 +549,7 @@
       "id": "2026-12-28-08dcc546715988fab12a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T11:46:31Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T11:00:06Z",
       "latest_published_at": "2026-12-28T13:08:45Z",
       "total_article_count": 7,
@@ -668,7 +668,7 @@
       "id": "2026-12-28-e97eecfb4eadc55e2618",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T13:31:35Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T11:05:00Z",
       "latest_published_at": "2026-12-28T11:45:44Z",
       "total_article_count": 7,
@@ -787,155 +787,12 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T01:32:20Z",
       "latest_published_at": "2026-12-28T08:02:41Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 6
-    },
-    {
-      "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - El Paso Times",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc2w5Q2RBVVRmRGhtdkxwcFpBazl1N3BZdlNBakg1a19JRDNPM01YamVfaWd4UmIzeUFxdmpvVm5HUGd2OXFTVXFONk1NdzBXVmx4X1I3MHY0Y1BobHNzQk5IcElaVHRHb25CWUl3dW5QUHJUaGlEX1V0TUgtOUVYX2xoSzBKaWpnc0dkQlNQVmdNNjVxTVZuZ3ZENzgxNkFpamhTd0paVm9xb2puQ2ZpMVlEUXl6OFhsdzFEUHpZdjJyNmJha05qMmVDLWpVbnVOQWFKYQ?oc=5",
-      "summary": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds El Paso Times",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "El Paso Times",
-      "publisher_url": "https://www.elpasotimes.com",
-      "country": "US",
-      "published_at": "2026-12-27T16:28:03Z",
-      "lang": "en",
-      "t": "德国启动 Scanlane 启动 AI Concierge 30秒后酒店可以设置 - El Paso Times",
-      "source_count": 7,
-      "article_count": 7,
-      "sources": [
-        "El Paso Times",
-        "Florida Today",
-        "Kitsap Sun",
-        "The Des Moines Register",
-        "The Detroit News",
-        "The Tennessean",
-        "Wisconsin Farmer"
-      ],
-      "articles": [
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - El Paso Times",
-          "t": "德国启动 Scanlane 启动 AI Concierge 30秒后酒店可以设置 - El Paso Times",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc2w5Q2RBVVRmRGhtdkxwcFpBazl1N3BZdlNBakg1a19JRDNPM01YamVfaWd4UmIzeUFxdmpvVm5HUGd2OXFTVXFONk1NdzBXVmx4X1I3MHY0Y1BobHNzQk5IcElaVHRHb25CWUl3dW5QUHJUaGlEX1V0TUgtOUVYX2xoSzBKaWpnc0dkQlNQVmdNNjVxTVZuZ3ZENzgxNkFpamhTd0paVm9xb2puQ2ZpMVlEUXl6OFhsdzFEUHpZdjJyNmJha05qMmVDLWpVbnVOQWFKYQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.elpasotimes.com",
-          "published_at": "2026-12-27T16:28:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "El Paso Times"
-        },
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Tennessean",
-          "t": "德国启动Scanlane 启动 AI Concierge 30秒后可以设置的酒店 - The Tennesean",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMUNBakFreE43RXhLUGhkeDZ0YlB0WmMzYnFjWU9DTmxpT1lJMHpNS3E4RmZjNVZER3ptby1hYnlwWXBYWGduQnJpTjhaWFNPZVI5MmFkd3kxME0zNnRtSHZOdi1LT21lR1BzRElzTTRCaG9uWm1nRXZFM2dBVXc1b1B3NWJNYWZ5NHI1ZEZyYnB6LXoxZnFrdnBKeGJsQ05lYUN4VDhsZmd5c25BMzRwVlF1bi1oWlhISFdmd2xJdE45SkI3cFQ1Wml0MnQ2V3NMYlZB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.tennessean.com",
-          "published_at": "2026-12-27T16:23:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Tennessean"
-        },
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Detroit News",
-          "t": "德国启动Scanlane发布会AI Concierge 酒店可在30秒内设置 - 底特律新闻",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFhxSDUtX0kxMXAtVFRhektjWkFoTERZSmhVWkIzNlU4WE1sNnBjLUtQY0JGSXlHTkNlRVRCM21YT2dmSTExNVF1c1MtSlBrcklHOWhKUE5BbmlJYlhUM0psSFdWMkVSdkoyQ0tQR1U5aFVndWR4VjllRHBaeDlMVElPbHk2R3BTN243LVU0MnhWTTJBX1J4T0hqYk1USUs3TThwX2tDMGQ0WkZLcXN4UFFwcGphaXJKY25IRFJoVkV1SU5HcTNDeURXbHhmUzdsRF9OTg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.detroitnews.com",
-          "published_at": "2026-12-27T16:22:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Detroit News"
-        },
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Des Moines Register",
-          "t": "德国启动Scanlane 启动 AI Concierge 酒店可在30秒内设置 - 德摩因人登记册",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXl2UFI1TFRMcWVpSzgxTmxFbE9OdlJJUXlUZjJkb2VYRUpaNE16aXJabHhGSDlpa0FVRkJJVFJlRWRfWDR6aFB1akliT1pOdmdhN2FhRy1YTm9jeC1oR0lraHk3aU11MnI3bzZtY0ltbXprTGpWYnQ1eEYxaWRaT1VaQ3RPRFhDOHZVLWRZbEtNZ1VuUXNYekRGVDFPc3VhbXE4cVMwM3BhSVdidkFqczlZTnU3anVmWkY0WnNQdEZuR3dSbkF3SXZvaFVxck9sM01TSEVXNml3Y0li?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.desmoinesregister.com",
-          "published_at": "2026-12-27T16:21:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Des Moines Register"
-        },
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - Kitsap Sun",
-          "t": "德国Scanlane启动器 AI Concierge 30秒后酒店可以设置 - Kitsap Sun",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNU1wTFVkaHNZaWQ3VzdQMnMyZVRvMzJyeEFhVnlra1RRTnNDMUJGU3h6SlBQM1VlNG00ZkhOWFRHdmdyaDdlSnR0ZkgyaHlKcXNSTWg5ZFRQQnMxcmgtM1oyOHY5YUttZVRaT1M0cVQ0NnQxUXlZblJJaDRGSkpyZnItODFnNDhINFAyTGFUenB5eXlBWDQ0M3NYT1VsQ3FOQjBnMTlRdllZeGVmQ2hWM0lxWEhWbkFzVjZ4aHFlZVJURWU1RFZxdFdSbWkxSU9WUEE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kitsapsun.com",
-          "published_at": "2026-12-27T16:20:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Kitsap Sun"
-        },
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - Florida Today",
-          "t": "德国启动Scanlane发布会AI Concierge 酒店30秒后可以设置 - 佛罗里达今天",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUi1QNk96Wi1IT0kyN1JPRnpfbTBwSTBLUnFFRlEwLTdmdXVvcTdzeEtXbzRhbjdxakRBVFh1NnA0cGczOTNhVjVucVVNcENGX1lxeld6VmNfSjR4aUFERlNzNFlvWFlCcl81MS16V2RJN051c2xFOWotMmZxbFFENXFhTGZ1clpCUVN6bHdWbkNVQnltZmo2SERBRGxSS0wzZ3FPdHduU3lxT05CSUdwcUpuaHgtdVc1M1R4cXFIU0xyNlpPQVRfQUN0cVZMR1JhaG5KOEdB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.floridatoday.com",
-          "published_at": "2026-12-27T16:20:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Florida Today"
-        },
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - Wisconsin Farmer",
-          "t": "德国创业Scanlane公司 AI Concierge 酒店30秒后可以设置 - 威斯康星州农民",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQVJsU0lBZE9sYmJGUVU5WjJOam85RTBOcTgtVGs2UDZuaW5TaVY1czAydXh6YjZzWnBTcV9PQTVHZVRxYTZVVkJuVFBIbTBsTEtzYWhqNWtKWk5FZzQ5QkFoRmxZbW1RNFhqSTNNVklyUE1EN3FJSVNYQU5NNkxpMEhrVlBWV09uX1FuQ0V3ZmNETzFMelZWbHZNMkxGRTBwelBnOUo4NnBIWHFlRkpXajFYR01GczZuREtOUWNCa2N2dkVFSjd3Sk1WdTYzbjY5d0E?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wisfarmer.com",
-          "published_at": "2026-12-27T16:18:04Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Wisconsin Farmer"
-        },
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - Savannah Morning News",
-          "t": "德国启动Scanlane发布会AI Concierge 酒店可在30秒内设置 - 草原晨报",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbmpPbkd1NUZIa1ZxYTNWZFZBSW5GTElQa0V4d0FnLS1sWXhZaGh6Nmtlb2dpb2NrSnAtUjhCZ21CZEtuSm5Jdnh0MFpmRzZqYW5Gb2l4ODN6ZUFSVmYtbDZFZ1FDWFpWLURHRDZJQ09aQ1FrUHFxRFNTYXlDbjVOOGFFZTJKVlBqeDVodzZwaHZ0eXpDMkE5T3c5aVBPak5uRmpPbFFBdkZUUGl2VzJOcEpyVE5sLWFHbjEtSGhYNHNzTGpubDdISjVrWDY3ekpVZFBoYw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.savannahnow.com",
-          "published_at": "2026-12-27T16:14:04Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Savannah Morning News"
-        },
-        {
-          "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - The Columbus Dispatch",
-          "t": "德国启动Scanlane发布会 AI Concierge 该酒店可以设置 在30秒 - 哥伦布调度",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnk2dVJzYWRwUW02c28tSlVVLWlJVUItTldkUHVrYWRaMXRjMkhGdVc2aWdaOGlTVzRNcXFaeVlRTFVfaERaV21mcGd3bDRkbzRlTENlMW5HclNyYmpuMnQ4WjVHMTNRZ3ZhQkRTakFHdkctTlFyUXNkWFJTZERhY0o2U3BReG4wTS1abjAxUTBlODVYSGFPQVl2T0NFWHI4N05VeGtfUkxxQWYtOUFLdHhld2dwaGV1Q0VtdDV5TnVYX0ZsWmcweW5GRjZvdWRD?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.dispatch.com",
-          "published_at": "2026-12-27T16:13:04Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Columbus Dispatch"
-        }
-      ],
-      "id": "2026-12-28-8b00180ba15486f5b4a3",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
-      "first_published_at": "2026-12-27T16:13:04Z",
-      "latest_published_at": "2026-12-27T16:28:03Z",
-      "total_article_count": 9,
-      "total_source_count": 9,
-      "rank": 7
     },
     {
       "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展” - 上观",
@@ -1023,12 +880,12 @@
       "id": "2026-12-28-ba5a64391be47a4d1890",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-27T21:55:52Z",
       "latest_published_at": "2026-12-28T12:26:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "China submits draft AI law to top legislature for first review, Xinhua reports - StreetInsider",
@@ -1164,12 +1021,12 @@
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T15:46:22Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T11:07:49Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - ABC News - Breaking News, Latest News and Videos",
@@ -1257,12 +1114,12 @@
       "id": "2026-12-28-b88584707b4286d60b75",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T07:16:22Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T04:04:24Z",
       "latest_published_at": "2026-12-28T08:37:47Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "前11月规上工业企业利润同比增长14.8% - ThePaper.cn",
@@ -1362,12 +1219,12 @@
       "id": "2026-12-28-cb0f5605acb9506e645a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T23:46:22Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-27T12:02:00Z",
       "latest_published_at": "2026-12-28T07:55:01Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "人工智能法草案提请全国人大常委会会议初次审议 - 中国科技网",
@@ -1455,12 +1312,12 @@
       "id": "2026-12-28-9e53e65e2ffdd281a809",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T08:01:39Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T02:09:09Z",
       "latest_published_at": "2026-12-28T07:19:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -1548,12 +1405,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "Hollywood inches towards acceptance of AI - Firstpost",
@@ -1628,12 +1485,12 @@
       "id": "2026-12-28-78401e24c931549ae3f6",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T01:29:41Z",
       "latest_published_at": "2026-12-28T08:45:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "From Biology to Digital Epidemiology, EPFL Professor Marcel Salathé Tells Tomorrow, Today Why AI Claims Need Evidence - The Detroit News",
@@ -1708,12 +1565,12 @@
       "id": "2026-12-28-6b3916e9b1142779a4d9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T12:16:28Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T05:15:00Z",
       "latest_published_at": "2026-12-28T05:57:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "China's top legislature mulls draft AI law - China.org.cn",
@@ -1788,12 +1645,12 @@
       "id": "2026-12-29-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T16:01:36Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "前11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7% - 东方财富",
@@ -1868,12 +1725,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-28T05:31:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales - Cincinnati Enquirer",
@@ -1948,12 +1805,12 @@
       "id": "2026-12-28-eabf8e9c68bc97c61db4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T07:31:36Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T05:17:02Z",
       "latest_published_at": "2026-12-28T05:28:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "最高法发布维护金融安全专题指导性案例，涉上市公司退市案例等 - 东方财富",
@@ -2027,12 +1884,12 @@
       "id": "2026-12-28-1b411929451fd115223c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T09:16:26Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T07:05:53Z",
       "latest_published_at": "2026-12-28T09:19:45Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "UPDATED: Trump says US launches strike against Cuba",
@@ -2130,11 +1987,90 @@
       "id": "2026-12-28-830587b679f7e4df28a8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T08:01:39Z",
-      "last_ranked_at": "2026-12-28T16:16:32Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
       "first_published_at": "2026-12-28T07:14:26Z",
       "latest_published_at": "2026-12-28T10:49:45Z",
       "total_article_count": 6,
       "total_source_count": 5,
+      "rank": 19
+    },
+    {
+      "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40RUxjRXNlcS04ang4V0JKZEJveXVKc3BaNnowS2lMbkJXTGtkcTJHREhjdEVFSzBkWUFZaHc2NUZaT2licTBYM21YbmcwME5walRtaUZxZTRhMnJWalhDWi12TllVVzhf?oc=5",
+      "summary": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-28T02:40:29Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 4,
+      "sources": [
+        "中国新闻网",
+        "搜狐网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40RUxjRXNlcS04ang4V0JKZEJveXVKc3BaNnowS2lMbkJXTGtkcTJHREhjdEVFSzBkWUFZaHc2NUZaT2licTBYM21YbmcwME5walRtaUZxZTRhMnJWalhDWi12TllVVzhf?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-28T02:40:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlNqN0JDdXR2MHBVamZyNmNuUlpZZ01MTlFIYnUweEJkTEQwMTV2NnY5WEVEc05mRXNFTnZYV0FvM1l6UnlDekxlVkdUMUlJZ3pxVHRwbk02a0lpOHAxZE9DZ2pMb3duU21Fb0pUc2JvV2FWWUhMdmpsRHhkVzZTNDdta2F2dHJD?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-28T02:40:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "搜狐网"
+        },
+        {
+          "title": "厄瓜多尔发生沉船事故致6人死亡 - 搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWlZRaTBXX0o2V2tGVjVlTFRmZXVDSGk3dmZNYXdfM0ItOGxQdV9TbExoNmVBdXo1SmNTa1FjVG1vMHVhdnFDVjNDSDgzUkw2LWZ6ZWxYc1NiWU51SGQtdG9uQmxXQTZWd01aZVUzYi14U1VuX2Nhdlp5clJEUUJRR0o4d0RGVC1Y?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-27T20:39:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "搜狐网"
+        },
+        {
+          "title": "厄瓜多尔发生沉船事故致6人死亡 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGN6c0RBZ0V3VFc1RVRzMTVrdnVwal9CbWdJNWF1YUZVYlRRVnA2WFF3dXFsanAwTDZhN0Nfb0tBZXk4blYyb2hBV3ZxeFJCZ1VPRzNLemZFb0U2c1lSajVEMmt0UFBSbXNaa0p5X1ppX005SHhKZlRnNDEwemNlTGVlNXJDM242QXIwVy1GWm80WGl3d0NEcDdn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-27T20:02:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-28-e50f7bb265d123a8a758",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T05:31:41Z",
+      "last_ranked_at": "2026-12-28T16:31:24Z",
+      "first_published_at": "2026-12-27T20:02:10Z",
+      "latest_published_at": "2026-12-28T02:40:29Z",
+      "total_article_count": 4,
+      "total_source_count": 3,
       "rank": 20
     }
   ]
