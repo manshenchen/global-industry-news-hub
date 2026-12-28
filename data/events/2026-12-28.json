@@ -75,12 +75,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-28-8b00180ba15486f5b4a3": {
       "title": "German Startup Scanlane Launches AI Concierge That Hotels Can Set Up in 30 Seconds - El Paso Times",
@@ -220,12 +220,12 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 2
+      "rank": 1
     },
     "2026-12-28-41b3bd8368694b2cf2c8": {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -313,12 +313,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-28-22d85eba794a4f0a39af": {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -512,7 +512,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 8,
@@ -793,12 +793,12 @@
       "id": "2026-12-28-f6162bac1bde2c9c927a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T00:31:35Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T20:41:01Z",
       "latest_published_at": "2026-12-28T03:10:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
     },
     "2026-12-28-ba5a64391be47a4d1890": {
       "title": "“促进民营经济健康发展、高质量发展” - 求是",
@@ -873,12 +873,12 @@
       "id": "2026-12-28-ba5a64391be47a4d1890",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T21:55:52Z",
       "latest_published_at": "2026-12-28T01:23:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 10
     },
     "2026-12-28-5519f3470b66319c2557": {
       "title": "12月28日起全国铁路实行新列车运行图 - 中国日报网",
@@ -1020,12 +1020,12 @@
       "id": "2026-12-28-0612631a9fd75dd636d3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:16:26Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T09:03:23Z",
       "latest_published_at": "2026-12-28T00:43:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 11
     },
     "2026-12-28-c9994c8a6dd40153aa1a": {
       "title": "フィギュアスケート:タチアナ・タラソワさん死去 浅田真央さん・荒川静香さん元コーチ - 日本経済新聞",
@@ -1240,10 +1240,9 @@
       "published_at": "2026-12-28T04:36:12Z",
       "lang": "en",
       "t": "中国向最高立法机关提交AI法案草案供先审,新华社报告-SRN新闻",
-      "source_count": 9,
-      "article_count": 9,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
-        "Cryptonews.net",
         "Durham Herald Sun",
         "Fresno Bee",
         "Raleigh News & Observer",
@@ -1366,12 +1365,12 @@
       "id": "2026-12-28-0edbfb9075dc54c902e0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-28T02:27:00Z",
       "latest_published_at": "2026-12-28T04:36:12Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 1
+      "rank": 2
     },
     "2026-12-28-bd15993ff41cde6e7bfb": {
       "title": "相模原殺傷事件の植松聖死刑囚ら2人の死刑を執行 法務省 [津久井やまゆり園事件] - 朝日新聞",
@@ -1567,12 +1566,12 @@
       "id": "2026-12-28-78401e24c931549ae3f6",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-28T01:29:41Z",
       "latest_published_at": "2026-12-28T02:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-28-27f08b855e5e1f7dd9aa": {
       "title": "总行级战略签约密集落地 银行同业合作转向“能力共建” - 中证网",
@@ -1714,12 +1713,12 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-28T02:35:43Z",
       "latest_published_at": "2026-12-28T03:36:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 9
     },
     "2026-12-28-4b8c08420bbb6ab38125": {
       "title": "罔顾民意日本自民党各地方分支重启筹款派对- 环球新闻 - 东南网",
@@ -1781,12 +1780,12 @@
       "id": "2026-12-28-4b8c08420bbb6ab38125",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:31:41Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T21:40:37Z",
       "latest_published_at": "2026-12-28T03:18:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-28-e50f7bb265d123a8a758": {
       "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
@@ -1848,12 +1847,12 @@
       "id": "2026-12-28-e50f7bb265d123a8a758",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:31:41Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T20:02:10Z",
       "latest_published_at": "2026-12-28T02:40:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-28-77b14163cdbbdf7f37af": {
       "title": "前11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7% - 东方财富",
@@ -1928,33 +1927,59 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-28T05:31:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 8
     },
     "2026-12-28-0f0ed8ddd744f81edb69": {
-      "title": "China's top legislature mulls draft AI law - CGTN",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkdPSlRsQ1I4MlctanNQRXFoMExFeWpVMlpQZnBIYTYtOVU1bVprUkpsaUphRTNrcmsxS2VBZ0ZRbjUzbmRHSy1udEhWdDV6ckR4SjhqUkxZSzN6Y0o4OEFGelFrb2NTN3NRUmo2dUdqMGlwc2pTZE5aMHEzV1kyRDVNekZIX1I5Mm45dEVtejhzN05TNGkzX0JPdldwYkE0?oc=5",
-      "summary": "China's top legislature mulls draft AI law CGTN",
+      "title": "China's top legislature mulls draft AI law - China.org.cn",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRnFkdjZJOThiSnR0TnVXVFRhUjNUVXpBYXBkNDBYZkNmQmpLSVJPS0NBbFRSWmFsMUs4MVY5aWVMb0hpZzU0TW1SVjFMWVhsNldOTlVBTnJwdUJ3NTNGcUFEOTB5dUVBNGc?oc=5",
+      "summary": "China's top legislature mulls draft AI law China.org.cn",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "CGTN",
-      "publisher_url": "https://news.cgtn.com",
+      "publisher": "China.org.cn",
+      "publisher_url": "http://www.china.org.cn",
       "country": "US",
-      "published_at": "2026-12-28T03:05:24Z",
+      "published_at": "2026-12-28T05:36:35Z",
       "lang": "en",
-      "t": "中国最高立法会的《AI法》草案-CGTN",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "中国最高立法机关穆尔斯草案AI法-China.org.cn.",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "CGTN",
+        "China.org.cn",
         "chinadailyhk",
+        "Cryptonews.net",
         "Global Times"
       ],
       "articles": [
+        {
+          "title": "China's top legislature mulls draft AI law - China.org.cn",
+          "t": "中国最高立法机关穆尔斯草案AI法-China.org.cn.",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRnFkdjZJOThiSnR0TnVXVFRhUjNUVXpBYXBkNDBYZkNmQmpLSVJPS0NBbFRSWmFsMUs4MVY5aWVMb0hpZzU0TW1SVjFMWVhsNldOTlVBTnJwdUJ3NTNGcUFEOTB5dUVBNGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "http://www.china.org.cn",
+          "published_at": "2026-12-28T05:36:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "China.org.cn"
+        },
+        {
+          "title": "China submits draft AI law to top legislature for review - Cryptonews.net",
+          "t": "中国将AI法草案提交最高立法机关审查-Cryptonews.net.",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hUHBmVktJRk41MkE0VDh0WFpFUU54VFp2bVNXRFpfTUNOME1kVTdkc25jdjhIZDVKUnVuYlA0a2RIamlSUzQwNUQxYVF2aTQxU3BPMFhR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cryptonews.net",
+          "published_at": "2026-12-28T03:53:49Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Cryptonews.net"
+        },
         {
           "title": "China's top legislature mulls draft AI law - CGTN",
           "t": "中国最高立法会的《AI法》草案-CGTN",
@@ -1995,33 +2020,46 @@
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-28T02:35:00Z",
-      "latest_published_at": "2026-12-28T03:05:24Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 17
+      "latest_published_at": "2026-12-28T05:36:35Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 4
     },
     "2026-12-28-a6220adcd5a6c4b3091c": {
-      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - WRAL",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0pSQk9qSTRaWDRIVzd1VGdjS1ZBdTJBbXFEQVRHNlNEZTlBSUJ1eGhKa0Q1MjhFVll1MlVtNTIzSVpTZm5CZGg4amlkRXBlbHRUZ3RNamxwWjlZSTlic2h5NmJweFVrdjJCcHBQOWdtS1JFeHhzMVE3MGstT3l2SkxmX2lHdWJNRXZJT0VGMHBGVjlaMkRYYVR0NS1jYU9yNlpsU3F1SmdkaFg0ZVQzaXpadw?oc=5",
-      "summary": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips WRAL",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - NPR",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX005V1RxeVlYNlQyT25JNkNzWlkxYm1MS0VydG52M01xekl4dnRXaDc2Q1VxcUFsSWdzMFRXNVRIYnN3UmlnbXhyc084ZTBRMFBPczcxSzdUcWNXT0xCT3dPSFVLSVJ2OVpQWXBKTFdSUjB4NDY3QjBfd2M2QUQtNWgwbw?oc=5",
+      "summary": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips NPR",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WRAL",
-      "publisher_url": "https://www.wral.com",
+      "publisher": "NPR",
+      "publisher_url": "https://www.npr.org",
       "country": "US",
-      "published_at": "2026-12-28T05:52:13Z",
+      "published_at": "2026-12-28T06:31:56Z",
       "lang": "en",
-      "t": "新加坡对Nvidia AI芯片非法转让的指控",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "新加坡对据称非法转让Nvidia AI芯片的Megaspe提出指控 - NPR",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "NPR",
         "The Seattle Times",
         "U.S. News & World Report",
         "WRAL"
       ],
       "articles": [
+        {
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - NPR",
+          "t": "新加坡对据称非法转让Nvidia AI芯片的Megaspe提出指控 - NPR",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX005V1RxeVlYNlQyT25JNkNzWlkxYm1MS0VydG52M01xekl4dnRXaDc2Q1VxcUFsSWdzMFRXNVRIYnN3UmlnbXhyc084ZTBRMFBPczcxSzdUcWNXT0xCT3dPSFVLSVJ2OVpQWXBKTFdSUjB4NDY3QjBfd2M2QUQtNWgwbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.npr.org",
+          "published_at": "2026-12-28T06:31:56Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NPR"
+        },
         {
           "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - WRAL",
           "t": "新加坡对Nvidia AI芯片非法转让的指控",
@@ -2062,12 +2100,12 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-28T05:45:00Z",
-      "latest_published_at": "2026-12-28T05:52:13Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 13
+      "latest_published_at": "2026-12-28T06:31:56Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 7
     },
     "2026-12-28-f1254998cae074f6c089": {
       "title": "苏丹宣布埃塞俄比亚为“侵略国”，召回驻埃塞大使 - 观察者网",
@@ -2129,13 +2167,80 @@
       "id": "2026-12-28-f1254998cae074f6c089",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:31:34Z",
-      "last_ranked_at": "2026-12-28T06:31:34Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
       "first_published_at": "2026-12-27T22:56:17Z",
       "latest_published_at": "2026-12-28T03:34:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 16
+    },
+    "2026-12-28-48966af5a2f9c00243b4": {
+      "title": "Amid AI use, workers also honing 'human value' - chinadailyhk",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JMTdWOFRmQ01idFM1dEdoX2MzMlA5clQwcUxiVG83cExTSVd6YUR2WTBZZW1zYnFUVFl5bW93ZlhkVlg0ZlhaX0xrS0xFWU1SVkxmZ3lMVWQ?oc=5",
+      "summary": "Amid AI use, workers also honing 'human value' chinadailyhk",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "chinadailyhk",
+      "publisher_url": "https://www.chinadailyasia.com",
+      "country": "US",
+      "published_at": "2026-12-28T06:36:38Z",
+      "lang": "en",
+      "t": "在人工智能的运用中,工人们还磨练着“人的价值”-chanadailehk",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "China Daily",
+        "China Daily Global Edition",
+        "chinadailyhk"
+      ],
+      "articles": [
+        {
+          "title": "Amid AI use, workers also honing 'human value' - chinadailyhk",
+          "t": "在人工智能的运用中,工人们还磨练着“人的价值”-chanadailehk",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JMTdWOFRmQ01idFM1dEdoX2MzMlA5clQwcUxiVG83cExTSVd6YUR2WTBZZW1zYnFUVFl5bW93ZlhkVlg0ZlhaX0xrS0xFWU1SVkxmZ3lMVWQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.chinadailyasia.com",
+          "published_at": "2026-12-28T06:36:38Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "chinadailyhk"
+        },
+        {
+          "title": "Amid AI use, workers also honing 'human value' - China Daily",
+          "t": "在AI使用中,工人也磨练出\"人的价值\"-中国日报",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mTWphQkVtNjRtV1lwelN4VW9LM0N1amFUVjBQZ19udW81dl9lb2xSQWxsazFRaEU1YjZsRUxwZTFLcjNwWWg0ZjN5eGZTaExrcU1GSFAtYTRZR0JVOTRQdFhqc0tpTEEtVzFYa0FpYko0b0s3Q1JKYjRJRHlRdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.chinadaily.com.cn",
+          "published_at": "2026-12-27T23:02:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "China Daily"
+        },
+        {
+          "title": "Amid AI use, workers also honing 'human value' - China Daily Global Edition",
+          "t": "在人工智能的使用中,工人们还磨练着\"人的价值\"——中国日报全球版",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTNfcUZCS0hDTVROVmxWc0M5NU9MaXJrR2otX0o1QjRaYUQyWmlBT3IwRjBzcjVMd2VvMmIzY3R2enoyNjBaZ09zWkNGanUyc0dyTF9waV80d1U3RjVpZ3VXR2FTWjByZUo5cXJRRkUwUi1SWUZVOVJjM3RkOTZmNHh3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://global.chinadaily.com.cn",
+          "published_at": "2026-12-27T23:02:25Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "China Daily Global Edition"
+        }
+      ],
+      "id": "2026-12-28-48966af5a2f9c00243b4",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "first_published_at": "2026-12-27T23:02:25Z",
+      "latest_published_at": "2026-12-28T06:36:38Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-28T06:31:34Z"
+  "updated_at": "2026-12-28T06:46:21Z"
 }
