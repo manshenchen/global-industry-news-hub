@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:46:21Z",
+  "updated_at": "2026-12-28T07:01:39Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -141,7 +141,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 9,
@@ -285,7 +285,7 @@
       "id": "2026-12-28-0edbfb9075dc54c902e0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-28T02:27:00Z",
       "latest_published_at": "2026-12-28T04:36:12Z",
       "total_article_count": 9,
@@ -417,105 +417,12 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 8,
       "total_source_count": 8,
       "rank": 3
-    },
-    {
-      "title": "China's top legislature mulls draft AI law - China.org.cn",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRnFkdjZJOThiSnR0TnVXVFRhUjNUVXpBYXBkNDBYZkNmQmpLSVJPS0NBbFRSWmFsMUs4MVY5aWVMb0hpZzU0TW1SVjFMWVhsNldOTlVBTnJwdUJ3NTNGcUFEOTB5dUVBNGc?oc=5",
-      "summary": "China's top legislature mulls draft AI law China.org.cn",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "China.org.cn",
-      "publisher_url": "http://www.china.org.cn",
-      "country": "US",
-      "published_at": "2026-12-28T05:36:35Z",
-      "lang": "en",
-      "t": "中国最高立法机关穆尔斯草案AI法-China.org.cn.",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "CGTN",
-        "China.org.cn",
-        "chinadailyhk",
-        "Cryptonews.net",
-        "Global Times"
-      ],
-      "articles": [
-        {
-          "title": "China's top legislature mulls draft AI law - China.org.cn",
-          "t": "中国最高立法机关穆尔斯草案AI法-China.org.cn.",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRnFkdjZJOThiSnR0TnVXVFRhUjNUVXpBYXBkNDBYZkNmQmpLSVJPS0NBbFRSWmFsMUs4MVY5aWVMb0hpZzU0TW1SVjFMWVhsNldOTlVBTnJwdUJ3NTNGcUFEOTB5dUVBNGc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "http://www.china.org.cn",
-          "published_at": "2026-12-28T05:36:35Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "China.org.cn"
-        },
-        {
-          "title": "China submits draft AI law to top legislature for review - Cryptonews.net",
-          "t": "中国将AI法草案提交最高立法机关审查-Cryptonews.net.",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hUHBmVktJRk41MkE0VDh0WFpFUU54VFp2bVNXRFpfTUNOME1kVTdkc25jdjhIZDVKUnVuYlA0a2RIamlSUzQwNUQxYVF2aTQxU3BPMFhR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://cryptonews.net",
-          "published_at": "2026-12-28T03:53:49Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Cryptonews.net"
-        },
-        {
-          "title": "China's top legislature mulls draft AI law - CGTN",
-          "t": "中国最高立法会的《AI法》草案-CGTN",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkdPSlRsQ1I4MlctanNQRXFoMExFeWpVMlpQZnBIYTYtOVU1bVprUkpsaUphRTNrcmsxS2VBZ0ZRbjUzbmRHSy1udEhWdDV6ckR4SjhqUkxZSzN6Y0o4OEFGelFrb2NTN3NRUmo2dUdqMGlwc2pTZE5aMHEzV1kyRDVNekZIX1I5Mm45dEVtejhzN05TNGkzX0JPdldwYkE0?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://news.cgtn.com",
-          "published_at": "2026-12-28T03:05:24Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "CGTN"
-        },
-        {
-          "title": "China's top legislature mulls draft AI law - chinadailyhk",
-          "t": "中国最高立法机关的《AI法》草案-中国",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KbU0zWGFaUGZoU2pVMGNmWEF3NkxqQmVYSHQ0c0ZoUFMwX2lmSmt5RUozeW91ZGlBa09idzYwc1ZkUGNoSTdacFdWbTBaRFdCWF9rcmU0S3g?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.chinadailyasia.com",
-          "published_at": "2026-12-28T03:01:08Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "chinadailyhk"
-        },
-        {
-          "title": "China's top legislature mulls draft AI law - Global Times",
-          "t": "中国最高立法机关的《AI法》草案-全球时报",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43elViSnl1Z2ttOHB1bnUwc1FkbDVxUnhraDFEX3ctV1BWVm1iR1JWZFFJRVl5MjFqUXdMU0FwMGJfLTdwT0k4em54em5IaVU3ZkNJSUpIVFF4M1lfOVF6ODFn?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.globaltimes.cn",
-          "published_at": "2026-12-28T02:35:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Global Times"
-        }
-      ],
-      "id": "2026-12-28-0f0ed8ddd744f81edb69",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
-      "first_published_at": "2026-12-28T02:35:00Z",
-      "latest_published_at": "2026-12-28T05:36:35Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 4
     },
     {
       "title": "酝酿对古巴开战？ 美军向佛州调遣大批加油机 - 中国经济网",
@@ -603,12 +510,12 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T12:32:51Z",
       "latest_published_at": "2026-12-27T23:29:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -696,11 +603,139 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
+      "rank": 5
+    },
+    {
+      "title": "China submits draft AI law to top legislature for first review, Xinhua reports - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0Y4LW1QUUJEb2NPREhvVFdINlRQc0JreWRaX3JYYTgybExiMTJTcWI1TU5pWi1wYUFLQzJ2LW1nVTBHazczeFBHTjNpbFBfZENHSmpDQUl3aWVkMWRVZXg1VDZNalV2VTJOejloZmhybUNxZUNYNmxHd3V2anpxazF0Wmo3cF9lZm9HYXFWZWhEVFJjMUJvM3JuMkJOSEgyWHVqNG9qcFZvTG9GWVdDeXhOYS1oUUtvY1dSX3hXeTAwdlkwbG9MUUpRU3lveG8?oc=5",
+      "summary": "China submits draft AI law to top legislature for first review, Xinhua reports Investing.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Investing.com",
+      "publisher_url": "https://www.investing.com",
+      "country": "US",
+      "published_at": "2026-12-28T06:51:13Z",
+      "lang": "en",
+      "t": "中国向最高立法机关提交AI法草案进行首次审查,新华社报告-Investment.com",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "China Labour Bulletin",
+        "Cryptonews.net",
+        "FXStreet",
+        "Investing.com"
+      ],
+      "articles": [
+        {
+          "title": "China submits draft AI law to top legislature for first review, Xinhua reports - Investing.com",
+          "t": "中国向最高立法机关提交AI法草案进行首次审查,新华社报告-Investment.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0Y4LW1QUUJEb2NPREhvVFdINlRQc0JreWRaX3JYYTgybExiMTJTcWI1TU5pWi1wYUFLQzJ2LW1nVTBHazczeFBHTjNpbFBfZENHSmpDQUl3aWVkMWRVZXg1VDZNalV2VTJOejloZmhybUNxZUNYNmxHd3V2anpxazF0Wmo3cF9lZm9HYXFWZWhEVFJjMUJvM3JuMkJOSEgyWHVqNG9qcFZvTG9GWVdDeXhOYS1oUUtvY1dSX3hXeTAwdlkwbG9MUUpRU3lveG8?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.investing.com",
+          "published_at": "2026-12-28T06:51:13Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "China's top legislature mulls draft AI law - China.org.cn",
+          "t": "中国最高立法机关穆尔斯草案AI法-China.org.cn.",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRnFkdjZJOThiSnR0TnVXVFRhUjNUVXpBYXBkNDBYZkNmQmpLSVJPS0NBbFRSWmFsMUs4MVY5aWVMb0hpZzU0TW1SVjFMWVhsNldOTlVBTnJwdUJ3NTNGcUFEOTB5dUVBNGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "http://www.china.org.cn",
+          "published_at": "2026-12-28T05:36:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "China.org.cn"
+        },
+        {
+          "title": "China's draft ‌AI ‌law submitted ​to country's top legislature ‌for a ⁠first review – Xinhua - FXStreet",
+          "t": "中国的QQAI QQLAW草案提交国家上层立法机关,",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2lmVG9CbWUyUzhDRFBNZW9KbE5FSXJLR2FfWWJ3MWVvQ0F5QVFtS0lobldSdzdpbDV0eTg4Vk5UeGd4NXNaa05UT0d2LWIwTXVmc3Y5TTVMNGtLSWlPYUF5SWZ6WUNjQklnVDREMW9DWlBvMHFLUmhXOEZVb0lMTFJ1dGFXdGE3MjI5VG5QaDVpUXBfanhXRUMwdXd3VndKNll6UjlyT3BlbXh1c3otQl9hRTRxOGR2M2VHY0JOV25HOFpY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fxstreet.com",
+          "published_at": "2026-12-28T05:28:21Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "FXStreet"
+        },
+        {
+          "title": "China submits draft AI law to top legislature for review - Cryptonews.net",
+          "t": "中国将AI法草案提交最高立法机关审查-Cryptonews.net.",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hUHBmVktJRk41MkE0VDh0WFpFUU54VFp2bVNXRFpfTUNOME1kVTdkc25jdjhIZDVKUnVuYlA0a2RIamlSUzQwNUQxYVF2aTQxU3BPMFhR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cryptonews.net",
+          "published_at": "2026-12-28T03:53:49Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Cryptonews.net"
+        },
+        {
+          "title": "China's top legislature mulls draft AI law - CGTN",
+          "t": "中国最高立法会的《AI法》草案-CGTN",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkdPSlRsQ1I4MlctanNQRXFoMExFeWpVMlpQZnBIYTYtOVU1bVprUkpsaUphRTNrcmsxS2VBZ0ZRbjUzbmRHSy1udEhWdDV6ckR4SjhqUkxZSzN6Y0o4OEFGelFrb2NTN3NRUmo2dUdqMGlwc2pTZE5aMHEzV1kyRDVNekZIX1I5Mm45dEVtejhzN05TNGkzX0JPdldwYkE0?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://news.cgtn.com",
+          "published_at": "2026-12-28T03:05:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "CGTN"
+        },
+        {
+          "title": "China’s first AI law draft submitted to top legislature for review - China Labour Bulletin",
+          "t": "中国第一部AI法草案提交最高立法机关审查-中国劳动公报",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVZGV2xBWHB3UUU4TDVmQW55clZXcXBaVVZBOTRMT3JKUXRQd3U4eXFYOHdNd3JZTXdPRXBhbHBlQ3ppSmVuZ3NsNHgxNDBSZVNXdkpaOGJxWlg2SVlRRU52WTdOYjJqMEVjZlUxZEVvYzdvR3lxZWdJWXpOZDhnNmVtZlgzRHVhS3Mtd01PLS1pNzJPWEVjbXZR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://clb.org.hk",
+          "published_at": "2026-12-28T03:01:31Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "China Labour Bulletin"
+        },
+        {
+          "title": "China's top legislature mulls draft AI law - chinadailyhk",
+          "t": "中国最高立法机关的《AI法》草案-中国",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KbU0zWGFaUGZoU2pVMGNmWEF3NkxqQmVYSHQ0c0ZoUFMwX2lmSmt5RUozeW91ZGlBa09idzYwc1ZkUGNoSTdacFdWbTBaRFdCWF9rcmU0S3g?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.chinadailyasia.com",
+          "published_at": "2026-12-28T03:01:08Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "chinadailyhk"
+        },
+        {
+          "title": "China's top legislature mulls draft AI law - Global Times",
+          "t": "中国最高立法机关的《AI法》草案-全球时报",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43elViSnl1Z2ttOHB1bnUwc1FkbDVxUnhraDFEX3ctV1BWVm1iR1JWZFFJRVl5MjFqUXdMU0FwMGJfLTdwT0k4em54em5IaVU3ZkNJSUpIVFF4M1lfOVF6ODFn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.globaltimes.cn",
+          "published_at": "2026-12-28T02:35:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Global Times"
+        }
+      ],
+      "id": "2026-12-28-0f0ed8ddd744f81edb69",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
+      "first_published_at": "2026-12-28T02:35:00Z",
+      "latest_published_at": "2026-12-28T06:51:13Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 6
     },
     {
@@ -776,12 +811,92 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T06:31:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 7
+    },
+    {
+      "title": "China's top legislature mulls draft AI law - China.org.cn",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRnFkdjZJOThiSnR0TnVXVFRhUjNUVXpBYXBkNDBYZkNmQmpLSVJPS0NBbFRSWmFsMUs4MVY5aWVMb0hpZzU0TW1SVjFMWVhsNldOTlVBTnJwdUJ3NTNGcUFEOTB5dUVBNGc?oc=5",
+      "summary": "China's top legislature mulls draft AI law China.org.cn",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "China.org.cn",
+      "publisher_url": "http://www.china.org.cn",
+      "country": "US",
+      "published_at": "2026-12-28T05:36:35Z",
+      "lang": "en",
+      "t": "中国最高立法机关穆尔斯草案AI法-China.org.cn.",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "CGTN",
+        "China.org.cn",
+        "chinadailyhk",
+        "Global Times"
+      ],
+      "articles": [
+        {
+          "title": "China's top legislature mulls draft AI law - China.org.cn",
+          "t": "中国最高立法机关穆尔斯草案AI法-China.org.cn.",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tRnFkdjZJOThiSnR0TnVXVFRhUjNUVXpBYXBkNDBYZkNmQmpLSVJPS0NBbFRSWmFsMUs4MVY5aWVMb0hpZzU0TW1SVjFMWVhsNldOTlVBTnJwdUJ3NTNGcUFEOTB5dUVBNGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "http://www.china.org.cn",
+          "published_at": "2026-12-28T05:36:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "China.org.cn"
+        },
+        {
+          "title": "China's top legislature mulls draft AI law - CGTN",
+          "t": "中国最高立法会的《AI法》草案-CGTN",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkdPSlRsQ1I4MlctanNQRXFoMExFeWpVMlpQZnBIYTYtOVU1bVprUkpsaUphRTNrcmsxS2VBZ0ZRbjUzbmRHSy1udEhWdDV6ckR4SjhqUkxZSzN6Y0o4OEFGelFrb2NTN3NRUmo2dUdqMGlwc2pTZE5aMHEzV1kyRDVNekZIX1I5Mm45dEVtejhzN05TNGkzX0JPdldwYkE0?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://news.cgtn.com",
+          "published_at": "2026-12-28T03:05:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "CGTN"
+        },
+        {
+          "title": "China's top legislature mulls draft AI law - chinadailyhk",
+          "t": "中国最高立法机关的《AI法》草案-中国",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KbU0zWGFaUGZoU2pVMGNmWEF3NkxqQmVYSHQ0c0ZoUFMwX2lmSmt5RUozeW91ZGlBa09idzYwc1ZkUGNoSTdacFdWbTBaRFdCWF9rcmU0S3g?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.chinadailyasia.com",
+          "published_at": "2026-12-28T03:01:08Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "chinadailyhk"
+        },
+        {
+          "title": "China's top legislature mulls draft AI law - Global Times",
+          "t": "中国最高立法机关的《AI法》草案-全球时报",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43elViSnl1Z2ttOHB1bnUwc1FkbDVxUnhraDFEX3ctV1BWVm1iR1JWZFFJRVl5MjFqUXdMU0FwMGJfLTdwT0k4em54em5IaVU3ZkNJSUpIVFF4M1lfOVF6ODFn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.globaltimes.cn",
+          "published_at": "2026-12-28T02:35:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Global Times"
+        }
+      ],
+      "id": "2026-12-28-0f0ed8ddd744f81edb69",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T07:01:39Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
+      "first_published_at": "2026-12-28T02:35:00Z",
+      "latest_published_at": "2026-12-28T05:36:35Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 8
     },
     {
       "title": "前11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7% - 东方财富",
@@ -856,12 +971,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-28T05:31:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为 - 法治网",
@@ -936,12 +1051,12 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-28T02:35:43Z",
       "latest_published_at": "2026-12-28T03:36:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "“促进民营经济健康发展、高质量发展” - 求是",
@@ -1016,12 +1131,12 @@
       "id": "2026-12-28-ba5a64391be47a4d1890",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T21:55:52Z",
       "latest_published_at": "2026-12-28T01:23:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "中央军委表彰全军装备保障先进单位和先进个人 - 中国共产党新闻网",
@@ -1096,12 +1211,12 @@
       "id": "2026-12-28-0612631a9fd75dd636d3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:16:26Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T09:03:23Z",
       "latest_published_at": "2026-12-28T00:43:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - The Globe and Mail",
@@ -1176,12 +1291,12 @@
       "id": "2026-12-27-b11a3e025bd07ea194b4",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:46:30Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T13:02:01Z",
       "latest_published_at": "2026-12-27T13:22:19Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国新闻网",
@@ -1268,12 +1383,12 @@
       "id": "2026-12-27-3e3c5815b577973988d3",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:16:24Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T01:46:16Z",
       "latest_published_at": "2026-12-27T12:39:06Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "旅行先のSNS投稿で「身バレ」の恐れ…意外と見落としがちな注意点とは - Infoseek",
@@ -1348,12 +1463,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Amid AI use, workers also honing 'human value' - chinadailyhk",
@@ -1415,12 +1530,12 @@
       "id": "2026-12-28-48966af5a2f9c00243b4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:46:21Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T23:02:25Z",
       "latest_published_at": "2026-12-28T06:36:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "苏丹宣布埃塞俄比亚为“侵略国”，召回驻埃塞大使 - 观察者网",
@@ -1482,12 +1597,12 @@
       "id": "2026-12-28-f1254998cae074f6c089",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:31:34Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T22:56:17Z",
       "latest_published_at": "2026-12-28T03:34:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "罔顾民意日本自民党各地方分支重启筹款派对- 环球新闻 - 东南网",
@@ -1549,12 +1664,12 @@
       "id": "2026-12-28-4b8c08420bbb6ab38125",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:31:41Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T21:40:37Z",
       "latest_published_at": "2026-12-28T03:18:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
@@ -1616,12 +1731,12 @@
       "id": "2026-12-28-f6162bac1bde2c9c927a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T00:31:35Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-27T20:41:01Z",
       "latest_published_at": "2026-12-28T03:10:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "Hollywood inches towards acceptance of AI - The Straits Times",
@@ -1683,76 +1798,9 @@
       "id": "2026-12-28-78401e24c931549ae3f6",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
+      "last_ranked_at": "2026-12-28T07:01:39Z",
       "first_published_at": "2026-12-28T01:29:41Z",
       "latest_published_at": "2026-12-28T02:45:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40RUxjRXNlcS04ang4V0JKZEJveXVKc3BaNnowS2lMbkJXTGtkcTJHREhjdEVFSzBkWUFZaHc2NUZaT2licTBYM21YbmcwME5walRtaUZxZTRhMnJWalhDWi12TllVVzhf?oc=5",
-      "summary": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中国新闻网",
-      "publisher_url": "https://www.chinanews.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-28T02:40:29Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国新闻网",
-        "搜狐网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40RUxjRXNlcS04ang4V0JKZEJveXVKc3BaNnowS2lMbkJXTGtkcTJHREhjdEVFSzBkWUFZaHc2NUZaT2licTBYM21YbmcwME5walRtaUZxZTRhMnJWalhDWi12TllVVzhf?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.chinanews.com.cn",
-          "published_at": "2026-12-28T02:40:29Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国新闻网"
-        },
-        {
-          "title": "厄瓜多尔发生沉船事故致6人死亡 - 搜狐网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWlZRaTBXX0o2V2tGVjVlTFRmZXVDSGk3dmZNYXdfM0ItOGxQdV9TbExoNmVBdXo1SmNTa1FjVG1vMHVhdnFDVjNDSDgzUkw2LWZ6ZWxYc1NiWU51SGQtdG9uQmxXQTZWd01aZVUzYi14U1VuX2Nhdlp5clJEUUJRR0o4d0RGVC1Y?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://m.sohu.com",
-          "published_at": "2026-12-27T20:39:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "搜狐网"
-        },
-        {
-          "title": "厄瓜多尔发生沉船事故致6人死亡 - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGN6c0RBZ0V3VFc1RVRzMTVrdnVwal9CbWdJNWF1YUZVYlRRVnA2WFF3dXFsanAwTDZhN0Nfb0tBZXk4blYyb2hBV3ZxeFJCZ1VPRzNLemZFb0U2c1lSajVEMmt0UFBSbXNaa0p5X1ppX005SHhKZlRnNDEwemNlTGVlNXJDM242QXIwVy1GWm80WGl3d0NEcDdn?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2026-12-27T20:02:10Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        }
-      ],
-      "id": "2026-12-28-e50f7bb265d123a8a758",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T05:31:41Z",
-      "last_ranked_at": "2026-12-28T06:46:21Z",
-      "first_published_at": "2026-12-27T20:02:10Z",
-      "latest_published_at": "2026-12-28T02:40:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
