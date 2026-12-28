@@ -220,7 +220,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 9,
@@ -313,12 +313,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-28-22d85eba794a4f0a39af": {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -512,7 +512,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 8,
@@ -588,25 +588,40 @@
       "rank": 18
     },
     "2026-12-28-cb0f5605acb9506e645a": {
-      "title": "规上工业企业利润同比增14.8% - 中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcGxnNUxRX25pM0xsQ2ZraWhQdHEwT09QSVA0cFo4a1UzT1NCTi1QS2UxcmY3VGRkX0w0SE9pSTVKM0JfUS1uNUdJSlpVT3pBcUlWbjA3T1hveFlER0tZOE5IQ0VWZlh1blE?oc=5",
-      "summary": "规上工业企业利润同比增14.8% 中国共产党新闻网 2026年1—11月份全国规模以上工业企业利润增长14.8% 国家统计局 国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍 新浪财经 一财社论：当务之急是畅通经营活动流动性 搜狐网 国家统计局：1-11月酒、饮料和精制茶总营收下降7.4%，总利润下降15.2% 中华网财经",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中国共产党新闻网",
-      "publisher_url": "http://cpc.people.com.cn",
+      "title": "前11月规上工业企业利润同比增长14.8% - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpaFhERkJ5Y0x0anFYN2VWX0h4ZzJCVkJSMldOVUdZME93NVJjd0w4WmdwV0xEa2I5V05RNXJoLUFLSDIyYUNjaWVwakliUFpqUXQ3VTFyM0l6R1V6UW1Qag?oc=5",
+      "summary": "前11月规上工业企业利润同比增长14.8% ThePaper.cn 2026年1—11月份全国规模以上工业企业利润增长14.8% 国家统计局 国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍 新浪财经 一财社论：当务之急是畅通经营活动流动性 搜狐网 国家统计局：1-11月酒、饮料和精制茶总营收下降7.4%，总利润下降15.2% 中华网财经",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "ThePaper.cn",
+      "publisher_url": "https://www.thepaper.cn",
       "country": "CN",
-      "published_at": "2026-12-28T01:10:00Z",
+      "published_at": "2026-12-28T07:55:01Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
+        "ThePaper.cn",
         "中国共产党新闻网",
         "中国青年网",
-        "人民日报"
+        "人民日报",
+        "新京报",
+        "新华网"
       ],
       "articles": [
+        {
+          "title": "前11月规上工业企业利润同比增长14.8% - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpaFhERkJ5Y0x0anFYN2VWX0h4ZzJCVkJSMldOVUdZME93NVJjd0w4WmdwV0xEa2I5V05RNXJoLUFLSDIyYUNjaWVwakliUFpqUXQ3VTFyM0l6R1V6UW1Qag?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-28T07:55:01Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "ThePaper.cn"
+        },
         {
           "title": "规上工业企业利润同比增14.8% - 中国共产党新闻网",
           "t": "",
@@ -618,6 +633,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "权威数读丨前11月规上工业企业利润同比增长14.8% - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRThQck5kZU5EcTRGamJoc3BJalBFZ3gxYkt6TXlnQllhOW9tanQtdWJBNllRWHkwbksxZ0c3eGRKcEV1MUNiOXI3RW5sc2lwbVFpZVJ5al9NbVlMYjJQZXVXS1RfOWVrSXhZQ1BaYmNXMXFVak9mWi1xemVtY2tQVHp2Vl9aNzVf?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-28T00:57:39Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
         },
         {
           "title": "前11月规上工业企业利润同比增14.8% - 中国青年网",
@@ -659,12 +686,12 @@
       "id": "2026-12-28-cb0f5605acb9506e645a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T23:46:22Z",
-      "last_ranked_at": "2026-12-28T05:31:41Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T12:02:00Z",
-      "latest_published_at": "2026-12-28T01:10:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 20
+      "latest_published_at": "2026-12-28T07:55:01Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     "2026-12-28-ecfd8cfc5411a32e5c7a": {
       "title": "喀麦隆首都发生踩踏事件致21死31伤 - 央广网",
@@ -873,12 +900,12 @@
       "id": "2026-12-28-ba5a64391be47a4d1890",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T21:55:52Z",
       "latest_published_at": "2026-12-28T01:23:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-28-5519f3470b66319c2557": {
       "title": "12月28日起全国铁路实行新列车运行图 - 中国日报网",
@@ -1365,7 +1392,7 @@
       "id": "2026-12-28-0edbfb9075dc54c902e0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T02:27:00Z",
       "latest_published_at": "2026-12-28T04:36:12Z",
       "total_article_count": 9,
@@ -1579,12 +1606,12 @@
       "id": "2026-12-28-78401e24c931549ae3f6",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T01:29:41Z",
       "latest_published_at": "2026-12-28T08:45:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-28-27f08b855e5e1f7dd9aa": {
       "title": "总行级战略签约密集落地 银行同业合作转向“能力共建” - 中证网",
@@ -1656,7 +1683,7 @@
     "2026-12-28-9df8f3433ab5df2b85f9": {
       "title": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为 - 法治网",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8td0ZSV3o4YlE3MTd4M0JxSlZ4NjFiY1dQUUZjSzNfd2hLZ0VzMU16Q0kySXRoRVRoSEl3YmdnZjJUNE5WemtOVXJkZjVOLV9BOTB2S3A0OEp0YWc4LVhKbkxUb3dIckttUjZQNXpXQXFkUjlLb3VmcGp3T2hldUU?oc=5",
-      "summary": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为 法治网 【金融法草案三审稿进......_7x24快讯_新浪财经 新浪网 金融法草案将三审，拟对金融消费者、投资者实行分类保护 央视网 招标投标法修订草案二审稿完善监督管理措施 36氪 金融法草案提请三次审议 三审后能否通过值得期待 中华网新闻",
+      "summary": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为 法治网 招标投标法修订草案二审稿完善监督管理措施 36kr.com 法制工作委员会披露多部重要法律草案 第一财经 下周上会！“金融三法”提请审议，金融许可证管理要变？ 证券之星 银行业监督管理法草案三审稿加强数字化监管 大河财立方",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "法治网",
@@ -1752,12 +1779,12 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T01:32:20Z",
       "latest_published_at": "2026-12-28T03:36:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-28-4b8c08420bbb6ab38125": {
       "title": "罔顾民意日本自民党各地方分支重启筹款派对- 环球新闻 - 东南网",
@@ -1898,12 +1925,12 @@
       "id": "2026-12-28-e50f7bb265d123a8a758",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:31:41Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T20:02:10Z",
       "latest_published_at": "2026-12-28T02:40:29Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-28-77b14163cdbbdf7f37af": {
       "title": "前11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7% - 东方财富",
@@ -1978,12 +2005,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-28T05:31:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-28-0f0ed8ddd744f81edb69": {
       "title": "China's top legislature mulls draft AI law - China.org.cn",
@@ -2105,13 +2132,13 @@
       ],
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T10:31:37Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "first_seen_at": "2026-12-28T10:46:25Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T06:51:13Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-28-a6220adcd5a6c4b3091c": {
       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - ABC News - Breaking News, Latest News and Videos",
@@ -2212,7 +2239,7 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T08:47:23Z",
       "total_article_count": 6,
@@ -2493,12 +2520,12 @@
       "id": "2026-12-28-eabf8e9c68bc97c61db4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T07:31:36Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T05:17:02Z",
       "latest_published_at": "2026-12-28T05:28:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-28-9e53e65e2ffdd281a809": {
       "title": "人工智能法草案提请全国人大常委会会议初次审议 - 中国科技网",
@@ -2586,12 +2613,12 @@
       "id": "2026-12-28-9e53e65e2ffdd281a809",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T08:01:39Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T02:09:09Z",
       "latest_published_at": "2026-12-28T07:19:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-28-830587b679f7e4df28a8": {
       "title": "US launches ‘precision strike’ against Cuba, Trump says",
@@ -2733,12 +2760,12 @@
       "id": "2026-12-28-e84077cb367abb148453",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T08:01:39Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T07:26:09Z",
       "latest_published_at": "2026-12-28T10:09:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-28-1b411929451fd115223c": {
       "title": "最高人民法院发布维护金融安全专题指导性案例 - 东方财富",
@@ -2800,13 +2827,13 @@
       "id": "2026-12-28-1b411929451fd115223c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T09:16:26Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T07:05:53Z",
       "latest_published_at": "2026-12-28T07:51:24Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-28T10:31:37Z"
+  "updated_at": "2026-12-28T10:46:25Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:31:37Z",
+  "updated_at": "2026-12-28T10:46:25Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -141,7 +141,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 9,
@@ -285,7 +285,7 @@
       "id": "2026-12-28-0edbfb9075dc54c902e0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T02:27:00Z",
       "latest_published_at": "2026-12-28T04:36:12Z",
       "total_article_count": 9,
@@ -417,7 +417,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 8,
@@ -523,12 +523,118 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T08:47:23Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 4
+    },
+    {
+      "title": "前11月规上工业企业利润同比增长14.8% - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpaFhERkJ5Y0x0anFYN2VWX0h4ZzJCVkJSMldOVUdZME93NVJjd0w4WmdwV0xEa2I5V05RNXJoLUFLSDIyYUNjaWVwakliUFpqUXQ3VTFyM0l6R1V6UW1Qag?oc=5",
+      "summary": "前11月规上工业企业利润同比增长14.8% ThePaper.cn 2026年1—11月份全国规模以上工业企业利润增长14.8% 国家统计局 国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍 新浪财经 一财社论：当务之急是畅通经营活动流动性 搜狐网 国家统计局：1-11月酒、饮料和精制茶总营收下降7.4%，总利润下降15.2% 中华网财经",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "ThePaper.cn",
+      "publisher_url": "https://www.thepaper.cn",
+      "country": "CN",
+      "published_at": "2026-12-28T07:55:01Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 6,
+      "article_count": 6,
+      "sources": [
+        "ThePaper.cn",
+        "中国共产党新闻网",
+        "中国青年网",
+        "人民日报",
+        "新京报",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "前11月规上工业企业利润同比增长14.8% - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpaFhERkJ5Y0x0anFYN2VWX0h4ZzJCVkJSMldOVUdZME93NVJjd0w4WmdwV0xEa2I5V05RNXJoLUFLSDIyYUNjaWVwakliUFpqUXQ3VTFyM0l6R1V6UW1Qag?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-28T07:55:01Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "规上工业企业利润同比增14.8% - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcGxnNUxRX25pM0xsQ2ZraWhQdHEwT09QSVA0cFo4a1UzT1NCTi1QS2UxcmY3VGRkX0w0SE9pSTVKM0JfUS1uNUdJSlpVT3pBcUlWbjA3T1hveFlER0tZOE5IQ0VWZlh1blE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-28T01:10:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "权威数读丨前11月规上工业企业利润同比增长14.8% - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRThQck5kZU5EcTRGamJoc3BJalBFZ3gxYkt6TXlnQllhOW9tanQtdWJBNllRWHkwbksxZ0c3eGRKcEV1MUNiOXI3RW5sc2lwbVFpZVJ5al9NbVlMYjJQZXVXS1RfOWVrSXhZQ1BaYmNXMXFVak9mWi1xemVtY2tQVHp2Vl9aNzVf?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-28T00:57:39Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "前11月规上工业企业利润同比增14.8% - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2VDhnUDZvcm5aZ1l1ZnF2TzlDWEVlTmpsWnEtZEsyc3hoem5qZWJrb0hkUC1SRS1jZ0NNZTBHRV9JWHlpYTN4VldQZVM4OEJoRXJ1NGlfT1daWnhBUU1ialFpT3M?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-27T23:06:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国青年网"
+        },
+        {
+          "title": "规上工业企业利润同比增14.8% - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iMVFudkpCUUVuV1A0Sl9SX014NlIwQ3VlVlhYSG14aWJfallsclhJaFBoalZRZzFCTXIzanZVWVhKX0FxWEh5b083d3lGWFV4OHFKUl9QOVZ5WWtDdVk4MmZORXNpWU9nZDBxRnZpR29rc01aaXhOQnZDbUZSMzA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-27T21:56:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民日报"
+        },
+        {
+          "title": "前11月规上工业企业利润同比增长14.8%，电子行业撑起大头 - 新京报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYjVjSTVQcHMtT2E2WFhPSmVZbzJ0Z2xEb19DRVBUZGY3XzZDTE1xYnA4NXBMQm1YdEo1V2F0SFNzTm82Z1NLT19YUElxX3FJUk9mN3dVUHZuYi14THpfdnV3QXY?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.bjnews.com.cn",
+          "published_at": "2026-12-27T12:02:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新京报"
+        }
+      ],
+      "id": "2026-12-28-cb0f5605acb9506e645a",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T23:46:22Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
+      "first_published_at": "2026-12-27T12:02:00Z",
+      "latest_published_at": "2026-12-28T07:55:01Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     {
       "title": "酝酿对古巴开战？ 美军向佛州调遣大批加油机- 环球新闻 - 东南网",
@@ -629,17 +735,17 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T12:32:51Z",
       "latest_published_at": "2026-12-28T03:17:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为 - 法治网",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8td0ZSV3o4YlE3MTd4M0JxSlZ4NjFiY1dQUUZjSzNfd2hLZ0VzMU16Q0kySXRoRVRoSEl3YmdnZjJUNE5WemtOVXJkZjVOLV9BOTB2S3A0OEp0YWc4LVhKbkxUb3dIckttUjZQNXpXQXFkUjlLb3VmcGp3T2hldUU?oc=5",
-      "summary": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为 法治网 【金融法草案三审稿进......_7x24快讯_新浪财经 新浪网 金融法草案将三审，拟对金融消费者、投资者实行分类保护 央视网 招标投标法修订草案二审稿完善监督管理措施 36氪 金融法草案提请三次审议 三审后能否通过值得期待 中华网新闻",
+      "summary": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为 法治网 招标投标法修订草案二审稿完善监督管理措施 36kr.com 法制工作委员会披露多部重要法律草案 第一财经 下周上会！“金融三法”提请审议，金融许可证管理要变？ 证券之星 银行业监督管理法草案三审稿加强数字化监管 大河财立方",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "法治网",
@@ -735,12 +841,12 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T01:32:20Z",
       "latest_published_at": "2026-12-28T03:36:00Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "人工智能法草案提请全国人大常委会会议初次审议 - 中国科技网",
@@ -828,12 +934,12 @@
       "id": "2026-12-28-9e53e65e2ffdd281a809",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T08:01:39Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T02:09:09Z",
       "latest_published_at": "2026-12-28T07:19:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -921,12 +1027,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Hollywood inches towards acceptance of AI - Firstpost",
@@ -1001,12 +1107,12 @@
       "id": "2026-12-28-78401e24c931549ae3f6",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T01:29:41Z",
       "latest_published_at": "2026-12-28T08:45:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "China submits draft AI law to top legislature for first review, Xinhua reports - Investing.com",
@@ -1128,13 +1234,13 @@
       ],
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T10:16:46Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "first_seen_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T06:51:13Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "China's top legislature mulls draft AI law - China.org.cn",
@@ -1208,13 +1314,13 @@
       ],
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T10:31:37Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "first_seen_at": "2026-12-28T10:46:25Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "前11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7% - 东方财富",
@@ -1289,12 +1395,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-28T05:31:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales - Cincinnati Enquirer",
@@ -1369,12 +1475,12 @@
       "id": "2026-12-28-eabf8e9c68bc97c61db4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T07:31:36Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T05:17:02Z",
       "latest_published_at": "2026-12-28T05:28:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "“促进民营经济健康发展、高质量发展” - 求是",
@@ -1449,12 +1555,12 @@
       "id": "2026-12-28-ba5a64391be47a4d1890",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T21:55:52Z",
       "latest_published_at": "2026-12-28T01:23:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - The Globe and Mail",
@@ -1529,12 +1635,12 @@
       "id": "2026-12-27-b11a3e025bd07ea194b4",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:46:30Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T13:02:01Z",
       "latest_published_at": "2026-12-27T13:22:19Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国新闻网",
@@ -1621,12 +1727,12 @@
       "id": "2026-12-27-3e3c5815b577973988d3",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:16:24Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T01:46:16Z",
       "latest_published_at": "2026-12-27T12:39:06Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
@@ -1700,12 +1806,12 @@
       "id": "2026-12-28-e50f7bb265d123a8a758",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:31:41Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-27T20:02:10Z",
       "latest_published_at": "2026-12-28T02:40:29Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service - Reuters",
@@ -1767,12 +1873,12 @@
       "id": "2026-12-28-e84077cb367abb148453",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T08:01:39Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T07:26:09Z",
       "latest_published_at": "2026-12-28T10:09:23Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "最高人民法院发布维护金融安全专题指导性案例 - 东方财富",
@@ -1834,76 +1940,9 @@
       "id": "2026-12-28-1b411929451fd115223c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T09:16:26Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
+      "last_ranked_at": "2026-12-28T10:46:25Z",
       "first_published_at": "2026-12-28T07:05:53Z",
       "latest_published_at": "2026-12-28T07:51:24Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "Amid AI use, workers also honing 'human value' - chinadailyhk",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JMTdWOFRmQ01idFM1dEdoX2MzMlA5clQwcUxiVG83cExTSVd6YUR2WTBZZW1zYnFUVFl5bW93ZlhkVlg0ZlhaX0xrS0xFWU1SVkxmZ3lMVWQ?oc=5",
-      "summary": "Amid AI use, workers also honing 'human value' chinadailyhk",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "chinadailyhk",
-      "publisher_url": "https://www.chinadailyasia.com",
-      "country": "US",
-      "published_at": "2026-12-28T06:36:38Z",
-      "lang": "en",
-      "t": "在人工智能的运用中,工人们还磨练着“人的价值”-chanadailehk",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "China Daily",
-        "China Daily Global Edition",
-        "chinadailyhk"
-      ],
-      "articles": [
-        {
-          "title": "Amid AI use, workers also honing 'human value' - chinadailyhk",
-          "t": "在人工智能的运用中,工人们还磨练着“人的价值”-chanadailehk",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JMTdWOFRmQ01idFM1dEdoX2MzMlA5clQwcUxiVG83cExTSVd6YUR2WTBZZW1zYnFUVFl5bW93ZlhkVlg0ZlhaX0xrS0xFWU1SVkxmZ3lMVWQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.chinadailyasia.com",
-          "published_at": "2026-12-28T06:36:38Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "chinadailyhk"
-        },
-        {
-          "title": "Amid AI use, workers also honing 'human value' - China Daily",
-          "t": "在AI使用中,工人也磨练出\"人的价值\"-中国日报",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mTWphQkVtNjRtV1lwelN4VW9LM0N1amFUVjBQZ19udW81dl9lb2xSQWxsazFRaEU1YjZsRUxwZTFLcjNwWWg0ZjN5eGZTaExrcU1GSFAtYTRZR0JVOTRQdFhqc0tpTEEtVzFYa0FpYko0b0s3Q1JKYjRJRHlRdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.chinadaily.com.cn",
-          "published_at": "2026-12-27T23:02:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "China Daily"
-        },
-        {
-          "title": "Amid AI use, workers also honing 'human value' - China Daily Global Edition",
-          "t": "在人工智能的使用中,工人们还磨练着\"人的价值\"——中国日报全球版",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTNfcUZCS0hDTVROVmxWc0M5NU9MaXJrR2otX0o1QjRaYUQyWmlBT3IwRjBzcjVMd2VvMmIzY3R2enoyNjBaZ09zWkNGanUyc0dyTF9waV80d1U3RjVpZ3VXR2FTWjByZUo5cXJRRkUwUi1SWUZVOVJjM3RkOTZmNHh3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://global.chinadaily.com.cn",
-          "published_at": "2026-12-27T23:02:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "China Daily Global Edition"
-        }
-      ],
-      "id": "2026-12-28-48966af5a2f9c00243b4",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T06:46:21Z",
-      "last_ranked_at": "2026-12-28T10:31:37Z",
-      "first_published_at": "2026-12-27T23:02:25Z",
-      "latest_published_at": "2026-12-28T06:36:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
