@@ -75,7 +75,7 @@
       "id": "2026-12-29-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T16:01:36Z",
-      "last_ranked_at": "2026-12-28T21:01:52Z",
+      "last_ranked_at": "2026-12-28T21:16:46Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
@@ -222,7 +222,7 @@
       "id": "2026-12-29-a8f673d768c9412350b8",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:31:35Z",
-      "last_ranked_at": "2026-12-28T21:01:52Z",
+      "last_ranked_at": "2026-12-28T21:16:46Z",
       "first_published_at": "2026-12-28T13:00:00Z",
       "latest_published_at": "2026-12-28T20:34:33Z",
       "total_article_count": 4,
@@ -382,13 +382,80 @@
       "id": "2026-12-29-039e7a341f679dd065da",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T20:23:42Z",
-      "last_ranked_at": "2026-12-28T21:01:52Z",
+      "last_ranked_at": "2026-12-28T21:16:46Z",
       "first_published_at": "2026-12-28T19:45:02Z",
       "latest_published_at": "2026-12-28T20:06:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 6
+    },
+    "2026-12-29-133d26fcee4ef5796326": {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-28T20:03:17Z",
+      "lang": "en",
+      "t": "普京承认俄罗斯巡航导弹进入芬兰领空",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "BBC",
+        "STERN.de",
+        "The Times of India"
+      ],
+      "articles": [
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "t": "普京承认俄罗斯巡航导弹进入芬兰领空",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "publisher_url": "",
+          "published_at": "2026-12-28T20:03:17Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "头条",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Putin räumt Eindringen russischer Rakete in finnischen Luftraum ein - STERN.de",
+          "t": "普京承认俄罗斯导弹进入芬兰领空",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcUhEX3VIRjlkNEtVQTNJWE0zT3Zrcjd0SVpPb2R3Vk83ZjlPaTd2WWdkZnFwVS0zVGpTMU5lRjNUa3cwQ1hrSURhVnY1ejZJTWJ6WDlxV1VhbktPcHFGSnVCQ3liWFpkVkp6SWo1b1V1WDlsN2RjLWpuSy03OGtEdkJCMDFnNU8tbDFnU3FvNUYxYnd2UXBvcVlNNGRXdGR1akhDZlo1ZnlqRng4NzFNbjFVY0F0dllJ?oc=5",
+          "source": "Google News 德国",
+          "publisher_url": "https://www.stern.de",
+          "published_at": "2026-12-28T17:50:00Z",
+          "lang": "de",
+          "country": "DE",
+          "category": "头条",
+          "publisher": "STERN.de"
+        },
+        {
+          "title": "Putin admits Russian missile entered Finland's airspace, blames technical fault in call with Stubb - The Times of India",
+          "t": "普京承认俄罗斯导弹进入芬兰领空,",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUkJNNG1MLU9MaUlCekl3R1pRZk52N1QzSno4UWxwSHl6dmJrUFBIZGZFWk9QbU5GZ044OHlBWGpITzFUdUdfVG1yOE50dWw1TlgxS0dSbkdaeEhGWnRzeUdMQVVXVV9YZWFIaXg3SDNTWkV2ZmFFQ0dNc0laeGkyRGlYN0RtU2Q2T0k2czNwRDVwZjFGQ09sOVZ1a2NSeEdadENWWnNOZGtrUDFraThRMjBzaFg2Tm9YTTR5NDZOaFlTUURXNHNncWI0OEpoRXFDR0p2OHVSOFZmX1pZMU9zRWJfd1lrZjUwMGQzU3RUZlVEZTV5VzV2UVAyWnlUYm540gGGAkFVX3lxTE0wdmtQTjd4aC01YmpjNXVIS2c3Zm1VemtCUTQ3S2p4bkZaeVRxTzhpUWUtMXNPNzJSdE5qUzUzVzVHYkNrQWtEZmhjek04aU5kdm1mN2dxQ3VtUWc0WktwblNZZ1N6M2UyM3NYcjVFcjU1N3hPaWR6c3RYTk12eFFBNTBmRGo2M3JncmNObEF4cWg1dW8tVGczZVZDSS0tWUQzZnJBdUxfaFVGTnZwQjdoUnVGd1JZWnJYYlEyVW4yOEowdUFjTGcwbGRZNk1Uc3ZFLW5wV01aYUhwYnB5M18wd3J2aENHSllaQjFFcE9SSEl4WkVXQ3NqUXo1VWs0aVF3SVFsX2c?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "published_at": "2026-12-28T17:28:00Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "The Times of India"
+        }
+      ],
+      "id": "2026-12-29-133d26fcee4ef5796326",
+      "detail_path": "data/events/2026-12-29.json",
+      "first_seen_at": "2026-12-28T21:16:46Z",
+      "last_ranked_at": "2026-12-28T21:16:46Z",
+      "first_published_at": "2026-12-28T17:28:00Z",
+      "latest_published_at": "2026-12-28T20:03:17Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-28T21:01:52Z"
+  "updated_at": "2026-12-28T21:16:46Z"
 }
