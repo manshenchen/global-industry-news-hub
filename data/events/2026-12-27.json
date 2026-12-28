@@ -1049,12 +1049,12 @@
       "id": "2026-12-27-f5037b79ff1c48ac7b02",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T00:31:24Z",
-      "last_ranked_at": "2026-12-28T04:16:13Z",
+      "last_ranked_at": "2026-12-28T04:31:38Z",
       "first_published_at": "2026-12-26T19:09:08Z",
       "latest_published_at": "2026-12-28T00:22:30Z",
       "total_article_count": 7,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-27-9a55b40c16b156d47a9e": {
       "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 中国经济网",
@@ -3505,7 +3505,7 @@
       "id": "2026-12-27-fd2dfd33d241dbd60302",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:01:54Z",
-      "last_ranked_at": "2026-12-28T04:16:13Z",
+      "last_ranked_at": "2026-12-28T04:31:38Z",
       "first_published_at": "2026-12-27T04:30:13Z",
       "latest_published_at": "2026-12-27T12:56:00Z",
       "total_article_count": 5,
@@ -3597,7 +3597,7 @@
       "id": "2026-12-27-3e3c5815b577973988d3",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:16:24Z",
-      "last_ranked_at": "2026-12-28T04:16:13Z",
+      "last_ranked_at": "2026-12-28T04:31:38Z",
       "first_published_at": "2026-12-27T01:46:16Z",
       "latest_published_at": "2026-12-27T12:39:06Z",
       "total_article_count": 5,
@@ -3940,26 +3940,39 @@
       "rank": 19
     },
     "2026-12-27-4bceb9856c1d7c79e0a5": {
-      "title": "酝酿对古巴开战？美军向佛州调遣大批加油机 - 新蓝网",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oYW40Sm9GX014R1Z6QXZsc0RFaEtwQjgwNHVyaFBiaDgwTi1EdDQ4RjlsY01zUDlqWWtFSlVVbHd6NW1neU9FbktSQlpRQms?oc=5",
-      "summary": "酝酿对古巴开战？美军向佛州调遣大批加油机 新蓝网 胡锡进：古巴危机无论怎么发展，都很可能成为特朗普个人的失败 凤凰网 电影《复仇者联盟5》内地票房破10亿 新浪财经 美国国防官员向美国之音表示：古巴附近的军事调动属“例行”行动 美国之音 美媒：多名议员警告特朗普政府勿对古巴发动打击 China Daily",
+      "title": "酝酿对古巴开战？ 美军向佛州调遣大批加油机 - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IMkFDRTAta041b04yc09XYUt3Rl96RmNuMnFCel9VYVYzcVY1SUtHUFNMRTY2bFVSRGFJankySTdNTU83RGs2NjFXaWRmZFlOdEhfeDA3alJhTUVqT21uTFRQWQ?oc=5",
+      "summary": "酝酿对古巴开战？ 美军向佛州调遣大批加油机 中国经济网 美军大批军机集结，自己人急了：别再开战 观察者网 古巴国家主席：不希望但也不惧怕发生战争 光明网 特朗普想对古巴动武，班农与共和党议员齐声反对 凤凰网 特朗普：美国有机会解放古巴，他们拥有导弹和无人机 ThePaper.cn",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "新蓝网",
-      "publisher_url": "https://www.cztv.com",
+      "publisher": "中国经济网",
+      "publisher_url": "http://intl.ce.cn",
       "country": "CN",
-      "published_at": "2026-12-27T13:30:00Z",
+      "published_at": "2026-12-27T23:29:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "中国经济网",
         "新华网",
         "新华网客户端",
         "新蓝网",
         "财联社"
       ],
       "articles": [
+        {
+          "title": "酝酿对古巴开战？ 美军向佛州调遣大批加油机 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IMkFDRTAta041b04yc09XYUt3Rl96RmNuMnFCel9VYVYzcVY1SUtHUFNMRTY2bFVSRGFJankySTdNTU83RGs2NjFXaWRmZFlOdEhfeDA3alJhTUVqT21uTFRQWQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://intl.ce.cn",
+          "published_at": "2026-12-27T23:29:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国经济网"
+        },
         {
           "title": "酝酿对古巴开战？美军向佛州调遣大批加油机 - 新蓝网",
           "t": "",
@@ -4012,13 +4025,13 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-28T04:16:13Z",
+      "last_ranked_at": "2026-12-28T04:31:38Z",
       "first_published_at": "2026-12-27T12:32:51Z",
-      "latest_published_at": "2026-12-27T13:30:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 7
+      "latest_published_at": "2026-12-27T23:29:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 3
     }
   },
-  "updated_at": "2026-12-28T04:16:13Z"
+  "updated_at": "2026-12-28T04:31:38Z"
 }
