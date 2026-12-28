@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:46:15Z",
+  "updated_at": "2026-12-28T14:01:38Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -154,7 +154,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 10,
@@ -299,7 +299,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 9,
@@ -443,7 +443,7 @@
       "id": "2026-12-28-0edbfb9075dc54c902e0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T02:27:00Z",
       "latest_published_at": "2026-12-28T04:36:12Z",
       "total_article_count": 9,
@@ -487,6 +487,18 @@
           "publisher": "New York Post"
         },
         {
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - ABC News - Breaking News, Latest News and Videos",
+          "t": "新加坡指控Megaspe涉嫌非法转让Nvidia AI芯片-ABC新闻-突破新闻、最新新闻和视频",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUJBM3VsQW1KOTlGMUtuV19pbGVrWGp4YkRsZkZoRUROYU5wVzhPVUlTY0tsNUkyR0liM1JRaVgtRTRsRi1DajVQVUVrM3JfT0lMblE5eHJaamNvRm9PSFVETzltamJSWWRobFJHckFlV05vVkVnYUtlV0lESnNEOHBuZnlxWTNiLVJQaWw1dzRlQ3ZWUVY0SXF0dEdBd1Q4WWcyUkJFUXh0Mnh4eHlJZ0lB0gG3AUFVX3lxTE5xbFVuSkk0RnQ0RE5LcXhaOFJ4VWlmRFFVaXZzOWhFWlowZGxiMEJCRUlObHhocER0SFFCMjJIVUpMNUhxYXktQV9CcmFSTlV2TVZKTG16N2JYUFJvTGljTlMtQVB6NUJubEk3TXM5dTgxSkxkVkw4LTJXa0Jnek5wWExOdGRDSkJPdjZlR0J6QmlNU0RKUzdpZ0RwcG9LMm1GQXY5MXVwWDJLZUlTWmp5UzducUtDOA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-28T10:07:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
           "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - The Seattle Times",
           "t": "新加坡指控Megaspe涉嫌非法转让Nvidia AI芯片-西雅图时报",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2hpV0lXX0JtRTVUajBzZWVHd0d5OUQ3SHVuZFY2MXNHS3lLY0tCZXBPZEZnZkJ2ZXZvc2JHd1VrOEJJSzlwc0pzSE4xdmxUSnFUTFNiS1BTLTV5dGREUF9VbjliOFVrZ3pDWlJrNTAyQjUzNE1JUUF5eEVJc2QxVFJYQWdFM0l3Y2VYR1c3bnJ0alZmeHhSanNGYzZmQU1KaGctOFdSZURlb2xSSHBNbS1PRUNtUkk?oc=5",
@@ -497,18 +509,6 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Seattle Times"
-        },
-        {
-          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - ABC News - Breaking News, Latest News and Videos",
-          "t": "新加坡指控Megaspe涉嫌非法转让Nvidia AI芯片-ABC新闻-突破新闻、最新新闻和视频",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUJBM3VsQW1KOTlGMUtuV19pbGVrWGp4YkRsZkZoRUROYU5wVzhPVUlTY0tsNUkyR0liM1JRaVgtRTRsRi1DajVQVUVrM3JfT0lMblE5eHJaamNvRm9PSFVETzltamJSWWRobFJHckFlV05vVkVnYUtlV0lESnNEOHBuZnlxWTNiLVJQaWw1dzRlQ3ZWUVY0SXF0dEdBd1Q4WWcyUkJFUXh0Mnh4eHlJZ0lB0gG3AUFVX3lxTE5xbFVuSkk0RnQ0RE5LcXhaOFJ4VWlmRFFVaXZzOWhFWlowZGxiMEJCRUlObHhocER0SFFCMjJIVUpMNUhxYXktQV9CcmFSTlV2TVZKTG16N2JYUFJvTGljTlMtQVB6NUJubEk3TXM5dTgxSkxkVkw4LTJXa0Jnek5wWExOdGRDSkJPdjZlR0J6QmlNU0RKUzdpZ0RwcG9LMm1GQXY5MXVwWDJLZUlTWmp5UzducUtDOA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://abcnews.com",
-          "published_at": "2026-12-28T08:26:15Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
         },
         {
           "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips - CBS News",
@@ -562,7 +562,7 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T10:57:00Z",
       "total_article_count": 7,
@@ -681,12 +681,105 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T01:32:20Z",
       "latest_published_at": "2026-12-28T08:02:41Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 5
+    },
+    {
+      "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展” - 上观",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UWHBqcGVWNjNISFdLRzNmNnZ2Nzl3ekk0TFdjTGhQT3ZCMHhNaEF1NkluWGE3aDBZOG5mTHluRENJU2ZrNEdIVWw5azJNYm9UVUthTXpTNFhRQQ?oc=5",
+      "summary": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展” 上观 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "上观",
+      "publisher_url": "https://www.jfdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-28T12:26:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "上观",
+        "中国共产党新闻网",
+        "人民日报",
+        "人民网",
+        "求是"
+      ],
+      "articles": [
+        {
+          "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展” - 上观",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UWHBqcGVWNjNISFdLRzNmNnZ2Nzl3ekk0TFdjTGhQT3ZCMHhNaEF1NkluWGE3aDBZOG5mTHluRENJU2ZrNEdIVWw5azJNYm9UVUthTXpTNFhRQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-28T12:26:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "上观"
+        },
+        {
+          "title": "“促进民营经济健康发展、高质量发展” - 求是",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yajBEOUd3OFBVaTFJdU04Z1dzdFpmbnRrT3BLcUQtM1ZHZ1k3UnFTS1FBVUx6UG5sZEFpaTNhQ0RnNWwwV0VzNUdTZllMVHprSjVHbWJORTBia2NxdndXZkUteTJ0WmVfRTNVbHVwUkhJRkJJajBybTRQbmI?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.qstheory.cn",
+          "published_at": "2026-12-28T01:23:35Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "求是"
+        },
+        {
+          "title": "“促进民营经济健康发展、高质量发展”（总书记的人民情怀） - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2NzJNaTZZbE9qalZSRm1SdW1SZUtKWnZYUEJHVTN0WWdoUTZ1VWd1Y0Y3RkQ4T1o1U3NaN3MwOGNNS21DWUhNSlBsajNPbU1sWXRwTy1YenlBeUVraXRFUWZ1b3c5aTJmenc?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-28T00:43:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "“促进民营经济健康发展、高质量发展”（总书记的人民情怀） - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GUjFOYnRURmpndHlrXzZzMGxuNUNYejl0Mnl4T1hBMGM2THdvZlZ2WkR0UzY1MWxYTjROVmRfMGVWemFzc1M2VGFZLTBsTllmNVE3QTZFeFhXa1BUbm05Qy1IbnJ0ODVPMDJlQjlxcWVadw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-27T22:03:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网"
+        },
+        {
+          "title": "“促进民营经济健康发展、高质量发展”（总书记的人民情怀） - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82T05nOFRLelFqQzVXQ0o4SDMzZjNyMEhGajBLRmRBTGY0U05ONDJfMEVsVl9ua1NQVm8xd19rbUdhTVJWbFJ1MmptbGVYYXEzaVNZbVVYdXJXREl2dnNOTTdSNEtueFAwU1F3UW9WbkpPelpGN1hpQ1Mxemc3dTg?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-27T21:55:52Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民日报"
+        }
+      ],
+      "id": "2026-12-28-ba5a64391be47a4d1890",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T01:01:45Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
+      "first_published_at": "2026-12-27T21:55:52Z",
+      "latest_published_at": "2026-12-28T12:26:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 6
     },
     {
       "title": "古巴外交部将举行新闻发布会 外长亲自主持 - 中华网新闻",
@@ -774,12 +867,12 @@
       "id": "2026-12-28-e97eecfb4eadc55e2618",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T13:31:35Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T11:05:00Z",
       "latest_published_at": "2026-12-28T11:45:44Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "China submits draft AI law to top legislature for first review, Xinhua reports - StreetInsider",
@@ -914,13 +1007,13 @@
       ],
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T13:31:35Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "first_seen_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T11:07:49Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - seMissourian",
@@ -1008,12 +1101,12 @@
       "id": "2026-12-28-08dcc546715988fab12a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T11:46:31Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T11:00:06Z",
       "latest_published_at": "2026-12-28T11:07:02Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "前11月规上工业企业利润同比增长14.8% - ThePaper.cn",
@@ -1113,12 +1206,12 @@
       "id": "2026-12-28-cb0f5605acb9506e645a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T23:46:22Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-27T12:02:00Z",
       "latest_published_at": "2026-12-28T07:55:01Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "人工智能法草案提请全国人大常委会会议初次审议 - 中国科技网",
@@ -1206,12 +1299,12 @@
       "id": "2026-12-28-9e53e65e2ffdd281a809",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T08:01:39Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T02:09:09Z",
       "latest_published_at": "2026-12-28T07:19:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - iHeart",
@@ -1299,12 +1392,12 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Hollywood inches towards acceptance of AI - Firstpost",
@@ -1379,12 +1472,12 @@
       "id": "2026-12-28-78401e24c931549ae3f6",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T01:29:41Z",
       "latest_published_at": "2026-12-28T08:45:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "From Biology to Digital Epidemiology, EPFL Professor Marcel Salathé Tells Tomorrow, Today Why AI Claims Need Evidence - The Detroit News",
@@ -1459,12 +1552,12 @@
       "id": "2026-12-28-6b3916e9b1142779a4d9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T12:16:28Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T05:15:00Z",
       "latest_published_at": "2026-12-28T05:57:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "China's top legislature mulls draft AI law - China.org.cn",
@@ -1538,13 +1631,13 @@
       ],
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T13:46:15Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "first_seen_at": "2026-12-28T14:01:38Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "前11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7% - 东方财富",
@@ -1619,12 +1712,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-28T05:31:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales - Cincinnati Enquirer",
@@ -1699,12 +1792,12 @@
       "id": "2026-12-28-eabf8e9c68bc97c61db4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T07:31:36Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T05:17:02Z",
       "latest_published_at": "2026-12-28T05:28:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - Jacksonville Journal-Courier",
@@ -1779,12 +1872,12 @@
       "id": "2026-12-28-b88584707b4286d60b75",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T07:16:22Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T04:04:24Z",
       "latest_published_at": "2026-12-28T04:30:38Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "沙特主导联军称吉达一输电站遭也门胡塞武装袭击- 环球新闻 - 东南网",
@@ -1859,89 +1952,9 @@
       "id": "2026-12-28-ec9cfff95074826912a5",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T12:31:37Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-27T15:17:15Z",
       "latest_published_at": "2026-12-28T03:17:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 18
-    },
-    {
-      "title": "“促进民营经济健康发展、高质量发展” - 求是",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yajBEOUd3OFBVaTFJdU04Z1dzdFpmbnRrT3BLcUQtM1ZHZ1k3UnFTS1FBVUx6UG5sZEFpaTNhQ0RnNWwwV0VzNUdTZllMVHprSjVHbWJORTBia2NxdndXZkUteTJ0WmVfRTNVbHVwUkhJRkJJajBybTRQbmI?oc=5",
-      "summary": "“促进民营经济健康发展、高质量发展” 求是 “促进民营经济健康发展、高质量发展”（总书记的人民情怀） 人民日报 国家发改委四天四次部署，民企再迎“定心丸” 同花顺财经 八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目 搜狐网 多项政策“组合拳”持续推动场景培育开放 激发民营企业创新活力 凤凰网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "求是",
-      "publisher_url": "https://www.qstheory.cn",
-      "country": "CN",
-      "published_at": "2026-12-28T01:23:35Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "中国共产党新闻网",
-        "人民日报",
-        "人民网",
-        "求是"
-      ],
-      "articles": [
-        {
-          "title": "“促进民营经济健康发展、高质量发展” - 求是",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yajBEOUd3OFBVaTFJdU04Z1dzdFpmbnRrT3BLcUQtM1ZHZ1k3UnFTS1FBVUx6UG5sZEFpaTNhQ0RnNWwwV0VzNUdTZllMVHprSjVHbWJORTBia2NxdndXZkUteTJ0WmVfRTNVbHVwUkhJRkJJajBybTRQbmI?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.qstheory.cn",
-          "published_at": "2026-12-28T01:23:35Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "求是"
-        },
-        {
-          "title": "“促进民营经济健康发展、高质量发展”（总书记的人民情怀） - 中国共产党新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2NzJNaTZZbE9qalZSRm1SdW1SZUtKWnZYUEJHVTN0WWdoUTZ1VWd1Y0Y3RkQ4T1o1U3NaN3MwOGNNS21DWUhNSlBsajNPbU1sWXRwTy1YenlBeUVraXRFUWZ1b3c5aTJmenc?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://cpc.people.com.cn",
-          "published_at": "2026-12-28T00:43:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "中国共产党新闻网"
-        },
-        {
-          "title": "“促进民营经济健康发展、高质量发展”（总书记的人民情怀） - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GUjFOYnRURmpndHlrXzZzMGxuNUNYejl0Mnl4T1hBMGM2THdvZlZ2WkR0UzY1MWxYTjROVmRfMGVWemFzc1M2VGFZLTBsTllmNVE3QTZFeFhXa1BUbm05Qy1IbnJ0ODVPMDJlQjlxcWVadw?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://politics.people.com.cn",
-          "published_at": "2026-12-27T22:03:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "人民网"
-        },
-        {
-          "title": "“促进民营经济健康发展、高质量发展”（总书记的人民情怀） - 人民日报",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82T05nOFRLelFqQzVXQ0o4SDMzZjNyMEhGajBLRmRBTGY0U05ONDJfMEVsVl9ua1NQVm8xd19rbUdhTVJWbFJ1MmptbGVYYXEzaVNZbVVYdXJXREl2dnNOTTdSNEtueFAwU1F3UW9WbkpPelpGN1hpQ1Mxemc3dTg?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://paper.people.com.cn",
-          "published_at": "2026-12-27T21:55:52Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "人民日报"
-        }
-      ],
-      "id": "2026-12-28-ba5a64391be47a4d1890",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
-      "first_published_at": "2026-12-27T21:55:52Z",
-      "latest_published_at": "2026-12-28T01:23:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 19
@@ -2018,7 +2031,7 @@
       "id": "2026-12-28-1b411929451fd115223c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T09:16:26Z",
-      "last_ranked_at": "2026-12-28T13:46:15Z",
+      "last_ranked_at": "2026-12-28T14:01:38Z",
       "first_published_at": "2026-12-28T07:05:53Z",
       "latest_published_at": "2026-12-28T09:19:45Z",
       "total_article_count": 4,
