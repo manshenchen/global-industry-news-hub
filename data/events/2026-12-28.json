@@ -75,7 +75,7 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
@@ -220,7 +220,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 9,
@@ -313,7 +313,7 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
@@ -399,14 +399,15 @@
       "published_at": "2026-12-27T19:50:38Z",
       "lang": "en",
       "t": "Geoffrey Hinton 警告AI的风险,",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "5newsonline.com",
         "9News",
         "cbs8.com",
         "WBIR",
         "WFAA",
+        "wtsp.com",
         "WZZM13.com"
       ],
       "articles": [
@@ -459,6 +460,18 @@
           "publisher": "WZZM13.com"
         },
         {
+          "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - wtsp.com",
+          "t": "Geoffrey Hinton警告AI的风险,",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNXzUtY3I4c3YxeWRrNnQ4TmE4OUQxRWtZaS0wQ1V1c3d1OEVSeGVreUhDXzdFN2xuT0hVcWM3eFpIVlBjLVVSTmNGWHNndWtjVUh1cHRqemh6eFZxVGxiSjd3NEFYNVFSajIwOHlwZGpnSk9pVXppYk1FcjB5X2lNOURpYS1ud2hOQ3BFLVpWelpJbWlPRllHZUpkc2pURWx4LXkzZ3Z6UUluQ29WWEo5LURYc1VXdnZEV3ZyLVhLanhTU1c3TWpZTUhpejFUMGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wtsp.com",
+          "published_at": "2026-12-27T19:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "wtsp.com"
+        },
+        {
           "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances - WBIR",
           "t": "Geoffrey Hinton警告AI风险,",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSExGSGlQdjcyZktJeGFIMXdkUnduLXJ2eE5vTXJwOV85aGNLR2xBZHdJYVdMdG5yMXFYRHdQRHpnYzQtcUl3enM3bjV4a2lBVm04anZZYXM4anBWYmpGOTJzdVBXbU9Bel90OGxvVXJUYzY5b0I0aVRqSmNWNEtxSTBMNktLOHBLU0ZpMlJDa0taUnpZaTdsaHVadmR1Um9fdDYzWnBWQVlPV3E0bGhKMWEwMnB2SE9iZm9hSGtYR0JFTlRkV2YxMVJyZHR3bzQ?oc=5",
@@ -486,11 +499,11 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
+      "total_article_count": 7,
+      "total_source_count": 7,
       "rank": 3
     },
     "2026-12-28-5e59c4aff537b0c33f4f": {
@@ -564,7 +577,7 @@
     "2026-12-28-cb0f5605acb9506e645a": {
       "title": "规上工业企业利润同比增14.8% - 中国共产党新闻网",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcGxnNUxRX25pM0xsQ2ZraWhQdHEwT09QSVA0cFo4a1UzT1NCTi1QS2UxcmY3VGRkX0w0SE9pSTVKM0JfUS1uNUdJSlpVT3pBcUlWbjA3T1hveFlER0tZOE5IQ0VWZlh1blE?oc=5",
-      "summary": "规上工业企业利润同比增14.8% 中国共产党新闻网 2026年1—11月份全国规模以上工业企业利润增长14.8% 国家统计局 前11月规上工业企业利润同比增长14.8% China Daily 国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍 新浪财经 一财社论：当务之急是畅通经营活动流动性 搜狐网",
+      "summary": "规上工业企业利润同比增14.8% 中国共产党新闻网 2026年1—11月份全国规模以上工业企业利润增长14.8% 国家统计局 国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍 新浪财经 一财社论：当务之急是畅通经营活动流动性 搜狐网 国家统计局：1-11月酒、饮料和精制茶总营收下降7.4%，总利润下降15.2% 中华网财经",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国共产党新闻网",
@@ -633,12 +646,12 @@
       "id": "2026-12-28-cb0f5605acb9506e645a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T23:46:22Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T12:02:00Z",
       "latest_published_at": "2026-12-28T01:10:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 20
     },
     "2026-12-28-ecfd8cfc5411a32e5c7a": {
       "title": "喀麦隆首都发生踩踏事件致21死31伤 - 央广网",
@@ -767,12 +780,12 @@
       "id": "2026-12-28-f6162bac1bde2c9c927a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T00:31:35Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T20:41:01Z",
       "latest_published_at": "2026-12-28T03:10:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-28-ba5a64391be47a4d1890": {
       "title": "“促进民营经济健康发展、高质量发展” - 求是",
@@ -847,7 +860,7 @@
       "id": "2026-12-28-ba5a64391be47a4d1890",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T21:55:52Z",
       "latest_published_at": "2026-12-28T01:23:35Z",
       "total_article_count": 4,
@@ -924,7 +937,7 @@
     "2026-12-28-0612631a9fd75dd636d3": {
       "title": "中央军委表彰全军装备保障先进单位和先进个人 - 中国共产党新闻网",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLZjlrelRheDVUTHZCMnpoaG9hSHFHRDJLTHVsNHp1UXNPU1F4M1JEaFROek56c0xDYXF3ZU54LWZnbVVTcDlLelJaN19mSnpXM3Y3UnlocEM3UmRMRlJLb3gtRmlMRG96SWc?oc=5",
-      "summary": "中央军委表彰全军装备保障先进单位和先进个人 中国共产党新闻网",
+      "summary": "中央军委表彰全军装备保障先进单位和先进个人 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国共产党新闻网",
@@ -994,7 +1007,7 @@
       "id": "2026-12-28-0612631a9fd75dd636d3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:16:26Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T09:03:23Z",
       "latest_published_at": "2026-12-28T00:43:00Z",
       "total_article_count": 4,
@@ -1314,7 +1327,7 @@
       "id": "2026-12-28-0edbfb9075dc54c902e0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-28T02:27:00Z",
       "latest_published_at": "2026-12-28T04:36:12Z",
       "total_article_count": 7,
@@ -1381,12 +1394,12 @@
       "id": "2026-12-28-bd15993ff41cde6e7bfb",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:16:13Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-28T00:41:21Z",
       "latest_published_at": "2026-12-28T02:22:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-28-467d026452b83785d726": {
       "title": "小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作_快讯 - CFM闪存市场",
@@ -1448,12 +1461,12 @@
       "id": "2026-12-28-467d026452b83785d726",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:31:38Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-28T01:39:44Z",
       "latest_published_at": "2026-12-28T02:38:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-28-78401e24c931549ae3f6": {
       "title": "Hollywood inches towards acceptance of AI - The Straits Times",
@@ -1515,12 +1528,12 @@
       "id": "2026-12-28-78401e24c931549ae3f6",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-28T01:29:41Z",
       "latest_published_at": "2026-12-28T02:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-28-27f08b855e5e1f7dd9aa": {
       "title": "总行级战略签约密集落地 银行同业合作转向“能力共建” - 中证网",
@@ -1582,12 +1595,12 @@
       "id": "2026-12-28-27f08b855e5e1f7dd9aa",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-27T17:55:26Z",
       "latest_published_at": "2026-12-28T02:23:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
     },
     "2026-12-28-9df8f3433ab5df2b85f9": {
       "title": "人大常委会｜金融法草案三审稿进一步规范金融产品营销行为 - 法治网",
@@ -1649,13 +1662,147 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-28T05:16:26Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
       "first_published_at": "2026-12-28T02:40:00Z",
       "latest_published_at": "2026-12-28T02:52:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
+    },
+    "2026-12-28-4b8c08420bbb6ab38125": {
+      "title": "罔顾民意日本自民党各地方分支重启筹款派对- 环球新闻 - 东南网",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54bHBYWkN2MW5GZW1oeXFaMnFsS0tpTW5ta0dCb2RpaUUxUWxualQ5YTNTYXlHVVlTWV9DS2NOYnlkOVkwSlRlUlUzZ0luMjNuTGJTUGhEZGs2SjQzbVYyZXU4QQ?oc=5",
+      "summary": "罔顾民意日本自民党各地方分支重启筹款派对- 环球新闻 东南网 罔顾民意日本自民党各地方分支重启筹款派对--国际 人民网 日本首相任命高阶惠美子接任文部科学大臣 凤凰网 关芳弘辞职 ThePaper.cn 日本教育部长关芳弘辞职 高市内阁再受挫 联合早报",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "东南网",
+      "publisher_url": "http://news.fjsen.com",
+      "country": "CN",
+      "published_at": "2026-12-28T03:18:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东南网",
+        "人民网",
+        "央视网"
+      ],
+      "articles": [
+        {
+          "title": "罔顾民意日本自民党各地方分支重启筹款派对- 环球新闻 - 东南网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54bHBYWkN2MW5GZW1oeXFaMnFsS0tpTW5ta0dCb2RpaUUxUWxualQ5YTNTYXlHVVlTWV9DS2NOYnlkOVkwSlRlUlUzZ0luMjNuTGJTUGhEZGs2SjQzbVYyZXU4QQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://news.fjsen.com",
+          "published_at": "2026-12-28T03:18:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东南网"
+        },
+        {
+          "title": "罔顾民意日本自民党各地方分支重启筹款派对--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XUHM3ekNNcXBBdElqdXdfb2g4Wk1VVHVnTW9leGhOdzdObGE0S1dFWHZvNTN1OWJfdUVLZkpFMEZUMm8zWGlqaVdmWHNYUGFDNzBWcHptMHBTU0pxOFRTMWxFM3Y3eUVDdkln?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-28T02:53:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "罔顾民意 日本自民党各地方分支重启筹款派对 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05RldzLVVtYnNIbVo2LW14LWRLZG8xby1FQjlTTVVxclRlTG12cVJDVFJORzBTamx4UDh5YzdURHVVcFo1bEhnOEZMYmVLTTNZVHJLZXltZV9YOVpWWDRkRTZWbkJJam1JMl9FWGRtNktwUlRTZ0VyMA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-27T21:40:37Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        }
+      ],
+      "id": "2026-12-28-4b8c08420bbb6ab38125",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T05:31:41Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
+      "first_published_at": "2026-12-27T21:40:37Z",
+      "latest_published_at": "2026-12-28T03:18:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 12
+    },
+    "2026-12-28-e50f7bb265d123a8a758": {
+      "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40RUxjRXNlcS04ang4V0JKZEJveXVKc3BaNnowS2lMbkJXTGtkcTJHREhjdEVFSzBkWUFZaHc2NUZaT2licTBYM21YbmcwME5walRtaUZxZTRhMnJWalhDWi12TllVVzhf?oc=5",
+      "summary": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-28T02:40:29Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "搜狐网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40RUxjRXNlcS04ang4V0JKZEJveXVKc3BaNnowS2lMbkJXTGtkcTJHREhjdEVFSzBkWUFZaHc2NUZaT2licTBYM21YbmcwME5walRtaUZxZTRhMnJWalhDWi12TllVVzhf?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-28T02:40:29Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "厄瓜多尔发生沉船事故致6人死亡 - 搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWlZRaTBXX0o2V2tGVjVlTFRmZXVDSGk3dmZNYXdfM0ItOGxQdV9TbExoNmVBdXo1SmNTa1FjVG1vMHVhdnFDVjNDSDgzUkw2LWZ6ZWxYc1NiWU51SGQtdG9uQmxXQTZWd01aZVUzYi14U1VuX2Nhdlp5clJEUUJRR0o4d0RGVC1Y?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-27T20:39:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "搜狐网"
+        },
+        {
+          "title": "厄瓜多尔发生沉船事故致6人死亡 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGN6c0RBZ0V3VFc1RVRzMTVrdnVwal9CbWdJNWF1YUZVYlRRVnA2WFF3dXFsanAwTDZhN0Nfb0tBZXk4blYyb2hBV3ZxeFJCZ1VPRzNLemZFb0U2c1lSajVEMmt0UFBSbXNaa0p5X1ppX005SHhKZlRnNDEwemNlTGVlNXJDM242QXIwVy1GWm80WGl3d0NEcDdn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-27T20:02:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        }
+      ],
+      "id": "2026-12-28-e50f7bb265d123a8a758",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T05:31:41Z",
+      "last_ranked_at": "2026-12-28T05:31:41Z",
+      "first_published_at": "2026-12-27T20:02:10Z",
+      "latest_published_at": "2026-12-28T02:40:29Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-28T05:16:26Z"
+  "updated_at": "2026-12-28T05:31:41Z"
 }
