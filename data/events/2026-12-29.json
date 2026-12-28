@@ -75,12 +75,12 @@
       "id": "2026-12-29-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T16:01:36Z",
-      "last_ranked_at": "2026-12-28T20:23:42Z",
+      "last_ranked_at": "2026-12-28T20:31:47Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-29-ca26ba9467b98c68aebb": {
       "title": "李强会见越南总理黎明兴 - 新华网",
@@ -209,7 +209,7 @@
       "id": "2026-12-29-a8f673d768c9412350b8",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:31:35Z",
-      "last_ranked_at": "2026-12-28T20:23:42Z",
+      "last_ranked_at": "2026-12-28T20:31:47Z",
       "first_published_at": "2026-12-28T13:00:00Z",
       "latest_published_at": "2026-12-28T19:00:00Z",
       "total_article_count": 3,
@@ -276,7 +276,7 @@
       "id": "2026-12-29-dd3c311a111e73ff422f",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:46:18Z",
-      "last_ranked_at": "2026-12-28T20:16:15Z",
+      "last_ranked_at": "2026-12-28T20:31:47Z",
       "first_published_at": "2026-12-28T15:13:16Z",
       "latest_published_at": "2026-12-28T15:26:44Z",
       "total_article_count": 3,
@@ -295,9 +295,10 @@
       "published_at": "2026-12-28T20:06:54Z",
       "lang": "en",
       "t": "Micron Is Falling Today. 人工智能(AI)股票是2027年的股票吗? - 环球邮报",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "AOL.com",
         "The Globe and Mail",
         "The Motley Fool",
         "Yahoo Finance"
@@ -314,6 +315,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - AOL.com",
+          "t": "Micron Is Falling Today. 人工智能(AI)股票是2027年的买家吗? - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk90NkphOVFzUU52dG10akR5VGRlWUxzd3pab0w4OTdlZ0RwMFhUbGNMcHpUczkzYmZiTzkxa1RaYi05Z3RSVXRWMEZheTBCUU5lT2lmTmltVnI4UEtiejg1UElqRmo5cmRnbDZEQThXZ3YzSlhLbGk3MWZfMVJGNzlxRVBoSDRMSExxRWNkY0JHQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-28T20:05:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
         },
         {
           "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Yahoo Finance",
@@ -343,13 +356,13 @@
       "id": "2026-12-29-039e7a341f679dd065da",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T20:23:42Z",
-      "last_ranked_at": "2026-12-28T20:23:42Z",
+      "last_ranked_at": "2026-12-28T20:31:47Z",
       "first_published_at": "2026-12-28T19:45:02Z",
       "latest_published_at": "2026-12-28T20:06:54Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     }
   },
-  "updated_at": "2026-12-28T20:23:42Z"
+  "updated_at": "2026-12-28T20:31:47Z"
 }
