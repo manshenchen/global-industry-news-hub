@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:31:35Z",
+  "updated_at": "2026-12-28T00:46:27Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -128,7 +128,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 8,
@@ -234,7 +234,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 6,
@@ -327,7 +327,7 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
@@ -420,104 +420,12 @@
       "id": "2026-12-27-f5576f477fd802ea9ce0",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:01:32Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T01:17:54Z",
       "latest_published_at": "2026-12-27T13:06:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 4
-    },
-    {
-      "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 中国经济网",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5faVJVT1FMWm5ycEZ5dWxDU01saUdxSm1ndmVSMjRZSG5iMlhwSmc2Wk9OOUVjZnVZczVKYkppcW5OUTFHWU5GdE5aUk5Ec3BKekstaVVSZHlfVmZ0cW5UTGNrdmJIZC12cmdGY19KLWRxcmlv?oc=5",
-      "summary": "吉林辽源1000吨绿色电制甲醇将出口欧洲 中国经济网 绿电成链，破局转型——中国天楹辽源风光储氢基产品一体化项目首批绿色甲醇交付启运侧记 ThePaper.cn 中国天楹首批电制甲醇发车 新浪网 央媒眼中的吉林（2026.12.26）丨首批绿色电制甲醇启运欧洲 冰湖腾鱼庆丰年 凤凰网 全球单体规模最大绿色电制甲醇项目 首批1000吨产品正式发往大连港 搜狐网",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "中国经济网",
-      "publisher_url": "http://www.ce.cn",
-      "country": "CN",
-      "published_at": "2026-12-28T00:13:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "东方财富",
-        "中国经济网",
-        "凤凰网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 中国经济网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5faVJVT1FMWm5ycEZ5dWxDU01saUdxSm1ndmVSMjRZSG5iMlhwSmc2Wk9OOUVjZnVZczVKYkppcW5OUTFHWU5GdE5aUk5Ec3BKekstaVVSZHlfVmZ0cW5UTGNrdmJIZC12cmdGY19KLWRxcmlv?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "http://www.ce.cn",
-          "published_at": "2026-12-28T00:13:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "中国经济网"
-        },
-        {
-          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 东方财富",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tODRSa2h5cmlncHVtcVdmTjNqaFlmVFdhVW9INWRxdlh0cWhuUGx2Tm5GSGJONlh5ZElJX01YdVgtbUU0aEthUHIxMWt5SzkxZld3RnhjQnBHajVKUk9oY2QyU2Y1dw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://finance.eastmoney.com",
-          "published_at": "2026-12-27T01:23:49Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "东方财富"
-        },
-        {
-          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONF8zbU85MC1RUWJlbWtLWXlfWllGZmFyNXYwek1WRHJDSF9wRGVwZ1hUZ2JBdFktODc3RXdCOUdqR3FONzVOOGxFSmY5cnRjb0M5MWk4NW1NX2tpaEVQbGhydGpVWHRESUo4aGhsZVZpMmNNTHpRUk9qM25ZQWoxRXA2X05odw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.xinhuanet.com",
-          "published_at": "2026-12-27T00:52:01Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 (3) - 凤凰网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEVVBWRUVSdFdPUkwzN2FGTXhsbk1jMjJId0ZLUFBLVEdHWFBTR3ZDMDA2dU9udGtMYkJRX0dJRFl1QXRUMkxLWkdFaGM?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://news.ifeng.com",
-          "published_at": "2026-12-27T00:38:14Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "凤凰网"
-        },
-        {
-          "title": "中国天楹1000吨绿色电制甲醇将出口欧洲 - 东方财富",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aQWtUSnRta2ZPZ185WkVtQWQwTzd3cXd5Z2lURnBKWEhSTFlpR21CN2ROWktGcExQMm1Nd0NNaHgweEdqakxudFg2NnA3UGhZTVZvdmJmWlpkdVZ5bUEyQzRyazhaZw?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://finance.eastmoney.com",
-          "published_at": "2026-12-26T14:14:51Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "东方财富"
-        }
-      ],
-      "id": "2026-12-27-9a55b40c16b156d47a9e",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T01:01:44Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
-      "first_published_at": "2026-12-26T14:14:51Z",
-      "latest_published_at": "2026-12-28T00:13:00Z",
-      "total_article_count": 5,
-      "total_source_count": 4,
-      "rank": 5
     },
     {
       "title": "酝酿对古巴开战？美军向佛州调遣大批加油机 - 新蓝网",
@@ -592,12 +500,12 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T12:32:51Z",
       "latest_published_at": "2026-12-27T13:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - Spiegel",
@@ -684,12 +592,12 @@
       "id": "2026-12-27-fd2dfd33d241dbd60302",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:01:54Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T04:30:13Z",
       "latest_published_at": "2026-12-27T12:56:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国新闻网",
@@ -764,12 +672,12 @@
       "id": "2026-12-27-3e3c5815b577973988d3",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:16:24Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T01:46:16Z",
       "latest_published_at": "2026-12-27T12:39:06Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "旅行先のSNS投稿で「身バレ」の恐れ…意外と見落としがちな注意点とは - Infoseek",
@@ -844,12 +752,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "2026年1—11月份全国规模以上工业企业利润增长14.8% - 中国青年网",
@@ -924,12 +832,12 @@
       "id": "2026-12-27-afd41d971fa3a7dc18ed",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T03:46:27Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T01:30:00Z",
       "latest_published_at": "2026-12-27T09:28:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 东方财富",
@@ -1004,12 +912,12 @@
       "id": "2026-12-27-4555f2d553b7100d5ffa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T03:38:33Z",
       "latest_published_at": "2026-12-27T05:50:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "权威数读·观中国【12月20日-12月26日】 - 东方财富",
@@ -1084,12 +992,12 @@
       "id": "2026-12-27-9e502329b8dad283c70c",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T01:46:36Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T01:11:35Z",
       "latest_published_at": "2026-12-27T04:21:46Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "大批日本民众集会批评自卫队乱象 反对扩军修宪 - 中国新闻网",
@@ -1164,12 +1072,218 @@
       "id": "2026-12-27-2f61b528d369eb7c210e",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T05:29:49Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T01:01:00Z",
       "latest_published_at": "2026-12-27T03:03:27Z",
       "total_article_count": 4,
       "total_source_count": 4,
+      "rank": 12
+    },
+    {
+      "title": "中国日均词元调用量超1200万亿 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOaUd4ZTk4UXUyUFg2T1F4eG1aUnE2MVJaOWxmdUZ5OTZmem5BZ0F0Zld3OV9XdnJKQTNLalFJakZlWkg1YzlWVGhFTkJWV0wySHUzR2VWd1hHNXp0dkVXZHd6aTZqdw?oc=5",
+      "summary": "中国日均词元调用量超1200万亿 东方财富 中国日均词元调用量超1200万亿--经济·科技 人民网财经 AI算不出现实的质感｜显影2026年度回顾 财新周刊 新浪网· 新浪网 不到3年暴涨至12000倍！全国日均Token调用量突破1200万亿 驱动之家",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东方财富",
+      "publisher_url": "https://finance.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-28T00:22:30Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 4,
+      "sources": [
+        "东方财富",
+        "人民网财经",
+        "国家数据局"
+      ],
+      "articles": [
+        {
+          "title": "中国日均词元调用量超1200万亿 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOaUd4ZTk4UXUyUFg2T1F4eG1aUnE2MVJaOWxmdUZ5OTZmem5BZ0F0Zld3OV9XdnJKQTNLalFJakZlWkg1YzlWVGhFTkJWV0wySHUzR2VWd1hHNXp0dkVXZHd6aTZqdw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-28T00:22:30Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "中国日均词元调用量超1200万亿--经济·科技 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RS05mdFFUU2NGN040RkZVOUFSdzNJQ1VZOFdyS2N1LVl1V0hud0k0T3l6d09jSjZWa0FwY1pXd0lOTlJuOVZiTVQ3cjFZTDZGM2F5TjhvRFd0NmpuZzM0N3FOZkFDd3BBcGN5OUdR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-27T23:58:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "联播 | 我国日均词元调用量超1200万亿 - 国家数据局",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ybW1LTl9RNWNJdENGZnVja0gyYlJsMS1LYVBmVm9hOWs5U3Y0d2tIRF9kdzNvWVYxdHNZRllHbllTaV96TFV3cG5Cczh6ejdvbkRoRFJJOHc2S1RKbEpfMDhEOHVfelJvN0xXcFpFYnVVUl9WLXJ3VTJ0dS1jQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.nda.gov.cn",
+          "published_at": "2026-12-27T13:13:07Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "国家数据局"
+        },
+        {
+          "title": "人民日报 | 我国日均词元调用量超1200万亿 - 国家数据局",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TFdHMzh3V1NvVnJyQkZFYmJRaV9QcTltTGpidEEwMG5wRm13YWZrNm93QWJ6T2E0bkFXS3VHV0lKNDZJSkJMSlZTUG1wOHNkMDNncmN1bUdfRXBHcmFLOG5PNUZnakNsRzJZS2ozX2pXTUpfVUt4MEJETmpjQQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.nda.gov.cn",
+          "published_at": "2026-12-27T03:15:33Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "国家数据局"
+        },
+        {
+          "title": "我国日均词元调用量超1200万亿 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV1R0c25kMDdvSnZ5TzhySE9qZ1VHS2V4ZW44SWoza3V2ZzdWckQxbGo3OGZUOGxhM2VXVGJ6S2kxTC1GQ2FHTnZ2dmFsU0pfVTBYSkpreXMwYVBELVR1UWlLT1Y3SDJLTjZ4dG9n?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-26T23:59:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "我国日均词元调用量超1200万亿--经济·科技 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhYll3c1NWMXVQcW5xQUg2VmtDWG9MQXFDNGpreWlMSEtDVVdxSHlPRFJQM0NiRUFya1hrNlhDVllPcmx3QUpBS1c2MVJMa25PcUNJSHRQeXRLNDdURThYbF9fOU8zeDNmemdRTWVR?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-26T21:47:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "我国日均词元调用量超1200万亿 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XamdQY2ZfM3A1WEpKNHhXbGpnTzRpN3F0SUU1SHBYUWtnRnUtd2hoSjl1aDJTZTZuZFNkcjVKbjB6TU1wOFMtTEl0X1lEUWdES2pEdXFhLXhPcGhRcml2ODhJTjlJamJFUWlhcGJMdE9wVFBmUnhGUg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-26T19:09:08Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        }
+      ],
+      "id": "2026-12-27-f5037b79ff1c48ac7b02",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T00:31:24Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
+      "first_published_at": "2026-12-26T19:09:08Z",
+      "latest_published_at": "2026-12-28T00:22:30Z",
+      "total_article_count": 7,
+      "total_source_count": 4,
       "rank": 13
+    },
+    {
+      "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 中国经济网",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5faVJVT1FMWm5ycEZ5dWxDU01saUdxSm1ndmVSMjRZSG5iMlhwSmc2Wk9OOUVjZnVZczVKYkppcW5OUTFHWU5GdE5aUk5Ec3BKekstaVVSZHlfVmZ0cW5UTGNrdmJIZC12cmdGY19KLWRxcmlv?oc=5",
+      "summary": "吉林辽源1000吨绿色电制甲醇将出口欧洲 中国经济网 绿电成链，破局转型——中国天楹辽源风光储氢基产品一体化项目首批绿色甲醇交付启运侧记 ThePaper.cn 中国天楹首批电制甲醇发车 新浪网 央媒眼中的吉林（2026.12.26）丨首批绿色电制甲醇启运欧洲 冰湖腾鱼庆丰年 凤凰网 全球单体规模最大绿色电制甲醇项目 首批1000吨产品正式发往大连港 搜狐网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "中国经济网",
+      "publisher_url": "http://www.ce.cn",
+      "country": "CN",
+      "published_at": "2026-12-28T00:13:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "东方财富",
+        "中国经济网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 中国经济网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5faVJVT1FMWm5ycEZ5dWxDU01saUdxSm1ndmVSMjRZSG5iMlhwSmc2Wk9OOUVjZnVZczVKYkppcW5OUTFHWU5GdE5aUk5Ec3BKekstaVVSZHlfVmZ0cW5UTGNrdmJIZC12cmdGY19KLWRxcmlv?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.ce.cn",
+          "published_at": "2026-12-28T00:13:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国经济网"
+        },
+        {
+          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tODRSa2h5cmlncHVtcVdmTjNqaFlmVFdhVW9INWRxdlh0cWhuUGx2Tm5GSGJONlh5ZElJX01YdVgtbUU0aEthUHIxMWt5SzkxZld3RnhjQnBHajVKUk9oY2QyU2Y1dw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-27T01:23:49Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONF8zbU85MC1RUWJlbWtLWXlfWllGZmFyNXYwek1WRHJDSF9wRGVwZ1hUZ2JBdFktODc3RXdCOUdqR3FONzVOOGxFSmY5cnRjb0M5MWk4NW1NX2tpaEVQbGhydGpVWHRESUo4aGhsZVZpMmNNTHpRUk9qM25ZQWoxRXA2X05odw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-27T00:52:01Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "吉林辽源1000吨绿色电制甲醇将出口欧洲 (3) - 凤凰网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEVVBWRUVSdFdPUkwzN2FGTXhsbk1jMjJId0ZLUFBLVEdHWFBTR3ZDMDA2dU9udGtMYkJRX0dJRFl1QXRUMkxLWkdFaGM?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.ifeng.com",
+          "published_at": "2026-12-27T00:38:14Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "凤凰网"
+        },
+        {
+          "title": "中国天楹1000吨绿色电制甲醇将出口欧洲 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aQWtUSnRta2ZPZ185WkVtQWQwTzd3cXd5Z2lURnBKWEhSTFlpR21CN2ROWktGcExQMm1Nd0NNaHgweEdqakxudFg2NnA3UGhZTVZvdmJmWlpkdVZ5bUEyQzRyazhaZw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-26T14:14:51Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富"
+        }
+      ],
+      "id": "2026-12-27-9a55b40c16b156d47a9e",
+      "detail_path": "data/events/2026-12-27.json",
+      "first_seen_at": "2026-12-27T01:01:44Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
+      "first_published_at": "2026-12-26T14:14:51Z",
+      "latest_published_at": "2026-12-28T00:13:00Z",
+      "total_article_count": 5,
+      "total_source_count": 4,
+      "rank": 14
     },
     {
       "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
@@ -1232,12 +1346,12 @@
       "id": "2026-12-28-5e59c4aff537b0c33f4f",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T23:46:22Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T07:17:03Z",
       "latest_published_at": "2026-12-27T23:43:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "前11月规上工业企业利润同比增14.8% - 中国青年网",
@@ -1299,12 +1413,12 @@
       "id": "2026-12-28-cb0f5605acb9506e645a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T23:46:22Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T12:02:00Z",
       "latest_published_at": "2026-12-27T23:06:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
@@ -1366,12 +1480,12 @@
       "id": "2026-12-28-f6162bac1bde2c9c927a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T00:31:35Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T20:41:01Z",
       "latest_published_at": "2026-12-27T21:08:48Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -1433,12 +1547,12 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "喀麦隆首都发生踩踏事件致21死31伤 - 央广网",
@@ -1500,12 +1614,12 @@
       "id": "2026-12-28-ecfd8cfc5411a32e5c7a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T00:16:21Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T15:30:19Z",
       "latest_published_at": "2026-12-27T16:23:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "What is the best AI segment to invest in for 2027: chips, cloud computing, AI models, or AI apps? - MSN",
@@ -1567,76 +1681,9 @@
       "id": "2026-12-27-3167b9372ad9dc19911d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T12:46:22Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T00:46:27Z",
       "first_published_at": "2026-12-27T12:00:02Z",
       "latest_published_at": "2026-12-27T14:15:10Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion - Wichita Eagle",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tTG5YdUQwT1VZUEx0dkdZQXB1YWJYR2dqdXNSX1FTSTJ2Z3NXMDdtSVJYRlpfUmZSa2pPY3NJTkM2Z0RNMi1Cc1FwdHZYVnpCMUtSRkpNcDNJWkxpVkd2eGpXazVobkNCd2RGNk9NZnJVUXpGczRyaXpvbw?oc=5",
-      "summary": "AI data centers may triple energy use. Oklahoma should take note | Opinion Wichita Eagle",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Wichita Eagle",
-      "publisher_url": "https://www.kansas.com",
-      "country": "US",
-      "published_at": "2026-12-27T13:25:00Z",
-      "lang": "en",
-      "t": "俄克拉何马州应该注意QQ意见-Wichita Eagle。",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Fort Worth Star-Telegram",
-        "The Oklahoman",
-        "Wichita Eagle"
-      ],
-      "articles": [
-        {
-          "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion - Wichita Eagle",
-          "t": "俄克拉何马州应该注意QQ意见-Wichita Eagle。",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tTG5YdUQwT1VZUEx0dkdZQXB1YWJYR2dqdXNSX1FTSTJ2Z3NXMDdtSVJYRlpfUmZSa2pPY3NJTkM2Z0RNMi1Cc1FwdHZYVnpCMUtSRkpNcDNJWkxpVkd2eGpXazVobkNCd2RGNk9NZnJVUXpGczRyaXpvbw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kansas.com",
-          "published_at": "2026-12-27T13:25:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Wichita Eagle"
-        },
-        {
-          "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion - Fort Worth Star-Telegram",
-          "t": "AI数据中心可能会将能量的用量增加三倍。俄克拉荷马州应该注意 QQ 意见 - Worth Star-Telegram堡",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdFZzX2JVS0N1a2Y0T1FFZHN6WHRVSEF6RXdvanhYSzBqY2M4eGh3M05IUk5Hc001dTlrLXNvQ3lQZGZ0eGo5bEFka3VURWY5akRsejE5ZDRVTGJseU0ycnpTYzA4M2plajFOQzlvWUFHVzdfUE5vVVNnUWM1X3NsWG5NbXg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.star-telegram.com",
-          "published_at": "2026-12-27T13:25:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Fort Worth Star-Telegram"
-        },
-        {
-          "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion - The Oklahoman",
-          "t": "俄克拉荷马州应该注意到“意见”-俄克拉荷马州",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWE9senRsVExtTnR3a2xfb2lrXy1qdzVTbWV1eEo1OFNBckpOaXMzZ1Y0Qk5hR1FpWkpVN2g5UmtHQ3VLWUxKY1psb1ZoZnhfNlpaMmpxOVBGSHdXblhTb1R2ZkhnS29lRjJXOEU1TjNXVF82NFE3Y3RfRVprWmNvOXVidW1FaHo5Q3Q4VWNRQ3BDTTZhYlpKU3VrTEVDS3NFeWlNV0ZNNDVraHp5LXlYUy1Ba0Fzb0NPNTFF?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.oklahoman.com",
-          "published_at": "2026-12-27T13:25:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Oklahoman"
-        }
-      ],
-      "id": "2026-12-27-e4555f3215406bdf7c9c",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T14:16:25Z",
-      "last_ranked_at": "2026-12-28T00:31:35Z",
-      "first_published_at": "2026-12-27T13:25:00Z",
-      "latest_published_at": "2026-12-27T13:25:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
