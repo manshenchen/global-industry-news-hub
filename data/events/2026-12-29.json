@@ -75,12 +75,12 @@
       "id": "2026-12-29-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T16:01:36Z",
-      "last_ranked_at": "2026-12-28T20:31:47Z",
+      "last_ranked_at": "2026-12-28T20:46:44Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-29-ca26ba9467b98c68aebb": {
       "title": "李强会见越南总理黎明兴 - 新华网",
@@ -142,7 +142,7 @@
       "id": "2026-12-29-ca26ba9467b98c68aebb",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T18:31:39Z",
-      "last_ranked_at": "2026-12-28T20:23:42Z",
+      "last_ranked_at": "2026-12-28T20:46:44Z",
       "first_published_at": "2026-12-28T12:23:00Z",
       "latest_published_at": "2026-12-28T17:44:50Z",
       "total_article_count": 3,
@@ -150,25 +150,38 @@
       "rank": 20
     },
     "2026-12-29-a8f673d768c9412350b8": {
-      "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How - KQED",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVml6c1VmOXhLN1Y5TGs3eHA0VWNhVU1nYTkyQWtPcEVUQS1yQWdLNGROWjZHZURaTzltdjdnQ2Z6TXZoRlE0b0dVMERBYTQ5Z1FSYWlLblBuazdmZ2Q2TXdrYVRna0pfR1RWVHl5YkJIVFBSbUtJeDlxajZiZkh6WTcxanYwOGFpSHlIdDFsbDc0MkU0aGpsMFYzd0xyS09ZdHdWag?oc=5",
-      "summary": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How KQED",
+      "title": "New law aims to protect Californians from an AI doom loop. Here’s how - Abridged by PBS KVIE",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfeG5hcVJHZ0hlbUpmZ2lRZDgxVzV4ZjM4SVI5Mkg2a3dwX2lfRXFkU0VsWVgxTTZBd0NlTTZYemtUWk5lX29BZ1lCUjNfNU5kSEp2TDRBSmpZUGRaRnp4ZWtGUWU2bl9xVmp3ejhR?oc=5",
+      "summary": "New law aims to protect Californians from an AI doom loop. Here’s how Abridged by PBS KVIE",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KQED",
-      "publisher_url": "https://www.kqed.org",
+      "publisher": "Abridged by PBS KVIE",
+      "publisher_url": "https://www.abridged.org",
       "country": "US",
-      "published_at": "2026-12-28T19:00:00Z",
+      "published_at": "2026-12-28T20:34:33Z",
       "lang": "en",
-      "t": "新的法律旨在保护加利福尼亚人免受AI末日循环的影响。",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "新的法律旨在保护加州人免遭AI末日循环。",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Abridged by PBS KVIE",
         "CalMatters",
         "KQED",
         "Redwood City Pulse"
       ],
       "articles": [
+        {
+          "title": "New law aims to protect Californians from an AI doom loop. Here’s how - Abridged by PBS KVIE",
+          "t": "新的法律旨在保护加州人免遭AI末日循环。",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfeG5hcVJHZ0hlbUpmZ2lRZDgxVzV4ZjM4SVI5Mkg2a3dwX2lfRXFkU0VsWVgxTTZBd0NlTTZYemtUWk5lX29BZ1lCUjNfNU5kSEp2TDRBSmpZUGRaRnp4ZWtGUWU2bl9xVmp3ejhR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.abridged.org",
+          "published_at": "2026-12-28T20:34:33Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Abridged by PBS KVIE"
+        },
         {
           "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How - KQED",
           "t": "新的法律旨在保护加利福尼亚人免受AI末日循环的影响。",
@@ -209,12 +222,12 @@
       "id": "2026-12-29-a8f673d768c9412350b8",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:31:35Z",
-      "last_ranked_at": "2026-12-28T20:31:47Z",
+      "last_ranked_at": "2026-12-28T20:46:44Z",
       "first_published_at": "2026-12-28T13:00:00Z",
-      "latest_published_at": "2026-12-28T19:00:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "latest_published_at": "2026-12-28T20:34:33Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
     },
     "2026-12-29-dd3c311a111e73ff422f": {
       "title": "西班牙欧罗巴航空公司取消近两日往返古巴航班 - 北京日报",
@@ -295,10 +308,11 @@
       "published_at": "2026-12-28T20:06:54Z",
       "lang": "en",
       "t": "Micron Is Falling Today. 人工智能(AI)股票是2027年的股票吗? - 环球邮报",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "AOL.com",
+        "Nasdaq",
         "The Globe and Mail",
         "The Motley Fool",
         "Yahoo Finance"
@@ -341,6 +355,18 @@
           "publisher": "Yahoo Finance"
         },
         {
+          "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Nasdaq",
+          "t": "Micron Is Falling Today. 人工智能股票是2027年的股票吗?",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEhESlJFVUFEUzgyZjk2QWpGQjM2OE1leWFxSGwwMm1adFg1ZTF5VHA4RmJJOVRuOFNEdFlFNmZFenoyb2ZhSTlCTERyWTNUa3hTZVBONXFQcEhLbGlGWEtLM1pmbng2Ym5zcTVkYVlTQl9hMjF0WGpZbkRIYjJJZmRvdF9OcDJ3dE1yRzAtQ2lOdW5MZlo2cGNn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-28T20:05:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
           "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Motley Fool",
           "t": "Micron Is Falling Today. 人工智能(AI)股票是2027年的股票吗?",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0xmMzdsbnJSc1U1UWJyc2NsOG1Xa0lMZ1NERlhaTW0xbVBoVHc1LXFZMURrR2xzRWFsNHR2bE5lUTFJUGwxVngtWklPd25MY2ZnMVRmOUY5WFpaN3JkNE9weWU3QVF0OTBudFZnVjhfUDd5QWlkbExhcVA3czRSWU0zN3p1OTNDZTU3amszcHFlb0RWbkI2UV8tbUhURWQycTJqdTlWSzNaYWdOaU42b0FCMkpqcDRBSmtRSldR?oc=5",
@@ -356,13 +382,13 @@
       "id": "2026-12-29-039e7a341f679dd065da",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T20:23:42Z",
-      "last_ranked_at": "2026-12-28T20:31:47Z",
+      "last_ranked_at": "2026-12-28T20:46:44Z",
       "first_published_at": "2026-12-28T19:45:02Z",
       "latest_published_at": "2026-12-28T20:06:54Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 6
     }
   },
-  "updated_at": "2026-12-28T20:31:47Z"
+  "updated_at": "2026-12-28T20:46:44Z"
 }
