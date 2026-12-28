@@ -75,7 +75,7 @@
       "id": "2026-12-29-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T16:01:36Z",
-      "last_ranked_at": "2026-12-28T20:16:15Z",
+      "last_ranked_at": "2026-12-28T20:23:42Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
@@ -142,12 +142,12 @@
       "id": "2026-12-29-ca26ba9467b98c68aebb",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T18:31:39Z",
-      "last_ranked_at": "2026-12-28T20:16:15Z",
+      "last_ranked_at": "2026-12-28T20:23:42Z",
       "first_published_at": "2026-12-28T12:23:00Z",
       "latest_published_at": "2026-12-28T17:44:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-29-a8f673d768c9412350b8": {
       "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How - KQED",
@@ -209,12 +209,12 @@
       "id": "2026-12-29-a8f673d768c9412350b8",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:31:35Z",
-      "last_ranked_at": "2026-12-28T20:16:15Z",
+      "last_ranked_at": "2026-12-28T20:23:42Z",
       "first_published_at": "2026-12-28T13:00:00Z",
       "latest_published_at": "2026-12-28T19:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-29-dd3c311a111e73ff422f": {
       "title": "西班牙欧罗巴航空公司取消近两日往返古巴航班 - 北京日报",
@@ -282,7 +282,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-29-039e7a341f679dd065da": {
+      "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZERhNzN2Z0tSWVZ5VlFtTmFNZGFCaVI5a0tKLUEtbFhaZXVzd3d6WmRCc00wdlNVY2Q5dkNBRUU1MFdzWXhleDhXZ2x4Nnk2X3IwT3dNWUpGSmE5OW85ZW5WLTM4QlVuYUtScGU0RjQ2SmxmeThLcl9uaHkwSUhZUjU3M0ZTeXNvUS10Q1otWjV2N21wZHBSOEYxWXNsTnFGNlRrS2JnQ2N6ejBUWTg2WVBCVmUtaERMUFZyVVVQUW1xd1lyQi12cUc4ekluSHRVV1NNUml1UGJoNDRzc2phdjhVQU5fMzQ3QmVRdEVzWWgwQ0duSjJJ?oc=5",
+      "summary": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? The Globe and Mail",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Globe and Mail",
+      "publisher_url": "https://www.theglobeandmail.com",
+      "country": "US",
+      "published_at": "2026-12-28T20:06:54Z",
+      "lang": "en",
+      "t": "Micron Is Falling Today. 人工智能(AI)股票是2027年的股票吗? - 环球邮报",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "The Globe and Mail",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
+          "t": "Micron Is Falling Today. 人工智能(AI)股票是2027年的股票吗? - 环球邮报",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZERhNzN2Z0tSWVZ5VlFtTmFNZGFCaVI5a0tKLUEtbFhaZXVzd3d6WmRCc00wdlNVY2Q5dkNBRUU1MFdzWXhleDhXZ2x4Nnk2X3IwT3dNWUpGSmE5OW85ZW5WLTM4QlVuYUtScGU0RjQ2SmxmeThLcl9uaHkwSUhZUjU3M0ZTeXNvUS10Q1otWjV2N21wZHBSOEYxWXNsTnFGNlRrS2JnQ2N6ejBUWTg2WVBCVmUtaERMUFZyVVVQUW1xd1lyQi12cUc4ekluSHRVV1NNUml1UGJoNDRzc2phdjhVQU5fMzQ3QmVRdEVzWWgwQ0duSjJJ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-28T20:06:54Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Yahoo Finance",
+          "t": "Micron Is Falling Today. 人工智能(AI)股票是2027年的买家吗? - 雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUdZVllRNk5jY1dqclRwU1R2bkx2V3MxWkZHRFlEbFRBMlNEdmloVzZjblpRa1BaVUpzb2FsQndLTGhYUlR3LW9sVWp2UEo4WGdxNFBqU0xMbEZXMmgtYmZ4UHR2SDJ4MUtYeFNqblNGcExyWC1XbTZEY0dQM2o1Y2N5aXhBVHZGTTdCTVlpZ2UtVFBCcDdZYUNobkQ1RXNid3gzVWlKM040WklPUWc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-28T20:05:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Motley Fool",
+          "t": "Micron Is Falling Today. 人工智能(AI)股票是2027年的股票吗?",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0xmMzdsbnJSc1U1UWJyc2NsOG1Xa0lMZ1NERlhaTW0xbVBoVHc1LXFZMURrR2xzRWFsNHR2bE5lUTFJUGwxVngtWklPd25MY2ZnMVRmOUY5WFpaN3JkNE9weWU3QVF0OTBudFZnVjhfUDd5QWlkbExhcVA3czRSWU0zN3p1OTNDZTU3amszcHFlb0RWbkI2UV8tbUhURWQycTJqdTlWSzNaYWdOaU42b0FCMkpqcDRBSmtRSldR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-28T19:45:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-29-039e7a341f679dd065da",
+      "detail_path": "data/events/2026-12-29.json",
+      "first_seen_at": "2026-12-28T20:23:42Z",
+      "last_ranked_at": "2026-12-28T20:23:42Z",
+      "first_published_at": "2026-12-28T19:45:02Z",
+      "latest_published_at": "2026-12-28T20:06:54Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-28T20:16:15Z"
+  "updated_at": "2026-12-28T20:23:42Z"
 }
