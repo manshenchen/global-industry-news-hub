@@ -75,7 +75,7 @@
       "id": "2026-12-29-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T16:01:36Z",
-      "last_ranked_at": "2026-12-28T19:01:42Z",
+      "last_ranked_at": "2026-12-28T19:31:35Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
@@ -148,7 +148,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-29-a8f673d768c9412350b8": {
+      "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How - KQED",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVml6c1VmOXhLN1Y5TGs3eHA0VWNhVU1nYTkyQWtPcEVUQS1yQWdLNGROWjZHZURaTzltdjdnQ2Z6TXZoRlE0b0dVMERBYTQ5Z1FSYWlLblBuazdmZ2Q2TXdrYVRna0pfR1RWVHl5YkJIVFBSbUtJeDlxajZiZkh6WTcxanYwOGFpSHlIdDFsbDc0MkU0aGpsMFYzd0xyS09ZdHdWag?oc=5",
+      "summary": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How KQED",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "KQED",
+      "publisher_url": "https://www.kqed.org",
+      "country": "US",
+      "published_at": "2026-12-28T19:00:00Z",
+      "lang": "en",
+      "t": "新的法律旨在保护加利福尼亚人免受AI末日循环的影响。",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "CalMatters",
+        "KQED",
+        "Redwood City Pulse"
+      ],
+      "articles": [
+        {
+          "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How - KQED",
+          "t": "新的法律旨在保护加利福尼亚人免受AI末日循环的影响。",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVml6c1VmOXhLN1Y5TGs3eHA0VWNhVU1nYTkyQWtPcEVUQS1yQWdLNGROWjZHZURaTzltdjdnQ2Z6TXZoRlE0b0dVMERBYTQ5Z1FSYWlLblBuazdmZ2Q2TXdrYVRna0pfR1RWVHl5YkJIVFBSbUtJeDlxajZiZkh6WTcxanYwOGFpSHlIdDFsbDc0MkU0aGpsMFYzd0xyS09ZdHdWag?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kqed.org",
+          "published_at": "2026-12-28T19:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KQED"
+        },
+        {
+          "title": "New law aims to protect Californians from an AI doom loop. Here’s how - CalMatters",
+          "t": "新法旨在保护加州人免受AI末日循环。",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGhDUEFuVVI5MEExWWdSWFpwa2VKODdEcWpRM29sX3ZaMElJWjNRaFJIcDJncHNhRDZ1R0JTeTFiS0JEc19PUUZkaERrdHYzVUJSWVpiSzUxT0V3T3RtNk5rZnV6VlVWaUVMUXAzX21MSFR0SHN1eFFWMWdNR3VDMU95cXhtZ0hJM2MyeW1XWjUzV1huNlhIUVg1QVRocUxoMDFfTjFLb3ppbWhhMlRR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://calmatters.org",
+          "published_at": "2026-12-28T13:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "CalMatters"
+        },
+        {
+          "title": "New law aims to protect Californians from an AI doom loop. Here’s how - Redwood City Pulse",
+          "t": "新的法律旨在保护加州人免受AI末日循环。",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRjh2ZmFrOGRWWTlrZS1vUVJFTU9mOVRrWmxfZHpLdVNJZ3htQVZtR1o0eGstd1dzbWVQYVFVRVdmUDJxVlZlR0w2X3JQaE4yS2h6Y0Q0T25pVTRwdGpOZUlCVHlxdDNiaUNxRldPbGFxNWtVZ2VsMHR2WkMxSng4ZTlWdVhQNVZHT0d0VjFQM3hfMjd6YldDWG1MQWU2MjBERHlkZC15QWpabHhLdFFReGlqWWJ4UQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.rwcpulse.com",
+          "published_at": "2026-12-28T13:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Redwood City Pulse"
+        }
+      ],
+      "id": "2026-12-29-a8f673d768c9412350b8",
+      "detail_path": "data/events/2026-12-29.json",
+      "first_seen_at": "2026-12-28T19:31:35Z",
+      "last_ranked_at": "2026-12-28T19:31:35Z",
+      "first_published_at": "2026-12-28T13:00:00Z",
+      "latest_published_at": "2026-12-28T19:00:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-28T19:01:42Z"
+  "updated_at": "2026-12-28T19:31:35Z"
 }
