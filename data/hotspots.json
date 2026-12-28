@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:01:45Z",
+  "updated_at": "2026-12-28T03:16:32Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -141,7 +141,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 9,
@@ -247,7 +247,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 6,
@@ -340,12 +340,92 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 3
+    },
+    {
+      "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+      "summary": "China submits draft AI bill to top legislature for first review, Xinhua reports Reuters",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "country": "US",
+      "published_at": "2026-12-28T02:28:57Z",
+      "lang": "en",
+      "t": "中国向最高立法机关提交AI法案草案进行第一次审查,新华社报道-路透社",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Fresno Bee",
+        "Reuters",
+        "US News Money",
+        "Yahoo Finance Singapore"
+      ],
+      "articles": [
+        {
+          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters",
+          "t": "中国向最高立法机关提交AI法案草案进行第一次审查,新华社报道-路透社",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-28T02:28:57Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Fresno Bee",
+          "t": "中国向最高立法机关提交AI法案草案,",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JTmVNbjZ6eDN2RWRuck5qTTFOWkpTM0o4UzBRdEJHZmVvSlNPWlc1bDl1bTU3MEhHTXlDNm1Qb1lkek5tM1RnNFJfa1Zjbm8xdFFNMUI2aFNlcXYyZXVVOWtCakFqUHlBTXNpc2V3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fresnobee.com",
+          "published_at": "2026-12-28T02:28:46Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Fresno Bee"
+        },
+        {
+          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Yahoo Finance Singapore",
+          "t": "中国向最高立法机关提交AI法案草案,",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZW04TUgta0NtY3VHaXdKTzRndzRES0VBRHM2OVpLR0xHYnlaOFFIOTNmOXNCX0tKLVhydWM3OTQwemZaTXhXdFd1VkJuOTlMa2gzRmNicG03eklWX2dvdElsZWJfc25zSDFoMDN1WmU3RGw0X2ZtQTRmMVNlVDJOWHpR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://sg.finance.yahoo.com",
+          "published_at": "2026-12-28T02:28:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance Singapore"
+        },
+        {
+          "title": "China Submits Draft AI Bill to Top Legislature for First Review, Xinhua Reports - US News Money",
+          "t": "中国向最高立法机关提交AI法案草案供第一次审查,新华社报告-美国新闻财经.",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzAtUllTQVJZYjhlYjZFREVrZXpMLXFOZThJZG5mS25mNm1Yc2NFTk5BV3BjdVUwVVIyVFlkWHJaME1IVVpwUGFiTllLUFJOZ0pwTEZEYjFrdEdWWFFIUkJUdkkwczhvazFDU1o0MVgtRUVPZkk1d2F0YTliMGQzUzMyRER2RlJZQlRjRFY4N2FWOE1XekdVcmVrWW9aLXVVTVJzWFdSRS1LODYtVmQyQ0ZjenlWRVN1ZnRxbnFqdEFYeDJxaHFGZFlwblo4aHk4ZzNYNQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://money.usnews.com",
+          "published_at": "2026-12-28T02:27:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "US News Money"
+        }
+      ],
+      "id": "2026-12-28-0edbfb9075dc54c902e0",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T03:16:32Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
+      "first_published_at": "2026-12-28T02:27:00Z",
+      "latest_published_at": "2026-12-28T02:28:57Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     },
     {
       "title": "“促进民营经济健康发展、高质量发展” - 求是",
@@ -420,12 +500,12 @@
       "id": "2026-12-28-ba5a64391be47a4d1890",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T21:55:52Z",
       "latest_published_at": "2026-12-28T01:23:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "中央军委表彰全军装备保障先进单位和先进个人 - 中国共产党新闻网",
@@ -500,12 +580,12 @@
       "id": "2026-12-28-0612631a9fd75dd636d3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:16:26Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T09:03:23Z",
       "latest_published_at": "2026-12-28T00:43:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "酝酿对古巴开战？美军向佛州调遣大批加油机 - 新蓝网",
@@ -580,12 +660,12 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T12:32:51Z",
       "latest_published_at": "2026-12-27T13:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - Spiegel",
@@ -672,12 +752,12 @@
       "id": "2026-12-27-fd2dfd33d241dbd60302",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:01:54Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T04:30:13Z",
       "latest_published_at": "2026-12-27T12:56:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "旅行先のSNS投稿で「身バレ」の恐れ…意外と見落としがちな注意点とは - Infoseek",
@@ -752,12 +832,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击 - 东方财富",
@@ -832,12 +912,225 @@
       "id": "2026-12-27-4555f2d553b7100d5ffa",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T09:31:32Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T03:38:33Z",
       "latest_published_at": "2026-12-27T05:50:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-28T03:10:33Z",
+      "lang": "en",
+      "t": "塞尔维亚学生领导的运动宣布总统选举胜利,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera English",
+        "BBC",
+        "France 24 English"
+      ],
+      "articles": [
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "t": "塞尔维亚学生领导的运动宣布总统选举胜利,",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "publisher_url": "",
+          "published_at": "2026-12-28T03:10:33Z",
+          "lang": "en",
+          "country": "UK",
+          "category": "头条",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+          "t": "塞尔维亚学生支持的赛奇宣布总统选举胜利",
+          "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-27T20:50:19Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        },
+        {
+          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "t": "塞尔维亚学生运动宣布候选人Radomir Saic在总统选举中获胜。",
+          "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+          "source": "France 24 English",
+          "publisher_url": "",
+          "published_at": "2026-12-27T20:41:01Z",
+          "lang": "en",
+          "country": "FR",
+          "category": "国际",
+          "publisher": "France 24 English"
+        }
+      ],
+      "id": "2026-12-28-f6162bac1bde2c9c927a",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T00:31:35Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
+      "first_published_at": "2026-12-27T20:41:01Z",
+      "latest_published_at": "2026-12-28T03:10:33Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
+    },
+    {
+      "title": "规上工业企业利润同比增14.8% - 中国共产党新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcGxnNUxRX25pM0xsQ2ZraWhQdHEwT09QSVA0cFo4a1UzT1NCTi1QS2UxcmY3VGRkX0w0SE9pSTVKM0JfUS1uNUdJSlpVT3pBcUlWbjA3T1hveFlER0tZOE5IQ0VWZlh1blE?oc=5",
+      "summary": "规上工业企业利润同比增14.8% 中国共产党新闻网 2026年1—11月份全国规模以上工业企业利润增长14.8% 国家统计局 权威数读｜前11月规上工业企业利润同比增长14.8% 搜狐网 国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍 新浪财经 1—11月份全国规模以上工业企业利润增长14.8% 中国日报网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国共产党新闻网",
+      "publisher_url": "http://cpc.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-28T01:10:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国共产党新闻网",
+        "中国青年网",
+        "人民日报"
+      ],
+      "articles": [
+        {
+          "title": "规上工业企业利润同比增14.8% - 中国共产党新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcGxnNUxRX25pM0xsQ2ZraWhQdHEwT09QSVA0cFo4a1UzT1NCTi1QS2UxcmY3VGRkX0w0SE9pSTVKM0JfUS1uNUdJSlpVT3pBcUlWbjA3T1hveFlER0tZOE5IQ0VWZlh1blE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://cpc.people.com.cn",
+          "published_at": "2026-12-28T01:10:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国共产党新闻网"
+        },
+        {
+          "title": "前11月规上工业企业利润同比增14.8% - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2VDhnUDZvcm5aZ1l1ZnF2TzlDWEVlTmpsWnEtZEsyc3hoem5qZWJrb0hkUC1SRS1jZ0NNZTBHRV9JWHlpYTN4VldQZVM4OEJoRXJ1NGlfT1daWnhBUU1ialFpT3M?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-27T23:06:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国青年网"
+        },
+        {
+          "title": "规上工业企业利润同比增14.8% - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iMVFudkpCUUVuV1A0Sl9SX014NlIwQ3VlVlhYSG14aWJfallsclhJaFBoalZRZzFCTXIzanZVWVhKX0FxWEh5b083d3lGWFV4OHFKUl9QOVZ5WWtDdVk4MmZORXNpWU9nZDBxRnZpR29rc01aaXhOQnZDbUZSMzA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-27T21:56:48Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民日报"
+        },
+        {
+          "title": "前11月规上工业企业利润同比增长14.8%，电子行业撑起大头 - 新京报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYjVjSTVQcHMtT2E2WFhPSmVZbzJ0Z2xEb19DRVBUZGY3XzZDTE1xYnA4NXBMQm1YdEo1V2F0SFNzTm82Z1NLT19YUElxX3FJUk9mN3dVUHZuYi14THpfdnV3QXY?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.bjnews.com.cn",
+          "published_at": "2026-12-27T12:02:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新京报"
+        }
+      ],
+      "id": "2026-12-28-cb0f5605acb9506e645a",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-27T23:46:22Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
+      "first_published_at": "2026-12-27T12:02:00Z",
+      "latest_published_at": "2026-12-28T01:10:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
+    },
+    {
+      "title": "特朗普称古巴拥有并正在生产导弹和无人机--国际 - 人民网",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FRVNMaktfTUlvN1hpWkw3MXExXy1zWldqT0ZvT1N1ZlRkX0FIMzhTc3VMQzl3VFAwcFBnanBUR3JTR3RrRVVCT0dfZUl2SFVubzBkeFpfZm5ZYWRCLV9pVDA5VWpEa0ZsZTVz?oc=5",
+      "summary": "特朗普称古巴拥有并正在生产导弹和无人机--国际 人民网 古巴国家主席：不希望但也不惧怕发生战争 新华网 美军大批军机集结，自己人急了：别再开战 观察者网 加共体表示愿作为美国和古巴之间的沟通方 新浪网 特朗普考虑对古巴动武，桑德斯、舒默等两党议员发声反对 凤凰网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网",
+      "publisher_url": "http://world.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-28T00:56:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "人民网",
+        "央广网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "特朗普称古巴拥有并正在生产导弹和无人机--国际 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FRVNMaktfTUlvN1hpWkw3MXExXy1zWldqT0ZvT1N1ZlRkX0FIMzhTc3VMQzl3VFAwcFBnanBUR3JTR3RrRVVCT0dfZUl2SFVubzBkeFpfZm5ZYWRCLV9pVDA5VWpEa0ZsZTVz?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://world.people.com.cn",
+          "published_at": "2026-12-28T00:56:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "特朗普称古巴拥有并正在生产导弹和无人机 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2cXp5Z0tfNUpIdy02NjFjTmZnbmRPaGdjVU9ORU1pbEVadjI0TDRPSHBIeVh6aXl2UjFKVmt1aTN5Sms3TGNwTTVfMF9jR09ST3BqV19hWVVPZFh1aF9FWE85QjFBVkM2bHU2dFh2OUtOSTlsLVE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cnr.cn",
+          "published_at": "2026-12-27T22:50:21Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央广网"
+        },
+        {
+          "title": "特朗普称古巴拥有并正在生产导弹和无人机 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqdUZvOHZGUDVHNWJ4bi1FYnB2S0FmRnV6a21HVzBNS0k1QjBTV1ppLU5ydUYxbUtTR1RERDh3dFcxNkpkOWwwcTVGb0dnc0pYOTl6c2JaWFY1ZFg2UWRtcFd5Z3pNUUUzdUNGTWtFeWVndlpOLUx0bGNUU0NCZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-27T22:16:13Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-28-dd5eb92ae98af7dd2254",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T02:03:25Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
+      "first_published_at": "2026-12-27T22:16:13Z",
+      "latest_published_at": "2026-12-28T00:56:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 13
     },
     {
       "title": "中国日均词元调用量超1200万亿 - 东方财富",
@@ -852,7 +1145,7 @@
       "lang": "zh",
       "t": "",
       "source_count": 3,
-      "article_count": 4,
+      "article_count": 3,
       "sources": [
         "东方财富",
         "人民网财经",
@@ -947,158 +1240,12 @@
       "id": "2026-12-27-f5037b79ff1c48ac7b02",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T00:31:24Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-26T19:09:08Z",
       "latest_published_at": "2026-12-28T00:22:30Z",
       "total_article_count": 7,
       "total_source_count": 4,
-      "rank": 10
-    },
-    {
-      "title": "规上工业企业利润同比增14.8% - 中国共产党新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcGxnNUxRX25pM0xsQ2ZraWhQdHEwT09QSVA0cFo4a1UzT1NCTi1QS2UxcmY3VGRkX0w0SE9pSTVKM0JfUS1uNUdJSlpVT3pBcUlWbjA3T1hveFlER0tZOE5IQ0VWZlh1blE?oc=5",
-      "summary": "规上工业企业利润同比增14.8% 中国共产党新闻网 2026年1—11月份全国规模以上工业企业利润增长14.8% 国家统计局 权威数读｜前11月规上工业企业利润同比增长14.8% 搜狐网 国家统计局：1—11月份光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍 新浪财经 1—11月份全国规模以上工业企业利润增长14.8% 中国日报网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中国共产党新闻网",
-      "publisher_url": "http://cpc.people.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-28T01:10:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "中国共产党新闻网",
-        "中国青年网",
-        "人民日报"
-      ],
-      "articles": [
-        {
-          "title": "规上工业企业利润同比增14.8% - 中国共产党新闻网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcGxnNUxRX25pM0xsQ2ZraWhQdHEwT09QSVA0cFo4a1UzT1NCTi1QS2UxcmY3VGRkX0w0SE9pSTVKM0JfUS1uNUdJSlpVT3pBcUlWbjA3T1hveFlER0tZOE5IQ0VWZlh1blE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://cpc.people.com.cn",
-          "published_at": "2026-12-28T01:10:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国共产党新闻网"
-        },
-        {
-          "title": "前11月规上工业企业利润同比增14.8% - 中国青年网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2VDhnUDZvcm5aZ1l1ZnF2TzlDWEVlTmpsWnEtZEsyc3hoem5qZWJrb0hkUC1SRS1jZ0NNZTBHRV9JWHlpYTN4VldQZVM4OEJoRXJ1NGlfT1daWnhBUU1ialFpT3M?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.youth.cn",
-          "published_at": "2026-12-27T23:06:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中国青年网"
-        },
-        {
-          "title": "规上工业企业利润同比增14.8% - 人民日报",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iMVFudkpCUUVuV1A0Sl9SX014NlIwQ3VlVlhYSG14aWJfallsclhJaFBoalZRZzFCTXIzanZVWVhKX0FxWEh5b083d3lGWFV4OHFKUl9QOVZ5WWtDdVk4MmZORXNpWU9nZDBxRnZpR29rc01aaXhOQnZDbUZSMzA?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://paper.people.com.cn",
-          "published_at": "2026-12-27T21:56:48Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民日报"
-        },
-        {
-          "title": "前11月规上工业企业利润同比增长14.8%，电子行业撑起大头 - 新京报",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYjVjSTVQcHMtT2E2WFhPSmVZbzJ0Z2xEb19DRVBUZGY3XzZDTE1xYnA4NXBMQm1YdEo1V2F0SFNzTm82Z1NLT19YUElxX3FJUk9mN3dVUHZuYi14THpfdnV3QXY?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.bjnews.com.cn",
-          "published_at": "2026-12-27T12:02:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "新京报"
-        }
-      ],
-      "id": "2026-12-28-cb0f5605acb9506e645a",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-27T23:46:22Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
-      "first_published_at": "2026-12-27T12:02:00Z",
-      "latest_published_at": "2026-12-28T01:10:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
-    },
-    {
-      "title": "特朗普称古巴拥有并正在生产导弹和无人机--国际 - 人民网",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FRVNMaktfTUlvN1hpWkw3MXExXy1zWldqT0ZvT1N1ZlRkX0FIMzhTc3VMQzl3VFAwcFBnanBUR3JTR3RrRVVCT0dfZUl2SFVubzBkeFpfZm5ZYWRCLV9pVDA5VWpEa0ZsZTVz?oc=5",
-      "summary": "特朗普称古巴拥有并正在生产导弹和无人机--国际 人民网 古巴国家主席：不希望但也不惧怕发生战争 新华网 美军大批军机集结，自己人急了：别再开战 观察者网 加共体表示愿作为美国和古巴之间的沟通方 新浪网 特朗普考虑对古巴动武，桑德斯、舒默等两党议员发声反对 凤凰网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "人民网",
-      "publisher_url": "http://world.people.com.cn",
-      "country": "CN",
-      "published_at": "2026-12-28T00:56:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "人民网",
-        "央广网",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "特朗普称古巴拥有并正在生产导弹和无人机--国际 - 人民网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FRVNMaktfTUlvN1hpWkw3MXExXy1zWldqT0ZvT1N1ZlRkX0FIMzhTc3VMQzl3VFAwcFBnanBUR3JTR3RrRVVCT0dfZUl2SFVubzBkeFpfZm5ZYWRCLV9pVDA5VWpEa0ZsZTVz?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://world.people.com.cn",
-          "published_at": "2026-12-28T00:56:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "人民网"
-        },
-        {
-          "title": "特朗普称古巴拥有并正在生产导弹和无人机 - 央广网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2cXp5Z0tfNUpIdy02NjFjTmZnbmRPaGdjVU9ORU1pbEVadjI0TDRPSHBIeVh6aXl2UjFKVmt1aTN5Sms3TGNwTTVfMF9jR09ST3BqV19hWVVPZFh1aF9FWE85QjFBVkM2bHU2dFh2OUtOSTlsLVE?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.cnr.cn",
-          "published_at": "2026-12-27T22:50:21Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "央广网"
-        },
-        {
-          "title": "特朗普称古巴拥有并正在生产导弹和无人机 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqdUZvOHZGUDVHNWJ4bi1FYnB2S0FmRnV6a21HVzBNS0k1QjBTV1ppLU5ydUYxbUtTR1RERDh3dFcxNkpkOWwwcTVGb0dnc0pYOTl6c2JaWFY1ZFg2UWRtcFd5Z3pNUUUzdUNGTWtFeWVndlpOLUx0bGNUU0NCZw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.xinhuanet.com",
-          "published_at": "2026-12-27T22:16:13Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2026-12-28-dd5eb92ae98af7dd2254",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T02:03:25Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
-      "first_published_at": "2026-12-27T22:16:13Z",
-      "latest_published_at": "2026-12-28T00:56:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "Gen Z’s love affair with AI is hitting a wall - WOWK 13 News",
@@ -1160,12 +1307,12 @@
       "id": "2026-12-28-8df51ba26d3cae4bd3e4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T02:31:46Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T08:38:21Z",
       "latest_published_at": "2026-12-28T00:18:39Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
@@ -1228,12 +1375,12 @@
       "id": "2026-12-28-5e59c4aff537b0c33f4f",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T23:46:22Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T07:17:03Z",
       "latest_published_at": "2026-12-27T23:43:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 16
     },
     {
       "title": "12月28日起全国铁路实行新列车运行图 - 中国日报网",
@@ -1295,79 +1442,12 @@
       "id": "2026-12-28-5519f3470b66319c2557",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T12:27:06Z",
       "latest_published_at": "2026-12-27T23:08:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "source": "BBC News",
-      "category": "头条",
-      "publisher": "BBC News",
-      "publisher_url": "",
-      "country": "UK",
-      "published_at": "2026-12-27T21:08:48Z",
-      "lang": "en",
-      "t": "塞尔维亚学生领导的运动宣布总统选举胜利,",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera English",
-        "BBC",
-        "France 24 English"
-      ],
-      "articles": [
-        {
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "t": "塞尔维亚学生领导的运动宣布总统选举胜利,",
-          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "publisher_url": "",
-          "published_at": "2026-12-27T21:08:48Z",
-          "lang": "en",
-          "country": "UK",
-          "category": "头条",
-          "publisher": "BBC"
-        },
-        {
-          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-          "t": "塞尔维亚学生支持的赛奇宣布总统选举胜利",
-          "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "publisher_url": "",
-          "published_at": "2026-12-27T20:50:19Z",
-          "lang": "en",
-          "country": "QA",
-          "category": "国际",
-          "publisher": "Al Jazeera English"
-        },
-        {
-          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-          "t": "塞尔维亚学生运动宣布候选人Radomir Saic在总统选举中获胜。",
-          "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-          "source": "France 24 English",
-          "publisher_url": "",
-          "published_at": "2026-12-27T20:41:01Z",
-          "lang": "en",
-          "country": "FR",
-          "category": "国际",
-          "publisher": "France 24 English"
-        }
-      ],
-      "id": "2026-12-28-f6162bac1bde2c9c927a",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T00:31:35Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
-      "first_published_at": "2026-12-27T20:41:01Z",
-      "latest_published_at": "2026-12-27T21:08:48Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -1429,12 +1509,12 @@
       "id": "2026-12-28-22d85eba794a4f0a39af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:16:24Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T16:18:01Z",
       "latest_published_at": "2026-12-27T16:44:22Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "喀麦隆首都发生踩踏事件致21死31伤 - 央广网",
@@ -1496,12 +1576,12 @@
       "id": "2026-12-28-ecfd8cfc5411a32e5c7a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T00:16:21Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T15:30:19Z",
       "latest_published_at": "2026-12-27T16:23:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "What is the best AI segment to invest in for 2027: chips, cloud computing, AI models, or AI apps? - MSN",
@@ -1563,76 +1643,9 @@
       "id": "2026-12-27-3167b9372ad9dc19911d",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T12:46:22Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
+      "last_ranked_at": "2026-12-28T03:16:32Z",
       "first_published_at": "2026-12-27T12:00:02Z",
       "latest_published_at": "2026-12-27T14:15:10Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "フィギュアスケート:タチアナ・タラソワさん死去 浅田真央さん・荒川静香さん元コーチ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SeHNuczhuRTduYm5mLUNaV2hnQ2NBZm85NmxselpybTZ3aHlOakpXWEx5WEVveFlWM19kWURnc29mSmYtWV9JSk5MSy0zSzd0ZHRDb2RFTjlUQzFlUmFZVVEyVDBiWlNYcFZvVg?oc=5",
-      "summary": "フィギュアスケート:タチアナ・タラソワさん死去 浅田真央さん・荒川静香さん元コーチ 日本経済新聞 浅田真央氏ら指導 タラソワ氏死去 Yahoo!ニュース ロシアフィギュアスケートコーチのタチアナ・タラソワさん死去、７９歳…荒川静香さん・浅田真央さんを指導 読売新聞 全日本フィギュア最終日＞笑顔で並ぶ（左から）吉田唄菜、森田真沙也組、紀平梨花、西山真瑚組、櫛田育良、島田高志郎組（撮影・小海途 良幹） スポニチ Sponichi Annex タチアナ・タラソワさん死去 フィギュア荒川さんや浅田さんら指導 [写真特集1/5] 毎日新聞",
-      "source": "Google News 日本",
-      "category": "头条",
-      "publisher": "日本経済新聞",
-      "publisher_url": "https://www.nikkei.com",
-      "country": "JP",
-      "published_at": "2026-12-27T14:12:33Z",
-      "lang": "ja",
-      "t": "图花样滑冰:塔蒂亚娜·塔拉索瓦的死:浅田正男和田川静子教练 - Nikkei Inc.",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "日本経済新聞",
-        "産経ニュース",
-        "読売新聞"
-      ],
-      "articles": [
-        {
-          "title": "フィギュアスケート:タチアナ・タラソワさん死去 浅田真央さん・荒川静香さん元コーチ - 日本経済新聞",
-          "t": "图花样滑冰:塔蒂亚娜·塔拉索瓦的死:浅田正男和田川静子教练 - Nikkei Inc.",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SeHNuczhuRTduYm5mLUNaV2hnQ2NBZm85NmxselpybTZ3aHlOakpXWEx5WEVveFlWM19kWURnc29mSmYtWV9JSk5MSy0zSzd0ZHRDb2RFTjlUQzFlUmFZVVEyVDBiWlNYcFZvVg?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.nikkei.com",
-          "published_at": "2026-12-27T14:12:33Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "日本経済新聞"
-        },
-        {
-          "title": "ロシアフィギュアスケートコーチのタチアナ・タラソワさん死去、７９歳…荒川静香さん・浅田真央さんを指導 - 読売新聞",
-          "t": "俄罗斯花样滑冰教练塔蒂亚娜·塔拉索瓦逝世,享年79岁...... 由浅川静子和浅田信雄执教 - Yomiuri Shimbun",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wOTFNdS1GMEZUOEplX0lLbmtEcGdheWdlMmp0WHNzM19NVExhUmdzcmxrYUl6R0hPaUx2aG5saFN4RlBnWWczQkh4emVZMW03OE15c1lPWHZINmE5WmdLdHB6eFJadw?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.yomiuri.co.jp",
-          "published_at": "2026-12-27T13:40:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "読売新聞"
-        },
-        {
-          "title": "タチアナ・タラソワさん死去 ロシアメディア報道、浅田真央さんや荒川静香さんを指導 - 産経ニュース",
-          "t": "塔蒂亚娜·塔拉索瓦逝世 俄罗斯媒体报道 浅田信雄和浅川静子的指引 - 三井新闻",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSRUxiNzgxWnFseHJEdV9BNW5hOGZPdTFoejk2U2NTdlU0Qm1JaVgtcWtiVFpBOTdETmhKTVpRWjJHSXg0M01iUnJZanRnUkdRZ3B3M1BYcVAyWmdPd3l0cWU5eDBRTjU0MExqV0ExXzFjTFpDYkE?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.sankei.com",
-          "published_at": "2026-12-27T13:34:06Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "産経ニュース"
-        }
-      ],
-      "id": "2026-12-28-c9994c8a6dd40153aa1a",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T01:46:28Z",
-      "last_ranked_at": "2026-12-28T03:01:45Z",
-      "first_published_at": "2026-12-27T13:34:06Z",
-      "latest_published_at": "2026-12-27T14:12:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
