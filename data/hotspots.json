@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:46:25Z",
+  "updated_at": "2026-12-28T06:01:30Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -141,7 +141,7 @@
       "id": "2026-12-28-8b00180ba15486f5b4a3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T18:46:36Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T16:13:04Z",
       "latest_published_at": "2026-12-27T16:28:03Z",
       "total_article_count": 9,
@@ -160,12 +160,13 @@
       "published_at": "2026-12-28T04:36:12Z",
       "lang": "en",
       "t": "中国向最高立法机关提交AI法案草案供先审,新华社报告-SRN新闻",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "Cryptonews.net",
         "Durham Herald Sun",
         "Fresno Bee",
+        "Raleigh News & Observer",
         "Reuters",
         "SRN News",
         "US News Money",
@@ -207,6 +208,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Durham Herald Sun"
+        },
+        {
+          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Raleigh News & Observer",
+          "t": "中国向最高立法机关提交AI法案草案,",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SQjFlRnFfRG1jS0U0SXpyWDFXeFJxbXd1STR2dWo3Qzc0NEJWZUVocWNRdngxNnI2VE9DbXJZNWdVSVp1RlhJaHdoMzRKWUlGWXJ5eVZrWlVLOTRSYnhrSFhrZk8xM2NRWnBUazdfZTVDdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.newsobserver.com",
+          "published_at": "2026-12-28T02:47:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Raleigh News & Observer"
         },
         {
           "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters",
@@ -260,11 +273,11 @@
       "id": "2026-12-28-0edbfb9075dc54c902e0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-28T02:27:00Z",
       "latest_published_at": "2026-12-28T04:36:12Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
+      "total_article_count": 8,
+      "total_source_count": 8,
       "rank": 2
     },
     {
@@ -379,7 +392,7 @@
       "id": "2026-12-28-1b282961332e131d07f4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T20:31:41Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T19:45:00Z",
       "latest_published_at": "2026-12-27T19:50:38Z",
       "total_article_count": 7,
@@ -472,7 +485,7 @@
       "id": "2026-12-27-4bceb9856c1d7c79e0a5",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T15:31:31Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T12:32:51Z",
       "latest_published_at": "2026-12-27T23:29:00Z",
       "total_article_count": 5,
@@ -565,7 +578,7 @@
       "id": "2026-12-28-41b3bd8368694b2cf2c8",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T19:01:41Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T18:17:00Z",
       "latest_published_at": "2026-12-27T18:29:20Z",
       "total_article_count": 5,
@@ -645,7 +658,7 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-28T02:35:43Z",
       "latest_published_at": "2026-12-28T02:52:34Z",
       "total_article_count": 4,
@@ -725,7 +738,7 @@
       "id": "2026-12-28-ba5a64391be47a4d1890",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:01:45Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T21:55:52Z",
       "latest_published_at": "2026-12-28T01:23:35Z",
       "total_article_count": 4,
@@ -805,7 +818,7 @@
       "id": "2026-12-28-0612631a9fd75dd636d3",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T01:16:26Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T09:03:23Z",
       "latest_published_at": "2026-12-28T00:43:00Z",
       "total_article_count": 4,
@@ -885,104 +898,12 @@
       "id": "2026-12-27-b11a3e025bd07ea194b4",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:46:30Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T13:02:01Z",
       "latest_published_at": "2026-12-27T13:22:19Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 9
-    },
-    {
-      "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - Spiegel",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSUNTeEJyWHF0MkZKVS1nUktTb01abkFlNUo5QUpIblllaGVialB6R2QzNkhjUVBieURwYkJZUlplWWtzNXdac05HNzdFUkt1OERsbkNsV3lwVE1OMWRQNTBqRlo5SUU0dVU0MmZXMEU4NUF4UEZOYzZZaUZHSFQzUE5iX3JBYjMtMnlpSjdudksyWEx2RWlqMVZBZGhuRmxUdUxNT1dYaVJRYTNDTE1JTzNvM0pESzhSSUVaZVNfVkxDb3BWQVk5VF9BVkFpSnFvTVpZRnVBcXlMS2VwQXBfd0lFbDR6TTBmdUdNQWhFNldTejAtRUFsb1dzOS1QMjNz?oc=5",
-      "summary": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor Spiegel AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor DIE ZEIT Liveblog zur Bundesregierung: Grüne bereiten Abstimmung zu AfD-Prüfung vor - Politik - SZ.de SZ.de Grüne ",
-      "source": "Google News 德国",
-      "category": "头条",
-      "publisher": "Spiegel",
-      "publisher_url": "https://www.spiegel.de",
-      "country": "DE",
-      "published_at": "2026-12-27T12:56:00Z",
-      "lang": "de",
-      "t": "联盟压力测试:格林斯准备在联邦议院对AfD考试进行投票 - Spiegel",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "DIE ZEIT",
-        "n-tv.de",
-        "Spiegel",
-        "taz.de"
-      ],
-      "articles": [
-        {
-          "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - Spiegel",
-          "t": "联盟压力测试:格林斯准备在联邦议院对AfD考试进行投票 - Spiegel",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSUNTeEJyWHF0MkZKVS1nUktTb01abkFlNUo5QUpIblllaGVialB6R2QzNkhjUVBieURwYkJZUlplWWtzNXdac05HNzdFUkt1OERsbkNsV3lwVE1OMWRQNTBqRlo5SUU0dVU0MmZXMEU4NUF4UEZOYzZZaUZHSFQzUE5iX3JBYjMtMnlpSjdudksyWEx2RWlqMVZBZGhuRmxUdUxNT1dYaVJRYTNDTE1JTzNvM0pESzhSSUVaZVNfVkxDb3BWQVk5VF9BVkFpSnFvTVpZRnVBcXlMS2VwQXBfd0lFbDR6TTBmdUdNQWhFNldTejAtRUFsb1dzOS1QMjNz?oc=5",
-          "source": "Google News 德国",
-          "publisher_url": "https://www.spiegel.de",
-          "published_at": "2026-12-27T12:56:00Z",
-          "lang": "de",
-          "country": "DE",
-          "category": "头条",
-          "publisher": "Spiegel"
-        },
-        {
-          "title": "AfD-Verbotsverfahren im Bundestag: Grüne bereiten Abstimmung zu AfD-Prüfung vor - taz.de",
-          "t": "AfD在联邦议院的禁止程序:绿党准备对AfD考试投票 - taz.de",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFODJzMnQxMGV4c1U4UjBrNTFkd08yNlN4elJrOTFiR3ZnSnlsWTdBaHRwNy1HTnZHR3ZDT0JaYjh5eGpadmxIZU5CLXRxMUhqYjd0QzRuWHRfbDBHQ3hCQ2xMektkWjVUdmc?oc=5",
-          "source": "Google News 德国",
-          "publisher_url": "https://taz.de",
-          "published_at": "2026-12-27T10:50:29Z",
-          "lang": "de",
-          "country": "DE",
-          "category": "头条",
-          "publisher": "taz.de"
-        },
-        {
-          "title": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - DIE ZEIT",
-          "t": "AfD禁令:绿地准备在联邦议院AfD考试投票 - DIE ZEIT",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaUxWZDlNZFhMREp1dTJHam1lYUVacnUzUHZHSUVlS2hyaDhEZU5zUVdrQjl5LWZtc1VaZ3ZEc0p5TW8ydnV4Y2YzLTF2QkcxR1BGNXIxUkNxNWQ1RmFKZXZXbnBLbzZtS3BaTUpaMzJnTnpLS3VVRVNTUkRPb0ZCZHVYVXZqclFRd2VZR3lUZlY3ZHNEOGh0ZkFiUFUzUDJvX09Tb0ZmZlZkTkNSWmw5dnE3T2h3SW12a21sSU9Ua3ZWbGlTeHNUMGNKN2lSeEl6VHFjSl85aGJLSlQ2X1E?oc=5",
-          "source": "Google News 德国",
-          "publisher_url": "https://www.zeit.de",
-          "published_at": "2026-12-27T06:25:41Z",
-          "lang": "de",
-          "country": "DE",
-          "category": "头条",
-          "publisher": "DIE ZEIT"
-        },
-        {
-          "title": "Stresstest für die Koalition: Grüne bereiten Abstimmung zu AfD-Verbot im Bundestag vor - n-tv.de",
-          "t": "对联盟的压力测试:绿党准备在联邦议院投票反对AfD禁令-n-tv.de",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUtTWVpzZVo1dWdQV0VMT3liNUZ1bERMZmhaZkhkU3pNTHpsNWY1MlMyYnk3ZjJHNmV4N3FOazVremxod1Zwc1R6VUZJQUk2bEs3dEdBUnlHOUZoc0dpa1NaSm5MZWI4THVadkp6WFpxQ3RDNkFJbWpQSjR5VGNqcjFqQUwyYWFyQWg5ejBSVDl0SmxObHVxWHptSmtnNEZmZEJz?oc=5",
-          "source": "Google News 德国",
-          "publisher_url": "https://www.n-tv.de",
-          "published_at": "2026-12-27T06:01:17Z",
-          "lang": "de",
-          "country": "DE",
-          "category": "头条",
-          "publisher": "n-tv.de"
-        },
-        {
-          "title": "Abgeordnete sollen entscheiden: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - DIE ZEIT",
-          "t": "议员应作出决定:绿党准备在联邦议院就AfD考试进行投票。",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFRmUHlZLVllekgzYUVNa3o0YnN4Y3dUWTVlUDREU0t1dmVIZVJzam45ZmtQaTB5ZkdnRUJIN0tYeUhrTHJqNEVkWnVYUUZMVklEYTZjUUNEQ2tfMHRINEs0Yktyd05GYnJpcEREbFJMblFiUEcxWlliZmd2Z0NuekoxQlFhUFF5NFpObm9MTDRQSkltclp0QVBqaw?oc=5",
-          "source": "Google News 德国",
-          "publisher_url": "https://www.zeit.de",
-          "published_at": "2026-12-27T04:30:13Z",
-          "lang": "de",
-          "country": "DE",
-          "category": "头条",
-          "publisher": "DIE ZEIT"
-        }
-      ],
-      "id": "2026-12-27-fd2dfd33d241dbd60302",
-      "detail_path": "data/events/2026-12-27.json",
-      "first_seen_at": "2026-12-27T13:01:54Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
-      "first_published_at": "2026-12-27T04:30:13Z",
-      "latest_published_at": "2026-12-27T12:56:00Z",
-      "total_article_count": 5,
-      "total_source_count": 4,
-      "rank": 10
     },
     {
       "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 - 中国新闻网",
@@ -1069,12 +990,12 @@
       "id": "2026-12-27-3e3c5815b577973988d3",
       "detail_path": "data/events/2026-12-27.json",
       "first_seen_at": "2026-12-27T13:16:24Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T01:46:16Z",
       "latest_published_at": "2026-12-27T12:39:06Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "旅行先のSNS投稿で「身バレ」の恐れ…意外と見落としがちな注意点とは - Infoseek",
@@ -1149,12 +1070,12 @@
       "id": "2026-12-28-cad01e32e9d32c70afc0",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-27T17:58:32Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T10:15:00Z",
       "latest_published_at": "2026-12-27T10:15:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "2026年1—11月全国电力市场交易电量突破7万亿千瓦时 - 中国青年网",
@@ -1216,12 +1137,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-28T05:24:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "罔顾民意日本自民党各地方分支重启筹款派对- 环球新闻 - 东南网",
@@ -1283,12 +1204,12 @@
       "id": "2026-12-28-4b8c08420bbb6ab38125",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:31:41Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T21:40:37Z",
       "latest_published_at": "2026-12-28T03:18:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
@@ -1350,12 +1271,12 @@
       "id": "2026-12-28-f6162bac1bde2c9c927a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T00:31:35Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T20:41:01Z",
       "latest_published_at": "2026-12-28T03:10:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "China's top legislature mulls draft AI law - CGTN",
@@ -1417,12 +1338,12 @@
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T03:05:24Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "Hollywood inches towards acceptance of AI - The Straits Times",
@@ -1484,12 +1405,12 @@
       "id": "2026-12-28-78401e24c931549ae3f6",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-28T01:29:41Z",
       "latest_published_at": "2026-12-28T02:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪 - 中国新闻网",
@@ -1551,12 +1472,12 @@
       "id": "2026-12-28-e50f7bb265d123a8a758",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:31:41Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T20:02:10Z",
       "latest_published_at": "2026-12-28T02:40:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作_快讯 - CFM闪存市场",
@@ -1618,12 +1539,12 @@
       "id": "2026-12-28-467d026452b83785d726",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:31:38Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-28T01:39:44Z",
       "latest_published_at": "2026-12-28T02:38:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "总行级战略签约密集落地 银行同业合作转向“能力共建” - 中证网",
@@ -1685,9 +1606,76 @@
       "id": "2026-12-28-27f08b855e5e1f7dd9aa",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T04:46:34Z",
-      "last_ranked_at": "2026-12-28T05:46:25Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
       "first_published_at": "2026-12-27T17:55:26Z",
       "latest_published_at": "2026-12-28T02:23:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "相模原殺傷事件の植松聖死刑囚ら2人の死刑を執行 法務省 [津久井やまゆり園事件] - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCMG1acWJGVU1QVmFJV0JYNFJQbGktVF9GLWROS2FzYXpHMFhtT2E0LWRHdXR2bjhVX0JpYVJ4X1VCWjgweFZsYmZoX0hVYXdDWU1BeUYxTm5ZMFlCUWNSbUNOVUlTVG8?oc=5",
+      "summary": "相模原殺傷事件の植松聖死刑囚ら2人の死刑を執行 法務省 [津久井やまゆり園事件] 朝日新聞 私が重度障害者になったら、私を殺すの？「やまゆり園事件」植松聖元死刑囚の“元妻”が見た「大量殺人犯の素顔」 Yahoo!ニュース 「やまゆり園事件」植松聖元死刑囚となぜ獄中結婚したのか “元妻”が明かす「障害者に性的暴行を受けた過去」 AERA DIGITAL 確定死刑囚2人の死刑執行 相模原市 障害者施設の殺傷事件の植松聖死刑囚ら テレ朝NEWS 再審請求中の刑執行「検討に検討を重ねる」 下野新聞社",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "朝日新聞",
+      "publisher_url": "https://www.asahi.com",
+      "country": "JP",
+      "published_at": "2026-12-28T02:22:49Z",
+      "lang": "ja",
+      "t": "司法部和司法部[Tsukui Yamyuri花园案]-Asahi Shimbun",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "NHKニュース",
+        "Yahoo!ニュース",
+        "朝日新聞"
+      ],
+      "articles": [
+        {
+          "title": "相模原殺傷事件の植松聖死刑囚ら2人の死刑を執行 法務省 [津久井やまゆり園事件] - 朝日新聞",
+          "t": "司法部和司法部[Tsukui Yamyuri花园案]-Asahi Shimbun",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCMG1acWJGVU1QVmFJV0JYNFJQbGktVF9GLWROS2FzYXpHMFhtT2E0LWRHdXR2bjhVX0JpYVJ4X1VCWjgweFZsYmZoX0hVYXdDWU1BeUYxTm5ZMFlCUWNSbUNOVUlTVG8?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://www.asahi.com",
+          "published_at": "2026-12-28T02:22:49Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "朝日新聞"
+        },
+        {
+          "title": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行 - NHKニュース",
+          "t": "Sagamihara屠宰的上松正子的两名囚犯-NHK新闻",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbmhoM0NBQUItUVc2SDdhQnlMZTVTRkNVVG95dE5BZ0I1RWVfMk5zN1lnUTdIRllneFlCUDVQd0ItT01uek42LW5EVmVMTF92eG1idFExd1k4VWwxQzlr?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://news.web.nhk",
+          "published_at": "2026-12-28T00:52:28Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "NHKニュース"
+        },
+        {
+          "title": "相模原市 津久井やまゆり園45人殺傷事件の 植松聖死刑囚を含む2人の死刑を執行（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+          "t": "(原始内容存档于2017-09-21). 坂原市对包括肖科·上松被囚禁45人杀人事件(FNN Prime Online)在内的两起死刑判决进行平反-雅虎! 新闻",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pYUNINWRITEFzeUV2X2RhYThNY2pJSENnMmo2OXJNSkMwSnRYaEZ5MWZuVkQtdWRSbl8xeloycHF5eFdoYmtkX1JrVWt1VFN4d3FiMENJMGtaaHJNZHZJWER5TDI2MlpaZ0NzeDlsUjU2WDNJQlFfeFh2VTFJdGs?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://news.yahoo.co.jp",
+          "published_at": "2026-12-28T00:41:21Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "Yahoo!ニュース"
+        }
+      ],
+      "id": "2026-12-28-bd15993ff41cde6e7bfb",
+      "detail_path": "data/events/2026-12-28.json",
+      "first_seen_at": "2026-12-28T04:16:13Z",
+      "last_ranked_at": "2026-12-28T06:01:30Z",
+      "first_published_at": "2026-12-28T00:41:21Z",
+      "latest_published_at": "2026-12-28T02:22:49Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
