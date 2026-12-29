@@ -2108,12 +2108,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-29T06:46:27Z",
+      "last_ranked_at": "2026-12-29T07:01:50Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-29T00:42:00Z",
       "total_article_count": 8,
       "total_source_count": 7,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-28-0f0ed8ddd744f81edb69": {
       "title": "China submits draft AI law to top legislature for first review, Xinhua reports - StreetInsider",
@@ -2267,12 +2267,11 @@
       "published_at": "2026-12-28T16:33:32Z",
       "lang": "en",
       "t": "新加坡对据称非法转让Nvidia AI芯片的Megaspeed的指控-WPTV",
-      "source_count": 9,
-      "article_count": 9,
+      "source_count": 8,
+      "article_count": 8,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "Broadband Breakfast",
-        "CBS News",
         "KMTV 3 News Now Omaha",
         "KSHB 41 Kansas City",
         "New York Post",
@@ -2441,7 +2440,7 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-29T06:46:27Z",
+      "last_ranked_at": "2026-12-29T07:01:50Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T16:33:32Z",
       "total_article_count": 13,
@@ -3103,7 +3102,7 @@
       "id": "2026-12-28-1b411929451fd115223c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T09:16:26Z",
-      "last_ranked_at": "2026-12-29T06:46:27Z",
+      "last_ranked_at": "2026-12-29T07:01:50Z",
       "first_published_at": "2026-12-28T07:05:53Z",
       "latest_published_at": "2026-12-28T23:56:35Z",
       "total_article_count": 5,
@@ -3510,7 +3509,7 @@
       "id": "2026-12-28-08dcc546715988fab12a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T11:46:31Z",
-      "last_ranked_at": "2026-12-29T06:46:27Z",
+      "last_ranked_at": "2026-12-29T07:01:50Z",
       "first_published_at": "2026-12-28T11:00:06Z",
       "latest_published_at": "2026-12-29T02:47:05Z",
       "total_article_count": 24,
@@ -3856,7 +3855,7 @@
       "id": "2026-12-28-e97eecfb4eadc55e2618",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T13:31:35Z",
-      "last_ranked_at": "2026-12-29T06:46:27Z",
+      "last_ranked_at": "2026-12-29T07:01:50Z",
       "first_published_at": "2026-12-28T11:05:00Z",
       "latest_published_at": "2026-12-28T11:45:44Z",
       "total_article_count": 7,
@@ -3864,5 +3863,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2026-12-29T06:46:27Z"
+  "updated_at": "2026-12-29T07:01:50Z"
 }
