@@ -75,7 +75,7 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T18:56:11Z",
+      "last_ranked_at": "2026-12-29T19:01:47Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
@@ -376,28 +376,41 @@
       "rank": 9
     },
     "2026-12-30-d38f71afe37ae3b628e5": {
-      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Star Beacon",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTTVCeEEzNmtxYlAxdmdUSG43Q011TmswWlBiQWNIUU05ZlF3M0t2VWdfU1k5UTNqN21pQmZHZGNwaE85c0ZXTE1CSFNHVVlURVZMU0VDVkwtSkM2U0V6SE51VFV6dXdZSnRDenVhc3IwWGVuaGNRdWE1MzJHc2hfYnNELVRBano5dFpVZEUzX3RlaXpKbXNkQ2FyR2FiNjQxV1YzNW9WZUZVLUlyRlNUZUlfRG81MEstOVdQMlhESjFRWFRfY0lwUjdIXzNyZzUzci1ncW9iajNXU2NXRExXTFByUjdtR2V2TVMwQmpWa0JqTTV2RXhjWDl4VkFtdjg?oc=5",
-      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow Star Beacon",
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - New Haven Register",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTJIODJPWFpCR3lEVDQ3anJrVWdVYllBYUlGMVRiaXN3d3c1dTh2T3R6cW5xQm5kZktEc0dsbWYtT2JPVXBjSUR3SGdfcTdfN200S3d5aUU5V09hSXRRWFE5MGZ0MkhRTnpyQmxxdWp2WV92TTJoQVIySHFLbjd3a1EzbWZIdjhNbWF4aW91dE1ncjFBcWlieHNXNkNHdVNndEtqQ0VqSjFNc08z?oc=5",
+      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow New Haven Register",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Star Beacon",
-      "publisher_url": "https://www.starbeacon.com",
+      "publisher": "New Haven Register",
+      "publisher_url": "https://www.nhregister.com",
       "country": "US",
-      "published_at": "2026-12-29T17:49:16Z",
+      "published_at": "2026-12-29T17:58:47Z",
       "lang": "en",
-      "t": "随着安全恐惧的加剧,高级AI公司的领导人 将在2月的国会作证 - Star Beacon",
-      "source_count": 6,
-      "article_count": 6,
+      "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证。",
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "Bozeman Daily Chronicle",
         "CoastTV",
+        "New Haven Register",
         "Oskaloosa Herald",
         "Star Beacon",
         "WBOC TV",
         "wdtimes.com"
       ],
       "articles": [
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - New Haven Register",
+          "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证。",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTJIODJPWFpCR3lEVDQ3anJrVWdVYllBYUlGMVRiaXN3d3c1dTh2T3R6cW5xQm5kZktEc0dsbWYtT2JPVXBjSUR3SGdfcTdfN200S3d5aUU5V09hSXRRWFE5MGZ0MkhRTnpyQmxxdWp2WV92TTJoQVIySHFLbjd3a1EzbWZIdjhNbWF4aW91dE1ncjFBcWlieHNXNkNHdVNndEtqQ0VqSjFNc08z?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nhregister.com",
+          "published_at": "2026-12-29T17:58:47Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "New Haven Register"
+        },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Star Beacon",
           "t": "随着安全恐惧的加剧,高级AI公司的领导人 将在2月的国会作证 - Star Beacon",
@@ -474,11 +487,11 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T18:56:11Z",
+      "last_ranked_at": "2026-12-29T19:01:47Z",
       "first_published_at": "2026-12-29T17:49:16Z",
-      "latest_published_at": "2026-12-29T17:49:16Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
+      "latest_published_at": "2026-12-29T17:58:47Z",
+      "total_article_count": 7,
+      "total_source_count": 7,
       "rank": 2
     },
     "2026-12-30-3a50ae6d3d608003ee29": {
@@ -554,7 +567,7 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T18:56:11Z",
+      "last_ranked_at": "2026-12-29T19:01:47Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:31:03Z",
       "total_article_count": 4,
@@ -673,7 +686,7 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T18:56:11Z",
+      "last_ranked_at": "2026-12-29T19:01:47Z",
       "first_published_at": "2026-12-29T15:53:18Z",
       "latest_published_at": "2026-12-29T18:44:04Z",
       "total_article_count": 7,
@@ -681,5 +694,5 @@
       "rank": 1
     }
   },
-  "updated_at": "2026-12-29T18:56:11Z"
+  "updated_at": "2026-12-29T19:01:47Z"
 }
