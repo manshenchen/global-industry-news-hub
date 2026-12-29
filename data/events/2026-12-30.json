@@ -75,12 +75,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T17:46:29Z",
+      "last_ranked_at": "2026-12-29T18:01:36Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
@@ -282,7 +282,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 19
+    },
+    "2026-12-30-960f735136c60deb0d47": {
+      "title": "Google Says Attacker Stole Code From Two of Its A.I. Models - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0FQN185WHVGeW5lbXBTVEhnalhPelE1MFJnQ280YzR5NGp1MGZYei1Ea2dHM3JOcTdPXzg1Ml9TTnliYlBHb2pYNFVxWGxNNnQ5SWJ3TjU2VWJNMlZNTUhwWVVrSEpjdjVob1ZtMGJUZDUyeFBOYXJNYTNMd1UzcFhPeDZCZmhyelhkZDB1Q2U?oc=5",
+      "summary": "Google Says Attacker Stole Code From Two of Its A.I. Models The New York Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "country": "US",
+      "published_at": "2026-12-29T17:30:39Z",
+      "lang": "en",
+      "t": "Google说攻击者偷盗代码来自其A.I.模型中的两个——纽约时报",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Forth.News",
+        "The New York Times",
+        "WINK News"
+      ],
+      "articles": [
+        {
+          "title": "Google Says Attacker Stole Code From Two of Its A.I. Models - The New York Times",
+          "t": "Google说攻击者偷盗代码来自其A.I.模型中的两个——纽约时报",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0FQN185WHVGeW5lbXBTVEhnalhPelE1MFJnQ280YzR5NGp1MGZYei1Ea2dHM3JOcTdPXzg1Ml9TTnliYlBHb2pYNFVxWGxNNnQ5SWJ3TjU2VWJNMlZNTUhwWVVrSEpjdjVob1ZtMGJUZDUyeFBOYXJNYTNMd1UzcFhPeDZCZmhyelhkZDB1Q2U?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nytimes.com",
+          "published_at": "2026-12-29T17:30:39Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Hacker stole code from two of Google's Gemini AI models - WINK News",
+          "t": "Hacker从Google的双子座AI模型中窃取代码 - WINK News",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX293Q3NDNm5iaG8tYXBSbGVHbGpfNVVwUWZQX1VnNU9MRnRmcmNyNlRHY3dQU2M1ODBsaTZxRjIzdXhUZmI5UTFXQVJqNVVQdU5SaFJVQ0ZhY2pWSnlTNnVrQlhlWHNwazFkbTA1RkhGemc4V3FjOFFtYlhVd01xd2tiV2xIdXJWTjBvS2tjeDFFc2I1RTB0aXlyNVRSd0hxSU44Z2JvdlEwbTl5b0Z5LVRydlhaQ2dZbTgtYXlTeWk0YWMzcnpINUJ5WGRLb1dnclVwNEJIRXdCQUU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.winknews.com",
+          "published_at": "2026-12-29T17:10:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WINK News"
+        },
+        {
+          "title": "Google says attacker stole code of two Gemini AI models in data breach - Forth.News",
+          "t": "Google称攻击者在数据破解中盗取了两个双子座AI模型的代码-Forth.News",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVTDc2eVQ0NHdZTFFhb21hMUdEa2VlWjZvQnlmb1RwelpUdTJyV2FjZXN1ci1GLURmNl9Veko3RkdHOVFaUWhBVjFfaFZieGtjM3U4QWcwX3lzVTVLRXFJU25Idw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.forth.news",
+          "published_at": "2026-12-29T15:53:18Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Forth.News"
+        }
+      ],
+      "id": "2026-12-30-960f735136c60deb0d47",
+      "detail_path": "data/events/2026-12-30.json",
+      "first_seen_at": "2026-12-29T18:01:36Z",
+      "last_ranked_at": "2026-12-29T18:01:36Z",
+      "first_published_at": "2026-12-29T15:53:18Z",
+      "latest_published_at": "2026-12-29T17:30:39Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-29T17:46:29Z"
+  "updated_at": "2026-12-29T18:01:36Z"
 }
