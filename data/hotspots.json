@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:16:27Z",
+  "updated_at": "2026-12-29T02:31:35Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -323,7 +323,7 @@
       "id": "2026-12-28-08dcc546715988fab12a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T11:46:31Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T11:00:06Z",
       "latest_published_at": "2026-12-28T17:54:36Z",
       "total_article_count": 23,
@@ -520,156 +520,12 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T16:33:32Z",
       "total_article_count": 13,
       "total_source_count": 13,
       "rank": 2
-    },
-    {
-      "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - SRN News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjVYeHRkQ0ctY1FxbXRCUF9wTGRMZjM1ZnJmeWZyS2plVzJrei0tOXdRZTRHXy02SFFiN1l2WEJUZGhVTlFySnQ0OE0zWHdQRElJX3o1MGE0a204RWVyTDM3b3hWWjY4YnVNSE4xc3FYenluY0JPRkVOQVZqeGN5NUM5Uk5iTmk1Wl8ycXRxbTI3SE9hdldWTDhwc3EtT2dz?oc=5",
-      "summary": "China submits draft AI bill to top legislature for first review, Xinhua reports SRN News",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "SRN News",
-      "publisher_url": "https://srnnews.com",
-      "country": "US",
-      "published_at": "2026-12-28T04:36:12Z",
-      "lang": "en",
-      "t": "中国向最高立法机关提交AI法案草案供先审,新华社报告-SRN新闻",
-      "source_count": 8,
-      "article_count": 8,
-      "sources": [
-        "Durham Herald Sun",
-        "Fresno Bee",
-        "Raleigh News & Observer",
-        "Reuters",
-        "SRN News",
-        "US News Money",
-        "Yahoo Finance",
-        "Yahoo Finance Singapore"
-      ],
-      "articles": [
-        {
-          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - SRN News",
-          "t": "中国向最高立法机关提交AI法案草案供先审,新华社报告-SRN新闻",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjVYeHRkQ0ctY1FxbXRCUF9wTGRMZjM1ZnJmeWZyS2plVzJrei0tOXdRZTRHXy02SFFiN1l2WEJUZGhVTlFySnQ0OE0zWHdQRElJX3o1MGE0a204RWVyTDM3b3hWWjY4YnVNSE4xc3FYenluY0JPRkVOQVZqeGN5NUM5Uk5iTmk1Wl8ycXRxbTI3SE9hdldWTDhwc3EtT2dz?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://srnnews.com",
-          "published_at": "2026-12-28T04:36:12Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "SRN News"
-        },
-        {
-          "title": "China submits draft AI law to top legislature for review - Cryptonews.net",
-          "t": "中国将AI法草案提交最高立法机关审查-Cryptonews.net.",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hUHBmVktJRk41MkE0VDh0WFpFUU54VFp2bVNXRFpfTUNOME1kVTdkc25jdjhIZDVKUnVuYlA0a2RIamlSUzQwNUQxYVF2aTQxU3BPMFhR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://cryptonews.net",
-          "published_at": "2026-12-28T03:53:49Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Cryptonews.net"
-        },
-        {
-          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Durham Herald Sun",
-          "t": "中国向最高立法机关提交AI法案草案,",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTdnc4amV3bkN0MG90SVUtVG5RYXJxcDg4bHktekQzUFNkMWpiWjM1U3ZXZ1BhT1h0d0ZzaHlVcDRJNGx1LTJLMFFuYzBMWUl1ME4xSk52amxUbmMtelotVEhMYnFUek1xWUdLWTFR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.heraldsun.com",
-          "published_at": "2026-12-28T02:47:06Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Durham Herald Sun"
-        },
-        {
-          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Raleigh News & Observer",
-          "t": "中国向最高立法机关提交AI法案草案,",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SQjFlRnFfRG1jS0U0SXpyWDFXeFJxbXd1STR2dWo3Qzc0NEJWZUVocWNRdngxNnI2VE9DbXJZNWdVSVp1RlhJaHdoMzRKWUlGWXJ5eVZrWlVLOTRSYnhrSFhrZk8xM2NRWnBUazdfZTVDdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.newsobserver.com",
-          "published_at": "2026-12-28T02:47:06Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Raleigh News & Observer"
-        },
-        {
-          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters",
-          "t": "中国向最高立法机关提交AI法案草案进行第一次审查,新华社报道-路透社",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.reuters.com",
-          "published_at": "2026-12-28T02:28:57Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Reuters"
-        },
-        {
-          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Fresno Bee",
-          "t": "中国向最高立法机关提交AI法案草案,",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JTmVNbjZ6eDN2RWRuck5qTTFOWkpTM0o4UzBRdEJHZmVvSlNPWlc1bDl1bTU3MEhHTXlDNm1Qb1lkek5tM1RnNFJfa1Zjbm8xdFFNMUI2aFNlcXYyZXVVOWtCakFqUHlBTXNpc2V3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.fresnobee.com",
-          "published_at": "2026-12-28T02:28:46Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Fresno Bee"
-        },
-        {
-          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Yahoo Finance",
-          "t": "中国向最高立法机关提交AI法案草案进行先审,新华社报告-雅虎财经.",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4REFNdVBQQjFDbnNkS1lnTE9rWE9TeUw2b0NrMENGcFZiTTlENmVaal82R2NuVjM4dDR4OWhrc215QThhNXZFWlE0bTdFTTMxcFowYlhkQnVUazE2NDhQcWpYcTN3VHlvWFFCdWxlYjJxTDlvSUt0WHViWjRuZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://finance.yahoo.com",
-          "published_at": "2026-12-28T02:28:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Yahoo Finance Singapore",
-          "t": "中国向最高立法机关提交AI法案草案,",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZW04TUgta0NtY3VHaXdKTzRndzRES0VBRHM2OVpLR0xHYnlaOFFIOTNmOXNCX0tKLVhydWM3OTQwemZaTXhXdFd1VkJuOTlMa2gzRmNicG03eklWX2dvdElsZWJfc25zSDFoMDN1WmU3RGw0X2ZtQTRmMVNlVDJOWHpR?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://sg.finance.yahoo.com",
-          "published_at": "2026-12-28T02:28:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo Finance Singapore"
-        },
-        {
-          "title": "China Submits Draft AI Bill to Top Legislature for First Review, Xinhua Reports - US News Money",
-          "t": "中国向最高立法机关提交AI法案草案供第一次审查,新华社报告-美国新闻财经.",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzAtUllTQVJZYjhlYjZFREVrZXpMLXFOZThJZG5mS25mNm1Yc2NFTk5BV3BjdVUwVVIyVFlkWHJaME1IVVpwUGFiTllLUFJOZ0pwTEZEYjFrdEdWWFFIUkJUdkkwczhvazFDU1o0MVgtRUVPZkk1d2F0YTliMGQzUzMyRER2RlJZQlRjRFY4N2FWOE1XekdVcmVrWW9aLXVVTVJzWFdSRS1LODYtVmQyQ0ZjenlWRVN1ZnRxbnFqdEFYeDJxaHFGZFlwblo4aHk4ZzNYNQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://money.usnews.com",
-          "published_at": "2026-12-28T02:27:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "US News Money"
-        }
-      ],
-      "id": "2026-12-28-0edbfb9075dc54c902e0",
-      "detail_path": "data/events/2026-12-28.json",
-      "first_seen_at": "2026-12-28T03:16:32Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
-      "first_published_at": "2026-12-28T02:27:00Z",
-      "latest_published_at": "2026-12-28T04:36:12Z",
-      "total_article_count": 9,
-      "total_source_count": 9,
-      "rank": 3
     },
     {
       "title": "今年前11个月全国电力市场交易电量突破7万亿千瓦时 - 南方网",
@@ -795,12 +651,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-29T00:42:00Z",
       "total_article_count": 8,
       "total_source_count": 7,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "金融法草案三审 进一步规范金融产品营销行为 - 东方财富",
@@ -926,12 +782,12 @@
       "id": "2026-12-28-9df8f3433ab5df2b85f9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:16:26Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T01:32:20Z",
       "latest_published_at": "2026-12-28T18:11:46Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "古巴外交部将举行新闻发布会 外长亲自主持 - 中华网新闻",
@@ -1045,12 +901,12 @@
       "id": "2026-12-28-e97eecfb4eadc55e2618",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T13:31:35Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T11:05:00Z",
       "latest_published_at": "2026-12-28T11:45:44Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
@@ -1138,12 +994,12 @@
       "id": "2026-12-29-039e7a341f679dd065da",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T20:23:42Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T19:45:02Z",
       "latest_published_at": "2026-12-28T20:06:54Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "China submits draft AI law to top legislature for first review, Xinhua reports - StreetInsider",
@@ -1279,12 +1135,12 @@
       "id": "2026-12-28-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T15:46:22Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T11:07:49Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - ABC News - Breaking News, Latest News and Videos",
@@ -1372,12 +1228,12 @@
       "id": "2026-12-28-b88584707b4286d60b75",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T07:16:22Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T04:04:24Z",
       "latest_published_at": "2026-12-28T08:37:47Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "普京：俄导弹因技术故障误入芬兰将彻查此事- 环球新闻 - 东南网",
@@ -1452,12 +1308,12 @@
       "id": "2026-12-29-91f8e5743a1e44f9c951",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T00:31:39Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T21:57:00Z",
       "latest_published_at": "2026-12-29T01:45:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "New law aims to protect Californians from an AI doom loop. Here’s how - Abridged by PBS KVIE",
@@ -1532,12 +1388,12 @@
       "id": "2026-12-29-a8f673d768c9412350b8",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:31:35Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T13:00:00Z",
       "latest_published_at": "2026-12-28T20:34:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "西班牙欧罗巴航空公司取消近两日往返古巴航班 - 北京日报",
@@ -1612,12 +1468,12 @@
       "id": "2026-12-29-dd3c311a111e73ff422f",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:46:18Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T14:51:53Z",
       "latest_published_at": "2026-12-28T15:26:44Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "From Biology to Digital Epidemiology, EPFL Professor Marcel Salathé Tells Tomorrow, Today Why AI Claims Need Evidence - The Detroit News",
@@ -1692,12 +1548,12 @@
       "id": "2026-12-28-6b3916e9b1142779a4d9",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T12:16:28Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T05:15:00Z",
       "latest_published_at": "2026-12-28T05:57:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "China's top legislature mulls draft AI law - China.org.cn",
@@ -1772,12 +1628,12 @@
       "id": "2026-12-29-0f0ed8ddd744f81edb69",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T16:01:36Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T02:35:00Z",
       "latest_published_at": "2026-12-28T05:36:35Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "Zodiem Unveils Autonomous AI Demo Agents for B2B SaaS Sales - Cincinnati Enquirer",
@@ -1852,12 +1708,12 @@
       "id": "2026-12-28-eabf8e9c68bc97c61db4",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T07:31:36Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T05:17:02Z",
       "latest_published_at": "2026-12-28T05:28:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "最高法发布维护金融安全专题指导性案例，涉上市公司退市案例等 - 东方财富",
@@ -1931,12 +1787,12 @@
       "id": "2026-12-28-1b411929451fd115223c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T09:16:26Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T07:05:53Z",
       "latest_published_at": "2026-12-28T09:19:45Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "今年消费品以旧换新带动相关商品销售超2.4万亿元 - 重庆日报",
@@ -1998,12 +1854,12 @@
       "id": "2026-12-29-f7d44b98ae0b237815b6",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T01:46:13Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T22:13:00Z",
       "latest_published_at": "2026-12-29T01:34:29Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "As AI raises cyber risks for financial firms, what does it mean for consumers? - The Japan Times",
@@ -2065,12 +1921,12 @@
       "id": "2026-12-29-b365890fc714615aa225",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T01:46:13Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T11:02:45Z",
       "latest_published_at": "2026-12-29T01:21:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "加快动能转换，推动经济转型发展（稳中求进，做好2027年经济工作） - 中国共产党新闻网",
@@ -2132,12 +1988,12 @@
       "id": "2026-12-29-21afdbf4fc7392a6049a",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T02:16:27Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T22:53:00Z",
       "latest_published_at": "2026-12-29T00:41:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "Putin admits Russian cruise missile entered Finnish airspace",
@@ -2199,9 +2055,76 @@
       "id": "2026-12-29-133d26fcee4ef5796326",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T21:16:46Z",
-      "last_ranked_at": "2026-12-29T02:16:27Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
       "first_published_at": "2026-12-28T17:28:00Z",
       "latest_published_at": "2026-12-28T20:03:17Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "李强会见越南总理黎明兴 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFdnSFpqcHNJSnlNdGlPSjhPTDZnLWRyWkFwQ2hTR2ZWRjROZ0pxWVpQQ0ZCQVFyQmk1R0FPU1lHVHlHV2RJQ2JjSm1mR245ZEJiam5RUE9MTVltYTBYSUJJZ094T3lfLWltbFJnRmlwdGEwcExERVpDbXpvMUR4STFWbXRZTFpBUTI3OEx3?oc=5",
+      "summary": "李强会见越南总理黎明兴 新华网 李强出席澜沧江—湄公河合作第五次领导人会议 中国共产党新闻网 总台纪录片《共赴新澜湄》：讲好“金色样板”故事 央视网 缅甸总统为何半年两度访华 寻求经济复苏与安全治理支持 中华军事 全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年 昆明信息港",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-28T17:44:50Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "人民网",
+        "军网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "李强会见越南总理黎明兴 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFdnSFpqcHNJSnlNdGlPSjhPTDZnLWRyWkFwQ2hTR2ZWRjROZ0pxWVpQQ0ZCQVFyQmk1R0FPU1lHVHlHV2RJQ2JjSm1mR245ZEJiam5RUE9MTVltYTBYSUJJZ094T3lfLWltbFJnRmlwdGEwcExERVpDbXpvMUR4STFWbXRZTFpBUTI3OEx3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-28T17:44:50Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "李强会见越南总理黎明兴 - 军网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51dmpXWVVUSnpacUxVdlg2dmI0ZUxZWXduOW1WcmdMbUlRSGZvczltdC1PdXAwdkx6cm5MaGNRRzVSY2FtZ0ppREdaZUhMUEg0cEE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.81.cn",
+          "published_at": "2026-12-28T12:26:38Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "军网"
+        },
+        {
+          "title": "李强会见越南总理黎明兴 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNY3h0NlRhMDB0VnhiZ0RaSnIxZWRQdUV4MUNYX29ZNndFbjFFN2h6QjZXUWkwbzJRWjAzZmswNGVDQmhDTTU0MjB5TGd6UTBCLUlSc3hZZzhCTUsyQnZCMDd4dS1MMUxqVVEzRmFGUQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-28T12:23:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        }
+      ],
+      "id": "2026-12-29-ca26ba9467b98c68aebb",
+      "detail_path": "data/events/2026-12-29.json",
+      "first_seen_at": "2026-12-28T18:31:39Z",
+      "last_ranked_at": "2026-12-29T02:31:35Z",
+      "first_published_at": "2026-12-28T12:23:00Z",
+      "latest_published_at": "2026-12-28T17:44:50Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
