@@ -1155,12 +1155,12 @@
       "id": "2026-12-29-b3f50a4a62ca9d7bdc6d",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T03:31:42Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T00:41:58Z",
       "latest_published_at": "2026-12-29T02:57:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-29-ba684bb1c8555f044676": {
       "title": "【PC版無料配布】映画「エイリアン」原作の高評価ホラーサバイバルACT『Alien: Isolation』ホリデーセール中のEpic Gamesストアにて12月29日まで（Game Spark） - Yahoo!ニュース",
@@ -1407,7 +1407,7 @@
       "id": "2026-12-29-d6f4cb82ab91d0611552",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T04:46:30Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T00:13:42Z",
       "latest_published_at": "2026-12-29T00:29:06Z",
       "total_article_count": 6,
@@ -1554,12 +1554,12 @@
       "id": "2026-12-29-17d4d8e7327ce7a58682",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T05:16:33Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T02:57:00Z",
       "latest_published_at": "2026-12-29T06:46:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-29-f9ad5eb53bc1e3fa14ae": {
       "title": "稳字当头 资本市场韧性增强 - 中证网",
@@ -1701,12 +1701,12 @@
       "id": "2026-12-29-9bc7cf2dfc4f85d69df9",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T07:46:30Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-28T23:30:04Z",
       "latest_published_at": "2026-12-29T05:18:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-29-b97f6d99d061c1722b2e": {
       "title": "UK watchdog warns against sharing bank details with AI agents - clb.org.hk",
@@ -1861,12 +1861,12 @@
       "id": "2026-12-29-f3e0eea0f58197efca3d",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T09:01:45Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T02:02:08Z",
       "latest_published_at": "2026-12-29T07:20:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-29-3b5690ccbb6840f4f61d": {
       "title": "国际油价12月28日下跌 - 中国能源新闻网",
@@ -2083,26 +2083,39 @@
       "rank": 20
     },
     "2026-12-29-d312a25e4b46eaaa6bb2": {
-      "title": "公安部刑侦局：银企直联遭AI攻击 请企事业单位立即排查安全风险 - 新京报",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsbHlVamI1QVotd3M5dVlFaDUxOW5CUFI2REI5VGdWY3plZTAwM0c1dnFKUU9IeEE1V3l4MEpoRXdMbzJpcjB2bzdJWnQ5WXU0NDJKT3JzRV9rRDR0aDA0TzdJMVo?oc=5",
-      "summary": "公安部刑侦局：银企直联遭AI攻击 请企事业单位立即排查安全风险 新京报 360发布金融行业专项AI安全防护方案 新华网 360周鸿祎：我认为大规模的攻击还在路上 新浪网 AI的这波冲击，数据安全顶得住吗？ ThePaper.cn 27秒突破，全球多国银行连环失守 凤凰网财经",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新京报",
-      "publisher_url": "https://www.bjnews.com.cn",
+      "title": "公安部刑侦局：银企直联遭AI攻击 请企事业单位立即排查安全风险 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JWnVRLTB5M0hDdVV3NzA4V3QxN0cxemM2US1aRVpndzFNZkRLQTZlRlVRanV1cDc3RHBaN0hfV3UtZ2RVV0ZtLXgtRU1hMmNEcHU3ZXlaMXhSdXBJSkZTSmVhMmVNUQ?oc=5",
+      "summary": "公安部刑侦局：银企直联遭AI攻击 请企事业单位立即排查安全风险 东方财富 黑客偷个人银行账户的钱 新浪财经 360发布金融行业专项AI安全防护方案 新华网 AI的这波冲击，数据安全顶得住吗？ ThePaper.cn AI黑客阴影下，国有大行拟给网络安全加码 凤凰网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东方财富",
+      "publisher_url": "https://finance.eastmoney.com",
       "country": "CN",
-      "published_at": "2026-12-29T09:35:00Z",
+      "published_at": "2026-12-29T19:19:30Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "IT之家",
+        "东方财富",
         "中国青年网",
         "国际金融报",
         "新京报"
       ],
       "articles": [
+        {
+          "title": "公安部刑侦局：银企直联遭AI攻击 请企事业单位立即排查安全风险 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JWnVRLTB5M0hDdVV3NzA4V3QxN0cxemM2US1aRVpndzFNZkRLQTZlRlVRanV1cDc3RHBaN0hfV3UtZ2RVV0ZtLXgtRU1hMmNEcHU3ZXlaMXhSdXBJSkZTSmVhMmVNUQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2026-12-29T19:19:30Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富"
+        },
         {
           "title": "公安部刑侦局：银企直联遭AI攻击 请企事业单位立即排查安全风险 - 新京报",
           "t": "",
@@ -2155,12 +2168,12 @@
       "id": "2026-12-29-d312a25e4b46eaaa6bb2",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T10:31:51Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T07:57:39Z",
-      "latest_published_at": "2026-12-29T09:35:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 16
+      "latest_published_at": "2026-12-29T19:19:30Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 6
     },
     "2026-12-29-7e40ece1d0bb9059b09f": {
       "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know - WSYR",
@@ -2382,12 +2395,12 @@
       "id": "2026-12-29-3cf62669cccb1e7c6517",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T10:10:02Z",
       "latest_published_at": "2026-12-29T10:37:40Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-29-e6a1a38beb8df81eedf3": {
       "title": "中央军委表彰全军军事训练先进单位和先进个人 - ThePaper.cn",
@@ -2488,7 +2501,7 @@
       "id": "2026-12-29-e6a1a38beb8df81eedf3",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T10:00:15Z",
       "latest_published_at": "2026-12-29T10:25:17Z",
       "total_article_count": 6,
@@ -2640,12 +2653,12 @@
       "id": "2026-12-29-cfb36d0ed771eaa1a324",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:46:26Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T07:05:51Z",
       "latest_published_at": "2026-12-29T10:44:00Z",
       "total_article_count": 10,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-29-5c4cdcf56cd9b8813080": {
       "title": "美国对古巴动武引发多地航班取消或延误 - 珠海网",
@@ -2813,7 +2826,7 @@
       "id": "2026-12-29-adda5acee0390da214e1",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T13:31:34Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T11:34:04Z",
       "latest_published_at": "2026-12-29T11:50:04Z",
       "total_article_count": 6,
@@ -3040,13 +3053,13 @@
       "id": "2026-12-29-360e78c6bee33dd1ce5b",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T15:16:30Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T11:29:25Z",
       "latest_published_at": "2026-12-29T15:08:13Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     }
   },
-  "updated_at": "2026-12-29T23:01:56Z"
+  "updated_at": "2026-12-29T23:16:25Z"
 }

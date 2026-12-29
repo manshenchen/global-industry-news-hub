@@ -75,12 +75,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
@@ -416,32 +416,34 @@
       "id": "2026-12-30-960f735136c60deb0d47",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:01:36Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T15:15:00Z",
       "latest_published_at": "2026-12-29T21:19:43Z",
       "total_article_count": 9,
       "total_source_count": 9,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-30-d38f71afe37ae3b628e5": {
-      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFE3OGhadU0zbGlaMFNwVG0ydFE5dEd2Q1lUSlJrVEZJVFpfZGtvMXFMQWEzT0tGSmFxak5IUFZPb2J6aUI0b2ZJR0NZeEtrWUQwMmtlY2YzazZGeDh4YkJTVVNyd0NqVXlsX1RzUnFzZ1FlQjNzek5jbjhjM3J4WVd4aEM5MGp6S1NfT194MkVCUnBvWnZ6LU9IXzhiOGx5dVQ5T2VodmtJcEZnOVh6cldoclBLejlfRVFDcGxpeDkxSG9zbHpoTnFfT2dvS2x1a3FFeHhVeXRQN091NHQtOGJzenRnUQ?oc=5",
-      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow Los Angeles Times",
+      "title": "Leaders of top AI companies set to testify before Congress in February as security fears grow - Japan Today",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2Y0NVhzX3BJem9hZkgzczBsMUxqbF9qbFZzbTdmQlR0SUkwYVZLaEpoNFBsQnpVN2x1Q3BmNTl5LW90UC1aMldmQmxQeUZLVHZVazk3M2RHeEJVaGdPOXl0bnhMZF83c3VDeWxBZHBDYVNqWVRfam1XWlh2X19RQzNGajcxRGNfUmFOcHJJSmpwZUZ5RGR1VkFDQS1XMGFIQVNyTWVzOUxjQkxPUXkxeVA3WWlFTHo3LWY5c2o1cUk5RzNDM2JZUkQ5QzIwWjA?oc=5",
+      "summary": "Leaders of top AI companies set to testify before Congress in February as security fears grow Japan Today",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Los Angeles Times",
-      "publisher_url": "https://www.latimes.com",
+      "publisher": "Japan Today",
+      "publisher_url": "https://japantoday.com",
       "country": "US",
-      "published_at": "2026-12-29T19:33:20Z",
+      "published_at": "2026-12-29T20:50:00Z",
       "lang": "en",
       "t": "随着安全恐惧的加剧,",
-      "source_count": 17,
-      "article_count": 17,
+      "source_count": 19,
+      "article_count": 19,
       "sources": [
         "10TV",
+        "ABC News - Breaking News, Latest News and Videos",
         "Bozeman Daily Chronicle",
         "CoastTV",
         "hngnews.com",
+        "Japan Today",
         "kare11.com",
         "kens5.com",
         "Los Angeles Times",
@@ -457,6 +459,18 @@
         "Your Valley"
       ],
       "articles": [
+        {
+          "title": "Leaders of top AI companies set to testify before Congress in February as security fears grow - Japan Today",
+          "t": "随着安全恐惧的加剧,",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2Y0NVhzX3BJem9hZkgzczBsMUxqbF9qbFZzbTdmQlR0SUkwYVZLaEpoNFBsQnpVN2x1Q3BmNTl5LW90UC1aMldmQmxQeUZLVHZVazk3M2RHeEJVaGdPOXl0bnhMZF83c3VDeWxBZHBDYVNqWVRfam1XWlh2X19RQzNGajcxRGNfUmFOcHJJSmpwZUZ5RGR1VkFDQS1XMGFIQVNyTWVzOUxjQkxPUXkxeVA3WWlFTHo3LWY5c2o1cUk5RzNDM2JZUkQ5QzIwWjA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://japantoday.com",
+          "published_at": "2026-12-29T20:50:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Japan Today"
+        },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Los Angeles Times",
           "t": "随着安全恐惧的加剧,",
@@ -504,6 +518,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "kens5.com"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - ABC News - Breaking News, Latest News and Videos",
+          "t": "随着安全恐惧的增长 - ABC新闻 - Breaking News, 最新新闻和视频",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTTdZS1lUUllQbFk0aE52d21TbDlQNkoycG0ycThZRWFRZlA3Tnhzanp6Q1dmNktSRGY2STR4b1haTEQyckdBeTlyRWt0QmVmLUpiSk1rSDd3N2xwVWN2Wjl3c0lfTm93MUU3d2ttNG90d2l0aHk2bDFWTV9YbllRZl8xUUhjSU5MSkxicmVXYTduS2dGcDBSWTNvdjg1QVFuUmhkbzZURETSAa4BQVVfeXFMTW45NzhPMTBpVnpqRFJuQ3Zlalc5alc4eXZKSVZYbnFhanQ5d2ZnUUpFVEo3cmZ6RUhSQUxuamE3dzVlV2xudEszeDFlQjVXV3lwcWV3cktwNXkyd1I3X1RPTUU3djFxXzhPTzk0YWRrdFF5SjdTNFhLR00xOGRlN3hLa1NFY29XT0dwTlRwSzhNS21kWW9iZVE2OHkwbjBUVnBWZ0NNTkxfVUs0UzNn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-29T18:18:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
         },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - New Haven Register",
@@ -665,11 +691,11 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T17:49:00Z",
-      "latest_published_at": "2026-12-29T19:33:20Z",
-      "total_article_count": 17,
-      "total_source_count": 17,
+      "latest_published_at": "2026-12-29T20:50:00Z",
+      "total_article_count": 19,
+      "total_source_count": 19,
       "rank": 1
     },
     "2026-12-30-3a50ae6d3d608003ee29": {
@@ -784,7 +810,7 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:38:05Z",
       "total_article_count": 7,
@@ -794,12 +820,12 @@
     "2026-12-30-676076c81f60f45cef27": {
       "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters Cyber-attackers steal code linked to Google’s Gemini AI models The Guardian Google says attacker stole code of Gemini AI models in cyber breach CNBC Google reports breach of cloud testing environment, co",
-      "source": "Google News 印度",
-      "category": "头条",
+      "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
+      "source": "Google News AI",
+      "category": "人工智能",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
-      "country": "IN",
+      "country": "US",
       "published_at": "2026-12-29T18:53:10Z",
       "lang": "en",
       "t": "Google说黑客在数据破解中偷了两个双子星AI模型的代码 - 路透社",
@@ -817,12 +843,12 @@
           "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
           "t": "Google说黑客在数据破解中偷了两个双子星AI模型的代码 - 路透社",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-          "source": "Google News 印度",
+          "source": "Google News AI",
           "publisher_url": "https://www.reuters.com",
           "published_at": "2026-12-29T18:53:10Z",
           "lang": "en",
-          "country": "IN",
-          "category": "头条",
+          "country": "US",
+          "category": "人工智能",
           "publisher": "Reuters"
         },
         {
@@ -901,12 +927,12 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T15:53:18Z",
       "latest_published_at": "2026-12-29T18:53:10Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-30-1bd38b7b35a915876bd9": {
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - AOL.com",
@@ -981,17 +1007,17 @@
       "id": "2026-12-30-1bd38b7b35a915876bd9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T20:31:44Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T17:57:02Z",
       "latest_published_at": "2026-12-29T18:17:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-30-0c24fa459c6dc7447eeb": {
       "title": "深交所发布创业板股票做市交易业务规则及配套业务指南 - 东方财富",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xemI0c3RCa0lKYzNNdGhvVzg5RldPdGszN0FWQ1VqWGxzSzY5TWpLcG16R2g0T1ZZNF82ZGJ3cHlWOFZ3d29TZGNXX3pnVXN3bHB4azZ0a1FsR011TUEzeg?oc=5",
-      "summary": "深交所发布创业板股票做市交易业务规则及配套业务指南 东方财富 上交所发布修订《上海证券交易所证券交易业务指南第8号——科创板股票做市》 新浪网 创业板做市商制度落地：每月每年定期评价，被终止1年内不得重新申请 ThePaper.cn 上交所、深交所，同日发布 搜狐网 创业板做市商制度落地，解读来了 凤凰网",
+      "summary": "深交所发布创业板股票做市交易业务规则及配套业务指南 东方财富 创业板引入做市商制度，流动性、定价效率与稳市功能将如何体现？ ThePaper.cn 上交所修订《上海证券交易所证券交易业务指南第8号——科创板股票做市》 36Kr 做市商制度登陆创业板，业内：有助壮大稳市力量，提升市场吸引力 凤凰网 上交所：科创板做市指南修订 助力市场高质量发展 搜狐网",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "东方财富",
@@ -1061,12 +1087,12 @@
       "id": "2026-12-30-0c24fa459c6dc7447eeb",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T21:46:25Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T09:25:00Z",
       "latest_published_at": "2026-12-29T11:10:39Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 17
     },
     "2026-12-30-5cc96b2f100718184961": {
       "title": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year - WSYX",
@@ -1141,13 +1167,93 @@
       "id": "2026-12-30-5cc96b2f100718184961",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T22:16:27Z",
-      "last_ranked_at": "2026-12-29T23:01:56Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
       "first_published_at": "2026-12-29T20:56:15Z",
       "latest_published_at": "2026-12-29T21:01:37Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
+    },
+    "2026-12-30-a22b94f0f3981c57be49": {
+      "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 - 中国驻伊朗大使馆",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13R3FoSzdUY3V3YS1GbXJ6TVYwcWxvQmhZeS1XNm5JRndudXVuTE4tYUx1VWN2cFRyTm9sN3NqMGdrRk0zcjMxOHZGOEhPbkFPLUZtek9YdlprNGhJbzRYdkFiZEVpQk55dnFfNlZVd1JoeFZq?oc=5",
+      "summary": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 中国驻伊朗大使馆 倡导命运与共，引领时代潮流 中华人民共和国外交部 王毅谈中美关系：元首外交是定盘星，相互尊重是稳定锚，实际行动是推进器 新浪网 王毅：中俄美元首会晤塑造大国关系新范式 新京报 一见·“尊重”，G20迈阿密峰会上的中美互动 中国新闻网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国驻伊朗大使馆",
+      "publisher_url": "https://ir.china-embassy.gov.cn",
+      "country": "CN",
+      "published_at": "2026-12-29T12:23:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "中国驻伊朗大使馆",
+        "人民网",
+        "证券时报",
+        "驻刚果共和国大使馆"
+      ],
+      "articles": [
+        {
+          "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 - 中国驻伊朗大使馆",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13R3FoSzdUY3V3YS1GbXJ6TVYwcWxvQmhZeS1XNm5JRndudXVuTE4tYUx1VWN2cFRyTm9sN3NqMGdrRk0zcjMxOHZGOEhPbkFPLUZtek9YdlprNGhJbzRYdkFiZEVpQk55dnFfNlZVd1JoeFZq?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://ir.china-embassy.gov.cn",
+          "published_at": "2026-12-29T12:23:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国驻伊朗大使馆"
+        },
+        {
+          "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBZ21WYmNlT1RfMlBxQkNqam1UUnJCd0lpRVZDdy0tRnljaXFRUXpROTRRZWpRSzNYcmhoZTBNQTktUjV1YlVoYjZIS2tRZm40cWFkd21xaFR0ZFNwRUFJRWktYUJZLU5ZVXZkMDRCVQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-29T07:54:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 - 证券时报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FWmFzZHcyUHdHLURDSzdGWklUaHhycmgxWmZhWnJLY2FscWNCdzI5bUhXNlpXS1FiNWtvVkNrQ0Q1dHU0TnBxUElJTUdwTzZKamM2OFd1Q1I0amhl?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.stcn.com",
+          "published_at": "2026-12-29T06:32:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "证券时报"
+        },
+        {
+          "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 - 驻刚果共和国大使馆",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pT0UtbmlnNVV3ZlJZMWRlX3puaUpnV0FOaVY5UW5WS0s5aWxhdDY3SUF3U3lERW9GLUdKVmhudV9qRmlteVdmRDB5dTBQWWVtLWpvbjduUkJsaDBENVJGM05RcVM0aFBpUFRoV0w3LTNYUWZl?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://cg.china-embassy.gov.cn",
+          "published_at": "2026-12-29T05:56:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "驻刚果共和国大使馆"
+        }
+      ],
+      "id": "2026-12-30-a22b94f0f3981c57be49",
+      "detail_path": "data/events/2026-12-30.json",
+      "first_seen_at": "2026-12-29T23:16:25Z",
+      "last_ranked_at": "2026-12-29T23:16:25Z",
+      "first_published_at": "2026-12-29T05:56:00Z",
+      "latest_published_at": "2026-12-29T12:23:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 16
     }
   },
-  "updated_at": "2026-12-29T23:01:56Z"
+  "updated_at": "2026-12-29T23:16:25Z"
 }
