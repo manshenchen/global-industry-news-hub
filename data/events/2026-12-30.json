@@ -62,12 +62,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T16:46:30Z",
+      "last_ranked_at": "2026-12-29T17:01:51Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 17
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
@@ -129,13 +129,80 @@
       "id": "2026-12-30-76f5d90df7d93bfbfae5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:46:30Z",
-      "last_ranked_at": "2026-12-29T16:46:30Z",
+      "last_ranked_at": "2026-12-29T17:01:51Z",
       "first_published_at": "2026-12-29T04:09:00Z",
       "latest_published_at": "2026-12-29T13:12:21Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-30-0d5347ebf771fe7367a7": {
+      "title": "Tired of sending resumes into the void? AI is driving job seekers back to in-person job fairs - Scripps News",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONVU4UGZWaU5QUVNHVWljQlJkM2NmUUd5NVNPMEVBZHlNNjlnbGJFcFY2eDh1S0RnWkJHWnNldFFBb3c1aXlEVXZfVFlCZ0QyRWVnVFI5ZEtpWmZ5M2tQbVNxSEkwbWtUMnBlbW43Nlk4N0pWYUR0NWp6bnc1cUlTdV9aSW1Qd1JYS0I5clphUkZYeWlYLXRVckRSc3loYTNGTmp5SkswQVV2eGRWdS1fd1VkZ29ac2tiT1BuUGR1dk1rUWY5ZTV2Mk1Hbk02WWJyWThEQ2JvNmJ0VHpJQjlpTHQwSms5UGc1QlpGcU5RQzd2TkE?oc=5",
+      "summary": "Tired of sending resumes into the void? AI is driving job seekers back to in-person job fairs Scripps News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Scripps News",
+      "publisher_url": "https://www.scrippsnews.com",
+      "country": "US",
+      "published_at": "2026-12-29T11:41:35Z",
+      "lang": "en",
+      "t": "厌倦将简历寄入空地?AI正开车将求职者带回当面招聘会-Scripps News",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "KSHB 41 Kansas City",
+        "Scripps News",
+        "WTKR"
+      ],
+      "articles": [
+        {
+          "title": "Tired of sending resumes into the void? AI is driving job seekers back to in-person job fairs - Scripps News",
+          "t": "厌倦将简历寄入空地?AI正开车将求职者带回当面招聘会-Scripps News",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONVU4UGZWaU5QUVNHVWljQlJkM2NmUUd5NVNPMEVBZHlNNjlnbGJFcFY2eDh1S0RnWkJHWnNldFFBb3c1aXlEVXZfVFlCZ0QyRWVnVFI5ZEtpWmZ5M2tQbVNxSEkwbWtUMnBlbW43Nlk4N0pWYUR0NWp6bnc1cUlTdV9aSW1Qd1JYS0I5clphUkZYeWlYLXRVckRSc3loYTNGTmp5SkswQVV2eGRWdS1fd1VkZ29ac2tiT1BuUGR1dk1rUWY5ZTV2Mk1Hbk02WWJyWThEQ2JvNmJ0VHpJQjlpTHQwSms5UGc1QlpGcU5RQzd2TkE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.scrippsnews.com",
+          "published_at": "2026-12-29T11:41:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Scripps News"
+        },
+        {
+          "title": "Tired of sending resumes into the void? AI is driving job seekers back to in-person job fairs - WTKR",
+          "t": "厌倦了把简历寄到空地?",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcGItd2YwRnBHbmdYcTNTaGQtd05RdDhaMWxIcW5CbmZwSnN6Z3lEcndGSDdrZWZQTjJYeWJESDdSTm13VnNuaDEzaUhpTl95aFZOcTlSY1hpbmI4TUVySXNwU1JEbEtueC1pcGozdWVxLURfczc3YWNIZnlSWjBnV05WcU5CUUd0Q015aDhiNWN5Ylh5bUlWbGlnYUhMV0hmWll1eGxubTlIMTNxdnBzZTl2TE5DSE9EMVV4VUFvdTBKY2xXUUNhdFU0MjhWZU85S2lPY0dNOWIwUm5rc01HR1ZCdTNkN2dSWlE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wtkr.com",
+          "published_at": "2026-12-29T11:41:29Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WTKR"
+        },
+        {
+          "title": "Tired of sending resumes into the void? AI is driving job seekers back to in-person job fairs - KSHB 41 Kansas City",
+          "t": "- 厌倦了把简历寄到空地?",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU2lRWldsVjduMkV4djRmNmVWOXZ0dmNMMWtMb1Z4TmpPZDA5YkdOVlVjZ0FtZ2Y1UU5YbXBJVkJuTHFyRkttNTNKZXY3Y1JoNks3cnl5RGJNdUFzNGRTaFdzUzRfMmhRUWNzbjBkSlRZYU5kTW5PcjlhV1JnbkVkQ3VWUnJfZldWUVhWcExWb3JUUFBFaGo3VjJQc2FEX0JyWmp0VVRWQzhMSlAzLW5UQWxSZnFDOHVaV2RUSnMwMG9lQkN3UnlwZDEyZC04bDRyQzBrV3hGYXJMY2Q3b3ZxcEtIMjlkWFIzQVE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kshb.com",
+          "published_at": "2026-12-29T11:41:18Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KSHB 41 Kansas City"
+        }
+      ],
+      "id": "2026-12-30-0d5347ebf771fe7367a7",
+      "detail_path": "data/events/2026-12-30.json",
+      "first_seen_at": "2026-12-29T17:01:51Z",
+      "last_ranked_at": "2026-12-29T17:01:51Z",
+      "first_published_at": "2026-12-29T11:41:18Z",
+      "latest_published_at": "2026-12-29T11:41:35Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
     }
   },
-  "updated_at": "2026-12-29T16:46:30Z"
+  "updated_at": "2026-12-29T17:01:51Z"
 }
