@@ -75,7 +75,7 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T19:01:47Z",
+      "last_ranked_at": "2026-12-29T19:16:31Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
@@ -376,29 +376,45 @@
       "rank": 9
     },
     "2026-12-30-d38f71afe37ae3b628e5": {
-      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - New Haven Register",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTJIODJPWFpCR3lEVDQ3anJrVWdVYllBYUlGMVRiaXN3d3c1dTh2T3R6cW5xQm5kZktEc0dsbWYtT2JPVXBjSUR3SGdfcTdfN200S3d5aUU5V09hSXRRWFE5MGZ0MkhRTnpyQmxxdWp2WV92TTJoQVIySHFLbjd3a1EzbWZIdjhNbWF4aW91dE1ncjFBcWlieHNXNkNHdVNndEtqQ0VqSjFNc08z?oc=5",
-      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow New Haven Register",
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - kens5.com",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPd3FybjduMHFZa2VnbFZEU19XQTdMN0w4QlhPcV84QW44RGRHdlJFbkhZTW9NZWVPcDVpNDg0OXJYYzJhXzVVdmU0dFhVMDBWSFA2d09YMGV3RVBhcE1iQ2pZZGZGQldtWkZmOE12enFId21WLUZsUmo0WG1hd0JLV1FWNVZUX3ZlQ19BM1h1YXE1NGY5djhxdHdsckVvVFIybC1qSV9RVVFsSVN6VlVBWExoVFdQVjRaOWxpazFFakJsNURZUUhtWU1iYm05RnBVeUZCR3k3SWhuUVcyS29VUnA0dkVLemFKS29uWGFUVXVfUkhoQ1laWWdERlpXSkNfM0pjY3k1TmlwM3pISW51N2hjbGVLVHVYTnpSSEF5TGx3UQ?oc=5",
+      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow kens5.com",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "New Haven Register",
-      "publisher_url": "https://www.nhregister.com",
+      "publisher": "kens5.com",
+      "publisher_url": "https://www.kens5.com",
       "country": "US",
-      "published_at": "2026-12-29T17:58:47Z",
+      "published_at": "2026-12-29T18:26:48Z",
       "lang": "en",
-      "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证。",
-      "source_count": 7,
-      "article_count": 7,
+      "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证-kens5.com",
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "Bozeman Daily Chronicle",
         "CoastTV",
+        "kare11.com",
+        "kens5.com",
         "New Haven Register",
         "Oskaloosa Herald",
         "Star Beacon",
         "WBOC TV",
-        "wdtimes.com"
+        "wdtimes.com",
+        "WRAL",
+        "Your Valley"
       ],
       "articles": [
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - kens5.com",
+          "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证-kens5.com",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPd3FybjduMHFZa2VnbFZEU19XQTdMN0w4QlhPcV84QW44RGRHdlJFbkhZTW9NZWVPcDVpNDg0OXJYYzJhXzVVdmU0dFhVMDBWSFA2d09YMGV3RVBhcE1iQ2pZZGZGQldtWkZmOE12enFId21WLUZsUmo0WG1hd0JLV1FWNVZUX3ZlQ19BM1h1YXE1NGY5djhxdHdsckVvVFIybC1qSV9RVVFsSVN6VlVBWExoVFdQVjRaOWxpazFFakJsNURZUUhtWU1iYm05RnBVeUZCR3k3SWhuUVcyS29VUnA0dkVLemFKS29uWGFUVXVfUkhoQ1laWWdERlpXSkNfM0pjY3k1TmlwM3pISW51N2hjbGVLVHVYTnpSSEF5TGx3UQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kens5.com",
+          "published_at": "2026-12-29T18:26:48Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "kens5.com"
+        },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - New Haven Register",
           "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证。",
@@ -410,6 +426,42 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "New Haven Register"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - WRAL",
+          "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证。",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNEg4cnFtTFZRVFNjOExYUlFOa0JtbEE0OFk4RUZLQTlnRHFrTlF2UzdJdFFSQUlhRDZ5WFlfQ29jVzNYWElCU1VoOXhoaVRCSDFqOWFlbS10bUJncmdpbnp1dXYta2NDSVpUZk40NlF0d1dKcGV2TlMxQVNOdXhwc3AzLW56V1ROSVFIR3ptRnc4bV9qYWRFcm9UVGx1bkE2aUxkNEdVb2FyN3FhYXByT3JpbTJqdXE1NU1xZGpmcTlrTVlfV3dvNjBhZ0oxQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wral.com",
+          "published_at": "2026-12-29T17:56:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WRAL"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - kare11.com",
+          "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证-kare11.com.",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaG55Y1IxbVNWQjVLSXVPalpudjI2alpuQ0ZDdEx1dW1fam5QRzVmR1hPRmZYY0lIT25Demk1VWhOMkZxOHJpaW1XN29CM0dEcXpfdnJId015WkVsUlI0LXRzOWNDVi1JaFlDbmMxQjloSGkxZFJFdlhuMkVIVWVEd0Z1T3RQZFgxWnhwa1ZXREFZTTFoNEs5WDVvVkFnR0Y5UHl4VzNJS3djRmxJZ1EyRUotMHhwWXppdWlKMGhhazhjdmN3UHdNbVZJZXBzQzRxd2o2bVVOOW03MkE5Q2l6QXpCc0FqR0tmS0xhd05nZnBuanFJdVRZRDNZVmpxcWhGd3ptUkNRWktUcXQ4c0o4WjNQWm9ySjA5NnM4SDlvWUlLRzg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kare11.com",
+          "published_at": "2026-12-29T17:55:54Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "kare11.com"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Your Valley",
+          "t": "随着安全恐惧的加剧, AI公司高层领导人将于2月在国会作证。",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUNHVVItWVBUVlZyOUkzTVdQcGRYOURjYzV0d01NaFYySEhuVVB5UDNyNkhqUjltMGFfOGczMVlWUHg0ejlYSXdfME41TEZNbG15TWNDS2JISGtyNURldmNSX20xcFNfcG4yVmhTZVRoQVJDdWtQdGJIYm1zOE5EaXowWEV6MHRYVjVxQUQ5bEVidHdmZktidk1SQkI5aVBMMkc0TWd5OEhOTWt2a1dodEhLTmpYX2FSUmFIMkZ1V1RjWHhOU05iRFdDejZScjNQdXhIQlJn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.yourvalley.net",
+          "published_at": "2026-12-29T17:49:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Your Valley"
         },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Star Beacon",
@@ -487,12 +539,12 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T19:01:47Z",
+      "last_ranked_at": "2026-12-29T19:16:31Z",
       "first_published_at": "2026-12-29T17:49:16Z",
-      "latest_published_at": "2026-12-29T17:58:47Z",
-      "total_article_count": 7,
-      "total_source_count": 7,
-      "rank": 2
+      "latest_published_at": "2026-12-29T18:26:48Z",
+      "total_article_count": 11,
+      "total_source_count": 11,
+      "rank": 1
     },
     "2026-12-30-3a50ae6d3d608003ee29": {
       "title": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - The Des Moines Register",
@@ -567,7 +619,7 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T19:01:47Z",
+      "last_ranked_at": "2026-12-29T19:16:31Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:31:03Z",
       "total_article_count": 4,
@@ -616,7 +668,7 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0FQN185WHVGeW5lbXBTVEhnalhPelE1MFJnQ280YzR5NGp1MGZYei1Ea2dHM3JOcTdPXzg1Ml9TTnliYlBHb2pYNFVxWGxNNnQ5SWJ3TjU2VWJNMlZNTUhwWVVrSEpjdjVob1ZtMGJUZDUyeFBOYXJNYTNMd1UzcFhPeDZCZmhyelhkZDB1Q2U?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.nytimes.com",
-          "published_at": "2026-12-29T17:30:39Z",
+          "published_at": "2026-12-29T18:04:35Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
@@ -686,13 +738,13 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T19:01:47Z",
+      "last_ranked_at": "2026-12-29T19:16:31Z",
       "first_published_at": "2026-12-29T15:53:18Z",
       "latest_published_at": "2026-12-29T18:44:04Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 1
+      "rank": 2
     }
   },
-  "updated_at": "2026-12-29T19:01:47Z"
+  "updated_at": "2026-12-29T19:16:31Z"
 }
