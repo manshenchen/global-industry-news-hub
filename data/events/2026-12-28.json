@@ -2267,10 +2267,9 @@
       "published_at": "2026-12-28T16:33:32Z",
       "lang": "en",
       "t": "新加坡对据称非法转让Nvidia AI芯片的Megaspeed的指控-WPTV",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
-        "Broadband Breakfast",
         "KMTV 3 News Now Omaha",
         "KSHB 41 Kansas City",
         "News 5 Cleveland WEWS",
@@ -2438,12 +2437,12 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-29T16:01:46Z",
+      "last_ranked_at": "2026-12-29T16:16:28Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T16:33:32Z",
       "total_article_count": 13,
       "total_source_count": 13,
-      "rank": 5
+      "rank": 8
     },
     "2026-12-28-f1254998cae074f6c089": {
       "title": "苏丹宣布埃塞俄比亚为“侵略国”，召回驻埃塞大使 - 观察者网",
@@ -3500,7 +3499,7 @@
       "id": "2026-12-28-08dcc546715988fab12a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T11:46:31Z",
-      "last_ranked_at": "2026-12-29T16:01:46Z",
+      "last_ranked_at": "2026-12-29T16:16:28Z",
       "first_published_at": "2026-12-28T11:00:06Z",
       "latest_published_at": "2026-12-29T02:47:05Z",
       "total_article_count": 24,
@@ -3854,5 +3853,5 @@
       "rank": 2
     }
   },
-  "updated_at": "2026-12-29T16:01:46Z"
+  "updated_at": "2026-12-29T16:16:28Z"
 }
