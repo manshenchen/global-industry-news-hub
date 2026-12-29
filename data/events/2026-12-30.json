@@ -75,12 +75,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T19:31:42Z",
+      "last_ranked_at": "2026-12-29T19:46:22Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
@@ -376,33 +376,47 @@
       "rank": 9
     },
     "2026-12-30-d38f71afe37ae3b628e5": {
-      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - kens5.com",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPd3FybjduMHFZa2VnbFZEU19XQTdMN0w4QlhPcV84QW44RGRHdlJFbkhZTW9NZWVPcDVpNDg0OXJYYzJhXzVVdmU0dFhVMDBWSFA2d09YMGV3RVBhcE1iQ2pZZGZGQldtWkZmOE12enFId21WLUZsUmo0WG1hd0JLV1FWNVZUX3ZlQ19BM1h1YXE1NGY5djhxdHdsckVvVFIybC1qSV9RVVFsSVN6VlVBWExoVFdQVjRaOWxpazFFakJsNURZUUhtWU1iYm05RnBVeUZCR3k3SWhuUVcyS29VUnA0dkVLemFKS29uWGFUVXVfUkhoQ1laWWdERlpXSkNfM0pjY3k1TmlwM3pISW51N2hjbGVLVHVYTnpSSEF5TGx3UQ?oc=5",
-      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow kens5.com",
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFE3OGhadU0zbGlaMFNwVG0ydFE5dEd2Q1lUSlJrVEZJVFpfZGtvMXFMQWEzT0tGSmFxak5IUFZPb2J6aUI0b2ZJR0NZeEtrWUQwMmtlY2YzazZGeDh4YkJTVVNyd0NqVXlsX1RzUnFzZ1FlQjNzek5jbjhjM3J4WVd4aEM5MGp6S1NfT194MkVCUnBvWnZ6LU9IXzhiOGx5dVQ5T2VodmtJcEZnOVh6cldoclBLejlfRVFDcGxpeDkxSG9zbHpoTnFfT2dvS2x1a3FFeHhVeXRQN091NHQtOGJzenRnUQ?oc=5",
+      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow Los Angeles Times",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "kens5.com",
-      "publisher_url": "https://www.kens5.com",
+      "publisher": "Los Angeles Times",
+      "publisher_url": "https://www.latimes.com",
       "country": "US",
-      "published_at": "2026-12-29T18:26:48Z",
+      "published_at": "2026-12-29T19:33:20Z",
       "lang": "en",
-      "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证-kens5.com",
-      "source_count": 11,
-      "article_count": 11,
+      "t": "随着安全恐惧的加剧,",
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "Bozeman Daily Chronicle",
         "CoastTV",
         "kare11.com",
         "kens5.com",
+        "Los Angeles Times",
         "New Haven Register",
         "Oskaloosa Herald",
         "Star Beacon",
+        "The Seattle Times",
         "WBOC TV",
         "wdtimes.com",
         "WRAL",
         "Your Valley"
       ],
       "articles": [
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Los Angeles Times",
+          "t": "随着安全恐惧的加剧,",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFE3OGhadU0zbGlaMFNwVG0ydFE5dEd2Q1lUSlJrVEZJVFpfZGtvMXFMQWEzT0tGSmFxak5IUFZPb2J6aUI0b2ZJR0NZeEtrWUQwMmtlY2YzazZGeDh4YkJTVVNyd0NqVXlsX1RzUnFzZ1FlQjNzek5jbjhjM3J4WVd4aEM5MGp6S1NfT194MkVCUnBvWnZ6LU9IXzhiOGx5dVQ5T2VodmtJcEZnOVh6cldoclBLejlfRVFDcGxpeDkxSG9zbHpoTnFfT2dvS2x1a3FFeHhVeXRQN091NHQtOGJzenRnUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.latimes.com",
+          "published_at": "2026-12-29T19:33:20Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Los Angeles Times"
+        },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - kens5.com",
           "t": "随着安全恐惧的加剧,AI公司高层领导人定于2月在国会作证-kens5.com",
@@ -450,6 +464,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "kare11.com"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - The Seattle Times",
+          "t": "随着安全恐惧的加剧,",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0ZZUmZIZ3VIb2dLREdFclZ6NHRTanRvRTVnM0pfX0thZVVVM0hjMkNGTE9hcVgzWk9BakNPZ3FCb21BSXNHSnZkY2dBc0dDT0QtbWZiUjhwTDZWdTJaM1RVYmx1djQyNC1Hb1FBLVExRmljZGs3d0FtU0tESldJcHlnZjk1TzExWEdTSnpnVzdkbEFqcWZqd1g1R1hoVmUxRWdiQVZiWTF3TWxjUmNkRDBJSGpRbUFiMnV4MjItb3pKckNockExbmowT1hEREVrcXc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.seattletimes.com",
+          "published_at": "2026-12-29T17:50:21Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Seattle Times"
         },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Your Valley",
@@ -539,34 +565,48 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T19:31:42Z",
+      "last_ranked_at": "2026-12-29T19:46:22Z",
       "first_published_at": "2026-12-29T17:49:16Z",
-      "latest_published_at": "2026-12-29T18:26:48Z",
-      "total_article_count": 11,
-      "total_source_count": 11,
+      "latest_published_at": "2026-12-29T19:33:20Z",
+      "total_article_count": 13,
+      "total_source_count": 13,
       "rank": 1
     },
     "2026-12-30-3a50ae6d3d608003ee29": {
-      "title": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZEhZMmxxRlh4a3hoV0MydUNjVWtHazJJeGVSN3lZcTZFLXJ1TmlJdU5YTkVIV1dBVmduanRxOHRYbFFHVXNuRkJmd3o3ZGc3SEdTYlR3M3NydkdhRWQwS21ja0JkWHV0NlYxbWpaREI5UC15U2tlSnF6bjhON0JvTzdGejJNN0oyRE1EdC1YQUlGaTFUVVpSalQ1cjgybmNfX0RFdVJJbUxKRDFWU1RRdUVqNjhyTUdfLXVjNm9QX0MtRzk3UGFwalpmbXByUHpiLXNBZjdXZmNhWEhaNklObVFlRWZKN1FzNzZN?oc=5",
-      "summary": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI The Des Moines Register",
+      "title": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - IndyStar",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSHI5am5Mb00wVHc1bndyYU5GSTZCTjBmVm0wNHlFbkVqSHFaLUtXZHNYQ3UzQjcxX29EWUd1VDZSVk84V2xERnM4UDNDYmNGa1ZUS3J4ZUU3RFdYY3ZtNE91cFI4TUdDMC1kelkzcTNFVlRxV3NVVDlOa2lsOEFoYlJsYWYxZnN3dFNtVnhWLU5KbFY1X012VGE1UTNtTlRJYWQxRFpsNkJzeXN5Y3RDeHJiQmxPUDRoVmFPdkZvRUo4UTZGQUszdVd5dWFCeW55VDNvaXFmSHdMQkF6dWU4?oc=5",
+      "summary": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI IndyStar",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Des Moines Register",
-      "publisher_url": "https://www.desmoinesregister.com",
+      "publisher": "IndyStar",
+      "publisher_url": "https://www.indystar.com",
       "country": "US",
-      "published_at": "2026-12-29T17:31:03Z",
+      "published_at": "2026-12-29T17:38:05Z",
       "lang": "en",
-      "t": "PR 马文·南希·马歇尔探索为何人类联系在AI时代比以往更重要 - 得梅因人登记册",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "PR Maven Nancy Marshall 探索为何人类联系比AI时代更重要 - IndyStar",
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "Cincinnati Enquirer",
         "Detroit Free Press",
+        "Florida Today",
+        "IndyStar",
         "The Des Moines Register",
         "The Tennessean"
       ],
       "articles": [
+        {
+          "title": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - IndyStar",
+          "t": "PR Maven Nancy Marshall 探索为何人类联系比AI时代更重要 - IndyStar",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSHI5am5Mb00wVHc1bndyYU5GSTZCTjBmVm0wNHlFbkVqSHFaLUtXZHNYQ3UzQjcxX29EWUd1VDZSVk84V2xERnM4UDNDYmNGa1ZUS3J4ZUU3RFdYY3ZtNE91cFI4TUdDMC1kelkzcTNFVlRxV3NVVDlOa2lsOEFoYlJsYWYxZnN3dFNtVnhWLU5KbFY1X012VGE1UTNtTlRJYWQxRFpsNkJzeXN5Y3RDeHJiQmxPUDRoVmFPdkZvRUo4UTZGQUszdVd5dWFCeW55VDNvaXFmSHdMQkF6dWU4?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.indystar.com",
+          "published_at": "2026-12-29T17:38:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IndyStar"
+        },
         {
           "title": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - The Des Moines Register",
           "t": "PR 马文·南希·马歇尔探索为何人类联系在AI时代比以往更重要 - 得梅因人登记册",
@@ -578,6 +618,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "The Des Moines Register"
+        },
+        {
+          "title": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - Florida Today",
+          "t": "PR Maven Nancy Marshall Explores why Human Connection Matters 比AI时代更重要-今日佛罗里达",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMGQ5OHZCcTNRSVFiWDEyMng3MTN5cWc3LWhQMWRKNEdFb1pOelFtQ0xMNnFCTVBfeERIaW02TGVldndwYnZpQjVaaVBPaDVzZVl1SUl0SzEyMGxabnJLVVoxMUF2dlFVd3FHVzJWSV9ob3BidzNCYWtRTEIxWHJXZ2N3ZUZsTExnc1ZHajh3RjAzeVI2ZHZHdWJLY05vb1pyZExrWDhXcjd4dW9hbERRbENBTk9uWGdXaVNMUW81VU1VSk4yNXBMN211NmduSHQ1emNtNmxJY1U1UnNudHg2SDBHdE4?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.floridatoday.com",
+          "published_at": "2026-12-29T17:30:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Florida Today"
         },
         {
           "title": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - Cincinnati Enquirer",
@@ -619,12 +671,12 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T19:31:42Z",
+      "last_ranked_at": "2026-12-29T19:46:22Z",
       "first_published_at": "2026-12-29T17:23:05Z",
-      "latest_published_at": "2026-12-29T17:31:03Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 11
+      "latest_published_at": "2026-12-29T17:38:05Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 3
     },
     "2026-12-30-676076c81f60f45cef27": {
       "title": "Google says hacker stole code from two Gemini AI models - The Journal Record",
@@ -638,13 +690,12 @@
       "published_at": "2026-12-29T18:44:04Z",
       "lang": "en",
       "t": "Google说黑客偷了双子座AI两个模型的代码 - 日记记录",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "CBS News",
         "Forth.News",
         "Nikkei Asia",
-        "Reuters",
         "The Journal Record",
         "The New York Times",
         "WINK News"
@@ -738,7 +789,7 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T19:31:42Z",
+      "last_ranked_at": "2026-12-29T19:46:22Z",
       "first_published_at": "2026-12-29T15:53:18Z",
       "latest_published_at": "2026-12-29T18:44:04Z",
       "total_article_count": 7,
@@ -746,5 +797,5 @@
       "rank": 2
     }
   },
-  "updated_at": "2026-12-29T19:31:42Z"
+  "updated_at": "2026-12-29T19:46:22Z"
 }
