@@ -75,12 +75,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T21:16:26Z",
+      "last_ranked_at": "2026-12-29T21:31:28Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
@@ -292,16 +292,18 @@
       "publisher": "PYMNTS.com",
       "publisher_url": "https://www.pymnts.com",
       "country": "US",
-      "published_at": "2026-12-29T21:04:57Z",
+      "published_at": "2026-12-29T21:19:43Z",
       "lang": "en",
       "t": "Google Says Hackers 从双子座模型盗取代码 - PYMNTS.com",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "CBS News",
         "PYMNTS.com",
         "The Guardian",
+        "The Journal Record",
         "TheDesk.net",
+        "WINK News",
         "WSJ"
       ],
       "articles": [
@@ -311,7 +313,7 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2xRUmlkVFZWd3NHMGhBbXJaWUczVVl3ZGxFUGw3aVN1ZTZ5SUNNUXdiRXJPbnkwbHphak5MdmFqcU9qcnB6Q3p6TWZNZU1CMXJlMnJqcjRqcVZWN2xGbGQtRlpfUjVsVkk5eHhvbWg1bVh4aWhHbDRRQWdzd25yczR6SGExeUx0QWREcEs3YjNwemQzRlpj?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.pymnts.com",
-          "published_at": "2026-12-29T21:04:57Z",
+          "published_at": "2026-12-29T21:19:43Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
@@ -340,6 +342,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "TheDesk.net"
+        },
+        {
+          "title": "Google says hacker stole code from two Gemini AI models - The Journal Record",
+          "t": "Google说黑客偷了双子座AI两个模型的代码 - 日记记录",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEtSMVFUYk9QdXhxLXNCaDN1RUYyVnFQOFNoSlNWTGxFRC1vR1JmTF9JTXdORk4xek9oajlOXzV4U2NPSXdacDRTT0NzRXB3WFVLcTZnbWdDdmZ1MlVYZVVQdE5tdWlXYU5CU2lSa0U0YUFMQnNodFV6UzRPeHhqblRjOGZSdVNJNkhpSWQwd0Y?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://journalrecord.com",
+          "published_at": "2026-12-29T18:44:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Journal Record"
         },
         {
           "title": "Google Says Hackers Stole Code From Two Gemini Models - WSJ",
@@ -405,12 +419,12 @@
       "id": "2026-12-30-960f735136c60deb0d47",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:01:36Z",
-      "last_ranked_at": "2026-12-29T21:16:26Z",
+      "last_ranked_at": "2026-12-29T21:31:28Z",
       "first_published_at": "2026-12-29T15:15:00Z",
-      "latest_published_at": "2026-12-29T21:04:57Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
-      "rank": 6
+      "latest_published_at": "2026-12-29T21:19:43Z",
+      "total_article_count": 9,
+      "total_source_count": 9,
+      "rank": 2
     },
     "2026-12-30-d38f71afe37ae3b628e5": {
       "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Los Angeles Times",
@@ -654,7 +668,7 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T21:16:26Z",
+      "last_ranked_at": "2026-12-29T21:31:28Z",
       "first_published_at": "2026-12-29T17:49:00Z",
       "latest_published_at": "2026-12-29T19:33:20Z",
       "total_article_count": 17,
@@ -760,12 +774,12 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T21:16:26Z",
+      "last_ranked_at": "2026-12-29T21:31:28Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:38:05Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 2
+      "rank": 3
     },
     "2026-12-30-676076c81f60f45cef27": {
       "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
@@ -956,7 +970,7 @@
       "id": "2026-12-30-1bd38b7b35a915876bd9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T20:31:44Z",
-      "last_ranked_at": "2026-12-29T21:16:26Z",
+      "last_ranked_at": "2026-12-29T21:31:28Z",
       "first_published_at": "2026-12-29T17:57:02Z",
       "latest_published_at": "2026-12-29T18:17:02Z",
       "total_article_count": 4,
@@ -964,5 +978,5 @@
       "rank": 12
     }
   },
-  "updated_at": "2026-12-29T21:16:26Z"
+  "updated_at": "2026-12-29T21:31:28Z"
 }
