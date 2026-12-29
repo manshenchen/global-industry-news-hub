@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:31:34Z",
+  "updated_at": "2026-12-29T13:46:26Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -329,7 +329,7 @@
       "id": "2026-12-28-08dcc546715988fab12a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T11:46:31Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T11:00:06Z",
       "latest_published_at": "2026-12-29T02:47:05Z",
       "total_article_count": 24,
@@ -435,7 +435,7 @@
       "id": "2026-12-29-e6a1a38beb8df81eedf3",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-29T10:00:15Z",
       "latest_published_at": "2026-12-29T10:25:17Z",
       "total_article_count": 6,
@@ -541,7 +541,7 @@
       "id": "2026-12-29-d6f4cb82ab91d0611552",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T04:46:30Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-29T00:13:42Z",
       "latest_published_at": "2026-12-29T00:29:06Z",
       "total_article_count": 6,
@@ -731,12 +731,105 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T16:33:32Z",
       "total_article_count": 13,
       "total_source_count": 13,
       "rank": 4
+    },
+    {
+      "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - Florida Today",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2ZuVHd0bGtKYmpyNTNzQnhHeElhcjZOQ1dqOXRKZGo5ZDVkTm5rM29EV0tQazU5Ni1POXBUMW5LTGwyUS1OMVhFbE02Y0xUcWk4cldOMnVhaS1BdGpiYnV5X1VLcjJWQXlfS0FBb0ZNYS13b0lXT19tMFJYOTd2YzVoeWpKT0JHclExRFZOdE5xN1M0UEc0QVdmVEl1SFhXcG1ZVmFXazFpamNubS1WN2tqd0FqcW1CaUJtOU02V0gzbzBNQXF4ZFFkVFEyQQ?oc=5",
+      "summary": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP Florida Today",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Florida Today",
+      "publisher_url": "https://www.floridatoday.com",
+      "country": "US",
+      "published_at": "2026-12-29T11:50:04Z",
+      "lang": "en",
+      "t": "Sahar Hashmi博士,医学博士,博士,被IAOTP评选为年度全球AI领袖 -- -- 今天佛罗里达州",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "Cincinnati Enquirer",
+        "Florida Today",
+        "Milwaukee Journal Sentinel",
+        "The Clarion-Ledger",
+        "The Detroit News"
+      ],
+      "articles": [
+        {
+          "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - Florida Today",
+          "t": "Sahar Hashmi博士,医学博士,博士,被IAOTP评选为年度全球AI领袖 -- -- 今天佛罗里达州",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2ZuVHd0bGtKYmpyNTNzQnhHeElhcjZOQ1dqOXRKZGo5ZDVkTm5rM29EV0tQazU5Ni1POXBUMW5LTGwyUS1OMVhFbE02Y0xUcWk4cldOMnVhaS1BdGpiYnV5X1VLcjJWQXlfS0FBb0ZNYS13b0lXT19tMFJYOTd2YzVoeWpKT0JHclExRFZOdE5xN1M0UEc0QVdmVEl1SFhXcG1ZVmFXazFpamNubS1WN2tqd0FqcW1CaUJtOU02V0gzbzBNQXF4ZFFkVFEyQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.floridatoday.com",
+          "published_at": "2026-12-29T11:50:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Florida Today"
+        },
+        {
+          "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - The Clarion-Ledger",
+          "t": "Sahar Hashmi博士,医学博士,博士,被IAOTP评选为年度全球AI领袖——克拉里昂-编者",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUVNfTVBIS2dPM2dtR25rMVI5MEdqRkZxMU90QkFtamZtTW5yODZyXzlZd0cxeS04VFVIWUZJOFJCZmI0c0xpajFCQ2JVZG9HaXM4aTJ1aDFfeGpoejhVTW9wdUdiVkhnY1I4b0o4RWE0cTJYM3JzRG8yQU9jOG1sM2FhdjRYLUtodEZiQlkzSWJ4OE1aN1paVzd0ZlhHTXA1YjRlc1FTcjNjeTRZSzNNc1BiYWNtZ1lGNTl6amFLcmZsVFF1S1pmVE9vMEs5YXM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.clarionledger.com",
+          "published_at": "2026-12-29T11:41:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Clarion-Ledger"
+        },
+        {
+          "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - Cincinnati Enquirer",
+          "t": "Sahar Hashmi博士,医学博士,博士 被IAOTP评选为年度全球AI领导者 -- -- 辛辛那提调查官",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc1piTmVNSnpwUi1yb1NrYTUxWDNtZUZHck42anhZU2YxSm1FXzExOXdWcXdzMGI0dGVHVVlBZGRwUGNOLUtvcmUwVE9zSE1VU25pb1ZBZ1dYejBmTkxUZmg1M1dvZkdaMHFmaDRHblBlU0RIaG5MVG5DOTNkc19idUZJb2N3enB0YndQSXJZMEFtM1BZSTJZS3NFTHZwLTRSZkhqSjZNUldBQ2JZcmF4OUlwN1gtM2xVeF9yWXliQVJBWHpub3BOY1ZOMA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cincinnati.com",
+          "published_at": "2026-12-29T11:38:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Cincinnati Enquirer"
+        },
+        {
+          "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - The Detroit News",
+          "t": "Sahar Hashmi博士,医学博士,博士被IAOTP评选为年度全球AI领袖——底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMVBfR1NpaWUwZTUtS3V1TnprZTI3Wmg1Ry10OWhHdWtDUm1KRE9SYy0wUGZCczJ4RzM1OHZaNVZ5NmNkdVpNNHd1Y0tWcnJ2U244bEp6TDVGZmJyYVlSclhEaWlPa0hpdmN1RXowQ1ZvVHZocnZZbmdOaGtlcGFpNndjZmpwN0s2NUd4Y0JmbmxDMWtXMTNtWVVhMm9idkNrTVlVV1VlZkVrdEJKdUgyNUVEYWNGal9XUjBpSmhRRHVaMkJKSUxYdWo4U3E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-29T11:37:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - Milwaukee Journal Sentinel",
+          "t": "Sahar Hashmi博士,医学博士,博士,被IAOTP评选为年度全球AI领导者 -- -- 密尔沃基杂志《哨兵》",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRHh2dmczR2RmWG52Tl9ST0UyMXdDSy1hTGpoeHVmaHpjbUxyRjRfYk5OMGpjWGFuVm1Ya0dNeTNxSklxbWJlQVFRUWxIQ1VGUDVvZHJiWnJMRjhoaTNZNTBWVV9ITW0wamJIWnV0eTVoc1lHdjBvMFBabmRZc21kREFhTTdEN1RkWTNfZzFFZVU3WFlpN0JLdTJRWm1lSGM5YURaOHJiMWFkWXFMbFE1VHNza0tXVnhVNWNySktfLVVVQ1FOampjeg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.jsonline.com",
+          "published_at": "2026-12-29T11:34:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Milwaukee Journal Sentinel"
+        }
+      ],
+      "id": "2026-12-29-adda5acee0390da214e1",
+      "detail_path": "data/events/2026-12-29.json",
+      "first_seen_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
+      "first_published_at": "2026-12-29T11:34:04Z",
+      "latest_published_at": "2026-12-29T11:50:04Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     {
       "title": "违规收集个人信息、窗口乱跳转……41款App及SDK被通报！-国内频道 - 内蒙古新闻网",
@@ -824,12 +917,12 @@
       "id": "2026-12-29-f3e0eea0f58197efca3d",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T09:01:45Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-29T02:02:08Z",
       "latest_published_at": "2026-12-29T07:20:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "今年消费品以旧换新带动相关商品销售超2.4万亿元 - 人民日报",
@@ -917,12 +1010,12 @@
       "id": "2026-12-29-f7d44b98ae0b237815b6",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T01:46:13Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T22:13:00Z",
       "latest_published_at": "2026-12-29T06:29:31Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
@@ -1010,12 +1103,12 @@
       "id": "2026-12-29-039e7a341f679dd065da",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T20:23:42Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T19:45:02Z",
       "latest_published_at": "2026-12-28T20:18:11Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "2025年全国农业及相关产业增加值占GDP比重为14.98% - 人民网财经",
@@ -1090,24 +1183,24 @@
           "title": "国家统计局：2025年全国农业及相关产业增加值占GDP比重为14.98% - 搜狐网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUVqVkVhRndmZU9ULUlOcXIzR2pUV3NkMEdiZDNITzhxWUNadzMybm5VMl9ueU9OUFJrYXU5dTRITGFibC1sS3M0S2xGQ3BwdTRNQXkxeTBraEVrRWJjaEE0N2lma0tONllwZ3JFdXYzZEFvaHRyeXNlMEZ6d05xa0ZCZDdIbm5U?oc=5",
-          "source": "Google News 中文",
+          "source": "Google News 财经",
           "publisher_url": "https://m.sohu.com",
           "published_at": "2026-12-29T07:05:51Z",
           "lang": "zh",
           "country": "CN",
-          "category": "头条",
+          "category": "财经",
           "publisher": "搜狐网"
         }
       ],
       "id": "2026-12-29-cfb36d0ed771eaa1a324",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:46:26Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-29T07:05:51Z",
       "latest_published_at": "2026-12-29T09:24:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "国际油价12月28日下跌 - 中国能源新闻网",
@@ -1182,12 +1275,12 @@
       "id": "2026-12-29-3b5690ccbb6840f4f61d",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T10:16:27Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T21:00:28Z",
       "latest_published_at": "2026-12-29T09:03:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "加快动能转换，推动经济转型发展 - 新华网",
@@ -1262,12 +1355,12 @@
       "id": "2026-12-29-21afdbf4fc7392a6049a",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T02:16:27Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T22:53:00Z",
       "latest_published_at": "2026-12-29T07:43:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "古巴空域受限美国航空暂停往返委内瑞拉航班--国际 - 人民网",
@@ -1342,12 +1435,12 @@
       "id": "2026-12-29-17d4d8e7327ce7a58682",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T05:16:33Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-29T02:57:00Z",
       "latest_published_at": "2026-12-29T06:46:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "Raketensystem für 'Artemis'-Mission zum Startplatz gerollt - Börse Frankfurt",
@@ -1422,12 +1515,12 @@
       "id": "2026-12-29-9bc7cf2dfc4f85d69df9",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T07:46:30Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T23:30:04Z",
       "latest_published_at": "2026-12-29T05:18:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "青训显现积极变化 人才出口仍待拓宽——第三届全国青少年三大球运动会观察- 体育 - 中工网",
@@ -1502,12 +1595,12 @@
       "id": "2026-12-29-b3f50a4a62ca9d7bdc6d",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T03:31:42Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-29T00:41:58Z",
       "latest_published_at": "2026-12-29T02:57:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "普京：俄导弹因技术故障误入芬兰将彻查此事- 环球新闻 - 东南网",
@@ -1594,12 +1687,12 @@
       "id": "2026-12-29-91f8e5743a1e44f9c951",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T00:31:39Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T21:57:00Z",
       "latest_published_at": "2026-12-29T02:05:16Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "雷挺婕获得2026女子快棋世界冠军 - 中国新闻网",
@@ -1674,12 +1767,12 @@
       "id": "2026-12-29-455fea519d21ee27528c",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T03:31:42Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-29T00:25:46Z",
       "latest_published_at": "2026-12-29T01:43:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "西班牙欧罗巴航空公司取消近两日往返古巴航班 - 北京日报",
@@ -1754,12 +1847,12 @@
       "id": "2026-12-29-dd3c311a111e73ff422f",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:46:18Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T14:51:53Z",
       "latest_published_at": "2026-12-28T15:26:44Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "【PC版無料配布】映画「エイリアン」原作の高評価ホラーサバイバルACT『Alien: Isolation』ホリデーセール中のEpic Gamesストアにて12月29日まで（Game Spark） - Yahoo!ニュース",
@@ -1833,77 +1926,10 @@
       "id": "2026-12-29-ba684bb1c8555f044676",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T03:46:24Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-28T16:00:08Z",
       "latest_published_at": "2026-12-28T16:49:35Z",
       "total_article_count": 4,
-      "total_source_count": 3,
-      "rank": 17
-    },
-    {
-      "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - Florida Today",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2ZuVHd0bGtKYmpyNTNzQnhHeElhcjZOQ1dqOXRKZGo5ZDVkTm5rM29EV0tQazU5Ni1POXBUMW5LTGwyUS1OMVhFbE02Y0xUcWk4cldOMnVhaS1BdGpiYnV5X1VLcjJWQXlfS0FBb0ZNYS13b0lXT19tMFJYOTd2YzVoeWpKT0JHclExRFZOdE5xN1M0UEc0QVdmVEl1SFhXcG1ZVmFXazFpamNubS1WN2tqd0FqcW1CaUJtOU02V0gzbzBNQXF4ZFFkVFEyQQ?oc=5",
-      "summary": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP Florida Today",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Florida Today",
-      "publisher_url": "https://www.floridatoday.com",
-      "country": "US",
-      "published_at": "2026-12-29T11:50:04Z",
-      "lang": "en",
-      "t": "Sahar Hashmi博士,医学博士,博士,被IAOTP评选为年度全球AI领袖 -- -- 今天佛罗里达州",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Cincinnati Enquirer",
-        "Florida Today",
-        "The Detroit News"
-      ],
-      "articles": [
-        {
-          "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - Florida Today",
-          "t": "Sahar Hashmi博士,医学博士,博士,被IAOTP评选为年度全球AI领袖 -- -- 今天佛罗里达州",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2ZuVHd0bGtKYmpyNTNzQnhHeElhcjZOQ1dqOXRKZGo5ZDVkTm5rM29EV0tQazU5Ni1POXBUMW5LTGwyUS1OMVhFbE02Y0xUcWk4cldOMnVhaS1BdGpiYnV5X1VLcjJWQXlfS0FBb0ZNYS13b0lXT19tMFJYOTd2YzVoeWpKT0JHclExRFZOdE5xN1M0UEc0QVdmVEl1SFhXcG1ZVmFXazFpamNubS1WN2tqd0FqcW1CaUJtOU02V0gzbzBNQXF4ZFFkVFEyQQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.floridatoday.com",
-          "published_at": "2026-12-29T11:50:04Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Florida Today"
-        },
-        {
-          "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - Cincinnati Enquirer",
-          "t": "Sahar Hashmi博士,医学博士,博士 被IAOTP评选为年度全球AI领导者 -- -- 辛辛那提调查官",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc1piTmVNSnpwUi1yb1NrYTUxWDNtZUZHck42anhZU2YxSm1FXzExOXdWcXdzMGI0dGVHVVlBZGRwUGNOLUtvcmUwVE9zSE1VU25pb1ZBZ1dYejBmTkxUZmg1M1dvZkdaMHFmaDRHblBlU0RIaG5MVG5DOTNkc19idUZJb2N3enB0YndQSXJZMEFtM1BZSTJZS3NFTHZwLTRSZkhqSjZNUldBQ2JZcmF4OUlwN1gtM2xVeF9yWXliQVJBWHpub3BOY1ZOMA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.cincinnati.com",
-          "published_at": "2026-12-29T11:38:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Cincinnati Enquirer"
-        },
-        {
-          "title": "Dr. Sahar Hashmi, MD, PhD Selected as Global AI Leader of the Year by the IAOTP - The Detroit News",
-          "t": "Sahar Hashmi博士,医学博士,博士被IAOTP评选为年度全球AI领袖——底特律新闻",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMVBfR1NpaWUwZTUtS3V1TnprZTI3Wmg1Ry10OWhHdWtDUm1KRE9SYy0wUGZCczJ4RzM1OHZaNVZ5NmNkdVpNNHd1Y0tWcnJ2U244bEp6TDVGZmJyYVlSclhEaWlPa0hpdmN1RXowQ1ZvVHZocnZZbmdOaGtlcGFpNndjZmpwN0s2NUd4Y0JmbmxDMWtXMTNtWVVhMm9idkNrTVlVV1VlZkVrdEJKdUgyNUVEYWNGal9XUjBpSmhRRHVaMkJKSUxYdWo4U3E?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.detroitnews.com",
-          "published_at": "2026-12-29T11:37:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Detroit News"
-        }
-      ],
-      "id": "2026-12-29-adda5acee0390da214e1",
-      "detail_path": "data/events/2026-12-29.json",
-      "first_seen_at": "2026-12-29T13:31:34Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
-      "first_published_at": "2026-12-29T11:37:03Z",
-      "latest_published_at": "2026-12-29T11:50:04Z",
-      "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     },
@@ -1967,7 +1993,7 @@
       "id": "2026-12-29-f91e1d6a4902d9e20053",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
       "first_published_at": "2026-12-29T10:36:46Z",
       "latest_published_at": "2026-12-29T11:11:18Z",
       "total_article_count": 3,
@@ -1975,68 +2001,68 @@
       "rank": 19
     },
     {
-      "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNVRLV3ZHYWk2YktWSC1GdG1WWkpkSWVVbURwV0E5WkhWZkdhZ25fSFBFSDQ0dWRnc0VXYjY2VWFzUi00V2pDVVl4MURjNVpRNTltOHdOVDJpOEtDaUt3dFVNajdLMkJhbFQ3emE2YUVXQTFmQ3VxdUl0OXd6NGp1U2NMUE8xSWRhclJnN2JfZ1dJU2tpVDFlUElfSTRCRHIteHYzLUZqNGpoWGtfN1ozV3g2QTd0Snd2a3ROZWZ4VlJCaW1ERU52U3J4TUliTWpzQl8xWWxvTVJMTzh4aU9EVkpOYzkyS0ttRHZJeVo1OWhhVzFxUG9v?oc=5",
-      "summary": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 The Globe and Mail",
+      "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcExKMkpYWWgtUlBGUEJPeVFwbm9tSDBlNXBDbjRLenNUNDB0azdEcW8wSzg4N3FwcTZWVWNMeFhNNzdYZjNSdTYyNXZZT1NhcmtReUgxWUMzOGR2bEllSkJYaUdYM2dheU5qenVfTWs3a21JcVd4X3VfT0l2SmhUaVdDRlFlYUxzSXNJalZ4ZnpjTHY3RklnMVE4Ulh2OWM?oc=5",
+      "summary": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now Yahoo Finance",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Globe and Mail",
-      "publisher_url": "https://www.theglobeandmail.com",
+      "publisher": "Yahoo Finance",
+      "publisher_url": "https://finance.yahoo.com",
       "country": "US",
-      "published_at": "2026-12-29T10:37:40Z",
+      "published_at": "2026-12-29T10:43:02Z",
       "lang": "en",
-      "t": "3 Dirt Cheap 人工智能 (AI) 芯片股票在2027年之前上载 - 环球邮报",
+      "t": "Alphabet vs. 微软:这里是更好的人工智能(AI) 股票用一万美元买现在——雅虎金融",
       "source_count": 3,
       "article_count": 3,
       "sources": [
         "Nasdaq",
-        "The Globe and Mail",
-        "The Motley Fool"
+        "The Motley Fool",
+        "Yahoo Finance"
       ],
       "articles": [
         {
-          "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Globe and Mail",
-          "t": "3 Dirt Cheap 人工智能 (AI) 芯片股票在2027年之前上载 - 环球邮报",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNVRLV3ZHYWk2YktWSC1GdG1WWkpkSWVVbURwV0E5WkhWZkdhZ25fSFBFSDQ0dWRnc0VXYjY2VWFzUi00V2pDVVl4MURjNVpRNTltOHdOVDJpOEtDaUt3dFVNajdLMkJhbFQ3emE2YUVXQTFmQ3VxdUl0OXd6NGp1U2NMUE8xSWRhclJnN2JfZ1dJU2tpVDFlUElfSTRCRHIteHYzLUZqNGpoWGtfN1ozV3g2QTd0Snd2a3ROZWZ4VlJCaW1ERU52U3J4TUliTWpzQl8xWWxvTVJMTzh4aU9EVkpOYzkyS0ttRHZJeVo1OWhhVzFxUG9v?oc=5",
+          "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - Yahoo Finance",
+          "t": "Alphabet vs. 微软:这里是更好的人工智能(AI) 股票用一万美元买现在——雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcExKMkpYWWgtUlBGUEJPeVFwbm9tSDBlNXBDbjRLenNUNDB0azdEcW8wSzg4N3FwcTZWVWNMeFhNNzdYZjNSdTYyNXZZT1NhcmtReUgxWUMzOGR2bEllSkJYaUdYM2dheU5qenVfTWs3a21JcVd4X3VfT0l2SmhUaVdDRlFlYUxzSXNJalZ4ZnpjTHY3RklnMVE4Ulh2OWM?oc=5",
           "source": "Google News AI",
-          "publisher_url": "https://www.theglobeandmail.com",
-          "published_at": "2026-12-29T10:37:40Z",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-29T10:43:02Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "The Globe and Mail"
+          "publisher": "Yahoo Finance"
         },
         {
-          "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq",
-          "t": "3 Dirt Cheap 人工智能(AI) Chip stocks to load up on 2027 - Nasdaq 2027年前的芯片库存 互联网档案馆的存檔,存档日期2013-12-02.",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM3p0QVBreWhESFlnZE8tRG85cDYzZ1NSWjMtVk5JZDJVVXptZGNVOVdhMDEtcDkwM252QU5iWDc0YTRZUl9FQ20tSHI5V0NPSXIxU25GOUtseXN0dWdOOXFyQTh3a0tZdEFQWkNqWEp0c21GSVZRdkpUdWR5UzNHcndqZEhDTjdQRFg2eGloWWtJQmhaODZrbg?oc=5",
+          "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - Nasdaq",
+          "t": "Alphabet vs. 微软:这里有更好的人工智能(AI) 股票用一万美元购买,现在 - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVGpneXZSOHpFSll3Z3drSE9XMlQyOXl5LWl3a1BrdDlUZ251NEVSbXM0dGVlS1cxdEUwa0NxM3BrRVdzbGdUajZsb1QtNzlBYnA0cWpndDJoeE11aUVFMnR6b0xsU0dxMjlramRDTkRKSTQ0N295U1NwelRLNVM2dXFCTXlEc3NCdkhzQ3FoWV96WF9reWdnQjlVTkhzR1EzNUE3QUFkQmd0WlNiNDVWNnpLRGhFZkZQZmZF?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.nasdaq.com",
-          "published_at": "2026-12-29T10:30:00Z",
+          "published_at": "2026-12-29T10:43:00Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
           "publisher": "Nasdaq"
         },
         {
-          "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool",
-          "t": "3 Dirt Cheap 人工智能(AI) Chip stocks to load up on Before 2027 - Motley Fool(英语:Motley Fool) 互联网档案馆的存檔,存档日期2013-12-02.",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjNDZGNRcl80allBam1yaWNxNkVUMWNCSnZGdmlncDgyb2NfSS1fd3M5QVpGZGg5c1k4aHFEcFRqdkVyWEhCS3FTR0E0YWZIY1lSNWdnUDRkb0YtRkV2cXJuc3hSYWRRZFNyb3VQelhUU2J3d1M4b0RQeXo1c2x4TDVob2FUNzJOTFI1TzlJT21KdUNsSzdZRE85TFpLZGctaUV4M21BUWN1VDZJbU5VQnlOdERWZUNVUTZpUA?oc=5",
+          "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - The Motley Fool",
+          "t": "Alphabet vs. 微软:这里有更好的人工智能(AI) 股票用1万美元购买,现在——Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmozNDhkcmFScGFQaEx4UWZEZ3gxTGg1TlByajBDbW41V0loeXIwU2ZxM2tQU0ZQV2VqRmwtRmprenBLTm8zN0JQY2hkNHVmUW8tZVVrZEFHYUlZQy1SczhBWnpqN2hBMU1jdHpqMUlUYTNzNktnX2hrb1k4YXJhNm1vUHM2bTRYZ0RVVkxONzF5QmhsRHV6QnFmYllNd3puemhCYTBDc3JjdmVMMnVnNFMxT2dyaDRMbkxXbjhuQUJOdEJwTENBTHFsaEZwSGdZRllxQWxYSXJlUQ?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.fool.com",
-          "published_at": "2026-12-29T10:10:02Z",
+          "published_at": "2026-12-29T10:23:02Z",
           "lang": "en",
           "country": "US",
           "category": "人工智能",
           "publisher": "The Motley Fool"
         }
       ],
-      "id": "2026-12-29-3cf62669cccb1e7c6517",
+      "id": "2026-12-29-df25532b552ed0a36992",
       "detail_path": "data/events/2026-12-29.json",
-      "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-29T13:31:34Z",
-      "first_published_at": "2026-12-29T10:10:02Z",
-      "latest_published_at": "2026-12-29T10:37:40Z",
+      "first_seen_at": "2026-12-29T13:46:26Z",
+      "last_ranked_at": "2026-12-29T13:46:26Z",
+      "first_published_at": "2026-12-29T10:23:02Z",
+      "latest_published_at": "2026-12-29T10:43:02Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
