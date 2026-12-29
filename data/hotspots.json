@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:31:51Z",
+  "updated_at": "2026-12-29T10:46:27Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -336,7 +336,7 @@
       "id": "2026-12-28-08dcc546715988fab12a",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T11:46:31Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T11:00:06Z",
       "latest_published_at": "2026-12-29T02:47:05Z",
       "total_article_count": 24,
@@ -527,7 +527,7 @@
       "id": "2026-12-28-a6220adcd5a6c4b3091c",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T06:16:28Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T05:45:00Z",
       "latest_published_at": "2026-12-28T16:33:32Z",
       "total_article_count": 13,
@@ -646,7 +646,7 @@
       "id": "2026-12-28-e97eecfb4eadc55e2618",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T13:31:35Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T11:05:00Z",
       "latest_published_at": "2026-12-28T11:45:44Z",
       "total_article_count": 7,
@@ -752,12 +752,105 @@
       "id": "2026-12-29-d6f4cb82ab91d0611552",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T04:46:30Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-29T00:13:42Z",
       "latest_published_at": "2026-12-29T00:29:06Z",
       "total_article_count": 6,
       "total_source_count": 6,
       "rank": 4
+    },
+    {
+      "title": "违规收集个人信息、窗口乱跳转……41款App及SDK被通报！-国内频道 - 内蒙古新闻网",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95VVlpWEp0MlFZQnkyZno4d2I5NGRxSVRCX3dXX2xJT1ZJaUFKTGhlcU1aS3R0UnlZSkt1WnNtb05odEhTOVAxTnR0Tml0WVh1TFM2dkNsNlRpWWtsMDF1eHpteXF5NVlmOTVxczYxbw?oc=5",
+      "summary": "违规收集个人信息、窗口乱跳转……41款App及SDK被通报！-国内频道 内蒙古新闻网 窗口乱跳转、频繁自启动 多款App被通报 新华网 违规收集个人信息、窗口乱跳转……41款App及SDK被通报！ 中国青年网 现在的APP开屏广告反倒是越来越嚣张了 我不知道有关部门到底查了个啥 虎扑 违规收集个人信息、窗口乱跳转 41款APP及SDK被通报 新浪网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "内蒙古新闻网",
+      "publisher_url": "https://china.nmgnews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-29T07:20:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 5,
+      "article_count": 5,
+      "sources": [
+        "IT之家",
+        "中国青年网",
+        "内蒙古新闻网",
+        "央视网",
+        "珠海网"
+      ],
+      "articles": [
+        {
+          "title": "违规收集个人信息、窗口乱跳转……41款App及SDK被通报！-国内频道 - 内蒙古新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95VVlpWEp0MlFZQnkyZno4d2I5NGRxSVRCX3dXX2xJT1ZJaUFKTGhlcU1aS3R0UnlZSkt1WnNtb05odEhTOVAxTnR0Tml0WVh1TFM2dkNsNlRpWWtsMDF1eHpteXF5NVlmOTVxczYxbw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://china.nmgnews.com.cn",
+          "published_at": "2026-12-29T07:20:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "内蒙古新闻网"
+        },
+        {
+          "title": "违规收集个人信息、窗口乱跳转……41款App及SDK被通报！ - 珠海网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43bHZ1YnZBQ2FkMl9SYjZ1cEVYWjNhWWlQdUUyX2J0M0xlOExvS3BEUTE5MUxOV3g3Nlk0LTNVbTdJVVRxZnVPdTdTQ2xMYkJSWEpvRXV6b19WVlFnZmkycHR0YzhIS3Z1NkFvMTNPRjhVNVc0Ymdn?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://pub-zhtb.hizh.cn",
+          "published_at": "2026-12-29T07:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "珠海网"
+        },
+        {
+          "title": "违规收集个人信息、窗口乱跳转，工信部通报41款APP及SDK - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hR3pQWnFHNTRZUEwwbkQwNWFwQVdnY1NQRzB1aUxxcUxZTkJjb2tsWjFKNXpjRFNtZXNtTWhUakhqNUxnYmR1SE5VTV9HVHJwNVpXMVBjRGlOQkhyZjVNMW1nbFQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-29T02:09:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国青年网"
+        },
+        {
+          "title": "违规收集个人信息、窗口乱跳转，工信部通报 41 款 App 及 SDK - IT之家",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IVkdRQWZhMF9sN09ubFJwZzg0cGpCUElQVWlBNzV1WDBYelFLM3NPNjhZRk5mdjNzbWpTUWNTam5LT2pZLXZSNV9KUEI?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.ithome.com",
+          "published_at": "2026-12-29T02:06:14Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "IT之家"
+        },
+        {
+          "title": "违规收集个人信息、窗口乱跳转，工信部通报41款APP及SDK - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DXzZxdzlkVS16akVpU0tPMmdaeVpCZm1sNWlkOVJGeUVTRXhiaW1DOUc4Q2JtSG03dUhNMno3ZlQyVEIzRWhtS0ZWaXA4bW5PNmMxVExMRml0dE5sTV9yc2l3bUQ5YTNLQnI2R2pUXzZwYWFuM2ZQaw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-29T02:02:08Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "央视网"
+        }
+      ],
+      "id": "2026-12-29-f3e0eea0f58197efca3d",
+      "detail_path": "data/events/2026-12-29.json",
+      "first_seen_at": "2026-12-29T09:01:45Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
+      "first_published_at": "2026-12-29T02:02:08Z",
+      "latest_published_at": "2026-12-29T07:20:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 5
     },
     {
       "title": "今年消费品以旧换新带动相关商品销售超2.4万亿元 - 人民日报",
@@ -845,12 +938,12 @@
       "id": "2026-12-29-f7d44b98ae0b237815b6",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T01:46:13Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T22:13:00Z",
       "latest_published_at": "2026-12-29T06:29:31Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - The Globe and Mail",
@@ -938,12 +1031,12 @@
       "id": "2026-12-29-039e7a341f679dd065da",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T20:23:42Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T19:45:02Z",
       "latest_published_at": "2026-12-28T20:18:11Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "国际油价12月28日下跌 - 中国能源新闻网",
@@ -1018,12 +1111,12 @@
       "id": "2026-12-29-3b5690ccbb6840f4f61d",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T10:16:27Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T21:00:28Z",
       "latest_published_at": "2026-12-29T09:03:28Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "加快动能转换，推动经济转型发展 - 新华网",
@@ -1098,89 +1191,9 @@
       "id": "2026-12-29-21afdbf4fc7392a6049a",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T02:16:27Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T22:53:00Z",
       "latest_published_at": "2026-12-29T07:43:45Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 8
-    },
-    {
-      "title": "违规收集个人信息、窗口乱跳转……41款App及SDK被通报！ - 珠海网",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43bHZ1YnZBQ2FkMl9SYjZ1cEVYWjNhWWlQdUUyX2J0M0xlOExvS3BEUTE5MUxOV3g3Nlk0LTNVbTdJVVRxZnVPdTdTQ2xMYkJSWEpvRXV6b19WVlFnZmkycHR0YzhIS3Z1NkFvMTNPRjhVNVc0Ymdn?oc=5",
-      "summary": "违规收集个人信息、窗口乱跳转……41款App及SDK被通报！ 珠海网 在Google 新闻上查看更多头条新闻和观点",
-      "source": "Google News 财经",
-      "category": "财经",
-      "publisher": "珠海网",
-      "publisher_url": "https://pub-zhtb.hizh.cn",
-      "country": "CN",
-      "published_at": "2026-12-29T07:17:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "IT之家",
-        "中国青年网",
-        "央视网",
-        "珠海网"
-      ],
-      "articles": [
-        {
-          "title": "违规收集个人信息、窗口乱跳转……41款App及SDK被通报！ - 珠海网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43bHZ1YnZBQ2FkMl9SYjZ1cEVYWjNhWWlQdUUyX2J0M0xlOExvS3BEUTE5MUxOV3g3Nlk0LTNVbTdJVVRxZnVPdTdTQ2xMYkJSWEpvRXV6b19WVlFnZmkycHR0YzhIS3Z1NkFvMTNPRjhVNVc0Ymdn?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://pub-zhtb.hizh.cn",
-          "published_at": "2026-12-29T07:17:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "珠海网"
-        },
-        {
-          "title": "违规收集个人信息、窗口乱跳转，工信部通报41款APP及SDK - 中国青年网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hR3pQWnFHNTRZUEwwbkQwNWFwQVdnY1NQRzB1aUxxcUxZTkJjb2tsWjFKNXpjRFNtZXNtTWhUakhqNUxnYmR1SE5VTV9HVHJwNVpXMVBjRGlOQkhyZjVNMW1nbFQ?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://news.youth.cn",
-          "published_at": "2026-12-29T02:09:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "中国青年网"
-        },
-        {
-          "title": "违规收集个人信息、窗口乱跳转，工信部通报 41 款 App 及 SDK - IT之家",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IVkdRQWZhMF9sN09ubFJwZzg0cGpCUElQVWlBNzV1WDBYelFLM3NPNjhZRk5mdjNzbWpTUWNTam5LT2pZLXZSNV9KUEI?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://www.ithome.com",
-          "published_at": "2026-12-29T02:06:14Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "IT之家"
-        },
-        {
-          "title": "违规收集个人信息、窗口乱跳转，工信部通报41款APP及SDK - 央视网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DXzZxdzlkVS16akVpU0tPMmdaeVpCZm1sNWlkOVJGeUVTRXhiaW1DOUc4Q2JtSG03dUhNMno3ZlQyVEIzRWhtS0ZWaXA4bW5PNmMxVExMRml0dE5sTV9yc2l3bUQ5YTNLQnI2R2pUXzZwYWFuM2ZQaw?oc=5",
-          "source": "Google News 财经",
-          "publisher_url": "https://news.cctv.com",
-          "published_at": "2026-12-29T02:02:08Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "财经",
-          "publisher": "央视网"
-        }
-      ],
-      "id": "2026-12-29-f3e0eea0f58197efca3d",
-      "detail_path": "data/events/2026-12-29.json",
-      "first_seen_at": "2026-12-29T09:01:45Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
-      "first_published_at": "2026-12-29T02:02:08Z",
-      "latest_published_at": "2026-12-29T07:17:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 9
@@ -1258,7 +1271,7 @@
       "id": "2026-12-29-17d4d8e7327ce7a58682",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T05:16:33Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-29T02:57:00Z",
       "latest_published_at": "2026-12-29T06:46:00Z",
       "total_article_count": 4,
@@ -1338,12 +1351,92 @@
       "id": "2026-12-29-9bc7cf2dfc4f85d69df9",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T07:46:30Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T23:30:04Z",
       "latest_published_at": "2026-12-29T05:18:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 11
+    },
+    {
+      "title": "青训显现积极变化 人才出口仍待拓宽——第三届全国青少年三大球运动会观察- 体育 - 中工网",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02X3dsY1FZblFOQ1JxRGs5VWk3TndQZTZubTc3NVV4UEVSRjJHNEUtYzctZ2lidDVTS3NFQWJzOEwweThfZ1gzRDB1dEEweXF3ajdXY0lTX1FNdDBOUTln?oc=5",
+      "summary": "青训显现积极变化 人才出口仍待拓宽——第三届全国青少年三大球运动会观察- 体育 中工网 青训显现积极变化 人才出口仍待拓宽——第三届全国青少年三大球运动会观察 新华网 没有站上三大球运动会领奖台的他们自带光芒 中国青年网 4金1银！上海三大球青训厉害了，“三驾马车”协同模式创历史最佳战绩 ThePaper.cn 第三届全国青少年三大球运动会在渝闭幕 新华网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中工网",
+      "publisher_url": "https://www.workercn.cn",
+      "country": "CN",
+      "published_at": "2026-12-29T02:57:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "ThePaper.cn",
+        "中工网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "青训显现积极变化 人才出口仍待拓宽——第三届全国青少年三大球运动会观察- 体育 - 中工网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02X3dsY1FZblFOQ1JxRGs5VWk3TndQZTZubTc3NVV4UEVSRjJHNEUtYzctZ2lidDVTS3NFQWJzOEwweThfZ1gzRDB1dEEweXF3ajdXY0lTX1FNdDBOUTln?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.workercn.cn",
+          "published_at": "2026-12-29T02:57:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中工网"
+        },
+        {
+          "title": "青训显现积极变化 人才出口仍待拓宽——第三届全国青少年三大球运动会观察 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzhuZG5qT05mdzNDVlZubk11UHNPS3lGaUIwaS1BZHBIWWpic1FKM1NQOXV5Rmt2ejBkSkhPQXA2NEFjTGhyWWsyRzBPNHlTdmZKVE01QmhpZk15QUpIRDNtQmdLTWdnZDJDRzhzMlBQQjF1MDV6czFiU1pGYzUwUEo3eEk2ejhiMTZEcGJWRFNLSzVUUTVOd19B?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-29T01:40:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "青训显现积极变化 人才出口仍待拓宽——第三届全国青少年三大球运动会观察 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EWXg2YUE3d1VHNlUzak9QcnhoN2RwNG53dWxfTFdtb3JRWkI2NmNlT1JpekxoOE80T0NZaC1tSzNuV1R6U3Qyd1RJaWFmTkxhcTV4N0lQVWlxMlhwOUVsVWMteUY3MG9qcHduUk55clZ0bS1VT3ZPVkt0ckJZYk0?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2026-12-29T01:34:56Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "三大球运动会观察：青训显现积极变化，人才出口仍待拓宽 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NTFFCQVZWclRGOW9JY0ZReWNFXzZSVVhkeEwwbm5lR3ZkeWJfY3BkN3dlYl9fa1F6UEVHcTJ1alBUZHJHSUJjZEJ2SU1Sd0djRlVoVDliQ2lHbWlzZm93Wg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-29T00:41:58Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-29-b3f50a4a62ca9d7bdc6d",
+      "detail_path": "data/events/2026-12-29.json",
+      "first_seen_at": "2026-12-29T03:31:42Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
+      "first_published_at": "2026-12-29T00:41:58Z",
+      "latest_published_at": "2026-12-29T02:57:00Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 12
     },
     {
       "title": "普京：俄导弹因技术故障误入芬兰将彻查此事- 环球新闻 - 东南网",
@@ -1430,12 +1523,12 @@
       "id": "2026-12-29-91f8e5743a1e44f9c951",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T00:31:39Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T21:57:00Z",
       "latest_published_at": "2026-12-29T02:05:16Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "雷挺婕获得2026女子快棋世界冠军 - 中国新闻网",
@@ -1510,12 +1603,12 @@
       "id": "2026-12-29-455fea519d21ee27528c",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T03:31:42Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-29T00:25:46Z",
       "latest_published_at": "2026-12-29T01:43:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "今年前11个月全国电力市场交易电量突破7万亿千瓦时 - 南方网",
@@ -1638,12 +1731,12 @@
       "id": "2026-12-28-77b14163cdbbdf7f37af",
       "detail_path": "data/events/2026-12-28.json",
       "first_seen_at": "2026-12-28T05:46:25Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T03:06:00Z",
       "latest_published_at": "2026-12-29T00:42:00Z",
       "total_article_count": 8,
       "total_source_count": 7,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "New law aims to protect Californians from an AI doom loop. Here’s how - Abridged by PBS KVIE",
@@ -1718,12 +1811,12 @@
       "id": "2026-12-29-a8f673d768c9412350b8",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:31:35Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T13:00:00Z",
       "latest_published_at": "2026-12-28T20:34:33Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "西班牙欧罗巴航空公司取消近两日往返古巴航班 - 北京日报",
@@ -1798,12 +1891,12 @@
       "id": "2026-12-29-dd3c311a111e73ff422f",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-28T19:46:18Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T14:51:53Z",
       "latest_published_at": "2026-12-28T15:26:44Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "【PC版無料配布】映画「エイリアン」原作の高評価ホラーサバイバルACT『Alien: Isolation』ホリデーセール中のEpic Gamesストアにて12月29日まで（Game Spark） - Yahoo!ニュース",
@@ -1877,12 +1970,12 @@
       "id": "2026-12-29-ba684bb1c8555f044676",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T03:46:24Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-28T16:00:08Z",
       "latest_published_at": "2026-12-28T16:49:35Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "公安部预警：银企直联遭AI攻击，请企事业单位立即排查安全风险 - 国际金融报",
@@ -1944,12 +2037,12 @@
       "id": "2026-12-29-d312a25e4b46eaaa6bb2",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T10:31:51Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-29T07:57:39Z",
       "latest_published_at": "2026-12-29T09:08:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "健全适应新型能源体系的市场和价格机制 - 求是",
@@ -2011,76 +2104,9 @@
       "id": "2026-12-29-d6bfa22f08949a9b6db7",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T10:16:27Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
+      "last_ranked_at": "2026-12-29T10:46:27Z",
       "first_published_at": "2026-12-29T00:40:00Z",
       "latest_published_at": "2026-12-29T08:49:02Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
-    },
-    {
-      "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know - WSYR",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS1AtSFZRRm9scHlNdWVPVlRYbjdPRTlfU04xT3pzUFpjeE15aEdkUUVfZ1k1bU9QZHliYTZEZWhRSUR2UkpQcElCWnp2UmpYY3RsN1VTMXVDYkNlMTY4RUg2Slk4eHk1LWhhT2VnWHdVSkFDdTRlWE5rbnBFQy0xME94aEczNFRRRWlBcC1EUXd0bmdvX1psOENzbWxxLTlrX2RqYXRMM2doblRFSTF3d05kUEI4LXBHMTFVZFRqNTFDaWVDc3c40gHMAUFVX3lxTE03MVFBUnMtTUVlZDYzM1lNWm8wbHQ4RUFRLVVGd1NJWkE2a2NGc0NiZWtQTlVYWkxMeWhnTXFIUWJZZWZLZWl3elg0bUxDT1RjWm5haEtpdUZhSVNVMURJVFVobjZsb1dQdDYyb0UyTXVoNVJacnJna1dPTTh0d0VidklxQ1pBTnFvSlhOZnpKaV9SaWJxbktrOTh0alJuRWlyUk13RE5rMUhxRUZuXzlPWXBfbWFWbXktZ3Ezd0VjbTRYWDVWN1E2bjUyeg?oc=5",
-      "summary": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know WSYR",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "WSYR",
-      "publisher_url": "https://www.localsyr.com",
-      "country": "US",
-      "published_at": "2026-12-29T08:39:11Z",
-      "lang": "en",
-      "t": "一个OpenAI的模特儿自己写了诗并计划了婚礼。",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Fox 59",
-        "https://www.nxsmediawire.com/",
-        "WSYR"
-      ],
-      "articles": [
-        {
-          "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know - WSYR",
-          "t": "一个OpenAI的模特儿自己写了诗并计划了婚礼。",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS1AtSFZRRm9scHlNdWVPVlRYbjdPRTlfU04xT3pzUFpjeE15aEdkUUVfZ1k1bU9QZHliYTZEZWhRSUR2UkpQcElCWnp2UmpYY3RsN1VTMXVDYkNlMTY4RUg2Slk4eHk1LWhhT2VnWHdVSkFDdTRlWE5rbnBFQy0xME94aEczNFRRRWlBcC1EUXd0bmdvX1psOENzbWxxLTlrX2RqYXRMM2doblRFSTF3d05kUEI4LXBHMTFVZFRqNTFDaWVDc3c40gHMAUFVX3lxTE03MVFBUnMtTUVlZDYzM1lNWm8wbHQ4RUFRLVVGd1NJWkE2a2NGc0NiZWtQTlVYWkxMeWhnTXFIUWJZZWZLZWl3elg0bUxDT1RjWm5haEtpdUZhSVNVMURJVFVobjZsb1dQdDYyb0UyTXVoNVJacnJna1dPTTh0d0VidklxQ1pBTnFvSlhOZnpKaV9SaWJxbktrOTh0alJuRWlyUk13RE5rMUhxRUZuXzlPWXBfbWFWbXktZ3Ezd0VjbTRYWDVWN1E2bjUyeg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.localsyr.com",
-          "published_at": "2026-12-29T08:39:11Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSYR"
-        },
-        {
-          "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know - Fox 59",
-          "t": "OpenAI的模特儿自己写诗并计划婚礼。",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdldfTXBWak52LTBhQnYxN3czVlZhNTFTV3VfdGIxS0h2ak5jQXhGRnpyOUtXR3RCZF8zWFM2eDF2b0htdWRXbTJRRExOamp1ZEgyTUwzQ25wamVsSWJJeXVEVXVqa2xGREs4My00XzM1dVB0aUtTbXhXNnJqU2NQVW1tUXkyWWZiM0RIYjg3dDJZaldtRHVCblJ5dkotbzhISDR6LVgya2RlZjRMYUZuRkVfNld6Z2FJNkNXZG0zRUtKMGNZX0HSAcsBQVVfeXFMTXVoamZhMWpKb2dKQldsOU90eVRTT0NrcmpTSkVjd3ZnbFJ5cXlsVUVYdHFUaFVTV095cnRmMGE0RUJReXNEYjBVdmFsYWxXbzgxUXotajFqOFAtdU5vMkFHMExsVFBKQ2NMZGhnVjB2NldXLThtTU1xWm1rSGItQi1XTHY3c0RLaUxsQnIxVTRlV1ZWeF8xanZZWTAtMEFBczJ2Wl9zd2t5VUFtNU5oOVczd1VmdjhTNXo2RzJUMmFDZFhIalZkUFp1aTg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://fox59.com",
-          "published_at": "2026-12-29T08:38:42Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Fox 59"
-        },
-        {
-          "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know - https://www.nxsmediawire.com/",
-          "t": "一个OpenAI模型自己写诗和计划婚礼。",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObUZVbGc3ZkxPQ3VzeXFlbUJyaDUyc1pwZWVYX3hqWkI4cVdadzgxTjhVV2FLZ1JnRUsyWThBR3BGZEJkRWtLbFBMUjRycnQyWnVwTVNlV1RvbHR4d2hldnlseVJLM253SGxzblJzc3ltRHhXMTRmUTgwektZYThVdmhIeGZGY2Nuc01zbEo0SHpOVHB3MzFublV4Z2YyT3B2UWp1MWkwdVFQRE5oOU9tNWFKNzBtTmFLWlVfS0xTWnI?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.nxsmediawire.com",
-          "published_at": "2026-12-29T08:37:25Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "https://www.nxsmediawire.com/"
-        }
-      ],
-      "id": "2026-12-29-7e40ece1d0bb9059b09f",
-      "detail_path": "data/events/2026-12-29.json",
-      "first_seen_at": "2026-12-29T10:31:51Z",
-      "last_ranked_at": "2026-12-29T10:31:51Z",
-      "first_published_at": "2026-12-29T08:37:25Z",
-      "latest_published_at": "2026-12-29T08:39:11Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
