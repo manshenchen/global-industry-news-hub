@@ -75,12 +75,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T20:16:14Z",
+      "last_ranked_at": "2026-12-29T20:31:44Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
@@ -591,7 +591,7 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T20:16:14Z",
+      "last_ranked_at": "2026-12-29T20:31:44Z",
       "first_published_at": "2026-12-29T17:49:00Z",
       "latest_published_at": "2026-12-29T19:33:20Z",
       "total_article_count": 15,
@@ -697,7 +697,7 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T20:16:14Z",
+      "last_ranked_at": "2026-12-29T20:31:44Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:38:05Z",
       "total_article_count": 6,
@@ -716,13 +716,12 @@
       "published_at": "2026-12-29T18:44:04Z",
       "lang": "en",
       "t": "Google说黑客偷了双子座AI两个模型的代码 - 日记记录",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "CBS News",
         "Forth.News",
         "Nikkei Asia",
-        "Reuters",
         "The Journal Record",
         "The New York Times",
         "WINK News"
@@ -816,13 +815,93 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T20:16:14Z",
+      "last_ranked_at": "2026-12-29T20:31:44Z",
       "first_published_at": "2026-12-29T15:53:18Z",
       "latest_published_at": "2026-12-29T18:44:04Z",
       "total_article_count": 7,
       "total_source_count": 7,
       "rank": 2
+    },
+    "2026-12-30-1bd38b7b35a915876bd9": {
+      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXM1WTkxMER3OTRKeXo1VW5rS0RUbmw0cWlrankySm5Fa0gxNlZmTFJaZ0pwQkt1Z3BkMWVIRkphTC1MUmlhdFJ5Tkc5TW5qV1R6b2o0SVFaajliemU0TFljSG95TDJ4SlNQa3p4dDlhTFRkU3dsMjcxNTV1ZWZWbnRIM3h3cTZZYmNjUE5fX0RqUQ?oc=5",
+      "summary": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 AOL.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "AOL.com",
+      "publisher_url": "https://www.aol.com",
+      "country": "US",
+      "published_at": "2026-12-29T18:17:02Z",
+      "lang": "en",
+      "t": "预测:这人工智能(AI)记忆股票将在2027年击败Micron - AOL.com",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "AOL.com",
+        "Nasdaq",
+        "The Motley Fool",
+        "Yahoo Finance"
+      ],
+      "articles": [
+        {
+          "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - AOL.com",
+          "t": "预测:这人工智能(AI)记忆股票将在2027年击败Micron - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXM1WTkxMER3OTRKeXo1VW5rS0RUbmw0cWlrankySm5Fa0gxNlZmTFJaZ0pwQkt1Z3BkMWVIRkphTC1MUmlhdFJ5Tkc5TW5qV1R6b2o0SVFaajliemU0TFljSG95TDJ4SlNQa3p4dDlhTFRkU3dsMjcxNTV1ZWZWbnRIM3h3cTZZYmNjUE5fX0RqUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-29T18:17:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
+        },
+        {
+          "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - Yahoo Finance",
+          "t": "预测:这个人工智能(AI)记忆股票将在2027年击败Micron - 雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGtzVlJSZXhXQ05ORVVuNE5HemE0bWFOUmdESlRqVTZ5QTRHTWI5bTNOcENvNUhpUDNPdGRQZFJDeXl3MkFfM1VteUptZ04zbF9Na05qbXdLM0pfMXZxTHhlUk8tb3hoMVRUbGRVRVpwUlFwWDE4TjF2eHJtSEdYemFKZFF5WTBnQnNVZXA2YjFNM3hwOHdyQUtiNHRUV19RR0NZMXdMOW5SV1AwLUE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-29T18:17:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - Nasdaq",
+          "t": "预测:这个人工智能(AI)记忆股票将在2027年击败Micron-Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY05IZVY2TndqNXhwTVZ5cHpHWTFpQm05MmZsSnVWUVVHVFN3VTlob1RTd0RGYVVyMjgxMVFFTlRKcmQzR1cxZWw1LVRpeE5xdGNob2IxUV9CUWNVNkxRX2tHSnE4RENWTXNMUEJfbkhwRnpNNDIzZTRHUzFsOXRndk1naHBmeHlIdmNhVURqT0ZCVlFKbUd5UGVtSUxTOFpBVXN6MTJZOA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-29T18:17:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - The Motley Fool",
+          "t": "预测:这个人工智能(AI)记忆股票将在2027年击败Micron - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-29T17:57:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-30-1bd38b7b35a915876bd9",
+      "detail_path": "data/events/2026-12-30.json",
+      "first_seen_at": "2026-12-29T20:31:44Z",
+      "last_ranked_at": "2026-12-29T20:31:44Z",
+      "first_published_at": "2026-12-29T17:57:02Z",
+      "latest_published_at": "2026-12-29T18:17:02Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 11
     }
   },
-  "updated_at": "2026-12-29T20:16:14Z"
+  "updated_at": "2026-12-29T20:31:44Z"
 }
