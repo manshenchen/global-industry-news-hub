@@ -62,17 +62,17 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T17:16:39Z",
+      "last_ranked_at": "2026-12-29T17:31:51Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVFkTXFqci0yV0R3S2Raa1hBb3dWNlotSnY4RFE3ZEFpdWxkTGgwdlIwRW8ySndBdXE3OGc2T0I0MTlESk1VVlZPWDRSZVZNdzlBZGhsT3NSMjlTREwtUFJTaGdhT0d2R1VVT3FUVjFac3JzOVdsbG9veUFicmdlU09yV0tOVWE5QW1zYWdn?oc=5",
-      "summary": "李强会见缅甸总统敏昂莱 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "李强会见缅甸总统敏昂莱 新华网 总台纪录片《共赴新澜湄》：讲好“金色样板”故事 央视网 全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年 光明网 李强出席澜沧江—湄公河合作第五次领导人会议 人民日报 越南总理会见玉柴、北部湾港负责人，推动中企深化越南制造业与港口物流布局 凤凰网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "新华网",
@@ -129,12 +129,12 @@
       "id": "2026-12-30-76f5d90df7d93bfbfae5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:46:30Z",
-      "last_ranked_at": "2026-12-29T17:16:39Z",
+      "last_ranked_at": "2026-12-29T17:31:51Z",
       "first_published_at": "2026-12-29T04:09:00Z",
       "latest_published_at": "2026-12-29T13:12:21Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-30-0d5347ebf771fe7367a7": {
       "title": "Tired of sending resumes into the void? AI is driving job seekers back to in-person job fairs - Scripps News",
@@ -202,7 +202,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-30-36b16108fc34ed12a520": {
+      "title": "SMX Takes AI Into the Molecular World, Opening a New Frontier for Industrial Innovation - IndyStar",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQei1hY0VzRlRlUEtmRjlNdGNJZTVROVRnNEFuTFJYTUtkVEd4SXMzemVfVzZudUxpbGFHOUVacXlFYW1ZakdBUHNpT3dqY0VvU3pQUDAwdjE4RFhiUHlNQ1B2OS13R195a0wzTnNMX2pBRm92QzlZYjVBdFB5Q0p6SDAxYkdiM0pWdG9xRXcwVnhKN3RtY1FWQTc2VGNHYTFYMDNfcDh4a1FoemstNk45YmdRS1BNU3RjcFJodTRMUGtYZXJ1aU5aTHdqNmRzUWNiQWFFY2t5YTI?oc=5",
+      "summary": "SMX Takes AI Into the Molecular World, Opening a New Frontier for Industrial Innovation IndyStar",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "IndyStar",
+      "publisher_url": "https://www.indystar.com",
+      "country": "US",
+      "published_at": "2026-12-29T16:58:04Z",
+      "lang": "en",
+      "t": "SMX Takes AI Into the Molecular World, 打开工业创新的新前沿-IndyStar",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Detroit Free Press",
+        "IndyStar",
+        "TradingView"
+      ],
+      "articles": [
+        {
+          "title": "SMX Takes AI Into the Molecular World, Opening a New Frontier for Industrial Innovation - IndyStar",
+          "t": "SMX Takes AI Into the Molecular World, 打开工业创新的新前沿-IndyStar",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQei1hY0VzRlRlUEtmRjlNdGNJZTVROVRnNEFuTFJYTUtkVEd4SXMzemVfVzZudUxpbGFHOUVacXlFYW1ZakdBUHNpT3dqY0VvU3pQUDAwdjE4RFhiUHlNQ1B2OS13R195a0wzTnNMX2pBRm92QzlZYjVBdFB5Q0p6SDAxYkdiM0pWdG9xRXcwVnhKN3RtY1FWQTc2VGNHYTFYMDNfcDh4a1FoemstNk45YmdRS1BNU3RjcFJodTRMUGtYZXJ1aU5aTHdqNmRzUWNiQWFFY2t5YTI?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.indystar.com",
+          "published_at": "2026-12-29T16:58:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IndyStar"
+        },
+        {
+          "title": "SMX Takes AI Into the Molecular World, Opening a New Frontier for Industrial Innovation - Detroit Free Press",
+          "t": "SMX Takes AI Into the Molecular World, Open a New Frontier for Industrial Innovation - 底特律自由出版社 互联网档案馆的存檔,存档日期2013-03-02.",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZzlHZ1dvdURYRkxNMTl4T0R3MkhZdUVOVjdVYUFibDYxcWJKT3dEVTFtY1A2VTBxN3ZRNmRpS3VhZEd4eEtLSTV0SkkzUUVHNXJ5ejNTZWJSbXlUdE5oQ3dWWTNSWVVPTW80YVhzeENqSGR5dnNxNHczSmFyU1lKSVVJVzNYYzJjYzFocE5VOTlMM3lXWFVENHFKdDhrOWhZZTQyM0lpS29ueHJYeXVkWTRjVkZUc2MyR3FGdjFJWnI2NzREWmJMRlYtcVI4MThDWXVLZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.freep.com",
+          "published_at": "2026-12-29T16:43:05Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Detroit Free Press"
+        },
+        {
+          "title": "SMX Takes AI Into the Molecular World, Opening a New Frontier for Industrial Innovation - TradingView",
+          "t": "SMX Takes AI Into the Molecular World, 打开工业创新的新疆界 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQVdqYmZzaDdoLU9UcklhMW0zeWtaV1ZRYkxDTGlOdmJuTm5DTXlQZlJETjU2bTUxRjJ6ZnNNcEtjaDdoeTBXZVdHdWF6Z3VLOVBYYkZ4emFMeVAxb2R4Y3ZndDNyMVBmRXhVUGZ2aVB0YjVxc2tSZzF0WjUycVRZaXBnT1VQMnlHRVlETDNwR3kxQnhaV2JyUkdpbzR2dWZNREUtUnhyN0kzRmxEck1DRk9aV0hoUm94cHY1cmt0dHBLc1cyM0RmVG85MThGYTdKVThkbmpWRGw4eUdaRWQw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.tradingview.com",
+          "published_at": "2026-12-28T18:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "TradingView"
+        }
+      ],
+      "id": "2026-12-30-36b16108fc34ed12a520",
+      "detail_path": "data/events/2026-12-30.json",
+      "first_seen_at": "2026-12-29T17:31:51Z",
+      "last_ranked_at": "2026-12-29T17:31:51Z",
+      "first_published_at": "2026-12-28T18:00:00Z",
+      "latest_published_at": "2026-12-29T16:58:04Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-29T17:16:39Z"
+  "updated_at": "2026-12-29T17:31:51Z"
 }
