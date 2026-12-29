@@ -75,12 +75,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T18:01:36Z",
+      "last_ranked_at": "2026-12-29T18:16:26Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 12
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
@@ -284,25 +284,38 @@
       "rank": 19
     },
     "2026-12-30-960f735136c60deb0d47": {
-      "title": "Google Says Attacker Stole Code From Two of Its A.I. Models - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0FQN185WHVGeW5lbXBTVEhnalhPelE1MFJnQ280YzR5NGp1MGZYei1Ea2dHM3JOcTdPXzg1Ml9TTnliYlBHb2pYNFVxWGxNNnQ5SWJ3TjU2VWJNMlZNTUhwWVVrSEpjdjVob1ZtMGJUZDUyeFBOYXJNYTNMd1UzcFhPeDZCZmhyelhkZDB1Q2U?oc=5",
-      "summary": "Google Says Attacker Stole Code From Two of Its A.I. Models The New York Times",
+      "title": "Google Says Hackers Stole Code From Two Gemini Models - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRk5QNEtrNDJ1cEdWUmhIcnpLTHpQMjR5N0F0bjhZcjl2ampwZnFkZkpmSC1Gc3BxNkM0dEdyazhuY1BOczVUY3ZwUzVQbHlzUUloWk01R0c4cXlFQXhEeHRzcXZGakFnU3RISG1EMF81Q3BuemFfSVl6aFo0VWJGOGowSEpsODk5eU9KRjVEZXQ1cXg3?oc=5",
+      "summary": "Google Says Hackers Stole Code From Two Gemini Models WSJ",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
       "country": "US",
-      "published_at": "2026-12-29T17:30:39Z",
+      "published_at": "2026-12-29T18:11:00Z",
       "lang": "en",
-      "t": "Google说攻击者偷盗代码来自其A.I.模型中的两个——纽约时报",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "谷歌说黑客偷盗代码来自双双子模型 - WSJ",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Forth.News",
+        "The Guardian",
         "The New York Times",
-        "WINK News"
+        "WSJ"
       ],
       "articles": [
+        {
+          "title": "Google Says Hackers Stole Code From Two Gemini Models - WSJ",
+          "t": "谷歌说黑客偷盗代码来自双双子模型 - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRk5QNEtrNDJ1cEdWUmhIcnpLTHpQMjR5N0F0bjhZcjl2ampwZnFkZkpmSC1Gc3BxNkM0dEdyazhuY1BOczVUY3ZwUzVQbHlzUUloWk01R0c4cXlFQXhEeHRzcXZGakFnU3RISG1EMF81Q3BuemFfSVl6aFo0VWJGOGowSEpsODk5eU9KRjVEZXQ1cXg3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wsj.com",
+          "published_at": "2026-12-29T18:11:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSJ"
+        },
         {
           "title": "Google Says Attacker Stole Code From Two of Its A.I. Models - The New York Times",
           "t": "Google说攻击者偷盗代码来自其A.I.模型中的两个——纽约时报",
@@ -338,18 +351,110 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Forth.News"
+        },
+        {
+          "title": "Google says hackers stole code linked to Gemini AI models over Christmas - The Guardian",
+          "t": "Google说黑客在圣诞节期间窃取了双子座AI模型的代码 - 卫报",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.theguardian.com",
+          "published_at": "2026-12-29T15:15:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Guardian"
         }
       ],
       "id": "2026-12-30-960f735136c60deb0d47",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:01:36Z",
-      "last_ranked_at": "2026-12-29T18:01:36Z",
-      "first_published_at": "2026-12-29T15:53:18Z",
-      "latest_published_at": "2026-12-29T17:30:39Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "last_ranked_at": "2026-12-29T18:16:26Z",
+      "first_published_at": "2026-12-29T15:15:00Z",
+      "latest_published_at": "2026-12-29T18:11:00Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 9
+    },
+    "2026-12-30-d38f71afe37ae3b628e5": {
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Star Beacon",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTTVCeEEzNmtxYlAxdmdUSG43Q011TmswWlBiQWNIUU05ZlF3M0t2VWdfU1k5UTNqN21pQmZHZGNwaE85c0ZXTE1CSFNHVVlURVZMU0VDVkwtSkM2U0V6SE51VFV6dXdZSnRDenVhc3IwWGVuaGNRdWE1MzJHc2hfYnNELVRBano5dFpVZEUzX3RlaXpKbXNkQ2FyR2FiNjQxV1YzNW9WZUZVLUlyRlNUZUlfRG81MEstOVdQMlhESjFRWFRfY0lwUjdIXzNyZzUzci1ncW9iajNXU2NXRExXTFByUjdtR2V2TVMwQmpWa0JqTTV2RXhjWDl4VkFtdjg?oc=5",
+      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow Star Beacon",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Star Beacon",
+      "publisher_url": "https://www.starbeacon.com",
+      "country": "US",
+      "published_at": "2026-12-29T17:49:16Z",
+      "lang": "en",
+      "t": "随着安全恐惧的加剧,高级AI公司的领导人 将在2月的国会作证 - Star Beacon",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "Bozeman Daily Chronicle",
+        "Oskaloosa Herald",
+        "Star Beacon",
+        "wdtimes.com"
+      ],
+      "articles": [
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Star Beacon",
+          "t": "随着安全恐惧的加剧,高级AI公司的领导人 将在2月的国会作证 - Star Beacon",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTTVCeEEzNmtxYlAxdmdUSG43Q011TmswWlBiQWNIUU05ZlF3M0t2VWdfU1k5UTNqN21pQmZHZGNwaE85c0ZXTE1CSFNHVVlURVZMU0VDVkwtSkM2U0V6SE51VFV6dXdZSnRDenVhc3IwWGVuaGNRdWE1MzJHc2hfYnNELVRBano5dFpVZEUzX3RlaXpKbXNkQ2FyR2FiNjQxV1YzNW9WZUZVLUlyRlNUZUlfRG81MEstOVdQMlhESjFRWFRfY0lwUjdIXzNyZzUzci1ncW9iajNXU2NXRExXTFByUjdtR2V2TVMwQmpWa0JqTTV2RXhjWDl4VkFtdjg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.starbeacon.com",
+          "published_at": "2026-12-29T17:49:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Star Beacon"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - wdtimes.com",
+          "t": "随着安全恐惧的加剧,",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdVJGZjFRdXUxMUtEODBsWTVXMU9HLW96S2JuX29YdVJZbGItZE1nRWVJUUEtNExQUS1qaEd6V214NFI5T1NpeTRBeTgta0FWeTJpNnF1Ml9FR3hxUjZLWTg3UjRmMVFIWVIzVmpsMmVHRGpqR3liRU91SXo0UkVnTzE4b2JFdmFwQTI4Z01pcTlIUjdKNjZyWkdUa2RzNnlFZDJCd3oxYWhwcXJJRTZ6a3liV1pxN0c3dWd6T2o1bWlhc1psaXJDZExnQ2VLN0wzRlFnU2FzZzhKNUlLR1dtNWs0eUJ1b1JQeGF5cXZ2eEowTWtMZW5NZmVMSmplVDJhcFhv?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "http://www.wdtimes.com",
+          "published_at": "2026-12-29T17:49:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "wdtimes.com"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Oskaloosa Herald",
+          "t": "随着安全恐惧的加剧,",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRnVxR1dhSU4zR09ZVDVOblNDNFhfc1FoZldRc3RsWUZKWVBXd1Bvc3dFUzR2aTBBeFRhakd0c21zN1Z1ZHdXRndENFJKc2lUWUU0LWQ1ekdjWXRKb0VtVGE0UWlYSmRkWE5xZ3dDMVVzSk9VLUFaWEpCaU1NU2oyUnFjMFRiRXNOQWdfS3ZxZ29MYVlrdzdxbXJnTG5QZ3gtRzQ3WVBiREtzSkRKb2hSYThBYmZmZWROaFpaTVFpMGsxQVZlX1N1Q1I5RnBveVRUSGhIUFdYOWJvaGszTS1KTEVHa1VSMlcwUTFmcklUVExoZUtuUDRKc3Nqc0RQMTh0dUhZeV8zZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.oskaloosa.com",
+          "published_at": "2026-12-29T17:49:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Oskaloosa Herald"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Bozeman Daily Chronicle",
+          "t": "随着安全恐惧的加剧,",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPRDNJNjg5T1FweDd2SE1sX085MWtnQUdTYngtRmc2aUc2cllIVjBsaGt0VkdwX3dJRkxqbmw3Ry1CZWxQSUxVT3NUTDRHeGdoREFlMVlqb29CeVR3NlpTcHkzejRUblE5WDg2U2liTjE4eDZtWXQ2MXNobVpqaWVraW1iQUpFWkQ4RjU4dVYwUTZMeHlaekhPYzB2WWUxaVRucnh2ZDF4T21HY3l0YjBFLW90Q09GZFJoVUxoU2pNcDNwZTVqdWt2OUJQOFBuOFA1dmN0WG5EbDNaY3o5TV9MbG9yU2ZBd2JHdEU1eFhHQ0wtVFh2bkVpS3pyT3E5QllVYjdjLVlMVkwxMlBiUm9YOTc3U0ZaWkE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bozemandailychronicle.com",
+          "published_at": "2026-12-29T17:49:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bozeman Daily Chronicle"
+        }
+      ],
+      "id": "2026-12-30-d38f71afe37ae3b628e5",
+      "detail_path": "data/events/2026-12-30.json",
+      "first_seen_at": "2026-12-29T18:16:26Z",
+      "last_ranked_at": "2026-12-29T18:16:26Z",
+      "first_published_at": "2026-12-29T17:49:16Z",
+      "latest_published_at": "2026-12-29T17:49:16Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 10
     }
   },
-  "updated_at": "2026-12-29T18:01:36Z"
+  "updated_at": "2026-12-29T18:16:26Z"
 }
