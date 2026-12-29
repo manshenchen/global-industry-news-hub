@@ -75,7 +75,7 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T18:46:28Z",
+      "last_ranked_at": "2026-12-29T18:56:11Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
@@ -387,12 +387,14 @@
       "published_at": "2026-12-29T17:49:16Z",
       "lang": "en",
       "t": "随着安全恐惧的加剧,高级AI公司的领导人 将在2月的国会作证 - Star Beacon",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "Bozeman Daily Chronicle",
+        "CoastTV",
         "Oskaloosa Herald",
         "Star Beacon",
+        "WBOC TV",
         "wdtimes.com"
       ],
       "articles": [
@@ -409,6 +411,18 @@
           "publisher": "Star Beacon"
         },
         {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - WBOC TV",
+          "t": "随着安全恐惧的加剧,",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUWVhZU5mSzB1Zkk2RTJreXJZemx4Y1owX0o5czBhNmxRb09yVUlGc3hYWGF5QXFPQ1ctVzlIUkN2SFdHVGNKSHdEOEE2Y2M3RW8wTDUydkVXbDBKb3JfeEpGUW9Mb3hNS3AtWHhGN2tPUklqS3VGZEl0QnJlY0NwTVgtTEd6cGkwd0hibXNIbjNPMnUxN3hPN1NOR09oQXFDcjhZWkVUejhWcEd5Zk5saTF1bHlUdWctNzN3T2t6UlRrREVHM0F0SnVYcEdjSi1KRDZVNVRZNjhiRjQ2NkxNSUtfY29oYjB5cVlhalNnendzcEhsTDhraHl2MUpIMnIt?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wboc.com",
+          "published_at": "2026-12-29T17:49:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBOC TV"
+        },
+        {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - wdtimes.com",
           "t": "随着安全恐惧的加剧,",
           "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdVJGZjFRdXUxMUtEODBsWTVXMU9HLW96S2JuX29YdVJZbGItZE1nRWVJUUEtNExQUS1qaEd6V214NFI5T1NpeTRBeTgta0FWeTJpNnF1Ml9FR3hxUjZLWTg3UjRmMVFIWVIzVmpsMmVHRGpqR3liRU91SXo0UkVnTzE4b2JFdmFwQTI4Z01pcTlIUjdKNjZyWkdUa2RzNnlFZDJCd3oxYWhwcXJJRTZ6a3liV1pxN0c3dWd6T2o1bWlhc1psaXJDZExnQ2VLN0wzRlFnU2FzZzhKNUlLR1dtNWs0eUJ1b1JQeGF5cXZ2eEowTWtMZW5NZmVMSmplVDJhcFhv?oc=5",
@@ -419,6 +433,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "wdtimes.com"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - CoastTV",
+          "t": "随着安全恐惧的加剧,",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOS0ZPYVpUSDNjNks1NC1kaGdVNnNfNE44c0NhbW9SS0xZbEdCZjdMclFabU1QcW94MWdzQ0gxZVlvWHV1cTVUWW5KdlpRZEpNLTlLamlYOEN4ZDlJSWZuS1BCSXEwZGplOXhvdnp6M3lkTkwtWjcxWFpzR18yZjBjb1hVZzNkRVFVbzJhbVFycVNfNlJxaU51akdrY2xRd0E5NnhmRHpBWExvVVhkUXVfVjdKTjhnbFJfaGkzYVI4Mkdrci1jMjBTNjZSOFNKbFpzeVlEUDNhcnJIZnJhOFRWRUcxWnNscWlsSHRrTUhxOEhiZWJhTTF4MDNQMDFqa2ZOUjdxeA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.coasttv.com",
+          "published_at": "2026-12-29T17:49:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "CoastTV"
         },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Oskaloosa Herald",
@@ -448,12 +474,12 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T18:46:28Z",
+      "last_ranked_at": "2026-12-29T18:56:11Z",
       "first_published_at": "2026-12-29T17:49:16Z",
       "latest_published_at": "2026-12-29T17:49:16Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 10
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 2
     },
     "2026-12-30-3a50ae6d3d608003ee29": {
       "title": "PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI - The Des Moines Register",
@@ -528,7 +554,7 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T18:46:28Z",
+      "last_ranked_at": "2026-12-29T18:56:11Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:31:03Z",
       "total_article_count": 4,
@@ -647,7 +673,7 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T18:46:28Z",
+      "last_ranked_at": "2026-12-29T18:56:11Z",
       "first_published_at": "2026-12-29T15:53:18Z",
       "latest_published_at": "2026-12-29T18:44:04Z",
       "total_article_count": 7,
@@ -655,5 +681,5 @@
       "rank": 1
     }
   },
-  "updated_at": "2026-12-29T18:46:28Z"
+  "updated_at": "2026-12-29T18:56:11Z"
 }
