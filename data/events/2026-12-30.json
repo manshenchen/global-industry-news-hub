@@ -75,12 +75,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T21:01:45Z",
+      "last_ranked_at": "2026-12-29T21:16:26Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 新华网",
@@ -284,26 +284,63 @@
       "rank": 19
     },
     "2026-12-30-960f735136c60deb0d47": {
-      "title": "Google Says Hackers Stole Code From Two Gemini Models - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRk5QNEtrNDJ1cEdWUmhIcnpLTHpQMjR5N0F0bjhZcjl2ampwZnFkZkpmSC1Gc3BxNkM0dEdyazhuY1BOczVUY3ZwUzVQbHlzUUloWk01R0c4cXlFQXhEeHRzcXZGakFnU3RISG1EMF81Q3BuemFfSVl6aFo0VWJGOGowSEpsODk5eU9KRjVEZXQ1cXg3?oc=5",
-      "summary": "Google Says Hackers Stole Code From Two Gemini Models WSJ",
+      "title": "Google Says Hackers Stole Code From Gemini Models - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2xRUmlkVFZWd3NHMGhBbXJaWUczVVl3ZGxFUGw3aVN1ZTZ5SUNNUXdiRXJPbnkwbHphak5MdmFqcU9qcnB6Q3p6TWZNZU1CMXJlMnJqcjRqcVZWN2xGbGQtRlpfUjVsVkk5eHhvbWg1bVh4aWhHbDRRQWdzd25yczR6SGExeUx0QWREcEs3YjNwemQzRlpj?oc=5",
+      "summary": "Google Says Hackers Stole Code From Gemini Models PYMNTS.com",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
+      "publisher": "PYMNTS.com",
+      "publisher_url": "https://www.pymnts.com",
       "country": "US",
-      "published_at": "2026-12-29T18:11:00Z",
+      "published_at": "2026-12-29T21:04:57Z",
       "lang": "en",
-      "t": "谷歌说黑客偷盗代码来自双双子模型 - WSJ",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "Google Says Hackers 从双子座模型盗取代码 - PYMNTS.com",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
-        "Forth.News",
+        "CBS News",
+        "PYMNTS.com",
         "The Guardian",
-        "The New York Times",
+        "TheDesk.net",
         "WSJ"
       ],
       "articles": [
+        {
+          "title": "Google Says Hackers Stole Code From Gemini Models - PYMNTS.com",
+          "t": "Google Says Hackers 从双子座模型盗取代码 - PYMNTS.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2xRUmlkVFZWd3NHMGhBbXJaWUczVVl3ZGxFUGw3aVN1ZTZ5SUNNUXdiRXJPbnkwbHphak5MdmFqcU9qcnB6Q3p6TWZNZU1CMXJlMnJqcjRqcVZWN2xGbGQtRlpfUjVsVkk5eHhvbWg1bVh4aWhHbDRRQWdzd25yczR6SGExeUx0QWREcEs3YjNwemQzRlpj?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pymnts.com",
+          "published_at": "2026-12-29T21:04:57Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PYMNTS.com"
+        },
+        {
+          "title": "Hacker stole code from 2 of Google's Gemini AI models - CBS News",
+          "t": "Hacker从Google的双子座AI模型2中窃取了代码 - CBS新闻",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5udXpNVEpGN3k1aWtLd29TNkt3OWJKM016SmZNdDV1LTlpZml0TXlyWE9PZmRubHg0eHZvTmE5TG5GWlRKMXpnUW01T3hNUUtMQnRfdl9VTnp2a0JsakZnS3dDSXlGdmJSd3dtVVMzZUtWOG5FWGJYMTBn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cbsnews.com",
+          "published_at": "2026-12-29T20:13:35Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "CBS News"
+        },
+        {
+          "title": "Google says hacker stole source code from Gemini models - TheDesk.net",
+          "t": "Google说黑客从双子座模型中窃取了源代码 - TheDesk.net",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuTE94RmFRZXBjMW5KZnRib2VvUk9FY0ZqWS1FQ1llcWl1ZllGbWViaW1jR01nZGVFTzF0ekNEeGl2dDZTcGlwVTZPcEttMXBQdUtsOGFydkttZTdnUFNjY2lORi1wVzdoOVlWTm5vaHhiaVR2NVdv?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://thedesk.net",
+          "published_at": "2026-12-29T19:30:19Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "TheDesk.net"
+        },
         {
           "title": "Google Says Hackers Stole Code From Two Gemini Models - WSJ",
           "t": "谷歌说黑客偷盗代码来自双双子模型 - WSJ",
@@ -368,12 +405,12 @@
       "id": "2026-12-30-960f735136c60deb0d47",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:01:36Z",
-      "last_ranked_at": "2026-12-29T18:31:29Z",
+      "last_ranked_at": "2026-12-29T21:16:26Z",
       "first_published_at": "2026-12-29T15:15:00Z",
-      "latest_published_at": "2026-12-29T18:11:00Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 9
+      "latest_published_at": "2026-12-29T21:04:57Z",
+      "total_article_count": 8,
+      "total_source_count": 8,
+      "rank": 6
     },
     "2026-12-30-d38f71afe37ae3b628e5": {
       "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Los Angeles Times",
@@ -617,7 +654,7 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T21:01:45Z",
+      "last_ranked_at": "2026-12-29T21:16:26Z",
       "first_published_at": "2026-12-29T17:49:00Z",
       "latest_published_at": "2026-12-29T19:33:20Z",
       "total_article_count": 17,
@@ -723,7 +760,7 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T21:01:45Z",
+      "last_ranked_at": "2026-12-29T21:16:26Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:38:05Z",
       "total_article_count": 6,
@@ -731,27 +768,38 @@
       "rank": 2
     },
     "2026-12-30-676076c81f60f45cef27": {
-      "title": "Google says hacker stole code from two Gemini AI models - The Journal Record",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEtSMVFUYk9QdXhxLXNCaDN1RUYyVnFQOFNoSlNWTGxFRC1vR1JmTF9JTXdORk4xek9oajlOXzV4U2NPSXdacDRTT0NzRXB3WFVLcTZnbWdDdmZ1MlVYZVVQdE5tdWlXYU5CU2lSa0U0YUFMQnNodFV6UzRPeHhqblRjOGZSdVNJNkhpSWQwd0Y?oc=5",
-      "summary": "Google says hacker stole code from two Gemini AI models The Journal Record",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+      "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "The Journal Record",
-      "publisher_url": "https://journalrecord.com",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
       "country": "US",
-      "published_at": "2026-12-29T18:44:04Z",
+      "published_at": "2026-12-29T18:53:10Z",
       "lang": "en",
-      "t": "Google说黑客偷了双子座AI两个模型的代码 - 日记记录",
-      "source_count": 5,
-      "article_count": 5,
+      "t": "Google说黑客在数据破解中偷了两个双子星AI模型的代码 - 路透社",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
-        "Forth.News",
         "Nikkei Asia",
+        "Reuters",
         "The Journal Record",
-        "The New York Times",
         "WINK News"
       ],
       "articles": [
+        {
+          "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+          "t": "Google说黑客在数据破解中偷了两个双子星AI模型的代码 - 路透社",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-29T18:53:10Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        },
         {
           "title": "Google says hacker stole code from two Gemini AI models - The Journal Record",
           "t": "Google说黑客偷了双子座AI两个模型的代码 - 日记记录",
@@ -787,18 +835,6 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WINK News"
-        },
-        {
-          "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-          "t": "Google说黑客在数据破解中偷了两个双子星AI模型的代码 - 路透社",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.reuters.com",
-          "published_at": "2026-12-29T17:09:15Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "Reuters"
         },
         {
           "title": "Google says hacker stole code of two Gemini AI models in data breach - Nikkei Asia",
@@ -840,12 +876,12 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T21:01:45Z",
+      "last_ranked_at": "2026-12-29T21:16:26Z",
       "first_published_at": "2026-12-29T15:53:18Z",
-      "latest_published_at": "2026-12-29T18:44:04Z",
+      "latest_published_at": "2026-12-29T18:53:10Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 6
+      "rank": 11
     },
     "2026-12-30-1bd38b7b35a915876bd9": {
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - AOL.com",
@@ -920,13 +956,13 @@
       "id": "2026-12-30-1bd38b7b35a915876bd9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T20:31:44Z",
-      "last_ranked_at": "2026-12-29T21:01:45Z",
+      "last_ranked_at": "2026-12-29T21:16:26Z",
       "first_published_at": "2026-12-29T17:57:02Z",
       "latest_published_at": "2026-12-29T18:17:02Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 11
+      "rank": 12
     }
   },
-  "updated_at": "2026-12-29T21:01:45Z"
+  "updated_at": "2026-12-29T21:16:26Z"
 }
