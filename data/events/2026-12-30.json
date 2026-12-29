@@ -75,7 +75,7 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-29T20:31:44Z",
+      "last_ranked_at": "2026-12-29T20:46:25Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
@@ -387,8 +387,8 @@
       "published_at": "2026-12-29T19:33:20Z",
       "lang": "en",
       "t": "随着安全恐惧的加剧,",
-      "source_count": 15,
-      "article_count": 15,
+      "source_count": 16,
+      "article_count": 16,
       "sources": [
         "10TV",
         "Bozeman Daily Chronicle",
@@ -399,6 +399,7 @@
         "Los Angeles Times",
         "New Haven Register",
         "Oskaloosa Herald",
+        "spectrumnewsnecn.com",
         "Star Beacon",
         "The Seattle Times",
         "WBOC TV",
@@ -418,6 +419,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - spectrumnewsnecn.com",
+          "t": "随着安全恐惧的加剧,AI顶级公司的领导人定于2月在国会作证-bangnewsnecn.com",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLUh6S0ppd1pwQ2w0NVAyRjNqaUd1REZMeEZ4SE0zWC0wU0lSMUloQ29pQ1dSTWFOOUFOLTFQb1R3NHVyNjFFWllfcmZTdDc1Z2M4YWdxSzhzQVBXdzVnZlVpd2l6OVpnVzhNVFlwTWIzWThZTWZVZlJnWXBJMFRLZm9Eak45ejNiZURjeXFrdzdZZjhvRGhBZlo2ZVVEU2R5bjR4bVFn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://spectrumnewsnecn.com",
+          "published_at": "2026-12-29T19:07:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "spectrumnewsnecn.com"
         },
         {
           "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - kens5.com",
@@ -591,11 +604,11 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-29T20:31:44Z",
+      "last_ranked_at": "2026-12-29T20:46:25Z",
       "first_published_at": "2026-12-29T17:49:00Z",
       "latest_published_at": "2026-12-29T19:33:20Z",
-      "total_article_count": 15,
-      "total_source_count": 15,
+      "total_article_count": 16,
+      "total_source_count": 16,
       "rank": 1
     },
     "2026-12-30-3a50ae6d3d608003ee29": {
@@ -697,7 +710,7 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T20:31:44Z",
+      "last_ranked_at": "2026-12-29T20:46:25Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:38:05Z",
       "total_article_count": 6,
@@ -716,12 +729,13 @@
       "published_at": "2026-12-29T18:44:04Z",
       "lang": "en",
       "t": "Google说黑客偷了双子座AI两个模型的代码 - 日记记录",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "CBS News",
         "Forth.News",
         "Nikkei Asia",
+        "Reuters",
         "The Journal Record",
         "The New York Times",
         "WINK News"
@@ -815,7 +829,7 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-29T20:31:44Z",
+      "last_ranked_at": "2026-12-29T20:46:25Z",
       "first_published_at": "2026-12-29T15:53:18Z",
       "latest_published_at": "2026-12-29T18:44:04Z",
       "total_article_count": 7,
@@ -895,7 +909,7 @@
       "id": "2026-12-30-1bd38b7b35a915876bd9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T20:31:44Z",
-      "last_ranked_at": "2026-12-29T20:31:44Z",
+      "last_ranked_at": "2026-12-29T20:46:25Z",
       "first_published_at": "2026-12-29T17:57:02Z",
       "latest_published_at": "2026-12-29T18:17:02Z",
       "total_article_count": 4,
@@ -903,5 +917,5 @@
       "rank": 11
     }
   },
-  "updated_at": "2026-12-29T20:31:44Z"
+  "updated_at": "2026-12-29T20:46:25Z"
 }
