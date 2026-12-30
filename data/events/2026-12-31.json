@@ -75,7 +75,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-30T18:16:32Z",
+      "last_ranked_at": "2026-12-30T18:31:34Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T15:28:09Z",
       "total_article_count": 4,
@@ -155,7 +155,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-30T18:16:32Z",
+      "last_ranked_at": "2026-12-30T18:31:34Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -222,13 +222,80 @@
       "id": "2026-12-31-989dc02f14a718671ed2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:31:41Z",
-      "last_ranked_at": "2026-12-30T18:16:32Z",
+      "last_ranked_at": "2026-12-30T18:31:34Z",
       "first_published_at": "2026-12-30T12:37:38Z",
       "latest_published_at": "2026-12-30T13:37:37Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-31-34d34f7555f4f6401be5": {
+      "title": "《中华人民共和国反间谍法实施条例》公布，自2027年2月1日起施行 - 观察者网",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jb05vUm5LN3RtRUxpd3ZGTjhrMHUzMzNjTl9WdGNFS1UxZTFub21vVktLNEx1UEgtM3dwY3hCTGRWcW9wY1NVOWd4ME0tTWNQTGhXTUJkdEZGNDNBTWs3a1EwYzc2Zw?oc=5",
+      "summary": "《中华人民共和国反间谍法实施条例》公布，自2027年2月1日起施行 观察者网 《中华人民共和国反间谍法实施条例》公布 自2027年2月1日起施行 央视网 中国细化间谍和危害国安行为认定 纳入AI和无人航空器犯罪 联合早报 受权发布丨中华人民共和国国务院令 第855号 中国新闻网 中国国务院总理李强签署国务院令，公布《反间谍法实施条例》，2027年2月1日起施行 博度新闻",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "观察者网",
+      "publisher_url": "https://www.guancha.cn",
+      "country": "CN",
+      "published_at": "2026-12-30T13:12:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "ThePaper.cn",
+        "央视网",
+        "观察者网"
+      ],
+      "articles": [
+        {
+          "title": "《中华人民共和国反间谍法实施条例》公布，自2027年2月1日起施行 - 观察者网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jb05vUm5LN3RtRUxpd3ZGTjhrMHUzMzNjTl9WdGNFS1UxZTFub21vVktLNEx1UEgtM3dwY3hCTGRWcW9wY1NVOWd4ME0tTWNQTGhXTUJkdEZGNDNBTWs3a1EwYzc2Zw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.guancha.cn",
+          "published_at": "2026-12-30T13:12:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "观察者网"
+        },
+        {
+          "title": "《中华人民共和国反间谍法实施条例》公布 自2027年2月1日起施行 - 央视网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dHhXVHdzRFFuZjFvRFhBczZuY3FYNmVId1F5TktzOWV1Nzc4MnZPdWlJSmkzMEZwOWVyZE8wR2N2a2RCelNmZFFFLVNEeVp5cUxLdk9STTllaUpjY3VEYUY3Q1owd1dadk4xYmxsYnNPUmpFWTJBYg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.cctv.com",
+          "published_at": "2026-12-30T11:49:46Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央视网"
+        },
+        {
+          "title": "《中华人民共和国反间谍法实施条例》公布，2027年2月1日起施行 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TRUpYYThKdWZHZVpwc051SGhfNWlhTHNIX3lTUkpWLThxVHBUbDRfOU54UklQMUhieGphUDJCTXROYnpxbDZ6dE1KZDVhTGw3eHdHWmpiYTNwQl8yTU1Leg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-30T11:45:49Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        }
+      ],
+      "id": "2026-12-31-34d34f7555f4f6401be5",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-30T18:31:34Z",
+      "last_ranked_at": "2026-12-30T18:31:34Z",
+      "first_published_at": "2026-12-30T11:45:49Z",
+      "latest_published_at": "2026-12-30T13:12:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
     }
   },
-  "updated_at": "2026-12-30T18:16:32Z"
+  "updated_at": "2026-12-30T18:31:34Z"
 }
