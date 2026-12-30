@@ -1,8 +1,73 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-30T22:16:21Z",
-  "total": 79042,
+  "updated_at": "2026-12-30T22:31:34Z",
+  "total": 79054,
   "items": [
+    {
+      "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
+      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-30T22:30:05Z",
+      "lang": "en",
+      "t": "Nick Park, Shirley Ballas和Lando Norris 领衔新年荣誉名单"
+    },
+    {
+      "title": "A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUJmZEl4bzZNUE5rbDByUXRMREdvZS1mc3ZzelprRGpWQWpqVDFFRzZrV2YyOXU0UkcwWUZHd0cxLTB2TTlHXzJhOTNqMDRjSmFfcFdZQUVFTUppbDdONFlTd3hlUjBjNG1LOW5QeXBzN3VqQ2Q4VmprZ2ZOZkFuTmFTZw?oc=5",
+      "summary": "A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns The New York Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "country": "US",
+      "published_at": "2026-12-30T22:22:51Z",
+      "lang": "en",
+      "t": "A.I. 企业广泛使用的威胁加密标准,N.S.A.Warns-纽约时报"
+    },
+    {
+      "title": "Orlando Health confirms AI-driven hack tied to Artex tool, nears full EHR restoration - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3pYd0JtUThZdFl6Rk9wOVlVdk1mN2tEa1NiXzh2akpYOXA3clZxREIxM2dRcGFfWVpYT0NyWGU0NFRTaGFiQld6NzZ6ZEc0b2lzdExSZEtrVE1zMnpwSWlQOVRyZ0QyNmFHMEt2YzgzVE9mLXZYTFZKUUF4X2ZyV2h4OGx6czEtUWpTcU9DY3pWR3BoRnUyd1JTRHUzTkZhRDNF?oc=5",
+      "summary": "Orlando Health confirms AI-driven hack tied to Artex tool, nears full EHR restoration CEO Economy",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "CEO Economy",
+      "publisher_url": "https://ceoeconomy.com",
+      "country": "US",
+      "published_at": "2026-12-30T22:12:22Z",
+      "lang": "en",
+      "t": "Orlando Health确认AI驱动的黑客与Artex工具捆绑,接近完全EHR修复 - CEO Economy"
+    },
+    {
+      "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+      "summary": "Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the route Federal legislation aimed at recognizing and preserving Route 66 – one of America’s most enduring roadways – has finally cros",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-30T22:11:39Z",
+      "lang": "en",
+      "t": "美国寓言的66号公路今年突破100个,"
+    },
+    {
+      "title": "俄国防部宣布新年期间特别军事行动全线临时停火 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SdEhGc0RJend3VVhUbDJKTWF1Tk1mdU9UTVNXcjZXejFFWThKeFhzUzU0dG9xUzJzUkVwbXVONk9yRjRTWE9EV2FuUjJ3b0g2YURBQUcwUG9XaVFmamtWMVlHY2lsaWc3NHIwR3R4a3RoMlZ0dThKQUk1bnZsV3M?oc=5",
+      "summary": "俄国防部宣布新年期间特别军事行动全线临时停火 新华网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-30T22:10:11Z",
+      "lang": "zh"
+    },
     {
       "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions - PYMNTS.com",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG5jOFA1SEVZX2FkeWhsNnRKVmN6MWlQZ1A1ejNraEJOa1lvU3ZYWmRMLUhSWVh0NTl0OGdJWUhIWjJGdi1pdjdtWWY3QkpZekpsMmhVaDR2VlNZQzQxQUp5T2M4a2lKa00yR21GZ0pwVzlkNVJLYlZIRlBiNjRtS3RqaWlFb2RURUgzMDZNdkpleGZpMnJxY013SS1HMlYyM2wwVTZVbi1IOUg0MnUwNXRwSmVQb3lTTlUySw?oc=5",
@@ -199,6 +264,19 @@
       "t": "加利福尼亚州强风暴雨、洪水泛滥街道和潜水车辆"
     },
     {
+      "title": "NYダウ、続落し493ドル安 半導体・大型ハイテクの一角に売り - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wOTNTV3FXTHpHYXdlakRjQnV6N1BsSDA5YmxKb29qUWtZbWJ2cjRXaHZmSTAwb2R0ZnN5cjdBcmhmQzNpQjluVmxRaV9aNzRLLTRkdHNzblNROS1uSUwwd1N0dnZNQ3dTek9uZg?oc=5",
+      "summary": "NYダウ、続落し493ドル安 半導体・大型ハイテクの一角に売り 日本経済新聞 （朝）米国市場は3指数揃って下落 ハイテク株を中心として市場全体で売り優勢の展開 マネクリ ダウ、ナスダックとも下げに転じる 午後にＦＯＭＣ議事録＝米国株序盤 株探 ＮＹ株４９３ドル安、節目の５万ドル割れ 沖縄タイムス社 ＮＹダウ３日続落、４９３ドル安の４万９９６２ドル…ＦＲＢの追加利上げ警戒で幅広い売り（読売新聞オンライン） Yahoo!ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "日本経済新聞",
+      "publisher_url": "https://www.nikkei.com",
+      "country": "JP",
+      "published_at": "2026-12-30T21:30:13Z",
+      "lang": "ja",
+      "t": "NY Daw,493美元,出售给半导体和大型高技术公司的一个角。"
+    },
+    {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXJ0RFFSMllFb0pyQW81dmRfbmxuc1dyWExqVUw1ckVWZ085NGZ5RkxDaC1CTGNPcFBlTEFuRWJEMGUxbTZHa1laRExtZklHWG9WTlp2eDE5cXBpS3BLVFNsQmc1MHJ5T1oydXN3eTlCNlM1MUxYU29SeUxNTURxV2pxc2VpaVNubTU2WVRJMkV0M19HVUNTUGNuYk9EVjk4dlRXRjBlYW15U1ZUUmtOTkoxM2Z0NWhtbzZzb3A1S2JjNzg0bUhIdQ?oc=5",
       "summary": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims WSPA 7News",
@@ -277,6 +355,19 @@
       "t": "跑道租户纪念碑 机器人政策游说宣传 - 立法 1"
     },
     {
+      "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India - Cricinfo",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZVY2TEJrUEhTMFBIN0VVcmR4aVJ1VkdoREV0TVJyR2UtbmdiMlhVSk9BaVRVbnpWV0hiQnF2WXJPdDh3UWZ5Q0x0MDR1X3BGcHBPVkt6Z2wzSlR4SWNoT3ZCQUtWZ3gtbDNweWJkWVhIeUN3NEdTVVhmWnkzcDVwcDhkTnJvZEFHTk5CMWJvU0U1N3EtaVI4N1doYWpxRTZkenI5ZmpKMEVCT05BOFpicF9vZVpHRFlnSmN1WFlFQ1FuRVFCSmNPZGd5QnREanlrcVB3ckdn?oc=5",
+      "summary": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India Cricinfo Ball by Ball Commentary & Live Score - SA-W vs IND-W, 3rd T20I Cricinfo Tryon five-for, Kapp 71 end India's 12-match winning run Cricbuzz South Africa Women vs India Women at Potchefstroom, 3rd T2",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Cricinfo",
+      "publisher_url": "https://www.cricinfo.com",
+      "country": "IN",
+      "published_at": "2026-12-30T21:17:36Z",
+      "lang": "en",
+      "t": "Sekhukhune、Wolvaardt和Luus带领SA赢得了对印度的胜诉-Cricinfo"
+    },
+    {
       "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine - tagesschau.de",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4enBnM3RGN3F4OHEwU2lOZEVCQVFuTG1sM2xwSFdhR3pQWGU5Rng3X1dUT0pJSVltMjkzWVFVQWhaYm8wcWpIVkVDVTVRUDFnSlVvQ2J1Mk41a3YySEhxT1hqRHZ4ZGg3RUhBZzJxUk92VWpfa0dZ?oc=5",
       "summary": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine tagesschau.de Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt SZ.de Russen fliegen massive Angriffe: Mehr als 200 ukrainische Bergleute in Sicherheit n-tv.de Russische Luftangriffe auf die Ukraine: In ei",
@@ -314,6 +405,19 @@
       "published_at": "2026-12-30T21:15:01Z",
       "lang": "en",
       "t": "Nvidia vs. SpaceX:这里有更好的人工智能(AI)股票,现在用1000美元购买——Motley傻瓜"
+    },
+    {
+      "title": "Zur Galerie Royale Looks 2026: Die Top-28-Outfits des Jahres von Kate, Letizia, Charlène + Co. - GALA.de",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOGdKUDJ1ZHlYOEQtUFdrRU5oZGxvUnROa3Z5b3FKeW1ncGpaQ2dmUHE3d2VLdUFuN2tmRkhqNFFDV1RRbTZSR3c4T29JSmJwdVBlbGdsSFUtR2J0dVNhZEtDRHZ3RWw0am53cFByak5jV2RhNGJRTWFuWGprcEVKcnMxZUZoczdxdDNHMTZtZ1JST2plUW9BbDVKM2huSUNQcDlweENfSE50YU9pX2ktNWkzTWE2Z1JUYkVabjNWTnJOZjhNZ1JmejliWXJmTjV4SFhtSmV6dFI2RjN1Qjdsc2gtekpmOVZVcUE?oc=5",
+      "summary": "Zur Galerie Royale Looks 2026: Die Top-28-Outfits des Jahres von Kate, Letizia, Charlène + Co. GALA.de Prinzessin Kate: Das sind ihre zehn schönsten Outfits 2026 STERN.de Sportlich, elegant & glamourös: Kates schönste Looks des Jahres BUNTE.de Prinzessin Kate: Von Wander-Outfit b",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "GALA.de",
+      "publisher_url": "https://www.gala.de",
+      "country": "DE",
+      "published_at": "2026-12-30T21:11:24Z",
+      "lang": "de",
+      "t": "Gallery Royale Looks 2026: The Top 28 Outfit of the Year by Kate, Letizia, Charlène + Co. - GALA.de (英语)."
     },
     {
       "title": "AI Is Reshaping In-House Practices: These Top Stories Examine How - Law.com",
@@ -541,6 +645,18 @@
       "published_at": "2026-12-30T20:50:40Z",
       "lang": "en",
       "t": "新年获奖者"
+    },
+    {
+      "title": "冬春季需重点关注五项灾害性天气 厄尔尼诺影响显著 - 中华网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JZGtiWFNxVWZrRmYxdlZubXNPU21US3doblNQczhGR2tBczZsb1AzSzRtZExDM29USm5tZ1lBQUswdkV5d2VXWmJabGdvbVBmOGowdzY5blI1WjVYRDhuei1LejlwT2JYMU9VUDVNRUY?oc=5",
+      "summary": "冬春季需重点关注五项灾害性天气 厄尔尼诺影响显著 中华网 冬闲不闲！江西多措并举应对超强厄尔尼诺 凤凰网江西 【粮食大事】中国粮食扛得住超强厄尔尼诺冲击 中国经济网 追踪 | 峰值持续！史上最强！衰减预判→ ThePaper.cn 青观气象｜国家气候中心：厄尔尼诺峰值状态预计持续至明年1月，“气温偏高不一定是暖冬” 中国青年网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华网",
+      "publisher_url": "https://news.china.com",
+      "country": "CN",
+      "published_at": "2026-12-30T20:49:49Z",
+      "lang": "zh"
     },
     {
       "title": "Google Helps Japan’s JCB Embrace Agentic Commerce - PYMNTS.com",
@@ -947,6 +1063,19 @@
       "published_at": "2026-12-30T20:00:00Z",
       "lang": "ja",
       "t": "Misse, Leco历史上的前4次,仍留在2026年的娱乐圈里——Nikkei"
+    },
+    {
+      "title": "「私的訓練」陸自ＯＢが違法発砲か、散弾銃でシカ撃った疑い…現役隊員が私物持参 - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EcE5wTy10SmtuclBaSE1mYU1oREh5QklZTU13ZmVENndfS2VQRjc3NWJzdUtMaFN5MUgyOFgzcE1SSkozS2tpNGlkTzNFNFpLU1R0S1N3b21vQWwybS1lNHJUbjNKcEttajNiMlVSRlV5QQ?oc=5",
+      "summary": "「私的訓練」陸自ＯＢが違法発砲か、散弾銃でシカ撃った疑い…現役隊員が私物持参 読売新聞 「私的訓練」陸自ＯＢが違法発砲か、散弾銃でシカ撃った疑い…現役隊員が私物持参（読売新聞オンライン） Yahoo!ニュース 陸自3尉死亡事件、現場の衛生科隊員 「いじめやリンチのよう」 日本経済新聞 有志の松本市議が陸自松本駐屯地に申し入れ 説明責任求め要請書提出 中日新聞Web “私的訓練”で隊員死亡 小泉大臣の答弁と初期報告に食い違い どこで「イベント」になった？ テレ朝NEWS",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "読売新聞",
+      "publisher_url": "https://www.yomiuri.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T20:00:00Z",
+      "lang": "ja",
+      "t": "\"私人训练\" 土地的OB是非法的,或者怀疑它是被散射枪射杀的. 现任军官带来了私事——Yomiuri Shimbun"
     },
     {
       "title": "In Lebanon’s capital, one crisis bleeds into the next",
@@ -3178,6 +3307,19 @@
       "published_at": "2026-12-30T17:07:04Z",
       "lang": "en",
       "t": "对等对等网络(OTC:PTOP)与大型全球贸易展出技术公司执行官进行初步讨论,Unveils Agressive Four-Pillar Growth 战略2027年-底特律新闻"
+    },
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026 - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTkI0bTg1Q2hEVGs1b1pLWlpULWRzdmFYWllPVnJMdHZIVFJxUFFhUEtNOUdsQTRhNVNxT1UzcDZrMWlNekJNc1V1N1pkT2FWUHkwa0l1Vy1HQW5MVHRRSmZoQlRrYzJibWFobktEU3VPcmRnV0U5ZUFSWXdxWFNuYmJocXMwZUFLZzR5eg?oc=5",
+      "summary": "The worst hacks, breaches, and cyberattacks of 2026 TechCrunch The year when AI's promise collided with digital security's worst fears Business Standard How nations were hacked in 2026 The Hindu Cybercrime in 2026: An Industry That Keeps Breaking Records Security Affairs 2026 dat",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "TechCrunch",
+      "publisher_url": "https://techcrunch.com",
+      "country": "IN",
+      "published_at": "2026-12-30T17:05:00Z",
+      "lang": "en",
+      "t": "2026年最糟糕的黑客入侵,破坏和网络攻击——TechCrunch"
     },
     {
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -39291,6 +39433,18 @@
       "country": "CN",
       "published_at": "2026-12-29T13:59:43Z",
       "lang": "zh"
+    },
+    {
+      "title": "23 killed as heavy snowfall disrupts life in J&K, Himachal Pradesh - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY3J5NGR6cGhaSk0tOUE4ek9XSjZCQ2pmNHlzUHBIMXFXb3Z5LUQwWkUwVGNxVVpWdlVmSi1FZVFhcncydU9KY280S2xBT2tTWEh2M1dJZUtGbmgwTDRFVmpfUEp1d3NfSzZwLU1JVjdSQ3RMTW50Umc3ZS1jM0xIZ0NDdlI1NDc1LW5lRTQzOXdDRmFSb0hXeTRyRTBBaWVzdmdDYnNuWURnVDRhQl9NUGZRdUp4NTlqNFJieTVwc0oyMWZOTDg3Z9IBzwFBVV95cUxObHdUa3N6VmFjWVhVRmcwbnZnOTZJY1hLSWJKeERqNTl4NGVDc2FZVGdUU25CaVRpaGNfTVprRjdDVXdMUUpCX29QY1ZWUDJhZTYxVWxXdEdmNVpOSlJjeGVYRU5mTEM4UjItTTA3U1Y1VWozRXZ2YmpuTE9WU0tMekxWTFBneGhRRGhrbUd2OXR4ZVB2V0ViYWZGY2hoRUUxWkd1NUEtcFJGNkFWMU41cTdBRjJ3dUx1QTY5MlFDM3N3OVlYbFlnZS1uTi1EbDQ?oc=5",
+      "summary": "23 killed as heavy snowfall disrupts life in J&K, Himachal Pradesh The Indian Express Death toll in avalanches in J&K, Ladakh touches 23, three others missing The Hindu Srinagar Airport suspends night flight operations after snowfall; five flights cancelled Telegraph India Snowfa",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "The Indian Express",
+      "publisher_url": "https://indianexpress.com",
+      "country": "IN",
+      "published_at": "2026-12-29T13:58:09Z",
+      "lang": "en"
     },
     {
       "title": "Meta Quest statt PS VR2: Open-Source-Projekt streamt VR-Spiele drahtlos von PS5 - heise online",
