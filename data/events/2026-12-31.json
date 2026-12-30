@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-30T20:16:37Z",
+      "last_ranked_at": "2026-12-30T20:31:49Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,12 +168,12 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-30T20:16:37Z",
+      "last_ranked_at": "2026-12-30T20:31:49Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-31-989dc02f14a718671ed2": {
       "title": "民调：六成美国民众反对美国升级对古巴军事行动 - 新华网客户端",
@@ -235,7 +235,7 @@
       "id": "2026-12-31-989dc02f14a718671ed2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:31:41Z",
-      "last_ranked_at": "2026-12-30T20:16:37Z",
+      "last_ranked_at": "2026-12-30T20:31:49Z",
       "first_published_at": "2026-12-30T12:37:38Z",
       "latest_published_at": "2026-12-30T13:37:37Z",
       "total_article_count": 3,
@@ -302,7 +302,7 @@
       "id": "2026-12-31-34d34f7555f4f6401be5",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T18:31:34Z",
-      "last_ranked_at": "2026-12-30T20:16:37Z",
+      "last_ranked_at": "2026-12-30T20:31:49Z",
       "first_published_at": "2026-12-30T11:45:49Z",
       "latest_published_at": "2026-12-30T13:12:00Z",
       "total_article_count": 3,
@@ -310,25 +310,38 @@
       "rank": 20
     },
     "2026-12-31-6eefe57b628bfcc6a127": {
-      "title": "Big Tech CEOs will testify before House in February on artificial intelligence - 1430wcmy.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGRUUzNJNWt5OHgwX0pPelJXTFlyVkxSbkJSWmdyYWxZeHR0OEZNaDFYdFgtLWxYZ09qcldGOEZ4X0RGYlJ0VGRDdmNNLTBVUFVGYVpXblU5cXRhdTd1dk52VGt4dGRTd2hfYUxsRHYtVk1wNk44aUg1QW9IWjU4WG11cjk3aHVldGMxaE8yYUlpZ1NfYjFZMms3T25vWlFXVHB3MEZBZ3hORmhYYlp5dw?oc=5",
-      "summary": "Big Tech CEOs will testify before House in February on artificial intelligence 1430wcmy.com",
+      "title": "Big Tech CEOs will testify before House in February on artificial intelligence - weisradio.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWm4yVV80VjlZYjlyWXdnZEg0alMtWXk2SC1uYWdqMllhVnJadElMUW1selBneUtGUTZpOWRaUzhRS3dnOGwwOFVPTjVBRkRLb1RvTHl3Z2pVaEtPcUo3WjJRaWFadGpFb0pCanU4THJiSW5VSHllS3NZMXo4SEhkQi0wRVdmemkyV1doZ0xMTDZPTnI3a0wyOEVtU2hiQmQ4Zk5tNlI5YzNlcUMzZHNfS3Zn?oc=5",
+      "summary": "Big Tech CEOs will testify before House in February on artificial intelligence weisradio.com",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "1430wcmy.com",
-      "publisher_url": "https://1430wcmy.com",
+      "publisher": "weisradio.com",
+      "publisher_url": "https://weisradio.com",
       "country": "US",
-      "published_at": "2026-12-30T19:29:35Z",
+      "published_at": "2026-12-30T19:47:32Z",
       "lang": "en",
-      "t": "Big Tech CEO将于2月在House就人工智能作证 - 1430wcmy.com.",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "大科技CEO将于2月在豪斯出庭作证人工智能 - weisradio.com.",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "1430wcmy.com",
         "Source ONE News",
+        "weisradio.com",
         "Yahoo"
       ],
       "articles": [
+        {
+          "title": "Big Tech CEOs will testify before House in February on artificial intelligence - weisradio.com",
+          "t": "大科技CEO将于2月在豪斯出庭作证人工智能 - weisradio.com.",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWm4yVV80VjlZYjlyWXdnZEg0alMtWXk2SC1uYWdqMllhVnJadElMUW1selBneUtGUTZpOWRaUzhRS3dnOGwwOFVPTjVBRkRLb1RvTHl3Z2pVaEtPcUo3WjJRaWFadGpFb0pCanU4THJiSW5VSHllS3NZMXo4SEhkQi0wRVdmemkyV1doZ0xMTDZPTnI3a0wyOEVtU2hiQmQ4Zk5tNlI5YzNlcUMzZHNfS3Zn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://weisradio.com",
+          "published_at": "2026-12-30T19:47:32Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "weisradio.com"
+        },
         {
           "title": "Big Tech CEOs will testify before House in February on artificial intelligence - 1430wcmy.com",
           "t": "Big Tech CEO将于2月在House就人工智能作证 - 1430wcmy.com.",
@@ -369,13 +382,13 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-30T20:16:37Z",
+      "last_ranked_at": "2026-12-30T20:31:49Z",
       "first_published_at": "2026-12-30T17:30:32Z",
-      "latest_published_at": "2026-12-30T19:29:35Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 18
+      "latest_published_at": "2026-12-30T19:47:32Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 14
     }
   },
-  "updated_at": "2026-12-30T20:16:37Z"
+  "updated_at": "2026-12-30T20:31:49Z"
 }
