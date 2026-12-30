@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-30T22:46:26Z",
+      "last_ranked_at": "2026-12-30T23:01:44Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,12 +168,12 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-30T22:46:26Z",
+      "last_ranked_at": "2026-12-30T23:01:44Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     "2026-12-31-989dc02f14a718671ed2": {
       "title": "民调：六成美国民众反对美国升级对古巴军事行动 - 新华网客户端",
@@ -235,7 +235,7 @@
       "id": "2026-12-31-989dc02f14a718671ed2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:31:41Z",
-      "last_ranked_at": "2026-12-30T21:46:29Z",
+      "last_ranked_at": "2026-12-30T23:01:44Z",
       "first_published_at": "2026-12-30T12:37:38Z",
       "latest_published_at": "2026-12-30T13:37:37Z",
       "total_article_count": 3,
@@ -408,12 +408,12 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-30T22:46:26Z",
+      "last_ranked_at": "2026-12-30T23:01:44Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-30T19:47:32Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 5
     },
     "2026-12-31-3d422badf1b2e14412f2": {
       "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
@@ -475,12 +475,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-30T22:46:26Z",
+      "last_ranked_at": "2026-12-30T23:01:44Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-31-09ca482fcd48b6a25569": {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News",
@@ -555,7 +555,7 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-30T22:46:26Z",
+      "last_ranked_at": "2026-12-30T23:01:44Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-30T21:26:34Z",
       "total_article_count": 4,
@@ -574,9 +574,10 @@
       "published_at": "2026-12-30T20:57:27Z",
       "lang": "en",
       "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "KATV",
         "kmph.com",
         "KOKI FOX 23",
         "WGME",
@@ -608,6 +609,18 @@
           "publisher": "KOKI FOX 23"
         },
         {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - KATV",
+          "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KATV",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWW9jaVpxM0pEY2pvbHNiWjNUV1VzQ1RMbE5sRWtNTnViZmxXR2NyS1o5Z1FVQzFkUjZnQ00yMDlRdldLSzJiTWtXVl9IX0NTQU4zM3V5N2tiUFVtcUhMZ19jZDA3TVdoQWY1dVlzZjBGcm41b0c3ZFJNMlZzUUROcTNVRFpWNWYwYzFTZWl3QzFkcFBYdFJxd3ZZc01seFUxaG1hVnowby13SUxmbmpKTFVYYTdGdENPR3IzenQ3bEpmVGZaeUs0Z0FjT2dYLU9nTmcyZg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://katv.com",
+          "published_at": "2026-12-30T20:54:50Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KATV"
+        },
+        {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - WGME",
           "t": "Google说,在圣诞节那天, 模型的AI代码被黑客窃取 - WGME",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakxOLWUxZF9YVlpnX2s3NFYwWHFDdWRpVlptakkyRV9hR01vdjZtWGpRUHlYcmxhY1d6dnFScWRTN1NoREZuNjA4UHl6Ymhoa1B2UXJTV09GT2xwNXNtdVZqSVg2N1ZjYktwX2o0MnAwTUh3YUh6V1FBSWlHcnpqdndSSEZnaVpBXzk3NHhTUmx5dTFVeW1CQkNxVGxQM3lUeGZqUldzQ0kzV2JnbTlBeEx1dXRaNDBHcEFqU2hpMUU3ajlodmZldEVNNWRpNUpjejlEZA?oc=5",
@@ -635,12 +648,12 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-30T22:46:26Z",
+      "last_ranked_at": "2026-12-30T23:01:44Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-30T20:57:27Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 14
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 6
     },
     "2026-12-31-2d4025550b535a84a504": {
       "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
@@ -715,13 +728,13 @@
       "id": "2026-12-31-2d4025550b535a84a504",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-30T22:46:26Z",
+      "last_ranked_at": "2026-12-30T23:01:44Z",
       "first_published_at": "2026-12-30T13:56:04Z",
       "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     }
   },
-  "updated_at": "2026-12-30T22:46:26Z"
+  "updated_at": "2026-12-30T23:01:44Z"
 }
