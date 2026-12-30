@@ -2093,10 +2093,9 @@
       "published_at": "2026-12-29T19:19:30Z",
       "lang": "zh",
       "t": "",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
-        "IT之家",
         "东方财富",
         "中国青年网",
         "国际金融报",
@@ -2167,12 +2166,12 @@
       "id": "2026-12-29-d312a25e4b46eaaa6bb2",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T10:31:51Z",
-      "last_ranked_at": "2026-12-30T07:46:24Z",
+      "last_ranked_at": "2026-12-30T08:01:52Z",
       "first_published_at": "2026-12-29T07:57:39Z",
       "latest_published_at": "2026-12-29T19:19:30Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 15
     },
     "2026-12-29-7e40ece1d0bb9059b09f": {
       "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know - WSYR",
@@ -2394,12 +2393,12 @@
       "id": "2026-12-29-3cf62669cccb1e7c6517",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-30T07:46:24Z",
+      "last_ranked_at": "2026-12-30T08:01:52Z",
       "first_published_at": "2026-12-29T10:10:02Z",
       "latest_published_at": "2026-12-29T10:37:40Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 12
     },
     "2026-12-29-e6a1a38beb8df81eedf3": {
       "title": "中央军委表彰全军军事训练先进单位和先进个人 - ThePaper.cn",
@@ -2500,7 +2499,7 @@
       "id": "2026-12-29-e6a1a38beb8df81eedf3",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-30T07:46:24Z",
+      "last_ranked_at": "2026-12-30T08:01:52Z",
       "first_published_at": "2026-12-29T10:00:15Z",
       "latest_published_at": "2026-12-29T10:25:17Z",
       "total_article_count": 6,
@@ -2824,7 +2823,7 @@
       "id": "2026-12-29-adda5acee0390da214e1",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T13:31:34Z",
-      "last_ranked_at": "2026-12-30T07:46:24Z",
+      "last_ranked_at": "2026-12-30T08:01:52Z",
       "first_published_at": "2026-12-29T11:34:04Z",
       "latest_published_at": "2026-12-29T11:50:04Z",
       "total_article_count": 6,
@@ -3101,7 +3100,7 @@
       "id": "2026-12-29-360e78c6bee33dd1ce5b",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T15:16:30Z",
-      "last_ranked_at": "2026-12-30T07:46:24Z",
+      "last_ranked_at": "2026-12-30T08:01:52Z",
       "first_published_at": "2026-12-29T11:29:25Z",
       "latest_published_at": "2026-12-30T01:27:04Z",
       "total_article_count": 9,
@@ -3109,5 +3108,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2026-12-30T07:46:24Z"
+  "updated_at": "2026-12-30T08:01:52Z"
 }
