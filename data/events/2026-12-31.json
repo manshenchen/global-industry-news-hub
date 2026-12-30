@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-30T20:31:49Z",
+      "last_ranked_at": "2026-12-30T20:46:25Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,7 +168,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-30T20:31:49Z",
+      "last_ranked_at": "2026-12-30T20:46:25Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -235,12 +235,12 @@
       "id": "2026-12-31-989dc02f14a718671ed2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:31:41Z",
-      "last_ranked_at": "2026-12-30T20:31:49Z",
+      "last_ranked_at": "2026-12-30T20:46:25Z",
       "first_published_at": "2026-12-30T12:37:38Z",
       "latest_published_at": "2026-12-30T13:37:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-31-34d34f7555f4f6401be5": {
       "title": "《中华人民共和国反间谍法实施条例》公布，自2027年2月1日起施行 - 观察者网",
@@ -382,13 +382,80 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-30T20:31:49Z",
+      "last_ranked_at": "2026-12-30T20:46:25Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-30T19:47:32Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 14
+    },
+    "2026-12-31-3d422badf1b2e14412f2": {
+      "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGZnUE8zVEsyTW8tVGlwUUFnVjRaVnRINXR1a0psMHdpR19ZMTBweElwRm90cTFLSjFVdDJ3Uk4xSko1RFl0UlFLZ2xuQXREdUFlSXkzcGVxaU00RllNRUd5MHVzZnJXWkpLUXRXM0VIcnBrd3pOaVBlSTlNdDNRazVnc0FieDA3cldfSnRydkp0ZlM4ZGRoSlFJZ2tESDRDSGZmd2tn?oc=5",
+      "summary": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever Nasdaq",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Nasdaq",
+      "publisher_url": "https://www.nasdaq.com",
+      "country": "US",
+      "published_at": "2026-12-30T18:07:00Z",
+      "lang": "en",
+      "t": "在拉力赛之后,我会买下人工智能的股票 永远保持它 - Nasdaq",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Longbridge",
+        "Nasdaq",
+        "The Motley Fool"
+      ],
+      "articles": [
+        {
+          "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
+          "t": "在拉力赛之后,我会买下人工智能的股票 永远保持它 - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGZnUE8zVEsyTW8tVGlwUUFnVjRaVnRINXR1a0psMHdpR19ZMTBweElwRm90cTFLSjFVdDJ3Uk4xSko1RFl0UlFLZ2xuQXREdUFlSXkzcGVxaU00RllNRUd5MHVzZnJXWkpLUXRXM0VIcnBrd3pOaVBlSTlNdDNRazVnc0FieDA3cldfSnRydkp0ZlM4ZGRoSlFJZ2tESDRDSGZmd2tn?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.nasdaq.com",
+          "published_at": "2026-12-30T18:07:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Longbridge",
+          "t": "在拉力赛之后 我会买下人工智能的股票 永远保持它 - 长桥",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FY2trNnBWYmpHQzVCa3RRTHIyVVlnMUVGSmZnVDB0WkJaT0k3cTRBNjFmY0REVXdOakVCNk1XR0pOYnBpei1HSmFsSUlndXFMNUE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://longbridge.com",
+          "published_at": "2026-12-30T17:55:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Longbridge"
+        },
+        {
+          "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - The Motley Fool",
+          "t": "在拉力赛之后,我会买这个人工智能(AI)的股票 并永远保持它 - Motley傻瓜",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORkp0Z015Vl9pOXJQR1ZPS3poaVg4aXl0MTFOeHhpd29VRDFKbElXNXlJcGtVdE9xa3ZNcS1MX3JJYlFQTFVnWVliQTFjZnNGNjZzeDdyZERiLUs5RVRmeDJDdUNwaDFmN0tLS2JpSEcyWmlqWUUzWXhyVV9fZDJoX2dmV1hlSFhIQjJTcWtWQU5iUGplTEo3WWhoQ3BiVVoxb25ZVHRNWUcxUGg5c2IyemtQVmdYdXA4WTNlSjJFcDg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.fool.com",
+          "published_at": "2026-12-30T17:47:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "id": "2026-12-31-3d422badf1b2e14412f2",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-30T20:46:25Z",
+      "last_ranked_at": "2026-12-30T20:46:25Z",
+      "first_published_at": "2026-12-30T17:47:22Z",
+      "latest_published_at": "2026-12-30T18:07:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-30T20:31:49Z"
+  "updated_at": "2026-12-30T20:46:25Z"
 }
