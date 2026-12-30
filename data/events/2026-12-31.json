@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-30T23:31:34Z",
+      "last_ranked_at": "2026-12-30T23:46:34Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,7 +168,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-30T23:31:34Z",
+      "last_ranked_at": "2026-12-30T23:46:34Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -321,10 +321,11 @@
       "published_at": "2026-12-30T19:47:32Z",
       "lang": "en",
       "t": "大科技CEO将于2月在豪斯出庭作证人工智能 - weisradio.com.",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "1430wcmy.com",
+        "ABC News - Breaking News, Latest News and Videos",
         "Everett Post",
         "Source ONE News",
         "weisradio.com",
@@ -369,6 +370,18 @@
           "publisher": "Everett Post"
         },
         {
+          "title": "Big Tech CEOs will testify before House in February on artificial intelligence - ABC News - Breaking News, Latest News and Videos",
+          "t": "Big Tech CEO将于2月在House就人工智能作证 - ABC新闻 - 突破新闻,最新新闻和视频",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObExwNlY5LXdoOXI0dk9HVWRIUFFWVXh6VkxkRHBsbGlqNG5QeHdQODBXcWI5X0lGWFRzQm4tYnQ5MURGdFlkdUJ1TFdDczk3N2lLOWFRUFFIX216Y3V1eTJVcVBfRDN2SGpOTlpZUmhWWE9QTlA0OGVudm5TYTFxNk9DWjR5dl8wN2V0SzBWODBEN28yLU9kUXhQcDNlRDZLQmdIOE5zdndmbXBn0gGyAUFVX3lxTE1HdzBWbzl6STYzNmJJQTZnaFpuMi1DMkFsd3JjbXkySWxlbVlqemUtR2tWQ2Y2RzlxTDh0NEZuQU9Fc21QY1N0cXY4RFZnYjZHdV9KYVhJRlVsTWpObVphQmZBNUMyOVFRcTRIcFEwWV92OWF2dmJmcjZyM09Ta2xPVHhqM29QNGpveDNiYUh0em5WU0N2ZWJQZ3NUZHNHTzgzdzJTQUNGUE43aXhEVDh4NXc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-30T17:43:59Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
           "title": "Big Tech CEOs will testify before House in February on artificial intelligence - Yahoo",
           "t": "大科技首席执行官将于2月在豪斯作证 关于人工智能 - 雅虎",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2NrWEgzVlJRclhRWTlIWENIX2ZyakExZkduWXVyOVBIQmNSME9RVC1uVTRUdUxVYzl3TTQxUkVEMlhoN1dIcTAxa1RzUnpaUDJvX3FVSkVSU285MkxWWktZcFU5MVB4elZmRS1HcHdrVEt3bnp4TklPemE3cGlBekpfeEJzNk90UkwzYld5V3M?oc=5",
@@ -408,12 +421,12 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-30T23:31:34Z",
+      "last_ranked_at": "2026-12-30T23:46:34Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-30T19:47:32Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 6
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 4
     },
     "2026-12-31-3d422badf1b2e14412f2": {
       "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
@@ -475,7 +488,7 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-30T23:31:34Z",
+      "last_ranked_at": "2026-12-30T23:46:34Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:00Z",
       "total_article_count": 3,
@@ -555,7 +568,7 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-30T23:31:34Z",
+      "last_ranked_at": "2026-12-30T23:46:34Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-30T21:26:34Z",
       "total_article_count": 4,
@@ -563,22 +576,22 @@
       "rank": 13
     },
     "2026-12-31-78ca52130ff036eb2859": {
-      "title": "Google says AI code for models was stolen by hacker on Christmas Day - kmph.com",
+      "title": "Google says AI code for models was stolen by hacker on Christmas Day - KMPH Fox 26",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW5WemFKbXU2cGdVTjFxVFYta3RZNFBfTDBGLTllckVSbXhEMzdBbmtmRDZVVUJ0TUE0aEQ3NXNLZ195RmhObE1fUU9NdVVqMlJaZVlxbUViU2Z3eXI5UFRTRktDOHF6WmV4YjRQREZxYWxtRmpkUGdpeTkxZnROaktZdzFZTVhWblZCTDZRR1hwam9mVjViMzJzN0JnLThRQUI4V1p1aVpLYkJhdFpxVUVwMUFkampHa2RFbFhpQmxXbUhCcXRURU1lSkd2UnFhNjdpRQ?oc=5",
-      "summary": "Google says AI code for models was stolen by hacker on Christmas Day kmph.com",
+      "summary": "Google says AI code for models was stolen by hacker on Christmas Day KMPH Fox 26",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "kmph.com",
+      "publisher": "KMPH Fox 26",
       "publisher_url": "https://kmph.com",
       "country": "US",
       "published_at": "2026-12-30T20:57:27Z",
       "lang": "en",
-      "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
+      "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KMPH Fox 26",
       "source_count": 6,
       "article_count": 6,
       "sources": [
         "KATV",
-        "kmph.com",
+        "KMPH Fox 26",
         "KOKI FOX 23",
         "WCIV",
         "WGME",
@@ -586,8 +599,8 @@
       ],
       "articles": [
         {
-          "title": "Google says AI code for models was stolen by hacker on Christmas Day - kmph.com",
-          "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - KMPH Fox 26",
+          "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KMPH Fox 26",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW5WemFKbXU2cGdVTjFxVFYta3RZNFBfTDBGLTllckVSbXhEMzdBbmtmRDZVVUJ0TUE0aEQ3NXNLZ195RmhObE1fUU9NdVVqMlJaZVlxbUViU2Z3eXI5UFRTRktDOHF6WmV4YjRQREZxYWxtRmpkUGdpeTkxZnROaktZdzFZTVhWblZCTDZRR1hwam9mVjViMzJzN0JnLThRQUI4V1p1aVpLYkJhdFpxVUVwMUFkampHa2RFbFhpQmxXbUhCcXRURU1lSkd2UnFhNjdpRQ?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://kmph.com",
@@ -595,7 +608,7 @@
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "kmph.com"
+          "publisher": "KMPH Fox 26"
         },
         {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - KOKI FOX 23",
@@ -661,12 +674,12 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-30T23:31:34Z",
+      "last_ranked_at": "2026-12-30T23:46:34Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-30T20:57:27Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-31-2d4025550b535a84a504": {
       "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
@@ -741,7 +754,7 @@
       "id": "2026-12-31-2d4025550b535a84a504",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-30T23:31:34Z",
+      "last_ranked_at": "2026-12-30T23:46:34Z",
       "first_published_at": "2026-12-30T13:56:04Z",
       "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 4,
@@ -808,7 +821,7 @@
       "id": "2026-12-31-a2dad1a4521bc9205b06",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T23:16:19Z",
-      "last_ranked_at": "2026-12-30T23:31:34Z",
+      "last_ranked_at": "2026-12-30T23:46:34Z",
       "first_published_at": "2026-12-30T18:48:02Z",
       "latest_published_at": "2026-12-30T22:39:00Z",
       "total_article_count": 3,
@@ -816,5 +829,5 @@
       "rank": 19
     }
   },
-  "updated_at": "2026-12-30T23:31:34Z"
+  "updated_at": "2026-12-30T23:46:34Z"
 }
