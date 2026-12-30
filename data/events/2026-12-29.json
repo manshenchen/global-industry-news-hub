@@ -2167,12 +2167,12 @@
       "id": "2026-12-29-d312a25e4b46eaaa6bb2",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T10:31:51Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T07:57:39Z",
       "latest_published_at": "2026-12-29T19:19:30Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 11
     },
     "2026-12-29-7e40ece1d0bb9059b09f": {
       "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know - WSYR",
@@ -2394,12 +2394,12 @@
       "id": "2026-12-29-3cf62669cccb1e7c6517",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T10:10:02Z",
       "latest_published_at": "2026-12-29T10:37:40Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 12
+      "rank": 13
     },
     "2026-12-29-e6a1a38beb8df81eedf3": {
       "title": "中央军委表彰全军军事训练先进单位和先进个人 - ThePaper.cn",
@@ -2500,7 +2500,7 @@
       "id": "2026-12-29-e6a1a38beb8df81eedf3",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:31:36Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T10:00:15Z",
       "latest_published_at": "2026-12-29T10:25:17Z",
       "total_article_count": 6,
@@ -2652,12 +2652,12 @@
       "id": "2026-12-29-cfb36d0ed771eaa1a324",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T11:46:26Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T07:05:51Z",
       "latest_published_at": "2026-12-29T10:44:00Z",
       "total_article_count": 10,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-29-5c4cdcf56cd9b8813080": {
       "title": "美国对古巴动武引发多地航班取消或延误 - 珠海网",
@@ -2825,7 +2825,7 @@
       "id": "2026-12-29-adda5acee0390da214e1",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T13:31:34Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T11:34:04Z",
       "latest_published_at": "2026-12-29T11:50:04Z",
       "total_article_count": 6,
@@ -2978,9 +2978,10 @@
       "published_at": "2026-12-30T01:27:04Z",
       "lang": "zh",
       "t": "",
-      "source_count": 6,
-      "article_count": 7,
+      "source_count": 7,
+      "article_count": 8,
       "sources": [
+        "21财经",
         "东方财富",
         "中国共产党新闻网",
         "中国青年网",
@@ -3000,6 +3001,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "东方财富"
+        },
+        {
+          "title": "2027年“国补”政策出炉；国务院国资委明确支持中央企业股票回购增持丨港股早报 - 21财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZmpfYS1vcmJoQVFySGVaOUt3YXFMQzlDa1F2eHBkbXZEb0p0d2hZdDVZUFZzV3dhMWx1MUw2M09lRmFiWUUwMjY3OXZYSlNXS1ExSFpHT0FxV1VBNUdzdThWRmhkS1pINlJ3bDA4SWt5V0ZDRlpEcVlYQ3pmRTRqRW16MGNDLWxjZEYwYQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://m.21jingji.com",
+          "published_at": "2026-12-30T01:17:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "21财经"
         },
         {
           "title": "国务院国资委明确支持中央企业股票回购增持 - 中国共产党新闻网",
@@ -3089,13 +3102,13 @@
       "id": "2026-12-29-360e78c6bee33dd1ce5b",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T15:16:30Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T11:29:25Z",
       "latest_published_at": "2026-12-30T01:27:04Z",
-      "total_article_count": 8,
-      "total_source_count": 7,
-      "rank": 5
+      "total_article_count": 9,
+      "total_source_count": 8,
+      "rank": 3
     }
   },
-  "updated_at": "2026-12-30T06:16:32Z"
+  "updated_at": "2026-12-30T06:31:36Z"
 }

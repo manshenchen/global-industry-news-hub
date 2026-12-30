@@ -75,12 +75,12 @@
       "id": "2026-12-30-62e8c2e47b67a142d974",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T16:16:28Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T15:05:00Z",
       "latest_published_at": "2026-12-29T15:05:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 19
+      "rank": 18
     },
     "2026-12-30-76f5d90df7d93bfbfae5": {
       "title": "李强会见缅甸总统敏昂莱 - 搜狐网",
@@ -297,26 +297,40 @@
       "rank": 19
     },
     "2026-12-30-960f735136c60deb0d47": {
-      "title": "Google Says Hackers Stole Code From Gemini Models - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2xRUmlkVFZWd3NHMGhBbXJaWUczVVl3ZGxFUGw3aVN1ZTZ5SUNNUXdiRXJPbnkwbHphak5MdmFqcU9qcnB6Q3p6TWZNZU1CMXJlMnJqcjRqcVZWN2xGbGQtRlpfUjVsVkk5eHhvbWg1bVh4aWhHbDRRQWdzd25yczR6SGExeUx0QWREcEs3YjNwemQzRlpj?oc=5",
-      "summary": "Google Says Hackers Stole Code From Gemini Models PYMNTS.com",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "PYMNTS.com",
-      "publisher_url": "https://www.pymnts.com",
-      "country": "US",
-      "published_at": "2026-12-29T21:04:57Z",
+      "title": "Google says hackers stole code from Gemini AI models",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+      "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
+      "source": "Al Jazeera English",
+      "category": "国际",
+      "publisher": "Al Jazeera English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "QA",
+      "published_at": "2026-12-30T06:03:52Z",
       "lang": "en",
-      "t": "Google Says Hackers 从双子座模型盗取代码 - PYMNTS.com",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "Google说黑客偷了双子座AI模型的代码",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
+        "Al Jazeera English",
         "PYMNTS.com",
         "The Guardian",
         "TheDesk.net",
         "WSJ"
       ],
       "articles": [
+        {
+          "title": "Google says hackers stole code from Gemini AI models",
+          "t": "Google说黑客偷了双子座AI模型的代码",
+          "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+          "source": "Al Jazeera English",
+          "publisher_url": "",
+          "published_at": "2026-12-30T06:03:52Z",
+          "lang": "en",
+          "country": "QA",
+          "category": "国际",
+          "publisher": "Al Jazeera English"
+        },
         {
           "title": "Google Says Hackers Stole Code From Gemini Models - PYMNTS.com",
           "t": "Google Says Hackers 从双子座模型盗取代码 - PYMNTS.com",
@@ -429,12 +443,12 @@
       "id": "2026-12-30-960f735136c60deb0d47",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:01:36Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T15:15:00Z",
-      "latest_published_at": "2026-12-29T21:19:43Z",
-      "total_article_count": 9,
-      "total_source_count": 9,
-      "rank": 18
+      "latest_published_at": "2026-12-30T06:03:52Z",
+      "total_article_count": 10,
+      "total_source_count": 10,
+      "rank": 8
     },
     "2026-12-30-d38f71afe37ae3b628e5": {
       "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Beaumont Enterprise",
@@ -769,7 +783,7 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T17:49:00Z",
       "latest_published_at": "2026-12-30T00:11:15Z",
       "total_article_count": 24,
@@ -888,12 +902,12 @@
       "id": "2026-12-30-3a50ae6d3d608003ee29",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T17:23:05Z",
       "latest_published_at": "2026-12-29T17:38:05Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-30-676076c81f60f45cef27": {
       "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
@@ -1005,12 +1019,12 @@
       "id": "2026-12-30-676076c81f60f45cef27",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:31:29Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T15:53:18Z",
       "latest_published_at": "2026-12-29T22:13:28Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-30-1bd38b7b35a915876bd9": {
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - The Globe and Mail",
@@ -1098,23 +1112,23 @@
       "id": "2026-12-30-1bd38b7b35a915876bd9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T20:31:44Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T17:57:02Z",
       "latest_published_at": "2026-12-29T18:23:31Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 12
     },
     "2026-12-30-0c24fa459c6dc7447eeb": {
       "title": "深交所发布创业板股票做市交易业务规则及配套业务指南 - 东方财富",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xemI0c3RCa0lKYzNNdGhvVzg5RldPdGszN0FWQ1VqWGxzSzY5TWpLcG16R2g0T1ZZNF82ZGJ3cHlWOFZ3d29TZGNXX3pnVXN3bHB4azZ0a1FsR011TUEzeg?oc=5",
-      "summary": "深交所发布创业板股票做市交易业务规则及配套业务指南 东方财富 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "深交所发布创业板股票做市交易业务规则及配套业务指南 东方财富 创业板引入做市商制度，流动性、定价效率与稳市功能将如何体现？ ThePaper.cn 上交所修订《上海证券交易所证券交易业务指南第8号——科创板股票做市》 36Kr 做市商制度登陆创业板，业内：有助壮大稳市力量，提升市场吸引力 凤凰网 上交所：科创板做市指南修订 助力市场高质量发展 搜狐网",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "东方财富",
       "publisher_url": "https://wap.eastmoney.com",
       "country": "CN",
-      "published_at": "2026-12-30T00:06:45Z",
+      "published_at": "2026-12-29T11:10:39Z",
       "lang": "zh",
       "t": "",
       "source_count": 4,
@@ -1178,12 +1192,12 @@
       "id": "2026-12-30-0c24fa459c6dc7447eeb",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T21:46:25Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T09:25:00Z",
       "latest_published_at": "2026-12-30T00:06:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 19
     },
     "2026-12-30-5cc96b2f100718184961": {
       "title": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year - WGME",
@@ -1297,12 +1311,12 @@
       "id": "2026-12-30-5cc96b2f100718184961",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T22:16:27Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T20:56:15Z",
       "latest_published_at": "2026-12-30T03:57:14Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-30-a22b94f0f3981c57be49": {
       "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言 - 中国共产党新闻网",
@@ -1389,12 +1403,12 @@
       "id": "2026-12-30-a22b94f0f3981c57be49",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T23:16:25Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T05:56:00Z",
       "latest_published_at": "2026-12-30T00:41:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-30-2c6bcf64d5f1843dafc3": {
       "title": "Could AI make human entrepreneurs obsolete? NYT on Meta AI chief's 'unsparing' comments - KATV",
@@ -1677,7 +1691,7 @@
       "id": "2026-12-30-2c6bcf64d5f1843dafc3",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T23:31:50Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T22:46:33Z",
       "latest_published_at": "2026-12-30T03:15:30Z",
       "total_article_count": 20,
@@ -1769,12 +1783,12 @@
       "id": "2026-12-30-46b72c3122a4626efd39",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T00:31:39Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T13:19:47Z",
       "latest_published_at": "2026-12-29T17:03:43Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-30-44044a14f89f3ee95189": {
       "title": "四项贷款贴息政策延续实施至2027年底 - 中国青年网",
@@ -1915,7 +1929,7 @@
       "id": "2026-12-30-17e48814edc9168b8f9b",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T01:46:22Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T09:00:23Z",
       "latest_published_at": "2026-12-29T20:55:00Z",
       "total_article_count": 4,
@@ -2008,12 +2022,12 @@
       "id": "2026-12-30-fa32e009926f67ff9d78",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T02:16:16Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-29T12:46:21Z",
       "latest_published_at": "2026-12-30T02:19:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-30-c5b2868420840e4e2b6f": {
       "title": "Musk, Altman, Zuckerberg to Face Congress on AI Safety: Where They Stand - Newsweek",
@@ -2155,12 +2169,12 @@
       "id": "2026-12-30-e395310f0018fd1c17a7",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T04:01:34Z",
-      "last_ranked_at": "2026-12-30T06:16:32Z",
+      "last_ranked_at": "2026-12-30T06:31:36Z",
       "first_published_at": "2026-12-30T02:06:00Z",
       "latest_published_at": "2026-12-30T02:31:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-30-fe7c66c7b1d7241f3a05": {
       "title": "AI impersonation scams could be a major threat in 2027, tech expert warns - WGEM",
@@ -2230,5 +2244,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-30T06:16:32Z"
+  "updated_at": "2026-12-30T06:31:36Z"
 }
