@@ -1,8 +1,60 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-30T07:16:15Z",
-  "total": 77235,
+  "updated_at": "2026-12-30T07:31:35Z",
+  "total": 77259,
   "items": [
+    {
+      "title": "We have a show! An Igorot pedestrian’s take on ‘Los Salvajes Bravos’",
+      "link": "https://www.rappler.com/people/human-interest/los-salvajes-bravos-igorot-review/",
+      "summary": "In watching ‘Los Salvajes Bravos,’ I cried because I saw people who wanted the same things we still want today: to earn a decent living, provide for their families, be respected, and return safely to the people they loved.",
+      "source": "Rappler",
+      "category": "国际",
+      "publisher": "Rappler",
+      "publisher_url": "",
+      "country": "PH",
+      "published_at": "2026-12-30T07:28:24Z",
+      "lang": "en",
+      "t": "我们有一个节目!"
+    },
+    {
+      "title": "Red Cross supported search, recovery operations after Owerri plane crash – Official",
+      "link": "https://www.premiumtimesng.com/news/935636-red-cross-supported-search-recovery-operations-after-owerri-plane-crash-official.html",
+      "summary": "The organisation says its emergency first aid team helped locate and recover the last victim and supported evacuation operations following the fatal XEJet aircraft crash. The post Red Cross supported search, recovery operations after Owerri plane crash – Official appeared first o",
+      "source": "Premium Times",
+      "category": "国际",
+      "publisher": "Premium Times",
+      "publisher_url": "",
+      "country": "NG",
+      "published_at": "2026-12-30T07:26:03Z",
+      "lang": "en",
+      "t": "红十字会在Owerri飞机失事后支持搜索、恢复行动。"
+    },
+    {
+      "title": "How raising cows taught city school kids about their food",
+      "link": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+      "summary": "How four city school teenagers raised calves and took them to the abattoir",
+      "source": "BBC Science",
+      "category": "科学",
+      "publisher": "BBC Science",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-30T07:25:07Z",
+      "lang": "en",
+      "t": "养牛如何教会城市学校的孩子食物"
+    },
+    {
+      "title": "Microsoft AI chief warns agents could earn their own money as automation threatens human jobs - CTech",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NeFd3NUxyUE1rc05hdjh1SHBJeG94QnAwVm5oRWtJeUk0alRmYkt4LVBvSTZYdEplMFdZVm1Zd0h0bkRqMTByRmJRVW93MzBhRjRXZTZITUZGbjNYUmN0LW1WMmFXNnM?oc=5",
+      "summary": "Microsoft AI chief warns agents could earn their own money as automation threatens human jobs CTech",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "CTech",
+      "publisher_url": "https://www.calcalistech.com",
+      "country": "US",
+      "published_at": "2026-12-30T07:19:00Z",
+      "lang": "en",
+      "t": "微软AI主管警告代理商可以挣到自己的钱,因为自动化威胁到人类的工作-CTech"
+    },
     {
       "title": "North Korea stole virtual assets worth $6.9B in 2026, Seoul says",
       "link": "https://www.rappler.com/world/asia-pacific/north-korea-stole-billions-virtual-assets-2026/",
@@ -15,6 +67,45 @@
       "published_at": "2026-12-30T07:15:00Z",
       "lang": "en",
       "t": "朝鲜在2026年窃取了价值6.9B的虚拟资产,"
+    },
+    {
+      "title": "Inside the AI security war: Who owns the intelligence behind artificial intelligence? - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWZIUmVZOFpqZXFJeVhtNDdRd0kzeHFZQ1EtUXlyYnNyQzNEbUFkcHM4Uk45VkVnN2tvZ1VTVGNFeTNmMl9KaHhzcUxZYmNNaEJrRXYtbE1pVkNsYlJsejdfTVJiOGR3Nm5hTFBHdnZXUmVDdll0RDFQNkNqNVlHcmRpYWhvaDhzXzE3dnJJMDlNNFnSAZgBQVVfeXFMT1B5TTl1NG9vUjBUT2dRWUV1a2ctWjhDMkJuZk1RdjEtb3RRcklMMTQwSDhFdG5HSWpJbjFMY0hkaEhUZTZ5N1dPME9Yc1h4LTUxVlBJeVY4OXcxSmlxNDJwU1UwVENEdE5OYkxJci1aSUt4aVJiMDRZZXgwZnJuQ2oxMXo4azRPaVhLQjE5WU1jODNodXFwUEQ?oc=5",
+      "summary": "Inside the AI security war: Who owns the intelligence behind artificial intelligence? Firstpost",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Firstpost",
+      "publisher_url": "https://www.firstpost.com",
+      "country": "US",
+      "published_at": "2026-12-30T07:13:10Z",
+      "lang": "en",
+      "t": "AI安全战内部:人工智能背后的情报是谁拥有?."
+    },
+    {
+      "title": "China’s top court rejects AI inventorship in DABUS patent case - MLex",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFB2aWZYZ3kxT0tFalJjUHZoNjJIXzdTejN1V0RCQTJMWEFfTnJXSDhuZ1RZY0swMW9ETG9DZXFiTFdvY0RqNXMwZlIzRHlVSkhWdFpGcVRTZnBHRG56bGVSZnR0bjFvbmwzVVBwRzhfT2JrWXJ4YlFuSDUydFI4LVU1eF9uQTliMjJWdC1vX0J3S2FFZGtCLWFZaXRsZEFzamNCdDhTYmvSAVpBVV95cUxNU3FMZDFkNGNoOGp3RWhvMW5DZlNmZDlqM05IN28tQXE0a3MyQy1OQ2RWbU93RGFfcXYzRklabmctVEU3eUVDb0ZsS2RHMEJ0OHk0N0V4YXA0ckE?oc=5",
+      "summary": "China’s top court rejects AI inventorship in DABUS patent case MLex",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "MLex",
+      "publisher_url": "https://www.mlex.com",
+      "country": "US",
+      "published_at": "2026-12-30T07:09:05Z",
+      "lang": "en",
+      "t": "中国最高法院在DABUS专利案中驳回AI的发明权 - MLex"
+    },
+    {
+      "title": "Hong Kong financial institutions urged to tighten AI-agent oversight, cyber defenses - MLex",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT2V1ckE2bEk5M0c1QkdPT2dEUVlxZjduTnJIMlB1SW9nQS02TTU4aTFvbjJWbnBYdmJZSGp1RmRNeFpKWmc4Y2gtMVhhTEN1SUxUTGozbTZwM2phTUZCSThFbnhNTURJeHpLaGd0Wkl5UUdwYm44YWNPTXJpSl9GYmxnbllMa05uUF9XTDUyNkpmNjF6Wm1HdGxieFREZGl6dWpmb09WS04wejl4Q1BiUjdoWjkya0Fmc1lPVGxUYWtjM3V50gFaQVVfeXFMUDF2TEE2Qk5weWpNaFJEbDNONVNueVRiUkQ5QktNWUlNbjZJYzZLNzlHSk9IcXh4RHJNWDdIX0NFWjlfZ0RJTmVtV0R1R3NJTFVqd1M0REE2QVJR?oc=5",
+      "summary": "Hong Kong financial institutions urged to tighten AI-agent oversight, cyber defenses MLex",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "MLex",
+      "publisher_url": "https://www.mlex.com",
+      "country": "US",
+      "published_at": "2026-12-30T07:05:45Z",
+      "lang": "en",
+      "t": "香港金融机构敦促强化AI代理监督,网络防御-MLex"
     },
     {
       "title": "Winter Session Day 7 updates: Parliament to reconvene for final day of shortest session - The Hindu",
@@ -56,6 +147,32 @@
       "published_at": "2026-12-30T07:00:13Z",
       "lang": "en",
       "t": "在英国因谋杀入狱的中国军情六处线人 18年后可能被释放"
+    },
+    {
+      "title": "South Korea approves project to develop world-class frontier AI models - MLex",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelN2cWpiOFNJU0lpQkZ6d2VNS29MWUZIazhFZ1BURE53V25oaVgyR0dCcmhnQVpreEFoaTc2U3JIT00yX3NnbWg4TTNZbEdqRk9YVWVtcGxEUjZ1OVdJaEc1MXVUR0tDdGpQSTBLV1VJS21meEtjcTNUQnpWNmdWT3VhbndZMjc4V1duWjVqTk5ZNmJaQmtFclYxQldWbGZIMVpBeHJQR0Q1X1JyZzRHbDNjejZtM3BfNC0xS21kYUpGZWVGZ1RjV0JSWDFDYTNFUG5N0gFaQVVfeXFMUGJBeEhhdzllYUpnZVZQelAzOG9yaVRsaGJVUXlZLWphVWpDRmJVYmJOMXhJSVVLNGc3YW9MRGtmX2N4VXVFNHJxdk9sU3lBTngwMl9uN3NndVZB?oc=5",
+      "summary": "South Korea approves project to develop world-class frontier AI models MLex",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "MLex",
+      "publisher_url": "https://www.mlex.com",
+      "country": "US",
+      "published_at": "2026-12-30T07:00:10Z",
+      "lang": "en",
+      "t": "韩国批准开发世界级前沿AI模型的项目 - MLex"
+    },
+    {
+      "title": "‘AI vs AI’: Hong Kong plans cyber defence tests to protect financial firms - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSWNKNGxrZFRncWhGT3ZjSlA2Yld6SklOUXdPU3JLUFR5bU9CMnBPY1VOSlZXdk1fYldqaVpySFlkeGRoXzQzcmU2OW84a2d5RWVfYXNYcGNvR0lCeFhxSkxVUGJvQ09Jd0ZsWVlZdXJCWS1rWmRWRnIzWFhVa2drMUIyZzJqYlNIbXFfQzN2TU00R01sdzY1Yk1lS2JkSGhXaFJxekhNeXBaRHZTZzY2eXp0SkNxMVJzblpMTVNWN1BHWFlwMTRVbDk3WEJyMHBJN1RTYTh30gHWAUFVX3lxTFBkdjRYR0RpM1gzUmItT2NVUlROMjF6MktFeEFETmtabzIwYTJGUE1ELWNCT1lYQTltaFpLdTAzdHNwaEpmVXdkZlFWQmdlLUNtWWhTbmRaZUNWa1g1eFZRbHpvTndxb2pTNlpjWVhZVkxCNzRrWWtVckdnSE9IQzJNV04tN0V6cVRFSWxpbjd0WXdMWW16Y1lBdnZGcVNMNnlRLXk3SVE1SHZia0FiSFRVZEdfcVdTOTV6UnVyZmtaVktJNEMwYTdTc2JzVHF4RzhDSzhXS1E?oc=5",
+      "summary": "‘AI vs AI’: Hong Kong plans cyber defence tests to protect financial firms South China Morning Post",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "South China Morning Post",
+      "publisher_url": "https://www.scmp.com",
+      "country": "US",
+      "published_at": "2026-12-30T07:00:08Z",
+      "lang": "en",
+      "t": "'AI vs AI':香港计划网络防御测试以保护金融企业 - 南华早报"
     },
     {
       "title": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
@@ -111,6 +228,19 @@
       "lang": "zh"
     },
     {
+      "title": "結婚、妊娠、出産…年末に芸能界“慶事”ラッシュ 30日には堂本光一が第1子誕生を報告（オリコン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BMEl3MjNZUnBYeFVaMmVza1BFQ2c1LXRtZUxhM3dCQUt4RE51OFRraWxDS0k3U21RUkpHVU1XcHhsamtOeEpmWDBXQTJaUGpCOEJBUTFZNVBtUmZGeE56S05NYjZGLVpsZFFPRVlKUlk4RW5sUDl1djBBSkxiNTg?oc=5",
+      "summary": "結婚、妊娠、出産…年末に芸能界“慶事”ラッシュ 30日には堂本光一が第1子誕生を報告（オリコン） Yahoo!ニュース 堂本光一 第1子誕生を発表 Yahoo!ニュース DOMOTOの堂本光一、第1子誕生を発表「喜びと同時に責任の大きさをかみしめ」 テレ朝NEWS 堂本光一に第１子誕生 25年に一般女性と結婚「喜びと同時に責任の大きさをかみしめながら…」 日刊スポーツ 堂本光一、第1子誕生 47歳でパパに「日々の中で感じる喜びと同時に責任の大きさを噛みしめ」2025年12月には結婚発表【全文】 オリコンニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T06:49:03Z",
+      "lang": "ja",
+      "t": "结婚、怀孕、分娩...多本浩一在年底娱乐业\"Keiji\"热潮30日报道了第一个孩子的出生(Orikon)-Yahoo!"
+    },
+    {
       "title": "遺族「解決願うばかり」 悲しみと向き合う集いも 世田谷一家殺害26年 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mS2VFTURkYzhRZ0xKNGd3bWd2eEVudkVybnVzNVpEWW9NTHVPempTdkFEQkh3WndlZTFpOVZnNVV0a1FoSmZmbHowb084WURo?oc=5",
       "summary": "遺族「解決願うばかり」 悲しみと向き合う集いも 世田谷一家殺害26年 Yahoo!ニュース 世田谷一家殺害２６年 豊田経済新聞 世田谷一家殺害事件 未解決のままきょうで26年 元成城警察署長らが墓参り 犯人は国内での流通が限られた靴履いていたか 警視庁が情報提供呼びかけ TBS NEWS DIG 4人の墓前で手を合わせる元警視庁成城署長の土田猛さん＝12月30日午前、埼玉県新座市（梶原龍撮影） 産経ニュース 世田谷一家殺害事件 未解決のまま26年 遺族の会が早期解決訴え NHKニュース",
@@ -148,6 +278,19 @@
       "published_at": "2026-12-30T06:42:00Z",
       "lang": "en",
       "t": "WTC终极情景:雨洗掉澳大利亚对新西兰的第三次测试后印度的几率如何? - 印度时报"
+    },
+    {
+      "title": "AI survey: 39 percent in Italy look ahead pessimistically - italien.news",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcGJFZUlFSU5lNVdXUUtFUXNqUS1kaXRZVmxmZnozUzNLR0hSdEd6V3pFeDRsaEtvNzZVTUNCdlNkYWhiN0pfVXRJdVhUYzBqVW5yTVFvekx0SVpaanhNalZfWXRLT2xrbzFEekMxaS1rNy1JZEZzc0ZFbEdOQmo0NzhR?oc=5",
+      "summary": "AI survey: 39 percent in Italy look ahead pessimistically italien.news",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "italien.news",
+      "publisher_url": "https://italien.news",
+      "country": "US",
+      "published_at": "2026-12-30T06:40:39Z",
+      "lang": "en",
+      "t": "AI调查:意大利有39%的人乐观地展望未来-意大利。"
     },
     {
       "title": "Living in my car meant I had to turn down bowel surgery",
@@ -238,6 +381,19 @@
       "published_at": "2026-12-30T06:30:01Z",
       "lang": "en",
       "t": "国王票房收藏日 6 LIVE最新消息:Shah Rukh Khan的电影收入全球383.68亿卢比,宝莱坞2026年第六高粗人-印度快报."
+    },
+    {
+      "title": "隣人男性への強盗殺人疑い 再逮捕 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DLVZZcEljR3dFcHc0dFhqNjBWcllGVlFNZDJ5U3JUaTk3c2hYeDM5WGNiMnV4Z01xSHJmTTZUU3BiM0REd01Cd0FsTk9IYl9P?oc=5",
+      "summary": "隣人男性への強盗殺人疑い 再逮捕 Yahoo!ニュース 隣人を殺害して車を奪った容疑で40歳の女を逮捕 北海道弟子屈町 [北海道] 朝日新聞 【続報】町営住宅の隣人を殺害し車を奪った「強盗殺人」の疑いで40歳女を再逮捕＿隣人名義の車で本別町に移動→ナタ所持で逮捕〈警察の調べに「黙秘します」〉北海道弟子屈町 FNNプライムオンライン 共同住宅で見つかった遺体は住人の男性（69）と判明 頭や上半身に多数の傷 隣の部屋に住む女との関連を捜査 北海道弟子屈町 TBS NEWS DIG 隣人男性を殺害、車強奪疑い 中国新聞デジタル",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T06:28:52Z",
+      "lang": "ja",
+      "t": "涉嫌谋杀邻居 雅虎!"
     },
     {
       "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
@@ -889,6 +1045,19 @@
       "lang": "zh"
     },
     {
+      "title": "東国原氏、外国人政策は喫緊の課題 中国は「厄介な隣人」も「宮崎牛を中国に売りたい」（産経新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96c2JaNkN3blZSN0ZNQWpkZUdLSnFqY0U3ZzZnRlBock5ONWJvMkVKNF80ZzVpSXJSdzhBVkkyemlxcTVJWXgwSzFFN283NXAtSXFpbElac1lBVE9rRXlvcjlnejVIU2ZSR2wxQ24xMUJBTlN4OG1oZFpaczFQWjQ?oc=5",
+      "summary": "東国原氏、外国人政策は喫緊の課題 中国は「厄介な隣人」も「宮崎牛を中国に売りたい」（産経新聞） Yahoo!ニュース 宮崎県知事選挙、河野俊嗣氏「全国知事会長になる」…主婦「物価高で苦しい生活をどうするのか聞きたいのに」 Yahoo!ニュース 東国原氏が「さじ加減」と振り返ったSNS戦略 動画・Xで現職圧倒 [宮崎県] 朝日新聞 【速報】外国人の生活監視員設置検討と東国原氏 47NEWS 東国原氏、外国人政策は喫緊の課題 中国は「厄介な隣人」も「宮崎牛を中国に売りたい」 産経ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T05:17:48Z",
+      "lang": "ja",
+      "t": "东原先生,外交政策问题要很近了,中国也想把宫崎牛肉卖给中国(山凯日本)——雅虎!"
+    },
+    {
       "title": "深耕国产化，百万开发者：摩尔线程重磅发布10余款新一代智算产品 - 国际科技创新中心",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNnIzcmlKN0doZnJoTHUxcG5sSnFGSWc4SUw4b3ktX1VpNkJmaXM3cHJaRE5uZ0p0WlBPX2twX1I5QXd0bE1DazVNNzdEclpKdzZzYi16LUNZUnh3N1lKb3pualJ1WGNGRmZXRjNjU2JiWS13cFRsY1hJNVdKZnZ6UERn?oc=5",
       "summary": "深耕国产化，百万开发者：摩尔线程重磅发布10余款新一代智算产品 国际科技创新中心 摩尔线程三年重注，国产GPU跨过交付线与新考题 新浪财经 96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI 爱范儿 摩尔线程新品未确认收入 训练负载却已超六成 同花顺财经 摩尔线程发布夸娥3.0十万卡智算集群，支持10万亿参数以上AI训练 凤凰网",
@@ -899,6 +1068,19 @@
       "country": "CN",
       "published_at": "2026-12-30T05:17:28Z",
       "lang": "zh"
+    },
+    {
+      "title": "AI could become smarter than humans by end-2027, predicts Microsoft AI CEO Mustafa Suleyman - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZjRPVG85eEVfYmY0eG9CQVBoYmw0OXc0VW94dUtjWHlCU3E0MFk4dWRka1hYeTVNRXJjWGZfbjdxbVhuLWJlcWRlS2k0Qm5xRklDUklJYmNscy1pbzNoaURSUFl1cDM2SWlwOG5PdXNPVjE5SU9qQXVlckhGWWRrNW5BSEstb0dwekdnUV9KbEtOQzExN1RGVHJxaERpQUVpdXNPQkhjRlVRbDRjX2dOOUVEd1daR0FjckViMDUtWW5KckJfaWRFdHhJcE5SWUFja0FDOGlfdnBKYUU0MEdyS9IB5gFBVV95cUxQNnBHMjZsdDlVOU1xRUZzV0RXYXFxUGlYR2JaVFJIdVRQcG11ek1mbUFOY2gtTnlKREZNRkQxLUhhSnZ5RTNNSjdBdW9yeFAxMzVteERFOHVyZXVLbVNkWHhWWUNWZWhpcE1uUkcteDNMaGR1bkNfbXdFWnhxeGFSZUQxbFYyQnV3bEdVOEJkc2hOOU04NTN6Y05MaXhlbVBMTVdCam41ZERsS01Zd3VFSXY1UGRyMVdtT3NhdXM2U1h0eExnTWhIeEl0NldjZW42Q2h4YUxKZlRJSEF5cExNRzJISUJMQQ?oc=5",
+      "summary": "AI could become smarter than humans by end-2027, predicts Microsoft AI CEO Mustafa Suleyman Moneycontrol.com Tech, Media & Telecom Roundup: Market Talk WSJ Cyberattacks got you worried? 2027 could be worse Financial Express Lawyers, Accountants, Managers: Microsoft AI Chief Sees ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Moneycontrol.com",
+      "publisher_url": "https://www.moneycontrol.com",
+      "country": "IN",
+      "published_at": "2026-12-30T05:16:17Z",
+      "lang": "en",
+      "t": "AI到2027年底可能比人类更聪明,预测微软AICEO穆斯塔法·苏莱曼 - Moneycontrol.com."
     },
     {
       "title": "单抗类生物药首次全国集采开标 24家企业45个产品拟中选 - 东方财富",
@@ -1902,6 +2084,19 @@
       "t": "调查:将近三分之二的德国人期望AfD-WELT进一步崛起."
     },
     {
+      "title": "Kusha Kapila and Swati Sachdeva’s 'Kanjak' joke at 'Women in Comedy' event just split the internet and ev - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQOVdhWlhlM3RraC1EbDltdEdPdXJIcWIxUGptSDV5cGJFNDZFNVp5YmYxYlktNmtqZklTd3JrUGZkV2dLaS0tLVJmWG1lbTZxTk5QQjRYZUo5R0J2em5qdmI2SWhBRUtubW1jc0xBSWhuZW9BeUwyXzZCQkdGSlZXOVF3NFlVZnVvLW4yMERTZllOc3Z1Tmk4SzUwQlZaMm9IMWk1Tnc2eUNwNHVHQkVEcUdwQVB2QXBNMzk0RWtjc2c4M3NIaGVZNE1qY0RUbkdzS0NoeUtJa2RHekJ6bzUwVTBDYTIzUVlrN0RuQ0JHeHQ3ZFdKdkJCRFBCT2tqQ3loTE5La2FoV2czM2NIM2hpVHZwZ1FmRmtocERqNGNfNDdWYWNlZUFuVUVvSWRwTllKZzd5cmRZU0w5UEI3SVE?oc=5",
+      "summary": "Kusha Kapila and Swati Sachdeva’s 'Kanjak' joke at 'Women in Comedy' event just split the internet and ev The Times of India Kusha Kapila, Swati Sachdeva Trolled After Viral Video Shows Them 'Mocking' Men Serving Water NDTV Kusha Kapila, Swati Sachdeva's Remarks At Women In Comed",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "The Times of India",
+      "publisher_url": "https://timesofindia.indiatimes.com",
+      "country": "IN",
+      "published_at": "2026-12-30T03:40:00Z",
+      "lang": "en",
+      "t": "Kusha Kapila 和 Swati Sachdeva 在「喜剧女性」活动中的笑话,"
+    },
+    {
       "title": "北京发布大风蓝色预警信号 今夜至明天山区局地阵风可达10级以上 寒潮来袭气温骤降 - 中华网",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qM0RCQkJPY1R6N2xBTGxyM3FmRUtpdnBKWnNnQWJUeDZ6b2V4Vjg5dXR0aGZmeUk0Qk5qNURockgtVlpZRTdYZUtxVnFpTkJQRmpIUFVFZjg0MWxSSGRWTmp2dmppM0hSNDRleHE4c1E?oc=5",
       "summary": "北京发布大风蓝色预警信号 今夜至明天山区局地阵风可达10级以上 寒潮来袭气温骤降 中华网 北京发布寒潮+大风双预警 最低气温降幅可达8℃至10℃ 新浪网 早安北京1230：白天多云，最高温4℃；元旦游园新玩法提前“剧透” 搜狐网 岁末北京寒意加重，跨年夜为本周“最冷” 新京报 今天北京晴最高气温6℃ 明后天冷空气来袭或重启全天冰冻模式 中国青年网",
@@ -1933,6 +2128,18 @@
       "category": "头条",
       "publisher": "新华网",
       "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2026-12-30T03:37:45Z",
+      "lang": "zh"
+    },
+    {
+      "title": "齐鲁银行：郑祖刚因工作调整辞任董事长 - 央广网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CZm5XM1ZXdFBxYnRGeVYwaEJUNU1OQk10WGFOeE8yeWRYLTJPWkcza0dreHBpYkN4bmNpaTV5Mzk1QzgzT1ZsYTY0Ni1tZ0VpZUVWbWZqQXJWQzQ4SUw5SnJWRlF0a01rRXA2cDcyMHlJZw?oc=5",
+      "summary": "齐鲁银行：郑祖刚因工作调整辞任董事长 央广网 独家｜恒丰银行换帅 郑祖刚“空降”出任党委书记 财新 齐鲁银行董事长郑祖刚辞任，拟赴任恒丰银行董事长 ThePaper.cn 连任不到5个月，齐鲁银行董事长辞任 凤凰网 郑祖刚辞任齐鲁银行董事长 或出任恒丰银行董事长 同花顺财经",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "央广网",
+      "publisher_url": "https://www.cnr.cn",
       "country": "CN",
       "published_at": "2026-12-30T03:37:45Z",
       "lang": "zh"
@@ -2038,6 +2245,19 @@
       "published_at": "2026-12-30T03:30:22Z",
       "lang": "en",
       "t": "华威在年度信中发誓在2027年对AI计算基础设施进行大注-南华早报"
+    },
+    {
+      "title": "5年先の「未来のPC」を体験しました。Surface Laptop Ultra（ギズモード・ジャパン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TTlVqWFlaa3Q1VjJBazQ1Y0lERjFnMmRSa2pIX19aQVZIMUh6VEdsQWdaTGZNdzJJTlpRX0NZek1DVEJhTGZsaDN6VUlLVkFPeVFGRDRGX1Q0U1FjVDNodzZWMFkzbWtZWXBFVHJ4enRpaGJmNHBuMGJJalBvLWs?oc=5",
+      "summary": "5年先の「未来のPC」を体験しました。Surface Laptop Ultra（ギズモード・ジャパン） Yahoo!ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T03:30:02Z",
+      "lang": "ja",
+      "t": "表面笔记本电脑Ultra - Yahoo! 新闻"
     },
     {
       "title": "ドキュメント72時間＞「年末スペシャル2026」視聴者投票第10位発表 「早速」「いやーわかる！」（ネタバレあり）（MANTANWEB） - Yahoo!ニュース",
@@ -2188,6 +2408,31 @@
       "published_at": "2026-12-30T03:21:56Z",
       "lang": "ja",
       "t": "[富士女子Ekiden山]美若黛,三年级V&2冠在××3中连续获得第2届和第3届间隔奖. 复活符号自行游戏(每日体育)-雅虎!"
+    },
+    {
+      "title": "摩尔线程张建中：GPU已进入智能时代，必须具备AI原生、前沿大模型和AGR三大能力 - 央广网",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FQjhfWEVEWHlkVWd0RHhEeXd5UVJnS3lkcU1qV2ZMZWRUWVNtQXZoVjFacE5pd013R1lYd29pQm9tZG5UNG43ZHVNQ2d5NzE4TGY3U2t0NlFoUEZJcHdIemlaTzlFU3Y5RTRaMXhtX2I?oc=5",
+      "summary": "摩尔线程张建中：GPU已进入智能时代，必须具备AI原生、前沿大模型和AGR三大能力 央广网 96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI 爱范儿 新浪网· 新浪网 利好突发，AI芯片龙头，暴涨！“电子工业大米”，供需偏紧，多只概念股“超跌” 凤凰网财经 摩尔线程首台PC！MTT Gaming Monster台式机发布 驱动之家",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "央广网",
+      "publisher_url": "https://www.cnr.cn",
+      "country": "CN",
+      "published_at": "2026-12-30T03:21:37Z",
+      "lang": "zh"
+    },
+    {
+      "title": "Maldives President Aide Says India Denied Entry, Centre Is 'Looking Into It' - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB?oc=5",
+      "summary": "Maldives President Aide Says India Denied Entry, Centre Is 'Looking Into It' NDTV Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours The Hindu India Denies Entry To Maldivian President's Senior Aide Rediff.com India looks into entry deni",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "NDTV",
+      "publisher_url": "https://www.ndtv.com",
+      "country": "IN",
+      "published_at": "2026-12-30T03:21:06Z",
+      "lang": "en",
+      "t": "马尔代夫总统艾迪说印度拒绝入境,"
     },
     {
       "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
@@ -2715,6 +2960,19 @@
       "published_at": "2026-12-30T02:51:33Z",
       "lang": "en",
       "t": "AUS vs NZ 3rd Test, Day 5: Rain Denies 新西兰在墨尔本的胜利 - Rediff.com"
+    },
+    {
+      "title": "AUS vs NZ 3rd Test, Day 5: Rain halts New Zealand's victory push after Steve Smith falls for 84 - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcnFRWGh1UFZfYThWamp5LW8tZWlqQ0dwTVo2SGdpc0RILVhzaHVwd092N1V3UlBlMUNoT3Z0S3M3TWFBc3VpOWpTeGZaTTd4QTdPZXoxTnIwN3hEaERQcW9memhuc0JqSFNuWC1odm8yZjBNSXBoNHZjWXVVTERQMExENnloRmcxT1lCSG9JQ3FXMkpib2lWT2dLbDZlRVFJbmNXNldhcU54Q0VkSHZUb3FpdDJzSWJBSEJtTF9iU2NlbjZDdmhuM2lFU3g3UWd6bGctMnBZcw?oc=5",
+      "summary": "AUS vs NZ 3rd Test, Day 5: Rain halts New Zealand's victory push after Steve Smith falls for 84 Rediff.com Nathan Smith takes six, but rain has final say in MCG draw Cricbuzz Rain in Melbourne curtails New Zealand WTC push ICC Rain ruins final day as Aussies lose chance to win se",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Rediff.com",
+      "publisher_url": "https://m.rediff.com",
+      "country": "IN",
+      "published_at": "2026-12-30T02:51:33Z",
+      "lang": "en",
+      "t": "AUS vs NZ 3rd Test, Day 5: 雨阻止了新西兰在史蒂夫·史密斯倒下84场后的胜利推力 - Rediff.com"
     },
     {
       "title": "Years-old clip falsely linked to MERS cases in China - AFP Fact Check",
@@ -3618,6 +3876,19 @@
       "lang": "zh"
     },
     {
+      "title": "グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ - Forbes JAPAN",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wWEphMVpPaG9Ub0EtMW5BRm1oZVJ2bThSN3B5ZTVQYzZ4dlVwa3BkeTRudWFHVDZZVGlZOUNqX1ItNTFZSGVubFltQXFNanJhNGNtSUl1UnBTQQ?oc=5",
+      "summary": "グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ Forbes JAPAN 「Gemini」2モデルのコード流出 Yahoo!ニュース グーグルの生成AIコード、サイバー攻撃で盗難 システムに侵入 毎日新聞 ＡＩ「ジェミニ」のコード流出 サイバー攻撃で―米グーグル：時事ドットコム 時事ドットコム 日本市場、グーグルにハッカー侵入でAI関連株下落へ－円は弱含み TBS NEWS DIG",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Forbes JAPAN",
+      "publisher_url": "https://forbesjapan.com",
+      "country": "JP",
+      "published_at": "2026-12-30T02:00:00Z",
+      "lang": "ja",
+      "t": "Google),最新AI\"Minimini 4\"代码流出口罩和AI公司在2月美国理事会公开听证会上名列前5位 - Forbes JAPAN"
+    },
+    {
       "title": "North Korea’s Kim calls US strike on Cuba ‘barbaric’ but he has ‘good feelings’ toward Trump",
       "link": "https://www.rappler.com/world/asia-pacific/north-korea-kim-jong-un-reaction-usa-strike-cuba-trump/",
       "summary": "The US strikes against Cuba have shown to the international community that a country's sovereignty and security collapse when it does not have the power to stand up to tyranny, Kim saYS",
@@ -3692,6 +3963,18 @@
       "published_at": "2026-12-30T01:53:17Z",
       "lang": "ja",
       "t": "\"迷你\"2模式代码流出-雅虎!新闻."
+    },
+    {
+      "title": "万联证券郦彬：创业板做市机制落地，以微观结构升级护航市场韧性与科技创新 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GdGxScGRldndLdjQ4NnVWSWZKSG1OeTRpUV96UkRIMXBMWUVFUHk0YWpkU21pWVRKNzc2N0FrV1N3dWk1XzBlZ3RtY3g4ZTM2U2RaM0tJeVBzTzhYYnE5Y2dTWlBKUQ?oc=5",
+      "summary": "万联证券郦彬：创业板做市机制落地，以微观结构升级护航市场韧性与科技创新 东方财富 上交所发布修订《上海证券交易所证券交易业务指南第8号——科创板股票做市》 新浪网 深交所发布创业板股票做市交易业务规则及配套业务指南 东方财富 创业板引入做市商制度，流动性、定价效率与稳市功能将如何体现？ ThePaper.cn 《深圳证券交易所创业板股票做市交易业务细则》中关于做市商提供双边回应报价的业务暂不实施 36氪",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东方财富",
+      "publisher_url": "https://finance.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-30T01:49:01Z",
+      "lang": "zh"
     },
     {
       "title": "'He swore quite loudly': Hans Niemann accuses Magnus Carlsen of breaking rules during World Blitz Chess C - The Times of India",
@@ -5935,6 +6218,18 @@
       "lang": "zh"
     },
     {
+      "title": "餐饮市场迎新年消费窗口 - 国际金融报",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zWEVmRU1jb1d2MUtsMUs2RVZaZ2t6eVN1NGRhbElfbGZqNFBrRG5hQ1NSLVJ1cHpHdDFETTB6dUh2dllRcGNRdkgyaHVtOU9Dakdmc2gySFdYNjJhSXhrRmxnaw?oc=5",
+      "summary": "餐饮市场迎新年消费窗口 国际金融报 南昌年夜饭预订火热 越来越多的外地游客特意来南昌吃年夜饭 凤凰网江西 元旦的饭桌提前“热”了 特色菜、私厨到家成聚餐新亮点 上海热线 年味提前“上桌”，年夜饭预订火热 台州新闻 上海本帮菜列入中餐非遗82子项目，“老上海”连续八年定同一家老字号年夜饭 上观",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "国际金融报",
+      "publisher_url": "https://www.ifnews.com",
+      "country": "CN",
+      "published_at": "2026-12-29T23:24:00Z",
+      "lang": "zh"
+    },
+    {
       "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
       "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
@@ -6781,6 +7076,19 @@
       "country": "CN",
       "published_at": "2026-12-29T22:38:07Z",
       "lang": "zh"
+    },
+    {
+      "title": "『なんでも鑑定団』500万円→半額で購入した巨匠ガレの作品、”衝撃値”にどよめき「こっから上がりますよ」 - オリコンニュース",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHZTJXb19lWGhGQkNYRjkwVUJpMzgzem5vNzVxMzR1OXFYZUFFWjNCNEZzQ3VCNXVxbHVoaEN1SEdrVl9mLWZWY1FCVGo2NHZLczE1dGJMd01rTGs?oc=5",
+      "summary": "『なんでも鑑定団』500万円→半額で購入した巨匠ガレの作品、”衝撃値”にどよめき「こっから上がりますよ」 オリコンニュース Google ニュースで見出しと意見をもっと見る",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "オリコンニュース",
+      "publisher_url": "https://www.oricon.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-29T22:37:58Z",
+      "lang": "ja",
+      "t": "\"每个人的考核团队\"500万日元 – 主人公盖尔以半价购买的作品 \"Shock value\" \"I'll up from\" - ORICON News"
     },
     {
       "title": "财政部、国家发改委、工信部、商务部、央行、金融监管总局发布通知，四类贷款贴息政策延至2027年底 - 凤凰网",
