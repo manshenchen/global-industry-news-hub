@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-30T21:46:29Z",
+      "last_ranked_at": "2026-12-30T22:01:35Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,7 +168,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-30T21:46:29Z",
+      "last_ranked_at": "2026-12-30T22:01:35Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -395,7 +395,7 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-30T21:46:29Z",
+      "last_ranked_at": "2026-12-30T22:01:35Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-30T19:47:32Z",
       "total_article_count": 5,
@@ -462,12 +462,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-30T21:46:29Z",
+      "last_ranked_at": "2026-12-30T22:01:35Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-31-09ca482fcd48b6a25569": {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News",
@@ -542,13 +542,80 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-30T21:46:29Z",
+      "last_ranked_at": "2026-12-30T22:01:35Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-30T21:26:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 14
+    },
+    "2026-12-31-78ca52130ff036eb2859": {
+      "title": "Google says AI code for models was stolen by hacker on Christmas Day - kmph.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW5WemFKbXU2cGdVTjFxVFYta3RZNFBfTDBGLTllckVSbXhEMzdBbmtmRDZVVUJ0TUE0aEQ3NXNLZ195RmhObE1fUU9NdVVqMlJaZVlxbUViU2Z3eXI5UFRTRktDOHF6WmV4YjRQREZxYWxtRmpkUGdpeTkxZnROaktZdzFZTVhWblZCTDZRR1hwam9mVjViMzJzN0JnLThRQUI4V1p1aVpLYkJhdFpxVUVwMUFkampHa2RFbFhpQmxXbUhCcXRURU1lSkd2UnFhNjdpRQ?oc=5",
+      "summary": "Google says AI code for models was stolen by hacker on Christmas Day kmph.com",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "kmph.com",
+      "publisher_url": "https://kmph.com",
+      "country": "US",
+      "published_at": "2026-12-30T20:57:27Z",
+      "lang": "en",
+      "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "kmph.com",
+        "KOKI FOX 23",
+        "WGME"
+      ],
+      "articles": [
+        {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - kmph.com",
+          "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW5WemFKbXU2cGdVTjFxVFYta3RZNFBfTDBGLTllckVSbXhEMzdBbmtmRDZVVUJ0TUE0aEQ3NXNLZ195RmhObE1fUU9NdVVqMlJaZVlxbUViU2Z3eXI5UFRTRktDOHF6WmV4YjRQREZxYWxtRmpkUGdpeTkxZnROaktZdzFZTVhWblZCTDZRR1hwam9mVjViMzJzN0JnLThRQUI4V1p1aVpLYkJhdFpxVUVwMUFkampHa2RFbFhpQmxXbUhCcXRURU1lSkd2UnFhNjdpRQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kmph.com",
+          "published_at": "2026-12-30T20:57:27Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "kmph.com"
+        },
+        {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - KOKI FOX 23",
+          "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KOKI FOX 23",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUVPNzdNTzF1WUtCUXYtOWNkcnJmMXlGZGhQM2o4Znp5clFCVDhQMDhKNl9pZWplS2FMYTJ5dGxuTTBwQXoxaWs1UXRZZFJGVUxNcENJanNWRlVxd1N2aWpDRVFodlR5eFpEeTRFMmk4RTFCZ3F4RHg0aV85MTFSLTFNcldqM0dpaVI0eFFIelI2VldPYllSRGRQdDVOV3dtNG1GbTFkNVFoVjNUakZoZWxjZ0Z1VlhDa001QUxMcFB5NHU3MVNlZUJKdzU3RTVDOFNRU3pB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://fox23.com",
+          "published_at": "2026-12-30T20:56:29Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KOKI FOX 23"
+        },
+        {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - WGME",
+          "t": "Google说,在圣诞节那天, 模型的AI代码被黑客窃取 - WGME",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakxOLWUxZF9YVlpnX2s3NFYwWHFDdWRpVlptakkyRV9hR01vdjZtWGpRUHlYcmxhY1d6dnFScWRTN1NoREZuNjA4UHl6Ymhoa1B2UXJTV09GT2xwNXNtdVZqSVg2N1ZjYktwX2o0MnAwTUh3YUh6V1FBSWlHcnpqdndSSEZnaVpBXzk3NHhTUmx5dTFVeW1CQkNxVGxQM3lUeGZqUldzQ0kzV2JnbTlBeEx1dXRaNDBHcEFqU2hpMUU3ajlodmZldEVNNWRpNUpjejlEZA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wgme.com",
+          "published_at": "2026-12-30T20:54:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WGME"
+        }
+      ],
+      "id": "2026-12-31-78ca52130ff036eb2859",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-30T22:01:35Z",
+      "last_ranked_at": "2026-12-30T22:01:35Z",
+      "first_published_at": "2026-12-30T20:54:06Z",
+      "latest_published_at": "2026-12-30T20:57:27Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-30T21:46:29Z"
+  "updated_at": "2026-12-30T22:01:35Z"
 }
