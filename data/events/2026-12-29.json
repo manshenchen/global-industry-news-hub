@@ -2820,7 +2820,7 @@
       "id": "2026-12-29-adda5acee0390da214e1",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T13:31:34Z",
-      "last_ranked_at": "2026-12-30T11:01:46Z",
+      "last_ranked_at": "2026-12-30T11:16:28Z",
       "first_published_at": "2026-12-29T11:34:04Z",
       "latest_published_at": "2026-12-29T11:50:04Z",
       "total_article_count": 6,
@@ -2962,29 +2962,43 @@
       "rank": 20
     },
     "2026-12-29-360e78c6bee33dd1ce5b": {
-      "title": "2027年“国补”政策出炉；国务院国资委明确支持中央企业股票回购增持丨港股早报 - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IY0lqUTZwa09GTHFMTUEzYklNY3RZZkFZZUx1MG1rVEtKLTFfWDlKQ0lncTczVTNpWUtyZW9sTHBTNVFYYXd5NkxzQjViWHNraXdCLTFoRElqU2pMc0w0NEJmYUUtQQ?oc=5",
-      "summary": "2027年“国补”政策出炉；国务院国资委明确支持中央企业股票回购增持丨港股早报 东方财富 2027年“国补”政策来了！买哪些消费品有补贴？ 央视网 明年买新能源车必看！“国补”最高2万元 中国日报网 以旧换新进入第四年 补贴重心转向电梯与养老 同花顺财经 已惠及约7.8亿人次，2027年这份清单，别错过 凤凰网",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "东方财富",
-      "publisher_url": "https://finance.eastmoney.com",
+      "title": "国务院国资委明确支持中央企业股票回购增持 - 人民日报",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nTVY2aXNEMW80RWJiUFRfeGR3T3MtQkxPT0htR3hHQmlkTzg1V3NvNFVNZDNFd3hMakFUMXR1NEtTTERhYWVTS0tXaFdBdk5UYkJyV29kVXZkZWY0UkdHMFdZN0NhLVJtWjY0dDdrV25YNk45enIwOEQzN1pHR3c?oc=5",
+      "summary": "国务院国资委明确支持中央企业股票回购增持 人民日报 “国家队”最新发声：坚定看好中国资本市场 东方财富 低位+低市净率+低市值 央企股揭秘（附股） 新浪财经 利好袭来！“中字头”个股，大涨 凤凰网 国资委三项考核激励待细则 央企回购注销落地看现金流 同花顺财经",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "人民日报",
+      "publisher_url": "http://paper.people.com.cn",
       "country": "CN",
-      "published_at": "2026-12-30T01:27:04Z",
+      "published_at": "2026-12-30T11:13:31Z",
       "lang": "zh",
       "t": "",
-      "source_count": 7,
-      "article_count": 8,
+      "source_count": 9,
+      "article_count": 10,
       "sources": [
         "21财经",
         "东方财富",
+        "中华网新闻",
         "中国共产党新闻网",
         "中国青年网",
+        "人民日报",
         "人民网财经",
         "北京日报",
         "新华网"
       ],
       "articles": [
+        {
+          "title": "国务院国资委明确支持中央企业股票回购增持 - 人民日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nTVY2aXNEMW80RWJiUFRfeGR3T3MtQkxPT0htR3hHQmlkTzg1V3NvNFVNZDNFd3hMakFUMXR1NEtTTERhYWVTS0tXaFdBdk5UYkJyV29kVXZkZWY0UkdHMFdZN0NhLVJtWjY0dDdrV25YNk45enIwOEQzN1pHR3c?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://paper.people.com.cn",
+          "published_at": "2026-12-30T11:13:31Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "人民日报"
+        },
         {
           "title": "2027年“国补”政策出炉；国务院国资委明确支持中央企业股票回购增持丨港股早报 - 东方财富",
           "t": "",
@@ -3097,13 +3111,13 @@
       "id": "2026-12-29-360e78c6bee33dd1ce5b",
       "detail_path": "data/events/2026-12-29.json",
       "first_seen_at": "2026-12-29T15:16:30Z",
-      "last_ranked_at": "2026-12-30T11:01:46Z",
+      "last_ranked_at": "2026-12-30T11:16:28Z",
       "first_published_at": "2026-12-29T11:29:25Z",
-      "latest_published_at": "2026-12-30T01:27:04Z",
-      "total_article_count": 9,
-      "total_source_count": 8,
-      "rank": 5
+      "latest_published_at": "2026-12-30T11:13:31Z",
+      "total_article_count": 10,
+      "total_source_count": 9,
+      "rank": 3
     }
   },
-  "updated_at": "2026-12-30T11:01:46Z"
+  "updated_at": "2026-12-30T11:16:28Z"
 }
