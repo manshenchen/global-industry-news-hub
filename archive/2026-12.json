@@ -1,8 +1,63 @@
 {
   "month": "2026-12",
-  "updated_at": "2026-12-30T15:31:36Z",
-  "total": 78344,
+  "updated_at": "2026-12-30T15:46:20Z",
+  "total": 78373,
   "items": [
+    {
+      "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
+      "link": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
+      "summary": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
+      "source": "France 24 English",
+      "category": "国际",
+      "publisher": "France 24 English",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "FR",
+      "published_at": "2026-12-30T15:40:00Z",
+      "lang": "en",
+      "t": "加利福尼亚州受到大规模厄尔尼诺现象的侵袭 旧金山机场停机坪被洪水淹没"
+    },
+    {
+      "title": "Millions risk too-high energy bills if they miss meter reading deadline this week",
+      "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
+      "summary": "The 4m-plus households in Great Britain on standard tariffs who do not have smart meters are urged to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not submit a meter reading before the price cap jumps 26% on Friday. ",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-30T15:38:45Z",
+      "lang": "en",
+      "t": "数百万的能源账单可能太高 如果他们错过了本周的计时"
+    },
+    {
+      "title": "DSA statement praising Cuban regime draws criticism from some Democrats",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+      "summary": "Democratic socialist group extolled the Cuban government as an ‘example of an alternative to US capitalism’ A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawi",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-30T15:37:27Z",
+      "lang": "en",
+      "t": "DSA声明赞扬古巴政权,"
+    },
+    {
+      "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2026-12-30T15:32:19Z",
+      "lang": "en",
+      "t": "Meta的AI主管道歉 使用污秽 并称人类'愚蠢'"
+    },
     {
       "title": "Kano Assembly raises 2027 budget to N1.22 trillion",
       "link": "https://www.premiumtimesng.com/regional/nwest/935826-kano-assembly-raises-2027-budget-to-n1-22-trillion.html",
@@ -15,6 +70,32 @@
       "published_at": "2026-12-30T15:29:15Z",
       "lang": "en",
       "t": "卡诺大会将2027年预算提高到1.22万亿"
+    },
+    {
+      "title": "Meta AI chief apologizes for using a slur at a private event - News-Press NOW",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTkFvTnc2b09oaC1YOW1kWlkyWmZyNi1JdEFtb25CSzkxd3R4bTZUMF9QemdlSS1BZXdWTk9yMXFQZm13SWdEZW5kUkg3T3pYQzRqckdvTDF5ZXZoNUVpWS1jU1JhVFprR3BkUWxNRmpDVGNZSktDS19VbWhhc2dpWXAxbnB4ZjA2SjFPQjlkbTdOemxxRTNPS25JS2hUQmNnOEQxMmxqZ19pbGdLd3JURkUxNUNXUVFzS0QxeXlRV1lSY0FoZUJXbTd4ajNSaW5uNUFEZkJJUzZLVHJTdFJWSHJmanpBS2cxN1NGVEFZRHMxazl4cDF4amZQYw?oc=5",
+      "summary": "Meta AI chief apologizes for using a slur at a private event News-Press NOW",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "News-Press NOW",
+      "publisher_url": "https://www.newspressnow.com",
+      "country": "US",
+      "published_at": "2026-12-30T15:28:09Z",
+      "lang": "en",
+      "t": "Meta AI 主管为在私人活动中使用污泥道歉 - News-Press NOW"
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "summary": "How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "country": "US",
+      "published_at": "2026-12-30T15:27:25Z",
+      "lang": "en",
+      "t": "Elon Musk如何复制Athropic的A.I. 并被抓住-纽约时报"
     },
     {
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
@@ -54,6 +135,19 @@
       "published_at": "2026-12-30T15:18:40Z",
       "lang": "en",
       "t": "过去十年,成人肥胖症增加 -- -- 调查"
+    },
+    {
+      "title": "Meta AI chief apologizes for language including slur he used at a private event - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUQ1bnhGVm1iZlBqYkhQejNTeWNYWXNweVRUV3dhRGs0eUIzLWlqX2FaSEVfcWtvSHNZbmZmRG5nOGg4OXFKV3V6Ym9IZU1BNEZGT3VKcDNoUmNqYl9uWXhRT2thMm5teVhMd255TFQ0Q3k5cXViTU9XamdmTXJIUTJqbGxRbzRxYi02eVBXU1RYc2hzZDdkbVZVXzhET1JBdDZtWlM2ZVc5WVHSAbABQVVfeXFMTjlmQ1FBbXA4QkZmcWY1WFJxaTBmVFQ0RUJ0LVV6ZlhqMTJTYTk0QXpUd1JrMnN4LW1RWDZEVlk4RjZJN1BuLVJDeC1kQTlJczR5YmRVYmVWOGpNamliNjhqLTB4ekZrTDlzV1FDMnJYY2JmeTMzNVByeUhEWG1hN1M3Y3RnT3d4Szd4SGJnbXU1WElXNWxaWWpsZERBWE1CM3oxR08yM2dvbmxtU1JhQ2I?oc=5",
+      "summary": "Meta AI chief apologizes for language including slur he used at a private event ABC News - Breaking News, Latest News and Videos",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "publisher_url": "https://abcnews.com",
+      "country": "US",
+      "published_at": "2026-12-30T15:16:08Z",
+      "lang": "en",
+      "t": "Meta AI头目为他在一次私人活动中使用的语言,包括污秽的言语道歉 - ABC新闻 - 突破新闻,最新新闻和视频"
     },
     {
       "title": "Microsoft AI chief warns of risks: What you need to know - CNBC",
@@ -204,6 +298,19 @@
       "t": "展望切尔诺贝利:进入禁区的文化之旅"
     },
     {
+      "title": "Inside White Dwarf 532 – The Legion of the Damned Return - Warhammer Community",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGtnU0xXeXdyTmJmRDVYQ3VPYkY1YnI4X1hMSjNDMmItMVNOcWtpV1lEYXdnWXdPZk1QWEhrek42R21CR2xYa2ROY2hzZjR6MHRsVUxDWVFma1c3NW5XaUVndTNkNUFxTzlXZlR6NWZybnE5cEVubmxBV3BvYS1BNU9vWC1JYWszd25kVmF5VUF2YmN5RC1QaHdkZXBRSUg4dTZCcW1oZTNkNExKT3FKTU42b0Vidw?oc=5",
+      "summary": "Inside White Dwarf 532 – The Legion of the Damned Return Warhammer Community",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Warhammer Community",
+      "publisher_url": "https://www.warhammer-community.com",
+      "country": "US",
+      "published_at": "2026-12-30T14:57:35Z",
+      "lang": "en",
+      "t": "白矮人532 – 被诅咒的回归军团 - 沃汉默社区"
+    },
+    {
       "title": "2026 Recap: Standout authors from Effiong Bob to Yakubu Gowon",
       "link": "https://www.premiumtimesng.com/entertainment/artsbooks/935819-2026-recap-standout-authors-from-effiong-bob-to-yakubu-gowon.html",
       "summary": "Despite the growing influence of artificial intelligence and digital publishing, biographies, autobiographies and historical accounts featured prominently among Nigeria’s notable book releases. The post 2026 Recap: Standout authors from Effiong Bob to Yakubu Gowon appeared first ",
@@ -267,6 +374,19 @@
       "published_at": "2026-12-30T14:43:30Z",
       "lang": "en",
       "t": "CBN预计尼日利亚经济将扩大5.13%,2027年外部储备将增至584.9亿美元"
+    },
+    {
+      "title": "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdS1nVnZfVmEzY1I5M2lWN3g4V1phQTl1TTlhVDFBeU8xa2tsUlI0VWEwRXdrVkUwbG1FbkRLRVRlSi1tSW82ejJyYkhGY1pNTkxELXUxQk1RX1otME13UnJ6eDJEaWJQQ3d1bTRfYUVPNG40UU5ybE9XVC1od0tFN3haMWtiRFI0U2ZncXlPSEJlZGIzNHFfYmM4MGMzenF3Q1NSRVl3R0hGRVAxaFFVVA?oc=5",
+      "summary": "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse Forbes GTA 6 quietly adjusts relationship system as players brand the update 'disappointing' and 'wild work' GAMINGbible GTA 6 Update Makes Jason and Lucia’s Relationship Harder to Maintain VICE GTA 6's Latest Update ",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Forbes",
+      "publisher_url": "https://www.forbes.com",
+      "country": "US",
+      "published_at": "2026-12-30T14:42:52Z",
+      "lang": "en",
+      "t": "“ GTA 6 ” 补丁让玩家更讨厌的东西 — Forbes"
     },
     {
       "title": "俄乌开始新一轮战俘交换 - 重庆日报",
@@ -517,6 +637,19 @@
       "t": "在短短的新年停火之前,俄罗斯和乌克兰各换350名战俘"
     },
     {
+      "title": "ロシア大統領と電話会談 トランプ氏（時事通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wT2txaVN6eGZDRnhXRTNRT2FYMnFmVXZ5cjNZVDJmTFBhVmZFM3ZsSkszczdyUW1wRkpnMW1nSkhtWFZNRUJudWpUaUxHYmk2TEVxRDdMVmlPZVg3czBOT2FTenNBLVkzaUZ2V2JUUV9rUGVlMUhOYkVNVmU5VGM?oc=5",
+      "summary": "ロシア大統領と電話会談 トランプ氏（時事通信） Yahoo!ニュース 米ロ首脳、ウクライナ協議 捕虜交換の成果アピール 沖縄タイムス社 １月にも５００人ずつ捕虜交換、ロと合意 カナロコ プーチン氏とウクライナ情勢協議と米大統領 徳島新聞デジタル ロシアとウクライナが３５０人ずつ捕虜交換 佐賀新聞",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T14:11:19Z",
+      "lang": "ja",
+      "t": "专访俄罗斯总统-雅虎!新闻."
+    },
+    {
       "title": "Sowore campaigns in Abia, vows to secure Nnamdi Kanu’s release",
       "link": "https://www.premiumtimesng.com/news/top-news/935795-sowore-campaigns-in-abia-vows-to-secure-nnamdi-kanus-release.html",
       "summary": "“We want to discontinue the civil war that Nigeria is waging against the people of the South-east, so that we can all become one,” Mr Sowore told supporters. The post Sowore campaigns in Abia, vows to secure Nnamdi Kanu’s release appeared first on Premium Times Nigeria .",
@@ -554,6 +687,19 @@
       "published_at": "2026-12-30T14:05:55Z",
       "lang": "en",
       "t": "游客绕过比萨塔的安保和降落伞"
+    },
+    {
+      "title": "Regulator Seeks Records Of Meeting At Which Neville Tata Appointed SDTT Trustee - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzFJR3FVUmhySmkzaWRGM192OWlRMk9jZ1JxVi1pR1dDQmJPZzRWSTQ5TEVYeXdzMEVqLUkwRkZjU3pSZkNSbFg4MU8tOGZpem9PbzNPU2FKWmp2ckRlY1ZZajREM3FYMUhYenQ2MnY5ZW1oeUZvNFIzM1FpQzZDT2tpSHlTdWdCMWdLUXEySElPYURzaVZaQy1CNmJNc1dGMDRGNVFLX25xTzhkQnVWbzEtVG9CYVZk?oc=5",
+      "summary": "Regulator Seeks Records Of Meeting At Which Neville Tata Appointed SDTT Trustee NDTV Key Tata Trust Gets Regulator Nod to Appoint Members by Jan. 15 Bloomberg.com Maharashtra Charity Commissioner seeks minutes of meeting that inducted Noel Tata's son Neville into trust board Tele",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "NDTV",
+      "publisher_url": "https://www.ndtv.com",
+      "country": "IN",
+      "published_at": "2026-12-30T14:05:17Z",
+      "lang": "en",
+      "t": "管理者寻求Neville Tata指定SDTT受托人会面的记录 - NDTV"
     },
     {
       "title": "生态环境部加强新生产机动车等排放达标监管 - 新华网",
@@ -619,6 +765,19 @@
       "published_at": "2026-12-30T14:00:50Z",
       "lang": "en",
       "t": "Bevri.ai 推出人工智能贷款来源系统-住房网"
+    },
+    {
+      "title": "Man Spots Something Caught In Woodland Fence Before Discovering A Struggling Young Deer - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWtuWWlDTExfQW0wamlVUzkycU43Z0F3RzlhQmpONHBVTC0tTmxoR1hGdl9lRlFlT1RsUzVoZldJeUt3RHA3T2lKNWJlcEhEb0hNTF9qTnA3aGVrbTZMUHpleE1SaEtQdXJXSHRicXdjRkRzMmRIaWtHenpNRzNTZVVlWUQwYVgyVDlCLTdmQ01rdFE?oc=5",
+      "summary": "Man Spots Something Caught In Woodland Fence Before Discovering A Struggling Young Deer Yahoo",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Yahoo",
+      "publisher_url": "https://www.yahoo.com",
+      "country": "US",
+      "published_at": "2026-12-30T14:00:39Z",
+      "lang": "en",
+      "t": "人斑点发现在林地栅栏里 发现的东西 发现一个挣扎的年轻鹿 - 雅虎"
     },
     {
       "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion - PBS",
@@ -909,6 +1068,19 @@
       "t": "NH工作队建议有针对性地实施AI监管,而不是扫荡路障-NH Business Review"
     },
     {
+      "title": "紅白歌合戦2026タイムテーブル発表、ミセスは3回登場 出演順・曲目一覧 - 福井新聞社",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92WURYdVUzYWZPSjl3QUp1S24xMXBadmVCN1lzcDJiOTBzT2Q0eG5URTkyOUxvRGQwbGNTWURjVjBEOHJWYjVoV3pPazRVZkh5YzdVUTZNcnlNS21Sd1E?oc=5",
+      "summary": "紅白歌合戦2026タイムテーブル発表、ミセスは3回登場 出演順・曲目一覧 福井新聞社 「もうお腹いっぱい」視聴者うんざり…紅白だけじゃない、NHKの“ミセスで始まりミセスで終わる”1年間の酷使ぶり Yahoo!ニュース 【紅白】NHK、あす放送『第77回NHK紅白歌合戦』タイムテーブル公開 吉田拓郎、玉置浩二の曲順決定 ｄメニューニュース 【紅白リハ】２年連続大トリのミセス、会いたい人明かす「音楽業界でいろんな伝説を作られた方」 日刊スポーツ 「紅白歌合戦2026」タイムテーブル発表！EBiDAN、モナキ、イコラブ、ちいかわ、ILLITらの登場時間帯が明",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "福井新聞社",
+      "publisher_url": "https://www.fukuishimbun.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T13:53:00Z",
+      "lang": "ja",
+      "t": "红白歌火柴2026时间表公布 夫人出场3次-福井申本."
+    },
+    {
       "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
       "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
       "summary": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
@@ -1167,6 +1339,32 @@
       "published_at": "2026-12-30T13:28:13Z",
       "lang": "en",
       "t": "2026奖学金大事记-科尔比新闻."
+    },
+    {
+      "title": "\"Werwulf\": Zuschauer verlassen Kino wegen drastischer Szenen - WEB.DE",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2NrMmRfczVNdUlHUlJYeDExVWxQM0tmUUJpWTNEdzAxRDVFMlJLVmVvU1h4US10dXB3SUcwTjZjVHktRWY1Q1RDMmVjWW03MU9NMzd5NmlTUXB2U3NFTWVNclg1bmZEVGwtVzFtOEpXSFMtSWZEdVRKMTctenkyZGYxMzcxVE9haHp3dnVlenQwTlBUZWVpMXNpbXNBNUtBZUExU3dORldIelk?oc=5",
+      "summary": "\"Werwulf\": Zuschauer verlassen Kino wegen drastischer Szenen WEB.DE \"Werwulf\": Zuschauer flüchten wegen drastischer Szenen aus dem Kino RTL.de Aaron Taylor-Johnson verstummte für „Werwulf“ fast sechs Wochen lang BILD Anschwellendes Wolfsgeheul: „Werwulf“ mit Aaron-Taylor Johnson ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "WEB.DE",
+      "publisher_url": "https://web.de",
+      "country": "DE",
+      "published_at": "2026-12-30T13:28:13Z",
+      "lang": "de",
+      "t": "\"Werwulf\":观众因剧情激烈离开电影院 - WEB.DE"
+    },
+    {
+      "title": "Ich erforsche Vitamin D seit 40 Jahren – diese Dosis nehme ich täglich ein - Business Insider Deutschland",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOV80Z0ZEU1NKamRDUkVzQ1VVbHJJZGR6am5pczBRSE9hOXVqU1lOY3Q5TEFzdE81dzVFTXNicG1UdjV4SENJRkExdmM4S1d0YWc5cU4zNUc0RnN1eHkycHZuT2YxRDR6VkFJQU40aGRDWkZsSGtpaFU2YXE4VGdrQWVKNmxBbWdLcG9JcXVJMWF6UE9mLW5ydUJ5U0N1bVNPTlBocHRPUy1oMTkxbEJWSTZSUzBscUJLWWozQ0JoaWNjdDlpeE95Vk5YSzE3RW1TMVhV?oc=5",
+      "summary": "Ich erforsche Vitamin D seit 40 Jahren – diese Dosis nehme ich täglich ein Business Insider Deutschland Gefahr im Supermarktregal: Warum hochdosiertes Vitamin D krank machen kann DerWesten Vitamin D im Winter: Wer tatsächlich Tabletten braucht und wer darauf verzichten kann Joyn ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Business Insider Deutschland",
+      "publisher_url": "https://www.businessinsider.de",
+      "country": "DE",
+      "published_at": "2026-12-30T13:28:00Z",
+      "lang": "de",
+      "t": "我研究维他命D已有40年 — — 我每天服用这种剂量 — — 德国商业内幕"
     },
     {
       "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
@@ -2067,6 +2265,19 @@
       "t": "Gucci的内部会议过多——雅虎!新闻"
     },
     {
+      "title": "Bordcomputer enthüllt wohl Putins wahre Pläne – „Technischer Defekt“ nur als „Nebel“? - Frankfurter Rundschau",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYy1QU1FpcmMtcHVneGpaTDItMGhRWWpsZ0MzRWMtMnF0cklyUU9HUmFCRE1IWlduaEY0Y0NxYVRtQWNraUdoMlhmU1ZKVG9BTnd3OWxFZno0ek1vN1BGd29NS2pYMEwwUGQ4dmhoUnlXYTFMb0RhWXRnUjRFMjRfNlQtWHRPbUd6UXBKX3Nn?oc=5",
+      "summary": "Bordcomputer enthüllt wohl Putins wahre Pläne – „Technischer Defekt“ nur als „Nebel“? Frankfurter Rundschau Russland und Finnland: Wladimir Putin erklärt Marschflugkörper-Vorfall mit technischem Fehler DIE ZEIT „Putin hat eine verschleierte nukleare Drohung ausgesprochen“, warnt ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Frankfurter Rundschau",
+      "publisher_url": "https://www.fr.de",
+      "country": "DE",
+      "published_at": "2026-12-30T12:33:49Z",
+      "lang": "de",
+      "t": "机上电脑可能揭示了普京的真正计划 — — “技术缺陷”只是“雾”而已。"
+    },
+    {
       "title": "Kuba: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig - DIE ZEIT",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcEZJMnBheDB5UjUweDQyRzJucWNsU0I4azI2SnUyVmNwaDlLZkF3MU1OMDRxQ0Vtb1B6QkJtTjJtbDdzZEdrVkVzTDRIaXBwakpjYUNYdlZDdWpVeVpWOTlfbnNSYmRBYU1JUnpPRGIzM0s4SDU3TXBudEM1U2xldzBQeFJ1T0t2YkVnVnl6SGp6RkpCZWFuRjUxUk1EUQ?oc=5",
       "summary": "Kuba: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig DIE ZEIT Neue Begründung - Trump zu Angriff auf Kuba: \"Wollen Kommunismus aus dieser Hemisphäre vertreiben\" Deutschlandfunk Rubio zwischen Trump, Kuba und Venezuela: Warum der US-Außenminister plötzlich auf die",
@@ -2130,6 +2341,19 @@
       "published_at": "2026-12-30T12:31:15Z",
       "lang": "en",
       "t": "随着安全恐惧的加剧 - ABC7 芝加哥"
+    },
+    {
+      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - 6abc Philadelphia",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcld6QXZITzdsS25ueDFHRmVjMkhwcm1weEpjZ2ZlSVFRZ3R2eDRGay1rbVlOVFRqQzFrUHRiODU1WUVGVUVRZDhqdU05R3BjcFFUZ2dSbnFaeVMzUkRyUXVWNlhySVNBa0tPa1Q1S1dVXzBmUkhxOHllTzcybHdhTDRWdGViYWh5aGhlZTZZU3psVDRDOW5vWHZ6SnZqSHRIZmF2NC1oNGtLQjNw?oc=5",
+      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow 6abc Philadelphia",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "6abc Philadelphia",
+      "publisher_url": "https://6abc.com",
+      "country": "US",
+      "published_at": "2026-12-30T12:31:15Z",
+      "lang": "en",
+      "t": "随着安全恐惧的加剧,"
     },
     {
       "title": "First Thing: UN security council members denounce US attack on Cuba",
@@ -2508,6 +2732,19 @@
       "lang": "zh"
     },
     {
+      "title": "Sift und Glistening Summit: Weitere Malware in Claude Desktop entdeckt - Golem.de",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTm9tdVhzbUczYkxvUEtIdkR0bXZnQU5YWldDem5PMFhQUnZRTm8yODczZnEtdGd3Q09hMUNFSkJhREMyRjNRMlZFeGVPbGdqMFJfTlpESE1xRlBvT0Q4eC1vdTJMamljVDhudmtlOXFlV2hka2hURDlPZC10QzBLcnN4V09IclNOZzJ3R1RUREV2TGtLbWdlV1h2NXB4N0czejdtOFJrRTc0VEZCOHN4WDF3?oc=5",
+      "summary": "Sift und Glistening Summit: Weitere Malware in Claude Desktop entdeckt Golem.de Anthropic und der Harness: Warum die Wahl des KI-Programms Kosten verdoppeln kann FAZ Entwickler will Sperrung seiner Accounts aufklären – und deckt heimliches Schnüffel-Modul in Claude auf GameStar C",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Golem.de",
+      "publisher_url": "https://www.golem.de",
+      "country": "DE",
+      "published_at": "2026-12-30T12:17:01Z",
+      "lang": "de",
+      "t": "Sift and Glistening Summit:在克劳德桌面发现的更多恶意软件 - Golem.de"
+    },
+    {
       "title": "The Fed, A.I. and Other Big Questions for 2027 - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUTYzdzZPdmxZb0dsTGhEUUg0THpGV1BMMXhlaldsdjZWSDkwRXpKcURlX2lkdXlMYXJXYzZua2Z6WkxMNHI1b2kwUmpFUkFGVmVXSVNGdVNsTzA3VjV2anppeVVMcTFId2NXQUhYWEwtVS1kbmhVSVZ2MmlqaDBJU1ZVcUg2R1ZoTFBZ?oc=5",
       "summary": "The Fed, A.I. and Other Big Questions for 2027 The New York Times",
@@ -2532,6 +2769,19 @@
       "published_at": "2026-12-30T12:15:11Z",
       "lang": "de",
       "t": "俄罗斯人飞出大规模出击:200多名乌克兰矿工被困地下-n-tv.de"
+    },
+    {
+      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzNTeUU4YmFaWnV6Q1NmWGNvY2ZZdmFhWjdRUGhfbnFuSURHa0Nsbm9JT2pLNUZWNTA0WHo3NnBfSXBnVEVIZ3E1ZVNoODF2MXU2YlNYZjI5Rk9XempPV20zR1FmM1NuSnJGQjU0OVBIN3NlaE1ueG13Xzc0Skc1SkZueW9FWlk3SnZ5bTk3aw?oc=5",
+      "summary": "iOS 27 adds an all-new app to your iPhone’s Home Screen 9to5Mac Your iPhone just got smarter with 5 new Siri tricks Fox News 5 iOS 27 Upgrades For Older iPhones That Make Updating Worth It Engadget iOS 27 has five new iPhone features I’ve been really loving 9to5Mac 5 reasons to g",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "9to5Mac",
+      "publisher_url": "https://9to5mac.com",
+      "country": "US",
+      "published_at": "2026-12-30T12:15:00Z",
+      "lang": "en",
+      "t": "iOS 27 为您的 iPhone 家庭屏幕添加全新应用程序 - 9to5Mac"
     },
     {
       "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
@@ -4003,6 +4253,19 @@
       "t": "致命悲剧摇摇奈玛俱乐部:守门员在灾难后被救回-SPORT1"
     },
     {
+      "title": "DSV-Adler am Boden: Zwischen Ratlosigkeit und Durchhalteparolen - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPM0tERXlfX0VnUmxOUlFrSklqTjFNR3A4N3JXdVMtT0lkczN5V1pGc1VWZkwtMW1QblIzTktfTHZXMGo5REt6ZUZLSW4wNXZzZ1Q4d0dYRnNRTGQtQjluN0JXVXZPMHY4b2NzM1NJdlA0M3F5TkMtU2xNcTNKYU5PMkR3UnVMMy03OU1hUy15c190dFNsbXJJY2ZFZEZlaVRXSzRVZlptdDhYcjZZSFE3RnVUUV96YXozeElzVUpmRE5sX2Z2a3dvdy1MdGNEY09NdjRQaTlHMVBmWHJsMWtQWUZCc0syLURJQ0xyS2RGZlltYWttbXFQcUpfYTBYc3Yydy1JTEJkTXRCM2phTTRGUw?oc=5",
+      "summary": "DSV-Adler am Boden: Zwischen Ratlosigkeit und Durchhalteparolen Eurosport «Kriegen Dresche»: Der Skisprung-Absturz und die Folgen DIE ZEIT Die deutschen Skispringer und das Anzugmaß-Problem sportschau.de Vierschanzentournee: Bei unseren Skispringern fliegt nicht mal der Trainer B",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Eurosport",
+      "publisher_url": "https://www.eurosport.de",
+      "country": "DE",
+      "published_at": "2026-12-30T11:12:00Z",
+      "lang": "de",
+      "t": "DSV 鹰在地面上:在 Stolling 和 Stamina - Eurosport之间"
+    },
+    {
       "title": "吉田拓郎が紅白に 異例の前日発表 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTWDhkNVFfQXpWZFBQUDlyeTROZ2FMbVBnWHJxVzlfcFV0RUg5ckNYRUlVX3NtenJMN1dKal9Lb2NxX2V0M3Vtbk81dWZnajVI?oc=5",
       "summary": "吉田拓郎が紅白に 異例の前日発表 Yahoo!ニュース 「でるのマジ？」 NHK紅白歌合戦、32年ぶり出演の“大物アーティスト”に「紅白出るの！？」「えらいことに」「ヤバすぎる」 Yahoo!ニュース 紅白歌合戦とオールナイトニッポンが夢のコラボ ！吉田拓郎「音楽の誘惑に勝てませんでした」 ニッポン放送 NEWS ONLINE 吉田拓郎さんが紅白出場 特別企画、３２年ぶり２回目 沖縄タイムス社 吉田拓郎が32年ぶり紅白出場 制作統括「こちらが紅白からの最後の発表」曲は「人生を語らず」 日刊スポーツ",
@@ -4078,6 +4341,19 @@
       "published_at": "2026-12-30T11:08:31Z",
       "lang": "en",
       "t": "关于在生产力统计中寻找AI - 经济学家"
+    },
+    {
+      "title": "Mark Rober’s Next Experiment? A Netflix Series - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc19QZU51X0d1YldaT3VaQjFMS1pLN2lLdUdabDhZV21BcHU4VDh5czI4WUxvXzlheGx6ZTZmbkRqZDZGdFVMb1Z3UGJsNjYtajQyV19rWGhuVXVhMDVUUlVndU0yekcwUTVwQVQwcjVLeS14Zjk5aklwTko4eVRjUl9tQlVMWEhISXc?oc=5",
+      "summary": "Mark Rober’s Next Experiment? A Netflix Series The New York Times",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "country": "US",
+      "published_at": "2026-12-30T11:08:15Z",
+      "lang": "en",
+      "t": "马克·罗贝尔的下一个实验?"
     },
     {
       "title": "I'm studying AI at Vanderbilt. Here's why it's worth the risk | Opinion - The Tennessean",
@@ -4465,6 +4741,18 @@
       "published_at": "2026-12-30T10:55:15Z",
       "lang": "en",
       "t": "2027年:蒂努布敦促和平选举,各政党和谐相处."
+    },
+    {
+      "title": "跨年冷空气来了！@梅州人，元旦假期天气预报请查收 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFVHZEVHem1PMzl5UEZOOEhZMmh4eVJoMW85ZHFRTzluWEQ1ZGNnSVMtMEMtdFRyRUFETnhTYlpfYm5JLVZ2Vm5PSlFmTmI0ZmxjQ0VUZUtfUi1PancxU2gxRTU4N3BXb1JXTDRwdUV3eVVWYzdpQXNrSGk3T1E5c3hSWEFoWlA0QVhNMg?oc=5",
+      "summary": "跨年冷空气来了！@梅州人，元旦假期天气预报请查收 搜狐网 “跨年寒潮”要来了 专家：厄尔尼诺放大冷暖波动 新华网 元旦要冻透，雨雪冻雨冰粒落区看这里→ 光明网 青观气象｜2027年1月将有6次冷空气过程影响我国，需关注低温雨雪等天气 中国青年网 元旦假期要降温了 跨年寒潮要来了 新浪财经_金融信息服务商",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "搜狐网",
+      "publisher_url": "https://m.sohu.com",
+      "country": "CN",
+      "published_at": "2026-12-30T10:55:13Z",
+      "lang": "zh"
     },
     {
       "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
@@ -5464,6 +5752,18 @@
       "t": "Russ Winstanley,开拓北方灵魂的DJ,死于74岁"
     },
     {
+      "title": "AI剧已经开始分流广告商，热播AI剧《同行相轻》主创：AI长内容仍在等待“花千骨时刻” - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fak44VXctTWNfUTFGS1U0aU9IVWxldzRNV0dzbTBtY2ZvcDAwQjIybktnUHBMT0J4NW5WRjN3M0FRX2tVQ3dYZlFiblNTaHQxcFFkU0N5Z2NieVBBWlNuelpDd1Jydw?oc=5",
+      "summary": "AI剧已经开始分流广告商，热播AI剧《同行相轻》主创：AI长内容仍在等待“花千骨时刻” 东方财富 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "东方财富",
+      "publisher_url": "https://finance.eastmoney.com",
+      "country": "CN",
+      "published_at": "2026-12-30T10:04:41Z",
+      "lang": "zh"
+    },
+    {
       "title": "Award-winning Australian writer accused of using AI to produce literary works - Anadolu Ajansı",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUIyQngwRWJtTmZtcVotOTdVc0JsV3AzeGFGem1kX2RTSnViaGNlSVF5VGxKM3hfUGtvcVhIZ3RoWnduUTFSYzRJcTQtT1o3S3hzbVAtNVFTRlJsa3hJX0FLV0pVZ2xpSHV5UjI1dmk1RDdvOTE2eFNlWFJBSnowM0lvMGUwQ2s4b3I1ZWhHR2pibU9Wd2N3bmZSWEhXVnRobmpFVlJXU3VNdjVGb1FHdVh1dW1wdWhJNEtST0Vxam0?oc=5",
       "summary": "Award-winning Australian writer accused of using AI to produce literary works Anadolu Ajansı",
@@ -6142,6 +6442,19 @@
       "published_at": "2026-12-30T09:36:33Z",
       "lang": "en",
       "t": "GTA 6 玩家正在制作地图并研究剪切内容以预测潜在的单层 Player DLC - IGN"
+    },
+    {
+      "title": "【RIZIN】シェイドゥラエフ、”岩のような筋肉”で計量パス！「身体、彫刻か！？」秋元強真にも「デカくなった」の声 - efight.jp",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGc2UThmX25KVXIxTk5XaGxOaExkWElJU2pBZWtpMVNKYWlDUzh2cEk5X2UyV2E1WnVqTFo2cTZ5TnZCc1c5UFY3N1hYakp0VkJ4UDhfSkxrQUhlcklZSFRYQ2ZXM0pHNmVHVmdsLTFNWkRkd0RkWDF3OTdDb0ZSUE9JVlV0YmZhMEkyYmVBbTF1Wk5rN0tfQ0t2YzhKaHBsUTkxa2U5SG5TbW8?oc=5",
+      "summary": "【RIZIN】シェイドゥラエフ、”岩のような筋肉”で計量パス！「身体、彫刻か！？」秋元強真にも「デカくなった」の声 efight.jp 【RIZIN】シェイドゥラエフ、”岩のような筋肉”で計量パス！「身体、彫刻か！？」秋元強真にも「デカくなった」の声（イーファイト） Yahoo!ニュース 【超RIZIN.6】秋元強真「誰も文句のない内容でベルトを巻きたい」強い覚悟で打倒シェイドゥラエフへ!【インタビュー】 オリコンニュース 【RIZIN】20歳・秋元強真、日本格闘技史に刻むアップセットへ「全てを捨ててここまで来た」 王者シェイドゥラエフと20秒フェイスオ",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "efight.jp",
+      "publisher_url": "https://efight.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T09:35:35Z",
+      "lang": "ja",
+      "t": "“B、雕塑?"
     },
     {
       "title": "Vogts wird 80: Der Rekord-Dauerbrenner der Bundesliga – Netzer adelt „wertvollsten Spieler“ - Transfermarkt",
@@ -7710,6 +8023,19 @@
       "lang": "zh"
     },
     {
+      "title": "画像・写真 | 株にハマる水谷隼、ケタ違いの爆益 株デビュー9年目で初の年間プラス！取引スクショ公開 2枚目 - オリコンニュース",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZeWJ0N2RQSklzbzJkVElaN0d3N2hHTHBFSFJ5QzdWRmkwdkw3STludWtBeWllbWhtbk9FSXdMUGNVV0U2aXFGUEF1UUhldm95QUVLcE1TY2JSdw?oc=5",
+      "summary": "画像・写真 | 株にハマる水谷隼、ケタ違いの爆益 株デビュー9年目で初の年間プラス！取引スクショ公開 2枚目 オリコンニュース Hey! Say! JUMPがドームツアー「Juliet」で魅せた恋のときめき、大人の色香、狂おしいほどの愛（WEBザテレビジョン） Yahoo!ニュース NHK紅白歌合戦のインスタグラム（＠nhk_kouhaku）から スポニチ Sponichi Annex Hey！Say！JUMP「スペシャルなお知らせがあります」東京ドーム公演初日にデビュー20周年迎える来年の初スタジアムツアー開催を発表 中日新聞Web 20周年Hey！S",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "オリコンニュース",
+      "publisher_url": "https://www.oricon.co.jp",
+      "country": "JP",
+      "published_at": "2026-12-30T08:32:00Z",
+      "lang": "ja",
+      "t": "图片与照片 Hayao Mizutani, 一家拥有股份的公司,"
+    },
+    {
       "title": "港股三大指数集体收涨，汽车、锂电池股走强，比亚迪股份涨超6%，宁德时代涨超4%；机器人、光通信走弱，大模型“双雄”大跌｜港股收盘 - 凤凰网",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPVk51eTNCTlRLODlaOXdvbnRTS2RIZnd4MEFHR0djRWxJYXphb05aLUxsN0ZmNnhKamJUZDZDSnBaN0hoSUlIRDNBMnM?oc=5",
       "summary": "港股三大指数集体收涨，汽车、锂电池股走强，比亚迪股份涨超6%，宁德时代涨超4%；机器人、光通信走弱，大模型“双雄”大跌｜港股收盘 凤凰网 港股收评：恒指、恒科齐涨，传媒、硬件设备、半导体下跌 凤凰网 港股收盘 | 三大指数集体收红 新股瑶芯微单日涨超90% 新浪财经 恒指收涨1.01%，恒生科技指数涨0.37% www.36kr.com 港股风向标｜多重因素制约增量资金入场 机构称行情信号仍需等待 搜狐网",
@@ -8464,6 +8790,19 @@
       "published_at": "2026-12-30T08:04:29Z",
       "lang": "en",
       "t": "泰米尔纳德邦最高法院反对马德拉斯高等法院下令取消基督教徒的BC配额,"
+    },
+    {
+      "title": "Negativpreis für Bundesregierung: Nabu kritisiert Energiepolitik mit „Dinosaurier des Jahres“ - WELT",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1p3eDdRd0dRX3M5VDlOS1pKVzJhamVwSFBsWVZoRFYxV1k4bW9CeW43Y1JseVoxdjVLdTM2TkJXMzBicEdqa2NQZGYyTWpsQkw5TnV4UmgzUVByNlBPSnA0VUNTWHFRSWVjS2VyYnMtUzJJVlk5YVVWZmJaOEpRNV92OXRyMWJLcmMyRUgtSGxtbi11dXVmcGZvaU9nSmJTR1RRR0cxbU9yLXRmalN0Q1NwTW1xTkJTX0NCY1M3bEZjNUJqYW90cExKZ1lPRFRtOFg2aGNlTHliQjljNEJPWEtOWURJQ2VvTU1ySHdHSzVuRkk?oc=5",
+      "summary": "Negativpreis für Bundesregierung: Nabu kritisiert Energiepolitik mit „Dinosaurier des Jahres“ WELT NABU verleiht Negativpreis für Energiepolitik der Bundesregierung tagesschau.de Highlights 2026: Hunde-Helden, Schafsinvasion und Dirty-Dancing-Roboter SWR „Dinosaurier des Jahres“:",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "WELT",
+      "publisher_url": "https://www.welt.de",
+      "country": "DE",
+      "published_at": "2026-12-30T08:04:06Z",
+      "lang": "de",
+      "t": "联邦政府的负价格:Nabu用“年度恐龙”批评能源政策"
     },
     {
       "title": "Most read stories of 2026 - No.2 - Aerospace Manufacturing and Design",
@@ -12121,6 +12460,19 @@
       "published_at": "2026-12-30T05:22:45Z",
       "lang": "en",
       "t": "Banksy的喷洒艺术品在哪 5年过去了?"
+    },
+    {
+      "title": "Dal Lake Freezes As Srinagar Sees Coldest Night At Minus 8.3 Degrees Celsius - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLU4wSC1sQi16QnRPUjVLaUpoZ3k1TzROSG5Sd0d1N1h3UUx0RHJud2Q4eEtseE1pN29tSzdDQWJMblBzZEdfN2Q5MEtYN05BVnZpVGFzMFVtRGd5MV9raUthVFB4Z3BJbWkzLURVSEJFdmlFNkh1UTFVSWprV2MtZ1BVRTE5QXVVcTNLUEhRTXc3UkVjQ2doOW54S2Nva2N1YkZGNUp1MVlMVWI0RHR0SFdFWkRWTUplZG5WNUlPd3g5c2ZSNVdJUmYtLUxfSUo0NzNPMzg0dk1CNnBpVzZseUo2NnN6WFVwWTVTQXNINNIB9wFBVV95cUxOcUQzUEwtV09hQlJXOGpFeGs4R1VmeG5ldFNLWDRlU0lKS2lyTUhKenFSVnM1ZUo2Zy1TVjBTN1QwaFctRlYydjVoalR5eHpQNlFtcmpVTVhVTG05WUwzanhHUFQ4OWtNdVFudWpoMTUxVklhcGI3bnRMUkFlWFhNYmo5MGdnMDhpTDA0S0ZkS2EyVTFEbEExSjVELVR3VmVMcGdET3JjcW0tczF0YnVibkZja0VjcnNOR29fbzYwRHlWTVZnSDJYRUlYV3NYaGhGVjAzdFZGMGtGYmFKaDFlNUppLTlYek0wUW1rOURsNE9uNERrU0N3?oc=5",
+      "summary": "Dal Lake Freezes As Srinagar Sees Coldest Night At Minus 8.3 Degrees Celsius NDTV Severe cold wave grips Kashmir, frozen lakes and damaged pipelines disrupt daily life Telegraph India Srinagar shivers at -8.3°C as snow-related death toll in J&K, Ladakh rises to 26 The New Indian ",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "NDTV",
+      "publisher_url": "https://www.ndtv.com",
+      "country": "IN",
+      "published_at": "2026-12-30T05:21:45Z",
+      "lang": "en",
+      "t": "达尔湖冻成斯里那加最冷的夜晚 摄氏8.3度 - NDTV"
     },
     {
       "title": "也门胡塞武装：沙特袭击红海港口城市穆哈，已致37人死亡，受害者包括渔民和救援人员 - 21财经",
@@ -20722,6 +21074,19 @@
       "published_at": "2026-12-29T22:00:00Z",
       "lang": "ja",
       "t": "2026年宣布结婚的名人>大演员将继续结婚 奥运金牌对阵将进入年底! (crank!)-Yahoo! news!"
+    },
+    {
+      "title": "Google is killing Camera Coach on Pixel phones because not enough people used it - Android Authority",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYl9GaHk5ajdaNzVqaGFCalhOem9id19TMmxSRmFUN2tZb1lWYVZONW1PUW1ubEhaUU1QRTIzMG5jWTdPUEc5QkRMOWdUYTVXNmQ2bUdNcWxma1VVZlVpYWpRUFp3cFgzWWNqcmc2T0hkc2l4d2xUNFJ2U21jOERJQlRGQkdVOS1jZ1E?oc=5",
+      "summary": "Google is killing Camera Coach on Pixel phones because not enough people used it Android Authority Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera 9to5Google Google pulls yet another Pixel AI feature that it hyped at launch The Verge Google admits defeat and kills ",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "Android Authority",
+      "publisher_url": "https://www.androidauthority.com",
+      "country": "US",
+      "published_at": "2026-12-29T22:00:00Z",
+      "lang": "en",
+      "t": "Google在像素手机上杀死了相机教练 因为用它的人不够多 - Android Authority"
     },
     {
       "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
@@ -189526,6 +189891,18 @@
       "published_at": "2026-12-24T07:21:11Z",
       "lang": "en",
       "t": "沙赫·鲁赫·汗的\"国王的设置序号\" 雅利安·汗的Cameo Revealed In-Credit Scene - 互联网电影数据库(IMDb)上\"国王的设置序号\"的资料(英文)"
+    },
+    {
+      "title": "Winter Cold Can Increase Stroke Risk: Aster Prime Hospital Neuro spine surgeon Advises Caution - India Education Diary",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ09JdkV4SENhdUkyWGRqUmJuOG1JVFBTYm03RGpscElTWGgtTjJ2ZElLWGRndGMyaVpjU3pZNTdqeE1MNnF0TjZNQWhrTWVlb1NnZWNDSmRwZHRsczczWmdoUXpRdnlRa3c1VWZ1OTNEdzI4R2VfNTZSLWE3dzFiX1kwR2paS0p1Ym45c3VEcWUtNzJMTVBUX3dBMDNZSkE3OVNVV3ZrWVNWTnpUQ3EyTTlYUll4Y1pNQlBLVWxoVGh4TlU?oc=5",
+      "summary": "Winter Cold Can Increase Stroke Risk: Aster Prime Hospital Neuro spine surgeon Advises Caution India Education Diary Cold Weather, Air Pollution Together Raise Risk Of Heart Ailments, Warns Cardiologist Deccan Chronicle Winter chill triggers surge in cardiac cases in Kanpur The T",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "India Education Diary",
+      "publisher_url": "https://indiaeducationdiary.in",
+      "country": "IN",
+      "published_at": "2026-12-24T07:21:11Z",
+      "lang": "en"
     },
     {
       "title": "As reports of 40,000-plus Oracle layoffs go viral, here’s what co-CEO said on job cuts days ago: First qu - The Times of India",
