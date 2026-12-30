@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-30T23:01:44Z",
+      "last_ranked_at": "2026-12-30T23:16:19Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,7 +168,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-30T23:01:44Z",
+      "last_ranked_at": "2026-12-30T23:16:19Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -408,12 +408,12 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-30T23:01:44Z",
+      "last_ranked_at": "2026-12-30T23:16:19Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-30T19:47:32Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-31-3d422badf1b2e14412f2": {
       "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
@@ -475,12 +475,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-30T23:01:44Z",
+      "last_ranked_at": "2026-12-30T23:16:19Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-31-09ca482fcd48b6a25569": {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News",
@@ -555,7 +555,7 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-30T23:01:44Z",
+      "last_ranked_at": "2026-12-30T23:16:19Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-30T21:26:34Z",
       "total_article_count": 4,
@@ -574,12 +574,13 @@
       "published_at": "2026-12-30T20:57:27Z",
       "lang": "en",
       "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "KATV",
         "kmph.com",
         "KOKI FOX 23",
+        "WCIV",
         "WGME",
         "WPDE"
       ],
@@ -621,6 +622,18 @@
           "publisher": "KATV"
         },
         {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - WCIV",
+          "t": "Google说,在圣诞日被黑客窃取了模型的AI代码 - WCIV",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbTNOSk9TTEJNS2piSEVWa25xUWhhYndUTkhCUXZ6bmVDelZ5eWNBX0o2R2VOSmpmRHczeERDblllU1YyWFFzUDJockNEYWhJUHZjb01CWWE2X25sZmRpeGJ0YXc2MUZBd0Z1Zm9RZzE1WmgyOGV3YjhTVkoxVHVzNmIyam9zLUE1cU42V2lRZlkwcjBDTkRhR0otbTVvcDlIcDg3Njh0Uk5WOTBMWlNKVWFRdTdobDk0Yzc2TlZJeFZaRUtvTExBd1Q4UDFBdmU3VnlieG9yNWlxZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews4.com",
+          "published_at": "2026-12-30T20:54:27Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCIV"
+        },
+        {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - WGME",
           "t": "Google说,在圣诞节那天, 模型的AI代码被黑客窃取 - WGME",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakxOLWUxZF9YVlpnX2s3NFYwWHFDdWRpVlptakkyRV9hR01vdjZtWGpRUHlYcmxhY1d6dnFScWRTN1NoREZuNjA4UHl6Ymhoa1B2UXJTV09GT2xwNXNtdVZqSVg2N1ZjYktwX2o0MnAwTUh3YUh6V1FBSWlHcnpqdndSSEZnaVpBXzk3NHhTUmx5dTFVeW1CQkNxVGxQM3lUeGZqUldzQ0kzV2JnbTlBeEx1dXRaNDBHcEFqU2hpMUU3ajlodmZldEVNNWRpNUpjejlEZA?oc=5",
@@ -648,12 +661,12 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-30T23:01:44Z",
+      "last_ranked_at": "2026-12-30T23:16:19Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-30T20:57:27Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     "2026-12-31-2d4025550b535a84a504": {
       "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
@@ -728,13 +741,80 @@
       "id": "2026-12-31-2d4025550b535a84a504",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-30T23:01:44Z",
+      "last_ranked_at": "2026-12-30T23:16:19Z",
       "first_published_at": "2026-12-30T13:56:04Z",
       "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 15
+    },
+    "2026-12-31-a2dad1a4521bc9205b06": {
+      "title": "两架美国航空公司飞机穿越古巴领空 - 北京日报",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGdSQi12dENoUVNTSWU1YTJYcjgzeDVFU2owcFBxcjVXQ3dxNTRTZWRfV0JmX1pKZlB6Yjd6emxJREFCQkFRQTVEcUZiMmxiMTlNTFFQMzVuZTdqNHJ2M0ZScEJ6QnlDbUNMUGJWbFhfSVhQc2tlb1hlYV9XQzNNUg?oc=5",
+      "summary": "两架美国航空公司飞机穿越古巴领空 北京日报 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "北京日报",
+      "publisher_url": "https://mobile.bjd.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-30T22:39:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "北京日报",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "两架美国航空公司飞机穿越古巴领空 - 北京日报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGdSQi12dENoUVNTSWU1YTJYcjgzeDVFU2owcFBxcjVXQ3dxNTRTZWRfV0JmX1pKZlB6Yjd6emxJREFCQkFRQTVEcUZiMmxiMTlNTFFQMzVuZTdqNHJ2M0ZScEJ6QnlDbUNMUGJWbFhfSVhQc2tlb1hlYV9XQzNNUg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://mobile.bjd.com.cn",
+          "published_at": "2026-12-30T22:39:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "北京日报"
+        },
+        {
+          "title": "外媒称两架美国航空公司飞机穿越古巴领空 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSHMyUTVZSWJWTVNMSkdHSHJFQTNqRUg0Y3hqZVJ3M1FSY21Ic1dTdDhPYkZVOEZkTUpwUko2dnZmZC1xQmJtVUh1YmhDNEI0bGw2WHNpRFZsU3hFa0Y3ekprRmtRUzhJYTRpbS1fNXE1aVdjZmhDQXVKbmlxYmt2OWtCdXNZMWZKMnl6Sm5MTk1TR2xFUDhsWXhB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-30T18:53:11Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "外媒称两架美国航空公司飞机穿越古巴领空 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15UjQxQXJxMEFPVVlSUV9TM3RzZlZiVnRQSXVJaDVYUWRkR2RPZGJobjVXZ1R2TUdnMzQ5SXZzSDA1SE54Ukt2bEotZVNTcnFlczh6TEV2eXIwbWQtVFE0azRZSDE2TGpnN05Jc0hDcFl4Nmxvd0pwdFZQOEJSUQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2026-12-30T18:48:02Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-31-a2dad1a4521bc9205b06",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-30T23:16:19Z",
+      "last_ranked_at": "2026-12-30T23:16:19Z",
+      "first_published_at": "2026-12-30T18:48:02Z",
+      "latest_published_at": "2026-12-30T22:39:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-30T23:01:44Z"
+  "updated_at": "2026-12-30T23:16:19Z"
 }
