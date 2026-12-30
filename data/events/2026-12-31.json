@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-30T22:01:35Z",
+      "last_ranked_at": "2026-12-30T22:16:21Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,7 +168,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-30T22:01:35Z",
+      "last_ranked_at": "2026-12-30T22:16:21Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -395,7 +395,7 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-30T22:01:35Z",
+      "last_ranked_at": "2026-12-30T22:16:21Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-30T19:47:32Z",
       "total_article_count": 5,
@@ -462,12 +462,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-30T22:01:35Z",
+      "last_ranked_at": "2026-12-30T22:16:21Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2026-12-31-09ca482fcd48b6a25569": {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News",
@@ -542,12 +542,12 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-30T22:01:35Z",
+      "last_ranked_at": "2026-12-30T22:16:21Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-30T21:26:34Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-31-78ca52130ff036eb2859": {
       "title": "Google says AI code for models was stolen by hacker on Christmas Day - kmph.com",
@@ -561,12 +561,13 @@
       "published_at": "2026-12-30T20:57:27Z",
       "lang": "en",
       "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "kmph.com",
         "KOKI FOX 23",
-        "WGME"
+        "WGME",
+        "WPDE"
       ],
       "articles": [
         {
@@ -604,18 +605,97 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WGME"
+        },
+        {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - WPDE",
+          "t": "Google说,在圣诞节当天, 模型的AI代码被黑客窃取 - WPDE",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLTFzRHc1dDhpTENtanBhXzR2Zld0WGpQNmM1bFVvaTg5QkpRZUE3OTBxZG9WMUVLcXRiR2tjeVJDZjg1cm10YTNBMlFHMDVOcm03a05aSmNvXzZKMkYwbUprWnZvWGtzWDZTWjdsd0ZDWFJ1U2tlbmJQbzhEa1dHRW9leUFoYWI0cEx3N3psOHFBV296Ti1XdEt6WDUzNnZjRmtMTDNPSEs0Q3p3Q1ZZc2VIb293U2FJYV9xQTNuWkRRNGM2OF9iOXdoLU9BSHA5djRiZQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://wpde.com",
+          "published_at": "2026-12-30T20:53:28Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPDE"
         }
       ],
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-30T22:01:35Z",
-      "first_published_at": "2026-12-30T20:54:06Z",
+      "last_ranked_at": "2026-12-30T22:16:21Z",
+      "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-30T20:57:27Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 14
+    },
+    "2026-12-31-2d4025550b535a84a504": {
+      "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuTy1QcVJZTGVHNDNXRDhUd21memNrckhORHhpdzY3R3RDb2pselltSHNPOUhSR0ltUzVVUElqTmZLVXY5cGJlbnNJOUJMX2w0NVJDVUtrUHZLMWxiOFRHbGhDQlVlUjc0TnlCRjdRQVRFTVFGZnJRSjVnTQ?oc=5",
+      "summary": "新年戏曲晚会在京举行 习近平等出席观看 中华人民共和国司法部",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中华人民共和国司法部",
+      "publisher_url": "https://www.moj.gov.cn",
+      "country": "CN",
+      "published_at": "2026-12-30T14:07:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中华人民共和国司法部",
+        "大河财立方",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuTy1QcVJZTGVHNDNXRDhUd21memNrckhORHhpdzY3R3RDb2pselltSHNPOUhSR0ltUzVVUElqTmZLVXY5cGJlbnNJOUJMX2w0NVJDVUtrUHZLMWxiOFRHbGhDQlVlUjc0TnlCRjdRQVRFTVFGZnJRSjVnTQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.moj.gov.cn",
+          "published_at": "2026-12-30T14:07:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中华人民共和国司法部"
+        },
+        {
+          "title": "新年戏曲晚会在京举行 习近平等出席观看 - 大河财立方",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JUE1laC16NkNBUnQxU0ViTUJ3MlBzMlNWcm1WOUdxeGxjRkM0bW5PeDQ2SF8zdlVoWHgzbUZFTkJNZWJlVHZqbnpPWUZRMjV3RHI3SnJRbjJGUU9SSDlXSnNiZGhvNk5TeWxOMVU0Ykl4LWstYlhZYnFIQXU?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.dahecube.com",
+          "published_at": "2026-12-30T13:58:39Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "大河财立方"
+        },
+        {
+          "title": "新年戏曲晚会在京举行 习近平等出席观看 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUdQVTZDNjAxblo5Z3gyeFphdkZXcGZ0LVVZMlhaa3I3ZXFGa041RENYR1hjTlUteWVYMUNMSGJ5d2dEQ01KUUwwaU9uZWY2OGczYW5QdkpnNWNSU1EyVU00V2NVUkZqN2JlYTVfUWlpak5zekV4aTZjZVJBVUVXWGVPUQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-30T13:57:38Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-31-2d4025550b535a84a504",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-30T22:16:21Z",
+      "last_ranked_at": "2026-12-30T22:16:21Z",
+      "first_published_at": "2026-12-30T13:57:38Z",
+      "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-30T22:01:35Z"
+  "updated_at": "2026-12-30T22:16:21Z"
 }
