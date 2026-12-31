@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,12 +168,12 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-31-989dc02f14a718671ed2": {
       "title": "民调：六成美国民众反对美国升级对古巴军事行动 - 新华网客户端",
@@ -421,7 +421,7 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-30T19:47:32Z",
       "total_article_count": 7,
@@ -429,25 +429,38 @@
       "rank": 5
     },
     "2026-12-31-3d422badf1b2e14412f2": {
-      "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGZnUE8zVEsyTW8tVGlwUUFnVjRaVnRINXR1a0psMHdpR19ZMTBweElwRm90cTFLSjFVdDJ3Uk4xSko1RFl0UlFLZ2xuQXREdUFlSXkzcGVxaU00RllNRUd5MHVzZnJXWkpLUXRXM0VIcnBrd3pOaVBlSTlNdDNRazVnc0FieDA3cldfSnRydkp0ZlM4ZGRoSlFJZ2tESDRDSGZmd2tn?oc=5",
-      "summary": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever Nasdaq",
+      "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGp4R3JYSG5ZRU5ET2VQX05ZM283QTBVQkdQT0pncVRlNkpqdHhHbzUybE01Q3hRX1dGME1yQ1pQUkM5bk4xeTV0SXpkdVpHMVZiaXFzZW9CRkFMTDlvcHFmQm5kS2JkZnI4ZUpyaExjdmx6X2VTeFNTdUxCVUdoYmxNRFQweWxjRjI2ZTBhd3FlakdZOWkwU0FhRXEydlRiTWc?oc=5",
+      "summary": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever Yahoo Finance",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Nasdaq",
-      "publisher_url": "https://www.nasdaq.com",
+      "publisher": "Yahoo Finance",
+      "publisher_url": "https://finance.yahoo.com",
       "country": "US",
-      "published_at": "2026-12-30T18:07:00Z",
+      "published_at": "2026-12-30T18:07:22Z",
       "lang": "en",
-      "t": "在拉力赛之后,我会买下人工智能的股票 永远保持它 - Nasdaq",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "在拉力赛之后,我会买下这个人工智能(AI)股票 并永远保持它——雅虎金融",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Longbridge",
         "Nasdaq",
-        "The Motley Fool"
+        "The Motley Fool",
+        "Yahoo Finance"
       ],
       "articles": [
+        {
+          "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Yahoo Finance",
+          "t": "在拉力赛之后,我会买下这个人工智能(AI)股票 并永远保持它——雅虎金融",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGp4R3JYSG5ZRU5ET2VQX05ZM283QTBVQkdQT0pncVRlNkpqdHhHbzUybE01Q3hRX1dGME1yQ1pQUkM5bk4xeTV0SXpkdVpHMVZiaXFzZW9CRkFMTDlvcHFmQm5kS2JkZnI4ZUpyaExjdmx6X2VTeFNTdUxCVUdoYmxNRFQweWxjRjI2ZTBhd3FlakdZOWkwU0FhRXEydlRiTWc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://finance.yahoo.com",
+          "published_at": "2026-12-30T18:07:22Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo Finance"
+        },
         {
           "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
           "t": "在拉力赛之后,我会买下人工智能的股票 永远保持它 - Nasdaq",
@@ -488,12 +501,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-31T00:01:53Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T17:47:22Z",
-      "latest_published_at": "2026-12-30T18:07:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 20
+      "latest_published_at": "2026-12-30T18:07:22Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 14
     },
     "2026-12-31-09ca482fcd48b6a25569": {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News",
@@ -568,7 +581,7 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-30T21:26:34Z",
       "total_article_count": 4,
@@ -687,7 +700,7 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-30T21:20:53Z",
       "total_article_count": 7,
@@ -767,12 +780,12 @@
       "id": "2026-12-31-2d4025550b535a84a504",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T13:56:04Z",
       "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-31-a2dad1a4521bc9205b06": {
       "title": "两架美国航空公司飞机穿越古巴领空 - 北京日报",
@@ -901,13 +914,13 @@
       "id": "2026-12-31-e7dfb49cad7d78fb73ac",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T00:16:16Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T21:33:54Z",
       "latest_published_at": "2026-12-31T00:08:44Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-31T00:16:16Z"
+  "updated_at": "2026-12-31T00:31:42Z"
 }

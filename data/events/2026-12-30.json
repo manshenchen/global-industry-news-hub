@@ -847,7 +847,7 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-29T17:49:00Z",
       "latest_published_at": "2026-12-30T13:00:00Z",
       "total_article_count": 30,
@@ -2409,7 +2409,7 @@
       "id": "2026-12-30-e395310f0018fd1c17a7",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T04:01:34Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T02:00:35Z",
       "latest_published_at": "2026-12-30T22:07:00Z",
       "total_article_count": 10,
@@ -2502,7 +2502,7 @@
       "id": "2026-12-30-fe7c66c7b1d7241f3a05",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T05:46:15Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T04:48:00Z",
       "latest_published_at": "2026-12-30T04:55:00Z",
       "total_article_count": 5,
@@ -2582,12 +2582,12 @@
       "id": "2026-12-30-7ed797bef03a6341df7b",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T06:46:23Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T03:37:45Z",
       "latest_published_at": "2026-12-30T06:55:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 19
     },
     "2026-12-30-a888802312e94c131802": {
       "title": "中方在联合国安理会强烈谴责美国军事打击古巴 - 人民日报",
@@ -2678,11 +2678,11 @@
       "publisher": "ABC11 News",
       "publisher_url": "https://abc11.com",
       "country": "US",
-      "published_at": "2026-12-30T21:47:05Z",
+      "published_at": "2026-12-30T21:48:21Z",
       "lang": "en",
       "t": "Hacker在圣诞入侵中偷了双子座4 AI代码 Google说 - ABC11 News",
-      "source_count": 27,
-      "article_count": 27,
+      "source_count": 28,
+      "article_count": 28,
       "sources": [
         "10News.com",
         "13WMAZ",
@@ -2694,6 +2694,7 @@
         "fox61.com",
         "KKCO 11 News",
         "KMTV 3 News Now Omaha",
+        "KMVT",
         "KSHB 41 Kansas City",
         "KVUE",
         "News 5 Cleveland WEWS",
@@ -2736,6 +2737,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "News 5 Cleveland WEWS"
+        },
+        {
+          "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - KMVT",
+          "t": "Hacker在圣诞入侵中偷了双子座4 AI代码 Google说 - KMVT",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSE1zcHZLTEZMZXo3cUhOd3lSMThkNkJ4M3J4eEdFdm0xN0NhZkpqYVJYMmVYRG1iT0NtUjFmbklLYS1qQ01ydnRlbkhpbHlsWmQzWTFMTVNWR0JUV1dXeGc0d2FGMlJkcHMtZ1Z3eXJNcmduSEVmSHJJUDB3eVRyLUVUWmw2VTk4aEtYN3hzdEZ6bG1XNTFqQzJXR1FvaG04MWM2WVhzcGRZbm5nV041cFM5VldfV1dZb0hFbW5KcWdGMDFp?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kmvt.com",
+          "published_at": "2026-12-30T19:39:32Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KMVT"
         },
         {
           "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - WPTV",
@@ -3041,11 +3054,11 @@
       "id": "2026-12-30-37c6d54c65c870ff78a9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T08:16:28Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T07:59:00Z",
       "latest_published_at": "2026-12-30T21:48:21Z",
-      "total_article_count": 27,
-      "total_source_count": 27,
+      "total_article_count": 28,
+      "total_source_count": 28,
       "rank": 1
     },
     "2026-12-30-c4fe35d2a98c8ec56ccb": {
@@ -3281,7 +3294,7 @@
       "id": "2026-12-30-09f6b8c2e82aad700262",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T10:31:42Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T02:10:00Z",
       "latest_published_at": "2026-12-30T07:29:00Z",
       "total_article_count": 5,
@@ -3520,7 +3533,7 @@
       "id": "2026-12-30-76016e5c38c30c1663ff",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T11:16:28Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T10:06:01Z",
       "latest_published_at": "2026-12-30T10:27:16Z",
       "total_article_count": 5,
@@ -3613,7 +3626,7 @@
       "id": "2026-12-30-aad266db6d2b78f46bd5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T12:01:39Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T08:00:17Z",
       "latest_published_at": "2026-12-30T08:32:00Z",
       "total_article_count": 5,
@@ -3693,12 +3706,12 @@
       "id": "2026-12-30-b50d0e7862259d9ca775",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T12:16:29Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T04:01:00Z",
       "latest_published_at": "2026-12-30T11:09:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-30-fd0aae8bafa818876b50": {
       "title": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027. - The Globe and Mail",
@@ -3786,7 +3799,7 @@
       "id": "2026-12-30-fd0aae8bafa818876b50",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T13:46:33Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T12:55:00Z",
       "latest_published_at": "2026-12-30T13:22:25Z",
       "total_article_count": 5,
@@ -3944,7 +3957,7 @@
       "id": "2026-12-30-0a41bff9803c2c2c53b5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T15:01:41Z",
-      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:31:42Z",
       "first_published_at": "2026-12-30T05:42:36Z",
       "latest_published_at": "2026-12-30T20:42:00Z",
       "total_article_count": 10,
@@ -3952,5 +3965,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2026-12-31T00:16:16Z"
+  "updated_at": "2026-12-31T00:31:42Z"
 }
