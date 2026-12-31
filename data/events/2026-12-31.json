@@ -87,7 +87,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -167,7 +167,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -457,7 +457,7 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-31T02:29:25Z",
       "total_article_count": 9,
@@ -537,7 +537,7 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:22Z",
       "total_article_count": 4,
@@ -556,12 +556,13 @@
       "published_at": "2026-12-31T00:02:13Z",
       "lang": "en",
       "t": "南卡罗莱纳州法案提议人工智能限制医疗报道索赔 - NewsBreak:地方新闻和警报",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "AOL.com",
         "NewsBreak: Local News & Alerts",
         "WBTW",
+        "WCBD News 2",
         "WSPA 7News",
         "Yahoo"
       ],
@@ -589,6 +590,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "WSPA 7News"
+        },
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WCBD News 2",
+          "t": "南卡罗莱纳州法案提议人工智能限制医疗保险要求 - WCBD News 2",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeGNrQjBKdC16OEt3cHo3RVlqVG9TdTk1UU9weG5YbkFDVFJZSndCSERaR0dRRXlldkY3cnZSMTAySVRpcEZsLUdVMm1BVjh1LWlUa1d2Qi1YNmxOUG5WYnJHckNkRHc5S3ZGbXdVZTJhNUFmWldUOGduR1l0UWlGTXhNeEx1UUdRQlFfekZOVGxZT19kMExqanlJUDZnYkhVVmdlakwxVnFKMHlTY254MlBzdEhtY0NjYmNzcExoQVpPX1JCbUFhS0w0ZnE4YVhGWWJnUE81anV4YTjSAeABQVVfeXFMTkp1cVpjMGZZRVJORXd1b2dtYVVUUDZmZjdJZHZUcXZmNG1OczltUUQ5UUtpTDB3WmhSb2VFNnloNXpWWmxaV3hRS3ZFOU1jZ1c4d0otTEo3cFZWaFc2aGlVc1Bhc014YVJWQ083X1BhdFJ0R1FfUUJ6SHZFT2hEZ3hFOWRiS3ptR3BiNS02ZlJyWklScTFmaEw4dlctekR2Y2ZhcGhGX01WcUhScFJPaVBzX3FBT0F4YXBydWk5N0N0N25Yak9kaGNjd0IzZlctYWx2N0NoVFlnTENIYm9EWHU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.counton2.com",
+          "published_at": "2026-12-30T19:22:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCBD News 2"
         },
         {
           "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WBTW",
@@ -630,12 +643,12 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-31T00:02:13Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 10
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 5
     },
     "2026-12-31-78ca52130ff036eb2859": {
       "title": "Google says AI code for models was stolen by hacker on Christmas Day - KEYE",
@@ -788,7 +801,7 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-31T02:46:51Z",
       "total_article_count": 10,
@@ -1015,7 +1028,7 @@
       "id": "2026-12-31-e7dfb49cad7d78fb73ac",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T00:16:16Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T21:33:54Z",
       "latest_published_at": "2026-12-31T01:30:00Z",
       "total_article_count": 4,
@@ -1229,7 +1242,7 @@
       "id": "2026-12-31-920b3e1bcb1ef61e7e19",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:31:47Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T01:51:18Z",
       "latest_published_at": "2026-12-31T02:17:45Z",
       "total_article_count": 4,
@@ -1535,12 +1548,12 @@
       "id": "2026-12-31-f09ba4c050490e5d89b6",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T04:46:26Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T03:12:03Z",
       "latest_published_at": "2026-12-31T03:36:32Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-31-eabf164c73ee959b4208": {
       "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问 - 习近平外交思想和新时代中国外交",
@@ -1628,12 +1641,12 @@
       "id": "2026-12-31-eabf164c73ee959b4208",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T05:01:51Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T02:57:28Z",
       "latest_published_at": "2026-12-31T04:55:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-31-228120caa40b403a2fc7": {
       "title": "阿联酋检方将迪拜航空行凶副驾驶移交法院 - 上观",
@@ -1788,12 +1801,12 @@
       "id": "2026-12-31-964b59942df2b886e322",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T06:46:34Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T02:53:32Z",
       "latest_published_at": "2026-12-31T06:33:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-31-db2067fab0363e7dbc87": {
       "title": "2025年全国专利密集型产业增加值超19万亿元 - 人民网财经",
@@ -1881,12 +1894,12 @@
       "id": "2026-12-31-db2067fab0363e7dbc87",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T06:46:34Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T01:30:00Z",
       "latest_published_at": "2026-12-31T06:25:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-31-f399b7723958148d8a85": {
       "title": "美元指数30日上涨 - 21财经",
@@ -2053,7 +2066,7 @@
       "id": "2026-12-31-0427337e787b68cd15e1",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T08:01:35Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T07:00:06Z",
       "latest_published_at": "2026-12-31T08:35:00Z",
       "total_article_count": 5,
@@ -2146,12 +2159,12 @@
       "id": "2026-12-31-64e0138bf2dc0a5740ba",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T11:01:55Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T09:27:44Z",
       "latest_published_at": "2026-12-31T09:48:59Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-31-b45ad94dc4778db4f46c": {
       "title": "国务院决定开展第三次全国污染源普查 - 上观",
@@ -2213,7 +2226,7 @@
       "id": "2026-12-31-b45ad94dc4778db4f46c",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T12:46:33Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T09:04:05Z",
       "latest_published_at": "2026-12-31T09:16:00Z",
       "total_article_count": 3,
@@ -2293,7 +2306,7 @@
       "id": "2026-12-31-66cffb11bf2e103621c1",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T13:01:43Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T19:24:41Z",
       "latest_published_at": "2026-12-31T10:40:01Z",
       "total_article_count": 4,
@@ -2372,7 +2385,7 @@
       "id": "2026-12-31-e93bf2ed14c8b5aef638",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T13:31:51Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-31T10:41:54Z",
       "latest_published_at": "2026-12-31T11:46:27Z",
       "total_article_count": 4,
@@ -2439,7 +2452,7 @@
       "id": "2026-12-31-7ff9461d2e26c5a2211e",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T14:01:49Z",
-      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:16:26Z",
       "first_published_at": "2026-12-30T19:52:00Z",
       "latest_published_at": "2026-12-31T09:00:00Z",
       "total_article_count": 3,
@@ -2447,5 +2460,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-31T14:01:49Z"
+  "updated_at": "2026-12-31T14:16:26Z"
 }
