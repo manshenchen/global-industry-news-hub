@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:46:28Z",
+  "updated_at": "2026-12-31T14:01:49Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,8 +15,8 @@
       "published_at": "2026-12-31T09:42:41Z",
       "lang": "en",
       "t": "Hacker在圣诞入侵中偷了双子座4AI代码,Google说——\"刘易斯通论坛报\"",
-      "source_count": 17,
-      "article_count": 17,
+      "source_count": 16,
+      "article_count": 16,
       "sources": [
         "10News.com",
         "6abc Philadelphia",
@@ -27,7 +27,6 @@
         "KMVT",
         "KSHB 41 Kansas City",
         "News 5 Cleveland WEWS",
-        "PBS",
         "Scripps News",
         "Spectrum News",
         "The Lewiston Tribune",
@@ -401,7 +400,7 @@
       "id": "2026-12-30-37c6d54c65c870ff78a9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T08:16:28Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T07:59:00Z",
       "latest_published_at": "2026-12-31T09:42:41Z",
       "total_article_count": 30,
@@ -559,169 +558,12 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-31T02:46:51Z",
       "total_article_count": 10,
       "total_source_count": 10,
       "rank": 2
-    },
-    {
-      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
-      "summary": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur The Guardian",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "country": "US",
-      "published_at": "2026-12-30T19:57:00Z",
-      "lang": "en",
-      "t": "Meta AI首席道歉称AI优于“愚蠢的”人类,",
-      "source_count": 9,
-      "article_count": 9,
-      "sources": [
-        "KCRA",
-        "KOAT",
-        "KOCO",
-        "The Guardian",
-        "WAPT",
-        "WBAL-TV",
-        "WLWT",
-        "WMUR",
-        "WXII"
-      ],
-      "articles": [
-        {
-          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur - The Guardian",
-          "t": "Meta AI首席道歉称AI优于“愚蠢的”人类,",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.theguardian.com",
-          "published_at": "2026-12-30T20:42:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans - WLWT",
-          "t": "Meta AI 主管在用泥浆描述“愚蠢的”人类后道歉-WLWT",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY3F4N3Fqc190aVFyR3ZqQTF0TlpldV9Oa0dWR1RRWXZ1bU9jbkNZbGNRZzk3anpaRFpUdXZlcUc5UUVGSVVVT1JOVm4tOTRBczhjcTRPMEp6NUZZVmRjTkp3NV9RRGFFZlVmS2pxenJBODhYeGFoelYzYjBNM2Z2ZDZrYkwxd3do?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wlwt.com",
-          "published_at": "2026-12-30T15:17:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WLWT"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans - WBAL-TV",
-          "t": "Meta AI 主管在使用污秽来描述\"愚蠢的\"人类后道歉-WBAL-TV",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdDJQUXBHMlRtel9uVkpFcGVtNy0tekpVbXhhbTFpRUxqOXBJbUhmMFNSeGxsX2NkVkt3bXJMcWw3RHM1OHNjN0VweU9pUmN1RktMdVA4WGJsdkFINzNhMkhnZklwYUlOUE9mUFYtSVJCZzZlTmJ3eDE3SmhkOThna1FOMFBkTmFNOTFZ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wbaltv.com",
-          "published_at": "2026-12-30T15:17:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WBAL-TV"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans - WAPT",
-          "t": "Meta AI头目在用污语描述“愚蠢的”人类后道歉-WAPT",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDg3OWIySTViVXhDWlFkZlJxb0VfN3dvNzI2NUdZR29xNnRfSFJwTnZMZG1WX1o4Nk11b0tudDhINHBENF92YTVjQ0tySkhOR3p6VUc1eWxQcjN6MW43b2dIZDBCeDNRSlZDaHRnUXlIUzdfWGxvcXVPdDQ5YUEwZnlWY1gyS1dK?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wapt.com",
-          "published_at": "2026-12-30T14:10:39Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WAPT"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans - WMUR",
-          "t": "Meta AI头目在用污泥描述“愚蠢的”人类后道歉-WMUR",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONG9FajBlN0hpNDZrWTh4TkIxTzBEN1lBeGFMODRydkM5clFMZnZoMTAwS3NieG5jSlF1NDlNbnZEeTBPeGlfSldnWnF0QWpUdHpqT2dxclhqZUpSR2tuODBtTlFwV0Z3bDFwUV90VlZteTdtNW1jeFd3dHM2NDJMcDQxTjBZbVI0?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wmur.com",
-          "published_at": "2026-12-30T13:59:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WMUR"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans - KOCO",
-          "t": "Meta AI头目在用污泥描述“愚蠢的”人类后道歉-KOCO",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVhSTDNtYmkzVXZZcDZvN2YzMENvemszUElQZFNhelVSbXk3alFjMGctb0tVUDczYmMtSjYzMk9OM09DOEY1dGp0Y3pkYk1kc0N2ZFJXUk9CZ19xdjRsV29RaFlxY1JVU1o5eVdvaDhidnRZd0tvbXR3ekFOdlltdGctQ2ZsakNw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.koco.com",
-          "published_at": "2026-12-30T13:59:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KOCO"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans - KOAT",
-          "t": "Meta AI 主管在用污泥描述“愚蠢的”人类后道歉-KOAT",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1pNTzBwOGR6U0VXTUN1cVU2bjF4VFd3bm9QWDJPcXdJVHVkNlJuZjI4RGpvNkpGRnFSX2xJbnZkeFNqNWl5UzBDVXhaX1EyRU5PTzFvUTducmt0RFpyX21QVmxZZC1BVDJIdkNjLTIzMDZCNmtYUVlWS3FuX1VoNW41U1lVdnFL?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.koat.com",
-          "published_at": "2026-12-30T13:59:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KOAT"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans - KCRA",
-          "t": "Meta AI头目在用污名描述“愚蠢的”人类后道歉-KCRA",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDNuMmkwaVNwTHhkTTBIbnpVa2hhdWVtYVh2YnctVzBDaW1QMzFXb2UtOWZSNGhOM1NhUjBlclFnbVdoMF9PZklCTHRxa1doMEEtekhWUWd3NUlUUlFwczA2eWxWcjRNSEp2OEZSc0dGa29kNGNXcWc2XzNPNnJjcmZyOTRGbmhE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kcra.com",
-          "published_at": "2026-12-30T13:59:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "KCRA"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans - WXII",
-          "t": "Meta AI 主管在用污泥描述“愚蠢的”人类后道歉-WXII",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGhvNTlDaHBlcmFsVkJhMW5CcDh5T2hGVW1YZjcyMXkxXzQwQ1hFTThoUDhmU0hQSTdncllMOTg3bnpTSllQVlNWUFZtQ3Jsc29TSzF1T3RSZ1dCY1IwWlVVXzEtRWVTbXE3YnQ1Y3ZVMjlRQnk3LWVsSUZuWUlhaTFjbm14cVczSkF3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wxii12.com",
-          "published_at": "2026-12-30T13:59:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WXII"
-        },
-        {
-          "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans - CNN",
-          "t": "Meta AI头目在用污秽来形容“愚蠢的”人类后道歉-CNN",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.cnn.com",
-          "published_at": "2026-12-30T05:42:36Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "CNN"
-        }
-      ],
-      "id": "2026-12-30-0a41bff9803c2c2c53b5",
-      "detail_path": "data/events/2026-12-30.json",
-      "first_seen_at": "2026-12-30T15:01:41Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
-      "first_published_at": "2026-12-30T05:42:36Z",
-      "latest_published_at": "2026-12-30T20:42:00Z",
-      "total_article_count": 10,
-      "total_source_count": 10,
-      "rank": 3
     },
     {
       "title": "KUVR - Big Tech CEOs will testify before House in February on artificial intelligence - Rural Radio Network",
@@ -859,12 +701,12 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-31T02:29:25Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "国家主席习近平发表二〇二七年新年贺词 - 求是",
@@ -1073,12 +915,12 @@
       "id": "2026-12-30-e395310f0018fd1c17a7",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T04:01:34Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T02:00:35Z",
       "latest_published_at": "2026-12-31T11:39:09Z",
       "total_article_count": 15,
       "total_source_count": 13,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "习近平致中国国际电视台开播10周年的贺信 - 求是",
@@ -1178,12 +1020,12 @@
       "id": "2026-12-31-f09ba4c050490e5d89b6",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T04:46:26Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-31T03:12:03Z",
       "latest_published_at": "2026-12-31T03:36:32Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "全国政协举行新年茶话会 习近平发表重要讲话 - 求是",
@@ -1271,12 +1113,12 @@
       "id": "2026-12-31-64e0138bf2dc0a5740ba",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T11:01:55Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-31T09:27:44Z",
       "latest_published_at": "2026-12-31T09:48:59Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施 - 新华网客户端",
@@ -1364,12 +1206,12 @@
       "id": "2026-12-31-964b59942df2b886e322",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T06:46:34Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-31T02:53:32Z",
       "latest_published_at": "2026-12-31T06:33:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "2025年全国专利密集型产业增加值超19万亿元 - 人民网财经",
@@ -1457,12 +1299,12 @@
       "id": "2026-12-31-db2067fab0363e7dbc87",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T06:46:34Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-31T01:30:00Z",
       "latest_published_at": "2026-12-31T06:25:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问 - 习近平外交思想和新时代中国外交",
@@ -1550,12 +1392,12 @@
       "id": "2026-12-31-eabf164c73ee959b4208",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T05:01:51Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-31T02:57:28Z",
       "latest_published_at": "2026-12-31T04:55:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - NewsBreak: Local News & Alerts",
@@ -1643,12 +1485,12 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-31T00:02:13Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "金饰克价一天降20元 这类产品销量大增 - ThePaper.cn",
@@ -1723,17 +1565,17 @@
       "id": "2026-12-31-66cffb11bf2e103621c1",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T13:01:43Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T19:24:41Z",
       "latest_published_at": "2026-12-31T10:40:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "深入学习贯彻党的二十届五中全会精神 - 中国共产党新闻网",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84c285VE9EUWdkLUkza2d2YmVBb0R2MkNXdVFBNzZXUzRrVW81R0MybmxKdlBKNzE4Y0NLbnF5cEhqZ1BtZVJwbGRraUZSWjhpRDRCeXljd09yMlhMenV6RG03clg4MTR3RVl3?oc=5",
-      "summary": "深入学习贯彻党的二十届五中全会精神 中国共产党新闻网 共青团中央组织青年讲师团到浙江、山东、湖北宣讲党的二十届五中全会精神 中国青年网 习近平：深入学习贯彻党的二十届五中全会精神 中华人民共和国最高人民法院 安乡县人民法院举行学习贯彻党的二十届五中全会精神宣讲报告会 凤凰网 【学习贯彻党的二十届五中全会精神】多种形式宣讲 推动全会精神走深走实 光明网",
+      "summary": "深入学习贯彻党的二十届五中全会精神 中国共产党新闻网 在Google 新闻上查看更多头条新闻和观点",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国共产党新闻网",
@@ -1815,12 +1657,12 @@
       "id": "2026-12-31-0427337e787b68cd15e1",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T08:01:35Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-31T07:00:06Z",
       "latest_published_at": "2026-12-31T08:35:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯 - 北京日报",
@@ -1895,12 +1737,12 @@
       "id": "2026-12-31-920b3e1bcb1ef61e7e19",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:31:47Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-31T01:51:18Z",
       "latest_published_at": "2026-12-31T02:17:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "国际油价30日显著下跌 - 搜狐网",
@@ -1975,12 +1817,12 @@
       "id": "2026-12-31-e7dfb49cad7d78fb73ac",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T00:16:16Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T21:33:54Z",
       "latest_published_at": "2026-12-31T01:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Yahoo Finance",
@@ -2055,12 +1897,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "Meta AI chief apologizes for using a slur at private event - PBS",
@@ -2147,12 +1989,12 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "Meta AI chief apologizes for language including slur he used at a private event - ABC News - Breaking News, Latest News and Videos",
@@ -2227,92 +2069,12 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
-    },
-    {
-      "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuTy1QcVJZTGVHNDNXRDhUd21memNrckhORHhpdzY3R3RDb2pselltSHNPOUhSR0ltUzVVUElqTmZLVXY5cGJlbnNJOUJMX2w0NVJDVUtrUHZLMWxiOFRHbGhDQlVlUjc0TnlCRjdRQVRFTVFGZnJRSjVnTQ?oc=5",
-      "summary": "新年戏曲晚会在京举行 习近平等出席观看 中华人民共和国司法部",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "中华人民共和国司法部",
-      "publisher_url": "https://www.moj.gov.cn",
-      "country": "CN",
-      "published_at": "2026-12-30T14:07:00Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 4,
-      "article_count": 4,
-      "sources": [
-        "中华人民共和国司法部",
-        "凤凰网",
-        "大河财立方",
-        "新华网"
-      ],
-      "articles": [
-        {
-          "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuTy1QcVJZTGVHNDNXRDhUd21memNrckhORHhpdzY3R3RDb2pselltSHNPOUhSR0ltUzVVUElqTmZLVXY5cGJlbnNJOUJMX2w0NVJDVUtrUHZLMWxiOFRHbGhDQlVlUjc0TnlCRjdRQVRFTVFGZnJRSjVnTQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.moj.gov.cn",
-          "published_at": "2026-12-30T14:07:00Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "中华人民共和国司法部"
-        },
-        {
-          "title": "新年戏曲晚会在京举行 习近平等出席观看 - 大河财立方",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JUE1laC16NkNBUnQxU0ViTUJ3MlBzMlNWcm1WOUdxeGxjRkM0bW5PeDQ2SF8zdlVoWHgzbUZFTkJNZWJlVHZqbnpPWUZRMjV3RHI3SnJRbjJGUU9SSDlXSnNiZGhvNk5TeWxOMVU0Ykl4LWstYlhZYnFIQXU?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.dahecube.com",
-          "published_at": "2026-12-30T13:58:39Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "大河财立方"
-        },
-        {
-          "title": "新年戏曲晚会在京举行 习近平等出席观看 - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUdQVTZDNjAxblo5Z3gyeFphdkZXcGZ0LVVZMlhaa3I3ZXFGa041RENYR1hjTlUteWVYMUNMSGJ5d2dEQ01KUUwwaU9uZWY2OGczYW5QdkpnNWNSU1EyVU00V2NVUkZqN2JlYTVfUWlpak5zekV4aTZjZVJBVUVXWGVPUQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://www.news.cn",
-          "published_at": "2026-12-30T13:57:38Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        },
-        {
-          "title": "新年戏曲晚会在京举行 习近平等出席观看 - 凤凰网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TODdDWlBrZ2xvd0pxX2J3YzdHV2c5QXZkODIwY0ZRSy00MGdnT0tJcUtMalZra2lsQW5HMWNjWGZVbVZlM2xpNEw3ZmQ?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://news.ifeng.com",
-          "published_at": "2026-12-30T13:56:04Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "凤凰网"
-        }
-      ],
-      "id": "2026-12-31-2d4025550b535a84a504",
-      "detail_path": "data/events/2026-12-31.json",
-      "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
-      "first_published_at": "2026-12-30T13:56:04Z",
-      "latest_published_at": "2026-12-30T14:07:00Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 19
+      "rank": 17
     },
     {
       "title": "十四届全国人大常委会第二十六次会议在京闭幕 - 中国新闻网",
@@ -2386,10 +2148,144 @@
       "id": "2026-12-31-e93bf2ed14c8b5aef638",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T13:31:51Z",
-      "last_ranked_at": "2026-12-31T13:46:28Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
       "first_published_at": "2026-12-31T10:41:54Z",
       "latest_published_at": "2026-12-31T11:46:27Z",
       "total_article_count": 4,
+      "total_source_count": 3,
+      "rank": 18
+    },
+    {
+      "title": "国务院决定开展第三次全国污染源普查 - 上观",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BR3JiVmhGVHhfXzVkbW9aS0NjWFhMdVkwNURod1NuUk5WOHByTGI1eFkwMzV0Vllfal83MDYtOFJjU2swR1VVVE55dnJ0bnVTTVUwMXRyQTdydw?oc=5",
+      "summary": "国务院决定开展第三次全国污染源普查 上观 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "上观",
+      "publisher_url": "https://www.jfdaily.com",
+      "country": "CN",
+      "published_at": "2026-12-31T09:16:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "上观",
+        "搜狐网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "国务院决定开展第三次全国污染源普查 - 上观",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BR3JiVmhGVHhfXzVkbW9aS0NjWFhMdVkwNURod1NuUk5WOHByTGI1eFkwMzV0Vllfal83MDYtOFJjU2swR1VVVE55dnJ0bnVTTVUwMXRyQTdydw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-31T09:16:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "上观"
+        },
+        {
+          "title": "国务院决定开展第三次全国污染源普查 - 搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGFWdEF6bDloVFEzX1ljXzdaNDJOSU1Ed29XWl81SVdTb2YwdXYwRHdnYjFrMFYwZFlRTWc3ZDhRMWZSYkh5Z04wV2hHNE9nNFR3NUo1V0QzOEZ6WFd2R1doc3JJLU1fWURVWV9FXzFmRXYtdlY1QnViMW9yb2RIMnNMSjVxdVJf?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-31T09:07:21Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "搜狐网"
+        },
+        {
+          "title": "新华社权威快报丨国务院决定开展第三次全国污染源普查 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHUtRHA0VER1NzRVclNET3FyZmRQbWgwZ3JfSWtBdHBrdFJMVGZWMmpkeTJUN2hnVFQ5azBKN0JsNVRnVGFuaFhldDlzMS1kNXpfUUk5dDEtWEVwZEVibnhlVExxTm5Genk3dzR5RHBpZkFycDB4RGZoaVYyMVZpZEFXOA?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-31T09:04:05Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-31-b45ad94dc4778db4f46c",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-31T12:46:33Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "first_published_at": "2026-12-31T09:04:05Z",
+      "latest_published_at": "2026-12-31T09:16:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily News of Newburyport",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSDJGdFdxRlhCT2p1UDI4Rl85UWJwNG1EeHREZF9lT3lJX19mQ19qRThEcFh5NW1sTWNyejRuOXRaSjBibXBhM3FYS1BIY2FQR2VwOGpYSU12ZnpCUjdpcFIwdUxVcnphTHQzcXVGLXJSUWZsMjdVQk1qLWZWQ3ZrVk81X0U5S1ExaFk5WWJKSnVRaWNySjRSd2twXzlHVFd0UEFVNzJGRXQzaGZzbUtKeGZMQTRqM3VJRFEwLV9TWjF3N3FVcjFtNS1MNkF3Ulg3TXYxU2ZRWDlYRXRYdkhILUd6OXJFSjI1b0pSb19iS3piaUR2NTBScWw5MTU1bVlLVk5mYk1HNTM?oc=5",
+      "summary": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes The Daily News of Newburyport",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Daily News of Newburyport",
+      "publisher_url": "https://www.newburyportnews.com",
+      "country": "US",
+      "published_at": "2026-12-31T09:00:00Z",
+      "lang": "en",
+      "t": "AI QQA 第二部分:人工智能、安全、错误信息和深层假象-Newburyport每日新闻",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Cleburne Times-Review",
+        "The Daily News of Newburyport",
+        "The Tribune-Democrat"
+      ],
+      "articles": [
+        {
+          "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily News of Newburyport",
+          "t": "AI QQA 第二部分:人工智能、安全、错误信息和深层假象-Newburyport每日新闻",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSDJGdFdxRlhCT2p1UDI4Rl85UWJwNG1EeHREZF9lT3lJX19mQ19qRThEcFh5NW1sTWNyejRuOXRaSjBibXBhM3FYS1BIY2FQR2VwOGpYSU12ZnpCUjdpcFIwdUxVcnphTHQzcXVGLXJSUWZsMjdVQk1qLWZWQ3ZrVk81X0U5S1ExaFk5WWJKSnVRaWNySjRSd2twXzlHVFd0UEFVNzJGRXQzaGZzbUtKeGZMQTRqM3VJRFEwLV9TWjF3N3FVcjFtNS1MNkF3Ulg3TXYxU2ZRWDlYRXRYdkhILUd6OXJFSjI1b0pSb19iS3piaUR2NTBScWw5MTU1bVlLVk5mYk1HNTM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.newburyportnews.com",
+          "published_at": "2026-12-31T09:00:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Daily News of Newburyport"
+        },
+        {
+          "title": "AI Q&A Part 2 | Artificial intelligence, security, misinformation and deepfakes - The Tribune-Democrat",
+          "t": "AI QQA 第2部分 人工智能,安全,错误信息与深层假象 - 论坛报-民主党",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQ3hZcU1OMmthUXQ2ZmVGcXFMakkxajNWMEprbXpHWWxRbnNjX0VFSTZjQ1pSdUFGQ3FtWVBYQkZFcWFpR3VYMXpUM3Jia2RRelVRUG4yeWliNzNRdjlPQk9RaGQwN0FLN0RjQVlEZkM5Wk1vVEhqVm5FbWxxcVA4Mng5dVZOcWpSTEMtQVNVR0ZaQXFhaV9ZSkttc0tWZFNQSm5KeEY3djRPM3l2Tlllb29XTDB1RktuV0YxRWQ2TmZnWFZSbkhxVmJJN05HaHczX1ZoZHF6clhRbWpPc2I0MjFKS19uSFZGOERETTROTTJZWm81dV9SQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.tribdem.com",
+          "published_at": "2026-12-31T03:30:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Tribune-Democrat"
+        },
+        {
+          "title": "AI Q&A Part II: Artificial intelligence, security, misinformation and deepfakes - Cleburne Times-Review",
+          "t": "第二部分:人工智能、安全、错误信息和深层假象-Clebune Times-Review",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeFYzTW1qeWU4Rm9scENYNGtYYzFMV2dYc0xmb3FCdUNneHhzZjV2OV9sSWJjT2VTQ1pPV09OaTRJaWJUYnV5ZTJjWW9hM0NKeEh5T2h4bTJQaEMxVW02aE15MXNvSG9lZkJBLW5QVVFzdUVBekVHZnUzSU4tUUdUVDhBdlpHVVljQjVEblBSYmp1UEcwemZPcGxObzJhRWNnZ3h5NGhTRUNIeVpIQkYxd3d3dkM5elB4bGhzQTI2ZENZczdnd0NGOUo4UTU4S0pSY2V1WURQMUFaQ2xpclUtajQyRnNFRzY4UmRZWGE1aE1RbkkzRW9VM3d0Yw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cleburnetimesreview.com",
+          "published_at": "2026-12-30T19:52:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Cleburne Times-Review"
+        }
+      ],
+      "id": "2026-12-31-7ff9461d2e26c5a2211e",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-31T14:01:49Z",
+      "last_ranked_at": "2026-12-31T14:01:49Z",
+      "first_published_at": "2026-12-30T19:52:00Z",
+      "latest_published_at": "2026-12-31T09:00:00Z",
+      "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
     }
