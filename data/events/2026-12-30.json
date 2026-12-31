@@ -847,7 +847,7 @@
       "id": "2026-12-30-d38f71afe37ae3b628e5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-29T18:16:26Z",
-      "last_ranked_at": "2026-12-31T08:01:35Z",
+      "last_ranked_at": "2026-12-31T08:16:29Z",
       "first_published_at": "2026-12-29T17:49:00Z",
       "latest_published_at": "2026-12-30T13:00:00Z",
       "total_article_count": 30,
@@ -2427,12 +2427,12 @@
       "id": "2026-12-30-e395310f0018fd1c17a7",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T04:01:34Z",
-      "last_ranked_at": "2026-12-31T08:01:35Z",
+      "last_ranked_at": "2026-12-31T08:16:29Z",
       "first_published_at": "2026-12-30T02:00:35Z",
       "latest_published_at": "2026-12-31T02:27:57Z",
       "total_article_count": 12,
       "total_source_count": 12,
-      "rank": 13
+      "rank": 14
     },
     "2026-12-30-fe7c66c7b1d7241f3a05": {
       "title": "AI impersonation scams could be a major threat in 2027, tech expert warns - KFVS12",
@@ -2699,13 +2699,12 @@
       "published_at": "2026-12-30T21:52:49Z",
       "lang": "en",
       "t": "Hacker在圣诞节入侵时偷了双子座4 AI代码 Google说 - 6abc费城",
-      "source_count": 27,
-      "article_count": 27,
+      "source_count": 25,
+      "article_count": 25,
       "sources": [
         "10News.com",
         "13WMAZ",
         "6abc Philadelphia",
-        "ABC News - Breaking News, Latest News and Videos",
         "ABC11 News",
         "ABC15 Arizona",
         "cbs8.com",
@@ -2726,7 +2725,6 @@
         "WMAR 2 News Baltimore",
         "WNEP",
         "WPTV",
-        "WRAL",
         "WTOP News",
         "WUSA9"
       ],
@@ -3083,7 +3081,7 @@
       "id": "2026-12-30-37c6d54c65c870ff78a9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T08:16:28Z",
-      "last_ranked_at": "2026-12-31T08:01:35Z",
+      "last_ranked_at": "2026-12-31T08:16:29Z",
       "first_published_at": "2026-12-30T07:59:00Z",
       "latest_published_at": "2026-12-30T21:52:49Z",
       "total_article_count": 29,
@@ -3585,7 +3583,7 @@
       "id": "2026-12-30-76016e5c38c30c1663ff",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T11:16:28Z",
-      "last_ranked_at": "2026-12-31T08:01:35Z",
+      "last_ranked_at": "2026-12-31T08:16:29Z",
       "first_published_at": "2026-12-30T10:06:01Z",
       "latest_published_at": "2026-12-30T10:27:16Z",
       "total_article_count": 5,
@@ -3851,7 +3849,7 @@
       "id": "2026-12-30-fd0aae8bafa818876b50",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T13:46:33Z",
-      "last_ranked_at": "2026-12-31T08:01:35Z",
+      "last_ranked_at": "2026-12-31T08:16:29Z",
       "first_published_at": "2026-12-30T12:55:00Z",
       "latest_published_at": "2026-12-30T13:22:25Z",
       "total_article_count": 5,
@@ -4008,7 +4006,7 @@
       "id": "2026-12-30-0a41bff9803c2c2c53b5",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T15:01:41Z",
-      "last_ranked_at": "2026-12-31T08:01:35Z",
+      "last_ranked_at": "2026-12-31T08:16:29Z",
       "first_published_at": "2026-12-30T05:42:36Z",
       "latest_published_at": "2026-12-30T20:42:00Z",
       "total_article_count": 10,
@@ -4016,5 +4014,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2026-12-31T08:01:35Z"
+  "updated_at": "2026-12-31T08:16:29Z"
 }
