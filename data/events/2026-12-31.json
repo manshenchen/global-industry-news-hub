@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-31T00:01:53Z",
+      "last_ranked_at": "2026-12-31T00:16:16Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,7 +168,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-31T00:01:53Z",
+      "last_ranked_at": "2026-12-31T00:16:16Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -421,12 +421,12 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T00:01:53Z",
+      "last_ranked_at": "2026-12-31T00:16:16Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-30T19:47:32Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 4
+      "rank": 5
     },
     "2026-12-31-3d422badf1b2e14412f2": {
       "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq",
@@ -568,7 +568,7 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T00:01:53Z",
+      "last_ranked_at": "2026-12-31T00:16:16Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-30T21:26:34Z",
       "total_article_count": 4,
@@ -576,28 +576,41 @@
       "rank": 13
     },
     "2026-12-31-78ca52130ff036eb2859": {
-      "title": "Google says AI code for models was stolen by hacker on Christmas Day - KMPH Fox 26",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW5WemFKbXU2cGdVTjFxVFYta3RZNFBfTDBGLTllckVSbXhEMzdBbmtmRDZVVUJ0TUE0aEQ3NXNLZ195RmhObE1fUU9NdVVqMlJaZVlxbUViU2Z3eXI5UFRTRktDOHF6WmV4YjRQREZxYWxtRmpkUGdpeTkxZnROaktZdzFZTVhWblZCTDZRR1hwam9mVjViMzJzN0JnLThRQUI4V1p1aVpLYkJhdFpxVUVwMUFkampHa2RFbFhpQmxXbUhCcXRURU1lSkd2UnFhNjdpRQ?oc=5",
-      "summary": "Google says AI code for models was stolen by hacker on Christmas Day KMPH Fox 26",
+      "title": "Google says AI code for models was stolen by hacker on Christmas Day - WPEC",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFk0T2ZHY2w4NFZPeUFObWhSUUx4TUpmQlhqclVhN1puQTNlbmxFYWc2VVNmMmY0QXVXYm5GLXhndktVWlJ1b2RRNmV5bnRSVDJoQzRRRmY3MW9kV0ZLZk8wblhrS184Qlhsbm1LRy1seUlBQW1SNlY5VDg0MmdyZ2VVZzdOd2ZyS0haR3FJa0d1eXJDRWIySUxqdmt1YmItQnBZdHFKUndfY2lvYlhFWmdXZmR6WWtjcjl2dTgya0d1dlpBVmx6UVBUUE5MblhiOHdLWDZR?oc=5",
+      "summary": "Google says AI code for models was stolen by hacker on Christmas Day WPEC",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KMPH Fox 26",
-      "publisher_url": "https://kmph.com",
+      "publisher": "WPEC",
+      "publisher_url": "https://cbs12.com",
       "country": "US",
-      "published_at": "2026-12-30T20:57:27Z",
+      "published_at": "2026-12-30T21:20:53Z",
       "lang": "en",
-      "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KMPH Fox 26",
-      "source_count": 6,
-      "article_count": 6,
+      "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - WPEC",
+      "source_count": 7,
+      "article_count": 7,
       "sources": [
         "KATV",
         "KMPH Fox 26",
         "KOKI FOX 23",
         "WCIV",
         "WGME",
-        "WPDE"
+        "WPDE",
+        "WPEC"
       ],
       "articles": [
+        {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - WPEC",
+          "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - WPEC",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFk0T2ZHY2w4NFZPeUFObWhSUUx4TUpmQlhqclVhN1puQTNlbmxFYWc2VVNmMmY0QXVXYm5GLXhndktVWlJ1b2RRNmV5bnRSVDJoQzRRRmY3MW9kV0ZLZk8wblhrS184Qlhsbm1LRy1seUlBQW1SNlY5VDg0MmdyZ2VVZzdOd2ZyS0haR3FJa0d1eXJDRWIySUxqdmt1YmItQnBZdHFKUndfY2lvYlhFWmdXZmR6WWtjcjl2dTgya0d1dlpBVmx6UVBUUE5MblhiOHdLWDZR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cbs12.com",
+          "published_at": "2026-12-30T21:20:53Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WPEC"
+        },
         {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - KMPH Fox 26",
           "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KMPH Fox 26",
@@ -674,12 +687,12 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T00:01:53Z",
+      "last_ranked_at": "2026-12-31T00:16:16Z",
       "first_published_at": "2026-12-30T20:53:28Z",
-      "latest_published_at": "2026-12-30T20:57:27Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 6
+      "latest_published_at": "2026-12-30T21:20:53Z",
+      "total_article_count": 7,
+      "total_source_count": 7,
+      "rank": 4
     },
     "2026-12-31-2d4025550b535a84a504": {
       "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
@@ -754,7 +767,7 @@
       "id": "2026-12-31-2d4025550b535a84a504",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-31T00:01:53Z",
+      "last_ranked_at": "2026-12-31T00:16:16Z",
       "first_published_at": "2026-12-30T13:56:04Z",
       "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 4,
@@ -821,13 +834,80 @@
       "id": "2026-12-31-a2dad1a4521bc9205b06",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T23:16:19Z",
-      "last_ranked_at": "2026-12-31T00:01:53Z",
+      "last_ranked_at": "2026-12-31T00:16:16Z",
       "first_published_at": "2026-12-30T18:48:02Z",
       "latest_published_at": "2026-12-30T22:39:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
+    },
+    "2026-12-31-e7dfb49cad7d78fb73ac": {
+      "title": "国际油价30日显著下跌 - 南方网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByY2NTcGRLMjNyNDlxWHdkTXprb3Nta2JqWTYxcWtrRWpnUzJSZk5VcTBDcVRDdXRBZUR4Y3UwbHFRZ0hNSmZhdmJ3TmRjR2c4TUhqRDQyZE5zdWl1b2ZwR3lMeUlLSlV6?oc=5",
+      "summary": "国际油价30日显著下跌 南方网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "南方网",
+      "publisher_url": "https://news.southcn.com",
+      "country": "CN",
+      "published_at": "2026-12-31T00:08:44Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "南方网",
+        "央广网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "国际油价30日显著下跌 - 南方网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByY2NTcGRLMjNyNDlxWHdkTXprb3Nta2JqWTYxcWtrRWpnUzJSZk5VcTBDcVRDdXRBZUR4Y3UwbHFRZ0hNSmZhdmJ3TmRjR2c4TUhqRDQyZE5zdWl1b2ZwR3lMeUlLSlV6?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.southcn.com",
+          "published_at": "2026-12-31T00:08:44Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "南方网"
+        },
+        {
+          "title": "国际油价30日显著下跌 - 央广网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xd3VCbWVqTnA0dFozUWhrWTY1aXNIVW9iS0JLV2dqeHk0amNrU3hxQ1I4emg0SXlmRk5kLXhrN2ZxdUhRU1RBcW9DamFJU2lHUnZhTl80TzBpLS1KdFRrS3hIdk5TTDh3Wk10SE1HUld6RU02UFE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cnr.cn",
+          "published_at": "2026-12-30T22:48:51Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "央广网"
+        },
+        {
+          "title": "国际油价30日显著下跌 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41MDhGbGN0MUJSLThfRVZiellfVHg0S2dLN1psOW5JUnRvYmtjLXFMVG1Gb3B3QXU5b0FDakMtb0p4ZXQxRUFQUThhVkljRzFzN1RZX1hrRFNTTng0UHBBMFZmQXI0RUNNdEduVlV0RUxUWHpYRWk1ZjRVVGVqZw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2026-12-30T21:33:54Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-31-e7dfb49cad7d78fb73ac",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-31T00:16:16Z",
+      "last_ranked_at": "2026-12-31T00:16:16Z",
+      "first_published_at": "2026-12-30T21:33:54Z",
+      "latest_published_at": "2026-12-31T00:08:44Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 19
     }
   },
-  "updated_at": "2026-12-31T00:01:53Z"
+  "updated_at": "2026-12-31T00:16:16Z"
 }
