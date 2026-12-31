@@ -88,12 +88,12 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 10
     },
     "2026-12-31-87cd53d23a2d9b4aef3a": {
       "title": "Meta AI chief apologizes for language including slur he used at a private event - ABC News - Breaking News, Latest News and Videos",
@@ -248,7 +248,7 @@
       "id": "2026-12-31-989dc02f14a718671ed2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:31:41Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-30T12:37:38Z",
       "latest_published_at": "2026-12-31T00:40:00Z",
       "total_article_count": 4,
@@ -447,7 +447,7 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-31T01:50:42Z",
       "total_article_count": 8,
@@ -527,12 +527,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 19
+      "rank": 20
     },
     "2026-12-31-09ca482fcd48b6a25569": {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - NewsBreak: Local News & Alerts",
@@ -620,12 +620,12 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-31T00:02:13Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 9
     },
     "2026-12-31-78ca52130ff036eb2859": {
       "title": "Google says AI code for models was stolen by hacker on Christmas Day - KEYE",
@@ -778,7 +778,7 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-31T02:37:30Z",
       "total_article_count": 10,
@@ -1005,7 +1005,7 @@
       "id": "2026-12-31-e7dfb49cad7d78fb73ac",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T00:16:16Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-30T21:33:54Z",
       "latest_published_at": "2026-12-31T01:30:00Z",
       "total_article_count": 4,
@@ -1219,7 +1219,7 @@
       "id": "2026-12-31-920b3e1bcb1ef61e7e19",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:31:47Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-31T01:51:18Z",
       "latest_published_at": "2026-12-31T02:17:45Z",
       "total_article_count": 4,
@@ -1439,10 +1439,11 @@
       "published_at": "2026-12-31T03:36:32Z",
       "lang": "zh",
       "t": "",
-      "source_count": 4,
-      "article_count": 5,
+      "source_count": 5,
+      "article_count": 6,
       "sources": [
         "中华人民共和国国防部",
+        "人民网",
         "央视网",
         "新华网",
         "求是"
@@ -1459,6 +1460,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "求是"
+        },
+        {
+          "title": "习近平致中国国际电视台开播10周年的贺信 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Oc2I0UUNnVFdhV3BOazRpQ29pUm5jSjd4TW1CTkU5VHZhZkJPemdwZzF6LUduRDRSd1FKcW51ZWNlQUJjWEJ2R1RuUkpMck5hd1RLQ1hjM0hnMUpRVWliVXhoZ0FPbjNzTnhwRjJDbw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-31T03:29:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
         },
         {
           "title": "习近平致中国国际电视台开播10周年的贺信 - 央视网",
@@ -1512,12 +1525,12 @@
       "id": "2026-12-31-f09ba4c050490e5d89b6",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T04:46:26Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-31T03:12:03Z",
       "latest_published_at": "2026-12-31T03:36:32Z",
-      "total_article_count": 5,
-      "total_source_count": 4,
-      "rank": 12
+      "total_article_count": 6,
+      "total_source_count": 5,
+      "rank": 6
     },
     "2026-12-31-eabf164c73ee959b4208": {
       "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问 - 习近平外交思想和新时代中国外交",
@@ -1592,7 +1605,7 @@
       "id": "2026-12-31-eabf164c73ee959b4208",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T05:01:51Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-31T03:02:14Z",
       "latest_published_at": "2026-12-31T04:55:46Z",
       "total_article_count": 4,
@@ -1752,17 +1765,17 @@
       "id": "2026-12-31-964b59942df2b886e322",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T06:46:34Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-31T02:53:32Z",
       "latest_published_at": "2026-12-31T06:33:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2026-12-31-db2067fab0363e7dbc87": {
       "title": "2025年全国专利密集型产业增加值超19万亿元 - 人民网财经",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9teU02UkJUVzFLcXhPUTMyeHdIZmJtLWZWUjd0RnctRkIzcmZNVi1aem5mOTZSRlFScE5reXJTSG5nTzE5SktSY0tsSXZqVVI5RWxIY2h4VEMxbm01bTdMQmtYQnB2Zm5jQTlqNFJR?oc=5",
-      "summary": "2025年全国专利密集型产业增加值超19万亿元 人民网财经 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "2025年全国专利密集型产业增加值超19万亿元 人民网财经 中国2025年专利密集型产业增加值19.36万亿人币 占GDP比重13.82% AASTOCKS.com 2025年全国专利密集型产业增加值数据公告 中金在线 官方：2025年全国专利密集型产业增加值占GDP的13.82% 中新经纬 2025年专利密集型产业增加值达193613亿元 www.itsdw.cn",
       "source": "Google News 财经",
       "category": "财经",
       "publisher": "人民网财经",
@@ -1845,12 +1858,12 @@
       "id": "2026-12-31-db2067fab0363e7dbc87",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T06:46:34Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-31T01:30:00Z",
       "latest_published_at": "2026-12-31T06:25:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 8
     },
     "2026-12-31-f399b7723958148d8a85": {
       "title": "美元指数30日上涨 - 21财经",
@@ -1925,7 +1938,7 @@
       "id": "2026-12-31-f399b7723958148d8a85",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T07:16:32Z",
-      "last_ranked_at": "2026-12-31T08:46:21Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-30T20:35:30Z",
       "latest_published_at": "2026-12-30T22:18:00Z",
       "total_article_count": 4,
@@ -2005,7 +2018,7 @@
       "id": "2026-12-31-0427337e787b68cd15e1",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T08:01:35Z",
-      "last_ranked_at": "2026-12-31T09:01:42Z",
+      "last_ranked_at": "2026-12-31T09:16:20Z",
       "first_published_at": "2026-12-31T07:00:06Z",
       "latest_published_at": "2026-12-31T08:03:35Z",
       "total_article_count": 4,
@@ -2013,5 +2026,5 @@
       "rank": 13
     }
   },
-  "updated_at": "2026-12-31T09:01:42Z"
+  "updated_at": "2026-12-31T09:16:20Z"
 }
