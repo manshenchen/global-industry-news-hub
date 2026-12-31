@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:01:48Z",
+  "updated_at": "2026-12-31T19:16:21Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -399,7 +399,7 @@
       "id": "2026-12-30-37c6d54c65c870ff78a9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T08:16:28Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-30T07:59:00Z",
       "latest_published_at": "2026-12-31T09:42:41Z",
       "total_article_count": 30,
@@ -557,7 +557,7 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-31T02:46:51Z",
       "total_article_count": 10,
@@ -771,118 +771,12 @@
       "id": "2026-12-30-e395310f0018fd1c17a7",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T04:01:34Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-30T02:00:35Z",
       "latest_published_at": "2026-12-31T11:39:09Z",
       "total_article_count": 15,
       "total_source_count": 13,
       "rank": 3
-    },
-    {
-      "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFd4N012VWtKeHRuQ1RkTHZVQVpsMGkyUW52UUZvcDEtQzdUZ0hkMTh2R1NQUW1ia1hIc3FQMllHdWJvcHFrbk1qNVpfcjNYNk4xMVJ0S2lmQlV5ZHR3cnpRRnFKcEJISmRxWmlad2d3MWZNUE1CSUVDLTlZR1hkT0NiMzYybWNnUFhhNVZVdE00MkhHSi1sWWU1WklFWDV0djV6NDI0RldLc0tyX2UweVFWY1B1YnRtME5uSnUwVFJabmVFWFFvbDE5OTVoZUZUeG56RXFrLXVDam5FTGc?oc=5",
-      "summary": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims NewsBreak: Local News & Alerts",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "NewsBreak: Local News & Alerts",
-      "publisher_url": "https://www.newsbreak.com",
-      "country": "US",
-      "published_at": "2026-12-31T00:02:13Z",
-      "lang": "en",
-      "t": "南卡罗莱纳州法案提议人工智能限制医疗报道索赔 - NewsBreak:地方新闻和警报",
-      "source_count": 6,
-      "article_count": 6,
-      "sources": [
-        "AOL.com",
-        "NewsBreak: Local News & Alerts",
-        "WBTW",
-        "WCBD News 2",
-        "WSPA 7News",
-        "Yahoo"
-      ],
-      "articles": [
-        {
-          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - NewsBreak: Local News & Alerts",
-          "t": "南卡罗莱纳州法案提议人工智能限制医疗报道索赔 - NewsBreak:地方新闻和警报",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFd4N012VWtKeHRuQ1RkTHZVQVpsMGkyUW52UUZvcDEtQzdUZ0hkMTh2R1NQUW1ia1hIc3FQMllHdWJvcHFrbk1qNVpfcjNYNk4xMVJ0S2lmQlV5ZHR3cnpRRnFKcEJISmRxWmlad2d3MWZNUE1CSUVDLTlZR1hkT0NiMzYybWNnUFhhNVZVdE00MkhHSi1sWWU1WklFWDV0djV6NDI0RldLc0tyX2UweVFWY1B1YnRtME5uSnUwVFJabmVFWFFvbDE5OTVoZUZUeG56RXFrLXVDam5FTGc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.newsbreak.com",
-          "published_at": "2026-12-31T00:02:13Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News",
-          "t": "南卡罗来纳州法案提议人工智能限制医疗保险要求 - WSPA 7News",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXJ0RFFSMllFb0pyQW81dmRfbmxuc1dyWExqVUw1ckVWZ085NGZ5RkxDaC1CTGNPcFBlTEFuRWJEMGUxbTZHa1laRExtZklHWG9WTlp2eDE5cXBpS3BLVFNsQmc1MHJ5T1oydXN3eTlCNlM1MUxYU29SeUxNTURxV2pxc2VpaVNubTU2WVRJMkV0M19HVUNTUGNuYk9EVjk4dlRXRjBlYW15U1ZUUmtOTkoxM2Z0NWhtbzZzb3A1S2JjNzg0bUhIdQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wspa.com",
-          "published_at": "2026-12-30T21:26:34Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WSPA 7News"
-        },
-        {
-          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WCBD News 2",
-          "t": "南卡罗莱纳州法案提议人工智能限制医疗保险要求 - WCBD News 2",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeGNrQjBKdC16OEt3cHo3RVlqVG9TdTk1UU9weG5YbkFDVFJZSndCSERaR0dRRXlldkY3cnZSMTAySVRpcEZsLUdVMm1BVjh1LWlUa1d2Qi1YNmxOUG5WYnJHckNkRHc5S3ZGbXdVZTJhNUFmWldUOGduR1l0UWlGTXhNeEx1UUdRQlFfekZOVGxZT19kMExqanlJUDZnYkhVVmdlakwxVnFKMHlTY254MlBzdEhtY0NjYmNzcExoQVpPX1JCbUFhS0w0ZnE4YVhGWWJnUE81anV4YTjSAeABQVVfeXFMTkp1cVpjMGZZRVJORXd1b2dtYVVUUDZmZjdJZHZUcXZmNG1OczltUUQ5UUtpTDB3WmhSb2VFNnloNXpWWmxaV3hRS3ZFOU1jZ1c4d0otTEo3cFZWaFc2aGlVc1Bhc014YVJWQ083X1BhdFJ0R1FfUUJ6SHZFT2hEZ3hFOWRiS3ptR3BiNS02ZlJyWklScTFmaEw4dlctekR2Y2ZhcGhGX01WcUhScFJPaVBzX3FBT0F4YXBydWk5N0N0N25Yak9kaGNjd0IzZlctYWx2N0NoVFlnTENIYm9EWHU?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.counton2.com",
-          "published_at": "2026-12-30T19:22:14Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WCBD News 2"
-        },
-        {
-          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WBTW",
-          "t": "南卡罗来纳州法案提议人工智能限制医疗保险要求 - WBTW",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaHR5QVJlS0RudGFhSGdITExBdEZwTVRQS3NmS291Q0pqZTAxb3RCN28tOWVwVklRMnFVOEstS2FsS1MyRmM4Nzh2RnRkVFhmbGRFbVdfcFNkdzZTcmFRZDhhTC1ZeDN3RE96Z0RqQ3hLc3piZGF6a2hiSEsySjluMlZmR2NCU2dUUnlWUEJjQkRaZWE4MW9sTk5acE5kaFBfSUJkQlY5UW9lNldjT3hWVXM4X01JSHVtTVE2aXhwRmU3aDlhUHNWbjNrRW1xTzBtclp2cUF30gHbAUFVX3lxTE1OdFZDQmVtUEJVOThfX2dHWjNRSHlrV2ozbkozZzJWQ2ttWk1aSXZBdUtTc1dLelZNYVE3ZVRrRmJxbU5mYzlCY2V0UEhHdjNralhDYVIwOHZqX1NMdkxrNDcxek9TczdRc1BBLWEyMzVVWUxINUNHMnVNM2xtdXVvVUNlYkR3VHV1UXV4Q1dtdXg1cWhUYTdTcTVGQWJTUHNCVHFSd0hOcjZHOGtvRWxRZ2lPbGdKVUFUNzFESFNYeC1HM1dTdkVrZUFKdXZBcklicGUxLUkwRHUzWQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.wbtw.com",
-          "published_at": "2026-12-30T19:17:13Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "WBTW"
-        },
-        {
-          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - AOL.com",
-          "t": "南卡罗莱纳州法案提议人工智能限制医疗保险要求 - AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWc3UnV5clF3MGlxMkJuaTNKMjJraTE3eTVHS0lTOFBHT1YwVFlNdjdUTmlWNG5DdmlSb1JxVjFMSEdnUWhpZGYxbnhWcWtkcXJKOGM4TGd3TFI0NEZRb2c1bkhGNnBhNUpMS3NLdGV4Q0labl9LUjlubXZJdlZ3NF93M2U0WTVQWndZ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.aol.com",
-          "published_at": "2026-12-30T19:08:41Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "AOL.com"
-        },
-        {
-          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - Yahoo",
-          "t": "南卡罗莱纳州法案提议人工智能限制医疗保险要求 - 雅虎",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWC1vVHZ6cGxyc28tNkUzc2xoYVdzQTg2WGoyanNEQjdSNXIzRlF6b19Eck1yMnItQTFKcU9NSnNqMndyNGpLZVpnbWdreWxvTEdGOXRsREpuelZaYXBYRjVRcG9mLTNwbmMxWmdvbktwUFNOcWs2WFR6NV91Vm14YXIwM1N0QkV0M3hFWnlGZHk1MnNiZjdVWEh3LU1Ld1I3?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.yahoo.com",
-          "published_at": "2026-12-30T19:06:54Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Yahoo"
-        }
-      ],
-      "id": "2026-12-31-09ca482fcd48b6a25569",
-      "detail_path": "data/events/2026-12-31.json",
-      "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
-      "first_published_at": "2026-12-30T19:06:54Z",
-      "latest_published_at": "2026-12-31T00:02:13Z",
-      "total_article_count": 6,
-      "total_source_count": 6,
-      "rank": 4
     },
     {
       "title": "习近平致中国国际电视台开播10周年的贺信 - 求是",
@@ -982,12 +876,12 @@
       "id": "2026-12-31-f09ba4c050490e5d89b6",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T04:46:26Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T03:12:03Z",
       "latest_published_at": "2026-12-31T03:36:32Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "KUVR - Big Tech CEOs will testify before House in February on artificial intelligence - Rural Radio Network",
@@ -1135,12 +1029,12 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-31T02:29:25Z",
       "total_article_count": 10,
       "total_source_count": 9,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "全国政协举行新年茶话会 习近平发表重要讲话 - 求是",
@@ -1228,12 +1122,12 @@
       "id": "2026-12-31-64e0138bf2dc0a5740ba",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T11:01:55Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T09:27:44Z",
       "latest_published_at": "2026-12-31T09:48:59Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施 - 新华网客户端",
@@ -1321,12 +1215,12 @@
       "id": "2026-12-31-964b59942df2b886e322",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T06:46:34Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T02:53:32Z",
       "latest_published_at": "2026-12-31T06:33:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "2025年全国专利密集型产业增加值超19万亿元 - 人民网财经",
@@ -1414,12 +1308,12 @@
       "id": "2026-12-31-db2067fab0363e7dbc87",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T06:46:34Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T01:30:00Z",
       "latest_published_at": "2026-12-31T06:25:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问 - 习近平外交思想和新时代中国外交",
@@ -1507,12 +1401,12 @@
       "id": "2026-12-31-eabf164c73ee959b4208",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T05:01:51Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T02:57:28Z",
       "latest_published_at": "2026-12-31T04:55:46Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "中俄两国元首互致新年贺电 - 华龙网",
@@ -1600,12 +1494,12 @@
       "id": "2026-12-31-50243e64ca825dfcc062",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T15:16:24Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T02:05:17Z",
       "latest_published_at": "2026-12-31T03:58:45Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference - The National Law Review",
@@ -1680,12 +1574,12 @@
       "id": "2027-01-01-4e195da1cc5708235ab5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:31:37Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T15:56:04Z",
       "latest_published_at": "2026-12-31T16:49:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "金饰克价一天降20元 这类产品销量大增 - ThePaper.cn",
@@ -1760,12 +1654,12 @@
       "id": "2026-12-31-66cffb11bf2e103621c1",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T13:01:43Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-30T19:24:41Z",
       "latest_published_at": "2026-12-31T10:40:01Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "深入学习贯彻党的二十届五中全会精神 - 中国共产党新闻网",
@@ -1852,12 +1746,12 @@
       "id": "2026-12-31-0427337e787b68cd15e1",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T08:01:35Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T07:00:06Z",
       "latest_published_at": "2026-12-31T08:35:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯 - 北京日报",
@@ -1932,12 +1826,12 @@
       "id": "2026-12-31-920b3e1bcb1ef61e7e19",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:31:47Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T01:51:18Z",
       "latest_published_at": "2026-12-31T02:17:45Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "国际油价30日显著下跌 - 搜狐网",
@@ -2012,11 +1906,115 @@
       "id": "2026-12-31-e7dfb49cad7d78fb73ac",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T00:16:16Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-30T21:33:54Z",
       "latest_published_at": "2026-12-31T01:30:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
+      "rank": 15
+    },
+    {
+      "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFd4N012VWtKeHRuQ1RkTHZVQVpsMGkyUW52UUZvcDEtQzdUZ0hkMTh2R1NQUW1ia1hIc3FQMllHdWJvcHFrbk1qNVpfcjNYNk4xMVJ0S2lmQlV5ZHR3cnpRRnFKcEJISmRxWmlad2d3MWZNUE1CSUVDLTlZR1hkT0NiMzYybWNnUFhhNVZVdE00MkhHSi1sWWU1WklFWDV0djV6NDI0RldLc0tyX2UweVFWY1B1YnRtME5uSnUwVFJabmVFWFFvbDE5OTVoZUZUeG56RXFrLXVDam5FTGc?oc=5",
+      "summary": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims NewsBreak: Local News & Alerts",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "publisher_url": "https://www.newsbreak.com",
+      "country": "US",
+      "published_at": "2026-12-31T00:02:13Z",
+      "lang": "en",
+      "t": "南卡罗莱纳州法案提议人工智能限制医疗报道索赔 - NewsBreak:地方新闻和警报",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "NewsBreak: Local News & Alerts",
+        "WBTW",
+        "WCBD News 2",
+        "WSPA 7News"
+      ],
+      "articles": [
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - NewsBreak: Local News & Alerts",
+          "t": "南卡罗莱纳州法案提议人工智能限制医疗报道索赔 - NewsBreak:地方新闻和警报",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFd4N012VWtKeHRuQ1RkTHZVQVpsMGkyUW52UUZvcDEtQzdUZ0hkMTh2R1NQUW1ia1hIc3FQMllHdWJvcHFrbk1qNVpfcjNYNk4xMVJ0S2lmQlV5ZHR3cnpRRnFKcEJISmRxWmlad2d3MWZNUE1CSUVDLTlZR1hkT0NiMzYybWNnUFhhNVZVdE00MkhHSi1sWWU1WklFWDV0djV6NDI0RldLc0tyX2UweVFWY1B1YnRtME5uSnUwVFJabmVFWFFvbDE5OTVoZUZUeG56RXFrLXVDam5FTGc?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.newsbreak.com",
+          "published_at": "2026-12-31T00:02:13Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News",
+          "t": "南卡罗来纳州法案提议人工智能限制医疗保险要求 - WSPA 7News",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXJ0RFFSMllFb0pyQW81dmRfbmxuc1dyWExqVUw1ckVWZ085NGZ5RkxDaC1CTGNPcFBlTEFuRWJEMGUxbTZHa1laRExtZklHWG9WTlp2eDE5cXBpS3BLVFNsQmc1MHJ5T1oydXN3eTlCNlM1MUxYU29SeUxNTURxV2pxc2VpaVNubTU2WVRJMkV0M19HVUNTUGNuYk9EVjk4dlRXRjBlYW15U1ZUUmtOTkoxM2Z0NWhtbzZzb3A1S2JjNzg0bUhIdQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wspa.com",
+          "published_at": "2026-12-30T21:26:34Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSPA 7News"
+        },
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WCBD News 2",
+          "t": "南卡罗莱纳州法案提议人工智能限制医疗保险要求 - WCBD News 2",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeGNrQjBKdC16OEt3cHo3RVlqVG9TdTk1UU9weG5YbkFDVFJZSndCSERaR0dRRXlldkY3cnZSMTAySVRpcEZsLUdVMm1BVjh1LWlUa1d2Qi1YNmxOUG5WYnJHckNkRHc5S3ZGbXdVZTJhNUFmWldUOGduR1l0UWlGTXhNeEx1UUdRQlFfekZOVGxZT19kMExqanlJUDZnYkhVVmdlakwxVnFKMHlTY254MlBzdEhtY0NjYmNzcExoQVpPX1JCbUFhS0w0ZnE4YVhGWWJnUE81anV4YTjSAeABQVVfeXFMTkp1cVpjMGZZRVJORXd1b2dtYVVUUDZmZjdJZHZUcXZmNG1OczltUUQ5UUtpTDB3WmhSb2VFNnloNXpWWmxaV3hRS3ZFOU1jZ1c4d0otTEo3cFZWaFc2aGlVc1Bhc014YVJWQ083X1BhdFJ0R1FfUUJ6SHZFT2hEZ3hFOWRiS3ptR3BiNS02ZlJyWklScTFmaEw4dlctekR2Y2ZhcGhGX01WcUhScFJPaVBzX3FBT0F4YXBydWk5N0N0N25Yak9kaGNjd0IzZlctYWx2N0NoVFlnTENIYm9EWHU?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.counton2.com",
+          "published_at": "2026-12-30T19:22:14Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WCBD News 2"
+        },
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WBTW",
+          "t": "南卡罗来纳州法案提议人工智能限制医疗保险要求 - WBTW",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaHR5QVJlS0RudGFhSGdITExBdEZwTVRQS3NmS291Q0pqZTAxb3RCN28tOWVwVklRMnFVOEstS2FsS1MyRmM4Nzh2RnRkVFhmbGRFbVdfcFNkdzZTcmFRZDhhTC1ZeDN3RE96Z0RqQ3hLc3piZGF6a2hiSEsySjluMlZmR2NCU2dUUnlWUEJjQkRaZWE4MW9sTk5acE5kaFBfSUJkQlY5UW9lNldjT3hWVXM4X01JSHVtTVE2aXhwRmU3aDlhUHNWbjNrRW1xTzBtclp2cUF30gHbAUFVX3lxTE1OdFZDQmVtUEJVOThfX2dHWjNRSHlrV2ozbkozZzJWQ2ttWk1aSXZBdUtTc1dLelZNYVE3ZVRrRmJxbU5mYzlCY2V0UEhHdjNralhDYVIwOHZqX1NMdkxrNDcxek9TczdRc1BBLWEyMzVVWUxINUNHMnVNM2xtdXVvVUNlYkR3VHV1UXV4Q1dtdXg1cWhUYTdTcTVGQWJTUHNCVHFSd0hOcjZHOGtvRWxRZ2lPbGdKVUFUNzFESFNYeC1HM1dTdkVrZUFKdXZBcklicGUxLUkwRHUzWQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.wbtw.com",
+          "published_at": "2026-12-30T19:17:13Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBTW"
+        },
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - AOL.com",
+          "t": "南卡罗莱纳州法案提议人工智能限制医疗保险要求 - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWc3UnV5clF3MGlxMkJuaTNKMjJraTE3eTVHS0lTOFBHT1YwVFlNdjdUTmlWNG5DdmlSb1JxVjFMSEdnUWhpZGYxbnhWcWtkcXJKOGM4TGd3TFI0NEZRb2c1bkhGNnBhNUpMS3NLdGV4Q0labl9LUjlubXZJdlZ3NF93M2U0WTVQWndZ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.aol.com",
+          "published_at": "2026-12-30T19:08:41Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "AOL.com"
+        },
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - Yahoo",
+          "t": "南卡罗莱纳州法案提议人工智能限制医疗保险要求 - 雅虎",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWC1vVHZ6cGxyc28tNkUzc2xoYVdzQTg2WGoyanNEQjdSNXIzRlF6b19Eck1yMnItQTFKcU9NSnNqMndyNGpLZVpnbWdreWxvTEdGOXRsREpuelZaYXBYRjVRcG9mLTNwbmMxWmdvbktwUFNOcWs2WFR6NV91Vm14YXIwM1N0QkV0M3hFWnlGZHk1MnNiZjdVWEh3LU1Ld1I3?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.yahoo.com",
+          "published_at": "2026-12-30T19:06:54Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo"
+        }
+      ],
+      "id": "2026-12-31-09ca482fcd48b6a25569",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-30T21:31:32Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
+      "first_published_at": "2026-12-30T19:06:54Z",
+      "latest_published_at": "2026-12-31T00:02:13Z",
+      "total_article_count": 6,
+      "total_source_count": 6,
       "rank": 16
     },
     {
@@ -2091,7 +2089,7 @@
       "id": "2026-12-31-e93bf2ed14c8b5aef638",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T13:31:51Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T10:41:54Z",
       "latest_published_at": "2026-12-31T11:46:27Z",
       "total_article_count": 4,
@@ -2158,7 +2156,7 @@
       "id": "2027-01-01-9e4cfb1f82c060f37087",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T18:46:21Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-30T22:23:11Z",
       "latest_published_at": "2026-12-31T18:30:00Z",
       "total_article_count": 3,
@@ -2225,7 +2223,7 @@
       "id": "2027-01-01-6be9fe04b0ca78b3ca71",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:16:30Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T13:26:17Z",
       "latest_published_at": "2026-12-31T15:19:03Z",
       "total_article_count": 3,
@@ -2292,7 +2290,7 @@
       "id": "2027-01-01-9baf0b5f5233d017f3b5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T16:46:16Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T11:37:31Z",
       "latest_published_at": "2026-12-31T15:05:00Z",
       "total_article_count": 3,

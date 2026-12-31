@@ -129,7 +129,7 @@
       "id": "2027-01-01-9baf0b5f5233d017f3b5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T16:46:16Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T11:37:31Z",
       "latest_published_at": "2026-12-31T15:05:00Z",
       "total_article_count": 3,
@@ -196,7 +196,7 @@
       "id": "2027-01-01-6be9fe04b0ca78b3ca71",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:16:30Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T13:26:17Z",
       "latest_published_at": "2026-12-31T15:19:03Z",
       "total_article_count": 3,
@@ -276,12 +276,12 @@
       "id": "2027-01-01-4e195da1cc5708235ab5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:31:37Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-31T15:56:04Z",
       "latest_published_at": "2026-12-31T16:49:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 11
     },
     "2027-01-01-9e4cfb1f82c060f37087": {
       "title": "How artificial intelligence evolved: The Year 2026 - Modern Ghana",
@@ -343,7 +343,7 @@
       "id": "2027-01-01-9e4cfb1f82c060f37087",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T18:46:21Z",
-      "last_ranked_at": "2026-12-31T19:01:48Z",
+      "last_ranked_at": "2026-12-31T19:16:21Z",
       "first_published_at": "2026-12-30T22:23:11Z",
       "latest_published_at": "2026-12-31T18:30:00Z",
       "total_article_count": 3,
@@ -351,5 +351,5 @@
       "rank": 18
     }
   },
-  "updated_at": "2026-12-31T19:01:48Z"
+  "updated_at": "2026-12-31T19:16:21Z"
 }
