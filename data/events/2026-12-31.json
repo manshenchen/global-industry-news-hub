@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,12 +168,12 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-31-989dc02f14a718671ed2": {
       "title": "民调：六成美国民众反对美国升级对古巴军事行动--国际 - 人民网",
@@ -248,12 +248,12 @@
       "id": "2026-12-31-989dc02f14a718671ed2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:31:41Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T12:37:38Z",
       "latest_published_at": "2026-12-31T00:40:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 12
+      "rank": 14
     },
     "2026-12-31-34d34f7555f4f6401be5": {
       "title": "《中华人民共和国反间谍法实施条例》公布，自2027年2月1日起施行 - 观察者网",
@@ -447,7 +447,7 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-31T01:45:54Z",
       "total_article_count": 8,
@@ -527,12 +527,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 15
     },
     "2026-12-31-09ca482fcd48b6a25569": {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - NewsBreak: Local News & Alerts",
@@ -620,7 +620,7 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-31T00:02:13Z",
       "total_article_count": 5,
@@ -639,16 +639,17 @@
       "published_at": "2026-12-31T02:37:30Z",
       "lang": "en",
       "t": "Google说,在圣诞节日, 模型的AI代码被黑客窃取 - 关键E",
-      "source_count": 9,
-      "article_count": 9,
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
         "KATU",
         "KATV",
         "KEYE",
-        "KMPH Fox 26",
+        "kmph.com",
         "KOKI FOX 23",
         "WCIV",
         "WGME",
+        "WKRC",
         "WPDE",
         "WPEC"
       ],
@@ -664,6 +665,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "KEYE"
+        },
+        {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - WKRC",
+          "t": "Google说模型的AI代码在圣诞节被黑客窃取 - WKRC",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVXRIV0RSc2hPX0E4U3h0Qm5iekotRV9qS3ZQcm9HZXZpXzVXM2lvWDU2ZU1LWVFnUTBGcDRxbGFDUmNzaUpiS01JVFN1UTlzQTMzb1lpQXFQRmQwNXVMOXBBcktfWlF1V3dKUElIWm1VczRHeDhQa2NiN1hoaUh4SEFWQ3VZS0xTYVFsUUVEak5Mc2lMNFpVd2NDTVcxMVJfS2dxZUctbloxY2doM2dhTkdSV0Nrbm9lOHZFR3o5QkRNM3NtTV9zbnFfRzA5MmxMNmRoQnhVeVk?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://local12.com",
+          "published_at": "2026-12-31T01:38:54Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WKRC"
         },
         {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - KATU",
@@ -690,8 +703,8 @@
           "publisher": "WPEC"
         },
         {
-          "title": "Google says AI code for models was stolen by hacker on Christmas Day - KMPH Fox 26",
-          "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KMPH Fox 26",
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - kmph.com",
+          "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW5WemFKbXU2cGdVTjFxVFYta3RZNFBfTDBGLTllckVSbXhEMzdBbmtmRDZVVUJ0TUE0aEQ3NXNLZ195RmhObE1fUU9NdVVqMlJaZVlxbUViU2Z3eXI5UFRTRktDOHF6WmV4YjRQREZxYWxtRmpkUGdpeTkxZnROaktZdzFZTVhWblZCTDZRR1hwam9mVjViMzJzN0JnLThRQUI4V1p1aVpLYkJhdFpxVUVwMUFkampHa2RFbFhpQmxXbUhCcXRURU1lSkd2UnFhNjdpRQ?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://kmph.com",
@@ -699,7 +712,7 @@
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "KMPH Fox 26"
+          "publisher": "kmph.com"
         },
         {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - KOKI FOX 23",
@@ -765,12 +778,12 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-31T02:37:30Z",
-      "total_article_count": 9,
-      "total_source_count": 9,
-      "rank": 3
+      "total_article_count": 10,
+      "total_source_count": 10,
+      "rank": 2
     },
     "2026-12-31-2d4025550b535a84a504": {
       "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
@@ -845,12 +858,12 @@
       "id": "2026-12-31-2d4025550b535a84a504",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T13:56:04Z",
       "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 17
     },
     "2026-12-31-a2dad1a4521bc9205b06": {
       "title": "两架美国航空公司飞机穿越古巴领空 - 北京日报",
@@ -1132,11 +1145,12 @@
       "published_at": "2026-12-31T02:17:45Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "中国新闻网",
         "北京日报",
+        "新华网",
         "新华网客户端"
       ],
       "articles": [
@@ -1175,22 +1189,34 @@
           "country": "CN",
           "category": "头条",
           "publisher": "新华网客户端"
+        },
+        {
+          "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OT0kzeFFaNkNpNG9YMlZwcEl5SnJCZWp0eGEyc1RpNzFlclBUd3VadldPYWRHbHFOS0xvMXBoZjd5aFRZblVQeUduTFh0N0dJS2E4TC1kTnF4TEg5Qmk1M2ZDVnpsM2hMQzFZa19FR2NxT2xTbWcydHc4T21XZ1E?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-31T01:51:18Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
         }
       ],
       "id": "2026-12-31-920b3e1bcb1ef61e7e19",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:31:47Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
-      "first_published_at": "2026-12-31T02:03:34Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
+      "first_published_at": "2026-12-31T01:51:18Z",
       "latest_published_at": "2026-12-31T02:17:45Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 19
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 13
     },
     "2026-12-31-fcd9f5d81c3e1c4d480b": {
       "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已下达 - 人民日报",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMTF1OWxFM3VFYi1oemRKa09LdGtfMWJ0Ni1OS1ViTzcwaWJWSEprUHpxb25wbHR6SURMWEJQeW5naWxsUE1fSVEtUm1vZ3BmY2Z1all1RVZzSlBmUlVtUHVudzVUUk1hWDd4bktYSlJxb18zcjZEUXlFWk1lS1lTVw?oc=5",
-      "summary": "2027年第一批设备更新项目清单和消费品以旧换新资金已下达 人民日报 2027年“两新”政策发布 首批资金已经下达 光明网 家电行业人士：国补退出，产品力不足的将被快速出清 观察者网 2027年“国补”，来了！补贴额度→ 新浪财经 事关2027年汽车以旧换新！安徽最新公告 凤凰网安徽",
+      "summary": "2027年第一批设备更新项目清单和消费品以旧换新资金已下达 人民日报 2027国补更精准更有温度 新浪财经 2027年“两新”政策发布首批资金已经下达- 中国日报网 China Daily 家电行业人士：国补退出，产品力不足的将被快速出清 观察者网 汽车国补新政落地：有人喊亏，有人说等得值 汽车之家",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "人民日报",
@@ -1247,12 +1273,12 @@
       "id": "2026-12-31-fcd9f5d81c3e1c4d480b",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:46:39Z",
-      "last_ranked_at": "2026-12-31T04:31:41Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
       "first_published_at": "2026-12-30T22:08:00Z",
       "latest_published_at": "2026-12-31T03:41:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2026-12-31-9cc70f7311091aafbd41": {
       "title": "为外卖平台补贴划红线 市场监管总局发布公告 - 求是",
@@ -1387,7 +1413,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2026-12-31-f09ba4c050490e5d89b6": {
+      "title": "习近平致中国国际电视台开播10周年的贺信 - 求是",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yaG0yVndIWVN3RUhHdExFVGVsc01OTEgydkhPNlYxbDVmS29abV9qdTBaMzB2MkJ2Qy1URFBTbDBpN0tBZmdvQUFfYXdOMkpOM09tMzViYS13a0Q4d0M5OWMxbm9YUmdENlYwTnNfTVU1ZFowZVhnUnhiOUk?oc=5",
+      "summary": "习近平致中国国际电视台开播10周年的贺信 求是",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "求是",
+      "publisher_url": "https://www.qstheory.cn",
+      "country": "CN",
+      "published_at": "2026-12-31T03:36:32Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中华人民共和国国防部",
+        "新华网",
+        "求是"
+      ],
+      "articles": [
+        {
+          "title": "习近平致中国国际电视台开播10周年的贺信 - 求是",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yaG0yVndIWVN3RUhHdExFVGVsc01OTEgydkhPNlYxbDVmS29abV9qdTBaMzB2MkJ2Qy1URFBTbDBpN0tBZmdvQUFfYXdOMkpOM09tMzViYS13a0Q4d0M5OWMxbm9YUmdENlYwTnNfTVU1ZFowZVhnUnhiOUk?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.qstheory.cn",
+          "published_at": "2026-12-31T03:36:32Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "求是"
+        },
+        {
+          "title": "习近平致中国国际电视台开播10周年的贺信 - 中华人民共和国国防部",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NVmpSVEpZSFRtMmJ5UDJlVk1abEloOWNTczBzZ0laUzZtQS1GQWxoT09sVWF0NDQ5SW5HUkRGTVhubE02TjNEeGZXcWpES2ZVbTlDOU81RmpQX041RFFkMTBxRGtrdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.mod.gov.cn",
+          "published_at": "2026-12-31T03:15:51Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中华人民共和国国防部"
+        },
+        {
+          "title": "习近平致信祝贺中国国际电视台开播10周年 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNNYllxQmh0Z0lJZGRnVFZ5V2lWWHRfYWZhM3RRRkE3b0NYYjBGVE5jSnN4TWNGUl9SdXdMdmtrRHJYSVVWRzNpZkRxdE9KcUk5SDF0SHhYS2Y4MThPQWpudWlyc2ZVMmNUV3h2MUhYMFVIdEQ0ckV5Qm4xWUlVLUNRdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-31T03:12:03Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-31-f09ba4c050490e5d89b6",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-31T04:46:26Z",
+      "last_ranked_at": "2026-12-31T04:46:26Z",
+      "first_published_at": "2026-12-31T03:12:03Z",
+      "latest_published_at": "2026-12-31T03:36:32Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
     }
   },
-  "updated_at": "2026-12-31T04:31:41Z"
+  "updated_at": "2026-12-31T04:46:26Z"
 }
