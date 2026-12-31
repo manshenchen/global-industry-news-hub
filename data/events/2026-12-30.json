@@ -2270,13 +2270,12 @@
       "published_at": "2026-12-31T11:39:09Z",
       "lang": "zh",
       "t": "",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "中华人民共和国最高人民法院",
         "习近平系列重要讲话数据库",
         "人民日报",
-        "天津日报",
         "新华网",
         "求是"
       ],
@@ -2465,12 +2464,12 @@
       "id": "2026-12-30-e395310f0018fd1c17a7",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T04:01:34Z",
-      "last_ranked_at": "2026-12-31T21:01:39Z",
+      "last_ranked_at": "2026-12-31T21:16:25Z",
       "first_published_at": "2026-12-30T02:00:35Z",
       "latest_published_at": "2026-12-31T11:39:09Z",
       "total_article_count": 15,
       "total_source_count": 13,
-      "rank": 1
+      "rank": 2
     },
     "2026-12-30-fe7c66c7b1d7241f3a05": {
       "title": "AI impersonation scams could be a major threat in 2027, tech expert warns - KFVS12",
@@ -4052,5 +4051,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2026-12-31T21:01:39Z"
+  "updated_at": "2026-12-31T21:16:25Z"
 }
