@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,12 +168,12 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 15
+      "rank": 14
     },
     "2026-12-31-989dc02f14a718671ed2": {
       "title": "民调：六成美国民众反对美国升级对古巴军事行动--国际 - 人民网",
@@ -248,7 +248,7 @@
       "id": "2026-12-31-989dc02f14a718671ed2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:31:41Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T12:37:38Z",
       "latest_published_at": "2026-12-31T00:40:00Z",
       "total_article_count": 4,
@@ -447,7 +447,7 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-31T01:45:54Z",
       "total_article_count": 8,
@@ -527,12 +527,12 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:22Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 14
+      "rank": 13
     },
     "2026-12-31-09ca482fcd48b6a25569": {
       "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - NewsBreak: Local News & Alerts",
@@ -620,7 +620,7 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-31T00:02:13Z",
       "total_article_count": 5,
@@ -644,7 +644,7 @@
       "sources": [
         "KATU",
         "KATV",
-        "KMPH Fox 26",
+        "kmph.com",
         "KOKI FOX 23",
         "WCIV",
         "WGME",
@@ -677,8 +677,8 @@
           "publisher": "WPEC"
         },
         {
-          "title": "Google says AI code for models was stolen by hacker on Christmas Day - KMPH Fox 26",
-          "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KMPH Fox 26",
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - kmph.com",
+          "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW5WemFKbXU2cGdVTjFxVFYta3RZNFBfTDBGLTllckVSbXhEMzdBbmtmRDZVVUJ0TUE0aEQ3NXNLZ195RmhObE1fUU9NdVVqMlJaZVlxbUViU2Z3eXI5UFRTRktDOHF6WmV4YjRQREZxYWxtRmpkUGdpeTkxZnROaktZdzFZTVhWblZCTDZRR1hwam9mVjViMzJzN0JnLThRQUI4V1p1aVpLYkJhdFpxVUVwMUFkampHa2RFbFhpQmxXbUhCcXRURU1lSkd2UnFhNjdpRQ?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://kmph.com",
@@ -686,7 +686,7 @@
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "KMPH Fox 26"
+          "publisher": "kmph.com"
         },
         {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - KOKI FOX 23",
@@ -752,7 +752,7 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T20:53:28Z",
       "latest_published_at": "2026-12-30T22:06:13Z",
       "total_article_count": 8,
@@ -832,12 +832,12 @@
       "id": "2026-12-31-2d4025550b535a84a504",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T13:56:04Z",
       "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 16
+      "rank": 15
     },
     "2026-12-31-a2dad1a4521bc9205b06": {
       "title": "两架美国航空公司飞机穿越古巴领空 - 北京日报",
@@ -1167,12 +1167,12 @@
       "id": "2026-12-31-920b3e1bcb1ef61e7e19",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:31:47Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-31T02:03:34Z",
       "latest_published_at": "2026-12-31T02:17:45Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 18
     },
     "2026-12-31-fcd9f5d81c3e1c4d480b": {
       "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已下达 - 人民日报",
@@ -1234,13 +1234,147 @@
       "id": "2026-12-31-fcd9f5d81c3e1c4d480b",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:46:39Z",
-      "last_ranked_at": "2026-12-31T03:46:39Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
       "first_published_at": "2026-12-30T22:08:00Z",
       "latest_published_at": "2026-12-31T03:41:34Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 16
+    },
+    "2026-12-31-9cc70f7311091aafbd41": {
+      "title": "为外卖平台补贴划红线 市场监管总局发布公告 - 求是",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SQ2JOVUtLMDg3OGd0NDNsNnNkNUFDOEdEMU0yaVFIQWZJelpKbVRnb1RYN1NzZ1lUZlRwekpTR3RDWjBsZ0dLZnJNTE5jQlVVWlV6ckx1MWtuZ1VDZFNPc09YY1M5OUhxazNrRVlDTGVxQjBib2oxTkZncFQ?oc=5",
+      "summary": "为外卖平台补贴划红线 市场监管总局发布公告 求是 外卖补贴十条为平台行为划红线 新浪财经 美团、淘宝闪购、京东外卖，集体表态 ThePaper.cn 外卖补贴“十条”剑指内卷 创新平台竞争治理方式 中国青年网 外卖“拼补贴”这条路走不通（经济时评） 人民日报",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "求是",
+      "publisher_url": "https://www.qstheory.cn",
+      "country": "CN",
+      "published_at": "2026-12-31T01:08:08Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国青年网",
+        "新华网",
+        "求是"
+      ],
+      "articles": [
+        {
+          "title": "为外卖平台补贴划红线 市场监管总局发布公告 - 求是",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SQ2JOVUtLMDg3OGd0NDNsNnNkNUFDOEdEMU0yaVFIQWZJelpKbVRnb1RYN1NzZ1lUZlRwekpTR3RDWjBsZ0dLZnJNTE5jQlVVWlV6ckx1MWtuZ1VDZFNPc09YY1M5OUhxazNrRVlDTGVxQjBib2oxTkZncFQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.qstheory.cn",
+          "published_at": "2026-12-31T01:08:08Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "求是"
+        },
+        {
+          "title": "为外卖平台补贴划红线 市场监管总局发布公告 - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DLWpXWkJMb2FyV0UyNktPUTlmQXkwUHNUMXltbWRUQ251aG9Ra2tmMzhZMm1QU0RmeklITlBENGFMMFF1NlJZc285X1lXS0ltZG9SWldGVWJPMmFfN21LSjJGTVk?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-30T23:16:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "中国青年网"
+        },
+        {
+          "title": "为外卖平台补贴划红线 市场监管总局发布公告 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1udFMtRkxfWFFYYUxVYldEdl9IWmxHVllNREc5MDVxS1VVMnZ0VXY1VS1vMk1wWGF2OHBRazJiTUhPelNhamtCS2o3eHhiOFI2RzBJbFNuYml0REtqcWN6SEN1d3IxZFFiRTk2eGZSUGhiY3d2YjctWTh3cENnZw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-30T15:01:36Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2026-12-31-9cc70f7311091aafbd41",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "first_published_at": "2026-12-30T15:01:36Z",
+      "latest_published_at": "2026-12-31T01:08:08Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2026-12-31-f72c577e49e4ac74e92d": {
+      "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输 - 中国日报网",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rZ01zS21EcjZDMm01QUN1SU9WX3FLck1USXZhalZIRjkySnc5ZmhrMEdDb1RtSU1lSEhwRFAyUkQ5Qk9UYVhpcXVXbHc2VnlyWEZzQXNqeW9od08yU2JRczdKRk1mb09iZkR6QnZHSXdhbkt4YzVPZmJJemI?oc=5",
+      "summary": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输 中国日报网 元旦假期，新余加开9趟临时列车 凤凰网江西 元旦假期深圳铁路预计发送旅客近115万人次 新浪财经 国铁南宁局加开261列动车 助力元旦假期出行 中华网 明天起，连续5天！杭州增开列车50.5对 News.QQ.com",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国日报网",
+      "publisher_url": "https://cn.chinadaily.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-31T00:51:38Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国日报网",
+        "南方网",
+        "新蓝网"
+      ],
+      "articles": [
+        {
+          "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输 - 中国日报网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rZ01zS21EcjZDMm01QUN1SU9WX3FLck1USXZhalZIRjkySnc5ZmhrMEdDb1RtSU1lSEhwRFAyUkQ5Qk9UYVhpcXVXbHc2VnlyWEZzQXNqeW9od08yU2JRczdKRk1mb09iZkR6QnZHSXdhbkt4YzVPZmJJemI?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://cn.chinadaily.com.cn",
+          "published_at": "2026-12-31T00:51:38Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国日报网"
+        },
+        {
+          "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输 - 南方网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94U1pLZ3V0TU40YjU3allrMDdKQzFKZi1sXzBCZmk0cGR2eDEtQmsxN094UVVDWjhXckpScVBlVnhIMTlsRlRBUXBCdTY2dHY5MXFWZVpVREtjTmo1cE9ndXk3NzhyLUlB?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.southcn.com",
+          "published_at": "2026-12-31T00:25:55Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "南方网"
+        },
+        {
+          "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输 - 新蓝网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HcUlnakt6MkZZZ0tMckZ2N3pvdVdTalRycWJzSFhlZDZqVmhRN2t3NXZ4bjZmcHlsRV9pVjlTUHNaZ09kWTBCQm10ZVg3S2s?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cztv.com",
+          "published_at": "2026-12-30T22:50:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新蓝网"
+        }
+      ],
+      "id": "2026-12-31-f72c577e49e4ac74e92d",
+      "detail_path": "data/events/2026-12-31.json",
+      "first_seen_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "first_published_at": "2026-12-30T22:50:00Z",
+      "latest_published_at": "2026-12-31T00:51:38Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 20
     }
   },
-  "updated_at": "2026-12-31T03:46:39Z"
+  "updated_at": "2026-12-31T04:01:37Z"
 }
