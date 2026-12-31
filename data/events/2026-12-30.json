@@ -2465,7 +2465,7 @@
       "id": "2026-12-30-e395310f0018fd1c17a7",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T04:01:34Z",
-      "last_ranked_at": "2026-12-31T19:16:21Z",
+      "last_ranked_at": "2026-12-31T19:31:39Z",
       "first_published_at": "2026-12-30T02:00:35Z",
       "latest_published_at": "2026-12-31T11:39:09Z",
       "total_article_count": 15,
@@ -2737,8 +2737,8 @@
       "published_at": "2026-12-31T09:42:41Z",
       "lang": "en",
       "t": "Hacker在圣诞入侵中偷了双子座4AI代码,Google说——\"刘易斯通论坛报\"",
-      "source_count": 15,
-      "article_count": 15,
+      "source_count": 13,
+      "article_count": 13,
       "sources": [
         "10News.com",
         "6abc Philadelphia",
@@ -2751,10 +2751,8 @@
         "News 5 Cleveland WEWS",
         "Scripps News",
         "The Lewiston Tribune",
-        "WKTV",
         "WMAR 2 News Baltimore",
-        "WPTV",
-        "WTOP News"
+        "WPTV"
       ],
       "articles": [
         {
@@ -3121,7 +3119,7 @@
       "id": "2026-12-30-37c6d54c65c870ff78a9",
       "detail_path": "data/events/2026-12-30.json",
       "first_seen_at": "2026-12-30T08:16:28Z",
-      "last_ranked_at": "2026-12-31T19:16:21Z",
+      "last_ranked_at": "2026-12-31T19:31:39Z",
       "first_published_at": "2026-12-30T07:59:00Z",
       "latest_published_at": "2026-12-31T09:42:41Z",
       "total_article_count": 30,
@@ -4054,5 +4052,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2026-12-31T19:16:21Z"
+  "updated_at": "2026-12-31T19:31:39Z"
 }
