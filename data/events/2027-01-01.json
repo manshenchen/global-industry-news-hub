@@ -129,12 +129,12 @@
       "id": "2027-01-01-9baf0b5f5233d017f3b5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T16:46:16Z",
-      "last_ranked_at": "2026-12-31T23:31:25Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
       "first_published_at": "2026-12-31T11:37:31Z",
       "latest_published_at": "2026-12-31T15:05:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 20
     },
     "2027-01-01-6be9fe04b0ca78b3ca71": {
       "title": "受权发布丨全国人民代表大会常务委员会任免名单 - 中国新闻网",
@@ -196,12 +196,12 @@
       "id": "2027-01-01-6be9fe04b0ca78b3ca71",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:16:30Z",
-      "last_ranked_at": "2026-12-31T23:31:25Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
       "first_published_at": "2026-12-31T13:26:17Z",
       "latest_published_at": "2026-12-31T15:19:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 19
     },
     "2027-01-01-4e195da1cc5708235ab5": {
       "title": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference - The National Law Review",
@@ -276,12 +276,12 @@
       "id": "2027-01-01-4e195da1cc5708235ab5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:31:37Z",
-      "last_ranked_at": "2026-12-31T23:31:25Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
       "first_published_at": "2026-12-31T15:56:04Z",
       "latest_published_at": "2026-12-31T16:49:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     "2027-01-01-9e4cfb1f82c060f37087": {
       "title": "How artificial intelligence evolved: The Year 2026 - Modern Ghana",
@@ -486,26 +486,61 @@
       "rank": 20
     },
     "2027-01-01-76a3e610004d6537927e": {
-      "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Fort Worth Star-Telegram",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zb2JaNjBfN09uWUdqRXVtMzE1U0VWa1ExTWZwQUd5dUpfZjhrU0QxRnh0NzdrbzJqM2RJZ1NSX18tajZrbWdQOWllVGJ4Q3NIaXIxQnJEVkVVd09YMEJwLVNvTENmWWZ1c29FMElkUGY3M00?oc=5",
-      "summary": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports Fort Worth Star-Telegram",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
+      "summary": "FAA strikes deal for potential stake in AI firm Air Space Intelligence CNBC",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "Fort Worth Star-Telegram",
-      "publisher_url": "https://www.star-telegram.com",
+      "publisher": "CNBC",
+      "publisher_url": "https://www.cnbc.com",
       "country": "US",
-      "published_at": "2026-12-31T19:34:07Z",
+      "published_at": "2026-12-31T21:14:28Z",
       "lang": "en",
-      "t": "FAA最终敲定AI启动空地情报公司潜在10%股权的交易, WSJ报告 - Fort Worth Star-Telegram",
-      "source_count": 4,
-      "article_count": 4,
+      "t": "FAA针对AI公司Air Space Intelligence - CNBC的潜在利害关系进行打击交易",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
-        "Fort Worth Star-Telegram",
+        "CNBC",
         "Reuters",
-        "The Lufkin Daily News",
-        "Yahoo News Singapore"
+        "The Lufkin Daily News"
       ],
       "articles": [
+        {
+          "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC",
+          "t": "FAA针对AI公司Air Space Intelligence - CNBC的潜在利害关系进行打击交易",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.cnbc.com",
+          "published_at": "2026-12-31T21:14:28Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence - Reuters",
+          "t": "FAA最终敲定AI启动空地情报公司潜在利害关系交易 - 路透社.",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2026-12-31T20:26:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence - The Lufkin Daily News",
+          "t": "FAA最终敲定AI启动空空情报的潜在赌注交易 - 吕夫金日报",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeDJlOG43VmxTQ0tPUXNCcG9ubFg0RHR3eVhYMEZuSEVKSHZzdXRNNUpFd2RnTVZ6eGpoLXlYU1plM1pOZ3dtc2pFeHh0RExnM1M2RzhLNklRYy1GVEt4dG1qT2ZUVnFRRXR3T2JuSkE2bF92UUkyNUQ2ZENzLTJ3YWZxVUVqblQ1ODlBSjh2anIxLVFCbUlZN3p3WGpsQ0VqaUEwZzlWZ2tYUU9ka2gyT3N3bkJvR0ZvZDc0M2NDaUFBUXJZc0Q3TjRFZkM0UjlLRml4Q3pJT3dYenFpYlkxUGFoaW15cUJqMFJYQm50cEM2aTROcGxMNEdEUjZXd0t1eUlBMGJR?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://lufkindailynews.com",
+          "published_at": "2026-12-31T20:25:16Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Lufkin Daily News"
+        },
         {
           "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Fort Worth Star-Telegram",
           "t": "FAA最终敲定AI启动空地情报公司潜在10%股权的交易, WSJ报告 - Fort Worth Star-Telegram",
@@ -517,18 +552,6 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Fort Worth Star-Telegram"
-        },
-        {
-          "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Reuters",
-          "t": "FAA最终敲定AI启动空空情报公司潜在10%股权交易 WSJ报告 - 路透社",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.reuters.com",
-          "published_at": "2026-12-31T19:20:59Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Reuters"
         },
         {
           "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Yahoo News Singapore",
@@ -558,12 +581,12 @@
       "id": "2027-01-01-76a3e610004d6537927e",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T20:31:28Z",
-      "last_ranked_at": "2026-12-31T23:31:25Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
       "first_published_at": "2026-12-31T19:17:33Z",
-      "latest_published_at": "2026-12-31T19:34:07Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 8
+      "latest_published_at": "2026-12-31T21:14:28Z",
+      "total_article_count": 6,
+      "total_source_count": 5,
+      "rank": 14
     },
     "2027-01-01-c4b60e4251b6d90f7a5f": {
       "title": "Interoperability Institute releases MELD and PatientGen to advance open-source healthcare AI innovation - The Des Moines Register",
@@ -625,12 +648,12 @@
       "id": "2027-01-01-c4b60e4251b6d90f7a5f",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T21:16:25Z",
-      "last_ranked_at": "2026-12-31T23:31:25Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
       "first_published_at": "2026-12-31T20:37:06Z",
       "latest_published_at": "2026-12-31T20:46:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2027-01-01-985b02247d3f5bf4e74c": {
       "title": "纽约股市三大股指12月31日下跌 - 新华网客户端",
@@ -716,7 +739,7 @@
       "id": "2027-01-01-985b02247d3f5bf4e74c",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T22:16:15Z",
-      "last_ranked_at": "2026-12-31T23:31:25Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
       "first_published_at": "2026-12-30T22:18:00Z",
       "latest_published_at": "2026-12-31T22:04:42Z",
       "total_article_count": 5,
@@ -770,10 +793,10 @@
         {
           "title": "伊朗战事担忧刺激国际油价大涨 - 新华网",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnRMWWQ0STdnWktmWWJtUnVsT0JDT09zaGhTR21CWjRTTndUUTNzc05SRXEwZnNUSVo0QVFiS2xVcUlTUXJFRTNfSHA3WEVKSWZLUnk1ZmxlUnBWQjEyX3Zyd25FX3FQd3FoeGlreWNtQ2EtQThsQ0M0a0lLNmJmMGYyaUFHeFdX?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1SlJzRzliNS1PeVRINl9xUkRjUVpsS2hFeWhqS2gtRkNDUjZXQ2FXV25vUHdQb0JTZ1I2OEVCUWRGRWoyaTB3T2t1OGJ2OV93NWhDSkhTckxpcDlrY2NKX2k4R2FmNXlEWDZBclNyaHJabjFmX1J4d2JRT1k1RUE?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "http://www.xinhuanet.com",
-          "published_at": "2026-12-31T15:41:45Z",
+          "publisher_url": "https://www.news.cn",
+          "published_at": "2026-12-31T15:41:49Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
@@ -783,13 +806,147 @@
       "id": "2027-01-01-0ad0cd97815fa206023e",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T22:16:15Z",
-      "last_ranked_at": "2026-12-31T23:31:25Z",
-      "first_published_at": "2026-12-31T15:41:45Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
+      "first_published_at": "2026-12-31T15:41:49Z",
       "latest_published_at": "2026-12-31T15:49:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
+    },
+    "2027-01-01-50b95e876fecc41e4c5b": {
+      "title": "Prime Launches AI-Powered SEO and GEO Services and Behavioral Health Celebrity Speaker Roster - The Columbus Dispatch",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMFgwRThsLUcwUmpNODE2YlFlbUc0dDNrUjctLV95eUhRWnBYQjRlZ3ZIaUZSWC1weDZSaGR1aVVaclZuUlNJZENtLXc0SDRRMjJkMGZhUjRZQko1dkVBUm1sSE5qazk4S3Nlb29Ja1Z3SWttcEh2cndRSS13NkRZVWRGOFV4emdDN0hiR0F0Y1NVWXlyZFcyUzYwRHpNQTRpVE5KZFFGWkNhR3Q1TU1wQ0xyaGphNHlGS09zcXJPcUNSMW9zN1hGS2diWFNVd0FKbC1hVFRac2x0MWdwOHdF?oc=5",
+      "summary": "Prime Launches AI-Powered SEO and GEO Services and Behavioral Health Celebrity Speaker Roster The Columbus Dispatch",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Columbus Dispatch",
+      "publisher_url": "https://www.dispatch.com",
+      "country": "US",
+      "published_at": "2026-12-31T22:53:03Z",
+      "lang": "en",
+      "t": "AI-Powered SEO和GEO服务及行为健康发言人名册-哥伦布调度",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "IndyStar",
+        "The Columbus Dispatch",
+        "The Courier-Journal"
+      ],
+      "articles": [
+        {
+          "title": "Prime Launches AI-Powered SEO and GEO Services and Behavioral Health Celebrity Speaker Roster - The Columbus Dispatch",
+          "t": "AI-Powered SEO和GEO服务及行为健康发言人名册-哥伦布调度",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMFgwRThsLUcwUmpNODE2YlFlbUc0dDNrUjctLV95eUhRWnBYQjRlZ3ZIaUZSWC1weDZSaGR1aVVaclZuUlNJZENtLXc0SDRRMjJkMGZhUjRZQko1dkVBUm1sSE5qazk4S3Nlb29Ja1Z3SWttcEh2cndRSS13NkRZVWRGOFV4emdDN0hiR0F0Y1NVWXlyZFcyUzYwRHpNQTRpVE5KZFFGWkNhR3Q1TU1wQ0xyaGphNHlGS09zcXJPcUNSMW9zN1hGS2diWFNVd0FKbC1hVFRac2x0MWdwOHdF?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.dispatch.com",
+          "published_at": "2026-12-31T22:53:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Columbus Dispatch"
+        },
+        {
+          "title": "Prime Launches AI-Powered SEO and GEO Services and Behavioral Health Celebrity Speaker Roster - IndyStar",
+          "t": "AI-Powered SEO和GEO服务及行为健康名人发言人名册 - IndyStar",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSlYzOGVsbW55NTFnZGRBQm9OSnlBQXU2ZDJiSTJwelZCR1NmLWJsNGZrNk56WU9rT0pmLUZpUkZOczJlYWVOa0Y3d2drS0JIR3RONE02SjQtQ2FwR1hyOHU5M2ZBZTFBOFkzZ2N5emh1V2xWZHRtbkI0d0NGQXV4eTh6QXd5d1B2VllGVTNEbW1zNTVhbk5vOFU2QWxScHhrYmJnNGFQT3R3T19lMl9kNFNRQ3RBX1pWS2J6Q3E2ZVdMbW5PMmhCbjJKLWJ1eEd3RXVydktQREhLazZKUG5R?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.indystar.com",
+          "published_at": "2026-12-31T22:53:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "IndyStar"
+        },
+        {
+          "title": "Prime Launches AI-Powered SEO and GEO Services and Behavioral Health Celebrity Speaker Roster - The Courier-Journal",
+          "t": "AI-Powered SEO和GEO服务及行为健康发言人名册-Courier-Journal",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ0tmTTNJR01TZUFQM1RZZHVfQnhvelU2ajNqLXlwSVUycGZOS01OT2k5ZXkzdWlIRTA1WG5PRkEwTmE2dWVfRDhBOURJTHlaV2FYM2pCTXoxcVBubDlRTFM1emthcWVuOEMyeTFOU3dQN0FnelctdXNUWktTbXZ3WkdzVExURm04ZW1hMXNWeUQzb0hRS2lQTDhET0J4bV9pcWJacDBEckw4S0R2OWpzSG4yVDRFcWcxd0FmYzlJYmx1WFEwZHFWdEtPQVRrU2tzSTBjWDIydUZWMURrRjQxMi03R3lZVm5p?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.courier-journal.com",
+          "published_at": "2026-12-31T22:47:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Courier-Journal"
+        }
+      ],
+      "id": "2027-01-01-50b95e876fecc41e4c5b",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2026-12-31T23:46:28Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
+      "first_published_at": "2026-12-31T22:47:03Z",
+      "latest_published_at": "2026-12-31T22:53:03Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 12
+    },
+    "2027-01-01-a338d22add7630c70617": {
+      "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Fort Worth Star-Telegram",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zb2JaNjBfN09uWUdqRXVtMzE1U0VWa1ExTWZwQUd5dUpfZjhrU0QxRnh0NzdrbzJqM2RJZ1NSX18tajZrbWdQOWllVGJ4Q3NIaXIxQnJEVkVVd09YMEJwLVNvTENmWWZ1c29FMElkUGY3M00?oc=5",
+      "summary": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports Fort Worth Star-Telegram",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Fort Worth Star-Telegram",
+      "publisher_url": "https://www.star-telegram.com",
+      "country": "US",
+      "published_at": "2026-12-31T19:34:07Z",
+      "lang": "en",
+      "t": "FAA最终敲定AI启动空地情报公司潜在10%股权的交易, WSJ报告 - Fort Worth Star-Telegram",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Fort Worth Star-Telegram",
+        "The Lufkin Daily News",
+        "Yahoo News Singapore"
+      ],
+      "articles": [
+        {
+          "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Fort Worth Star-Telegram",
+          "t": "FAA最终敲定AI启动空地情报公司潜在10%股权的交易, WSJ报告 - Fort Worth Star-Telegram",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zb2JaNjBfN09uWUdqRXVtMzE1U0VWa1ExTWZwQUd5dUpfZjhrU0QxRnh0NzdrbzJqM2RJZ1NSX18tajZrbWdQOWllVGJ4Q3NIaXIxQnJEVkVVd09YMEJwLVNvTENmWWZ1c29FMElkUGY3M00?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.star-telegram.com",
+          "published_at": "2026-12-31T19:34:07Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Fort Worth Star-Telegram"
+        },
+        {
+          "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Yahoo News Singapore",
+          "t": "FAA最终敲定AI启动航空情报公司潜在10%股权交易 WSJ报告 - Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBacnFlRWM4S1hwSXJHSTRvYVV6V3llTTl1ek1CejZfelY5RW1mY0lERUlZRTUtRDlOdm0zRXNUZU5CRHRZbHpCTmdodC1lWF81RTRYYktGY25QZFNJS3lNMGFzMGZEVXZWQmhWbUxGcktJRm5yZTJ0dFVJS3g?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://sg.news.yahoo.com",
+          "published_at": "2026-12-31T19:17:33Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo News Singapore"
+        },
+        {
+          "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - The Lufkin Daily News",
+          "t": "FAA敲定AI启动空空情报公司潜在10%股权交易 WSJ报告 - 吕夫金每日新闻",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ2N3a21HRklkaEdRRUNZaVE5bzZYWTdmMEswVDVDUEgwMmJVNTdQekRUUXF3TS1CRWM4ZWVWT2RUNmFQVWpqQ0d5TmJURWhUTVc3SmJ6NnlDVXFNR0t4dHNaaUc3bE42VkJ5d09CNkVBLVgyNTlFUHNQb09sRzhiU0ItMG4wekVFQmhuaVdYbk5rb09Wc3FmNXBpTnc2REtTb1I2d09JT0drZFJBZDhRejJUQlVKWlV5Q0d4YXRrTm9sMXlPaFVBZlMxNWFvdkdOTlJzTktHM1JHYS1fQ2xtaWE5VXBPVjFPOHJGZF9pTWRVOVdvOWVEU2ZDV2xxVkRoYUZyd21uRjdHRG9VbzJhbnpURGRlQ3FVVVE?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://lufkindailynews.com",
+          "published_at": "2026-12-31T19:17:33Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Lufkin Daily News"
+        }
+      ],
+      "id": "2027-01-01-a338d22add7630c70617",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2026-12-31T23:46:28Z",
+      "last_ranked_at": "2026-12-31T23:46:28Z",
+      "first_published_at": "2026-12-31T19:17:33Z",
+      "latest_published_at": "2026-12-31T19:34:07Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 17
     }
   },
-  "updated_at": "2026-12-31T23:31:25Z"
+  "updated_at": "2026-12-31T23:46:28Z"
 }
