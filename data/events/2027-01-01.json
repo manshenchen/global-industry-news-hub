@@ -62,13 +62,80 @@
       "id": "2027-01-01-5ebbd29ed6dde86306eb",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T16:01:56Z",
-      "last_ranked_at": "2026-12-31T16:31:59Z",
+      "last_ranked_at": "2026-12-31T16:46:16Z",
       "first_published_at": "2026-12-31T14:50:06Z",
       "latest_published_at": "2026-12-31T14:59:04Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2027-01-01-9baf0b5f5233d017f3b5": {
+      "title": "证监会发布证券市场先行赔付指导意见 - 人民网财经",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfYmxjZFhYMS11c0N1NHVFV2Mxc0dKblZzZ2wxc2o4alQ3VXFNQmlQUWlNVXMxbS1zczdfdXNORkVSUldWZHZVWXM5TktTbFY2QlUzUmZ6ZGNNalh3ZlpiUEVjNDEybGd6aEZaeW53?oc=5",
+      "summary": "证监会发布证券市场先行赔付指导意见 人民网财经 中国证监会：推动更多先行赔付案例落地 切实保护好中小投资者合法权益 央视网 证券市场先行赔付，并非“花钱了事”的权宜之计 搜狐网 证监会：支持、鼓励实施先行赔付 凤凰网财经 先行赔付21条出台，证监会明确从出资到追偿全流程规范 搜狐网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "人民网财经",
+      "publisher_url": "http://finance.people.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-31T15:05:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "人民网财经",
+        "国际金融报",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "证监会发布证券市场先行赔付指导意见 - 人民网财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfYmxjZFhYMS11c0N1NHVFV2Mxc0dKblZzZ2wxc2o4alQ3VXFNQmlQUWlNVXMxbS1zczdfdXNORkVSUldWZHZVWXM5TktTbFY2QlUzUmZ6ZGNNalh3ZlpiUEVjNDEybGd6aEZaeW53?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://finance.people.com.cn",
+          "published_at": "2026-12-31T15:05:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网财经"
+        },
+        {
+          "title": "证监会发布证券市场先行赔付指导意见 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU0FNWjlhcXREVXhhdWlYbFZLcTNHVGkxMVVCSG1kcTlSRWhNSFNKTWx6UFdVOTVtMFh2b05hUDBleWc1NWdlNURQeGlfdVFTbFBLazB2LUZrNmpqWDhRNmZEUndwOVpWX0xQc3N4WnhyOHpyenF2R0g5aFFuQ2xObzNhLTc5TFNa?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-31T15:00:06Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "中国证监会发布《证券市场先行赔付指导意见》 - 国际金融报",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zNDlIX1FRRFN1Y25KWC1GQU9PS0pabWY0UVNBQzhOVWlzay0zY2dBYlpUd0xaU0NBcE9yWS15UkEzclRieXoxRnk4cVg3aERuS29RVmZHVEJxSEowM2laNlJjMA?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.ifnews.com",
+          "published_at": "2026-12-31T11:37:31Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "国际金融报"
+        }
+      ],
+      "id": "2027-01-01-9baf0b5f5233d017f3b5",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2026-12-31T16:46:16Z",
+      "last_ranked_at": "2026-12-31T16:46:16Z",
+      "first_published_at": "2026-12-31T11:37:31Z",
+      "latest_published_at": "2026-12-31T15:05:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     }
   },
-  "updated_at": "2026-12-31T16:31:59Z"
+  "updated_at": "2026-12-31T16:46:16Z"
 }
