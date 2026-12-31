@@ -62,17 +62,17 @@
       "id": "2027-01-01-5ebbd29ed6dde86306eb",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T16:01:56Z",
-      "last_ranked_at": "2026-12-31T17:01:54Z",
+      "last_ranked_at": "2026-12-31T17:16:30Z",
       "first_published_at": "2026-12-31T14:50:06Z",
       "latest_published_at": "2026-12-31T14:59:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2027-01-01-9baf0b5f5233d017f3b5": {
       "title": "证监会发布证券市场先行赔付指导意见 - 人民网财经",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfYmxjZFhYMS11c0N1NHVFV2Mxc0dKblZzZ2wxc2o4alQ3VXFNQmlQUWlNVXMxbS1zczdfdXNORkVSUldWZHZVWXM5TktTbFY2QlUzUmZ6ZGNNalh3ZlpiUEVjNDEybGd6aEZaeW53?oc=5",
-      "summary": "证监会发布证券市场先行赔付指导意见 人民网财经 中国证监会：推动更多先行赔付案例落地 切实保护好中小投资者合法权益 央视网 证券市场先行赔付，并非“花钱了事”的权宜之计 搜狐网 证监会：支持、鼓励实施先行赔付 凤凰网财经 先行赔付21条出台，证监会明确从出资到追偿全流程规范 搜狐网",
+      "summary": "证监会发布证券市场先行赔付指导意见 人民网财经 中国证监会：推动更多先行赔付案例落地 切实保护好中小投资者合法权益 央视网 先行赔付21条出台，证监会明确从出资到追偿全流程规范 搜狐网 证监会：支持、鼓励实施先行赔付 凤凰网财经 保护中小投资者合法权益，证券市场先行赔付新规落地 京报网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "人民网财经",
@@ -129,13 +129,80 @@
       "id": "2027-01-01-9baf0b5f5233d017f3b5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T16:46:16Z",
-      "last_ranked_at": "2026-12-31T17:01:54Z",
+      "last_ranked_at": "2026-12-31T17:16:30Z",
       "first_published_at": "2026-12-31T11:37:31Z",
       "latest_published_at": "2026-12-31T15:05:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2027-01-01-6be9fe04b0ca78b3ca71": {
+      "title": "受权发布丨全国人民代表大会常务委员会任免名单 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92VlJkU2U1TkNVcWxGb2l0YWdMeFY5Q0lvTi1tTVJ4NzVLYXhSZ1VpTDdFdEx2ejFfNjBmZXFxUWpobWtINDlCeG5OZkRrTGphdEpGZ2wzTmZmR0JuNTV2OUQ3UjhhME90?oc=5",
+      "summary": "受权发布丨全国人民代表大会常务委员会任免名单 中国新闻网 全国人民代表大会常务委员会公告〔十四届〕第二十一号 凤凰网 【全国人民代表大会常......_7x24快讯_新浪财经 新浪网 又出事了？中共1上將1中將被免人大委員 新唐人電視台 陈吉宁、王忠林等6人被罢免全国人大代表职务，陈吉宁曾被视为政治局常委人选 DW.com",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2026-12-31T15:19:03Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "人民网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "受权发布丨全国人民代表大会常务委员会任免名单 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92VlJkU2U1TkNVcWxGb2l0YWdMeFY5Q0lvTi1tTVJ4NzVLYXhSZ1VpTDdFdEx2ejFfNjBmZXFxUWpobWtINDlCeG5OZkRrTGphdEpGZ2wzTmZmR0JuNTV2OUQ3UjhhME90?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-31T15:19:03Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "全国人民代表大会常务委员会任免名单 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KWDlHNlVMRE1IMjVlbTJpT1ZFTWkwblpLMl9UX0szNXR4Sl9MQnFHYTVEOG9Kby1SUWZkV2N6dmlCYkxHSFFuX3Flemc2azVTTEFRN0toU0I3Z1ZxNzF0amliYndRcVlsN1hxaVpra2RyZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2026-12-31T13:27:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        },
+        {
+          "title": "受权发布丨全国人民代表大会常务委员会任免名单 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nMzYxdWF4TTNadDZlTEVPRDIwRURmb05BVjYzdEZNamt1aC1Ddk5kYkVkQ0l6bTF0LTdGSmhIOHluWnNHMERPRXJldkxkWFA0X0VGdzdHRF9Wa0hxR3E5enFkSHhuOHE5MmluX2l2QjJFZzF0cTMyamdLWm83dw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2026-12-31T13:26:17Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2027-01-01-6be9fe04b0ca78b3ca71",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2026-12-31T17:16:30Z",
+      "last_ranked_at": "2026-12-31T17:16:30Z",
+      "first_published_at": "2026-12-31T13:26:17Z",
+      "latest_published_at": "2026-12-31T15:19:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     }
   },
-  "updated_at": "2026-12-31T17:01:54Z"
+  "updated_at": "2026-12-31T17:16:30Z"
 }
