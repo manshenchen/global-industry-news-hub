@@ -72,7 +72,7 @@
     "2027-01-01-9baf0b5f5233d017f3b5": {
       "title": "证监会发布证券市场先行赔付指导意见 - 人民网财经",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfYmxjZFhYMS11c0N1NHVFV2Mxc0dKblZzZ2wxc2o4alQ3VXFNQmlQUWlNVXMxbS1zczdfdXNORkVSUldWZHZVWXM5TktTbFY2QlUzUmZ6ZGNNalh3ZlpiUEVjNDEybGd6aEZaeW53?oc=5",
-      "summary": "证监会发布证券市场先行赔付指导意见 人民网财经 中国证监会：推动更多先行赔付案例落地 切实保护好中小投资者合法权益 央视网 先行赔付21条出台，证监会明确从出资到追偿全流程规范 搜狐网 证监会：支持、鼓励实施先行赔付 凤凰网财经 保护中小投资者合法权益，证券市场先行赔付新规落地 京报网",
+      "summary": "证监会发布证券市场先行赔付指导意见 人民网财经 中国证监会：推动更多先行赔付案例落地 切实保护好中小投资者合法权益 央视网 证券市场先行赔付，并非“花钱了事”的权宜之计 搜狐网 证监会：支持、鼓励实施先行赔付 凤凰网财经 先行赔付21条出台，证监会明确从出资到追偿全流程规范 搜狐网",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "人民网财经",
@@ -129,12 +129,12 @@
       "id": "2027-01-01-9baf0b5f5233d017f3b5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T16:46:16Z",
-      "last_ranked_at": "2026-12-31T17:16:30Z",
+      "last_ranked_at": "2026-12-31T17:31:37Z",
       "first_published_at": "2026-12-31T11:37:31Z",
       "latest_published_at": "2026-12-31T15:05:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2027-01-01-6be9fe04b0ca78b3ca71": {
       "title": "受权发布丨全国人民代表大会常务委员会任免名单 - 中国新闻网",
@@ -196,13 +196,80 @@
       "id": "2027-01-01-6be9fe04b0ca78b3ca71",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:16:30Z",
-      "last_ranked_at": "2026-12-31T17:16:30Z",
+      "last_ranked_at": "2026-12-31T17:31:37Z",
       "first_published_at": "2026-12-31T13:26:17Z",
       "latest_published_at": "2026-12-31T15:19:03Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 19
+    },
+    "2027-01-01-4e195da1cc5708235ab5": {
+      "title": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference - The National Law Review",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTN2UFZOVDJGRDEwVmg3dEExS3FVM29YVzNxMmpfWW0yR05zY2dlaWlQWEgtZW9YYkpub0Iza2NSaTI2TU1wQVprSEx4dms3ZHA1SXJ4WWo1M0pzYWN1eWZ4VDh4WnNlaGRoVTZzcGVIb0dkczhOdjNBbC1wS3NHV09wd1pCaXR2Rnh6bVlmc1JfRERhTUt2V09HdV9sWVNUTUhQUmlJQ0VTRWE4VHl0Um0xTQ?oc=5",
+      "summary": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference The National Law Review",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The National Law Review",
+      "publisher_url": "https://natlawreview.com",
+      "country": "US",
+      "published_at": "2026-12-31T16:49:24Z",
+      "lang": "en",
+      "t": "翻译精度超过98%: PolyPal在BAAI会议上的AI同步解释——国家法律审查",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "The Des Moines Register",
+        "The Detroit News",
+        "The National Law Review"
+      ],
+      "articles": [
+        {
+          "title": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference - The National Law Review",
+          "t": "翻译精度超过98%: PolyPal在BAAI会议上的AI同步解释——国家法律审查",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTN2UFZOVDJGRDEwVmg3dEExS3FVM29YVzNxMmpfWW0yR05zY2dlaWlQWEgtZW9YYkpub0Iza2NSaTI2TU1wQVprSEx4dms3ZHA1SXJ4WWo1M0pzYWN1eWZ4VDh4WnNlaGRoVTZzcGVIb0dkczhOdjNBbC1wS3NHV09wd1pCaXR2Rnh6bVlmc1JfRERhTUt2V09HdV9sWVNUTUhQUmlJQ0VTRWE4VHl0Um0xTQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://natlawreview.com",
+          "published_at": "2026-12-31T16:49:24Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The National Law Review"
+        },
+        {
+          "title": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference - The Detroit News",
+          "t": "超过98%的翻译准确性: PolyPal在BAAI会议上的AI同步口译-底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV2pGNEgxazljQ3hlOUl4Y0czMFcwT1p2RWZucy1BN1pIYjlLdE1uR2ZOemNVSS1ZeEdaeDYwYmo4d0Z1alhVWUx1YjNTX2RXRGdNaU1SaVFsakROLWRXbmVEYWtrc1J0MHlZUk5lek5oVlFsNGozTzctQXFoR1o4b3NkQm5CV3VtVTZ1WDh4TW5HdWdNWl8zb1dQWUZSOVRaR2RtQUNTZ2gyM0tNWTdXV1VjY1Ayb2VHZnJ6NnF5elp1MmRwQXVqWkR6b1F4eDJYMXZaY25ZVjMwZXhyWUE5ZA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2026-12-31T16:02:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference - The Des Moines Register",
+          "t": "翻译精度超过98%: PolyPal在BAAI会议上的AI同声传译——德摩因人登记册",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRDhRb2tSRll2RENnSEJuWExyOXJjQ2d4UjN4OFZKeTBib29YOHliUmY0NDdFamQ3VzBZTzltMExoNXZIbjFib0E0WFhHYmZBVlRCMzFpQVN0aFJ6UmJTOUJBR2FkSF9QeGY2Q0pCSzZOYjJ3MnlobzltdW1uNTlpa3huZTlYcTEzTG9waUpwa3dXQUk5MEwtNWpYVklPSkl4d25NemxwaWh1RWdUd2VnRGNta002RThaTlFCTXg4RC15WHRTOWtaZ1Z4X3F1cm1QcVE3WXR2OHJkbDdIUWtER0M4Wkd6ZlBm?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2026-12-31T15:56:04Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Des Moines Register"
+        }
+      ],
+      "id": "2027-01-01-4e195da1cc5708235ab5",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2026-12-31T17:31:37Z",
+      "last_ranked_at": "2026-12-31T17:31:37Z",
+      "first_published_at": "2026-12-31T15:56:04Z",
+      "latest_published_at": "2026-12-31T16:49:24Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 18
     }
   },
-  "updated_at": "2026-12-31T17:16:30Z"
+  "updated_at": "2026-12-31T17:31:37Z"
 }
