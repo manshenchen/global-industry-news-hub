@@ -129,12 +129,12 @@
       "id": "2027-01-01-9baf0b5f5233d017f3b5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T16:46:16Z",
-      "last_ranked_at": "2026-12-31T18:31:32Z",
+      "last_ranked_at": "2026-12-31T18:46:21Z",
       "first_published_at": "2026-12-31T11:37:31Z",
       "latest_published_at": "2026-12-31T15:05:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2027-01-01-6be9fe04b0ca78b3ca71": {
       "title": "受权发布丨全国人民代表大会常务委员会任免名单 - 中国新闻网",
@@ -196,12 +196,12 @@
       "id": "2027-01-01-6be9fe04b0ca78b3ca71",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:16:30Z",
-      "last_ranked_at": "2026-12-31T18:31:32Z",
+      "last_ranked_at": "2026-12-31T18:46:21Z",
       "first_published_at": "2026-12-31T13:26:17Z",
       "latest_published_at": "2026-12-31T15:19:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2027-01-01-4e195da1cc5708235ab5": {
       "title": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference - The National Law Review",
@@ -276,13 +276,80 @@
       "id": "2027-01-01-4e195da1cc5708235ab5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:31:37Z",
-      "last_ranked_at": "2026-12-31T18:31:32Z",
+      "last_ranked_at": "2026-12-31T18:46:21Z",
       "first_published_at": "2026-12-31T15:56:04Z",
       "latest_published_at": "2026-12-31T16:49:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 12
+    },
+    "2027-01-01-9e4cfb1f82c060f37087": {
+      "title": "How artificial intelligence evolved: The Year 2026 - Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXdkV2SWlXWnRXVGhJVmtMT0tuMTZ0NkpJcnJUZWx5WDNfSkpjYXJITnY3cXdsdi1yel9fMHlvSUNqSFhtQ2doN3hiOE1KY21QamlsRDdaNEV2TFd2aXFz0gFcQVVfeXFMUEhUWGh5cWMxZFpaaUd5MUxQUlFSZjlJaS0wMVFvWE8yVlBTT3JHMkNEdmdFNTR1UnZKclpHLXJJVFkxd1FWQzFmSVNjMkNmbTlOcGpBZFRnem1ySjk?oc=5",
+      "summary": "How artificial intelligence evolved: The Year 2026 Modern Ghana",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Modern Ghana",
+      "publisher_url": "https://www.modernghana.com",
+      "country": "US",
+      "published_at": "2026-12-31T18:30:00Z",
+      "lang": "en",
+      "t": "人工智能如何演变:2026年——现代加纳.",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "Modern Ghana",
+        "Yahoo"
+      ],
+      "articles": [
+        {
+          "title": "How artificial intelligence evolved: The Year 2026 - Modern Ghana",
+          "t": "人工智能如何演变:2026年——现代加纳.",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXdkV2SWlXWnRXVGhJVmtMT0tuMTZ0NkpJcnJUZWx5WDNfSkpjYXJITnY3cXdsdi1yel9fMHlvSUNqSFhtQ2doN3hiOE1KY21QamlsRDdaNEV2TFd2aXFz0gFcQVVfeXFMUEhUWGh5cWMxZFpaaUd5MUxQUlFSZjlJaS0wMVFvWE8yVlBTT3JHMkNEdmdFNTR1UnZKclpHLXJJVFkxd1FWQzFmSVNjMkNmbTlOcGpBZFRnem1ySjk?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.modernghana.com",
+          "published_at": "2026-12-31T18:30:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Modern Ghana"
+        },
+        {
+          "title": "Video A look at how artificial intelligence evolved in 2026: The Year 2026 - ABC News - Breaking News, Latest News and Videos",
+          "t": "视频 A看2026年人工智能如何演变:2026年-ABC新闻-突破新闻,最新新闻和视频",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FOGxSVWJZVHkzSWxQdEo0RF9OcXQ0VlhjQ1VFUmNRT1I5bGp5WEloQzJSNmtaSHlRVGFsN1FtUy1mZFZxNnZSZzdWeTY?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abcnews.com",
+          "published_at": "2026-12-31T03:27:10Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "A look at how artificial intelligence evolved in 2026: The Year 2026 - Yahoo",
+          "t": "2026年人工智能如何演化:2026年-雅虎.",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaG4xRWJXSE1nSGZSVndVTnE1N3NUM3hjdTNMN2h2NElueE5YSk9YaTdvQ0diU2JxODNjRjVpcnpfQ0dud1NfNWlULTJjUFlRbGVtZ19UbVFONFdWdVl1dlRSMEEwV3VwaHRnYVRFYU45aURVZFVOQnpfY19EbW5GbW45NjdaU1IyS3ZxUms4Y195ZnNt?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.yahoo.com",
+          "published_at": "2026-12-30T22:23:11Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Yahoo"
+        }
+      ],
+      "id": "2027-01-01-9e4cfb1f82c060f37087",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2026-12-31T18:46:21Z",
+      "last_ranked_at": "2026-12-31T18:46:21Z",
+      "first_published_at": "2026-12-30T22:23:11Z",
+      "latest_published_at": "2026-12-31T18:30:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2026-12-31T18:31:32Z"
+  "updated_at": "2026-12-31T18:46:21Z"
 }
