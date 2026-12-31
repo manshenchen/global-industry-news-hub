@@ -88,7 +88,7 @@
       "id": "2026-12-31-21fad0bda51ee6396938",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T16:46:35Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T09:43:18Z",
       "latest_published_at": "2026-12-30T16:33:00Z",
       "total_article_count": 5,
@@ -168,7 +168,7 @@
       "id": "2026-12-31-87cd53d23a2d9b4aef3a",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:16:35Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T15:04:00Z",
       "latest_published_at": "2026-12-30T15:16:08Z",
       "total_article_count": 4,
@@ -248,7 +248,7 @@
       "id": "2026-12-31-989dc02f14a718671ed2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T17:31:41Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T12:37:38Z",
       "latest_published_at": "2026-12-31T00:40:00Z",
       "total_article_count": 4,
@@ -447,12 +447,12 @@
       "id": "2026-12-31-6eefe57b628bfcc6a127",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:01:36Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T17:30:32Z",
       "latest_published_at": "2026-12-31T01:45:54Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 3
+      "rank": 4
     },
     "2026-12-31-3d422badf1b2e14412f2": {
       "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Yahoo Finance",
@@ -527,7 +527,7 @@
       "id": "2026-12-31-3d422badf1b2e14412f2",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T20:46:25Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T17:47:22Z",
       "latest_published_at": "2026-12-30T18:07:22Z",
       "total_article_count": 4,
@@ -620,7 +620,7 @@
       "id": "2026-12-31-09ca482fcd48b6a25569",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T21:31:32Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T19:06:54Z",
       "latest_published_at": "2026-12-31T00:02:13Z",
       "total_article_count": 5,
@@ -628,23 +628,24 @@
       "rank": 6
     },
     "2026-12-31-78ca52130ff036eb2859": {
-      "title": "Google says AI code for models was stolen by hacker on Christmas Day - KATU",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVG5ZeWJCYWVUTkVsQ0RFRE9SZzJLc0tfSnZiNU55Q2YtT0paQnF4TWQtZlVwel9hN3VUM2pXc1dOY1cyamZ0eDQwT0xYUTEyeTFUVXNycklfYnhibUFudllxZkZRNXhuLXgtSVhCVFlQbmR2eEFFSFY1RjhVNWUtSnJXQU9weDI5aktwT09HNFQzUTdtdUVkQXBIYU9xMEMtUWdHd3JXVlZ0SDk1UkJhekZjOE51RlY3Sm5tcDZtYzk5RmJzV1k3UUNhdURsNUxmTEQ5Wg?oc=5",
-      "summary": "Google says AI code for models was stolen by hacker on Christmas Day KATU",
+      "title": "Google says AI code for models was stolen by hacker on Christmas Day - KEYE",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcVNGbG1BY2JydXNKcHZDLVJmVVRVM0Y4UVdmOGNHSjlKQmIzNV80RHhrNDkxM1R2UzkwNkdHMGRGcGlid3ByLW5wM1BrczNLTWl2WUZlb0hpMUZkd19mVzRVSHJzSkxxcEhrYklwWWVDS0RtREphOFBaLUVIR0FwdkR2WmR5cjZBZEd1MW0xS0JPRHVseExOZWtkc3lTYUxtXzV4VnJlZmI5MFhvT2ZId2lqWHZFOEtCcGVlTW1RYTQxd1NOOGpiOXg5Y3JWWFBBOXhLY1VIMW1VZU0?oc=5",
+      "summary": "Google says AI code for models was stolen by hacker on Christmas Day KEYE",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "KATU",
-      "publisher_url": "https://katu.com",
+      "publisher": "KEYE",
+      "publisher_url": "https://cbsaustin.com",
       "country": "US",
-      "published_at": "2026-12-30T22:06:13Z",
+      "published_at": "2026-12-31T02:37:30Z",
       "lang": "en",
-      "t": "Google说, 模型的AI代码在圣诞节被黑客窃取 - KATU",
-      "source_count": 8,
-      "article_count": 8,
+      "t": "Google说,在圣诞节日, 模型的AI代码被黑客窃取 - 关键E",
+      "source_count": 9,
+      "article_count": 9,
       "sources": [
         "KATU",
         "KATV",
-        "kmph.com",
+        "KEYE",
+        "KMPH Fox 26",
         "KOKI FOX 23",
         "WCIV",
         "WGME",
@@ -652,6 +653,18 @@
         "WPEC"
       ],
       "articles": [
+        {
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - KEYE",
+          "t": "Google说,在圣诞节日, 模型的AI代码被黑客窃取 - 关键E",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcVNGbG1BY2JydXNKcHZDLVJmVVRVM0Y4UVdmOGNHSjlKQmIzNV80RHhrNDkxM1R2UzkwNkdHMGRGcGlid3ByLW5wM1BrczNLTWl2WUZlb0hpMUZkd19mVzRVSHJzSkxxcEhrYklwWWVDS0RtREphOFBaLUVIR0FwdkR2WmR5cjZBZEd1MW0xS0JPRHVseExOZWtkc3lTYUxtXzV4VnJlZmI5MFhvT2ZId2lqWHZFOEtCcGVlTW1RYTQxd1NOOGpiOXg5Y3JWWFBBOXhLY1VIMW1VZU0?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://cbsaustin.com",
+          "published_at": "2026-12-31T02:37:30Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KEYE"
+        },
         {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - KATU",
           "t": "Google说, 模型的AI代码在圣诞节被黑客窃取 - KATU",
@@ -677,8 +690,8 @@
           "publisher": "WPEC"
         },
         {
-          "title": "Google says AI code for models was stolen by hacker on Christmas Day - kmph.com",
-          "t": "Google说,模型的AI代码在圣诞节被黑客窃取 - kmph.com",
+          "title": "Google says AI code for models was stolen by hacker on Christmas Day - KMPH Fox 26",
+          "t": "Google说模型的AI代码在圣诞节被黑客窃取 - KMPH Fox 26",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWW5WemFKbXU2cGdVTjFxVFYta3RZNFBfTDBGLTllckVSbXhEMzdBbmtmRDZVVUJ0TUE0aEQ3NXNLZ195RmhObE1fUU9NdVVqMlJaZVlxbUViU2Z3eXI5UFRTRktDOHF6WmV4YjRQREZxYWxtRmpkUGdpeTkxZnROaktZdzFZTVhWblZCTDZRR1hwam9mVjViMzJzN0JnLThRQUI4V1p1aVpLYkJhdFpxVUVwMUFkampHa2RFbFhpQmxXbUhCcXRURU1lSkd2UnFhNjdpRQ?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://kmph.com",
@@ -686,7 +699,7 @@
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "kmph.com"
+          "publisher": "KMPH Fox 26"
         },
         {
           "title": "Google says AI code for models was stolen by hacker on Christmas Day - KOKI FOX 23",
@@ -752,12 +765,12 @@
       "id": "2026-12-31-78ca52130ff036eb2859",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:01:35Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T20:53:28Z",
-      "latest_published_at": "2026-12-30T22:06:13Z",
-      "total_article_count": 8,
-      "total_source_count": 8,
-      "rank": 4
+      "latest_published_at": "2026-12-31T02:37:30Z",
+      "total_article_count": 9,
+      "total_source_count": 9,
+      "rank": 3
     },
     "2026-12-31-2d4025550b535a84a504": {
       "title": "新年戏曲晚会在京举行 习近平等出席观看 - 中华人民共和国司法部",
@@ -832,7 +845,7 @@
       "id": "2026-12-31-2d4025550b535a84a504",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-30T22:16:21Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T13:56:04Z",
       "latest_published_at": "2026-12-30T14:07:00Z",
       "total_article_count": 4,
@@ -1167,7 +1180,7 @@
       "id": "2026-12-31-920b3e1bcb1ef61e7e19",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:31:47Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-31T02:03:34Z",
       "latest_published_at": "2026-12-31T02:17:45Z",
       "total_article_count": 3,
@@ -1234,7 +1247,7 @@
       "id": "2026-12-31-fcd9f5d81c3e1c4d480b",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T03:46:39Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T22:08:00Z",
       "latest_published_at": "2026-12-31T03:41:34Z",
       "total_article_count": 3,
@@ -1301,7 +1314,7 @@
       "id": "2026-12-31-9cc70f7311091aafbd41",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T04:01:37Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T15:01:36Z",
       "latest_published_at": "2026-12-31T01:08:08Z",
       "total_article_count": 3,
@@ -1368,7 +1381,7 @@
       "id": "2026-12-31-f72c577e49e4ac74e92d",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T04:01:37Z",
-      "last_ranked_at": "2026-12-31T04:01:37Z",
+      "last_ranked_at": "2026-12-31T04:16:22Z",
       "first_published_at": "2026-12-30T22:50:00Z",
       "latest_published_at": "2026-12-31T00:51:38Z",
       "total_article_count": 3,
@@ -1376,5 +1389,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2026-12-31T04:01:37Z"
+  "updated_at": "2026-12-31T04:16:22Z"
 }
