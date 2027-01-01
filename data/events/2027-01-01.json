@@ -276,12 +276,12 @@
       "id": "2027-01-01-4e195da1cc5708235ab5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:31:37Z",
-      "last_ranked_at": "2027-01-01T00:46:19Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
       "first_published_at": "2026-12-31T15:56:04Z",
       "latest_published_at": "2026-12-31T16:49:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 10
+      "rank": 11
     },
     "2027-01-01-9e4cfb1f82c060f37087": {
       "title": "How artificial intelligence evolved: The Year 2026 - Modern Ghana",
@@ -596,7 +596,7 @@
       "id": "2027-01-01-76a3e610004d6537927e",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T20:31:28Z",
-      "last_ranked_at": "2027-01-01T00:46:19Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
       "first_published_at": "2026-12-31T19:17:33Z",
       "latest_published_at": "2027-01-01T00:30:38Z",
       "total_article_count": 7,
@@ -754,12 +754,12 @@
       "id": "2027-01-01-985b02247d3f5bf4e74c",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T22:16:15Z",
-      "last_ranked_at": "2027-01-01T00:46:19Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
       "first_published_at": "2026-12-30T22:18:00Z",
       "latest_published_at": "2026-12-31T22:04:42Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 16
+      "rank": 19
     },
     "2027-01-01-0ad0cd97815fa206023e": {
       "title": "伊朗战事担忧刺激国际油价大涨 - 新华网客户端",
@@ -888,12 +888,12 @@
       "id": "2027-01-01-50b95e876fecc41e4c5b",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T23:46:28Z",
-      "last_ranked_at": "2027-01-01T00:46:19Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
       "first_published_at": "2026-12-31T22:47:03Z",
       "latest_published_at": "2026-12-31T22:53:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2027-01-01-a338d22add7630c70617": {
       "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Fort Worth Star-Telegram",
@@ -963,25 +963,38 @@
       "rank": 19
     },
     "2027-01-01-fd553e7b95124b53a66d": {
-      "title": "2026年贺岁档电影票房超19亿元 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDdmRUlDTzQ4Q0xlT2NtY25DZ2dQMWxOVEI1aGcyeU41NnNHdlpuODBLWHJHVkpRREtfR09UT3U2dWtnU2lNSGlDYU5odEYxTEl3SzdjUGpVR2xaNWtXU2hVU3lOSERCd1RhNnRmdUtHT1VQX3FBNXZkQ2RMaDhnOUd1R3JlLWgyWWVvYw?oc=5",
-      "summary": "2026年贺岁档电影票房超19亿元 21财经 2026贺岁档票房18.82亿 新浪财经 “电影+”拓展文化新体验 激活文化消费新动能 中华网新闻 2026贺岁档票房破18亿 36Kr 进口片领跑贺岁档 演唱会电影开辟院线新增量 证券日报",
+      "title": "2026年贺岁档电影票房超19亿元 - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNMTTVCbHRJUWl3R3lPdm1HdkNWVmNxUGFzeTR2RS16Rl8xOEhXb2w1VHVqY2x6OGlFVFZtYS1kWnR2M2VaUE5RLXJuWVdtSm12WkFJT2tVUjRCSl9ySmVXUVdzdDNYendRNFV4MkNaU2t0MTQxbzcwUWNsaWlSY21KVGJmTTdsV3FR?oc=5",
+      "summary": "2026年贺岁档电影票房超19亿元 新浪财经 2026贺岁档票房破18亿 36Kr “电影+”拓展文化新体验 激活文化消费新动能 中华网新闻 2026贺岁档票房破16亿，王俊凯演唱会电影跻身前三 www.fsonline.com.cn 进口片领跑贺岁档 演唱会电影开辟院线新增量 证券日报",
       "source": "Google News 中文",
       "category": "头条",
-      "publisher": "21财经",
-      "publisher_url": "https://m.21jingji.com",
+      "publisher": "新浪财经",
+      "publisher_url": "https://finance.sina.cn",
       "country": "CN",
-      "published_at": "2026-12-31T23:45:00Z",
+      "published_at": "2027-01-01T00:05:57Z",
       "lang": "zh",
       "t": "",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "21财经",
         "中国青年网",
-        "新华网"
+        "新华网",
+        "新浪财经"
       ],
       "articles": [
+        {
+          "title": "2026年贺岁档电影票房超19亿元 - 新浪财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNMTTVCbHRJUWl3R3lPdm1HdkNWVmNxUGFzeTR2RS16Rl8xOEhXb2w1VHVqY2x6OGlFVFZtYS1kWnR2M2VaUE5RLXJuWVdtSm12WkFJT2tVUjRCSl9ySmVXUVdzdDNYendRNFV4MkNaU2t0MTQxbzcwUWNsaWlSY21KVGJmTTdsV3FR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.sina.cn",
+          "published_at": "2027-01-01T00:05:57Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新浪财经"
+        },
         {
           "title": "2026年贺岁档电影票房超19亿元 - 21财经",
           "t": "",
@@ -1022,12 +1035,12 @@
       "id": "2027-01-01-fd553e7b95124b53a66d",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T00:01:45Z",
-      "last_ranked_at": "2027-01-01T00:46:19Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
       "first_published_at": "2026-12-31T16:23:29Z",
-      "latest_published_at": "2026-12-31T23:45:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 14
+      "latest_published_at": "2027-01-01T00:05:57Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 9
     },
     "2027-01-01-5ba73703b05491f6abbf": {
       "title": "中华人民共和国主席令 - 人民网",
@@ -1089,13 +1102,214 @@
       "id": "2027-01-01-5ba73703b05491f6abbf",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T00:01:45Z",
-      "last_ranked_at": "2027-01-01T00:46:19Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
       "first_published_at": "2026-12-31T11:21:28Z",
       "latest_published_at": "2026-12-31T22:02:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
+      "rank": 20
+    },
+    "2027-01-01-098c3ec918d68a6f23e3": {
+      "title": "Sovereign funds cut US investments as Asia and AI attract more capital - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
+      "summary": "Sovereign funds cut US investments as Asia and AI attract more capital Reuters",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "country": "US",
+      "published_at": "2027-01-01T00:05:03Z",
+      "lang": "en",
+      "t": "主权基金削减美国投资,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Bradenton Herald",
+        "Lexington Herald Leader",
+        "Reuters"
+      ],
+      "articles": [
+        {
+          "title": "Sovereign funds cut US investments as Asia and AI attract more capital - Reuters",
+          "t": "主权基金削减美国投资,",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2027-01-01T00:05:03Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Sovereign funds cut US investments as Asia and AI attract more capital - Bradenton Herald",
+          "t": "主权基金削减美国投资,",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84YmVneS1NaTJLV1ZDRmJHYlItTTdQbF9rUXNoNDVlM1EtYVV4Z3NNelpXZzhVa0E5TU5XWGxTbkZWUU15bXA1WGJJNGdPUWlPVFM2SjM0QXdxY2MwaXFjTy1RNkZqTXB5T3N3M3pJTldYWkR2ZTJjOUtacmdaNWM?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.bradenton.com",
+          "published_at": "2027-01-01T00:03:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Bradenton Herald"
+        },
+        {
+          "title": "Sovereign funds cut US investments as Asia and AI attract more capital - Lexington Herald Leader",
+          "t": "主权基金削减美国投资,",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSRTVKQVFTVXVMbk1fczBuRXhCN3FJeUpTalhVdEZVNUY1NjJ4TTFkYTBtLWplaWk0VG10WktGdGs4YVBNTmh4NTczRm1PdlZTd21OVTlaQ3NYeU84V05aRk9KbkJjMlhNaVNzTkFIQ0NkQThfUmVUXy1ibjNNQQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.kentucky.com",
+          "published_at": "2027-01-01T00:03:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Lexington Herald Leader"
+        }
+      ],
+      "id": "2027-01-01-098c3ec918d68a6f23e3",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2027-01-01T01:01:42Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
+      "first_published_at": "2027-01-01T00:03:00Z",
+      "latest_published_at": "2027-01-01T00:05:03Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
+    },
+    "2027-01-01-56da8ffc9d0f5283b7da": {
+      "title": "铁路元旦假期运输启动 预计发送旅客7800万人次 - 中国青年网",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93ODllT3dPRnFGS0Nyd1o5WWxNTk9kcEpfTmF3RGl3dHZOQnZFbHZBc0dhQUJFVVVFRFMzZldrNmd5MU1iX2lsRGxFM3FJZ2paOGpsNjhkUzYwbFgxeDc2M2RTR0k?oc=5",
+      "summary": "铁路元旦假期运输启动 预计发送旅客7800万人次 中国青年网 元旦假期深圳铁路预计发送旅客近115万人次 新浪财经 元旦假期北京南站预计发送旅客87万人次，1月1日迎来出行高峰 光明网 武汉元旦迎探亲高峰 小拉代人叫车方便异地接站 中华网 国铁北京局2027年元旦假期运输即将启动 央视网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国青年网",
+      "publisher_url": "https://news.youth.cn",
+      "country": "CN",
+      "published_at": "2026-12-31T22:50:00Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "中国青年网",
+        "搜狐网"
+      ],
+      "articles": [
+        {
+          "title": "铁路元旦假期运输启动 预计发送旅客7800万人次 - 中国青年网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93ODllT3dPRnFGS0Nyd1o5WWxNTk9kcEpfTmF3RGl3dHZOQnZFbHZBc0dhQUJFVVVFRFMzZldrNmd5MU1iX2lsRGxFM3FJZ2paOGpsNjhkUzYwbFgxeDc2M2RTR0k?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.youth.cn",
+          "published_at": "2026-12-31T22:50:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国青年网"
+        },
+        {
+          "title": "元旦假期运输启动 中国国家铁路预计发送旅客7800万人次 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BeDUyN1luUkNGamFjelBqMWRaTUdtQnFucEpTNTlpOUUwTnQ3aWZyTnZ0TEZRSHdsbWVXOExqQW1lYVhVS203ZG1YLUNOTDd1NG00S2tGZUlaUVJrdEl0TjJoVUhYQjZv?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2026-12-31T13:08:12Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "（图表）国家铁路元旦假期运输预计发送旅客7800万人次 - 搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXNMLV9kd092d1hnNVQ3WVAxY2JWN1FkcXNIQ3lXV0QxOXJZU3BZRXd3N0Y0N05fdG8tTmZzZlZIc3BJZmlXRlhyYnBOSllCM0tmdWVXVkZlYkpkZHZRS2trQ0dkVENxbHcxaGNLOHg5M1RWMFRVTUI0WkV6UmNOVjJVYmxEbHNx?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2026-12-31T12:32:43Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "搜狐网"
+        }
+      ],
+      "id": "2027-01-01-56da8ffc9d0f5283b7da",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2027-01-01T01:01:42Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
+      "first_published_at": "2026-12-31T12:32:43Z",
+      "latest_published_at": "2026-12-31T22:50:00Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
       "rank": 17
+    },
+    "2027-01-01-53eed1e1672c98c43e59": {
+      "title": "Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread - WSYX",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObHA4UnZ0clc3YWRTOVYwMmtwVm1PNlZJZjBZR0E0ZGI5UGstbUlCU2J1VVVFdm1vNW42b19YamtnVGpDdDZfdU5vZU83SzhLOWtRUmNjX2JoMURKYnJnNXR3RXFueWx6RGc2ekpPaDhTeHJvZ0htQlNKejhxZVhnLUJkSnVhVEVsQ3lvQk5qSi1lX0lrVGlCdHNHaGo5SzhUWEZwU21DTUpxaDg0Q0dDQXhiNzFDLTUtYjhzbVA0RGlTeUNSU2c?oc=5",
+      "summary": "Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread WSYX",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "WSYX",
+      "publisher_url": "https://abc6onyourside.com",
+      "country": "US",
+      "published_at": "2026-12-31T22:40:50Z",
+      "lang": "en",
+      "t": "Virginia成为第5个州宣布网络紧急状态,",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "13WHAM-TV",
+        "WBFF",
+        "WSYX"
+      ],
+      "articles": [
+        {
+          "title": "Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread - WSYX",
+          "t": "Virginia成为第5个州宣布网络紧急状态,",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObHA4UnZ0clc3YWRTOVYwMmtwVm1PNlZJZjBZR0E0ZGI5UGstbUlCU2J1VVVFdm1vNW42b19YamtnVGpDdDZfdU5vZU83SzhLOWtRUmNjX2JoMURKYnJnNXR3RXFueWx6RGc2ekpPaDhTeHJvZ0htQlNKejhxZVhnLUJkSnVhVEVsQ3lvQk5qSi1lX0lrVGlCdHNHaGo5SzhUWEZwU21DTUpxaDg0Q0dDQXhiNzFDLTUtYjhzbVA0RGlTeUNSU2c?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc6onyourside.com",
+          "published_at": "2026-12-31T22:40:50Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WSYX"
+        },
+        {
+          "title": "Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread - WBFF",
+          "t": "Virginia成为第5个州,",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN2tnZl9lSjdiYlJJVG9VQU5hd3RJQkZoSTEzMjJKalRIcTNIM3E0QXV5aXZzWU5yMXhjTmYtc3JGZ0xfUWlrbjREOGhiV0t0by1Cb3BxSlc3bmhqUTVBMm9xR2Iwc0JzdXFKTUdSZWhuMVFsTUJNMW9DN3lfVy1mZzRJXzRVeGhBOHhIOGhMRGNWb19BN2ZSOGlvdXpnS3V0ZUZVQUstTDJmZFAtWHgtejEtRjlWOXoxTHJ1SFVvYTdvN1E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://foxbaltimore.com",
+          "published_at": "2026-12-31T22:06:06Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "WBFF"
+        },
+        {
+          "title": "Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread - 13WHAM-TV",
+          "t": "Virginia成为第5个州,",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRzIxenhCM3F2Q0FiZ0l1X0UzTE4zWk9XOHV5SHdHa0lleU5CVTk0alp3YlVyd0otZFY1Tm12MEhiNi1GR0EwU0RraFFRN1Axczd4RWFPay1hX3gzUmM5THJHa1g0d2tDZ2JxeGJ2VmhqSlZBUnZXaGNqSjZGeHo2LXptSFFmbG9tMENyU2x4VGJHNFI5SnRfYm9JSVkwT0h3SW43TDMxNUhtMlVhanBvV3phc09HR3o5V0gw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://13wham.com",
+          "published_at": "2026-12-31T22:03:19Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "13WHAM-TV"
+        }
+      ],
+      "id": "2027-01-01-53eed1e1672c98c43e59",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2027-01-01T01:01:42Z",
+      "last_ranked_at": "2027-01-01T01:01:42Z",
+      "first_published_at": "2026-12-31T22:03:19Z",
+      "latest_published_at": "2026-12-31T22:40:50Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 18
     }
   },
-  "updated_at": "2027-01-01T00:46:19Z"
+  "updated_at": "2027-01-01T01:01:42Z"
 }
