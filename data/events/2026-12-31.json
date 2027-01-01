@@ -2180,12 +2180,12 @@
       "id": "2026-12-31-64e0138bf2dc0a5740ba",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T11:01:55Z",
-      "last_ranked_at": "2027-01-01T07:16:23Z",
+      "last_ranked_at": "2027-01-01T07:31:15Z",
       "first_published_at": "2026-12-31T09:27:44Z",
       "latest_published_at": "2026-12-31T09:48:59Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 5
+      "rank": 6
     },
     "2026-12-31-b45ad94dc4778db4f46c": {
       "title": "国务院决定开展第三次全国污染源普查 - 上观",
@@ -2405,12 +2405,12 @@
       "id": "2026-12-31-e93bf2ed14c8b5aef638",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T13:31:51Z",
-      "last_ranked_at": "2027-01-01T07:16:23Z",
+      "last_ranked_at": "2027-01-01T07:31:15Z",
       "first_published_at": "2026-12-31T10:41:54Z",
       "latest_published_at": "2026-12-31T11:46:27Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2026-12-31-7ff9461d2e26c5a2211e": {
       "title": "Artificial intelligence, security, misinformation and deepfakes - The Register-Herald",
@@ -2424,11 +2424,12 @@
       "published_at": "2026-12-31T23:52:00Z",
       "lang": "en",
       "t": "人工情报、安全、错误信息和深层假象-登记册-赫拉尔德",
-      "source_count": 3,
-      "article_count": 3,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "The Daily News of Newburyport",
         "The Register-Herald",
+        "The Tribune-Democrat",
         "Times West Virginian"
       ],
       "articles": [
@@ -2496,12 +2497,12 @@
       "id": "2026-12-31-7ff9461d2e26c5a2211e",
       "detail_path": "data/events/2026-12-31.json",
       "first_seen_at": "2026-12-31T14:01:49Z",
-      "last_ranked_at": "2027-01-01T07:16:23Z",
+      "last_ranked_at": "2027-01-01T07:31:15Z",
       "first_published_at": "2026-12-30T19:52:00Z",
       "latest_published_at": "2026-12-31T23:52:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 17
+      "rank": 12
     },
     "2026-12-31-50243e64ca825dfcc062": {
       "title": "中俄两国元首互致新年贺电 - 华龙网",
@@ -2731,5 +2732,5 @@
       "rank": 20
     }
   },
-  "updated_at": "2027-01-01T07:16:23Z"
+  "updated_at": "2027-01-01T07:31:15Z"
 }
