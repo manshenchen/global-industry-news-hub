@@ -62,12 +62,12 @@
       "id": "2027-01-02-9e3d7104b03c2cbed3ba",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T17:31:25Z",
-      "last_ranked_at": "2027-01-01T20:01:35Z",
+      "last_ranked_at": "2027-01-01T20:16:11Z",
       "first_published_at": "2027-01-01T07:25:01Z",
       "latest_published_at": "2027-01-01T10:53:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2027-01-02-c0df0a1485a8dcb0bdea": {
       "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - ABC11 News",
@@ -155,7 +155,7 @@
       "id": "2027-01-02-c0df0a1485a8dcb0bdea",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T18:16:17Z",
-      "last_ranked_at": "2027-01-01T20:01:35Z",
+      "last_ranked_at": "2027-01-01T20:16:11Z",
       "first_published_at": "2027-01-01T11:21:48Z",
       "latest_published_at": "2027-01-01T17:49:37Z",
       "total_article_count": 5,
@@ -222,7 +222,7 @@
       "id": "2027-01-02-18b9a2978177edd533a2",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T18:46:39Z",
-      "last_ranked_at": "2027-01-01T20:01:35Z",
+      "last_ranked_at": "2027-01-01T20:16:11Z",
       "first_published_at": "2026-12-31T20:55:24Z",
       "latest_published_at": "2027-01-01T18:09:28Z",
       "total_article_count": 3,
@@ -289,12 +289,12 @@
       "id": "2027-01-02-a6a107dd402addfb484d",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T19:46:32Z",
-      "last_ranked_at": "2027-01-01T20:01:35Z",
+      "last_ranked_at": "2027-01-01T20:16:11Z",
       "first_published_at": "2027-01-01T14:56:15Z",
       "latest_published_at": "2027-01-01T15:34:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2027-01-02-9ca47684983feb5fdd4b": {
       "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence - WDEZ",
@@ -362,7 +362,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 20
+    },
+    "2027-01-02-61e4a7957bc1c26a1917": {
+      "title": "Google raises Pixel 11 prices by up to $350 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
+      "summary": "Google raises Pixel 11 prices by up to $350 The Verge Google Adds Massive Price Increases to Pixel 11 Pro Series Droid Life Google Pixel 11 series gets a price hike, making waiting a costly mistake How-To Geek Pixel 11 Pro gets pricier in the US, UK, Germany and Japan Gizmochina ",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "The Verge",
+      "publisher_url": "https://www.theverge.com",
+      "country": "US",
+      "published_at": "2027-01-01T18:03:32Z",
+      "lang": "en",
+      "t": "Google将像素11的价格提升到350美元-The Verge",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "9to5Google",
+        "MLQ.ai",
+        "The Verge"
+      ],
+      "articles": [
+        {
+          "title": "Google raises Pixel 11 prices by up to $350 - The Verge",
+          "t": "Google将像素11的价格提升到350美元-The Verge",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
+          "source": "Google News 科技",
+          "publisher_url": "https://www.theverge.com",
+          "published_at": "2027-01-01T18:03:32Z",
+          "lang": "en",
+          "country": "US",
+          "category": "科技",
+          "publisher": "The Verge"
+        },
+        {
+          "title": "Google raises Pixel 11 prices by up to $350 on Google Store to start 2027 - MLQ.ai",
+          "t": "Google将像素11的价格在Google Store上上涨最多350美元,开始2027年 - MLQ.ai.",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ1lUcHo4Q01Ndk9oUGZ3cFhXZFczZ1JwUlRQb3JVTjB2VGFabS00MG1ndFgyUWdhWU13aXJmdGpTNW1sYlJVNHdhM1hkOEs2dmFWZVFlOFR4eGdBdzd3dl9wUS13TEtOODNSVTRscXZBdTBBTVZwUmZWYzY4b0VzNktUNUFFNUpXT0J3MHlRTU5uSGhsVTRtaQ?oc=5",
+          "source": "Google News 印度",
+          "publisher_url": "https://mlq.ai",
+          "published_at": "2027-01-01T17:20:59Z",
+          "lang": "en",
+          "country": "IN",
+          "category": "头条",
+          "publisher": "MLQ.ai"
+        },
+        {
+          "title": "Google raises Pixel 11 prices to start 2027, up to $350 more - 9to5Google",
+          "t": "Google 将像素11的价格提升至2027年,",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWR3TlNCRmNWc0VlX21rcldVdzROXzU1V29NaDh5T19fSXAzWnFNMV9fTkhSMGFPOG80c3hfMEg3THV0RDNlT0xSNW83VlhfRmVGcmU0SWozLU52QWpBTGVDWEl1Y3E3T0ViR0V1OFl1N2hMLUItaTJMWkE0bFN3Z29CWWM?oc=5",
+          "source": "Google News 科技",
+          "publisher_url": "https://9to5google.com",
+          "published_at": "2027-01-01T16:49:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "科技",
+          "publisher": "9to5Google"
+        }
+      ],
+      "id": "2027-01-02-61e4a7957bc1c26a1917",
+      "detail_path": "data/events/2027-01-02.json",
+      "first_seen_at": "2027-01-01T20:16:11Z",
+      "last_ranked_at": "2027-01-01T20:16:11Z",
+      "first_published_at": "2027-01-01T16:49:00Z",
+      "latest_published_at": "2027-01-01T18:03:32Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
     }
   },
-  "updated_at": "2027-01-01T20:01:35Z"
+  "updated_at": "2027-01-01T20:16:11Z"
 }
