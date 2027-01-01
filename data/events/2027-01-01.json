@@ -1290,7 +1290,7 @@
       "id": "2027-01-01-098c3ec918d68a6f23e3",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T01:01:42Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T00:03:00Z",
       "latest_published_at": "2027-01-01T00:43:57Z",
       "total_article_count": 5,
@@ -1498,7 +1498,7 @@
       "id": "2027-01-01-53eed1e1672c98c43e59",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T01:01:42Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2026-12-31T21:59:32Z",
       "latest_published_at": "2027-01-01T06:21:36Z",
       "total_article_count": 9,
@@ -1831,7 +1831,7 @@
       "id": "2027-01-01-a0b9d8dbf65e4651d546",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T04:31:27Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T02:48:00Z",
       "latest_published_at": "2027-01-01T06:30:00Z",
       "total_article_count": 7,
@@ -2045,7 +2045,7 @@
       "id": "2027-01-01-52664fb2c3cb99cadbab",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T05:16:28Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T00:59:57Z",
       "latest_published_at": "2027-01-01T05:32:16Z",
       "total_article_count": 4,
@@ -2255,7 +2255,7 @@
       "id": "2027-01-01-66a230f0b118cefd9782",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T05:46:39Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T05:00:00Z",
       "latest_published_at": "2027-01-01T05:50:03Z",
       "total_article_count": 14,
@@ -2274,8 +2274,8 @@
       "published_at": "2027-01-01T22:45:00Z",
       "lang": "en",
       "t": "中国呼吁严格控制AI,遏制新法律草案中的\"极端风险\"-弗雷德里克新闻-邮报.",
-      "source_count": 29,
-      "article_count": 29,
+      "source_count": 30,
+      "article_count": 30,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "Associated Press",
@@ -2287,6 +2287,7 @@
         "FOX8 WGHP",
         "Greenwich Time",
         "Indiana Gazette Online",
+        "Japan Today",
         "KLFY.com",
         "KVUE",
         "KXAN Austin",
@@ -2331,6 +2332,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Indiana Gazette Online"
+        },
+        {
+          "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - Japan Today",
+          "t": "中国呼吁严格控制AI,以遏制新法律草案中的\"极端风险\"——日本今日.",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanVxX3dvVnhDbngySUhoeWxPbjFjZmxubVlDcFNjaDNMSkw4SXZ3bm9KS1RDNG45REhtSWhuRTcyTHQxdHM1M1g4dG5GbnNCQkxhVkNMcmM2LWd5a0JaT2NyWnZwalMtellvOS1RTFhhU24ta3E0ZTFZS3p2M3RIdHduUmJZdDBjTlJxQU1KNG9tOERFSDVEOTJNT1NmMUt3blByNkRvaEpfemVwejNnMlFKak9FblhmMS13?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://japantoday.com",
+          "published_at": "2027-01-01T20:05:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Japan Today"
         },
         {
           "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - Los Angeles Times",
@@ -2660,11 +2673,11 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
-      "total_article_count": 29,
-      "total_source_count": 29,
+      "total_article_count": 30,
+      "total_source_count": 30,
       "rank": 1
     },
     "2027-01-01-f6f9fee5f314ee474316": {
@@ -2832,12 +2845,12 @@
       "id": "2027-01-01-0236f242ddc168d73c28",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T08:31:29Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T03:04:32Z",
       "latest_published_at": "2027-01-01T09:24:57Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 6
+      "rank": 7
     },
     "2027-01-01-1245a240202a4f24545f": {
       "title": "2027元旦当日票房破亿，《沙丘3》《复联5》领跑 - 凤凰网科技",
@@ -2899,12 +2912,12 @@
       "id": "2027-01-01-1245a240202a4f24545f",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T09:46:08Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T06:52:59Z",
       "latest_published_at": "2027-01-01T06:57:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2027-01-01-c520ef170e6cef503177": {
       "title": "为汽车安全划红线 车门把手、辅助驾驶国标开始实施 - 中国科技网",
@@ -2966,12 +2979,12 @@
       "id": "2027-01-01-c520ef170e6cef503177",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T10:31:31Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T03:23:26Z",
       "latest_published_at": "2027-01-01T09:37:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 18
+      "rank": 19
     },
     "2027-01-01-8d46273a206365cbd4dc": {
       "title": "WHO says household contact of MERS patient in China tests positive - The Hindu",
@@ -3100,12 +3113,12 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2027-01-01-eeb771b9508f82bb7c85": {
       "title": "New York Enforces Landmark AI Law Requiring Report of Critical Safety Incidents within 72 hours - Sada Elbalad English",
@@ -3206,12 +3219,12 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     "2027-01-01-e8ed9d16d5ccc2d528d2": {
       "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表 - 中国新闻网",
@@ -3540,7 +3553,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-01T23:01:32Z",
+      "last_ranked_at": "2027-01-01T23:16:29Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -3548,5 +3561,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2027-01-01T23:01:32Z"
+  "updated_at": "2027-01-01T23:16:29Z"
 }
