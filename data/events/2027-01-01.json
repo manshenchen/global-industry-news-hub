@@ -196,12 +196,12 @@
       "id": "2027-01-01-6be9fe04b0ca78b3ca71",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:16:30Z",
-      "last_ranked_at": "2026-12-31T23:46:28Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-31T13:26:17Z",
       "latest_published_at": "2026-12-31T15:19:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2027-01-01-4e195da1cc5708235ab5": {
       "title": "Over 98% Translation Accuracy: PolyPal's AI Simultaneous Interpretation at the BAAI Conference - The National Law Review",
@@ -276,12 +276,12 @@
       "id": "2027-01-01-4e195da1cc5708235ab5",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T17:31:37Z",
-      "last_ranked_at": "2027-01-01T00:16:44Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-31T15:56:04Z",
       "latest_published_at": "2026-12-31T16:49:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     "2027-01-01-9e4cfb1f82c060f37087": {
       "title": "How artificial intelligence evolved: The Year 2026 - Modern Ghana",
@@ -486,23 +486,24 @@
       "rank": 20
     },
     "2027-01-01-76a3e610004d6537927e": {
-      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
-      "summary": "FAA strikes deal for potential stake in AI firm Air Space Intelligence CNBC",
+      "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Fort Worth Star-Telegram",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zb2JaNjBfN09uWUdqRXVtMzE1U0VWa1ExTWZwQUd5dUpfZjhrU0QxRnh0NzdrbzJqM2RJZ1NSX18tajZrbWdQOWllVGJ4Q3NIaXIxQnJEVkVVd09YMEJwLVNvTENmWWZ1c29FMElkUGY3M00?oc=5",
+      "summary": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports Fort Worth Star-Telegram",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "CNBC",
-      "publisher_url": "https://www.cnbc.com",
+      "publisher": "Fort Worth Star-Telegram",
+      "publisher_url": "https://www.star-telegram.com",
       "country": "US",
-      "published_at": "2026-12-31T21:14:28Z",
+      "published_at": "2026-12-31T19:34:07Z",
       "lang": "en",
-      "t": "FAA针对AI公司Air Space Intelligence - CNBC的潜在利害关系进行打击交易",
-      "source_count": 3,
-      "article_count": 3,
+      "t": "FAA最终敲定AI启动空地情报公司潜在10%股权的交易, WSJ报告 - Fort Worth Star-Telegram",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
-        "CNBC",
+        "Fort Worth Star-Telegram",
         "Reuters",
-        "The Lufkin Daily News"
+        "The Lufkin Daily News",
+        "Yahoo News Singapore"
       ],
       "articles": [
         {
@@ -581,12 +582,12 @@
       "id": "2027-01-01-76a3e610004d6537927e",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T20:31:28Z",
-      "last_ranked_at": "2027-01-01T00:16:44Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-31T19:17:33Z",
       "latest_published_at": "2026-12-31T21:14:28Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 17
+      "rank": 9
     },
     "2027-01-01-c4b60e4251b6d90f7a5f": {
       "title": "Interoperability Institute releases MELD and PatientGen to advance open-source healthcare AI innovation - The Des Moines Register",
@@ -648,7 +649,7 @@
       "id": "2027-01-01-c4b60e4251b6d90f7a5f",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T21:16:25Z",
-      "last_ranked_at": "2027-01-01T00:16:44Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-31T20:37:06Z",
       "latest_published_at": "2026-12-31T20:46:03Z",
       "total_article_count": 3,
@@ -739,12 +740,12 @@
       "id": "2027-01-01-985b02247d3f5bf4e74c",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T22:16:15Z",
-      "last_ranked_at": "2027-01-01T00:16:44Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-30T22:18:00Z",
       "latest_published_at": "2026-12-31T22:04:42Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 15
+      "rank": 16
     },
     "2027-01-01-0ad0cd97815fa206023e": {
       "title": "伊朗战事担忧刺激国际油价大涨 - 新华网客户端",
@@ -794,24 +795,24 @@
           "title": "伊朗战事担忧刺激国际油价大涨 - 新华网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1SlJzRzliNS1PeVRINl9xUkRjUVpsS2hFeWhqS2gtRkNDUjZXQ2FXV25vUHdQb0JTZ1I2OEVCUWRGRWoyaTB3T2t1OGJ2OV93NWhDSkhTckxpcDlrY2NKX2k4R2FmNXlEWDZBclNyaHJabjFmX1J4d2JRT1k1RUE?oc=5",
-          "source": "Google News 中文",
+          "source": "Google News 财经",
           "publisher_url": "https://www.news.cn",
           "published_at": "2026-12-31T15:41:49Z",
           "lang": "zh",
           "country": "CN",
-          "category": "头条",
+          "category": "财经",
           "publisher": "新华网"
         }
       ],
       "id": "2027-01-01-0ad0cd97815fa206023e",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T22:16:15Z",
-      "last_ranked_at": "2027-01-01T00:16:44Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-31T15:41:49Z",
       "latest_published_at": "2026-12-31T15:49:20Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2027-01-01-50b95e876fecc41e4c5b": {
       "title": "Prime Launches AI-Powered SEO and GEO Services and Behavioral Health Celebrity Speaker Roster - The Columbus Dispatch",
@@ -873,12 +874,12 @@
       "id": "2027-01-01-50b95e876fecc41e4c5b",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T23:46:28Z",
-      "last_ranked_at": "2027-01-01T00:16:44Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-31T22:47:03Z",
       "latest_published_at": "2026-12-31T22:53:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2027-01-01-a338d22add7630c70617": {
       "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Fort Worth Star-Telegram",
@@ -1007,19 +1008,19 @@
       "id": "2027-01-01-fd553e7b95124b53a66d",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T00:01:45Z",
-      "last_ranked_at": "2027-01-01T00:16:44Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-31T16:23:29Z",
       "latest_published_at": "2026-12-31T23:45:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2027-01-01-5ba73703b05491f6abbf": {
       "title": "中华人民共和国主席令 - 人民网",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zdl80MmgwcnJqSzhLVnB2dFRIT1FnSzZNSG5fT0h6eUdrX0xwZl9HMHVHRnNfbEdxQkFZVVQtYTd0cEpXWW8ydFZYemliOW90V3gtUTNYUzBNNjY3ekx4VDZTYjBkTzlxaXNJcEd1dw?oc=5",
       "summary": "中华人民共和国主席令 人民网 中华人民共和国主席令（第九十二号） 新浪网 十四届全国人大常委会第二十六次会议在京闭幕 ThePaper.cn Palantir扩大与美国国防部的AI合作 36Kr 三部法律完成制定修改 金融法治建设迎来重要里程碑 中国网新闻中心",
-      "source": "Google News 中文",
-      "category": "头条",
+      "source": "Google News 财经",
+      "category": "财经",
       "publisher": "人民网",
       "publisher_url": "http://politics.people.com.cn",
       "country": "CN",
@@ -1038,12 +1039,12 @@
           "title": "中华人民共和国主席令 - 人民网",
           "t": "",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zdl80MmgwcnJqSzhLVnB2dFRIT1FnSzZNSG5fT0h6eUdrX0xwZl9HMHVHRnNfbEdxQkFZVVQtYTd0cEpXWW8ydFZYemliOW90V3gtUTNYUzBNNjY3ekx4VDZTYjBkTzlxaXNJcEd1dw?oc=5",
-          "source": "Google News 中文",
+          "source": "Google News 财经",
           "publisher_url": "http://politics.people.com.cn",
           "published_at": "2026-12-31T22:02:00Z",
           "lang": "zh",
           "country": "CN",
-          "category": "头条",
+          "category": "财经",
           "publisher": "人民网"
         },
         {
@@ -1074,13 +1075,13 @@
       "id": "2027-01-01-5ba73703b05491f6abbf",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T00:01:45Z",
-      "last_ranked_at": "2027-01-01T00:16:44Z",
+      "last_ranked_at": "2027-01-01T00:31:26Z",
       "first_published_at": "2026-12-31T11:21:28Z",
       "latest_published_at": "2026-12-31T22:02:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     }
   },
-  "updated_at": "2027-01-01T00:16:44Z"
+  "updated_at": "2027-01-01T00:31:26Z"
 }
