@@ -62,12 +62,12 @@
       "id": "2027-01-02-9e3d7104b03c2cbed3ba",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T17:31:25Z",
-      "last_ranked_at": "2027-01-01T19:31:29Z",
+      "last_ranked_at": "2027-01-01T19:46:32Z",
       "first_published_at": "2027-01-01T07:25:01Z",
       "latest_published_at": "2027-01-01T10:53:51Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2027-01-02-c0df0a1485a8dcb0bdea": {
       "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - ABC11 News",
@@ -81,10 +81,11 @@
       "published_at": "2027-01-01T17:49:37Z",
       "lang": "en",
       "t": "新AI护卫和宠物监护纠纷 在美国生效的新法列表 - ABC11新闻",
-      "source_count": 4,
-      "article_count": 4,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "ABC11 News",
+        "ABC7 Los Angeles",
         "ABC7 New York",
         "NBC10 Philadelphia",
         "The Morning Sun"
@@ -101,6 +102,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "ABC11 News"
+        },
+        {
+          "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - ABC7 Los Angeles",
+          "t": "新AI护栏和宠物监护纠纷 在美国生效的新法列表 - ABC7洛杉矶",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdGxvN2p4QlZYY1NiNVdlYTN0bnJuSS1EQkViT29GRlh3TndZdGlVaHFBeFNxMlJtYTd0UGwyMG51ZjRtVUNMVTB5VTZvQjdRMnl1LU5xc3ppSnJyQkgyZU0yX0F5QW9VYlBjZXFLUHVGQXkzV2ZBR2R0TUpUc3U4X1ZJWkFCTjd2RFJCbFdoaDZnX3F5NVhBNU5XUGgxcmswblpqMVBnN2NrVWNrb0E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://abc7.com",
+          "published_at": "2027-01-01T17:48:45Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "ABC7 Los Angeles"
         },
         {
           "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - ABC7 New York",
@@ -142,12 +155,12 @@
       "id": "2027-01-02-c0df0a1485a8dcb0bdea",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T18:16:17Z",
-      "last_ranked_at": "2027-01-01T19:31:29Z",
+      "last_ranked_at": "2027-01-01T19:46:32Z",
       "first_published_at": "2027-01-01T11:21:48Z",
       "latest_published_at": "2027-01-01T17:49:37Z",
-      "total_article_count": 4,
-      "total_source_count": 4,
-      "rank": 10
+      "total_article_count": 5,
+      "total_source_count": 5,
+      "rank": 8
     },
     "2027-01-02-18b9a2978177edd533a2": {
       "title": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks - Gizmodo",
@@ -209,13 +222,80 @@
       "id": "2027-01-02-18b9a2978177edd533a2",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T18:46:39Z",
-      "last_ranked_at": "2027-01-01T19:31:29Z",
+      "last_ranked_at": "2027-01-01T19:46:32Z",
       "first_published_at": "2026-12-31T20:55:24Z",
       "latest_published_at": "2027-01-01T18:09:28Z",
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 13
+    },
+    "2027-01-02-a6a107dd402addfb484d": {
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - SRN News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObW4zcU10dmhTb3o5ZWVwNVhyZUpQOGxSVHhsMEF3MmI5Y3V4OW52dERiaUVIeUxfcEcxM2daVE9iTEg5dzhTbm9VS3lsS1BFYW1MY0lFWjdTeWNFU2ZTaVZMWURRcFdNQi1LbHBVMWRfQmQ5ZmcxZ2dhR0hyejZCMXJCNmJrSzFxdG1uQlEyXzNiTVFqNHFxQw?oc=5",
+      "summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack SRN News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "SRN News",
+      "publisher_url": "https://srnnews.com",
+      "country": "US",
+      "published_at": "2027-01-01T15:34:31Z",
+      "lang": "en",
+      "t": "意大利通用A2A称客户数据在AI辅助网络攻击中被窃取-SRN News",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Reuters",
+        "SRN News",
+        "The Mighty 790 KFGO"
+      ],
+      "articles": [
+        {
+          "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - SRN News",
+          "t": "意大利通用A2A称客户数据在AI辅助网络攻击中被窃取-SRN News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObW4zcU10dmhTb3o5ZWVwNVhyZUpQOGxSVHhsMEF3MmI5Y3V4OW52dERiaUVIeUxfcEcxM2daVE9iTEg5dzhTbm9VS3lsS1BFYW1MY0lFWjdTeWNFU2ZTaVZMWURRcFdNQi1LbHBVMWRfQmQ5ZmcxZ2dhR0hyejZCMXJCNmJrSzFxdG1uQlEyXzNiTVFqNHFxQw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://srnnews.com",
+          "published_at": "2027-01-01T15:34:31Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "SRN News"
+        },
+        {
+          "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - The Mighty 790 KFGO",
+          "t": "意大利通用A2A称在AI协助的网络攻击中窃取客户数据 - 威力790 KFGO",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXRFRXhNaGpwYzltMnBXV1hqbGNDMTM0UUYzWDNJT0dSOHBkQzZsTVRuWFBZcXVHNllfRjBJd05UR0o3TS1qdDhfSEx1OUFaY0dsaW9taEZleGstTUNaekJNUVJVN21KcEFzSHR5UUtnV1I5UWtkbEtjdGZqaWFKQU1VTVBoQWQzTmZBNVVna3NRbzdUdUphVVFuYjJYeHBNaG9v?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kfgo.com",
+          "published_at": "2027-01-01T15:08:28Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Mighty 790 KFGO"
+        },
+        {
+          "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters",
+          "t": "意大利通用A2A称AI协助网络攻击中客户数据被窃取-路透社.",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.reuters.com",
+          "published_at": "2027-01-01T14:56:15Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Reuters"
+        }
+      ],
+      "id": "2027-01-02-a6a107dd402addfb484d",
+      "detail_path": "data/events/2027-01-02.json",
+      "first_seen_at": "2027-01-01T19:46:32Z",
+      "last_ranked_at": "2027-01-01T19:46:32Z",
+      "first_published_at": "2027-01-01T14:56:15Z",
+      "latest_published_at": "2027-01-01T15:34:31Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 14
     }
   },
-  "updated_at": "2027-01-01T19:31:29Z"
+  "updated_at": "2027-01-01T19:46:32Z"
 }
