@@ -534,16 +534,14 @@
       "published_at": "2027-01-01T01:18:45Z",
       "lang": "en",
       "t": "FAA最终敲定AI启动空空情报的潜在利害关系交易 路透社-Investment.com",
-      "source_count": 7,
-      "article_count": 8,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Fort Worth Star-Telegram",
         "Investing.com",
-        "Reuters",
         "The Boston Globe",
         "The Lufkin Daily News",
-        "WDEZ",
-        "Yahoo News Singapore"
+        "WDEZ"
       ],
       "articles": [
         {
@@ -658,12 +656,12 @@
       "id": "2027-01-01-76a3e610004d6537927e",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T20:31:28Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2026-12-31T19:17:33Z",
       "latest_published_at": "2027-01-01T01:18:45Z",
       "total_article_count": 9,
       "total_source_count": 8,
-      "rank": 4
+      "rank": 8
     },
     "2027-01-01-c4b60e4251b6d90f7a5f": {
       "title": "Interoperability Institute releases MELD and PatientGen to advance open-source healthcare AI innovation - The Courier-Journal",
@@ -738,7 +736,7 @@
       "id": "2027-01-01-c4b60e4251b6d90f7a5f",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T21:16:25Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2026-12-31T20:37:06Z",
       "latest_published_at": "2026-12-31T20:57:03Z",
       "total_article_count": 4,
@@ -1122,7 +1120,7 @@
       "id": "2027-01-01-fd553e7b95124b53a66d",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T00:01:45Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2026-12-31T16:23:29Z",
       "latest_published_at": "2027-01-01T00:28:00Z",
       "total_article_count": 4,
@@ -1282,7 +1280,7 @@
       "id": "2027-01-01-098c3ec918d68a6f23e3",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T01:01:42Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T00:03:00Z",
       "latest_published_at": "2027-01-01T00:43:57Z",
       "total_article_count": 5,
@@ -1494,7 +1492,7 @@
       "id": "2027-01-01-53eed1e1672c98c43e59",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T01:01:42Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2026-12-31T21:59:32Z",
       "latest_published_at": "2027-01-01T06:21:36Z",
       "total_article_count": 9,
@@ -1827,12 +1825,12 @@
       "id": "2027-01-01-a0b9d8dbf65e4651d546",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T04:31:27Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T02:48:00Z",
       "latest_published_at": "2027-01-01T06:30:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 5
+      "rank": 4
     },
     "2027-01-01-4b1aa700780811eb098b": {
       "title": "These 5 states have declared emergencies over AI-driven cyberattacks - WJBF",
@@ -2041,7 +2039,7 @@
       "id": "2027-01-01-52664fb2c3cb99cadbab",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T05:16:28Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T00:59:57Z",
       "latest_published_at": "2027-01-01T05:32:16Z",
       "total_article_count": 4,
@@ -2251,7 +2249,7 @@
       "id": "2027-01-01-66a230f0b118cefd9782",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T05:46:39Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T05:00:00Z",
       "latest_published_at": "2027-01-01T05:50:03Z",
       "total_article_count": 14,
@@ -2617,7 +2615,7 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T17:39:19Z",
       "total_article_count": 26,
@@ -2684,7 +2682,7 @@
       "id": "2027-01-01-f6f9fee5f314ee474316",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:46:34Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2026-12-31T19:54:40Z",
       "latest_published_at": "2027-01-01T05:40:07Z",
       "total_article_count": 3,
@@ -2789,12 +2787,12 @@
       "id": "2027-01-01-0236f242ddc168d73c28",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T08:31:29Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T03:04:32Z",
       "latest_published_at": "2027-01-01T09:24:57Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 8
+      "rank": 7
     },
     "2027-01-01-1245a240202a4f24545f": {
       "title": "2027元旦当日票房破亿，《沙丘3》《复联5》领跑 - 凤凰网科技",
@@ -2856,7 +2854,7 @@
       "id": "2027-01-01-1245a240202a4f24545f",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T09:46:08Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T06:52:59Z",
       "latest_published_at": "2027-01-01T06:57:32Z",
       "total_article_count": 3,
@@ -2923,7 +2921,7 @@
       "id": "2027-01-01-c520ef170e6cef503177",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T10:31:31Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T03:23:26Z",
       "latest_published_at": "2027-01-01T09:37:31Z",
       "total_article_count": 3,
@@ -3057,7 +3055,7 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
@@ -3163,12 +3161,12 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 5
     },
     "2027-01-01-e8ed9d16d5ccc2d528d2": {
       "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表 - 中国新闻网",
@@ -3230,7 +3228,7 @@
       "id": "2027-01-01-e8ed9d16d5ccc2d528d2",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T14:31:22Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2026-12-31T22:08:29Z",
       "latest_published_at": "2027-01-01T03:08:33Z",
       "total_article_count": 3,
@@ -3471,13 +3469,13 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-01T19:16:22Z",
+      "last_ranked_at": "2027-01-01T19:31:29Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:41:03Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 7
+      "rank": 6
     }
   },
-  "updated_at": "2027-01-01T19:16:22Z"
+  "updated_at": "2027-01-01T19:31:29Z"
 }
