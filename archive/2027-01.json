@@ -1,8 +1,246 @@
 {
   "month": "2027-01",
-  "updated_at": "2027-01-01T10:01:34Z",
-  "total": 1129,
+  "updated_at": "2027-01-01T10:16:20Z",
+  "total": 1170,
   "items": [
+    {
+      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
+      "source": "BBC Science",
+      "category": "科学",
+      "publisher": "BBC Science",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2027-01-01T10:15:18Z",
+      "lang": "en",
+      "t": "Eric风暴给英国部分地区带来雪和强风警告"
+    },
+    {
+      "title": "Analysis | The artificial intelligence we need — and the AI slop and scares we don’t - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjJqTk1IdnVyVEZHeE1GbEN1NFA5cVhVaFg3OHdaT0U3WU5YanhnaHBMU1VaQTlMSnhKUW5iczZ2VGtYTVVhM3lWeXNnRmhiel9lNVBOVW5ta1Z2SDdFVjFXd0xNWnV1blY5cEo4NUxoeVFrUHhXVWduSl9fMWQzU3VESFBIU1cxbmgzRmEya0VyTE9SdTk5VnVPekcxaVRncmVSWDN3SnB0Zw?oc=5",
+      "summary": "Analysis | The artificial intelligence we need — and the AI slop and scares we don’t The Washington Post",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Washington Post",
+      "publisher_url": "https://www.washingtonpost.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:10:26Z",
+      "lang": "en",
+      "t": "我们所需要的人工智能,"
+    },
+    {
+      "title": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabilities - ET Enterprise AI",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakJ4WXBHZ3RzaGcxR0lfNEtIc2RFdFpYZnlmVFJHMm9aZ05nUktaeUVmd0lmY0NlR2hNZVZEaTY4ZTl3c0pCcnZlS2o0VnVGZXlkdnR5dExWRWh3alZ1RDFHZGhQUFlXTU5aT2NVajk5Y1F5bVFvQUY0U3gzd3g4WWt1SkdyVzhKZTRlanYteFp2VnFSaDBtLWRtLWpLNWpmRVRDdGdFaVpPQzFYUHpiZFI0SGM0MW92QXVFdVNvVFBnaHFCcEhyT04wTExpZ0hlZHUtRTJaMmpraS1EM1lxSnFUdjgxVHVKUzlDRnpBZ3lHcHdhbjdfalNpNWN5SFE3cWZOdnVENVRiWG550gGSAkFVX3lxTE9LNFdoV0dob0syd1dHZUIyV09SOV9fZ2d5MGpnSVZTdzZyNWpmdGE3c1A3bXNLX1JEbThrOG9fRW5ueVNLaHdMRnhuQ3JwcWVhVk5rSTIyLV92OTNuaGVHNjVwR09idXA3RmtJS1FUbkR3Y3VmQ3pvWkRpNnd4dDd4cTB3S0paR2dNQk5xTXkyRnNwcXpKOVB4Qml5LUNWWUdhZFRiaENkNnpLbHVxUS11Q3d6YlpwZDUxMmpTNElWSzdzRGVCV1FQYnIxUlNkb2oyRy1ZVVAtcmJxS0VUcWljSVdLSkRBNzZERWI0U3lpaE1vcFB6QXJLUmRPOE1tbnpUMnRhTDNzZUFXQ0UzeHlOSVE?oc=5",
+      "summary": "Gautam Adani lays out five big bets for 2027 to strengthen India's AI, energy and manufacturing capabilities ET Enterprise AI",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ET Enterprise AI",
+      "publisher_url": "https://enterpriseai.economictimes.indiatimes.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:08:37Z",
+      "lang": "en",
+      "t": "Gautam Adani为2027年打出5个大赌,以加强印度的AI,能和制造能力-ET Entertainment AI."
+    },
+    {
+      "title": "US working to get stranded Americans out of Cuba, Trump says",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+      "source": "BBC World",
+      "category": "国际",
+      "publisher": "BBC World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2027-01-01T10:08:20Z",
+      "lang": "en",
+      "t": "特朗普说:"
+    },
+    {
+      "title": "Opinion: Trumpeting against AI personhood a misleading alarm - San Antonio Express-News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLVZqcDdiYW4yYnlDMTBRYmlMSGs3NGx2cFAwNEtvRG1tUGlxQkVzUWo0YTIzcHZLZVZWLURJY1NhcUVZTG1MQzZ2OHdHb3hZVEwyTko2QnVWSmZsSDlTaGNVVE9oMGV4NS00VlpHemlLVzhFYTRFaWJTZnhXWHIxQUozNlB3TjZ4Mmh3a3VQSXN2ZEJjQjBHSTU4WFhCNHNNb1Z2dUticHJMbTFvaWl4aEVLeHVlWDhsVWNacnE0aw?oc=5",
+      "summary": "Opinion: Trumpeting against AI personhood a misleading alarm San Antonio Express-News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "San Antonio Express-News",
+      "publisher_url": "https://www.expressnews.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:07:28Z",
+      "lang": "en",
+      "t": "观点:针对AI人格的口号是一个误导性的警报-圣安东尼奥快讯-新闻"
+    },
+    {
+      "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
+      "link": "https://www.bbc.co.uk/sport/basketball/articles/cm7006wplwjyo?at_medium=RSS&at_campaign=rss",
+      "summary": "An Australian basketball coach is facing a potential year-long ban after \"threatening or putting a game official in fear of impending violence\" following an expletive-laden rant at a referee.",
+      "source": "BBC Sport",
+      "category": "体育",
+      "publisher": "BBC Sport",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2027-01-01T10:05:17Z",
+      "lang": "en",
+      "t": "篮球教练在暴力威胁之后面临长期禁赛"
+    },
+    {
+      "title": "14 AI Predictions for 2027, From Agents to Local AI - The Neuron",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wSW56eVhQTlZlZktQR0ZSbFEwV2lCdno5V3I0ZFFvcnhhUjd4NnBZanc1SDJ4SV9oc3prMEdIOWJtdnBGbENpbklUYmV0NkxKUzI0QkwzNU1iMFduRFZRZkZGcUt5OG4tU3Br?oc=5",
+      "summary": "14 AI Predictions for 2027, From Agents to Local AI The Neuron",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Neuron",
+      "publisher_url": "https://www.theneurondaily.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:03:57Z",
+      "lang": "en",
+      "t": "14 AI 预测2027年,从特工到本地AI - The Neuron"
+    },
+    {
+      "title": "It’s the End of the World as We Know It, Again - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Xek1Yd3JKOWxKRDA4bTl5VV83bUVGak84TGc5cVZpdFlCUmMtNVk0Z3dKTG5qRE1PMEJEZEFwTXNLTjRIU2hia1c3emlPbmZIbWJWUGE1TzBvUUZSQi1xNllSSWs1dzAxbTRF?oc=5",
+      "summary": "It’s the End of the World as We Know It, Again The New York Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:01:48Z",
+      "lang": "en",
+      "t": "纽约时报"
+    },
+    {
+      "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
+      "link": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
+      "summary": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary series is open for submissions! Every three months we ask you to send us an article written by a child",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2027-01-01T10:00:45Z",
+      "lang": "en",
+      "t": "大自然的男孩女孩们,"
+    },
+    {
+      "title": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On. - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGtlRnBuSVl1eVQxYm83SjRobHVHdnRFajNnZ09mWEZPR1g3SFlSdTBuQzlpUThFajRKSllvci1meHZTcVFBRXJQdVpsOXp5MU1mWE9rV3FSRXcwR0hoUlhYVGU1ZGVVZ1ZFVlZJNllUN1lKdnRhUkl0bGZrRHJrWmpfV0hHQmhoY1duQQ?oc=5",
+      "summary": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On. The New York Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:00:24Z",
+      "lang": "en",
+      "t": "A.I.Coaxes us to turn off our brains. 我们可能无法打开它们。"
+    },
+    {
+      "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
+      "summary": "As the comedy celebrates its 20th anniversary, film tourism is booming, and new generations of fanatics are visiting Tour guide and Hot Fuzz expert Siobhan Goodwin was pointing out key spots in St Cuthbert’s churchyard, the setting for the cult action comedy film’s blood-soaked f",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2027-01-01T10:00:17Z",
+      "lang": "en",
+      "t": "“威尔斯很出色 : 多么热闹的模糊 ” 。"
+    },
+    {
+      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+      "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tuc",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2027-01-01T10:00:15Z",
+      "lang": "en",
+      "t": "永远改变爱尔兰和英国历史的句子"
+    },
+    {
+      "title": "As the New Year's drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. Read more below. - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdVAyUVZJMGg0cFc0Wkw2ZFg5RFF0dUdMR3RYWTc0cl9tRUdDdlNGSUtSeEQ4ZTEwUWlVSWRnQ195SzRDQXVodUxtSGF4T1FuRmFWSUlya0ZCRFBKdEpSQUw0RnVNREVyRy1vNE8wRFRzbGxRaG81VktyYUpsRDlTWVEtcFI1enZNTUlWN1BXSk9xYXJjbEZmS2Y2UFZFUXRtdENIU1doOVQ4X1puZ191cGFqNGFDUlJ3N3VWX2ZGLWRWX25pVHNfZnUxVEhnYzNUazFkbzlB?oc=5",
+      "summary": "As the New Year's drinks flow, Andy Cohen is ringing in 2027 with a message condemning artificial intelligence. Read more below. Facebook",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Facebook",
+      "publisher_url": "https://www.facebook.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:00:13Z",
+      "lang": "en",
+      "t": "随着新年饮料的流出,安迪·科恩(Andy Cohen)于2027年鸣起一通谴责人工智能的留言. 更多信息: Facebook"
+    },
+    {
+      "title": "England face Ireland, France and Italy in World Cup warm-ups",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
+      "summary": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
+      "source": "BBC News",
+      "category": "头条",
+      "publisher": "BBC News",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2027-01-01T10:00:07Z",
+      "lang": "en",
+      "t": "英格兰在世界杯热身赛中面对爱尔兰,法国和意大利"
+    },
+    {
+      "title": "Opinion: Artificial Education (AE), Not Artificial Intelligence (AI) - Minneapolis Times",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVmUWlVWkZRWUtEZnpoYmd4VTBwcGM5Y2haSi1MZEJiNVpvRnVQX2dLbG90MFlQMERqWi1Ha2MtbUppalZuZkc5Y3YxVXNfTnY1Z2otSzhOV3o0MU1sb213ZkRTdDFuZ2drWTQ1SVpjeHBzQ3NJaVFPWGpsZnpHbXBhX20zYVBWTHF6V3ZoZHgybG5GaFVZ?oc=5",
+      "summary": "Opinion: Artificial Education (AE), Not Artificial Intelligence (AI) Minneapolis Times",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Minneapolis Times",
+      "publisher_url": "https://minneapolistimes.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:00:07Z",
+      "lang": "en",
+      "t": "意见:人工教育(AE),非人工智能(AI)-明尼阿波利斯时报"
+    },
+    {
+      "title": "Plötzlich „Hangxiety“: Was hinter der Angst steckt, sich am Vorabend blamiert zu haben - Frankfurter Rundschau",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmVDR0VQaG1aU1dTU0RMZTVnOHJBLU9PS3U5cEh4UjU1aFU4ai1UbU5kWFNwWVN5RWowNnV4OXpnMnRncjdfeFZLc3ZLbGxuMEMxVkRwR00xZm9vMkNjdERaaEJMSVd4MmlNaE5PbVUyaTVvRlExMEsyNkRvZXRTQzRmNzBPM2dzcG1WUFFqUjZXRUQ3b1NDWk9YMC14bTN4NDBMbHpra0JCdEhsT0dTcGFOVGNLUThrcldKeTBCSnpDQQ?oc=5",
+      "summary": "Plötzlich „Hangxiety“: Was hinter der Angst steckt, sich am Vorabend blamiert zu haben Frankfurter Rundschau",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Frankfurter Rundschau",
+      "publisher_url": "https://www.fr.de",
+      "country": "DE",
+      "published_at": "2027-01-01T10:00:00Z",
+      "lang": "de",
+      "t": "突然“焦虑”:害怕前一天晚上尴尬背后是什么? 法兰克福 Rundschau"
+    },
+    {
+      "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence - The Intercept",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OS3Y3N05nZ3R1SkdiakNMYWo0Wkx2ZGQ4MnppWHE2TWJaZFlTMGN2enQ3VmxjZEhTcWYzU0xsTk1xZjVsbXJmQ2dOUFRKVEhKM3ZHTjJxei1YMVo2dzAxaENCX0NORzlMRDgyM1FHTWZvV2dsMHpR?oc=5",
+      "summary": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence The Intercept",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Intercept",
+      "publisher_url": "https://theintercept.com",
+      "country": "US",
+      "published_at": "2027-01-01T10:00:00Z",
+      "lang": "en",
+      "t": "《禁止核武器条约》威胁人工智能-拦截"
+    },
+    {
+      "title": "A new book examines how Big Tech is influencing the classroom - MPR News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzNuUmhkRWhGX3RKMjl5blFobkdUX3dINHQ0VFdXQ2lWdVpKZlpEOGd1SUVjUWt6WVVHeE1uRlBUMGF0U0c3YmNrdkpTc0RqdUxycUhUOUc3UG0xVlVDRTM5R1JiS1JmVmZmN3QyM3Z3OVZQWkpXYlhLWnFLMzdPMUpGeTJUUjc4V0FqbUlCbExmRF9NWVk4a0xR?oc=5",
+      "summary": "A new book examines how Big Tech is influencing the classroom MPR News",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "MPR News",
+      "publisher_url": "https://www.mprnews.org",
+      "country": "US",
+      "published_at": "2027-01-01T10:00:00Z",
+      "lang": "en",
+      "t": "新书检讨大科技如何影响课堂-MPR新闻."
+    },
     {
       "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
       "link": "https://www.rappler.com/technology/hackers-race-weaponize-downpour-recently-discovered-ios-vulnerabilities/",
@@ -15,6 +253,46 @@
       "published_at": "2027-01-01T09:59:59Z",
       "lang": "en",
       "t": "研究者说,黑客竞相将最近发现的iOS弱点武器化"
+    },
+    {
+      "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+      "link": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+      "summary": "Chart-topping band announce death of multi-instrumentalist and lyricist to a stroke, and pay tribute to ‘a life of music, friendship, laughter and brotherhood’ Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin rock band Los Lobos, has die",
+      "source": "The Guardian World",
+      "category": "国际",
+      "publisher": "The Guardian World",
+      "coverage": "world",
+      "publisher_url": "",
+      "country": "UK",
+      "published_at": "2027-01-01T09:59:43Z",
+      "lang": "en",
+      "t": "La Bamba肇事制造商Louie Pérez的共同创始人Los Lobos逝世,享年73岁"
+    },
+    {
+      "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60% - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjVvaGtxNzNWb3FfRzRmTzlkc203VGt5cXBzUi1TdEYtREVQbWw4dWJDTzhmN2VFTmItcEFYRGVROHdON01UWEhLUTlJV2I4ZElHWEtEVlNtYmhNSlpVTHJVNE5FU09oRUxJbjk4RjZSdVRnNzI5QTlNeWpXYnZaMnhLdkVMWXlMTnFoNnVKSnQ2dDVoZV96aVdtX0VuNmdoMUE?oc=5",
+      "summary": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60% The Motley Fool",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Motley Fool",
+      "publisher_url": "https://www.fool.com",
+      "country": "US",
+      "published_at": "2027-01-01T09:57:02Z",
+      "lang": "en",
+      "t": "特朗普总统的证券出售了Broadcom股票,并购买了一家AI股票,这家股票可以飙出60%以上——莫特利愚人公司"
+    },
+    {
+      "title": "White House \"Superintelligence Agreement\" Enters First Phase of Implementation; US AI Giants Have Hired External Firms to Oversee Safety - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpS01FaExwXzNXUTNvQVZWWXZvaXNuYXVrUnl1cWVEaUR3MTNpR21EU1otd1oycTQ5ejFOM0dLU0lzcXc4ZGhzM1g4M3lMSWY4MThEYkRrWVp3VzZ5a0YzNE42ZnVUYk1yN3VCcnhUTjNBR1BDeFE?oc=5",
+      "summary": "White House \"Superintelligence Agreement\" Enters First Phase of Implementation; US AI Giants Have Hired External Firms to Oversee Safety BigGo Finance",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "BigGo Finance",
+      "publisher_url": "https://finance.biggo.com",
+      "country": "US",
+      "published_at": "2027-01-01T09:55:00Z",
+      "lang": "en",
+      "t": "白宫\"超级情报协议\"进入第一阶段实施;美国AI巨人雇佣了外部公司监督安全 - BigGo Financial"
     },
     {
       "title": "Canadian PM Mark Carney includes Jollibee visit in 2026 highlights",
@@ -94,6 +372,18 @@
       "published_at": "2027-01-01T09:37:34Z",
       "lang": "ja",
       "t": "中国核心子公司破产新闻-雅虎!新闻."
+    },
+    {
+      "title": "第四次全国农业普查现场登记工作全面展开 - 新华网",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOGJKbkxmYUVWbWdlX2FLZHpvcktXMlh4emQ1UDEzUFV3dWhLdDl0SnB6bWtlOU44YU1oR1pBMkRTTXM4M09zak9veDMwdGhPcGV3bWpYU256RHNaUm92RXNaa1QxMElpeUNhVTlud3h4UkdKcEVMNHJlS01vdEU?oc=5",
+      "summary": "第四次全国农业普查现场登记工作全面展开 新华网 元旦零时，四农普正式登记｜福建，准备好了 新浪财经 超300万人进村调查 这场农业普查如何影响一日三餐？ 中国青年网 康义看望慰问农普办工作人员时强调紧盯时间节点加强统筹协调确保农业普查现场登记扎实有序开展 国家统计局 国家统计局：摸清“三农”家底，第四次全国农业普查现场登记工作今起展开，普查每10年1次 搜狐网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网",
+      "publisher_url": "https://www.news.cn",
+      "country": "CN",
+      "published_at": "2027-01-01T09:35:10Z",
+      "lang": "zh"
     },
     {
       "title": "长春2027第33届世界大学生冬季运动会火炬传递启动仪式举行 - 吉林省人民政府",
@@ -282,6 +572,19 @@
       "lang": "zh"
     },
     {
+      "title": "About the Guest Editors | Robust and generalizable AI for drug discovery - Nature",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTZy1WQnJIY2RsZGtIbEVIdkw4Tlc0NDducW5QZVJRWUc0TXgxN3RyZWJYRkZiejRKNU1qcVhWdVM4Z1ZrNFJETVl5eGhsUEswd0tZWGJMbUc2b3l4TTAtR28zbU5obWtWUUVzem04TUxtLWxfZzQ0Tw?oc=5",
+      "summary": "About the Guest Editors | Robust and generalizable AI for drug discovery Nature",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Nature",
+      "publisher_url": "https://www.nature.com",
+      "country": "US",
+      "published_at": "2027-01-01T09:13:07Z",
+      "lang": "en",
+      "t": "关于特邀编辑的QQ强壮而通俗的AI 药物发现 - 自然"
+    },
+    {
       "title": "Hundreds of new state laws will take effect Jan. 1 on AI, wages and Medicaid - qz.com",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQXRfQ0pCcGJkZ2JGNjM5MExCWHRnZzFzZnlPdFg0T3ZfQ1E5b3VoLUtIS3JsQTNkMGtkTTNtVnI1MWxmRVVrMTN6REQ4UTg2cEIwMGZPSENvM0RuZGNYdm5QVlY0SF80emdvekhId3FEanh0dmlFM1lwbmdsRWxkeG83QzRjWGJNcXZTRjM0WEFQY3BTSk1YaG5iZGtEZDV6cUwtakNJUGdpRVlPd2oxYkk1ZDd5ZzIyRTY0bFNLb3Buajc1Vmc?oc=5",
       "summary": "Hundreds of new state laws will take effect Jan. 1 on AI, wages and Medicaid qz.com",
@@ -319,6 +622,19 @@
       "published_at": "2027-01-01T09:08:19Z",
       "lang": "ja",
       "t": "[Jigoku no Essay 1 个月] 阿斯莱尔寺新开\"Jigoku no Essay!\"(2027年1月 Quest)-命运/大秩序官方网站"
+    },
+    {
+      "title": "Mrs. GREEN APPLE、なぜミセスの時代は続くのか レコ大史上初の4連覇、その先に見据えるポップスの可能性【コラム】 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YV1k3UEktMFBPV1dzVW1jVWdOOUhxWUlaSWVtRElGTVFPZmtoa2FDSGxSYTRRTVpJWUFyWW9tVm5uYjZfUVhfYWs0cWFKaGlNRFFyZk5GU3dvbGoyaS13amVQalAzOTQ0Wkp3RS0ySVdIeEFDakE0NW13X1VzVlk?oc=5",
+      "summary": "Mrs. GREEN APPLE、なぜミセスの時代は続くのか レコ大史上初の4連覇、その先に見据えるポップスの可能性【コラム】 Yahoo!ニュース Google ニュースで見出しと意見をもっと見る",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2027-01-01T09:03:12Z",
+      "lang": "ja",
+      "t": "Green Apple夫人,为什么夫人的年龄会是 Reco 历史上的头四回, 和流行的可能性 我们期待[Column] - Yahoo! news!"
     },
     {
       "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
@@ -360,6 +676,19 @@
       "published_at": "2027-01-01T09:00:00Z",
       "lang": "en",
       "t": "当人工智能进入市场-上帝的世界新闻"
+    },
+    {
+      "title": "2026’s Best Visuals, Mind-Blowing Moments, And Hidden Systems: 2026 Superlatives - GameSpot",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnA3N0JzaEtZY0J6dnRBdFJRVEJ0d1VsUlI0VV9iTUFINEQtQ2tDYmluSVp0OFhCVVZSVEZjVXFFOTZ2T0U1WE1CVTU1QkZNVXVJam90cm5qQm51a3pBdVRRNjNCN05uZHQwNVd1enlWc2VRTkU0U2EzdmNVSmJ4T0xCd1NzbGF1RFBOVkRaV0FFRlpfWFpocWxQZGJ4N0NaQkpUb0xRRjF5bW8zdldNUw?oc=5",
+      "summary": "2026’s Best Visuals, Mind-Blowing Moments, And Hidden Systems: 2026 Superlatives GameSpot The Best Video Game Moments Of 2026 Kotaku From GTA to gamer brain to retro C64s: our most popular gaming articles of the year The Guardian What Can We Learn From the State of Video Games in",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "GameSpot",
+      "publisher_url": "https://www.gamespot.com",
+      "country": "US",
+      "published_at": "2027-01-01T09:00:00Z",
+      "lang": "en",
+      "t": "2026年最佳视觉作品\"心灵吹动\"\"和\"隐藏\"系统:2026\"超级\"-GameSpot\""
     },
     {
       "title": "Will 2027 finally see a new name on the Rugby World Cup?",
@@ -611,6 +940,19 @@
       "t": "长出龙会失去威尔士的底队吗?"
     },
     {
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - ET Enterprise AI",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcDcySVhxLWlKU2hncmJka01kNjhYQTdFdFZqdnNpOC1sNVp0TmR4THBOd0RTTU9Od1dBalNXbzNlOXBEdG52ejVWM005ZVVaYUpCWDNQM0ZDMEdmUDJSV3hnSGk2Mm9nZ0REa2U4bldPaUVFYnJUQlV4bDA2LWlvV3c0NURBZkdWNUpWeGxUTzJVRDlGcnRzd0xHTll5RTJaVHU3STIwWFUzX3Vva2syNzhHN3Mydk8yOFhRbVMzN0FmNXJKVV94R2NBRm0yemNHck5BUGJNWmpzdF9UVTR5UHJEY2lZY1d6QUHSAeoBQVVfeXFMTXA3MklYcS1pSlNoZ3JiZGtNZDY4WEE3RXRWanZzaTgtbDVadE5keExwTndEU01PTndXQWpTV28zZTlwRHRudno1VjNNOWVVWmFKQlgzUDNGQzBHZlAyUld4Z0hpNjJvZ2dERGtlOG5XT2lFRWJyVEJVeGwwNi1pb1d3NDVEQWZHVjVKVnhsVE8yVUQ5RnJ0c3dMR05ZeUUyWlR1N0kyMFhVM191b2trMjc4RzdzMnZPMjhYUW1TMzdBZjVySlVfeEdjQUZtMnpjR3JOQVBiTVpqc3RfVFU0eVByRGNpWWNXekFB?oc=5",
+      "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law ET Enterprise AI",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "ET Enterprise AI",
+      "publisher_url": "https://enterpriseai.economictimes.indiatimes.com",
+      "country": "US",
+      "published_at": "2027-01-01T08:24:06Z",
+      "lang": "en",
+      "t": "中国呼吁严格控制AI,以遏制新法律草案中的\"极端风险\"-ET Enterprise AI."
+    },
+    {
       "title": "Uli Hoeneß sucht nach neuem Bayern-Boss! - SPORT1",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGNaZ0pQOVVQcm9JWHFsSDZyN252U0RPZ29hc0Z2ZkJzLTFWeTZPanA3VTRkUndxbXFmS1ZPNktJaDk0RHVXVGQxZkhoTjhBdWZhc2h3dWJCTE5pWDJlMnljVFI3ZkN1cnFiZEtuM2RaTkdLdVhjb3pPcmhlVDVTRXBfb0tiWFpWM1I0VDdOQXZvZkU4MU5Z?oc=5",
       "summary": "Uli Hoeneß sucht nach neuem Bayern-Boss! SPORT1 FC Bayern: Wie Uli Hoeneß im Gefängnis den Schutz des Russen-Clans bekam WELT Uli Hoeneß und der Steuerskandal: \"Eine absolute Sucht\" BR Zum 75. Geburtstag: Uli Hoeneß: «Harry Kane hat jeden Euro zurückbezahlt» DIE ZEIT Aus aktuelle",
@@ -711,6 +1053,18 @@
       "published_at": "2027-01-01T08:12:45Z",
       "lang": "en",
       "t": "来自哈瓦那的古巴,"
+    },
+    {
+      "title": "今天预计到发旅客6.4万人次，上海松江站迎元旦假期客流高峰_上观新闻 - 上观",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WRUZyWjVralFvRUFfZ1Y5Y09waTBWRzNWRWZSaTRkWmw4eHd0VVFFMXgyb044bEVvVVVUSWxtc3pxTW1VZHl4M3AxU0Ntb0pHd29fbzBvZG4?oc=5",
+      "summary": "今天预计到发旅客6.4万人次，上海松江站迎元旦假期客流高峰_上观新闻 上观 元旦假期，深圳铁路预计发送旅客超170万人次 新浪财经 全国铁路迎来元旦假期客流最高峰 搜狐网 长三角铁路今日预计发送360万人次，创历年元旦客发量新高 ThePaper.cn 国铁集团郑州局元旦假期预计发送旅客398.7万人 新浪网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "上观",
+      "publisher_url": "https://www.jfdaily.com",
+      "country": "CN",
+      "published_at": "2027-01-01T08:10:59Z",
+      "lang": "zh"
     },
     {
       "title": "Rizal Memorial Football Stadium eyes rebirth without erasing history",
@@ -1010,6 +1364,19 @@
       "t": "青年观众中除夕夜的boom大增-DWDL"
     },
     {
+      "title": "Real Madrid: Endrick verletzt sich schwer - Fussball Transfers",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMWNJdW80b1k4TlRZOUNZZXliSHBBeU1EUHJXYy1HWHMyMjR2QlpkZTZhN05WRmJIRV9XNElxTU9tSzJrLWZET0JHY2pJWmhyRGJaQ004UmlmYjBzWlhaeXhkV1ItZnc0WjJ0MDZoeUFqN21JN1V4dy11R19SMU9veTJsV3V4UGx2dzAyS2VjcWxPM2ZJVm1hcExZbw?oc=5",
+      "summary": "Real Madrid: Endrick verletzt sich schwer Fussball Transfers Fuß-Bruch! OP! Real-Madrid-Star fällt Monate aus BILD Schock-Diagnose bei Endrick - Courtois fehlt Real wochenlang Kicker Schock für Endrick! Real-Star erleidet Fußbruch – Winterwechsel geplatzt Sky.de Lange Pause für R",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Fussball Transfers",
+      "publisher_url": "https://www.fussballtransfers.com",
+      "country": "DE",
+      "published_at": "2027-01-01T07:47:52Z",
+      "lang": "de",
+      "t": "真正的马德里:恩德里克受了重伤-足球转会."
+    },
+    {
       "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5",
       "summary": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill Bloomberg",
@@ -1047,6 +1414,18 @@
       "published_at": "2027-01-01T07:42:39Z",
       "lang": "en",
       "t": "宇宙小姐的竞争是\"改变生命\""
+    },
+    {
+      "title": "飞阅中国·年终报道｜这一年，我们瞰见了什么 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53UWY2Nk4wT3FRdE1rdnlDcWVMZkhEMkhWUUFWVlRMWkpzbDRDd3Nvekd0RUNpdUhJQm1TeGdiNGlTZFF5OXRDeF8ybUE?oc=5",
+      "summary": "飞阅中国·年终报道｜这一年，我们瞰见了什么 凤凰网 年终走笔丨万千脚步，汇成笃定向前的中国 新华网 我在中国的家 | 2026年终策划·中国之“大”，归处是家 中国网 新华日报新年社评｜所有的跋涉，终将抵达更辽阔的春天 搜狐网 记者手记｜2026年终美好简报：这一年，答案在烟火与脚步里 中国日报网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "凤凰网",
+      "publisher_url": "https://news.ifeng.com",
+      "country": "CN",
+      "published_at": "2027-01-01T07:41:30Z",
+      "lang": "zh"
     },
     {
       "title": "独家视频丨一起奔赴2027 - China Daily",
@@ -1253,6 +1632,19 @@
       "t": "比尔·考利茨美容手术后出现:新年,新面孔 - BILD"
     },
     {
+      "title": "Böller-Wahnsinn in NRW im News-Blog: Heftige Vorfälle in Brennpunkt-Vierteln - DerWesten",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzdwS0dQYnY2ZXZEU3hZbmprMlJ0V0NNWWVUMFFWZG5lOU5HU0hMa21MdU5YeVAzTjBlQ1NRN1NOSUZTVnhTZkhMd3EzYnlFd2NuUUFwY0dKaU1WY3RoWWlzX01fc1g3djVsSXR1UE12ZjNlNklrM3dDbTJyWVVDN1Jsam1yZndsZUoyMlp5cGw2bmhXYWc5eVc0S1pSMTZXUFc4OEl6YW5EdlkybnZpMEF4X0NxSUVKR05ncE9iYw?oc=5",
+      "summary": "Böller-Wahnsinn in NRW im News-Blog: Heftige Vorfälle in Brennpunkt-Vierteln DerWesten Weitere Schlagzeilen und Meinungen in Google News",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "DerWesten",
+      "publisher_url": "https://www.derwesten.de",
+      "country": "DE",
+      "published_at": "2027-01-01T07:25:10Z",
+      "lang": "de",
+      "t": "Böller在NRW的疯狂在新闻博客:焦点区暴力事件-德韦森"
+    },
+    {
       "title": "Who am I? Plus today's other quizzes",
       "link": "https://www.bbc.co.uk/sport/football/articles/cxj00292zr82o?at_medium=RSS&at_campaign=rss",
       "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -1382,6 +1774,19 @@
       "t": "中国呼吁严格控制AI,"
     },
     {
+      "title": "能登半島地震3年 家族を亡くした遺族ら 各地で花を手向ける - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wcXh2UFRfd09YUkRTaG44MkdjdmYydkZzX2VBcE9Gc3pwMktLaEJfcFF4YnpNMlpKN28tbmtxcU9EWnhZMTl5b2JCS0JmdmY3TENFbUFWU0xaSkVSc3lz?oc=5",
+      "summary": "能登半島地震3年 家族を亡くした遺族ら 各地で花を手向ける NHKニュース 地震で妻と息子を亡くした遺族があいさつ「悲しみがなくなることはないが復興に取り組む」犠牲者追悼式典の全文掲載 Yahoo!ニュース 画像・写真：朝市通りで黙とうする人たち：時事ドットコム 時事ドットコム 能登からの手紙 ―能登半島地震3年 真に人のための復興へ― NHK 石川県知事の式辞要旨 琉球新報デジタル",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "NHKニュース",
+      "publisher_url": "https://news.web.nhk",
+      "country": "JP",
+      "published_at": "2027-01-01T07:13:15Z",
+      "lang": "ja",
+      "t": "(原始内容存档于2017-03-25). Noto Peninsula Earth 3 Years Family Lost 遗迹-NHK新闻."
+    },
+    {
       "title": "Artificial intelligence: what awaits us in 2027, from autonomous assistants to robots - Insider.sm",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kQ3BqcDhaTHp4S3gxX2k0ZTVWSmVFY1NnNkwyLThqTVNOcG8zMHpVRUVwenpESjRCQjM0Qzhoc0Ffc0pYS1JIWmx4S3V6TmhENTItSVBqd2NUNnR4T3NXS3VmZG11UnBhbHdZ?oc=5",
       "summary": "Artificial intelligence: what awaits us in 2027, from autonomous assistants to robots Insider.sm",
@@ -1421,6 +1826,19 @@
       "published_at": "2027-01-01T07:10:27Z",
       "lang": "en",
       "t": "随着苏丹战争向埃塞俄比亚边界转移,对更广泛冲突的恐惧增加"
+    },
+    {
+      "title": "Trump reaktiviert Gesetz aus Kaltem Krieg: Droht US-Linken und Kritikern eine neue McCarthy-Ära? - Frankfurter Rundschau",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUG5xU1lpaUp1Qi04MC1PVElDYjdUMXFZeUhtdkEzbTFHSGc3T2tpUzJ0ZjRvUnFBZEJ1VXFlOU9VeTVGd1dEam0wcmx6amlYMlNXang1RjJyYTA1STRZRnZwdWZTZXdTbFR0MTV2cDRSejlZaU1xSmtkeHV0Y203R0RhcjB2YjdiUkdzcHh1WEZscjB5WFZYMVJJT01sWDdvS1E?oc=5",
+      "summary": "Trump reaktiviert Gesetz aus Kaltem Krieg: Droht US-Linken und Kritikern eine neue McCarthy-Ära? Frankfurter Rundschau Weitere Schlagzeilen und Meinungen in Google News",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "Frankfurter Rundschau",
+      "publisher_url": "https://www.fr.de",
+      "country": "DE",
+      "published_at": "2027-01-01T07:10:14Z",
+      "lang": "de",
+      "t": "特朗普重启冷战法:美国左派和批评者是否威胁麦卡锡新时代?."
     },
     {
       "title": "小鹏集团2026年全年累计交付新车454897台 - 新京报",
@@ -1618,6 +2036,19 @@
       "t": "中国呼吁严格控制AI,遏制新法律草案中的\"极端风险\"-Texomashomepage.com"
     },
     {
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - Times Argus",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZEtaWUdHUUVOQTJtZ2ltWnMzNWNsdjJPYlg0Z0hjMFMzM1E4RDNPWXVKMW5IRFZRcjNRU0NVN1YtNjRJNU1vcHp3SkVQcEpWWUdtTlJMajVCZWE0ZWxvQk5GX1Z0LV9nTkdZNzFSdUphR2pYU1lmb0VPbW5JemNNVlZyQmlNWHppVXFzY25pMU5uNlVILTRnRmNjcWxhNy1RYUEzdjU1UkRmcTZKQU1sb29uaUpHTldlc1pLZklaOEVKMXlROGhyNUtPNlpoQnV2UkxaZTRSQ19Kd1FhcVRXOVpsbU1mNlNSbzg5dDZ4Wm5qRGZKaWtDdG5nOA?oc=5",
+      "summary": "China calls for strict controls on AI to curb 'extreme risks' in new draft law Times Argus",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "Times Argus",
+      "publisher_url": "https://www.timesargus.com",
+      "country": "US",
+      "published_at": "2027-01-01T07:03:46Z",
+      "lang": "en",
+      "t": "中国呼吁严格控制AI,"
+    },
+    {
       "title": "GST collections surge 24% to Rs 2.16 lakh crore in December - Moneycontrol.com",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFh3VG1fMmRTQVYta3Z3WHBYMk5oOEFjSU1HdzRuQmE4ejBCUUk2QllrbzNWQzNfelVldlV4Rk1uSzNIcWV3OWE4QnVYTnNtRUkzc1pudGRYbjRtSVJvSVNDNF93am1iRm1vd3prTjUycWNXcEtsNl9Sc1hUSE9uSUZ1S2ZOWmE5aUx3dmZhd2FsalczR1hGTGh3ZDRiODI0c01PS2tFWTQyZ1NMdmRkM2lZRmg4ZjB6UmJLcWQ3WlHSAcYBQVVfeXFMT3hOLVNLUGlTVE9jZVQtdHJEMmVJRlRsZlJBSkltYmNHNjFqczFpbUNnamR6OUU4bnhnSUV1aUN6VVpHYjJISUNFSmJFUkZpR0V0UE1md1pOLXBMa1VHTGdwNElQNlVOa1dFakdyX3YyWVhVZnFseTFKMXpEYS01UG45aFZqTXVaSVItOEd1RlVEcWJSWXlLcG02b19fa3BReWhEc3IyNWNXYzFYUFJLYUV5WWVBMzFOeTMtcU9pcnhXWjhWSzZB?oc=5",
       "summary": "GST collections surge 24% to Rs 2.16 lakh crore in December Moneycontrol.com Gross GST collections up 24% to over ₹2.16 lakh crore in December The Hindu India's gross GST collections up 24% in December to Rs 2.16 lakh crore The Economic Times Gross GST collections up 24 pc to ove",
@@ -1770,6 +2201,19 @@
       "country": "CN",
       "published_at": "2027-01-01T06:57:32Z",
       "lang": "zh"
+    },
+    {
+      "title": "内陸部で積雪が急増 暴風にも警戒を - ウェザーニュース",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81a05fdEo3ZUhXVUx0WEV3YWNPNERtbGFaM0xDbmxKZEpfRHgtTTNuNE1majFXRWtKdjkwc1dtc2VtRFpBQTJjM3RCb19rNnRZU3NrNw?oc=5",
+      "summary": "内陸部で積雪が急増 暴風にも警戒を ウェザーニュース 北陸は一日で1メートルの雪が降る予想 3日にかけて日本海側は積雪急増のおそれ(気象予報士 中川 裕美子) tenki.jp 【動画】2日の天気 - Uターンラッシュは冬の嵐 交通障害や交通機関の乱れに警戒 晴れる所も風冷え（1日19時更新） Yahoo!ニュース 正月三が日は大雪に警戒 Uターンへの影響にも注意を ウェザーニュース 北陸で3日にかけて新たに1メートル以上の雪か 2日はドカ雪や猛吹雪でホワイトアウトのおそれも… 近畿・東海地方にも雪雲流れ込み積もる可能性【予報士解説】 TBS NEWS ",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "ウェザーニュース",
+      "publisher_url": "https://weathernews.jp",
+      "country": "JP",
+      "published_at": "2027-01-01T06:56:00Z",
+      "lang": "ja",
+      "t": "内陆雪迅速起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起"
     },
     {
       "title": "A Gradient-free Approach To Quantum Machine Learning Is Proven To Converge - Quantum Zeitgeist",
@@ -2103,6 +2547,19 @@
       "country": "CN",
       "published_at": "2027-01-01T06:28:49Z",
       "lang": "zh"
+    },
+    {
+      "title": "【速報】明治神宮で倒木、複数人けがか - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RenJ3bm0zNnNqZkRIeV9iM0V2QWtBMEMzTC1pRkE5N0N3Z2VRQjlfdXUxSl9OX3gwUUdBT0VsdGFNQWlhOXVTZFBONA?oc=5",
+      "summary": "【速報】明治神宮で倒木、複数人けがか 47NEWS 元日の明治神宮で強風による倒木 参道付近で5人けが、うち3人が病院搬送 全員命に別条なし 東京・渋谷区 Yahoo!ニュース 東京 明治神宮で高さ約10メートルの真榊倒れる 男女5人けが 強風が原因か テレ朝NEWS 東京・渋谷の明治神宮で倒木 複数人けがか、命に別状なし 警察が初詣客を誘導し混乱なく 産経ニュース 関東各地で強風被害相次ぐ 明治神宮で木が倒れ5人ケガ 群馬・高崎市では「鉄柱が倒れている」通報も 日テレNEWS NNN",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "47NEWS",
+      "publisher_url": "https://www.47news.jp",
+      "country": "JP",
+      "published_at": "2027-01-01T06:27:25Z",
+      "lang": "ja",
+      "t": "[快报]梅地津口倒倒出倒木,多人受伤-47]."
     },
     {
       "title": "2026: The year the Lopez empire was redrawn",
@@ -2739,6 +3196,19 @@
       "t": "GMO赢得了2个新年 Ekiden [Photo Feature 1/18] - 名古屋通本."
     },
     {
+      "title": "GMOが2連覇 ニューイヤー駅伝 [写真特集23/18] - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHFlT1hxS0ZYcmhxY0FoNkFPYzcxcm5sSGxqbXNoNHZacE5iQy1MZXhXOGZNSFdTMTRRNXQ1WFY0QnpRcTVXU3dfZjZvVE1pQnBCVUUtYTZ0UE9kU2Z5ZlBtQzBUVWtFemRXN2o2LWNkVDlxV2d0X3pYNkhTMHViWkpKUjUxNGc?oc=5",
+      "summary": "GMOが2連覇 ニューイヤー駅伝 [写真特集23/18] 毎日新聞 ニューイヤー駅伝2027の出身大学ランキング 青学大を抑えた最多18人の大学は？ 3冠を狙う早大は？ Yahoo!ニュース 大型新人、期待通りの快走 ＧＭＯ、ピンチはね返し快勝―全日本実業団駅伝 時事ドットコム 鈴木芽吹、母校・駒大へエール「100％に近い実力を」 注目選手は…／ニューイヤー駅伝 サンスポ SGホールディングス・溜池一太が2区24人抜き激走！富士通・伊藤蒼唯は3区区間新、ルーキーたちが奮闘／ニューイヤー駅伝 Yahoo!ニュース",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "毎日新聞",
+      "publisher_url": "https://mainichi.jp",
+      "country": "JP",
+      "published_at": "2027-01-01T05:44:13Z",
+      "lang": "ja",
+      "t": "GMO赢得了2年新年埃基登[Photo Feature 23/18]-名古屋通本."
+    },
+    {
       "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Bergen Record",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQWlWTjRsbEdvYWFGVmNRX0g3cXhfTnlSQnVqY0d1SGdYRHl4M1dZa3Q2SWJqam56MVFtaGFUTVNSc0R1NTBibUJwaGwzQ2l5Vi1sWGdtejFnczZoSnpZMU0tLW5TTExSVEVjTlpaZzJzbkVGMThkRGQweDRzN3EzSFMtTHhyaHdiLXpBems3a2NBWF9hR0pLdnJ5eVd6eUZjNGh1RjdMZ1hLLUQzNXVXazFhNHMxNGsxLWZVNWg4c1lnTHN3SFJSVEtfeXk3XzQtQTgxRDJ4ME84MllWWGtCV3J2MGQ2d2NqajF2V29YTzJZOTA?oc=5",
       "summary": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them Bergen Record",
@@ -3024,6 +3494,18 @@
       "t": "TBS新闻数字"
     },
     {
+      "title": "长春大冬会火炬传递启动 - 中国日报网",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GcFFOaEVocXdKR2RFVHZkU3pvUGlXYmYyelFpT1p4R0xrWjFoTW9FaVdLdWJzYkc4SXpxQnUyX1M4NlRnSlZpQ2l6bG5DLS1iTXphOVBRaGxoMWhxelkwNm1GSmFNa2dxV3V3b2F2Q3AwblYtYTd5Y3NjUGw?oc=5",
+      "summary": "长春大冬会火炬传递启动 中国日报网 长春大冬会火炬传递活动举行 新华网 长春大冬会：火炬，在传递什么？ 新浪财经 吉镜头｜定格冬日浪漫，冰雕祈年殿亮相长春文化广场 凤凰网 火炬燃亮青春盛会 长春朝阳交出服务答卷 人民网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国日报网",
+      "publisher_url": "https://cn.chinadaily.com.cn",
+      "country": "CN",
+      "published_at": "2027-01-01T05:22:15Z",
+      "lang": "zh"
+    },
+    {
       "title": "China’s Xi calls for cooperation on artificial intelligence, free trade - Manila Standard",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVNqNmgySWZpTzRVZGNCUi1PZ256bnhsUExpWU5neTdCb3JpZU9ZM3JfRVpTMkJqTlZraDlWemloUUgzZWtRUE5LSExvZC1BTTQ3ME1xamdXREppb013c3RWNGFVRlA2MS0tdy0xU1Qwck1kd3lLSng3eHh0WkpZRC1OYWlDUS15VFBBUlJJQ3RFd1FfTDBJVlI5Y1VZWEN0WHVnWQ?oc=5",
       "summary": "China’s Xi calls for cooperation on artificial intelligence, free trade Manila Standard",
@@ -3203,6 +3685,19 @@
       "published_at": "2027-01-01T05:06:01Z",
       "lang": "en",
       "t": "2026年回顾:全球AI种族如何改变经济——并提出了人类的未来问题——QQ"
+    },
+    {
+      "title": "APOD - 2027 January 1: An Atlas of the Southern Summer Sky - NASA Science (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmpsT3JYRDNnNFJ3aWlFQ0hOeEtOLXlhMmlkU2ducWJnWnZ5eU9TUWE4Nmp5cVlBRjk4N0Z0TDVSQXBEZ2VnbjJlNnRUd2tfVkRBVFFrZjE0WUNOM0xQcDhKWVdkYU1YMW14NEJoQTkxUGlRdFd0TFZhczVHU0hnUnJwdGdseHhUbktWWU9RTzA5LWpXcEsxWHN6MA?oc=5",
+      "summary": "APOD - 2027 January 1: An Atlas of the Southern Summer Sky NASA Science (.gov)",
+      "source": "Google News 科技",
+      "category": "科技",
+      "publisher": "NASA Science (.gov)",
+      "publisher_url": "https://science.nasa.gov",
+      "country": "US",
+      "published_at": "2027-01-01T05:05:00Z",
+      "lang": "en",
+      "t": "APOD - 2027 1月1日:南方夏日天空地图集 - NASA Science (."
     },
     {
       "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend” - Deadline",
@@ -3988,6 +4483,19 @@
       "published_at": "2027-01-01T04:10:16Z",
       "lang": "ja",
       "t": "日本将邮资率从85日元提高到120日元-NHK新闻"
+    },
+    {
+      "title": "\"I Feel He Is My Son\": Anupam Kher's 96-Year-Old Mother Meets PM Narendra Modi At His Residence - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRk5wYkhNaVhERTJRWExzWU1MUlRUSDRhM09hRE50SHBzQ1UybFFnTlVvVkN4RnhYLWtMeXJhOVgwY3M1cldteEx2eW5RbmxjdWphRmVaYk9ZcXBELUlJTUI1X2pnbkxUNHFYN1JyVnZwakJZVVRWakV2WlczUWJFRzY5YmE2YUN1SU9mZHBjZUtVakpObksyU1RHVU5rS3pjcHZISXhlNlExanpWTUpoZ2pnVHMxYnQ4NGxzZUtRb3dJb2l5ZmlpNDFaSlQ4c0Ny0gHYAUFVX3lxTE1xMmxSN0p4S2hNZ1V5X3JQYm1kczJ5akhCYXBaZWFhWlMtWXdrQUMyRmw4THBBODRpNEZKUndsbkZQb0lIVWVvUWVlaDZxeFpoamJjYjFvZjF6Zm94eURib0tiZXpIM3d5R1ZPYzdnWEhBM2pZUFNqZTgyTXRSTFFDNTdzNENqem0tNEp1NWFUZkljQVJfbE9SanhmZmU4UkMtalRVaEUyRXJmRTAyTGl6TS1CYUs2X0x2QS1NRXlraUROLXFHSUJDYjNxRjl3SUJza2pVeklWXw?oc=5",
+      "summary": "\"I Feel He Is My Son\": Anupam Kher's 96-Year-Old Mother Meets PM Narendra Modi At His Residence NDTV Anupam Khers mother meets PM Narendra Modi, actor calls it most precious gift Daily Excelsior A Long-Awaited Wish Fulfilled: Emotional New Year Note From Anupam Kher Dailyhunt Anu",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "NDTV",
+      "publisher_url": "https://www.ndtv.com",
+      "country": "IN",
+      "published_at": "2027-01-01T04:09:46Z",
+      "lang": "en",
+      "t": "\"我觉得他是我的儿子\":阿努帕姆·克赫尔96岁老母亲相遇 PM Narendra Modi在他的住所-NDTV"
     },
     {
       "title": "习近平向瑞士新任联邦主席卡西斯致贺电 - 外交部驻港公署",
@@ -6057,6 +6565,19 @@
       "published_at": "2027-01-01T01:24:16Z",
       "lang": "en",
       "t": "Meta A.I. 首席向同事道歉 评论A.I.和人类工人 - 纽约时报."
+    },
+    {
+      "title": "Trotz Böllerverbot knallt es in den Niederlanden - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWjZ2YVBBV2Q2bG45WS1NRThDQlpsN1lkN0U5MFNrWHJEblNpS0JRZFE1dHc1dWI0UWtxUVZlaXBSVEhzNDZyTzJkNHhfRzNzeVJwQUcySXlUWWRDQW1tSDlHaEFqRl9DbW50eVhvSFZVZ1FwSDU3alZBaE40ZzZEOHJYd3NDUnplSUtGZ2pfWVdnZFNadFNHWHNnalptdjU1THRTckw0M19sbXQ5eVNN?oc=5",
+      "summary": "Trotz Böllerverbot knallt es in den Niederlanden FAZ Silvester: Trotz Böllerverbot knallt es in den Niederlanden – ein Toter Spiegel Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande tagesschau.de Trotz Böllerverbot: Niederländer kaufen Feuerwerk in Deutschland ",
+      "source": "Google News 德国",
+      "category": "头条",
+      "publisher": "FAZ",
+      "publisher_url": "https://www.faz.net",
+      "country": "DE",
+      "published_at": "2027-01-01T01:23:52Z",
+      "lang": "de",
+      "t": "尽管禁用消防,它仍然在荷兰流行 - FAZ"
     },
     {
       "title": "今起，希腊15岁以下儿童不得拥有社交媒体账号 - 观察者网",
@@ -12384,6 +12905,19 @@
       "published_at": "2026-12-31T17:51:20Z",
       "lang": "en",
       "t": "古巴民众呼吁美国罢工后改变,"
+    },
+    {
+      "title": "January Astronomy: For Much of the Month, 11 Stars of First-Magnitude or Brighter Are Simultaneously Visible at Dusk! - Coachella Valley Independent",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU2dTN0xpcVpGY0Vya2ZLd3FWbjZ4QXdDQkVuRk9nYVJyNmF0QkpGSjJya0V2QkJLRjBkZHF2RGhxMVpPY0t3MHYwS3VDb19DQnVPZXlCRE1LbEoyTWpEcHNkWTFMeF8wV0lIVExpaUF1VTZPN0tPaTlrTTEzVlExSGNQMzRMdlVoTWJfQUdCODl1NGZ6UHk3SGliemV4c1h6NVN1S3NXel9RNUdMM2h3RDh2YXVyM2ZFNXNfN1hpVHFTLWVQWS1xMzRzSGdyc1cwSlBzWWRXcjBUU2FaVEJhVE10Yw?oc=5",
+      "summary": "January Astronomy: For Much of the Month, 11 Stars of First-Magnitude or Brighter Are Simultaneously Visible at Dusk! Coachella Valley Independent When the stars align: Challenges and rewards await Vermont’s winter stargazers Valley News Winter constellations and viewing tips Joh",
+      "source": "Google News 印度",
+      "category": "头条",
+      "publisher": "Coachella Valley Independent",
+      "publisher_url": "https://cvindependent.com",
+      "country": "IN",
+      "published_at": "2026-12-31T17:49:15Z",
+      "lang": "en",
+      "t": "1月天文学:月中大部分时间,11颗一等星或更亮星同时在 Dusk 有可见! - Coachella Valley Independent!"
     },
     {
       "title": "Leaders of top AI companies set to testify before Congress in February, security fears grow - mtairynews.com",
