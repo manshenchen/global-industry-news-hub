@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:31:19Z",
+  "updated_at": "2027-01-01T16:46:21Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -323,7 +323,7 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T08:41:10Z",
       "total_article_count": 23,
@@ -520,7 +520,7 @@
       "id": "2027-01-01-66a230f0b118cefd9782",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T05:46:39Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T05:00:00Z",
       "latest_published_at": "2027-01-01T05:50:03Z",
       "total_article_count": 13,
@@ -652,7 +652,7 @@
       "id": "2027-01-01-53eed1e1672c98c43e59",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T01:01:42Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2026-12-31T21:59:32Z",
       "latest_published_at": "2027-01-01T03:21:45Z",
       "total_article_count": 8,
@@ -795,7 +795,7 @@
       "id": "2027-01-01-76a3e610004d6537927e",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T20:31:28Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2026-12-31T19:17:33Z",
       "latest_published_at": "2027-01-01T01:18:45Z",
       "total_article_count": 9,
@@ -914,7 +914,7 @@
       "id": "2027-01-01-a0b9d8dbf65e4651d546",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T04:31:27Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T02:48:00Z",
       "latest_published_at": "2027-01-01T06:30:00Z",
       "total_article_count": 7,
@@ -1019,7 +1019,7 @@
       "id": "2027-01-01-0236f242ddc168d73c28",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T08:31:29Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T03:04:32Z",
       "latest_published_at": "2027-01-01T09:24:57Z",
       "total_article_count": 6,
@@ -1112,7 +1112,7 @@
       "id": "2027-01-01-098c3ec918d68a6f23e3",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T01:01:42Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T00:03:00Z",
       "latest_published_at": "2027-01-01T00:43:57Z",
       "total_article_count": 5,
@@ -1192,7 +1192,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:41:03Z",
       "total_article_count": 4,
@@ -1272,7 +1272,7 @@
       "id": "2027-01-01-52664fb2c3cb99cadbab",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T05:16:28Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T00:59:57Z",
       "latest_published_at": "2027-01-01T05:32:16Z",
       "total_article_count": 4,
@@ -1352,80 +1352,12 @@
       "id": "2027-01-01-c4b60e4251b6d90f7a5f",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T21:16:25Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2026-12-31T20:37:06Z",
       "latest_published_at": "2026-12-31T20:57:03Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 10
-    },
-    {
-      "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-      "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-      "summary": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
-      "source": "France 24 English",
-      "category": "国际",
-      "publisher": "© Eyad Baba, AFP",
-      "coverage": "world",
-      "publisher_url": "https://s.france24.com/media/display/9bbed0bc-05e7-11f2-8b01-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-E3RQ3CX-v1-MidRes-PalestinianIsraelConflictGaza.jpg",
-      "country": "FR",
-      "published_at": "2027-01-01T13:34:34Z",
-      "lang": "en",
-      "t": "以色列对加沙的打击造成15人死亡,其中包括两名儿童。",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "Al Jazeera English",
-        "© Eyad Baba, AFP"
-      ],
-      "articles": [
-        {
-          "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-          "t": "以色列对加沙的打击造成15人死亡,其中包括两名儿童。",
-          "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-          "source": "France 24 English",
-          "publisher_url": "https://s.france24.com/media/display/9bbed0bc-05e7-11f2-8b01-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-E3RQ3CX-v1-MidRes-PalestinianIsraelConflictGaza.jpg",
-          "published_at": "2027-01-01T13:34:34Z",
-          "lang": "en",
-          "country": "FR",
-          "category": "国际",
-          "publisher": "© Eyad Baba, AFP"
-        },
-        {
-          "title": "Israeli attacks in Gaza kill 15, including two children - Al Jazeera",
-          "t": "以色列对加沙的袭击造成15人死亡,其中包括两名儿童-半岛电视台",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
-          "source": "Google News 印度",
-          "publisher_url": "https://www.aljazeera.com",
-          "published_at": "2027-01-01T11:51:47Z",
-          "lang": "en",
-          "country": "IN",
-          "category": "头条",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "title": "Israeli attacks in Gaza kill 13, including two children",
-          "t": "以色列对加沙的袭击造成13人死亡,其中包括两名儿童",
-          "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "publisher_url": "",
-          "published_at": "2027-01-01T08:36:29Z",
-          "lang": "en",
-          "country": "QA",
-          "category": "国际",
-          "publisher": "Al Jazeera English"
-        }
-      ],
-      "id": "2027-01-01-69a36c9b42d60e0a2694",
-      "detail_path": "data/events/2027-01-01.json",
-      "first_seen_at": "2027-01-01T15:01:31Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
-      "first_published_at": "2027-01-01T08:36:29Z",
-      "latest_published_at": "2027-01-01T13:34:34Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 11
     },
     {
       "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters",
@@ -1487,12 +1419,12 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T11:43:52Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Yahoo Finance",
@@ -1554,12 +1486,12 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "为汽车安全划红线 车门把手、辅助驾驶国标开始实施 - 中国科技网",
@@ -1621,12 +1553,12 @@
       "id": "2027-01-01-c520ef170e6cef503177",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T10:31:31Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T03:23:26Z",
       "latest_published_at": "2027-01-01T09:37:31Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "2027元旦当日票房破亿，《沙丘3》《复联5》领跑 - 凤凰网科技",
@@ -1688,12 +1620,12 @@
       "id": "2027-01-01-1245a240202a4f24545f",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T09:46:08Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2027-01-01T06:52:59Z",
       "latest_published_at": "2027-01-01T06:57:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 14
     },
     {
       "title": "【环球财经】伦敦股市31日上涨 - 东方财富",
@@ -1755,12 +1687,12 @@
       "id": "2027-01-01-f6f9fee5f314ee474316",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:46:34Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2026-12-31T19:54:40Z",
       "latest_published_at": "2027-01-01T05:40:07Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 15
     },
     {
       "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表 - 中国新闻网",
@@ -1822,12 +1754,12 @@
       "id": "2027-01-01-e8ed9d16d5ccc2d528d2",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T14:31:22Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2026-12-31T22:08:29Z",
       "latest_published_at": "2027-01-01T03:08:33Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 16
     },
     {
       "title": "2026年贺岁档电影票房超19亿元 - 新浪财经",
@@ -1901,12 +1833,12 @@
       "id": "2027-01-01-fd553e7b95124b53a66d",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T00:01:45Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2026-12-31T16:23:29Z",
       "latest_published_at": "2027-01-01T00:28:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 18
+      "rank": 17
     },
     {
       "title": "美联储1月加息25个基点的概率为87.3% - 凤凰网",
@@ -1968,12 +1900,12 @@
       "id": "2027-01-01-29928dfc5dac810d6559",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:31:38Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2026-12-31T22:04:10Z",
       "latest_published_at": "2026-12-31T23:26:38Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 18
     },
     {
       "title": "Prime Launches AI-Powered SEO and GEO Services and Behavioral Health Celebrity Speaker Roster - The Columbus Dispatch",
@@ -2035,11 +1967,102 @@
       "id": "2027-01-01-50b95e876fecc41e4c5b",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2026-12-31T23:46:28Z",
-      "last_ranked_at": "2027-01-01T16:31:19Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
       "first_published_at": "2026-12-31T22:47:03Z",
       "latest_published_at": "2026-12-31T22:53:03Z",
       "total_article_count": 3,
       "total_source_count": 3,
+      "rank": 19
+    },
+    {
+      "title": "纽约股市三大股指12月31日下跌 - 新华网客户端",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXdBQ2dxSjRmb3dBejVvcS1qdUJWUXl2YzFMVnV6cEk3TGN6SGtlVzRnd25MUEVveThaaHdPblhXRjVxNmJEVjluTFNQcXN1YkdtZFNUOWRWaEdHRkxmb1JFNDVlZk4yWEZOdzUtdFE3Z0kwTmJWRUhqNnhLY3N2b1AzYVRmLTBhYTlSSlpBaWVSRkZobmtEVGR3?oc=5",
+      "summary": "纽约股市三大股指12月31日下跌 新华网客户端 美股收盘：三大股指集体收跌 新浪网 美股2026最后一个交易日开盘：三大指数下跌，存储芯片、光通信板块普跌 凤凰网财经 深夜美股大型科技股普跌，SK海力士跌超2%，特斯拉跌近2%，中概股走弱，哔哩哔哩跌超8% 同花顺财经 “圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压 搜狐网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新华网客户端",
+      "publisher_url": "https://app.xinhuanet.com",
+      "country": "CN",
+      "published_at": "2026-12-31T22:04:42Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "ThePaper.cn",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "纽约股市三大股指12月31日下跌 - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXdBQ2dxSjRmb3dBejVvcS1qdUJWUXl2YzFMVnV6cEk3TGN6SGtlVzRnd25MUEVveThaaHdPblhXRjVxNmJEVjluTFNQcXN1YkdtZFNUOWRWaEdHRkxmb1JFNDVlZk4yWEZOdzUtdFE3Z0kwTmJWRUhqNnhLY3N2b1AzYVRmLTBhYTlSSlpBaWVSRkZobmtEVGR3?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2026-12-31T22:04:42Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "纽约股市三大股指12月31日下跌 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FOEJiVWdlWHlyQWc5c09NVXB5ajZ0ajlINGVVQTFIWXJpM0VUMDBRcDBNNTFEQnZtRXpqOHMxcHI3STRvU2duTmozOVRRTDlhbTNiVFF5Tk1uN08zdWxxZ2twaWJ4SjE2eEQ2eklnQ29wVEJ2cUUzbUM0dEFsdw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2026-12-31T22:01:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        },
+        {
+          "title": "纽约股市三大股指12月31日下跌 - ThePaper.cn",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52aklSZG1Fbl9iUUhiNEotc1Z5cFUxRzVHMldqcmY3REpyYzJ1Q1EzTk1kd3o4VEZqWEFqdFdxTDlJWlU3dHZOYm02a0pzTFk3VDdmZjdpTEcwclVyc3FxWg?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.thepaper.cn",
+          "published_at": "2026-12-31T21:29:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "纽约股市三大股指30日下跌 - 上观",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vUUEtSDg4NndoWHJJTm9wMm9QT1NudEhGTzc3SUh6aExmMUpXWExKWnFZZ0tSWDVOQlRjMjh0cUVUeEhRYWJ6UkZ3RnpUVFRVOTI0YU1jRFJOZw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://www.jfdaily.com",
+          "published_at": "2026-12-30T23:00:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "上观"
+        },
+        {
+          "title": "纽约股市三大股指30日下跌 - 21财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTdjVm1Gd2t4azdDMExDLUl4bjNQRjFMZUx1SkpKXzBMTHRCSzV2RFd5LTlvNkJmTDFNRUVyTkdCZ1VEN1N0QnAwMW0yMnNHRkxkYXRYc0R4UjdlbkwtUDlsRzI3Sk1nb1RsRnl2UkhQM0dIRFBHdnZTM0NyNVhCYWVHZm9vY1pRM3psYw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://m.21jingji.com",
+          "published_at": "2026-12-30T22:18:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "21财经"
+        }
+      ],
+      "id": "2027-01-01-985b02247d3f5bf4e74c",
+      "detail_path": "data/events/2027-01-01.json",
+      "first_seen_at": "2026-12-31T22:16:15Z",
+      "last_ranked_at": "2027-01-01T16:46:21Z",
+      "first_published_at": "2026-12-30T22:18:00Z",
+      "latest_published_at": "2026-12-31T22:04:42Z",
+      "total_article_count": 5,
+      "total_source_count": 5,
       "rank": 20
     }
   ]
