@@ -2268,11 +2268,11 @@
       "source_count": 8,
       "article_count": 8,
       "sources": [
-        "ABC News - Breaking News, Latest News and Videos",
         "FourStatesHomepage.com",
         "Indiana Gazette Online",
         "Japan Today",
         "Los Angeles Times",
+        "PBS",
         "The Frederick News-Post",
         "The Hill",
         "WBTW"
@@ -2325,6 +2325,18 @@
           "country": "US",
           "category": "人工智能",
           "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law - PBS",
+          "t": "中国呼吁严格控制AI,遏制新法律草案中的\"极端风险\"-PBS.",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeExrWXltcjc0c3liQUp2SmVDMHRMdUZ0SlZFUENMV2N4TUVlRUc0aUZsX3VHdDRKSWdkc3BwaVllMlF6al9uRmE2bUFnYmJtTFc0b3V2MngtRlhjZ2h2UXR4ZzdvWFFCd3FCeUlEaGJoRXN1d3I4ZThtaDZ6UllRbzZ3ODJlYi1rYW5idUV0c1BTNlRkWkFfRGFWekNRNTNFY1EtUXJPaG5PeWJ6bG1zbw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.pbs.org",
+          "published_at": "2027-01-01T15:22:52Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "PBS"
         },
         {
           "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - The Hill",
@@ -2654,11 +2666,11 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T08:31:32Z",
+      "last_ranked_at": "2027-01-02T08:46:18Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
-      "total_article_count": 31,
-      "total_source_count": 31,
+      "total_article_count": 32,
+      "total_source_count": 32,
       "rank": 2
     },
     "2027-01-01-f6f9fee5f314ee474316": {
@@ -3092,7 +3104,7 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-02T08:31:32Z",
+      "last_ranked_at": "2027-01-02T08:46:18Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
@@ -3198,7 +3210,7 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-02T08:31:32Z",
+      "last_ranked_at": "2027-01-02T08:46:18Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
@@ -3532,7 +3544,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T08:31:32Z",
+      "last_ranked_at": "2027-01-02T08:46:18Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -3540,5 +3552,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2027-01-02T08:31:32Z"
+  "updated_at": "2027-01-02T08:46:18Z"
 }
