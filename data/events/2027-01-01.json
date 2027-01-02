@@ -1729,13 +1729,12 @@
       "published_at": "2027-01-01T06:30:00Z",
       "lang": "zh",
       "t": "",
-      "source_count": 7,
-      "article_count": 7,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "中华人民共和国国防部",
         "中国共产党新闻网",
         "中国台湾网",
-        "人民网",
         "外交部驻港公署",
         "新华报业网",
         "新华网"
@@ -1829,12 +1828,12 @@
       "id": "2027-01-01-a0b9d8dbf65e4651d546",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T04:31:27Z",
-      "last_ranked_at": "2027-01-02T02:46:20Z",
+      "last_ranked_at": "2027-01-02T03:01:46Z",
       "first_published_at": "2027-01-01T03:05:45Z",
       "latest_published_at": "2027-01-01T22:10:00Z",
       "total_article_count": 7,
       "total_source_count": 7,
-      "rank": 4
+      "rank": 6
     },
     "2027-01-01-4b1aa700780811eb098b": {
       "title": "These 5 states have declared emergencies over AI-driven cyberattacks - WJBF",
@@ -2252,7 +2251,7 @@
       "id": "2027-01-01-66a230f0b118cefd9782",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T05:46:39Z",
-      "last_ranked_at": "2027-01-02T02:46:20Z",
+      "last_ranked_at": "2027-01-02T03:01:46Z",
       "first_published_at": "2027-01-01T05:00:00Z",
       "latest_published_at": "2027-01-01T05:50:03Z",
       "total_article_count": 14,
@@ -2683,7 +2682,7 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T02:46:20Z",
+      "last_ranked_at": "2027-01-02T03:01:46Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
       "total_article_count": 31,
@@ -2855,7 +2854,7 @@
       "id": "2027-01-01-0236f242ddc168d73c28",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T08:31:29Z",
-      "last_ranked_at": "2027-01-02T02:46:20Z",
+      "last_ranked_at": "2027-01-02T03:01:46Z",
       "first_published_at": "2027-01-01T03:04:32Z",
       "latest_published_at": "2027-01-01T09:24:57Z",
       "total_article_count": 6,
@@ -2989,7 +2988,7 @@
       "id": "2027-01-01-c520ef170e6cef503177",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T10:31:31Z",
-      "last_ranked_at": "2027-01-02T02:31:48Z",
+      "last_ranked_at": "2027-01-02T03:01:46Z",
       "first_published_at": "2027-01-01T03:23:26Z",
       "latest_published_at": "2027-01-01T09:37:31Z",
       "total_article_count": 3,
@@ -3123,12 +3122,12 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-02T02:46:20Z",
+      "last_ranked_at": "2027-01-02T03:01:46Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 20
+      "rank": 19
     },
     "2027-01-01-eeb771b9508f82bb7c85": {
       "title": "New York Enforces Landmark AI Law Requiring Report of Critical Safety Incidents within 72 hours - Sada Elbalad English",
@@ -3229,12 +3228,12 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-02T02:46:20Z",
+      "last_ranked_at": "2027-01-02T03:01:46Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 5
     },
     "2027-01-01-e8ed9d16d5ccc2d528d2": {
       "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表 - 中国新闻网",
@@ -3563,7 +3562,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T02:46:20Z",
+      "last_ranked_at": "2027-01-02T03:01:46Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -3571,5 +3570,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2027-01-02T02:46:20Z"
+  "updated_at": "2027-01-02T03:01:46Z"
 }
