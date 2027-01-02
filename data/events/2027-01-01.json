@@ -2666,7 +2666,7 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T09:31:24Z",
+      "last_ranked_at": "2027-01-02T09:46:19Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
       "total_article_count": 32,
@@ -3104,12 +3104,12 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-02T09:31:24Z",
+      "last_ranked_at": "2027-01-02T09:46:19Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 20
     },
     "2027-01-01-eeb771b9508f82bb7c85": {
       "title": "New York Enforces Landmark AI Law Requiring Report of Critical Safety Incidents within 72 hours - Sada Elbalad English",
@@ -3210,7 +3210,7 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-02T09:31:24Z",
+      "last_ranked_at": "2027-01-02T09:46:19Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
@@ -3544,7 +3544,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T09:31:24Z",
+      "last_ranked_at": "2027-01-02T09:46:19Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -3552,5 +3552,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2027-01-02T09:31:24Z"
+  "updated_at": "2027-01-02T09:46:19Z"
 }
