@@ -2265,15 +2265,14 @@
       "published_at": "2027-01-01T22:45:00Z",
       "lang": "en",
       "t": "中国呼吁严格控制AI,遏制新法律草案中的\"极端风险\"-弗雷德里克新闻-邮报.",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
         "Indiana Gazette Online",
         "Japan Today",
         "Los Angeles Times",
         "PBS",
-        "The Frederick News-Post",
-        "The Hill"
+        "The Frederick News-Post"
       ],
       "articles": [
         {
@@ -2664,12 +2663,12 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T13:31:25Z",
+      "last_ranked_at": "2027-01-02T13:46:14Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
       "total_article_count": 32,
       "total_source_count": 32,
-      "rank": 4
+      "rank": 7
     },
     "2027-01-01-f6f9fee5f314ee474316": {
       "title": "【环球财经】伦敦股市31日上涨 - 东方财富",
@@ -3540,7 +3539,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T13:31:25Z",
+      "last_ranked_at": "2027-01-02T13:46:14Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -3548,5 +3547,5 @@
       "rank": 1
     }
   },
-  "updated_at": "2027-01-02T13:31:25Z"
+  "updated_at": "2027-01-02T13:46:14Z"
 }
