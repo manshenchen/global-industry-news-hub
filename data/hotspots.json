@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T19:31:37Z",
+  "updated_at": "2027-01-02T19:46:17Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -138,7 +138,7 @@
       "id": "2027-01-02-97f77930fe77af8439b0",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T23:31:33Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-01T12:57:11Z",
       "latest_published_at": "2027-01-02T07:52:00Z",
       "total_article_count": 9,
@@ -244,7 +244,7 @@
       "id": "2027-01-02-b491c49c5a8d48b30604",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T04:31:45Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-01T23:57:00Z",
       "latest_published_at": "2027-01-02T02:10:10Z",
       "total_article_count": 6,
@@ -337,12 +337,92 @@
       "id": "2027-01-02-801d528710b595700fde",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T07:46:38Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T06:06:00Z",
       "latest_published_at": "2027-01-02T07:49:00Z",
       "total_article_count": 5,
       "total_source_count": 5,
       "rank": 3
+    },
+    {
+      "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW1XeDRhM0JHX3ZEVEpnWjNCZWFsWHNRZFplM3hOWHRuc2RYaE1IRmhsQjhzRTRtb2VueHRDZG53cHJYbmg1MjRxNW8zODRiZGEtbks2OXAzR2hUdnZoS2pDbVJaMmNLallaS1c1MzBwYmRqWHJQaXJyM0VRTUhkQ21yS05wVFl4eWhVNE9PWlFGRXdGd2NxTkR3ODlNY2FTMUN3RHN4VDRFWEwyUWFSdXFyRlBRVGVOWHRtV1ppejlzSkRIYWVUY2pKT2FVNWV2aGZhdw?oc=5",
+      "summary": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work The Des Moines Register",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Des Moines Register",
+      "publisher_url": "https://www.desmoinesregister.com",
+      "country": "US",
+      "published_at": "2027-01-02T19:21:02Z",
+      "lang": "en",
+      "t": "Solustiq 介绍 Stead-22, 检查自己工作的自制AI代理 - 得梅因人登记册",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "azcentral.com and The Arizona Republic",
+        "Florida Today",
+        "The Des Moines Register",
+        "The Detroit News"
+      ],
+      "articles": [
+        {
+          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - The Des Moines Register",
+          "t": "Solustiq 介绍 Stead-22, 检查自己工作的自制AI代理 - 得梅因人登记册",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW1XeDRhM0JHX3ZEVEpnWjNCZWFsWHNRZFplM3hOWHRuc2RYaE1IRmhsQjhzRTRtb2VueHRDZG53cHJYbmg1MjRxNW8zODRiZGEtbks2OXAzR2hUdnZoS2pDbVJaMmNLallaS1c1MzBwYmRqWHJQaXJyM0VRTUhkQ21yS05wVFl4eWhVNE9PWlFGRXdGd2NxTkR3ODlNY2FTMUN3RHN4VDRFWEwyUWFSdXFyRlBRVGVOWHRtV1ppejlzSkRIYWVUY2pKT2FVNWV2aGZhdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2027-01-02T19:21:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Des Moines Register"
+        },
+        {
+          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - The Detroit News",
+          "t": "Solustiq介绍 Stead-22,一个自拍的AI特工,检查自己的工作——底特律新闻",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdl8xS3pCVHNDOWN5VE5McGFDNmVTSzU1U21WcW1Od1hzcE5wWDFIZmdESktUZ3k1QS1SQTJUSjhOY2xGZnZ0aU5fa01ET2R4dUNNTFFOS1h2Y0VEQlZDQnFyQ2VLbVJwN1NQa0xRa0FrLUNVYWNFbi1OYVZHeVVsUGxMNERSdVlxenY3Nkx0YlhtN2RZeU0wc3VZdTlkMXR4QW1vM09QRGwtUEVPZHI3Mkx0eDRkOEJhcGN5bE0tTkw3VEVsTUpjMUppRUo?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.detroitnews.com",
+          "published_at": "2027-01-02T19:17:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - Florida Today",
+          "t": "Solustiq介绍 Stead-22, 一个自拍的AI特工,",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWmtrc1JGZ2tLSkE5blpIa2psQ3A1Z3NBSmE3ZENneW5tVXJNVXY4OHpoUzJLN0x6Y3Y1aTN2V3lRUkNmaFJWUF9wNlJZMWt4aHRjUFZ1TjlMN1hfT3VDSldrLVJGLVVMYTZocldDUDJrODhkMjlnbWtOYWF5NU1ZcHVEWHZZbmVjMXl2Nk5uQVd4VmVHV1BXM0l6bWJLcnZvZFV1bXB3ZlR3ZUJiOFA1WnBwaUZLN0tVMjNRbkZRaGQ4NzhiUi1rdFhZWVpkUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.floridatoday.com",
+          "published_at": "2027-01-02T19:10:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Florida Today"
+        },
+        {
+          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - azcentral.com and The Arizona Republic",
+          "t": "Solustiq介绍 Stead-22,一个自拍AI特工,检查自己的工作——azcentral.com和亚利桑那共和国",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZXNrY3IyTGczUzhUTGN5YkNPTHBvVGk3SFNwcHNYMlBfajNON3diUTFxRUZYTXRyR01EcUpkVWdXWURGUTNubkpraG5OVFE1X1E5SjExRDZPZEhvVk1JcWJCbV9Ha2ZJSkMwV2lkOXlOOFlwZXJVd0xPdUlWVzJQNk8tSHRlbDM3d0ZkcUhJR2doVVMyVC1ZX2xaYzhUOGpGRkJHMGIxWFpGaDJ6bGVZUDZ4ZHpGbzhHYWg3UjhVOHV0Skc3Skx0UWpB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.azcentral.com",
+          "published_at": "2027-01-02T19:07:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "azcentral.com and The Arizona Republic"
+        }
+      ],
+      "id": "2027-01-03-278ca438b7c876975068",
+      "detail_path": "data/events/2027-01-03.json",
+      "first_seen_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
+      "first_published_at": "2027-01-02T19:07:02Z",
+      "latest_published_at": "2027-01-02T19:21:02Z",
+      "total_article_count": 4,
+      "total_source_count": 4,
+      "rank": 4
     },
     {
       "title": "PA IN DEPTH: Pennsylvania health systems explore growing role of AI - The Daily Item",
@@ -429,12 +509,12 @@
       "id": "2027-01-02-726d9105936019333ec0",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T15:01:30Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-01T19:00:00Z",
       "latest_published_at": "2027-01-02T14:15:00Z",
       "total_article_count": 5,
       "total_source_count": 4,
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "伊朗革命卫队总司令回应最高领袖遇害说法 - 南方网",
@@ -509,12 +589,12 @@
       "id": "2027-01-02-fd4bf9f86cebe9f41ff8",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T13:31:25Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T12:25:55Z",
       "latest_published_at": "2027-01-02T12:58:56Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "伊朗革命卫队说禁止油轮停靠海湾和阿曼湾港口 - 搜狐网",
@@ -589,12 +669,12 @@
       "id": "2027-01-02-e9280b58161bd7c70e06",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T07:01:38Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T05:11:06Z",
       "latest_published_at": "2027-01-02T11:29:00Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "分析人士称特朗普视重启伊朗战事为“最后一击” - 中国新闻网",
@@ -669,12 +749,12 @@
       "id": "2027-01-02-7542ff76b141bd83ecad",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T07:01:38Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T06:05:00Z",
       "latest_published_at": "2027-01-02T06:19:24Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "China Calls for Strict Controls on AI to Curb 'Extreme Risks' in New Draft Law - Broadband Breakfast",
@@ -1097,12 +1177,12 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-02T02:46:47Z",
       "total_article_count": 33,
       "total_source_count": 33,
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "伊朗多地传出爆炸声 德黑兰防空系统启动 - 搜狐网",
@@ -1177,12 +1257,12 @@
       "id": "2027-01-02-4d8492cd1e2a11284944",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T01:31:36Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-01T23:06:48Z",
       "latest_published_at": "2027-01-01T23:13:41Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Trump says Iran’s supreme leader Mojtaba Khamenei killed in airstrikes",
@@ -1257,77 +1337,10 @@
       "id": "2027-01-03-e3ce272ef1f0ce4b3567",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T19:01:39Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T17:35:19Z",
       "latest_published_at": "2027-01-02T18:52:06Z",
       "total_article_count": 4,
-      "total_source_count": 3,
-      "rank": 10
-    },
-    {
-      "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW1XeDRhM0JHX3ZEVEpnWjNCZWFsWHNRZFplM3hOWHRuc2RYaE1IRmhsQjhzRTRtb2VueHRDZG53cHJYbmg1MjRxNW8zODRiZGEtbks2OXAzR2hUdnZoS2pDbVJaMmNLallaS1c1MzBwYmRqWHJQaXJyM0VRTUhkQ21yS05wVFl4eWhVNE9PWlFGRXdGd2NxTkR3ODlNY2FTMUN3RHN4VDRFWEwyUWFSdXFyRlBRVGVOWHRtV1ppejlzSkRIYWVUY2pKT2FVNWV2aGZhdw?oc=5",
-      "summary": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work The Des Moines Register",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "The Des Moines Register",
-      "publisher_url": "https://www.desmoinesregister.com",
-      "country": "US",
-      "published_at": "2027-01-02T19:21:02Z",
-      "lang": "en",
-      "t": "Solustiq 介绍 Stead-22, 检查自己工作的自制AI代理 - 得梅因人登记册",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "azcentral.com and The Arizona Republic",
-        "Florida Today",
-        "The Des Moines Register"
-      ],
-      "articles": [
-        {
-          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - The Des Moines Register",
-          "t": "Solustiq 介绍 Stead-22, 检查自己工作的自制AI代理 - 得梅因人登记册",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW1XeDRhM0JHX3ZEVEpnWjNCZWFsWHNRZFplM3hOWHRuc2RYaE1IRmhsQjhzRTRtb2VueHRDZG53cHJYbmg1MjRxNW8zODRiZGEtbks2OXAzR2hUdnZoS2pDbVJaMmNLallaS1c1MzBwYmRqWHJQaXJyM0VRTUhkQ21yS05wVFl4eWhVNE9PWlFGRXdGd2NxTkR3ODlNY2FTMUN3RHN4VDRFWEwyUWFSdXFyRlBRVGVOWHRtV1ppejlzSkRIYWVUY2pKT2FVNWV2aGZhdw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.desmoinesregister.com",
-          "published_at": "2027-01-02T19:21:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Des Moines Register"
-        },
-        {
-          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - Florida Today",
-          "t": "Solustiq介绍 Stead-22, 一个自拍的AI特工,",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWmtrc1JGZ2tLSkE5blpIa2psQ3A1Z3NBSmE3ZENneW5tVXJNVXY4OHpoUzJLN0x6Y3Y1aTN2V3lRUkNmaFJWUF9wNlJZMWt4aHRjUFZ1TjlMN1hfT3VDSldrLVJGLVVMYTZocldDUDJrODhkMjlnbWtOYWF5NU1ZcHVEWHZZbmVjMXl2Nk5uQVd4VmVHV1BXM0l6bWJLcnZvZFV1bXB3ZlR3ZUJiOFA1WnBwaUZLN0tVMjNRbkZRaGQ4NzhiUi1rdFhZWVpkUQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.floridatoday.com",
-          "published_at": "2027-01-02T19:10:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Florida Today"
-        },
-        {
-          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - azcentral.com and The Arizona Republic",
-          "t": "Solustiq介绍 Stead-22,一个自拍AI特工,检查自己的工作——azcentral.com和亚利桑那共和国",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZXNrY3IyTGczUzhUTGN5YkNPTHBvVGk3SFNwcHNYMlBfajNON3diUTFxRUZYTXRyR01EcUpkVWdXWURGUTNubkpraG5OVFE1X1E5SjExRDZPZEhvVk1JcWJCbV9Ha2ZJSkMwV2lkOXlOOFlwZXJVd0xPdUlWVzJQNk8tSHRlbDM3d0ZkcUhJR2doVVMyVC1ZX2xaYzhUOGpGRkJHMGIxWFpGaDJ6bGVZUDZ4ZHpGbzhHYWg3UjhVOHV0Skc3Skx0UWpB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.azcentral.com",
-          "published_at": "2027-01-02T19:07:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "azcentral.com and The Arizona Republic"
-        }
-      ],
-      "id": "2027-01-03-278ca438b7c876975068",
-      "detail_path": "data/events/2027-01-03.json",
-      "first_seen_at": "2027-01-02T19:31:37Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
-      "first_published_at": "2027-01-02T19:07:02Z",
-      "latest_published_at": "2027-01-02T19:21:02Z",
-      "total_article_count": 3,
       "total_source_count": 3,
       "rank": 11
     },
@@ -1391,7 +1404,7 @@
       "id": "2027-01-03-d0ea7f801520d713973e",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T18:46:15Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T17:09:00Z",
       "latest_published_at": "2027-01-02T17:15:34Z",
       "total_article_count": 3,
@@ -1458,7 +1471,7 @@
       "id": "2027-01-03-c4d06b9a5c0b310f7d50",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T16:46:21Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T13:46:56Z",
       "latest_published_at": "2027-01-02T15:31:46Z",
       "total_article_count": 3,
@@ -1525,7 +1538,7 @@
       "id": "2027-01-03-8492f3ca3a974cc4a801",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T18:31:23Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T15:00:00Z",
       "latest_published_at": "2027-01-02T15:00:00Z",
       "total_article_count": 3,
@@ -1592,7 +1605,7 @@
       "id": "2027-01-03-5b79dfcb2f4fcb2280d8",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T19:31:37Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T07:17:55Z",
       "latest_published_at": "2027-01-02T12:48:39Z",
       "total_article_count": 3,
@@ -1707,7 +1720,7 @@
       "id": "2027-01-02-dd3137137724c2225fb6",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T06:31:28Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-01T09:00:00Z",
       "latest_published_at": "2027-01-02T11:55:00Z",
       "total_article_count": 7,
@@ -1774,7 +1787,7 @@
       "id": "2027-01-02-2c5c2180c2d2a4463650",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T12:31:52Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T09:07:49Z",
       "latest_published_at": "2027-01-02T11:46:48Z",
       "total_article_count": 3,
@@ -1841,7 +1854,7 @@
       "id": "2027-01-03-b4ba6ab12ff57213bd12",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T19:22:34Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T06:35:46Z",
       "latest_published_at": "2027-01-02T11:42:56Z",
       "total_article_count": 3,
@@ -1865,7 +1878,7 @@
       "sources": [
         "cnhinews.com",
         "commercial-news.com",
-        "Greensburg Daily News"
+        "greensburgdailynews.com"
       ],
       "articles": [
         {
@@ -1881,8 +1894,8 @@
           "publisher": "commercial-news.com"
         },
         {
-          "title": "AI's potential for good and bad seems endless. Who will control its development? - Greensburg Daily News",
-          "t": "- 格林斯堡每日新闻",
+          "title": "AI's potential for good and bad seems endless. Who will control its development? - greensburgdailynews.com",
+          "t": "AI的善恶潜力似乎无穷无尽,谁来控制它的开发?. Greensburgdailynews.com",
           "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONUYyY0llT3pQWTJaeVFLc25RWE9iNWZJc0FwY21Zd0FEVUNRLUpHNmp0bklOWV8wLXV3R0RDaTgxZWNsRUo4T2ZBTVJlUmZpWXdiZzE1aVBqUlRKMnpwVGF6VldvRkZQYk96MVpZQk02eXRSeXgya0h0ZHlTTERyT3I4aU1WRTVrOHV2ZC1seUpSRks4d3lsRmdCajZ5MXZWSWZncWVFUWQtcFozaUxNU3VzWklMVmE5X2FSNGdKaVJrbVBNS0FON3p2ZEtiRzhyWmN3NEIzNll3Q01sbERyTWY4UVNGa2VMV1Q0cGJMQXQyRzFtOUEyOWRDcHhjVk5sZFJseWlkRQ?oc=5",
           "source": "Google News AI",
           "publisher_url": "https://www.greensburgdailynews.com",
@@ -1890,7 +1903,7 @@
           "lang": "en",
           "country": "US",
           "category": "人工智能",
-          "publisher": "Greensburg Daily News"
+          "publisher": "greensburgdailynews.com"
         },
         {
           "title": "AI's potential for good and bad seems endless. Who will control its development? - cnhinews.com",
@@ -1908,7 +1921,7 @@
       "id": "2027-01-03-d176270f5be2039228c4",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T19:01:39Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T11:00:00Z",
       "latest_published_at": "2027-01-02T11:00:00Z",
       "total_article_count": 3,
@@ -1975,7 +1988,7 @@
       "id": "2027-01-02-704804d655fa2c6b1dff",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T10:31:35Z",
-      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:46:17Z",
       "first_published_at": "2027-01-02T08:17:00Z",
       "latest_published_at": "2027-01-02T08:21:16Z",
       "total_article_count": 3,
