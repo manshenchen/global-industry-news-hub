@@ -62,7 +62,7 @@
       "id": "2027-01-03-c4d06b9a5c0b310f7d50",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T16:46:21Z",
-      "last_ranked_at": "2027-01-02T19:22:34Z",
+      "last_ranked_at": "2027-01-02T19:31:37Z",
       "first_published_at": "2027-01-02T13:46:56Z",
       "latest_published_at": "2027-01-02T15:31:46Z",
       "total_article_count": 3,
@@ -129,7 +129,7 @@
       "id": "2027-01-03-8492f3ca3a974cc4a801",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T18:31:23Z",
-      "last_ranked_at": "2027-01-02T19:22:34Z",
+      "last_ranked_at": "2027-01-02T19:31:37Z",
       "first_published_at": "2027-01-02T15:00:00Z",
       "latest_published_at": "2027-01-02T15:00:00Z",
       "total_article_count": 3,
@@ -196,7 +196,7 @@
       "id": "2027-01-03-d0ea7f801520d713973e",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T18:46:15Z",
-      "last_ranked_at": "2027-01-02T19:22:34Z",
+      "last_ranked_at": "2027-01-02T19:31:37Z",
       "first_published_at": "2027-01-02T17:09:00Z",
       "latest_published_at": "2027-01-02T17:15:34Z",
       "total_article_count": 3,
@@ -276,12 +276,12 @@
       "id": "2027-01-03-e3ce272ef1f0ce4b3567",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T19:01:39Z",
-      "last_ranked_at": "2027-01-02T19:22:34Z",
+      "last_ranked_at": "2027-01-02T19:31:37Z",
       "first_published_at": "2027-01-02T17:35:19Z",
       "latest_published_at": "2027-01-02T18:52:06Z",
       "total_article_count": 4,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 10
     },
     "2027-01-03-d176270f5be2039228c4": {
       "title": "CNHI SPECIAL REPORT: AI's potential for good and bad seems endless. Who will control its development? - commercial-news.com",
@@ -343,12 +343,12 @@
       "id": "2027-01-03-d176270f5be2039228c4",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T19:01:39Z",
-      "last_ranked_at": "2027-01-02T19:01:39Z",
+      "last_ranked_at": "2027-01-02T19:31:37Z",
       "first_published_at": "2027-01-02T11:00:00Z",
       "latest_published_at": "2027-01-02T11:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 19
     },
     "2027-01-03-b4ba6ab12ff57213bd12": {
       "title": "元旦假期首日全国铁路发送旅客1724万人次 - 凤凰网",
@@ -410,13 +410,147 @@
       "id": "2027-01-03-b4ba6ab12ff57213bd12",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T19:22:34Z",
-      "last_ranked_at": "2027-01-02T19:22:34Z",
+      "last_ranked_at": "2027-01-02T19:31:37Z",
       "first_published_at": "2027-01-02T06:35:46Z",
       "latest_published_at": "2027-01-02T11:42:56Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 18
+    },
+    "2027-01-03-278ca438b7c876975068": {
+      "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - The Des Moines Register",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW1XeDRhM0JHX3ZEVEpnWjNCZWFsWHNRZFplM3hOWHRuc2RYaE1IRmhsQjhzRTRtb2VueHRDZG53cHJYbmg1MjRxNW8zODRiZGEtbks2OXAzR2hUdnZoS2pDbVJaMmNLallaS1c1MzBwYmRqWHJQaXJyM0VRTUhkQ21yS05wVFl4eWhVNE9PWlFGRXdGd2NxTkR3ODlNY2FTMUN3RHN4VDRFWEwyUWFSdXFyRlBRVGVOWHRtV1ppejlzSkRIYWVUY2pKT2FVNWV2aGZhdw?oc=5",
+      "summary": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work The Des Moines Register",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Des Moines Register",
+      "publisher_url": "https://www.desmoinesregister.com",
+      "country": "US",
+      "published_at": "2027-01-02T19:21:02Z",
+      "lang": "en",
+      "t": "Solustiq 介绍 Stead-22, 检查自己工作的自制AI代理 - 得梅因人登记册",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "azcentral.com and The Arizona Republic",
+        "Florida Today",
+        "The Des Moines Register"
+      ],
+      "articles": [
+        {
+          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - The Des Moines Register",
+          "t": "Solustiq 介绍 Stead-22, 检查自己工作的自制AI代理 - 得梅因人登记册",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW1XeDRhM0JHX3ZEVEpnWjNCZWFsWHNRZFplM3hOWHRuc2RYaE1IRmhsQjhzRTRtb2VueHRDZG53cHJYbmg1MjRxNW8zODRiZGEtbks2OXAzR2hUdnZoS2pDbVJaMmNLallaS1c1MzBwYmRqWHJQaXJyM0VRTUhkQ21yS05wVFl4eWhVNE9PWlFGRXdGd2NxTkR3ODlNY2FTMUN3RHN4VDRFWEwyUWFSdXFyRlBRVGVOWHRtV1ppejlzSkRIYWVUY2pKT2FVNWV2aGZhdw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.desmoinesregister.com",
+          "published_at": "2027-01-02T19:21:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Des Moines Register"
+        },
+        {
+          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - Florida Today",
+          "t": "Solustiq介绍 Stead-22, 一个自拍的AI特工,",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWmtrc1JGZ2tLSkE5blpIa2psQ3A1Z3NBSmE3ZENneW5tVXJNVXY4OHpoUzJLN0x6Y3Y1aTN2V3lRUkNmaFJWUF9wNlJZMWt4aHRjUFZ1TjlMN1hfT3VDSldrLVJGLVVMYTZocldDUDJrODhkMjlnbWtOYWF5NU1ZcHVEWHZZbmVjMXl2Nk5uQVd4VmVHV1BXM0l6bWJLcnZvZFV1bXB3ZlR3ZUJiOFA1WnBwaUZLN0tVMjNRbkZRaGQ4NzhiUi1rdFhZWVpkUQ?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.floridatoday.com",
+          "published_at": "2027-01-02T19:10:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "Florida Today"
+        },
+        {
+          "title": "Solustiq Introduces Stead-22, a Self-Hosted AI Agent That Checks Its Own Work - azcentral.com and The Arizona Republic",
+          "t": "Solustiq介绍 Stead-22,一个自拍AI特工,检查自己的工作——azcentral.com和亚利桑那共和国",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZXNrY3IyTGczUzhUTGN5YkNPTHBvVGk3SFNwcHNYMlBfajNON3diUTFxRUZYTXRyR01EcUpkVWdXWURGUTNubkpraG5OVFE1X1E5SjExRDZPZEhvVk1JcWJCbV9Ha2ZJSkMwV2lkOXlOOFlwZXJVd0xPdUlWVzJQNk8tSHRlbDM3d0ZkcUhJR2doVVMyVC1ZX2xaYzhUOGpGRkJHMGIxWFpGaDJ6bGVZUDZ4ZHpGbzhHYWg3UjhVOHV0Skc3Skx0UWpB?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.azcentral.com",
+          "published_at": "2027-01-02T19:07:02Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "azcentral.com and The Arizona Republic"
+        }
+      ],
+      "id": "2027-01-03-278ca438b7c876975068",
+      "detail_path": "data/events/2027-01-03.json",
+      "first_seen_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "first_published_at": "2027-01-02T19:07:02Z",
+      "latest_published_at": "2027-01-02T19:21:02Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
+    },
+    "2027-01-03-5b79dfcb2f4fcb2280d8": {
+      "title": "多彩活动庆新年 各地新年仪式感“溢出屏幕” - 新浪财经",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUGhYcHo5eUtOQTRzaDFOSk9TMFE5Q2VEcDFseGxmMUdfN2lhaG1RYnFyQkdNWkRDTktiUWNuMzdsLU5tTnY0Wm52SnBUemZnUENfTVlVSzViVXZBVE1HRUZLbWFfX1BRbzhTeXVEZDhGekx0UXVjTV8tM2dBbkE5ZmlWMnlJUTBPUC1B?oc=5",
+      "summary": "多彩活动庆新年 各地新年仪式感“溢出屏幕” 新浪财经 各地推出特色活动 丰富假日生活 央视网 元旦假期这样“打开” 中国日报网 烟火聚温情 奋斗赴征程——各地群众喜迎2027新年 凤凰网 天南地北迎新年 喜气洋洋庆元旦 光明网",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "新浪财经",
+      "publisher_url": "https://finance.sina.cn",
+      "country": "CN",
+      "published_at": "2027-01-02T12:48:39Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中华网",
+        "搜狐网",
+        "新浪财经"
+      ],
+      "articles": [
+        {
+          "title": "多彩活动庆新年 各地新年仪式感“溢出屏幕” - 新浪财经",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUGhYcHo5eUtOQTRzaDFOSk9TMFE5Q2VEcDFseGxmMUdfN2lhaG1RYnFyQkdNWkRDTktiUWNuMzdsLU5tTnY0Wm52SnBUemZnUENfTVlVSzViVXZBVE1HRUZLbWFfX1BRbzhTeXVEZDhGekx0UXVjTV8tM2dBbkE5ZmlWMnlJUTBPUC1B?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.sina.cn",
+          "published_at": "2027-01-02T12:48:39Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新浪财经"
+        },
+        {
+          "title": "多彩活动庆新年 各地新年仪式感“溢出屏幕” - 搜狐网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQXdubEZNVmVxYzlVc3FncXhkZThEenB6SjFzclpoUlZOVl9ibUlkZlpsZXRWMllFdFdGai1wMEFZQXFkY1A1OHljMkJ5U0FzaDBWZjlSNlY3bFFBM1pfcU8xX09OanVPUmxYQUdWN1VFbEo3TGNuV25yOWpPcXdUQUtfOWk5eXBE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.sohu.com",
+          "published_at": "2027-01-02T08:15:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "搜狐网"
+        },
+        {
+          "title": "各地新年仪式感“溢出屏幕” 多彩活动迎新春 - 中华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wS3RvWkpvUXBUM1BBR2M1X3IyNXpTVVdWcjB1VUV2U29uM3RmdnkzNFd1NXQ2VXBUd2diMzdxYVNlcEhFMkVQMWN4UUljYjY5aWhNM016d0hzUU96RUR1TnlCYm4wektqeFV4NC1hSzQ?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://news.china.com",
+          "published_at": "2027-01-02T07:17:55Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中华网"
+        }
+      ],
+      "id": "2027-01-03-5b79dfcb2f4fcb2280d8",
+      "detail_path": "data/events/2027-01-03.json",
+      "first_seen_at": "2027-01-02T19:31:37Z",
+      "last_ranked_at": "2027-01-02T19:31:37Z",
+      "first_published_at": "2027-01-02T07:17:55Z",
+      "latest_published_at": "2027-01-02T12:48:39Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 15
     }
   },
-  "updated_at": "2027-01-02T19:22:34Z"
+  "updated_at": "2027-01-02T19:31:37Z"
 }
