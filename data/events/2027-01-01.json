@@ -2265,8 +2265,8 @@
       "published_at": "2027-01-01T22:45:00Z",
       "lang": "en",
       "t": "中国呼吁严格控制AI,遏制新法律草案中的\"极端风险\"-弗雷德里克新闻-邮报.",
-      "source_count": 11,
-      "article_count": 11,
+      "source_count": 10,
+      "article_count": 10,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "ET Enterprise AI",
@@ -2275,7 +2275,6 @@
         "Indiana Gazette Online",
         "Japan Today",
         "Los Angeles Times",
-        "The Economic Times",
         "The Frederick News-Post",
         "The Hill",
         "WBTW"
@@ -2657,7 +2656,7 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T07:46:38Z",
+      "last_ranked_at": "2027-01-02T08:01:36Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
       "total_article_count": 31,
@@ -3095,12 +3094,12 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-02T07:46:38Z",
+      "last_ranked_at": "2027-01-02T08:01:36Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 18
     },
     "2027-01-01-eeb771b9508f82bb7c85": {
       "title": "New York Enforces Landmark AI Law Requiring Report of Critical Safety Incidents within 72 hours - Sada Elbalad English",
@@ -3201,7 +3200,7 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-02T07:46:38Z",
+      "last_ranked_at": "2027-01-02T08:01:36Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
@@ -3535,7 +3534,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T07:46:38Z",
+      "last_ranked_at": "2027-01-02T08:01:36Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -3543,5 +3542,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2027-01-02T07:46:38Z"
+  "updated_at": "2027-01-02T08:01:36Z"
 }
