@@ -62,7 +62,7 @@
       "id": "2027-01-03-c4d06b9a5c0b310f7d50",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T16:46:21Z",
-      "last_ranked_at": "2027-01-02T19:16:18Z",
+      "last_ranked_at": "2027-01-02T19:22:34Z",
       "first_published_at": "2027-01-02T13:46:56Z",
       "latest_published_at": "2027-01-02T15:31:46Z",
       "total_article_count": 3,
@@ -129,7 +129,7 @@
       "id": "2027-01-03-8492f3ca3a974cc4a801",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T18:31:23Z",
-      "last_ranked_at": "2027-01-02T19:16:18Z",
+      "last_ranked_at": "2027-01-02T19:22:34Z",
       "first_published_at": "2027-01-02T15:00:00Z",
       "latest_published_at": "2027-01-02T15:00:00Z",
       "total_article_count": 3,
@@ -196,7 +196,7 @@
       "id": "2027-01-03-d0ea7f801520d713973e",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T18:46:15Z",
-      "last_ranked_at": "2027-01-02T19:16:18Z",
+      "last_ranked_at": "2027-01-02T19:22:34Z",
       "first_published_at": "2027-01-02T17:09:00Z",
       "latest_published_at": "2027-01-02T17:15:34Z",
       "total_article_count": 3,
@@ -276,7 +276,7 @@
       "id": "2027-01-03-e3ce272ef1f0ce4b3567",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T19:01:39Z",
-      "last_ranked_at": "2027-01-02T19:16:18Z",
+      "last_ranked_at": "2027-01-02T19:22:34Z",
       "first_published_at": "2027-01-02T17:35:19Z",
       "latest_published_at": "2027-01-02T18:52:06Z",
       "total_article_count": 4,
@@ -349,7 +349,74 @@
       "total_article_count": 3,
       "total_source_count": 3,
       "rank": 16
+    },
+    "2027-01-03-b4ba6ab12ff57213bd12": {
+      "title": "元旦假期首日全国铁路发送旅客1724万人次 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ZHRxei1XeHd1UlBSRGNiUFZhaFU5UlRhSExTVkNCTHhwTW5Mb0RBR29pQVJob2k0OHBOT0lGSHNZOGZXV003RnFpTzduZk1v?oc=5",
+      "summary": "元旦假期首日全国铁路发送旅客1724万人次 凤凰网 深圳铁路元旦到发旅客超95万人次 创历史同期新高 新浪财经 深圳、潮汕、长沙、湛江是热门方向 元旦假期次日客流保持高位 新浪财经 铁路出行热门城市出炉，郑州、深圳、武汉等地在列 东方财富 95.48万人次！元旦假期首日，深圳铁路客流创新高 新浪财经",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "凤凰网",
+      "publisher_url": "https://finance.ifeng.com",
+      "country": "CN",
+      "published_at": "2027-01-02T11:42:56Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国金融信息网",
+        "凤凰网",
+        "新华网"
+      ],
+      "articles": [
+        {
+          "title": "元旦假期首日全国铁路发送旅客1724万人次 - 凤凰网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ZHRxei1XeHd1UlBSRGNiUFZhaFU5UlRhSExTVkNCTHhwTW5Mb0RBR29pQVJob2k0OHBOT0lGSHNZOGZXV003RnFpTzduZk1v?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://finance.ifeng.com",
+          "published_at": "2027-01-02T11:42:56Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "凤凰网"
+        },
+        {
+          "title": "元旦假期首日全国铁路发送旅客1724万人次- 中国金融信息网 - 中国金融信息网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqdk9IWnBYWWV5OVpHM19UVG5GT0hjQ19sSW1sVC1McFU3b1o1NVYySWxjamtWeFZtb0h6VzlMandlX2tkZlJrc1RnUkVYY0hnVlBzaEhzUVRCbkdYSGpFSHJJX1lfQWZsSFE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.cnfin.com",
+          "published_at": "2027-01-02T08:14:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国金融信息网"
+        },
+        {
+          "title": "元旦假期首日全国铁路发送旅客1724万人次 - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVMwaUpLNjZybngtZ2Y2UjlWVzdWcG9nTEh5NlpUOG1aWWJMZjlneHJkZHg1dTdZVU12UXprVkxycmhLRHBPYXVWU0hiWFRiZGsyeWVEblJGMzdwMUFlM3kxOC01dFZmek5YWmhVUm1BcHF3RWdUbkR3WnpzYVMyRFpVR3k3MWV4?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.xinhuanet.com",
+          "published_at": "2027-01-02T06:35:46Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2027-01-03-b4ba6ab12ff57213bd12",
+      "detail_path": "data/events/2027-01-03.json",
+      "first_seen_at": "2027-01-02T19:22:34Z",
+      "last_ranked_at": "2027-01-02T19:22:34Z",
+      "first_published_at": "2027-01-02T06:35:46Z",
+      "latest_published_at": "2027-01-02T11:42:56Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 16
     }
   },
-  "updated_at": "2027-01-02T19:16:18Z"
+  "updated_at": "2027-01-02T19:22:34Z"
 }
