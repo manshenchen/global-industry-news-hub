@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:31:30Z",
+  "updated_at": "2027-01-02T05:46:19Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -426,220 +426,12 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
       "total_article_count": 31,
       "total_source_count": 31,
       "rank": 1
-    },
-    {
-      "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Kitsap Sun",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeDBHWE1tM0dObzdwQ09yQXlnNU9DR3NrV1VoUWc4TjJscll5emVQeGk0bjdMQzBwVl9vZGtvZW5zdzhRREUxUUtVcjVUWV9tLWtNdU90b1k1WldmQ3g2OGtEQjNKUWNTSk84ak1HTnVWcFNSTURrMmxpcWNzdkRrMlZBekVHa2lfeTZNeTl3UFB1MHVxWm5xaXZ5eFpLSUFSUVZoZ1hJVHlUUTVOZTA4Q0xKQ1hyemRwT1V4S3oydDJrbU5yRkFhNzIwSlVHYmZmNHlwemJnNmItRzFQellwdFJLRHJoT04xUVVhZ3ZBcVM?oc=5",
-      "summary": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them Kitsap Sun",
-      "source": "Google News AI",
-      "category": "人工智能",
-      "publisher": "Kitsap Sun",
-      "publisher_url": "https://www.kitsapsun.com",
-      "country": "US",
-      "published_at": "2027-01-01T05:50:03Z",
-      "lang": "en",
-      "t": "ZeroTrain.ai推出人工智能新方式:编译模型代替培训 Them - Kitsap Sun",
-      "source_count": 12,
-      "article_count": 12,
-      "sources": [
-        "Bergen Record",
-        "Cincinnati Enquirer",
-        "Democrat and Chronicle",
-        "El Paso Times",
-        "Hillsdale Daily News",
-        "Kitsap Sun",
-        "Knoxville News Sentinel",
-        "Ocala StarBanner",
-        "The Des Moines Register",
-        "The Detroit News",
-        "The Tennessean",
-        "The Town Talk"
-      ],
-      "articles": [
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Kitsap Sun",
-          "t": "ZeroTrain.ai推出人工智能新方式:编译模型代替培训 Them - Kitsap Sun",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeDBHWE1tM0dObzdwQ09yQXlnNU9DR3NrV1VoUWc4TjJscll5emVQeGk0bjdMQzBwVl9vZGtvZW5zdzhRREUxUUtVcjVUWV9tLWtNdU90b1k1WldmQ3g2OGtEQjNKUWNTSk84ak1HTnVWcFNSTURrMmxpcWNzdkRrMlZBekVHa2lfeTZNeTl3UFB1MHVxWm5xaXZ5eFpLSUFSUVZoZ1hJVHlUUTVOZTA4Q0xKQ1hyemRwT1V4S3oydDJrbU5yRkFhNzIwSlVHYmZmNHlwemJnNmItRzFQellwdFJLRHJoT04xUVVhZ3ZBcVM?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.kitsapsun.com",
-          "published_at": "2027-01-01T05:50:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Kitsap Sun"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - The Detroit News",
-          "t": "ZeroTrain.ai推出人工智能新方式:编译模式取而代之-底特律新闻",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMldtMTJGMi16d0FvX1pXN1ozZVlzNmxEZENyclRRemU0WTlhR0VnNWJtcmpWbHRnR1F1dzV4TUViRDNKbjJUb1FMblJoYXdJZWphMjZzeFNRM1ktZ3Q2VEljZ1hpcVUxblctNENuTDVkZmQyVTFpUUc5S0hBY3FzY3BWZ2h6VXhPRnBiRjV2dGs5RWhfRFNMbXF0NXR6eUtrejZQVzBOUWZxMGR2NFV6c29ralplNHN6aHpnVUZjOWFlaWE5NGpPaW8wTEZwNE9OQ2JadW9ad3dNdHlzVUpGYVhMUGJlQlJSZ1ByaE1GODRzeHc?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.detroitnews.com",
-          "published_at": "2027-01-01T05:47:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Detroit News"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Hillsdale Daily News",
-          "t": "ZeroTrain.ai推出人工智能新方式:编译模型代替培训Them - 希尔斯代尔每日新闻",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeTFDZTJnVGxYX3g4bXJZdXQ1R2JDODFIc1lFYzlFaGRzaEdtZkpFWi0wUDZvZUNPM1pfMzMzY3FkanRPUlNPSDVSODh0RHRqX1p4SndiYkdmSUZRblFpaGl0bWptOEl4Z2t6eUNxOEFDS2FlbXJkek9JUVJlcGt2WlBaM3pmVkpLRFVnc2pKVm9BeC1QckdGQnNIYjV0NG1BUUp3c20xTUo4Q2lPNzI3aUE1dHBWSHIwZ1BHb0FVNUVyTUViTC1fS045MV9jTW80RlMyRk15YUZlYUI0bnFGUV9nNUcxRXlTWEFNcmY2dkY?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.hillsdale.net",
-          "published_at": "2027-01-01T05:45:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Hillsdale Daily News"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Bergen Record",
-          "t": "ZeroTrain.ai推出人工智能新方式:编译模型代替培训 Them - Bergen Record",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQWlWTjRsbEdvYWFGVmNRX0g3cXhfTnlSQnVqY0d1SGdYRHl4M1dZa3Q2SWJqam56MVFtaGFUTVNSc0R1NTBibUJwaGwzQ2l5Vi1sWGdtejFnczZoSnpZMU0tLW5TTExSVEVjTlpaZzJzbkVGMThkRGQweDRzN3EzSFMtTHhyaHdiLXpBems3a2NBWF9hR0pLdnJ5eVd6eUZjNGh1RjdMZ1hLLUQzNXVXazFhNHMxNGsxLWZVNWg4c1lnTHN3SFJSVEtfeXk3XzQtQTgxRDJ4ME84MllWWGtCV3J2MGQ2d2NqajF2V29YTzJZOTA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.northjersey.com",
-          "published_at": "2027-01-01T05:44:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Bergen Record"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - The Town Talk",
-          "t": "ZeroTrain.ai推出人工智能新方法:编译模型而不是培训主题 - 镇谈",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQalF4a2dSeU5oTUh2NFVwbEJWNE5LTkRXTHNWV3JSQ0lFQlgxWm13NVZNdmVGLTdzWThtMlI5c2lTcFB2czR0T21CU0ZRd3hqZlhtQlNoRGdSb01hVmE5dzBOZllrTFp5WjBXYk5HUldJcWlza1g0WFdzUVpSeFo5emxySVJaUDJLSnQ5M2xhNjRYRm1kWHFFMGVCMHpwMGlyd0RGVUljMXFvZ25RTkxZMGdWY0VyQWNqMkY4S2NTT1NFVkh4QTBzTTl6NS1NU0FTMU92VUxzNHJOakpfazFxSXFZWnM1RlNDZGJFeVlFbXpub2s?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.thetowntalk.com",
-          "published_at": "2027-01-01T05:44:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Town Talk"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - The Tennessean",
-          "t": "ZeroTrain.ai推出人工智能新方式:编译模式代替培训 Them - The Tennesean.",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1JvNnpkUEdMOUc3UHhNTG8wV200UFlQM1lrTmJoV0NScy1xUndLX2d4UDl0QW9LZXR2dXVpU1FyYWtVVldSYlhoYjJUblZWSjNQaXBrSzZhYWVPQ294QkxXV1BXNUg4WVhjckZiU2lvVThVT2VldmRXd080TmVoRVJVOEJKbm5TWG5ZcWNXMTBmTHhGSWFhMERiZG42MXhMZU1IUy15cEFEdDVyWDBodjVSeklTWnFTbFMyNk1YNE1XOG1FTmh0b2hsbXNpTDdtMTJzWm05N1l0cm41X1ViZ3ZROHQwMjhISllSck90cW1mUQ?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.tennessean.com",
-          "published_at": "2027-01-01T05:43:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Tennessean"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Cincinnati Enquirer",
-          "t": "ZeroTrain.ai推出人工智能新方法:编译模型而不是培训Them - 辛辛那提问讯器",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTXpXZmotbzJSeDUtbEdMQWVrQWNod0pmclU2X0hEOGtVUTZZT2szOEJzODk5LXJHQTBfdVI1QVF4NEFGRU1zTUtDMlhyVlF2QnRQMGJ0VUxEOGNPQ25ORXZuMHAtM1BUOHdvdVU0NE9PQXJZaGpFcTNHX2pwVW5rMTVreG1HUlJsbGZEc18wT1lEb2cwYVJhcDRGaVpFbVpNdDJIeWdONVlvekNtQ3d1a1RjczZjWDctOEdyYWZ4MllJcl9uYVJSQ2RWRS11U3d4YS1RaTVEeU11dFFxTzZMTW16QlRxZ1V3RnM5dU82dVhHZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.cincinnati.com",
-          "published_at": "2027-01-01T05:43:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Cincinnati Enquirer"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - El Paso Times",
-          "t": "ZeroTrain.ai 推出人工智能新方法:编译模型代替培训 Them - El Paso Times",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNam5GT3hIMTh3bHcxRl9LUFpFd2tycnBmY01WMkQzRjI5cHdNLUt0cW1iUnZpX1pvTDJhRHg3djdvbzJEeHVJUEpPWGVHc0dKc3dZVUZuNkkyRkI4c3hfTmtrOTNUZzUzWGdqNkdzQXBxWkFIMzkwWm1XTk5mRWZ4MTF1UFVkWHJkTURqam9EZXlkYS05TTVqUjhJRnFVZTE1bmdxWThGY0VqdFdJM0dCVU1jSHJjNGlucU01dUEzclFPQmNPd2dCblNkdUpqVXZXQXZlM09jYjczV24ySWtlLXJXVHB1V2JncWFmR0ZCblVSc1k?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.elpasotimes.com",
-          "published_at": "2027-01-01T05:43:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "El Paso Times"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Ocala StarBanner",
-          "t": "ZeroTrain.ai推出人工智能新方法:编译模型取而代之培训主题 - Ocala StarBanner",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTG9mazBJeWhxQUQzV2wtUnFFdzVKQkRKUzdpT3JnNkc2QWlhckhCemRJNHNuRVpyVmppOVBHNkNkRFczSTIxa1kwNE9wZG00TVJLcDF5U2xRNVpDU3J2RHpCVlJxRThiajlpUWhRaXB4V0I1RnFiMHBnbktrT2NxdW5PRkt3dmZTSDZjSlhLdS1vTldNeW5HNm5tZ3JXZUlWeG1XNkk0Ym5jY0JzOW5sRGZmUHotb3NzY3ZWSUtHUHlHMUxlME56RlFlbnpGTC11XzVTZjN4bUMtOS13cUtTV1BVRTNlcWxJS01Z?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.ocala.com",
-          "published_at": "2027-01-01T05:43:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Ocala StarBanner"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Knoxville News Sentinel",
-          "t": "ZeroTrain.ai推出人工智能新方式:编译模式代替训练 Them - 诺克斯维尔新闻哨兵",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN2RFcUdFYnJmSjRlRmc1UTZNeWluMURLOExPY3VYZ3dZWmNFMUN3M0lRZlR0RjlXZ0pMUVNsbFdjLTZsc1RYU0I1bGxEUEVfTzVkT2toMkp4bXRxYTBjZHQyVTZkSFVEYkxpNHNlNURicHJVQTFicjJBS1ZFZmhiX3p3a3dzVy1vMmRaNU1OaDhMR1FRb1AzcmJPcG5lSUFVcFNrcUtlRUF3S3E1ZVlUd3puNHU1UmpzTFhOS19aU2ZpSldVZnpsNEszTWNkQkt0UHc2QzRHb2I3NXNZbFIyR0dzX0UzclM2REFpdGdOMA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.knoxnews.com",
-          "published_at": "2027-01-01T05:41:03Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Knoxville News Sentinel"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - The Des Moines Register",
-          "t": "ZeroTrain.ai推出人工智能新方法:编译模型而不是培训主题 - 得梅因人登记册",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcVIybkpTa0hJazQ2VTdhVGpYd1poYzg0QXlZeHFac1llOHdtUmhueVFGdjFIQUI4dEpJWGRoR19CUWpHVkJockZLUEdfNGVHUkcweVNlRnhYTVo4VUtub3FtZXJIVEc3NVd2ZXJMYWVnLUVmeGlHOGdOTjliLWgyNXVvWXoxRXlKY3ctSmg1amk2SG9GeWpSOWNHeTVzbUV6NDdMSzFxUTVJYjRuaDF4U0ozWl96MUdyNHV0cTIyVURmTjJEWXRmZ0FrMHJLWkJ2enF3N2p0SzZhSFIzQlY0LUVmeGQyWmpYbEFuOU9idWRCQ2tuQWpPbDJVZw?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.desmoinesregister.com",
-          "published_at": "2027-01-01T05:41:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Des Moines Register"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - Democrat and Chronicle",
-          "t": "ZeroTrain.ai 引入人工智能新方式:编译模式取而代之 培训主题 - 民主与纪事",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPemJId2FkbjBTbnNsSzl4WnhodUN4QktfZjQwVk9XeDhxaFdncllSWlFacUlqcjdxd2RidWRBRUtSU2NDaXdNU3g5UGpFenI0UU41Zjd1amhwQVNNS0Vzd3BxblBHTmFqM2g2NTBkS2J2S1FhV2Itbm42MVQtQ0lVU2Q3QWM1R0RfVllWZDVQeTZkbGxlUHhBQmtUSjRyT3VpMlU5bkdtRGFYWVFUVnBTZl9OcFZLRjRtZG9BYm1paC1PTkt1MW5JQzMtdWZvY2x0bFpMbVJGNUpMRlFPeWNIaGxyaDhaaXVFWEtWR2VZV0tfRzBFUUhqeTNldWZ0WkE?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.democratandchronicle.com",
-          "published_at": "2027-01-01T05:39:02Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "Democrat and Chronicle"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - EIN News",
-          "t": "ZeroTrain.ai推出人工智能新方法:编译模型取而代之培训主题 - EIN新闻",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYmZlcGdTZEJERC1VdlJEUjdNQ2JnLUVGSzhqNVdJWHZ1ckRTRmdFNnBZLVExV3ppQUNQSFJXajlBTWpyUmo2WDRQa3loUkFFVWpUTno0cWVXRWJUd0hSY2JYNGtIS2YzWEhXYmxZNEpzclBmTXpuWWxuWTdLRklsc1JfSjNLUDV6Um9WMXJrTHhUblowa2NpVXNRV1ItY0FlaEloNlE4bC1hTlVOSTQtN0hyTjlidzR2NFZuNW8zOUhwQzExS0pjMWRNTnBJSXowcDFrMG83ZTNydWdBeW5HTWdB?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://tech.einnews.com",
-          "published_at": "2027-01-01T05:01:47Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "EIN News"
-        },
-        {
-          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - EIN Presswire",
-          "t": "ZeroTrain.ai 推出人工智能新方式:编译模型而不是培训主题 - EIN Presswire",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOEVfcjE1T0lJYWw4RUhNV3p0ZlM5bHhURTJWaGZETFZBbEF5bmEwa0NHWVdnc3drNk9MRGtoOTB0NENXZkc4ZGNGRXNJei02N1N5VnVoZi03VEZTZzJlMnh5eVFrMGplVmlNVEdFWjlGdGRNQWgzMVBCbkZlTzJFVy0tX0ZTOF9KMFhCZXBjZkMya0JZejFmWHBLWjh5TVJxN1Z4TFVGMVdNZW1uVjFVRERVTENoNE9wYnctSVR6YWdzRjlISy12aHVzcWtDR1Q3SFR4dFllLS16bVFWV2xOMmRBdm9pUzA?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://www.einpresswire.com",
-          "published_at": "2027-01-01T05:00:00Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "EIN Presswire"
-        }
-      ],
-      "id": "2027-01-01-66a230f0b118cefd9782",
-      "detail_path": "data/events/2027-01-01.json",
-      "first_seen_at": "2027-01-01T05:46:39Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
-      "first_published_at": "2027-01-01T05:00:00Z",
-      "latest_published_at": "2027-01-01T05:50:03Z",
-      "total_article_count": 14,
-      "total_source_count": 14,
-      "rank": 2
     },
     {
       "title": "2027元旦档票房破2亿！近20部影片集中上映→ - 中国网",
@@ -766,12 +558,12 @@
       "id": "2027-01-02-97f77930fe77af8439b0",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T23:31:33Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T12:57:11Z",
       "latest_published_at": "2027-01-02T03:00:07Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "Italy's INNOVATECH to Debut LUCE ROBOTICS Line With Robot Dog and AI Concierge at CES 2027 - The Clarion-Ledger",
@@ -898,25 +690,25 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
       "total_source_count": 8,
-      "rank": 4
+      "rank": 3
     },
     {
-      "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - ABC11 News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdF8zN0swU3UtaktQR2JCSWMzVkNpTXBkanBFREZ6dDJSQlJyNUkzSzgzS0tCQy1vMEhLeDQ0cWUzeGJGNzNRb3c2NVBXS09jazBzb1NuU0hHdVR3X3ZaRm45WEJvRjMwVm9tSnVoOG9BakNwb3ozOFM0cENHeVlXaUZMNE5aV3JMMmZjVmZPM3ZDcnFmUGxMQ0p6SHVtNHZOajZNY1NVN2JqcktxSEpJ?oc=5",
-      "summary": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states ABC11 News",
+      "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states - ABC7 Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdGxvN2p4QlZYY1NiNVdlYTN0bnJuSS1EQkViT29GRlh3TndZdGlVaHFBeFNxMlJtYTd0UGwyMG51ZjRtVUNMVTB5VTZvQjdRMnl1LU5xc3ppSnJyQkgyZU0yX0F5QW9VYlBjZXFLUHVGQXkzV2ZBR2R0TUpUc3U4X1ZJWkFCTjd2RFJCbFdoaDZnX3F5NVhBNU5XUGgxcmswblpqMVBnN2NrVWNrb0E?oc=5",
+      "summary": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states ABC7 Los Angeles",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "ABC11 News",
-      "publisher_url": "https://abc11.com",
+      "publisher": "ABC7 Los Angeles",
+      "publisher_url": "https://abc7.com",
       "country": "US",
-      "published_at": "2027-01-01T17:49:37Z",
+      "published_at": "2027-01-01T17:51:42Z",
       "lang": "en",
-      "t": "新AI护卫和宠物监护纠纷 在美国生效的新法列表 - ABC11新闻",
+      "t": "新AI护栏和宠物监护纠纷 在美国生效的新法列表 - ABC7洛杉矶",
       "source_count": 6,
       "article_count": 6,
       "sources": [
@@ -1004,12 +796,12 @@
       "id": "2027-01-02-c0df0a1485a8dcb0bdea",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T18:16:17Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T11:21:48Z",
       "latest_published_at": "2027-01-01T17:53:21Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "New York Enforces Landmark AI Law Requiring Report of Critical Safety Incidents within 72 hours - Sada Elbalad English",
@@ -1110,12 +902,12 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "美媒：美军正在为可能再袭古巴做准备 - ThePaper.cn",
@@ -1203,12 +995,12 @@
       "id": "2027-01-02-b491c49c5a8d48b30604",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T04:31:45Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T23:57:00Z",
       "latest_published_at": "2027-01-02T02:10:10Z",
       "total_article_count": 5,
       "total_source_count": 5,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "伊朗多地传出爆炸声 德黑兰防空系统启动 - 搜狐网",
@@ -1283,12 +1075,12 @@
       "id": "2027-01-02-4d8492cd1e2a11284944",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T01:31:36Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T23:06:48Z",
       "latest_published_at": "2027-01-01T23:13:41Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - WTVB",
@@ -1363,12 +1155,12 @@
       "id": "2027-01-02-a6a107dd402addfb484d",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T19:46:32Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T14:56:15Z",
       "latest_published_at": "2027-01-01T16:17:55Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡 - 南方网",
@@ -1430,12 +1222,12 @@
       "id": "2027-01-02-ce373ca9efec08e079b8",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T04:46:20Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-02T04:04:00Z",
       "latest_published_at": "2027-01-02T04:23:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "以军空袭加沙已致20人死亡，巴勒斯坦副总统发声谴责 - 搜狐网",
@@ -1497,12 +1289,12 @@
       "id": "2027-01-02-b13121255264fee4907b",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T02:46:20Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T18:37:25Z",
       "latest_published_at": "2027-01-01T23:07:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 10
     },
     {
       "title": "美国纽约曼哈顿一货车爆炸致8人受伤 - 中国新闻网",
@@ -1564,12 +1356,12 @@
       "id": "2027-01-02-904fc68820cde684600a",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T02:16:36Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T22:00:31Z",
       "latest_published_at": "2027-01-01T23:01:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 11
     },
     {
       "title": "Five states declare emergencies over growing AI-powered cyber threats - The Highland County Press",
@@ -1631,12 +1423,12 @@
       "id": "2027-01-02-30bfe015f819dc0ae9ad",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:46:10Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T16:32:00Z",
       "latest_published_at": "2027-01-01T19:46:52Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 12
     },
     {
       "title": "Incoming US House speaker Jeffries urges AI pause, FT reports - Reuters",
@@ -1698,17 +1490,17 @@
       "id": "2027-01-02-7246da24cb2f8959d8f8",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:46:10Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T18:34:00Z",
       "latest_published_at": "2027-01-01T18:34:52Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 13
     },
     {
       "title": "Google raises Pixel 11 prices by up to $350 - The Verge",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
-      "summary": "Google raises Pixel 11 prices by up to $350 The Verge Google Adds Massive Price Increases to Pixel 11 Pro Series Droid Life Google Pixel 11 series gets a price hike, making waiting a costly mistake How-To Geek Google hikes Pixel 11 prices in the US, UK, Germany, and Japan PhoneAr",
+      "summary": "Google raises Pixel 11 prices by up to $350 The Verge Google Adds Massive Price Increases to Pixel 11 Pro Series Droid Life Google hikes Pixel 11 prices in the US, UK, Germany, and Japan PhoneArena Google Pixel 11 series gets a price hike, making waiting a costly mistake How-To G",
       "source": "Google News 科技",
       "category": "科技",
       "publisher": "The Verge",
@@ -1765,79 +1557,12 @@
       "id": "2027-01-02-61e4a7957bc1c26a1917",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:16:11Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T16:49:00Z",
       "latest_published_at": "2027-01-01T18:03:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
-    },
-    {
-      "title": "明治神宮で倒木5人けが 強風が影響か - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xWnh0blJrMnpzUGRaZHFVNEtqZDRLcGZ1dVlNQXJMczU2VGZsdnRkbzJKWWNqajNJOEw2czd1NXRlMjVCRG1qX05Jdw?oc=5",
-      "summary": "明治神宮で倒木5人けが 強風が影響か 47NEWS 元日の明治神宮で強風による倒木 参道付近で5人けが、うち3人が病院搬送 全員命に別条なし 東京・渋谷区 Yahoo!ニュース 関東各地で強風被害相次ぐ 明治神宮で木が倒れ5人ケガ 群馬・高崎市では「鉄柱が倒れている」通報も（2027年1月1日掲載） 日テレNEWS NNN 東京 明治神宮で高さ約10メートルの真榊倒れる 男女5人けが 強風が原因か テレ朝NEWS 東京・渋谷の明治神宮で倒木 複数人けがか、命に別状なし 警察が初詣客を誘導し混乱なく 産経ニュース",
-      "source": "Google News 日本",
-      "category": "头条",
-      "publisher": "47NEWS",
-      "publisher_url": "https://www.47news.jp",
-      "country": "JP",
-      "published_at": "2027-01-01T12:19:00Z",
-      "lang": "ja",
-      "t": "五棵倒置的树在美治金吾是强风影响 - 47",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "47NEWS",
-        "NHKニュース",
-        "読売新聞"
-      ],
-      "articles": [
-        {
-          "title": "明治神宮で倒木5人けが 強風が影響か - 47NEWS",
-          "t": "五棵倒置的树在美治金吾是强风影响 - 47",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xWnh0blJrMnpzUGRaZHFVNEtqZDRLcGZ1dVlNQXJMczU2VGZsdnRkbzJKWWNqajNJOEw2czd1NXRlMjVCRG1qX05Jdw?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.47news.jp",
-          "published_at": "2027-01-01T12:19:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "47NEWS"
-        },
-        {
-          "title": "明治神宮の参道付近で倒木、男女５人が巻き込まれけが…強風の影響か - 読売新聞",
-          "t": "5名男女可能在美治津口主干道附近受到干扰.",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxM01ITG9QazR4NXFySUc2SHMxVE5kWFNPMi04a21laGZzZlllME9uN2g2RmlYbnk1MUpwTDFiYlV5d0k2dTRucllqdXhVRUxDMkpzeG9oeEc0UGRTbEE4TTlUNHhyWi1zRXg4czZuNnFkdw?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://www.yomiuri.co.jp",
-          "published_at": "2027-01-01T07:49:00Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "読売新聞"
-        },
-        {
-          "title": "明治神宮で倒木 複数人けが 強風影響か - NHKニュース",
-          "t": "(原始内容存档于2017-03-26). Tsuruki in Meiji Jingu 多人事影响强风-NHK新闻.",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DU0d4VUp0QlI0cUozaExjUThlaWJzMGlMeXRHbWdHeHFaakVTcHBGbkUwZXhjRDdtLWtuX3F2RkR1dzVNX016ajRtcDhDa29saHhIUzdPcVBsT0N2WG44?oc=5",
-          "source": "Google News 日本",
-          "publisher_url": "https://news.web.nhk",
-          "published_at": "2027-01-01T05:41:22Z",
-          "lang": "ja",
-          "country": "JP",
-          "category": "头条",
-          "publisher": "NHKニュース"
-        }
-      ],
-      "id": "2027-01-02-ef5653ebc1bb6a5fed7f",
-      "detail_path": "data/events/2027-01-02.json",
-      "first_seen_at": "2027-01-01T23:16:29Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
-      "first_published_at": "2027-01-01T05:41:22Z",
-      "latest_published_at": "2027-01-01T12:19:00Z",
-      "total_article_count": 3,
-      "total_source_count": 3,
-      "rank": 16
+      "rank": 14
     },
     {
       "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Yahoo Finance",
@@ -1899,12 +1624,12 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 17
+      "rank": 15
     },
     {
       "title": "冰雪赴新约 长春大冬会火炬传递启动 - 搜狐网",
@@ -2002,12 +1727,12 @@
       "id": "2027-01-01-0236f242ddc168d73c28",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T08:31:29Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T03:04:32Z",
       "latest_published_at": "2027-01-01T09:24:57Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 18
+      "rank": 16
     },
     {
       "title": "2027元旦当日票房破亿，《沙丘3》《复联5》领跑 - 凤凰网科技",
@@ -2069,12 +1794,12 @@
       "id": "2027-01-01-1245a240202a4f24545f",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T09:46:08Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-01T06:52:59Z",
       "latest_published_at": "2027-01-01T06:57:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 19
+      "rank": 17
     },
     {
       "title": "超341亿元 三个关键词看2026年中国电影市场 - 求是",
@@ -2123,9 +1848,117 @@
       "id": "2027-01-02-1cd34869bab923d567e7",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T04:46:20Z",
-      "last_ranked_at": "2027-01-02T05:31:30Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
       "first_published_at": "2027-01-02T01:44:09Z",
       "latest_published_at": "2027-01-02T03:55:29Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 18
+    },
+    {
+      "title": "皇居で新年一般参賀 陛下のお言葉 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sV0R4WEpwSi1QZjhsdWpyNzc5Y0RXb0RPdlhYQ2RoNXBHSUNENklqdUFERUtkMlZxaGM1ZzBUSlVhT2kzRFZfYXlkX3hJckdv?oc=5",
+      "summary": "皇居で新年一般参賀 陛下のお言葉 Yahoo!ニュース Google ニュースで見出しと意見をもっと見る",
+      "source": "Google News 日本",
+      "category": "头条",
+      "publisher": "Yahoo!ニュース",
+      "publisher_url": "https://news.yahoo.co.jp",
+      "country": "JP",
+      "published_at": "2027-01-02T03:46:53Z",
+      "lang": "ja",
+      "t": "皇宫元旦-雅虎!新闻.",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "NHKニュース",
+        "Yahoo!ニュース"
+      ],
+      "articles": [
+        {
+          "title": "皇居で新年一般参賀 陛下のお言葉 - Yahoo!ニュース",
+          "t": "皇宫元旦-雅虎!新闻.",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sV0R4WEpwSi1QZjhsdWpyNzc5Y0RXb0RPdlhYQ2RoNXBHSUNENklqdUFERUtkMlZxaGM1ZzBUSlVhT2kzRFZfYXlkX3hJckdv?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://news.yahoo.co.jp",
+          "published_at": "2027-01-02T03:46:53Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "Yahoo!ニュース"
+        },
+        {
+          "title": "皇居で新年一般参賀 - NHKニュース",
+          "t": "皇宫元旦-NHK新闻",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IZXJqX1JmeDNjNkp4dlF2NkM0aUxYeFlNYldFaVV0c1B4aHR4NkxZQnlHajF4cHZBRzYzYldldmFNZ0NHcGs4cUY3WFJQZFlBUzhESlBpdjV6XzlidDlV?oc=5",
+          "source": "Google News 日本",
+          "publisher_url": "https://news.web.nhk",
+          "published_at": "2027-01-02T02:58:00Z",
+          "lang": "ja",
+          "country": "JP",
+          "category": "头条",
+          "publisher": "NHKニュース"
+        }
+      ],
+      "id": "2027-01-02-6c340d5adbc1557391c2",
+      "detail_path": "data/events/2027-01-02.json",
+      "first_seen_at": "2027-01-02T05:46:19Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
+      "first_published_at": "2027-01-02T02:58:00Z",
+      "latest_published_at": "2027-01-02T03:46:53Z",
+      "total_article_count": 2,
+      "total_source_count": 2,
+      "rank": 19
+    },
+    {
+      "title": "AI Q&A Part 3 | Artificial intelligence, science, robots and the economy - The Tribune-Democrat",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVFFIRFBKVVg2TnF2VEQ0bWRVdS1YSUtka2tHd21JTy01RGUzTjZqZkt4RDhMNzBNVnNGOU1ZRU02ak01WjM0d2x0ZlFzcUNvMDJzV1NlaDBSRnIwdm9sSk1WQkg2cjc3RkFBODU5QUdGZWswbEk5enlzOEdyaUI5b0hRY19VRnNaUUhZSnRzVHI4QmhIS21iUHlLbFdEN3Q2NGctVVVTcktBT1V1SUZtWVZwSHZ3UlBQRlNTNElDYloyeHhUYkxDcGNNcG1TWlJjZ3l2enFwdU1aMVNKdnRMZw?oc=5",
+      "summary": "AI Q&A Part 3 | Artificial intelligence, science, robots and the economy The Tribune-Democrat",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "The Tribune-Democrat",
+      "publisher_url": "https://www.tribdem.com",
+      "country": "US",
+      "published_at": "2027-01-02T03:45:00Z",
+      "lang": "en",
+      "t": "人工智能、科学、机器人和经济 - 论坛报 - 民主党",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "The Register-Herald",
+        "The Tribune-Democrat"
+      ],
+      "articles": [
+        {
+          "title": "AI Q&A Part 3 | Artificial intelligence, science, robots and the economy - The Tribune-Democrat",
+          "t": "人工智能、科学、机器人和经济 - 论坛报 - 民主党",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVFFIRFBKVVg2TnF2VEQ0bWRVdS1YSUtka2tHd21JTy01RGUzTjZqZkt4RDhMNzBNVnNGOU1ZRU02ak01WjM0d2x0ZlFzcUNvMDJzV1NlaDBSRnIwdm9sSk1WQkg2cjc3RkFBODU5QUdGZWswbEk5enlzOEdyaUI5b0hRY19VRnNaUUhZSnRzVHI4QmhIS21iUHlLbFdEN3Q2NGctVVVTcktBT1V1SUZtWVZwSHZ3UlBQRlNTNElDYloyeHhUYkxDcGNNcG1TWlJjZ3l2enFwdU1aMVNKdnRMZw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.tribdem.com",
+          "published_at": "2027-01-02T03:45:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Tribune-Democrat"
+        },
+        {
+          "title": "Artificial intelligence, science, robots and the economy - The Register-Herald",
+          "t": "人工智能、科学、机器人和经济-登记册-赫拉尔德",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTkJNSVhVcDRwcGc4RXpTeGh5YUgzZ1d1eFg5dWZ6Zml1bG1WdUk2WU16Vm5BVDM4SXNIUkRaVC1WUXN6M0ktNGFVdDNwZ1F6SjhlQWt2N2pGY1Fua29jeGM0TEw4SmFwWjFDUUh3RFh4WUNRVmtMaWpVb3J1czJROFF2SWFyWnJNbmIySlphcHV2cHlqcHEtaVRoeE5XaEVvLWNOZlhsNWd6ZDUzOGJnV2JXZ2VCWmJkV0FFd2Z2NU1lRVhTS3FmZkZ0bHRzMkZWWW5uRTRuQ050ZFZYTm5Sb2w1UkFIU1MwS0E?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.register-herald.com",
+          "published_at": "2027-01-01T22:30:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Register-Herald"
+        }
+      ],
+      "id": "2027-01-02-99a77d7237a81670e715",
+      "detail_path": "data/events/2027-01-02.json",
+      "first_seen_at": "2027-01-02T04:31:45Z",
+      "last_ranked_at": "2027-01-02T05:46:19Z",
+      "first_published_at": "2027-01-01T22:30:00Z",
+      "latest_published_at": "2027-01-02T03:45:00Z",
       "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
