@@ -62,12 +62,12 @@
       "id": "2027-01-03-c4d06b9a5c0b310f7d50",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T16:46:21Z",
-      "last_ranked_at": "2027-01-02T18:31:23Z",
+      "last_ranked_at": "2027-01-02T18:46:15Z",
       "first_published_at": "2027-01-02T13:46:56Z",
       "latest_published_at": "2027-01-02T15:31:46Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     "2027-01-03-8492f3ca3a974cc4a801": {
       "title": "Laws take effect in Colorado on AI, healthcare, safety - WFMZ.com",
@@ -129,13 +129,80 @@
       "id": "2027-01-03-8492f3ca3a974cc4a801",
       "detail_path": "data/events/2027-01-03.json",
       "first_seen_at": "2027-01-02T18:31:23Z",
-      "last_ranked_at": "2027-01-02T18:31:23Z",
+      "last_ranked_at": "2027-01-02T18:46:15Z",
       "first_published_at": "2027-01-02T15:00:00Z",
       "latest_published_at": "2027-01-02T15:00:00Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
+    },
+    "2027-01-03-d0ea7f801520d713973e": {
+      "title": "Jeff Bezos Predicts Three-Day Workweek Thanks To AI - iHeart",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWFgyWWFnSXcyLTlxZUwzMUxVN3BjdkpCNk00cjJHU0NEczQ3M0ppMEtiR0NtY2ZVWXFaU29PTzVsOXVtQUFqTDdNc2tNU0dlbTZQTndHSEYxUkltdWdSN3pJN3BXeFk5UWtrckhJVGVUbzZwOWFfTUxsUzh2eEZlRGRYSmxKZUNDQmVzbEVnUnc3cmJORkI4S2pB0gGiAUFVX3lxTE1GWDM2bGg0OTNuREV6a1BoeXZWSDBBbGJZeC1BNUQ3TXRpTldvZmt3WV9ETGN5eGVEZlFETktGSlJSdkZ1SEVGRHg4RWJyRGhuNVI4X2hacUE2SUtiM2JEVHJVZ3RYUlptd3NSVjR0dVEyakRiQTNuNkNTb2hnUlhhaVoxaWNFQWwwdE5ORnoxV2dDalNTVk5nTDNCX1d6TnE0Zw?oc=5",
+      "summary": "Jeff Bezos Predicts Three-Day Workweek Thanks To AI iHeart",
+      "source": "Google News AI",
+      "category": "人工智能",
+      "publisher": "iHeart",
+      "publisher_url": "https://www.iheart.com",
+      "country": "US",
+      "published_at": "2027-01-02T17:15:34Z",
+      "lang": "en",
+      "t": "Jeff Bezos 预测3天工作周感谢AI - iHeart",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "iHeart",
+        "KFBK News Radio",
+        "KFI AM 640"
+      ],
+      "articles": [
+        {
+          "title": "Jeff Bezos Predicts Three-Day Workweek Thanks To AI - iHeart",
+          "t": "Jeff Bezos 预测3天工作周感谢AI - iHeart",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWFgyWWFnSXcyLTlxZUwzMUxVN3BjdkpCNk00cjJHU0NEczQ3M0ppMEtiR0NtY2ZVWXFaU29PTzVsOXVtQUFqTDdNc2tNU0dlbTZQTndHSEYxUkltdWdSN3pJN3BXeFk5UWtrckhJVGVUbzZwOWFfTUxsUzh2eEZlRGRYSmxKZUNDQmVzbEVnUnc3cmJORkI4S2pB0gGiAUFVX3lxTE1GWDM2bGg0OTNuREV6a1BoeXZWSDBBbGJZeC1BNUQ3TXRpTldvZmt3WV9ETGN5eGVEZlFETktGSlJSdkZ1SEVGRHg4RWJyRGhuNVI4X2hacUE2SUtiM2JEVHJVZ3RYUlptd3NSVjR0dVEyakRiQTNuNkNTb2hnUlhhaVoxaWNFQWwwdE5ORnoxV2dDalNTVk5nTDNCX1d6TnE0Zw?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://www.iheart.com",
+          "published_at": "2027-01-02T17:15:34Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "iHeart"
+        },
+        {
+          "title": "Jeff Bezos Predicts Three-Day Workweek Thanks To AI - KFBK News Radio",
+          "t": "Jeff Bezos 预测3天工作周感谢AI - KFBK新闻电台",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3l2MkhzZFhCcDI1WGM5OE1SNmdta3VYZWJibk5INS1mc3dCQmxPVjhwX0IyYnlyRDdlejgtaVgtNDB0VmtpZ0FUQ2J4NHRxeTd0N2NVVHdpc1dwNzh6Nk1BekFsUTNNOXpQa1VrU05PSVRMbTVGMS1CWVotTzVWc2lnSVdiT1ZSX1FBeU5fMEttN0ZJdGZFUV90NA?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kfbk.iheart.com",
+          "published_at": "2027-01-02T17:09:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KFBK News Radio"
+        },
+        {
+          "title": "Jeff Bezos Predicts Three-Day Workweek Thanks To AI - KFI AM 640",
+          "t": "Jeff Bezos 预测3天工作周 感谢AI - KFI AM 640",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWY3ZDd3QmRlMV9kY3BORGZWMUtzdlVRdEtlekhsVTNfTy1TVktsYlV0cTFoSkZXRWtyc3VwNFFhdGptRjJGNU9EZzFGeVZfc2JsSEhoR0NTMUpGR2FHTnd5RUh3TEFaWGVwUm5GMmpOc2xsZTVjSDEwWjd3RDN2bG9ybVF5bUZKV2RDeExJZFM4SGJ5R0hVQ2F2ZWpKdGZD?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kfiam640.iheart.com",
+          "published_at": "2027-01-02T17:09:00Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "KFI AM 640"
+        }
+      ],
+      "id": "2027-01-03-d0ea7f801520d713973e",
+      "detail_path": "data/events/2027-01-03.json",
+      "first_seen_at": "2027-01-02T18:46:15Z",
+      "last_ranked_at": "2027-01-02T18:46:15Z",
+      "first_published_at": "2027-01-02T17:09:00Z",
+      "latest_published_at": "2027-01-02T17:15:34Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 11
     }
   },
-  "updated_at": "2027-01-02T18:31:23Z"
+  "updated_at": "2027-01-02T18:46:15Z"
 }
