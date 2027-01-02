@@ -2265,36 +2265,20 @@
       "published_at": "2027-01-01T22:45:00Z",
       "lang": "en",
       "t": "中国呼吁严格控制AI,遏制新法律草案中的\"极端风险\"-弗雷德里克新闻-邮报.",
-      "source_count": 28,
-      "article_count": 28,
+      "source_count": 12,
+      "article_count": 12,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
-        "Associated Press",
-        "Audacy",
-        "Bozeman Daily Chronicle",
         "ET Enterprise AI",
         "FourStatesHomepage.com",
         "FOX8 WGHP",
-        "Greenwich Time",
         "Indiana Gazette Online",
         "Japan Today",
-        "KLFY.com",
         "KVUE",
-        "KXAN Austin",
         "Los Angeles Times",
-        "News-Press NOW",
-        "Oskaloosa Herald",
-        "PIX11",
-        "RiverBender.com",
-        "Springfield News-Sun",
-        "Texomashomepage.com",
         "The Economic Times",
         "The Frederick News-Post",
-        "The Herald Journal",
         "The Hill",
-        "The Killeen Daily Herald",
-        "The Seattle Times",
-        "Times Argus",
         "WBTW"
       ],
       "articles": [
@@ -2674,7 +2658,7 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
       "total_article_count": 31,
@@ -2844,12 +2828,12 @@
       "id": "2027-01-01-0236f242ddc168d73c28",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T08:31:29Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T03:04:32Z",
       "latest_published_at": "2027-01-01T09:24:57Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 16
+      "rank": 17
     },
     "2027-01-01-1245a240202a4f24545f": {
       "title": "2027元旦当日票房破亿，《沙丘3》《复联5》领跑 - 凤凰网科技",
@@ -3112,12 +3096,12 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     "2027-01-01-eeb771b9508f82bb7c85": {
       "title": "New York Enforces Landmark AI Law Requiring Report of Critical Safety Incidents within 72 hours - Sada Elbalad English",
@@ -3218,12 +3202,12 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 5
+      "rank": 6
     },
     "2027-01-01-e8ed9d16d5ccc2d528d2": {
       "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表 - 中国新闻网",
@@ -3552,7 +3536,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -3560,5 +3544,5 @@
       "rank": 3
     }
   },
-  "updated_at": "2027-01-02T07:01:38Z"
+  "updated_at": "2027-01-02T07:16:12Z"
 }

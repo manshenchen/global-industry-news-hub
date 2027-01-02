@@ -168,12 +168,12 @@
       "id": "2027-01-02-c0df0a1485a8dcb0bdea",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T18:16:17Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T11:21:48Z",
       "latest_published_at": "2027-01-01T17:53:21Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 4
+      "rank": 5
     },
     "2027-01-02-18b9a2978177edd533a2": {
       "title": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks - Gizmodo",
@@ -243,17 +243,17 @@
       "rank": 15
     },
     "2027-01-02-a6a107dd402addfb484d": {
-      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - WTVB",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbmdCbUZ0NHlFbXR5NW5OcVZVTk1CMExMdGV6Q0NRcjI2c1c3b2Y0QUhYVkdJelVKbjZRa0kwSzA5UkpnOER2Z0ZMeGgxMXVQLUZVNGl2RmZVelp0Y2hzZ0Z4NHBNRGt6MkhzZk9BV2xucXhTcDdrT0xUejdpcTlfel8yTWpDaXAxSFo1RTFJQzd6M3NjY1RiMkk0WVlaa2lNLXE4cy13?oc=5",
-      "summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack WTVB",
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - The Mighty 790 KFGO",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXRFRXhNaGpwYzltMnBXV1hqbGNDMTM0UUYzWDNJT0dSOHBkQzZsTVRuWFBZcXVHNllfRjBJd05UR0o3TS1qdDhfSEx1OUFaY0dsaW9taEZleGstTUNaekJNUVJVN21KcEFzSHR5UUtnV1I5UWtkbEtjdGZqaWFKQU1VTVBoQWQzTmZBNVVna3NRbzdUdUphVVFuYjJYeHBNaG9v?oc=5",
+      "summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack The Mighty 790 KFGO",
       "source": "Google News AI",
       "category": "人工智能",
-      "publisher": "WTVB",
-      "publisher_url": "https://wtvbam.com",
+      "publisher": "The Mighty 790 KFGO",
+      "publisher_url": "https://kfgo.com",
       "country": "US",
-      "published_at": "2027-01-01T16:17:55Z",
+      "published_at": "2027-01-01T19:37:55Z",
       "lang": "en",
-      "t": "意大利通用A2A称在AI辅助网络攻击中窃取客户数据-WTVB",
+      "t": "意大利通用A2A称在AI协助的网络攻击中窃取客户数据 - 威力790 KFGO",
       "source_count": 4,
       "article_count": 4,
       "sources": [
@@ -263,6 +263,18 @@
         "WTVB"
       ],
       "articles": [
+        {
+          "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - The Mighty 790 KFGO",
+          "t": "意大利通用A2A称在AI协助的网络攻击中窃取客户数据 - 威力790 KFGO",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXRFRXhNaGpwYzltMnBXV1hqbGNDMTM0UUYzWDNJT0dSOHBkQzZsTVRuWFBZcXVHNllfRjBJd05UR0o3TS1qdDhfSEx1OUFaY0dsaW9taEZleGstTUNaekJNUVJVN21KcEFzSHR5UUtnV1I5UWtkbEtjdGZqaWFKQU1VTVBoQWQzTmZBNVVna3NRbzdUdUphVVFuYjJYeHBNaG9v?oc=5",
+          "source": "Google News AI",
+          "publisher_url": "https://kfgo.com",
+          "published_at": "2027-01-01T19:37:55Z",
+          "lang": "en",
+          "country": "US",
+          "category": "人工智能",
+          "publisher": "The Mighty 790 KFGO"
+        },
         {
           "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - WTVB",
           "t": "意大利通用A2A称在AI辅助网络攻击中窃取客户数据-WTVB",
@@ -288,18 +300,6 @@
           "publisher": "SRN News"
         },
         {
-          "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - The Mighty 790 KFGO",
-          "t": "意大利通用A2A称在AI协助的网络攻击中窃取客户数据 - 威力790 KFGO",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXRFRXhNaGpwYzltMnBXV1hqbGNDMTM0UUYzWDNJT0dSOHBkQzZsTVRuWFBZcXVHNllfRjBJd05UR0o3TS1qdDhfSEx1OUFaY0dsaW9taEZleGstTUNaekJNUVJVN21KcEFzSHR5UUtnV1I5UWtkbEtjdGZqaWFKQU1VTVBoQWQzTmZBNVVna3NRbzdUdUphVVFuYjJYeHBNaG9v?oc=5",
-          "source": "Google News AI",
-          "publisher_url": "https://kfgo.com",
-          "published_at": "2027-01-01T15:08:28Z",
-          "lang": "en",
-          "country": "US",
-          "category": "人工智能",
-          "publisher": "The Mighty 790 KFGO"
-        },
-        {
           "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters",
           "t": "意大利通用A2A称AI协助网络攻击中客户数据被窃取-路透社.",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
@@ -315,9 +315,9 @@
       "id": "2027-01-02-a6a107dd402addfb484d",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T19:46:32Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T14:56:15Z",
-      "latest_published_at": "2027-01-01T16:17:55Z",
+      "latest_published_at": "2027-01-01T19:37:55Z",
       "total_article_count": 4,
       "total_source_count": 4,
       "rank": 8
@@ -392,7 +392,7 @@
     "2027-01-02-61e4a7957bc1c26a1917": {
       "title": "Google raises Pixel 11 prices by up to $350 - The Verge",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
-      "summary": "Google raises Pixel 11 prices by up to $350 The Verge Google Pixel 11 series gets a price hike, making waiting a costly mistake How-To Geek Pixel 11 Pro gets pricier in the US, UK, Germany and Japan Gizmochina Google Adds Massive Price Increases to Pixel 11 Pro Series Droid Life ",
+      "summary": "Google raises Pixel 11 prices by up to $350 The Verge Google Adds Massive Price Increases to Pixel 11 Pro Series Droid Life Google hikes Pixel 11 prices in the US, UK, Germany, and Japan PhoneArena Google Pixel 11 series gets a price hike, making waiting a costly mistake How-To G",
       "source": "Google News 科技",
       "category": "科技",
       "publisher": "The Verge",
@@ -449,12 +449,12 @@
       "id": "2027-01-02-61e4a7957bc1c26a1917",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:16:11Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T16:49:00Z",
       "latest_published_at": "2027-01-01T18:03:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     "2027-01-02-288a21191397b4c857b5": {
       "title": "Sternschnuppen-Strom der Quadrantiden zum Start ins Jahr - Zeitungsverlag Waiblingen",
@@ -596,12 +596,12 @@
       "id": "2027-01-02-30bfe015f819dc0ae9ad",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:46:10Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T16:32:00Z",
       "latest_published_at": "2027-01-01T19:46:52Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     "2027-01-02-7246da24cb2f8959d8f8": {
       "title": "Incoming US House speaker Jeffries urges AI pause, FT reports - Reuters",
@@ -663,12 +663,12 @@
       "id": "2027-01-02-7246da24cb2f8959d8f8",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:46:10Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T18:34:00Z",
       "latest_published_at": "2027-01-01T18:34:52Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     "2027-01-02-4d51760d94043fec1a7c": {
       "title": "长三角铁路元旦当天预计发送旅客360万人次，创历年来新高 - 上观",
@@ -928,7 +928,7 @@
       "id": "2027-01-02-97f77930fe77af8439b0",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T23:31:33Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T12:57:11Z",
       "latest_published_at": "2027-01-02T03:00:07Z",
       "total_article_count": 8,
@@ -1008,7 +1008,7 @@
       "id": "2027-01-02-4d8492cd1e2a11284944",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T01:31:36Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T23:06:48Z",
       "latest_published_at": "2027-01-01T23:13:41Z",
       "total_article_count": 4,
@@ -1075,12 +1075,12 @@
       "id": "2027-01-02-904fc68820cde684600a",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T02:16:36Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T22:00:31Z",
       "latest_published_at": "2027-01-01T23:01:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     "2027-01-02-aeaabeea638a8847a996": {
       "title": "What we know about US and Israel's latest strikes on Iran",
@@ -1153,12 +1153,12 @@
       "id": "2027-01-02-aeaabeea638a8847a996",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T02:31:48Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T23:42:40Z",
       "latest_published_at": "2027-01-02T06:21:36Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 17
+      "rank": 19
     },
     "2027-01-02-b13121255264fee4907b": {
       "title": "以军空袭加沙已致20人死亡，巴勒斯坦副总统发声谴责 - 搜狐网",
@@ -1220,12 +1220,12 @@
       "id": "2027-01-02-b13121255264fee4907b",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T02:46:20Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T18:37:25Z",
       "latest_published_at": "2027-01-01T23:07:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     "2027-01-02-514045535ce78216a282": {
       "title": "第四次全国农业普查现场登记工作全面展开 - 搜狐网",
@@ -1359,11 +1359,12 @@
       "published_at": "2027-01-02T02:10:10Z",
       "lang": "zh",
       "t": "",
-      "source_count": 5,
-      "article_count": 5,
+      "source_count": 6,
+      "article_count": 6,
       "sources": [
         "ThePaper.cn",
         "上观",
+        "中国金融信息网",
         "人民网",
         "新华网",
         "新华网客户端"
@@ -1380,6 +1381,18 @@
           "country": "CN",
           "category": "头条",
           "publisher": "ThePaper.cn"
+        },
+        {
+          "title": "【环球财经】美媒：美军正在为可能再袭古巴做准备- 中国金融信息网 - 中国金融信息网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wdkFlRS10c1ViVk9GWUJfMXhPYkZDVnNmY3YxdXNzTnJQRV9CbHZlY29IaW9iU09vM2U3Yk9nQ3RnbFN0dHdiSjBMdTYwWTBMd0toUnVPSkhzWkdwMnA3RC1nWnJVQlE?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://m.cnfin.com",
+          "published_at": "2027-01-02T00:55:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国金融信息网"
         },
         {
           "title": "美媒：美军正在为可能再袭古巴做准备 - 新华网客户端",
@@ -1433,12 +1446,12 @@
       "id": "2027-01-02-b491c49c5a8d48b30604",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T04:31:45Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-01T23:57:00Z",
       "latest_published_at": "2027-01-02T02:10:10Z",
-      "total_article_count": 5,
-      "total_source_count": 5,
-      "rank": 6
+      "total_article_count": 6,
+      "total_source_count": 6,
+      "rank": 4
     },
     "2027-01-02-99a77d7237a81670e715": {
       "title": "AI Q&A Part 3 | Artificial intelligence, science, robots and the economy - The Tribune-Democrat",
@@ -1554,12 +1567,12 @@
       "id": "2027-01-02-ce373ca9efec08e079b8",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T04:46:20Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
       "first_published_at": "2027-01-02T04:04:00Z",
       "latest_published_at": "2027-01-02T04:23:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     "2027-01-02-1cd34869bab923d567e7": {
       "title": "超341亿元 三个关键词看2026年中国电影市场 - 求是",
@@ -1865,10 +1878,10 @@
         {
           "title": "美媒称特朗普视重启伊朗战事为“最后一击” - 新华网",
           "t": "",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41ZzNXbmNaWWhrNXRWS2xpbnNZb3NETWlKMnZVSGdQejJUZE9ZMmFacktzT1VWeWNXaHdaRUxBajlHTUNsXzgxWFhpMVhpQnplZ0dMN3RXNkljZExTSzFjZVRnazhNUmNDN2RfaDVDZlp2WTBreUJIVmxSZ1NXUms?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fdTFkQm1JM2RRUWtlZzBDLXo3bU9kdWE3OEl4WlN2d2RHVDNkaFhvTEwtLVZaWlQzUEdJd3pFWHY3eWFVZmZFYW1jSTUyYXl3UFJITlRhUlVEMFotOVpZQzJ3Y1cwOXI1Y2pBVUFESE5QYmlCV0NEb1VGcTZSZw?oc=5",
           "source": "Google News 中文",
-          "publisher_url": "https://www.xinhuanet.com",
-          "published_at": "2027-01-02T06:05:04Z",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2027-01-02T06:05:05Z",
           "lang": "zh",
           "country": "CN",
           "category": "头条",
@@ -1878,12 +1891,12 @@
       "id": "2027-01-02-7542ff76b141bd83ecad",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T07:01:38Z",
-      "last_ranked_at": "2027-01-02T07:01:38Z",
-      "first_published_at": "2027-01-02T06:05:04Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "first_published_at": "2027-01-02T06:05:05Z",
       "latest_published_at": "2027-01-02T06:11:10Z",
       "total_article_count": 2,
       "total_source_count": 2,
-      "rank": 19
+      "rank": 20
     },
     "2027-01-02-e9280b58161bd7c70e06": {
       "title": "伊朗革命卫队：禁止油轮停靠海湾和阿曼湾港口 - 京报网",
@@ -1938,7 +1951,140 @@
       "total_article_count": 2,
       "total_source_count": 2,
       "rank": 20
+    },
+    "2027-01-02-291796b039d230b87b08": {
+      "title": "一见·平陆运河，新年贺词为何提到这项工程 - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtUm9PVlVfQU0tb0dCQzgybDJFSmUyZ3F4QlIxd1RIUFpnV19SVS1UOXFnSjlqbWRHVnlGYVVhaXl4VUpJQ2g5NFNkMjlYVW1FcGxubXZXRnF6UmFqcFduaFJFMzhhRmZR?oc=5",
+      "summary": "一见·平陆运河，新年贺词为何提到这项工程 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2027-01-02T04:25:37Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "人民网",
+        "南方网"
+      ],
+      "articles": [
+        {
+          "title": "一见·平陆运河，新年贺词为何提到这项工程 - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtUm9PVlVfQU0tb0dCQzgybDJFSmUyZ3F4QlIxd1RIUFpnV19SVS1UOXFnSjlqbWRHVnlGYVVhaXl4VUpJQ2g5NFNkMjlYVW1FcGxubXZXRnF6UmFqcFduaFJFMzhhRmZR?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2027-01-02T04:25:37Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "一见·平陆运河，新年贺词为何提到这项工程 - 南方网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KVUV5NHkzMTB4WUpQSkkwVEhzRk5hMjUtRmVvcjlCUGpSZEVTSjZENmE1aEZwOFNScnR0ZTlORTBiT3drbGowRVhtWFJFYXZMNFFMeTlkcXpQZUpEUS1RcUZaYzRtMHM?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.southcn.com",
+          "published_at": "2027-01-02T01:58:20Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "南方网"
+        },
+        {
+          "title": "一见·平陆运河，新年贺词为何提到这项工程 - 人民网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZZXk4VVBaaWpGQy1HSExNQW1CWTRZemRQdmlrbGpfeVc2VUpNS1cxYldRbHVOQ2NjN3p4SFlHaEp5ODhUaWRTMGYxQVpFc1dBRFNHQ09SRFBsWjFUTzltVDVsR3hzTGpYMldkcnQxYWpwZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://politics.people.com.cn",
+          "published_at": "2027-01-02T01:47:00Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "人民网"
+        }
+      ],
+      "id": "2027-01-02-291796b039d230b87b08",
+      "detail_path": "data/events/2027-01-02.json",
+      "first_seen_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "first_published_at": "2027-01-02T01:47:00Z",
+      "latest_published_at": "2027-01-02T04:25:37Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 9
+    },
+    "2027-01-02-db34e485fcb074fcf713": {
+      "title": "连跌四天后 国内品牌金饰克价全线上涨 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VEwyRy1hWG5rTkxzNzY0Q05EVWRUUTl2Nm02NDJ0bFFiblVtWkd3UW9zU1VwVGdwMDZSNEJ6VGlLYmp1SFNsdWpYVHVWZkpCdFZNaDE3cXRQbUZrc01HSGlxSjd2UQ?oc=5",
+      "summary": "连跌四天后 国内品牌金饰克价全线上涨 东方财富 2027年1月1日国内品牌金饰克价集体上调，机构预测贵金属市场迎来修复窗口 新浪财经 金价大跌后，黄金珠宝店为何还在补库存 同花顺财经 最新 | 一夜之间，全线上涨！ ThePaper.cn 金价回落实物买家为何进场 节前购金需求回暖 中华网",
+      "source": "Google News 财经",
+      "category": "财经",
+      "publisher": "东方财富",
+      "publisher_url": "https://finance.eastmoney.com",
+      "country": "CN",
+      "published_at": "2027-01-02T05:54:57Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "东方财富",
+        "凤凰网"
+      ],
+      "articles": [
+        {
+          "title": "连跌四天后 国内品牌金饰克价全线上涨 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52VEwyRy1hWG5rTkxzNzY0Q05EVWRUUTl2Nm02NDJ0bFFiblVtWkd3UW9zU1VwVGdwMDZSNEJ6VGlLYmp1SFNsdWpYVHVWZkpCdFZNaDE3cXRQbUZrc01HSGlxSjd2UQ?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2027-01-02T05:54:57Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "国内品牌金饰克价全线上涨 - 东方财富",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LR2dKRGFvT3pOa2QyVWhpbU9RYW1mRmhSNXBmd19LWmpuZ0ZWUFd0Qnk5OFBaci1WYlVLMlA2anpJdnJ1OWgtLTJfdnhQU1FIR2NUOVA1em5pdDhNUWFDQ3VDcjBvZw?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://finance.eastmoney.com",
+          "published_at": "2027-01-01T10:04:08Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "东方财富"
+        },
+        {
+          "title": "连跌四天后，国内品牌金饰克价全线上涨 - 凤凰网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wdHhmbTJuOFk4STlNdnVQYThHelpKLWZNZGlQZWY1aWhPNDdEMERDcUE4aHFZWjJxaFJObFFmZ3diVUNtN2VqWnJNQ3U?oc=5",
+          "source": "Google News 财经",
+          "publisher_url": "https://news.ifeng.com",
+          "published_at": "2027-01-01T09:07:22Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "财经",
+          "publisher": "凤凰网"
+        }
+      ],
+      "id": "2027-01-02-db34e485fcb074fcf713",
+      "detail_path": "data/events/2027-01-02.json",
+      "first_seen_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "first_published_at": "2027-01-01T09:07:22Z",
+      "latest_published_at": "2027-01-02T05:54:57Z",
+      "total_article_count": 3,
+      "total_source_count": 2,
+      "rank": 18
     }
   },
-  "updated_at": "2027-01-02T07:01:38Z"
+  "updated_at": "2027-01-02T07:16:12Z"
 }
