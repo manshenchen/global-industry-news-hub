@@ -2665,7 +2665,7 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T11:01:29Z",
+      "last_ranked_at": "2027-01-02T11:16:11Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
       "total_article_count": 32,
@@ -3122,15 +3122,13 @@
       "published_at": "2027-01-01T16:30:58Z",
       "lang": "en",
       "t": "纽约州执法局 AI法律要求 报告重大安全事件 在72小时内 - Sada Elbalad英语",
-      "source_count": 6,
-      "article_count": 6,
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Reuters",
         "Sada Elbalad English",
-        "The Economic Times",
         "The Mighty 790 KFGO",
-        "The State",
-        "Wichita Eagle"
+        "The State"
       ],
       "articles": [
         {
@@ -3209,12 +3207,12 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-02T11:01:29Z",
+      "last_ranked_at": "2027-01-02T11:16:11Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
       "total_source_count": 6,
-      "rank": 6
+      "rank": 10
     },
     "2027-01-01-e8ed9d16d5ccc2d528d2": {
       "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表 - 中国新闻网",
@@ -3543,7 +3541,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T11:01:29Z",
+      "last_ranked_at": "2027-01-02T11:16:11Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -3551,5 +3549,5 @@
       "rank": 2
     }
   },
-  "updated_at": "2027-01-02T11:01:29Z"
+  "updated_at": "2027-01-02T11:16:11Z"
 }
