@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:16:12Z",
+  "updated_at": "2027-01-02T07:31:25Z",
   "window_hours": 24,
   "method": "本站 RSS 新闻源最近 24 小时报道，按相似原标题及已有译文自动聚合；依次按独立媒体数、去重报道数、最新发布时间排名。仅代表已收录来源的报道热度，不是全网搜索榜；自动聚合可能有遗漏或误差。",
   "items": [
@@ -15,8 +15,8 @@
       "published_at": "2027-01-01T22:45:00Z",
       "lang": "en",
       "t": "中国呼吁严格控制AI,遏制新法律草案中的\"极端风险\"-弗雷德里克新闻-邮报.",
-      "source_count": 12,
-      "article_count": 12,
+      "source_count": 11,
+      "article_count": 11,
       "sources": [
         "ABC News - Breaking News, Latest News and Videos",
         "ET Enterprise AI",
@@ -24,7 +24,6 @@
         "FOX8 WGHP",
         "Indiana Gazette Online",
         "Japan Today",
-        "KVUE",
         "Los Angeles Times",
         "The Economic Times",
         "The Frederick News-Post",
@@ -408,7 +407,7 @@
       "id": "2027-01-01-dcfc3c4a6013096bc3f0",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T07:31:15Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T06:21:04Z",
       "latest_published_at": "2027-01-01T22:45:00Z",
       "total_article_count": 31,
@@ -540,7 +539,7 @@
       "id": "2027-01-02-97f77930fe77af8439b0",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T23:31:33Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T12:57:11Z",
       "latest_published_at": "2027-01-02T03:00:07Z",
       "total_article_count": 8,
@@ -672,7 +671,7 @@
       "id": "2027-01-01-8c176826d458033f05de",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T15:46:23Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T14:36:04Z",
       "latest_published_at": "2027-01-01T14:51:05Z",
       "total_article_count": 8,
@@ -778,7 +777,7 @@
       "id": "2027-01-02-b491c49c5a8d48b30604",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T04:31:45Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T23:57:00Z",
       "latest_published_at": "2027-01-02T02:10:10Z",
       "total_article_count": 6,
@@ -884,7 +883,7 @@
       "id": "2027-01-02-c0df0a1485a8dcb0bdea",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T18:16:17Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T11:21:48Z",
       "latest_published_at": "2027-01-01T17:53:21Z",
       "total_article_count": 6,
@@ -990,7 +989,7 @@
       "id": "2027-01-01-eeb771b9508f82bb7c85",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T12:31:39Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T11:06:39Z",
       "latest_published_at": "2027-01-01T16:30:58Z",
       "total_article_count": 6,
@@ -1070,7 +1069,7 @@
       "id": "2027-01-02-4d8492cd1e2a11284944",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T01:31:36Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T23:06:48Z",
       "latest_published_at": "2027-01-01T23:13:41Z",
       "total_article_count": 4,
@@ -1150,7 +1149,7 @@
       "id": "2027-01-02-a6a107dd402addfb484d",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T19:46:32Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T14:56:15Z",
       "latest_published_at": "2027-01-01T19:37:55Z",
       "total_article_count": 4,
@@ -1158,9 +1157,76 @@
       "rank": 8
     },
     {
+      "title": "分析人士称特朗普视重启伊朗战事为“最后一击” - 中国新闻网",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCYmdvbTlITnlaTUlheTUzTmRvQUhIbU04QkpQNUpBZzB5ZkVJVlNkRGVMY2JzV0R3b2ZTaWpTdHhtRFl4S1VGWVBCYWdra0Y5akh0SmYtNm16bEJJRzBsblRCbzFobDRa?oc=5",
+      "summary": "分析人士称特朗普视重启伊朗战事为“最后一击” 中国新闻网 分析人士：特朗普视重启伊朗战事为“最后一击” 新浪网 特朗普：伊朗是以物易物的国家，经济制裁效果不够快 观察者网 特朗普：对伊军事打击远未结束 将持续很长时间 中华网 布伦特原油暗盘涨超6%，纽约原油暗盘涨超8%！特朗普：美国已切断伊朗几乎所有石油收入 每日经济新闻",
+      "source": "Google News 中文",
+      "category": "头条",
+      "publisher": "中国新闻网",
+      "publisher_url": "https://www.chinanews.com.cn",
+      "country": "CN",
+      "published_at": "2027-01-02T06:19:24Z",
+      "lang": "zh",
+      "t": "",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "中国新闻网",
+        "新华网",
+        "新华网客户端"
+      ],
+      "articles": [
+        {
+          "title": "分析人士称特朗普视重启伊朗战事为“最后一击” - 中国新闻网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCYmdvbTlITnlaTUlheTUzTmRvQUhIbU04QkpQNUpBZzB5ZkVJVlNkRGVMY2JzV0R3b2ZTaWpTdHhtRFl4S1VGWVBCYWdra0Y5akh0SmYtNm16bEJJRzBsblRCbzFobDRa?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://www.chinanews.com.cn",
+          "published_at": "2027-01-02T06:19:24Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "中国新闻网"
+        },
+        {
+          "title": "美媒称特朗普视重启伊朗战事为“最后一击” - 新华网客户端",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnh2VjJKTHo0SXl1TWVwc3RCV1ZMc1FuNkN3RG5pR3IxT0RmN3l0SExYd080WDNjVXd4ZGp1bENJWVIyLWRsb2N6ZmlZZnpodG1TTkdEVDlVWVM2U2R3RkowMEJmYmU0UTBPeXoxZGZjT2hLeUxPajk2TUdHN2lpbDdJZEtiRC1ycFNjLUlnTU5JNERfby1qa2Rn?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "https://app.xinhuanet.com",
+          "published_at": "2027-01-02T06:11:10Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网客户端"
+        },
+        {
+          "title": "美媒称特朗普视重启伊朗战事为“最后一击” - 新华网",
+          "t": "",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fdTFkQm1JM2RRUWtlZzBDLXo3bU9kdWE3OEl4WlN2d2RHVDNkaFhvTEwtLVZaWlQzUEdJd3pFWHY3eWFVZmZFYW1jSTUyYXl3UFJITlRhUlVEMFotOVpZQzJ3Y1cwOXI1Y2pBVUFESE5QYmlCV0NEb1VGcTZSZw?oc=5",
+          "source": "Google News 中文",
+          "publisher_url": "http://www.news.cn",
+          "published_at": "2027-01-02T06:05:05Z",
+          "lang": "zh",
+          "country": "CN",
+          "category": "头条",
+          "publisher": "新华网"
+        }
+      ],
+      "id": "2027-01-02-7542ff76b141bd83ecad",
+      "detail_path": "data/events/2027-01-02.json",
+      "first_seen_at": "2027-01-02T07:01:38Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
+      "first_published_at": "2027-01-02T06:05:05Z",
+      "latest_published_at": "2027-01-02T06:19:24Z",
+      "total_article_count": 3,
+      "total_source_count": 3,
+      "rank": 9
+    },
+    {
       "title": "一见·平陆运河，新年贺词为何提到这项工程 - 中国新闻网",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtUm9PVlVfQU0tb0dCQzgybDJFSmUyZ3F4QlIxd1RIUFpnV19SVS1UOXFnSjlqbWRHVnlGYVVhaXl4VUpJQ2g5NFNkMjlYVW1FcGxubXZXRnF6UmFqcFduaFJFMzhhRmZR?oc=5",
-      "summary": "一见·平陆运河，新年贺词为何提到这项工程 中国新闻网 在Google 新闻上查看更多头条新闻和观点",
+      "summary": "一见·平陆运河，新年贺词为何提到这项工程 中国新闻网 习言道｜2027，一起出发- 中国日报网 China Daily 团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响 光明网 相互支撑的“人”字，立己达人的胸怀 新浪财经_金融信息服务商 世界在这份贺词里读懂中国 人民日报",
       "source": "Google News 中文",
       "category": "头条",
       "publisher": "中国新闻网",
@@ -1217,12 +1283,12 @@
       "id": "2027-01-02-291796b039d230b87b08",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T07:16:12Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-02T01:47:00Z",
       "latest_published_at": "2027-01-02T04:25:37Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡 - 南方网",
@@ -1284,12 +1350,12 @@
       "id": "2027-01-02-ce373ca9efec08e079b8",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T04:46:20Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-02T04:04:00Z",
       "latest_published_at": "2027-01-02T04:23:08Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "以军空袭加沙已致20人死亡，巴勒斯坦副总统发声谴责 - 搜狐网",
@@ -1351,12 +1417,12 @@
       "id": "2027-01-02-b13121255264fee4907b",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T02:46:20Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T18:37:25Z",
       "latest_published_at": "2027-01-01T23:07:59Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "美国纽约曼哈顿一货车爆炸致8人受伤 - 中国新闻网",
@@ -1418,12 +1484,12 @@
       "id": "2027-01-02-904fc68820cde684600a",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T02:16:36Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T22:00:31Z",
       "latest_published_at": "2027-01-01T23:01:04Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Five states declare emergencies over growing AI-powered cyber threats - The Highland County Press",
@@ -1485,12 +1551,12 @@
       "id": "2027-01-02-30bfe015f819dc0ae9ad",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:46:10Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T16:32:00Z",
       "latest_published_at": "2027-01-01T19:46:52Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 13
+      "rank": 14
     },
     {
       "title": "Incoming US House speaker Jeffries urges AI pause, FT reports - Reuters",
@@ -1552,12 +1618,12 @@
       "id": "2027-01-02-7246da24cb2f8959d8f8",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:46:10Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T18:34:00Z",
       "latest_published_at": "2027-01-01T18:34:52Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Google raises Pixel 11 prices by up to $350 - The Verge",
@@ -1619,12 +1685,12 @@
       "id": "2027-01-02-61e4a7957bc1c26a1917",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-01T20:16:11Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T16:49:00Z",
       "latest_published_at": "2027-01-01T18:03:32Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Yahoo Finance",
@@ -1686,12 +1752,12 @@
       "id": "2027-01-01-bb8414166b1a5a4f88a8",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T11:46:19Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T10:14:01Z",
       "latest_published_at": "2027-01-01T10:34:01Z",
       "total_article_count": 3,
       "total_source_count": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "冰雪赴新约 长春大冬会火炬传递启动 - 搜狐网",
@@ -1789,12 +1855,12 @@
       "id": "2027-01-01-0236f242ddc168d73c28",
       "detail_path": "data/events/2027-01-01.json",
       "first_seen_at": "2027-01-01T08:31:29Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T03:04:32Z",
       "latest_published_at": "2027-01-01T09:24:57Z",
       "total_article_count": 6,
       "total_source_count": 5,
-      "rank": 17
+      "rank": 18
     },
     {
       "title": "连跌四天后 国内品牌金饰克价全线上涨 - 东方财富",
@@ -1855,12 +1921,12 @@
       "id": "2027-01-02-db34e485fcb074fcf713",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T07:16:12Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T09:07:22Z",
       "latest_published_at": "2027-01-02T05:54:57Z",
       "total_article_count": 3,
       "total_source_count": 2,
-      "rank": 18
+      "rank": 19
     },
     {
       "title": "What we know about US and Israel's latest strikes on Iran",
@@ -1871,7 +1937,7 @@
       "publisher": "BBC News",
       "publisher_url": "",
       "country": "UK",
-      "published_at": "2027-01-02T06:21:36Z",
+      "published_at": "2027-01-02T07:20:17Z",
       "lang": "en",
       "t": "关于美国和以色列最近对伊朗的袭击,我们所知道的",
       "source_count": 2,
@@ -1887,7 +1953,7 @@
           "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "publisher_url": "",
-          "published_at": "2027-01-02T06:21:36Z",
+          "published_at": "2027-01-02T07:20:17Z",
           "lang": "en",
           "country": "UK",
           "category": "头条",
@@ -1933,65 +1999,11 @@
       "id": "2027-01-02-aeaabeea638a8847a996",
       "detail_path": "data/events/2027-01-02.json",
       "first_seen_at": "2027-01-02T02:31:48Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
+      "last_ranked_at": "2027-01-02T07:31:25Z",
       "first_published_at": "2027-01-01T23:42:40Z",
-      "latest_published_at": "2027-01-02T06:21:36Z",
+      "latest_published_at": "2027-01-02T07:20:17Z",
       "total_article_count": 4,
       "total_source_count": 4,
-      "rank": 19
-    },
-    {
-      "title": "美媒称特朗普视重启伊朗战事为“最后一击” - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnh2VjJKTHo0SXl1TWVwc3RCV1ZMc1FuNkN3RG5pR3IxT0RmN3l0SExYd080WDNjVXd4ZGp1bENJWVIyLWRsb2N6ZmlZZnpodG1TTkdEVDlVWVM2U2R3RkowMEJmYmU0UTBPeXoxZGZjT2hLeUxPajk2TUdHN2lpbDdJZEtiRC1ycFNjLUlnTU5JNERfby1qa2Rn?oc=5",
-      "summary": "美媒称特朗普视重启伊朗战事为“最后一击” 新华网客户端 分析人士：特朗普视重启伊朗战事为“最后一击” 新浪网 特朗普：伊朗是以物易物的国家，经济制裁效果不够快 观察者网 特朗普：对伊军事打击远未结束 将持续很长时间 中华网 布伦特原油暗盘涨超6%，纽约原油暗盘涨超8%！特朗普：美国已切断伊朗几乎所有石油收入 每日经济新闻",
-      "source": "Google News 中文",
-      "category": "头条",
-      "publisher": "新华网客户端",
-      "publisher_url": "https://app.xinhuanet.com",
-      "country": "CN",
-      "published_at": "2027-01-02T06:11:10Z",
-      "lang": "zh",
-      "t": "",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "新华网",
-        "新华网客户端"
-      ],
-      "articles": [
-        {
-          "title": "美媒称特朗普视重启伊朗战事为“最后一击” - 新华网客户端",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnh2VjJKTHo0SXl1TWVwc3RCV1ZMc1FuNkN3RG5pR3IxT0RmN3l0SExYd080WDNjVXd4ZGp1bENJWVIyLWRsb2N6ZmlZZnpodG1TTkdEVDlVWVM2U2R3RkowMEJmYmU0UTBPeXoxZGZjT2hLeUxPajk2TUdHN2lpbDdJZEtiRC1ycFNjLUlnTU5JNERfby1qa2Rn?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "https://app.xinhuanet.com",
-          "published_at": "2027-01-02T06:11:10Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网客户端"
-        },
-        {
-          "title": "美媒称特朗普视重启伊朗战事为“最后一击” - 新华网",
-          "t": "",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fdTFkQm1JM2RRUWtlZzBDLXo3bU9kdWE3OEl4WlN2d2RHVDNkaFhvTEwtLVZaWlQzUEdJd3pFWHY3eWFVZmZFYW1jSTUyYXl3UFJITlRhUlVEMFotOVpZQzJ3Y1cwOXI1Y2pBVUFESE5QYmlCV0NEb1VGcTZSZw?oc=5",
-          "source": "Google News 中文",
-          "publisher_url": "http://www.news.cn",
-          "published_at": "2027-01-02T06:05:05Z",
-          "lang": "zh",
-          "country": "CN",
-          "category": "头条",
-          "publisher": "新华网"
-        }
-      ],
-      "id": "2027-01-02-7542ff76b141bd83ecad",
-      "detail_path": "data/events/2027-01-02.json",
-      "first_seen_at": "2027-01-02T07:01:38Z",
-      "last_ranked_at": "2027-01-02T07:16:12Z",
-      "first_published_at": "2027-01-02T06:05:05Z",
-      "latest_published_at": "2027-01-02T06:11:10Z",
-      "total_article_count": 2,
-      "total_source_count": 2,
       "rank": 20
     }
   ]
